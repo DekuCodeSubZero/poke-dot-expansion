@@ -3,6 +3,7 @@ class_name Player
 extends Entity
 
 var EstaCorriendo: bool = false
+var CooldownBump: float = 0.0
 
 func _ready() -> void:
 	super._ready()
@@ -14,6 +15,8 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if Engine.is_editor_hint() or character == null:
 		return
+	if CooldownBump > 0.0:
+		CooldownBump -= delta
 	var Direccion: Vector2 = Vector2.ZERO
 	if Input.is_action_pressed("buttonDown"):
 		Direccion = Vector2.DOWN
@@ -25,4 +28,9 @@ func _physics_process(delta: float) -> void:
 		Direccion = Vector2.UP
 	EstaCorriendo = Direccion != Vector2.ZERO and Input.is_action_pressed("buttonB")
 	position = movementController.AplicarMovimiento(self, character, Direccion, EstaCorriendo, delta)
+	if movementController.Chocando:
+		EstaCorriendo = false
+		if CooldownBump <= 0.0:
+			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_PLAYER_BUMP)
+			CooldownBump = 0.4
 	animController.AplicarAnimacion(AnimacionChar, movementController.DireccionActual, movementController.SeMueve, EstaCorriendo, movementController.EsPrimerPaso)

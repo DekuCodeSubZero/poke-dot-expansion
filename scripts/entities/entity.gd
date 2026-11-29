@@ -15,6 +15,7 @@ extends Node2D
 @export var movementController: MovementController
 @export var animController: AnimController
 @export var graphicsController: GraphicsController
+@export var collisionController: CollisionController
 
 @onready var AnimacionChar: AnimatedSprite2D = $Sprite
 @onready var SombraChar: Sprite2D = $Sprite/Shadow
@@ -26,6 +27,8 @@ func _ready() -> void:
 		character.changed.connect(AlCambiarCharacter)
 	z_as_relative = true
 	ActualizarGraficos()
+	if not Engine.is_editor_hint() and movementController != null:
+		movementController.SincronizarCasilla(position)
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint() or character == null:

@@ -36,7 +36,8 @@ func _ready() -> void:
 	if mapAttributes == null:
 		return
 	MusicManager.ReproducirMapa(mapAttributes.mapMusic)
-	MapPopup.IniciarPopUp(mapAttributes.mapName)
+	if mapAttributes.showLocationName == true && mapAttributes.isIndoor != true:
+		MapPopup.IniciarPopUp(mapAttributes.mapName)
 	GenerarBordeInfinito()
 
 func _process(_delta: float) -> void:
