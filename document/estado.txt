@@ -7,19 +7,31 @@ Funciona:
 	casilla de inicio. En el editor, el mapa muestra su contorno, su cuadrícula
 	y avisos de tiles fuera de rango. En juego, el mapa reproduce su música y
 	genera el borde repetido a partir del patrón de Behaviour/Borde. El sistema
-	de audio (BGM, ME y SE) con sus buses.
+	de audio (BGM, ME y SE) con sus buses. NPC con comportamientos propios
+	(quedarse mirando en una o varias direcciones, rotar y caminar al azar
+	dentro de un rango) que se configuran con un NpcData. Cartel con el nombre
+	del mapa y la hora al entrar (MapPopup) en los mapas que lo piden.
+	Herramienta del editor que alinea los ObjEvents a la cuadrícula, marca su
+	casilla y avisa si quedan fuera del mapa. Colisiones entre entidades: el
+	Player y los NPC no pueden entrar a una casilla ocupada o reservada por otra
+	entidad, se voltean hacia ella, y el Player reproduce un golpe
+	(SE_PLAYER_BUMP) al chocar.
 
 Pendiente:
-	colisiones: la capa Behaviour/Collision y collisions.png existen pero nada
-	las usa. Giro en el sitio antes de caminar. Animaciones de correr
-	(OBJ_KAEL_RUN y OBJ_KAIDA_RUN no tienen png). NPC (la clase Entity ya está
-	pensada para ellos pero no existen Npc ni NpcData). Segundo mapa:
+	colisiones con el mapa: la capa Behaviour/Collision y collisions.png existen
+	pero nada las usa, así que los tiles todavía no bloquean el paso (solo se
+	bloquean entre sí las entidades). Giro en el sitio sin intentar avanzar.
+	Animaciones de correr (OBJ_KAEL_RUN y OBJ_KAIDA_RUN no tienen png).
+	Interacción con los NPC (hablarles) y el comportamiento PLAYER de
+	ObjEventMovement, que no tiene entrada en ningún diccionario. Segundo mapa:
 	MAPSEC_PUEBLO_ALBA está en el enum pero no tiene escena ni entrada en
 	mapScene. Transiciones entre mapas y mapConnection. Los campos de
-	MapAttributes marcados para más adelante, las banderas, mapName, mapID y
-	mapRegionID, y charID y charName de CharacterGame, que se guardan pero nada
-	los lee. Tipar party y bag de PlayerData cuando existan las clases del
-	Pokémon y del objeto. ReproducirBatalla, ReproducirEfectoMusical y
-	ReproducirSe existen pero nadie los llama todavía. Valores explícitos en los
-	enums de MapSection y MusicID. Ajustes de project.godot: escena principal y
-	tamaño de ventana.
+	MapAttributes marcados para más adelante, las banderas allowDigEscapeRope,
+	allowFly y requiresFlash, mapID y mapRegionID, y charID, charName, charMoney
+	y charParty de CharacterGame, que se guardan pero nada los lee. Tipar
+	charParty y bag cuando existan las clases del Pokémon y del objeto.
+	ReproducirBatalla y ReproducirEfectoMusical existen pero nadie los llama
+	todavía (ReproducirSe solo lo usa el golpe del Player). Valores explícitos
+	en los enums de MapSection, MusicID y ObjEventMovement. Proteger
+	MapPopup.IniciarPopUp contra llamadas seguidas. Ajustes de project.godot:
+	escena principal y tamaño de ventana.

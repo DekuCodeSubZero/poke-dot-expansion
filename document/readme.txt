@@ -16,40 +16,55 @@ Como correrlo:
 Estructura de carpetas:
 	default_bus_layout.tres      buses de audio Music y SFX
 	project.godot
-	data/font/                   fuentes
+	data/
+		font/                    fuentes
+		resources/obj_event/     SpriteFrames compartidos (npc_anim.tres)
 	document/                    esta documentación
 	graphics/
 		obj_event/               spritesheets de personajes y sombras
 		tileset/                 primary, secondary y collisions
+		ui/map_popup/            imágenes del cartel del mapa
 	scenes/
-		entities/player/         escena del Player
+		entities/                escenas del Player y del Npc
 		game/                    game_start.tscn
 		map/                     map_base.tscn y un mapa por carpeta
+		ui/map_popup/            escena del cartel (autoload MapPopup)
 	scripts/
 		core/music/              MusicID y MusicManager
-		entities/                Entity, controladores, Player y recursos
+		entities/                Entity, controladores, Player, Npc, recursos y
+								 catálogos (ObjEvents y ObjEventMovement)
 		game/                    GameStart
 		map/                     GameMap, MapAttributes y MapSection
+		ui/map_popup/            MapPopup
 	sfx/
 		bgm/  me/  se/           audio en .ogg
 
 Flujo general:
-	1) GameStart._ready convierte el export Spawn de casillas a píxeles y llama
-	a CargarMapa.
+	1) GameStart._ready convierte el export Spawn de casillas a píxeles y llama a
+	CargarMapa.
 	2) CargarMapa busca la escena del mapa en MapSection.mapScene, la instancia
 	dentro de MapContainer y ahí el mapa corre su _ready (GameMap), que reproduce
-	su música con MusicManager y genera el borde.
-	3) El Player se mueve al nodo EventObj del mapa y se coloca en el punto de inicio.
-	4) En cada physics frame el Player lee el input, MovementController calcula
-	la nueva posición y AnimController elige la animación, mientras que los
-	gráficos se aplican con GraphicsController desde los datos del CharacterGame.
+	su música con MusicManager, muestra el cartel con el nombre del mapa (MapPopup)
+	si el mapa lo pide y genera el borde.
+	3) El Player se mueve al nodo EventObj del mapa, se coloca en el punto de
+	inicio y sincroniza su casilla.
+	4) En cada physics frame el Player lee el input, MovementController calcula la
+	nueva posición (antes de iniciar cada paso le pregunta a CollisionController si
+	la casilla de destino está libre) y AnimController elige la animación, mientras
+	que los gráficos se aplican con GraphicsController desde los datos del
+	CharacterGame.
+	5) Los Npc que ya estaban en EventObj corren su propio physics frame:
+	NpcController decide hacia dónde mirar o caminar según el npcBehaviour de su
+	NpcData y usa el mismo MovementController, CollisionController y AnimController
+	que el Player.
 
 Documentos:
 	gamestart.txt (GameStart), global.txt (Globals, pantalla e input),
 	core/musicmanager.txt (MusicManager), core/musicid.txt (MusicID),
-	entities/controllers/controllers.txt (los tres controladores, Entity y
-	Player), map/gamemap.txt (GameMap), map/mapattributes.txt (MapAttributes y
-	MapSection), resources/resources.txt (CharacterGame, PlayerData y ObjEvents,
-	incluye como agregar un personaje), guias.txt (como agregar un mapa y como
-	agregar audio), convenciones.txt (reglas de nombres y de enums) y estado.txt
-	(que funciona y que falta).
+	entities/controllers/controllers.txt (Movement, Anim, Graphics y Collision
+	Controller, NpcController, Entity, Player y Npc), map/gamemap.txt (GameMap),
+	map/mapattributes.txt (MapAttributes y MapSection), resources/resources.txt
+	(CharacterGame, PlayerData, NpcData, ObjEvents y ObjEventMovement, incluye
+	como agregar un personaje), ui/mappopup.txt (MapPopup), guias.txt (como
+	agregar un mapa, audio y un NPC), convenciones.txt (reglas de nombres y de
+	enums) y estado.txt (que funciona y que falta).

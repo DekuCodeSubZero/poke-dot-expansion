@@ -8,7 +8,9 @@ Como agregar un mapa:
 	con el id del paso 1.
 	4) en el nodo raíz Map crear un MapAttributes nuevo en el export mapAttributes
 	(que sea propio del mapa, no el de map_base) y llenar mapName, mapID (el del
-	paso 1), mapRegionID, mapSize (en casillas) y mapMusic.
+	paso 1), mapRegionID, mapSize (en casillas) y mapMusic, y activar
+	showLocationName si quieres que aparezca el cartel con el nombre al entrar (con
+	isIndoor en false).
 	5) pintar los tiles en Tile0 a Tile4 dentro del contorno verde, lo que quede
 	fuera del mapSize muestra un triángulo amarillo en el árbol de escena y se puede
 	borrar con el botón "Limpiar tiles fuera del mapa" del Inspector.
@@ -30,6 +32,22 @@ Como agregar musica o un efecto de sonido:
 	4) usarlo: la música de un mapa se elige en el campo mapMusic de su MapAttributes,
 	y desde código se llama a MusicManager.ReproducirBatalla(id), ReproducirEfectoMusical(id)
 	o ReproducirSe(id) según el tipo.
+
+Como agregar un NPC:
+	1) instanciar scenes/entities/npc/npc.tscn como hijo del nodo EventObj de la
+	escena del mapa.
+	2) en el export character crear un NpcData nuevo y propio para ese NPC. No
+	conviene usar el que trae npc.tscn, es un ejemplo con walkSpeed y runSpeed en
+	0.0, y un NPC con esos datos no camina.
+	3) elegir charGraphic y charShadowGraphic, el cambio se ve en el editor al
+	instante.
+	4) elegir el npcBehaviour (un ObjEventMovement.MovementTypeID) y, si es de tipo
+	WANDER, el RangoMovimiento en casillas. Las velocidades ya vienen en 3.0 y 6.0.
+	5) colocarlo en una casilla: con AlinearObjEventsEnEditor activo en el GameMap
+	el editor lo alinea solo a la cuadrícula y pinta su casilla en azul, si queda
+	en rojo está fuera del mapa. Un NPC solo choca con las demás entidades si está
+	dentro de EventObj, ahí ya trae su propio CollisionController.
+	6) correr el juego y revisar que mire o camine como se espera.
 
 Como agregar un personaje:
 	esta explicado en resources.txt, junto a ObjEvents.

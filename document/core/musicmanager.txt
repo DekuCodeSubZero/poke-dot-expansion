@@ -37,7 +37,8 @@ MusicManager:
 	manejo: EstaSonando(), que dice si la BGM está sonando, y RutaActual(), que
 	regresa la ruta de la BGM actual. Detener() existe para excepciones y
 	seguridad, limpia el stream, la ruta y la marca de pausa por ME. Por ahora
-	solo GameMap lo usa, en su _ready con
-	ReproducirMapa(mapAttributes.mapMusic), los demás métodos ya están listos
-	para quien los necesite. Todavía no hay fundidos (fade) ni control de
-	volumen, volume_db se pone en 0.0 en cada reproducción.
+	lo usan GameMap, en su _ready con ReproducirMapa(mapAttributes.mapMusic), y
+	el Player, que reproduce SE_PLAYER_BUMP con ReproducirSe(...) al chocar, los
+	demás métodos ya están listos para quien los necesite. Todavía no hay
+	fundidos (fade) ni control de volumen, volume_db se pone en 0.0 en cada
+	reproducción.

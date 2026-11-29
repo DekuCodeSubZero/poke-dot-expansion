@@ -1,17 +1,53 @@
 CharacterGame:
 	es el recurso con los datos de cualquier personaje del juego, es @tool para
 	que los cambios se vean en el editor. Tiene charID (todavía sin uso),
-	charName, charGraphic (ObjEvents.owID), charShadowGraphic
-	(ObjEvents.owShadowID), walkSpeed (3.0) y runSpeed (6.0), las velocidades
-	están en casillas por segundo y MovementController las multiplica por
+	charName, charMoney (float), charGraphic (ObjEvents.owID), charShadowGraphic
+	(ObjEvents.owShadowID), walkSpeed (3.0), runSpeed (6.0) y charParty (Array,
+	la party del personaje, todavía sin tipar), las velocidades están en
+	casillas por segundo y MovementController las multiplica por
 	Globals.TILE_SIZE. Los setters de charGraphic y charShadowGraphic solo hacen
 	emit_changed() si el valor realmente es distinto, de ahí se entera la Entity
 	para actualizar los graficos.
 
 PlayerData:
-	hereda de CharacterGame y le agrega lo propio del jugador: party (Array) y
-	bag (Dictionary), por ahora sin tipar porque todavía no existe la clase del
-	Pokémon ni la del objeto. Cuando existan conviene tiparlos.
+	hereda de CharacterGame y le agrega lo propio del jugador, por ahora solo
+	bag (Dictionary), sin tipar porque todavía no existe la clase del objeto. La
+	party ya no es exclusiva del jugador: charParty está en CharacterGame y
+	también la heredan los NPC. Cuando existan las clases del Pokémon y del
+	objeto conviene tiparlos.
+
+NpcData:
+	hereda de CharacterGame y le agrega lo propio de un NPC: npcBehaviour
+	(ObjEventMovement.MovementTypeID, por defecto NONE), que le dice al
+	NpcController qué hacer, y RangoMovimiento (Vector2i en casillas, por
+	defecto (1, 1)), el máximo de casillas que el NPC puede alejarse de su punto
+	de inicio en X y en Y, solo lo usan los comportamientos WANDER_*. Cada NPC
+	debe tener su propio NpcData, porque su gráfico, sus velocidades y su
+	comportamiento van dentro de él.
+
+ObjEventMovement:
+	es un RefCounted que solo agrupa los comportamientos de los NPC, no se
+	instancia, es el equivalente de ObjEvents pero para el movimiento. Tiene el
+	enum MovementTypeID con 24 comportamientos (NONE, LOOK_AROUND,
+	WANDER_AROUND, WANDER_UP_AND_DOWN, WANDER_DOWN_AND_UP,
+	WANDER_LEFT_AND_RIGHT, WANDER_RIGHT_AND_LEFT, FACE_UP, FACE_DOWN, FACE_LEFT,
+	FACE_RIGHT, PLAYER, las combinaciones de FACE_* entre varias direcciones,
+	ROTATE_COUNTERCLOCKWISE y ROTATE_CLOCKWISE) y tres diccionarios que agrupan
+	los comportamientos según cómo los resuelve el NpcController:
+	DIRECCIONES_PERMITIDAS (los que miran, con las direcciones entre las que
+	eligen), DIRECCION_HORARIA (los que rotan, con su secuencia de direcciones)
+	y DIRECCIONES_WANDER (los que caminan, con las direcciones por las que
+	pueden dar un paso). Un comportamiento solo funciona si está en uno de los
+	tres diccionarios, NONE no necesita estar porque no hace nada, y PLAYER
+	todavía no tiene entrada en ninguno, así que hoy tampoco hace nada. Los
+	pares WANDER_UP_AND_DOWN y WANDER_DOWN_AND_UP (y LEFT_AND_RIGHT con
+	RIGHT_AND_LEFT) hoy se comportan igual, porque el orden de la lista no
+	influye al elegir una dirección al azar.
+	Regla importante: igual que owID, MovementTypeID se guarda como número
+	entero dentro de los .tscn y .tres (npcBehaviour = 2 en prado_natal.tscn es
+	WANDER_AROUND solo por su posición en el enum) y todavía no tiene valores
+	explícitos, por eso los comportamientos nuevos se agregan siempre al final y
+	no se reordenan ni se borran los existentes.
 
 ObjEvents:
 	es un recurso @tool que solo sirve de catálogo, contiene dos enums y dos

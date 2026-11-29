@@ -63,3 +63,7 @@ func VerificarCaminarAleatoreamente(npc: Entity, behaviourID: ObjEventMovement.M
 				npc.movementController.DireccionActual = Candidata
 			TiempoRestante = randf_range(1.0, 2.5)
 	npc.position = npc.movementController.AplicarMovimiento(npc, npc.character, DirPaso, false, delta)
+	# Si la casilla estaba ocupada el paso no ocurrió: deshacemos el desplazamiento que
+	# acabamos de sumar, si no DesplazamientoPasos se desfasa de la posición real.
+	if npc.movementController.Chocando:
+		DesplazamientoPasos -= Vector2i(DirPaso)

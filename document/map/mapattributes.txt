@@ -1,20 +1,22 @@
 MapAttributes:
 	es el recurso con las propiedades editables de un mapa, es @tool y es el que
-	usa GameMap. Tiene mapName, mapID (MapSection.mapID), mapRegionID
-	(MapSection.mapRegionID), mapSize (Vector2i en casillas, no en píxeles) y
-	mapMusic (MusicID.MapMusicID). El mapSize hace emit_changed() en su setter y
-	es lo que provoca que GameMap redibuje el contorno y la cuadrícula. El
-	mapMusic es la música que suena al cargar el mapa: GameMap._ready llama a
-	MusicManager.ReproducirMapa(mapMusic) y con BGM_NONE se detiene la música.
-	El mapID debe ser el mismo con el que el mapa está registrado en
-	MapSection.mapScene.
+	usa GameMap. Tiene mapName (el nombre que muestra el cartel de MapPopup),
+	mapID (MapSection.mapID), mapRegionID (MapSection.mapRegionID), mapSize
+	(Vector2i en casillas, no en píxeles) y mapMusic (MusicID.MapMusicID). El
+	mapSize hace emit_changed() en su setter y es lo que provoca que GameMap
+	redibuje el contorno y la cuadrícula. El mapMusic es la música que suena al
+	cargar el mapa: GameMap._ready llama a MusicManager.ReproducirMapa(mapMusic)
+	y con BGM_NONE se detiene la música. El mapID debe ser el mismo con el que
+	el mapa está registrado en MapSection.mapScene.
 
 	hay un grupo de campos String marcados con "para más adelante" que todavía
 	no hacen nada: mapScripts, mapConnection, mapWeather, mapBattleType y
 	mapWildEncounter. Y las banderas bool, todas en false por defecto:
 	showLocationName, isIndoor, allowDigEscapeRope, allowFly y requiresFlash.
-	Por ahora mapName, mapID, mapRegionID y las banderas se guardan pero nada
-	las lee todavía.
+	showLocationName e isIndoor ya se usan: GameMap muestra el cartel con el
+	nombre del mapa solo si showLocationName es true e isIndoor es false. Por
+	ahora mapID, mapRegionID, allowDigEscapeRope, allowFly y requiresFlash se
+	guardan pero nada los lee todavía.
 
 MapSection:
 	es un RefCounted que solo agrupa identificadores, no se instancia. Tiene el

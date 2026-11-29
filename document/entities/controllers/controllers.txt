@@ -2,20 +2,27 @@ Movement Controller:
 	es un script dirigido a solo calculo del movimiento de una entidad, tiene un
 	único método tipo función, AplicarMovimiento(...), que devuelve la nueva
 	posición de la entidad pero no la aplica por su cuenta, eso lo hace quien lo
-	llamó. Recibe el nodo que se mueve, su CharacterGame (hoy PlayerData, más
-	adelante también el de los NPC), la dirección, si esta corriendo y el delta,
-	esto es importante trabajarlo desde el physics_process ya que ahí tenemos a
-	delta a un ritmo fijo y constante, a diferencia del process que se ejecuta
-	cada frame. El controlador guarda su propio estado: SeMueve, TargetPosicion
-	(el destino exacto en píxeles del paso actual), DireccionActual y
-	EsPrimerPaso. Con la velocidad del character (que está en casillas por
-	segundo) y el dato global Globals.TILE_SIZE calculamos un presupuesto de
-	píxeles para este tick, y luego el método trabaja en dos partes y en este
-	orden. Primero, si hay un paso en curso avanzamos con move_toward hacia
-	TargetPosicion, si llegamos nos quedamos exactamente en TargetPosicion,
-	SeMueve pasa a false y lo que sobró del presupuesto se conserva. Segundo, si
-	ya no hay un paso en curso y la dirección es diferente a Vector2.ZERO,
-	iniciamos un paso nuevo, guardamos DireccionActual, calculamos el nuevo
+	llamó. Recibe la Entity que se mueve, su CharacterGame (un PlayerData o un
+	NpcData, según quién lo llame, el Player o el NpcController), la dirección,
+	si esta corriendo y el delta, esto es importante trabajarlo desde el
+	physics_process ya que ahí tenemos a delta a un ritmo fijo y constante, a
+	diferencia del process que se ejecuta cada frame. El controlador guarda su
+	propio estado: SeMueve, TargetPosicion (el destino exacto en píxeles del
+	paso actual), DireccionActual, EsPrimerPaso, CasillaActual y CasillaDestino
+	(la casilla en la que está y a la que va, en casillas y no en píxeles) y
+	Chocando. Con la velocidad del character (que está en casillas por segundo)
+	y el dato global Globals.TILE_SIZE calculamos un presupuesto de píxeles para
+	este tick, y luego el método trabaja en dos partes y en este orden. Primero,
+	si hay un paso en curso avanzamos con move_toward hacia TargetPosicion, si
+	llegamos nos quedamos exactamente en TargetPosicion, SeMueve pasa a false,
+	CasillaActual pasa a ser CasillaDestino y lo que sobró del presupuesto se
+	conserva. Segundo, si ya no hay un paso en curso y la dirección es diferente
+	a Vector2.ZERO, iniciamos un paso nuevo: guardamos DireccionActual (así la
+	entidad se voltea hacia donde quiere ir aunque no pueda avanzar) y le
+	preguntamos al collisionController de la entidad, con HayColisionEntidad, si
+	la casilla de destino está ocupada. Si lo está, ponemos Chocando en true y
+	regresamos la posición sin iniciar el paso, y si está libre guardamos
+	CasillaDestino (CasillaActual más la dirección), calculamos el nuevo
 	TargetPosicion con la posición actual más una casilla, ponemos SeMueve en
 	true, negamos EsPrimerPaso (no es un bucle, es un toggle que se hace al
 	iniciar cada paso para alternar entre primer y segundo paso) y movemos lo
@@ -24,8 +31,15 @@ Movement Controller:
 	casilla y casilla mientras se mantenga la tecla, y así el AnimController no
 	recibe un frame de idle (parpadeo) entre pasos. Además cada paso parte de la
 	posición exacta del anterior, por lo que no se acumula error y la entidad
-	sigue alineada a la cuadrícula siempre que haya empezado alineada. Todavía
-	no revisa colisiones ni gira en el sitio antes de caminar.
+	sigue alineada a la cuadrícula siempre que haya empezado alineada. Chocando
+	se pone en false al empezar cada llamada, así que quien llama (el Player o
+	el NpcController) lo lee justo después. Un segundo método,
+	SincronizarCasilla(pos_pixeles), calcula CasillaActual a partir de una
+	posición en píxeles (redondeando), iguala CasillaDestino y pone SeMueve en
+	false, y se llama cada vez que la entidad aparece o se coloca (Entity._ready
+	en juego y GameStart.CargarMapa). Por ahora solo revisa choques contra otras
+	entidades, no contra los tiles del mapa, y todavía no gira en el sitio sin
+	intentar avanzar.
 
 Anim Controller:
 	es un script dirigido a orquestar las animaciones de la entidad, contiene
@@ -43,7 +57,9 @@ Anim Controller:
 	Los nombres armados tienen que existir en el SpriteFrames de la entidad (por
 	ejemplo first_step_down, idle_left o second_step_up). El argumento
 	EstaCorriendo ya se recibe pero todavía no se usa, esta reservado para
-	cuando existan las animaciones de correr (OBJ_KAEL_RUN y OBJ_KAIDA_RUN).
+	cuando existan las animaciones de correr (OBJ_KAEL_RUN y OBJ_KAIDA_RUN). Lo
+	comparten el Player y los NPC, cada uno le pasa su propia dirección y su
+	propio estado.
 
 Graphics Controller:
 	es un script dirigido a cambiar los graficos de la entidad, tanto el
@@ -72,28 +88,51 @@ Graphics Controller:
 	hay ruta o el archivo no existe le quita la textura y la oculta, la sombra
 	no es un caso aparte, entra por el mismo AplicarGraficos.
 
+Collision Controller:
+	es un script dirigido a revisar choques entre entidades, tiene un único
+	método tipo función, HayColisionEntidad(Entidad, Direccion), que responde si
+	la casilla a la que la entidad quiere moverse ya está ocupada por otra.
+	Calcula la casilla objetivo con la CasillaActual del MovementController de
+	la entidad más la dirección, y la compara contra todas las demás Entity que
+	cuelgan del mismo padre (el nodo EventObj del mapa, por eso el Player y los
+	Npc se ven entre sí, y una entidad que no esté dentro de ese contenedor no
+	ve a las demás). Hay colisión si la casilla objetivo es la CasillaActual o
+	la CasillaDestino de otra entidad, de modo que una entidad que va a entrar a
+	una casilla la reserva desde el momento en que empieza su paso y dos
+	entidades no pueden ir a la misma casilla, ni siquiera en el mismo tick. Sin
+	dirección (Vector2.ZERO), sin movementController o sin padre responde false.
+	No guarda estado y todavía no revisa los tiles del mapa (la capa
+	Behaviour/Collision aún no se usa). Lo llama el MovementController al
+	iniciar cada paso, y cada entidad lo tiene como nodo hijo y como export
+	collisionController.
+
 Entity:
-	es la base de la que salen el Player y luego el Npc, aqui vive lo que ambos
-	van a necesitar para no copiar el mismo codigo, tiene el CharacterGame y los
-	tres controladores como exports, y dos referencias con @onready:
-	AnimacionChar ($Sprite) y SombraChar ($Sprite/Shadow), por eso toda escena
-	de entidad debe tener esos nodos con esos nombres. El setter de character
-	desconecta la señal changed del anterior, conecta la del nuevo y llama a
-	ActualizarGraficos(), de modo que en _ready y cada vez que el character
-	cambia se llama a ese método, que no sabe de ids ni de rutas, solo le pide
-	al GraphicsController que aplique sprite y sombra con el character. Antes de
-	eso comprueba que el nodo este dentro del árbol, refresca los avisos de
-	configuración con update_configuration_warnings() y sale si falta el
-	character, el graphicsController o el sprite. El CharacterGame es @tool y en
-	los setters de charGraphic y charShadowGraphic hace emit_changed() para que
-	la Entity se entere tambien en el editor, ademas en _process, solo si
-	estamos en el editor, comparamos una version armada con los dos ids
-	(charGraphic * 1000 + charShadowGraphic) y si cambio volvemos a actualizar.
-	Con _get_configuration_warnings() el editor muestra el triángulo amarillo en
-	el árbol de escena cuando falta asignar el character, cuando el charGraphic
-	no tiene ruta en ObjEvents.owGraphics o cuando falta alguno de los tres
+	es la base de la que salen el Player y el Npc, aqui vive lo que ambos van a
+	necesitar para no copiar el mismo codigo, tiene el CharacterGame y los
+	controladores (movement, anim, graphics y collision) como exports, y dos
+	referencias con @onready: AnimacionChar ($Sprite) y SombraChar
+	($Sprite/Shadow), por eso toda escena de entidad debe tener esos nodos con
+	esos nombres. El setter de character desconecta la señal changed del
+	anterior, conecta la del nuevo y llama a ActualizarGraficos(), de modo que
+	en _ready y cada vez que el character cambia se llama a ese método, que no
+	sabe de ids ni de rutas, solo le pide al GraphicsController que aplique
+	sprite y sombra con el character. Antes de eso comprueba que el nodo este
+	dentro del árbol, refresca los avisos de configuración con
+	update_configuration_warnings() y sale si falta el character, el
+	graphicsController o el sprite. El CharacterGame es @tool y en los setters
+	de charGraphic y charShadowGraphic hace emit_changed() para que la Entity se
+	entere tambien en el editor, ademas en _process, solo si estamos en el
+	editor, comparamos una version armada con los dos ids (charGraphic * 1000 +
+	charShadowGraphic) y si cambio volvemos a actualizar. Con
+	_get_configuration_warnings() el editor muestra el triángulo amarillo en el
+	árbol de escena cuando falta asignar el character, cuando el charGraphic no
+	tiene ruta en ObjEvents.owGraphics o cuando falta alguno de los tres
 	controladores, esto reemplaza al printerr que antes se repetía en cada
-	physics_process.
+	physics_process. En _ready también se pone z_as_relative en true, por lo que
+	el z_index de la entidad (2, tanto en el Player como en el Npc) se cuenta
+	relativo al de su padre, el nodo EventObj. También en _ready, pero solo en
+	juego, llama a movementController.SincronizarCasilla(position) para que el
+	controlador sepa en qué casilla empieza la entidad.
 
 Player:
 	hereda de Entity y es @tool para que la vista previa de los graficos siga
@@ -103,7 +142,67 @@ Player:
 	el input con esta prioridad: abajo, izquierda, derecha y arriba (si hay
 	varias teclas gana la primera de la lista), EstaCorriendo es verdadero solo
 	si hay dirección y se mantiene buttonB, luego llama a
-	MovementController.AplicarMovimiento, se asigna el resultado a position y
-	por último llama a AnimController.AplicarAnimacion con el estado del
-	MovementController. El Player ya no hace nada más, no sabe de graficos ni de
-	calculos.
+	MovementController.AplicarMovimiento, se asigna el resultado a position, si
+	el controlador reporta Chocando pone EstaCorriendo en false y reproduce el
+	sonido SE_PLAYER_BUMP con MusicManager (con un enfriamiento, CooldownBump,
+	de 0.4 segundos para que no se repita en cada tick mientras se mantiene la
+	tecla contra el obstáculo) y por último llama a
+	AnimController.AplicarAnimacion con el estado del MovementController. El
+	Player ya no hace nada más, no sabe de graficos ni de calculos.
+
+Npc:
+	hereda de Entity y es @tool, solo agrega un export, npcController (el
+	NpcController). En _ready llama a super._ready() y, ya en juego, si el
+	character está vacío manda un push_error, y si no es un NpcData manda otro.
+	En el physics_process, solo en juego, toma el character como NpcData y si no
+	lo es o no hay npcController sale, y si todo está bien llama a
+	npcController.AplicarComportamiento(self, Datos.npcBehaviour, delta). El Npc
+	no sabe cómo se camina ni cómo se mira, solo le pasa su comportamiento al
+	controlador.
+
+Npc Controller:
+	es un script dirigido a decidir qué hace un NPC según su comportamiento, su
+	método protagonista es AplicarComportamiento(npc, behaviourID, delta), que
+	el Npc llama en cada physics_process con el npcBehaviour de su NpcData (un
+	ObjEventMovement.MovementTypeID). No mueve ni anima por sí mismo, decide y
+	se apoya en los controladores del propio npc: MovementController para
+	caminar y AnimController para la animación. Si al npc le falta el
+	movementController o el animController, o si el comportamiento es NONE, no
+	hace nada. Según en cuál diccionario de ObjEventMovement esté el
+	comportamiento llama a uno de tres helpers y al final aplica siempre la
+	animación con la dirección y el estado del MovementController (nunca
+	corriendo). Guarda su propio estado: DirElegida, TiempoRestante, Rotando y
+	DesplazamientoPasos, y en _ready le da a TiempoRestante un valor aleatorio
+	entre 0 y 2.5 para que los NPC no tomen su primera decisión todos en el
+	mismo tick.
+	VerificarDireccionPermitida(...) es para los comportamientos que solo miran
+	(los FACE_* y LOOK_AROUND, lista DIRECCIONES_PERMITIDAS): si la lista tiene
+	una sola dirección el NPC mira siempre hacia ella, y si tiene varias
+	descuenta TiempoRestante con delta y cuando llega a cero elige una dirección
+	al azar con pick_random, la aplica a DireccionActual y reinicia el tiempo
+	con un valor entre 0.8 y 2.0 segundos. Nunca camina.
+	VerificarRotacionHoraria(...) es para ROTATE_COUNTERCLOCKWISE y
+	ROTATE_CLOCKWISE (diccionario DIRECCION_HORARIA), es una corrutina que
+	recorre la lista de cuatro direcciones, aplica cada una a DireccionActual y
+	espera un segundo antes de pasar a la siguiente. El orden es abajo,
+	izquierda, arriba y derecha para el primero, y abajo, derecha, arriba e
+	izquierda para el segundo. La bandera Rotando evita que se inicie otra
+	vuelta mientras la primera sigue en curso, y después de cada espera se
+	comprueba con is_instance_valid que el NPC siga existiendo.
+	VerificarCaminarAleatoreamente(...) es para los comportamientos WANDER_*
+	(diccionario DIRECCIONES_WANDER): mientras el NPC no esté en medio de un
+	paso (SeMueve en false) descuenta TiempoRestante, y cuando llega a cero
+	elige una dirección candidata de la lista al azar y calcula cuántas casillas
+	se habría alejado de su punto de inicio sumándola a DesplazamientoPasos. Si
+	ese desplazamiento cabe en el RangoMovimiento del NpcData (en valor
+	absoluto, en X y en Y) el NPC da el paso: guarda el nuevo desplazamiento y
+	usa esa dirección, y si no cabe solo se voltea hacia ella sin moverse. En
+	ambos casos reinicia TiempoRestante con un valor entre 1.0 y 2.5 segundos.
+	Al final siempre llama a MovementController.AplicarMovimiento (con DirPaso
+	en Vector2.ZERO cuando no hay paso nuevo, para que termine el que está en
+	curso) y asigna el resultado a la posición del npc, caminando siempre, nunca
+	corriendo. Si el MovementController reporta Chocando (la casilla estaba
+	ocupada) el paso no ocurrió, así que se deshace el desplazamiento que se
+	acababa de sumar y el NPC lo intenta de nuevo cuando termine su espera.
+	DesplazamientoPasos cuenta los pasos que el NPC realmente dio, no su
+	posición real, por eso se deshace cuando un paso se bloquea.

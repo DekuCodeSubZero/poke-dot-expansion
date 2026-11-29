@@ -21,8 +21,10 @@ GameStart:
 	GameMap y la agrega a MapContainer, y en ese momento el mapa corre su propio
 	_ready, que reproduce su música y genera su borde. Quinto, busca el nodo
 	EventObj dentro del mapa y reparenta ahí al Player (si el mapa no tiene
-	EventObj el Player se queda en GameStart) y por último le asigna la posición
-	de destino.
+	EventObj el Player se queda en GameStart) le asigna la posición de destino y
+	por último le pide a su MovementController que sincronice su casilla con
+	SincronizarCasilla, para que el sistema de colisiones sepa en qué casilla
+	quedó.
 
 	CargarMapa ya está pensado para cambiar de mapa porque libera el anterior y
 	conserva al Player, pero por ahora solo se usa una vez al iniciar, todavía
