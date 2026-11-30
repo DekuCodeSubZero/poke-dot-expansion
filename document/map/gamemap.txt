@@ -62,7 +62,11 @@ GameMap:
 	Además, GrillaEditor pinta la casilla que ocupa cada ObjEvent, en azul si
 	está dentro del mapa y en rojo si está fuera, y
 	_get_configuration_warnings() agrega un aviso con el nombre del nodo y su
-	casilla cuando alguno se sale de mapSize.
+	casilla cuando alguno se sale de mapSize. Si el ObjEvent es una Entity con
+	un NvPisoInicial de 0 o más, GrillaEditor también escribe su nivel en la
+	casilla (por ejemplo N12), en blanco o en naranja si es de puente (mayor que
+	UMBRAL_PUENTE), y ese valor cuenta en la firma de estado para que el texto
+	se actualice al cambiarlo.
 
 	Ya en juego (fuera del editor), _ready() reproduce la música del mapa con
 	MusicManager.ReproducirMapa(mapAttributes.mapMusic), muestra el cartel con

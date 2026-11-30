@@ -36,9 +36,8 @@ Como agregar musica o un efecto de sonido:
 Como agregar un NPC:
 	1) instanciar scenes/entities/npc/npc.tscn como hijo del nodo EventObj de la
 	escena del mapa.
-	2) en el export character crear un NpcData nuevo y propio para ese NPC. No
-	conviene usar el que trae npc.tscn, es un ejemplo con walkSpeed y runSpeed en
-	0.0, y un NPC con esos datos no camina.
+	2) en el export character crear un NpcData nuevo y propio para ese NPC, así su
+	gráfico, sus velocidades y su comportamiento no se comparten con otros.
 	3) elegir charGraphic y charShadowGraphic, el cambio se ve en el editor al
 	instante.
 	4) elegir el npcBehaviour (un ObjEventMovement.MovementTypeID) y, si es de tipo
@@ -47,7 +46,11 @@ Como agregar un NPC:
 	el editor lo alinea solo a la cuadrícula y pinta su casilla en azul, si queda
 	en rojo está fuera del mapa. Un NPC solo choca con las demás entidades si está
 	dentro de EventObj, ahí ya trae su propio CollisionController.
-	6) correr el juego y revisar que mire o camine como se espera.
+	6) si el NPC debe estar sobre un puente (o en un nivel de piso distinto al del
+	tile), fijar NvPisoInicial en el grupo Piso del Inspector, por ejemplo 12. Con
+	-1 toma el nivel del tile de su casilla. El GameMap escribe el nivel en la
+	casilla (N12) y el NPC se dibuja con ese z_index en el editor.
+	7) correr el juego y revisar que mire o camine como se espera.
 
 Como agregar un personaje:
 	esta explicado en resources.txt, junto a ObjEvents.

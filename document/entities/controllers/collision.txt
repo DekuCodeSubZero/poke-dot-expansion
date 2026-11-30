@@ -1,0 +1,37 @@
+Capa de colision:
+	la colisión del mapa se pinta en la capa Behaviour/Collision de cada mapa
+	(una TileMapLayer con poca opacidad, para verla sobre el mapa en el editor)
+	con el TileSet data/resources/map/collision/collision.tres, hecho a partir
+	de collisions.png. No usa las colisiones físicas de Godot, solo cinco capas
+	de datos personalizados: Bloqueo (bool), NoBloqueo (bool), NvPiso (int),
+	CambiarNvPiso (bool) y Surf (bool). Una casilla sin tile cuenta como libre y
+	de nivel 0. En el atlas, la fila de abajo (y = 1) son tiles de Bloqueo, y la
+	de arriba (y = 0) trae los demás: las columnas 3 a 9 son de NvPiso 1 a 7,
+	las columnas 10 a 14 son de NoBloqueo con NvPiso 10 a 14, las columnas 0 y
+	15 son de CambiarNvPiso, la 1 es de Surf y la 2 no tiene datos. Quien lee
+	estos datos es el CollisionController (HayColisionMapa y las funciones de
+	nivel), las reglas están explicadas en controllers.txt.
+
+Niveles de piso:
+	cada entidad tiene un NvPiso, el nivel de suelo en el que está, y su setter
+	lo copia al z_index, así una entidad sobre un puente se ordena por encima de
+	las capas de tiles con menor z_index (Tile3 tiene 10 y Tile4 tiene 11). El
+	nivel 0 es el suelo, los niveles 1 a 10 son niveles normales de terreno, y
+	los mayores que UMBRAL_PUENTE (10) cuentan como puente: una casilla de
+	puente con NoBloqueo se puede cruzar por encima (con NvPiso de puente) o por
+	debajo (desde el suelo). Los tiles de CambiarNvPiso son los que permiten
+	pasar de un nivel a otro, subir se aplica al empezar el paso y bajar al
+	llegar. Dos entidades solo chocan entre sí si están en la misma capa, las
+	dos a nivel de suelo o las dos sobre un puente, por eso el Player puede
+	cruzar un puente por encima de un NPC que está debajo.
+
+Nivel de piso de una entidad:
+	al aparecer, MovementController.SincronizarCasilla fija el NvPiso de la
+	entidad: con el NvPisoInicial del Inspector si es 0 o más, y si es -1 con el
+	nivel del tile de su casilla, aunque si la casilla es de puente con
+	NoBloqueo da 0 porque se aparece por debajo del puente. Para poner a un NPC
+	sobre un puente hay que fijarle un NvPisoInicial mayor que 10, por ejemplo
+	12. En el editor, el GameMap escribe el nivel en la casilla de cada entidad
+	con nivel fijo (N12, en naranja si es de puente) y la entidad se dibuja con
+	ese z_index, así se ve si queda por encima o por debajo de las capas de
+	tiles.

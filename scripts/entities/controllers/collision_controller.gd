@@ -10,6 +10,8 @@ func HayColisionEntidad(Entidad: Entity, Direccion: Vector2) -> bool:
 	var ContenedorEventos: Node = Entidad.get_parent()
 	if ContenedorEventos == null:
 		return false
+	# Nivel que tendrá esta entidad al terminar el paso (no el que tiene ahora).
+	var MiNivel: int = NivelAlTerminarPaso(Entidad, Entidad.movementController.CasillaActual, CasillaObjetivo)
 	for Otro in ContenedorEventos.get_children():
 		if Otro == Entidad or not Otro is Entity:
 			continue
@@ -17,8 +19,44 @@ func HayColisionEntidad(Entidad: Entity, Direccion: Vector2) -> bool:
 		if OtroMov == null:
 			continue
 		if OtroMov.CasillaActual == CasillaObjetivo or OtroMov.CasillaDestino == CasillaObjetivo:
-			return true
+			# Ocupan la misma casilla, pero solo chocan si están en el mismo "piso".
+			if NivelesCompatibles(MiNivel, NivelOcupante(Otro as Entity, CasillaObjetivo)):
+				return true
 	return false
+
+## Dos entidades solo chocan si están en la misma capa: las dos sobre un puente
+## (NvPiso > UMBRAL_PUENTE) o las dos a nivel de suelo. Una que camina sobre un puente y
+## otra que está debajo, en la misma casilla, no se bloquean.
+static func NivelesCompatibles(NvA: int, NvB: int) -> bool:
+	return (NvA > UMBRAL_PUENTE) == (NvB > UMBRAL_PUENTE)
+
+## Nivel con el que otra entidad ocupa una casilla: si va llegando a ella, el que tendrá al
+## terminar su paso; si ya está ahí (o se está yendo de ahí), el que tiene ahora.
+func NivelOcupante(Otro: Entity, Casilla: Vector2i) -> int:
+	var Mov: MovementController = Otro.movementController
+	if Mov.SeMueve and Mov.CasillaDestino == Casilla and Otro.collisionController != null:
+		return Otro.collisionController.NivelAlTerminarPaso(Otro, Mov.CasillaActual, Mov.CasillaDestino)
+	return Otro.NvPiso
+
+## Calcula SIN modificar nada el NvPiso que tendrá la entidad cuando termine el paso de
+## Origen a Destino. Sigue las mismas reglas que AplicarNivelAlSalir y AplicarNivelAlLlegar,
+## si cambias una, revisa también esta.
+func NivelAlTerminarPaso(Entidad: Entity, Origen: Vector2i, Destino: Vector2i) -> int:
+	var FlagsOrigen: Dictionary = ObtenerFlagsCasilla(Entidad, Origen)
+	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, Destino)
+	var NvActual: int = Entidad.NvPiso
+	if FlagsDestino["CambiarNvPiso"]:
+		return NvActual
+	var NvDestino: int = ObtenerNivelPiso(Entidad, Destino)
+	if FlagsOrigen["CambiarNvPiso"]:
+		return NvDestino
+	if NvActual > UMBRAL_PUENTE:
+		return NvActual
+	if NvDestino > UMBRAL_PUENTE and FlagsDestino["NoBloqueo"]:
+		return NvActual
+	if NvDestino > 0 and NvDestino <= UMBRAL_PUENTE:
+		return NvDestino
+	return 0
 
 func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 	if Direccion == Vector2.ZERO or Entidad.movementController == null:

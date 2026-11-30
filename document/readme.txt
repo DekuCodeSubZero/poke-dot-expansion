@@ -19,6 +19,7 @@ Estructura de carpetas:
 	data/
 		font/                    fuentes
 		resources/obj_event/     SpriteFrames compartidos (npc_anim.tres)
+		resources/map/collision/ TileSet de colisiones y niveles (collision.tres)
 	document/                    esta documentación
 	graphics/
 		obj_event/               spritesheets de personajes y sombras
@@ -47,11 +48,12 @@ Flujo general:
 	su música con MusicManager, muestra el cartel con el nombre del mapa (MapPopup)
 	si el mapa lo pide y genera el borde.
 	3) El Player se mueve al nodo EventObj del mapa, se coloca en el punto de
-	inicio y sincroniza su casilla.
+	inicio y sincroniza su casilla y su nivel de piso.
 	4) En cada physics frame el Player lee el input, MovementController calcula la
 	nueva posición (antes de iniciar cada paso le pregunta a CollisionController si
-	la casilla de destino está libre) y AnimController elige la animación, mientras
-	que los gráficos se aplican con GraphicsController desde los datos del
+	la casilla de destino está libre, tanto de otras entidades como de la capa
+	Behaviour/Collision del mapa) y AnimController elige la animación, mientras que
+	los gráficos se aplican con GraphicsController desde los datos del
 	CharacterGame.
 	5) Los Npc que ya estaban en EventObj corren su propio physics frame:
 	NpcController decide hacia dónde mirar o caminar según el npcBehaviour de su
@@ -65,6 +67,7 @@ Documentos:
 	Controller, NpcController, Entity, Player y Npc), map/gamemap.txt (GameMap),
 	map/mapattributes.txt (MapAttributes y MapSection), resources/resources.txt
 	(CharacterGame, PlayerData, NpcData, ObjEvents y ObjEventMovement, incluye
-	como agregar un personaje), ui/mappopup.txt (MapPopup), guias.txt (como
-	agregar un mapa, audio y un NPC), convenciones.txt (reglas de nombres y de
-	enums) y estado.txt (que funciona y que falta).
+	como agregar un personaje), map/mappopup.txt (MapPopup), map/collision.txt
+	(capa de colisión y niveles de piso), guias.txt (como agregar un mapa, audio
+	y un NPC), convenciones.txt (reglas de nombres y de enums) y estado.txt (que
+	funciona y que falta).

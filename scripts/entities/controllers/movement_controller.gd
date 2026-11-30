@@ -48,7 +48,13 @@ func SincronizarCasilla(pos_pixeles: Vector2, character: Entity) -> void:
 	CasillaActual = Vector2i((pos_pixeles / Globals.TILE_SIZE).round())
 	CasillaDestino = CasillaActual
 	SeMueve = false
-	if character == null or character.collisionController == null:
+	if character == null:
+		return
+	# Nivel fijado en el Inspector (NvPisoInicial): manda sobre el del tile.
+	if character.NvPisoInicial >= 0:
+		character.NvPiso = character.NvPisoInicial
+		return
+	if character.collisionController == null:
 		return
 	var Flags: Dictionary = character.collisionController.ObtenerFlagsCasilla(character, CasillaActual)
 	var Nv: int = character.collisionController.ObtenerNivelPiso(character, CasillaActual)

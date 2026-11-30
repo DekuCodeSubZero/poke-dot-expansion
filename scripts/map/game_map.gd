@@ -79,6 +79,8 @@ func _calcular_firma() -> int:
 		Firma = Firma * 31 + hash(Capa.get_used_rect())
 	for Obj in ObtenerObjEvents():
 		Firma = Firma * 31 + hash(Obj.position)
+		if Obj is Entity:
+			Firma = Firma * 31 + (Obj as Entity).NvPisoInicial
 	return Firma
 
 # --- ObjEvents sobre la cuadrícula -------------------------------------------
@@ -256,3 +258,11 @@ class GrillaEditor extends Node2D:
 			var Rect: Rect2 = Rect2(Vector2(Celda * Globals.TILE_SIZE), Vector2(Globals.TILE_SIZE, Globals.TILE_SIZE))
 			draw_rect(Rect, Relleno)
 			draw_rect(Rect, Relleno.lightened(0.4), false, 1.0)
+			# Nivel de suelo fijado en el Inspector (NvPisoInicial): blanco, o naranja si es de puente.
+			if Obj is Entity and (Obj as Entity).NvPisoInicial >= 0:
+				var Nv: int = (Obj as Entity).NvPisoInicial
+				var ColorNv: Color = Color(1.0, 0.7, 0.2) if Nv > CollisionController.UMBRAL_PUENTE else Color.WHITE
+				var Fuente: Font = ThemeDB.fallback_font
+				var PosTexto: Vector2 = Rect.position + Vector2(1, 8)
+				draw_string_outline(Fuente, PosTexto, "N%d" % Nv, HORIZONTAL_ALIGNMENT_LEFT, -1, 8, 3, Color.BLACK)
+				draw_string(Fuente, PosTexto, "N%d" % Nv, HORIZONTAL_ALIGNMENT_LEFT, -1, 8, ColorNv)

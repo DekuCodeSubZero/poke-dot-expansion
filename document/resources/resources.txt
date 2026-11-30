@@ -2,12 +2,14 @@ CharacterGame:
 	es el recurso con los datos de cualquier personaje del juego, es @tool para
 	que los cambios se vean en el editor. Tiene charID (todavía sin uso),
 	charName, charMoney (float), charGraphic (ObjEvents.owID), charShadowGraphic
-	(ObjEvents.owShadowID), walkSpeed (3.0), runSpeed (6.0) y charParty (Array,
-	la party del personaje, todavía sin tipar), las velocidades están en
-	casillas por segundo y MovementController las multiplica por
-	Globals.TILE_SIZE. Los setters de charGraphic y charShadowGraphic solo hacen
-	emit_changed() si el valor realmente es distinto, de ahí se entera la Entity
-	para actualizar los graficos.
+	(ObjEvents.owShadowID), charShadowPos (Vector2, dónde queda la sombra
+	respecto al sprite, por defecto (-0.5, 11)), walkSpeed (3.0), runSpeed (6.0)
+	y charParty (Array, la party del personaje, todavía sin tipar), las
+	velocidades están en casillas por segundo y MovementController las
+	multiplica por Globals.TILE_SIZE. Los setters de charGraphic,
+	charShadowGraphic y charShadowPos solo hacen emit_changed() si el valor
+	realmente es distinto, de ahí se entera la Entity para actualizar los
+	graficos.
 
 PlayerData:
 	hereda de CharacterGame y le agrega lo propio del jugador, por ahora solo

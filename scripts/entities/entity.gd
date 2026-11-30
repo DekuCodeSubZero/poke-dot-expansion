@@ -17,6 +17,15 @@ extends Node2D
 @export var graphicsController: GraphicsController
 @export var collisionController: CollisionController
 
+@export_group("Piso")
+## Nivel de suelo con el que aparece la entidad. -1 = automático (lo toma del tile de la capa
+## Behaviour/Collision de su casilla). 0 o más = nivel fijo, por ejemplo 12 para ponerla sobre
+## un puente (mayor que UMBRAL_PUENTE). En el editor se dibuja con ese z_index.
+@export_range(-1, 14) var NvPisoInicial: int = -1:
+	set(value):
+		NvPisoInicial = value
+		_previsualizar_nivel_en_editor()
+
 @onready var AnimacionChar: AnimatedSprite2D = $Sprite
 @onready var SombraChar: Sprite2D = $Sprite/Shadow
 
@@ -31,6 +40,7 @@ func _ready() -> void:
 		character.changed.connect(AlCambiarCharacter)
 	z_as_relative = true
 	ActualizarGraficos()
+	_previsualizar_nivel_en_editor()
 	if not Engine.is_editor_hint() and movementController != null:
 		movementController.SincronizarCasilla(position, self)
 
@@ -55,6 +65,15 @@ func ActualizarGraficos() -> void:
 		return
 	UltimaVersionGrafica = int(character.charGraphic) * 1000 + int(character.charShadowGraphic)
 	graphicsController.AplicarGraficos(AnimacionChar, SombraChar, character)
+
+## En el editor dibuja la entidad con el z_index de su NvPisoInicial usando el RenderingServer,
+## así se ve por encima o por debajo de las capas de tiles sin cambiar el z_index guardado en
+## la escena. En juego el z_index lo maneja NvPiso.
+func _previsualizar_nivel_en_editor() -> void:
+	if not Engine.is_editor_hint() or not is_inside_tree():
+		return
+	var ZVisual: int = NvPisoInicial if NvPisoInicial >= 0 else z_index
+	RenderingServer.canvas_item_set_z_index(get_canvas_item(), ZVisual)
 
 ## Avisos visibles en el editor: reemplazan al printerr que se repetía 60 veces por segundo.
 func _get_configuration_warnings() -> PackedStringArray:

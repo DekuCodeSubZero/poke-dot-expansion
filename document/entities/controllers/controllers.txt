@@ -15,31 +15,38 @@ Movement Controller:
 	este tick, y luego el método trabaja en dos partes y en este orden. Primero,
 	si hay un paso en curso avanzamos con move_toward hacia TargetPosicion, si
 	llegamos nos quedamos exactamente en TargetPosicion, SeMueve pasa a false,
-	CasillaActual pasa a ser CasillaDestino y lo que sobró del presupuesto se
-	conserva. Segundo, si ya no hay un paso en curso y la dirección es diferente
-	a Vector2.ZERO, iniciamos un paso nuevo: guardamos DireccionActual (así la
-	entidad se voltea hacia donde quiere ir aunque no pueda avanzar) y le
-	preguntamos al collisionController de la entidad, con HayColisionEntidad, si
-	la casilla de destino está ocupada. Si lo está, ponemos Chocando en true y
-	regresamos la posición sin iniciar el paso, y si está libre guardamos
-	CasillaDestino (CasillaActual más la dirección), calculamos el nuevo
-	TargetPosicion con la posición actual más una casilla, ponemos SeMueve en
-	true, negamos EsPrimerPaso (no es un bucle, es un toggle que se hace al
-	iniciar cada paso para alternar entre primer y segundo paso) y movemos lo
-	que sobró del presupuesto. El orden importa: como el paso nuevo empieza en
-	el mismo tick en que termina el anterior, SeMueve nunca queda en false entre
-	casilla y casilla mientras se mantenga la tecla, y así el AnimController no
-	recibe un frame de idle (parpadeo) entre pasos. Además cada paso parte de la
-	posición exacta del anterior, por lo que no se acumula error y la entidad
-	sigue alineada a la cuadrícula siempre que haya empezado alineada. Chocando
-	se pone en false al empezar cada llamada, así que quien llama (el Player o
-	el NpcController) lo lee justo después. Un segundo método,
-	SincronizarCasilla(pos_pixeles), calcula CasillaActual a partir de una
-	posición en píxeles (redondeando), iguala CasillaDestino y pone SeMueve en
-	false, y se llama cada vez que la entidad aparece o se coloca (Entity._ready
-	en juego y GameStart.CargarMapa). Por ahora solo revisa choques contra otras
-	entidades, no contra los tiles del mapa, y todavía no gira en el sitio sin
-	intentar avanzar.
+	CasillaActual pasa a ser CasillaDestino, se llama a AplicarNivelAlLlegar
+	(que aplica el nivel de piso si la entidad tiene que bajar) y lo que sobró
+	del presupuesto se conserva. Segundo, si ya no hay un paso en curso y la
+	dirección es diferente a Vector2.ZERO, iniciamos un paso nuevo: guardamos
+	DireccionActual (así la entidad se voltea hacia donde quiere ir aunque no
+	pueda avanzar) y le preguntamos al collisionController de la entidad, con
+	HayColisionEntidad y HayColisionMapa, si la casilla de destino está ocupada
+	por otra entidad o bloqueada por el mapa. Si lo está, ponemos Chocando en
+	true y regresamos la posición sin iniciar el paso, y si está libre guardamos
+	CasillaDestino (CasillaActual más la dirección), llamamos a
+	AplicarNivelAlSalir para que el collisionController actualice el nivel de
+	piso si la entidad tiene que subir, calculamos el nuevo TargetPosicion con
+	la posición actual más una casilla, ponemos SeMueve en true, negamos
+	EsPrimerPaso (no es un bucle, es un toggle que se hace al iniciar cada paso
+	para alternar entre primer y segundo paso) y movemos lo que sobró del
+	presupuesto. El orden importa: como el paso nuevo empieza en el mismo tick
+	en que termina el anterior, SeMueve nunca queda en false entre casilla y
+	casilla mientras se mantenga la tecla, y así el AnimController no recibe un
+	frame de idle (parpadeo) entre pasos. Además cada paso parte de la posición
+	exacta del anterior, por lo que no se acumula error y la entidad sigue
+	alineada a la cuadrícula siempre que haya empezado alineada. Chocando se
+	pone en false al empezar cada llamada, así que quien llama (el Player o el
+	NpcController) lo lee justo después. Un segundo método,
+	SincronizarCasilla(pos_pixeles, character), calcula CasillaActual a partir
+	de una posición en píxeles (redondeando), iguala CasillaDestino, pone
+	SeMueve en false y fija el NvPiso de la entidad: el NvPisoInicial del
+	Inspector si es 0 o más y, si es -1, el nivel del tile de su casilla (una
+	casilla de puente con NoBloqueo cuenta como nivel 0, porque se aparece por
+	debajo del puente), y se llama cada vez que la entidad aparece o se coloca
+	(Entity._ready en juego y GameStart.CargarMapa). Revisa choques contra otras
+	entidades y contra el mapa, y todavía no gira en el sitio sin intentar
+	avanzar.
 
 Anim Controller:
 	es un script dirigido a orquestar las animaciones de la entidad, contiene
@@ -84,27 +91,68 @@ Graphics Controller:
 	frames en CacheFrames (un Dictionary static con el id como llave) para no
 	repetir el mismo trabajo, en el editor nunca se usa el cache para que cada
 	cambio en el Inspector se vea. AplicarSombra hace lo mismo pero más simple,
-	busca la ruta en ObjEvents.owShadowGraphics y se la pone al Sprite2D, si no
-	hay ruta o el archivo no existe le quita la textura y la oculta, la sombra
-	no es un caso aparte, entra por el mismo AplicarGraficos.
+	busca la ruta en ObjEvents.owShadowGraphics y se la pone al Sprite2D junto
+	con la posición charShadowPos del character, si no hay ruta o el archivo no
+	existe le quita la textura y la oculta, la sombra no es un caso aparte,
+	entra por el mismo AplicarGraficos.
 
 Collision Controller:
-	es un script dirigido a revisar choques entre entidades, tiene un único
-	método tipo función, HayColisionEntidad(Entidad, Direccion), que responde si
-	la casilla a la que la entidad quiere moverse ya está ocupada por otra.
-	Calcula la casilla objetivo con la CasillaActual del MovementController de
-	la entidad más la dirección, y la compara contra todas las demás Entity que
-	cuelgan del mismo padre (el nodo EventObj del mapa, por eso el Player y los
-	Npc se ven entre sí, y una entidad que no esté dentro de ese contenedor no
-	ve a las demás). Hay colisión si la casilla objetivo es la CasillaActual o
-	la CasillaDestino de otra entidad, de modo que una entidad que va a entrar a
-	una casilla la reserva desde el momento en que empieza su paso y dos
-	entidades no pueden ir a la misma casilla, ni siquiera en el mismo tick. Sin
+	es un script dirigido a todo lo que puede impedir o cambiar un paso, y se
+	divide en tres partes: choques con otras entidades, choques con el mapa y
+	niveles de piso. Cada entidad lo tiene como nodo hijo y como export
+	collisionController, no guarda estado (solo la constante UMBRAL_PUENTE = 10)
+	y lo llama el MovementController: antes de iniciar un paso con
+	HayColisionEntidad y HayColisionMapa, al iniciarlo con AplicarNivelAlSalir y
+	al terminarlo con AplicarNivelAlLlegar.
+	HayColisionEntidad(Entidad, Direccion) responde si la casilla a la que la
+	entidad quiere moverse ya está ocupada por otra. Calcula la casilla objetivo
+	con la CasillaActual del MovementController de la entidad más la dirección,
+	y la compara contra todas las demás Entity que cuelgan del mismo padre (el
+	nodo EventObj del mapa, por eso el Player y los Npc se ven entre sí, y una
+	entidad que no esté dentro de ese contenedor no ve a las demás). Hay
+	colisión si la casilla objetivo es la CasillaActual o la CasillaDestino de
+	otra entidad, de modo que una entidad que va a entrar a una casilla la
+	reserva desde el momento en que empieza su paso y dos entidades no pueden ir
+	a la misma casilla, ni siquiera en el mismo tick, pero solo si sus niveles
+	de piso son compatibles: NivelesCompatibles(NvA, NvB) es verdadero cuando
+	las dos están sobre un puente (NvPiso mayor que UMBRAL_PUENTE) o las dos a
+	nivel de suelo, así una entidad que camina sobre un puente y otra que está
+	debajo, en la misma casilla, no se bloquean. El nivel de la entidad que se
+	mueve no es el que tiene ahora sino el que tendrá al terminar el paso
+	(NivelAlTerminarPaso), y el de la otra es el que tiene ahora o, si se está
+	moviendo hacia esa casilla, el que tendrá al llegar (NivelOcupante), para
+	que subir o bajar por una rampa tampoco permita atravesar a alguien. Sin
 	dirección (Vector2.ZERO), sin movementController o sin padre responde false.
-	No guarda estado y todavía no revisa los tiles del mapa (la capa
-	Behaviour/Collision aún no se usa). Lo llama el MovementController al
-	iniciar cada paso, y cada entidad lo tiene como nodo hijo y como export
-	collisionController.
+	HayColisionMapa(Entidad, Direccion) responde si el mapa impide el paso.
+	Bloquea si la casilla de destino está fuera de mapSize, si es un tile de
+	Bloqueo sin NoBloqueo o si es de Surf (todavía no hay surf). Si la casilla
+	actual o la de destino es de CambiarNvPiso (rampas y escaleras) deja pasar
+	sin más revisión. Después compara el NvPiso de la entidad con el del tile de
+	destino: una entidad sobre un puente (NvPiso mayor que UMBRAL_PUENTE) solo
+	puede pasar a casillas de puente, desde el suelo se puede entrar a una
+	casilla de puente con NoBloqueo (se pasa por debajo) y desde el nivel 0 a
+	una de nivel 1 a 10, un destino de nivel 0 o del mismo nivel siempre pasa, y
+	un destino de otro nivel entre 1 y 10 bloquea.
+	los datos salen de la capa Behaviour/Collision del mapa:
+	ObtenerNivelPiso(Entidad, Casilla) regresa el NvPiso del tile (0 si no hay
+	tile) y ObtenerFlagsCasilla(Entidad, Casilla) regresa un Dictionary con
+	Bloqueo, NoBloqueo, CambiarNvPiso y Surf (una casilla sin tile cuenta como
+	libre), ambos apoyados en TileDeCasilla, que sube de la entidad a su
+	contenedor y de ahí al mapa para buscar esa capa (si no la encuentra regresa
+	null y no hay restricciones). AplicarNivelAlSalir(Entidad, Origen, Destino)
+	se llama al empezar el paso y solo aplica los ascensos: si el destino es de
+	CambiarNvPiso no cambia nada, si se sale de una casilla de CambiarNvPiso
+	sube al nivel del destino cuando es mayor, y en cualquier otro caso aplica
+	el piso normal (no cambia si ya está sobre un puente o si el destino es un
+	puente con NoBloqueo, toma el nivel del tile de destino si está entre 1 y 10
+	y si no vuelve a 0). AplicarNivelAlLlegar(Entidad, Origen, Llegada) se llama
+	al terminar el paso y aplica los descensos: solo hace algo si se salió de
+	una casilla de CambiarNvPiso hacia una que no lo es, y entonces toma el
+	nivel del tile de llegada. NivelAlTerminarPaso(Entidad, Origen, Destino)
+	calcula, sin modificar nada, cuál será el NvPiso de la entidad cuando
+	termine el paso, con las mismas reglas de las dos anteriores, y es lo que
+	usa HayColisionEntidad, por eso si se cambia una de esas reglas hay que
+	revisar las tres.
 
 Entity:
 	es la base de la que salen el Player y el Npc, aqui vive lo que ambos van a
@@ -131,8 +179,17 @@ Entity:
 	physics_process. En _ready también se pone z_as_relative en true, por lo que
 	el z_index de la entidad (2, tanto en el Player como en el Npc) se cuenta
 	relativo al de su padre, el nodo EventObj. También en _ready, pero solo en
-	juego, llama a movementController.SincronizarCasilla(position) para que el
-	controlador sepa en qué casilla empieza la entidad.
+	juego, llama a movementController.SincronizarCasilla(position, self) para
+	que el controlador sepa en qué casilla empieza la entidad. Tiene además
+	NvPiso, el nivel de suelo actual, cuyo setter copia el valor al z_index (en
+	juego una entidad sobre un puente se dibuja por encima de las capas de tiles
+	con menor z_index, y el z_index de 2 que traen las escenas se reemplaza por
+	el NvPiso al sincronizar la casilla), y el export NvPisoInicial, en el grupo
+	Piso, de -1 a 14: con -1 la entidad toma el nivel del tile de su casilla al
+	aparecer y con 0 o más aparece con ese nivel fijo, por ejemplo 12 para
+	ponerla sobre un puente. En el editor, un NvPisoInicial de 0 o más se
+	previsualiza con ese z_index por medio del RenderingServer, sin cambiar el
+	z_index guardado en la escena.
 
 Player:
 	hereda de Entity y es @tool para que la vista previa de los graficos siga
