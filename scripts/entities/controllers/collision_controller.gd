@@ -31,29 +31,18 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 		var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 		if not Limite.has_point(CasillaObjetivo):
 			return true
-	var Flags: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaObjetivo)
+	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaObjetivo)
+	if (FlagsDestino["Bloqueo"] and not FlagsDestino["NoBloqueo"]) or FlagsDestino["Surf"]:
+		return true
+	var FlagsActual: Dictionary = ObtenerFlagsCasilla(Entidad, Entidad.movementController.CasillaActual)
+	if FlagsActual["CambiarNvPiso"] or FlagsDestino["CambiarNvPiso"]:
+		return false
 	var NvDestino: int = ObtenerNivelPiso(Entidad, CasillaObjetivo)
 	var NvActual: int = Entidad.NvPiso
-	if Flags["Bloqueo"] and not Flags["NoBloqueo"]:
-		return true
-	if Flags["Surf"]:
-		return true
-	# Conector: siempre se puede; el nivel se aplica en AplicarNivelPiso
-	if Flags["CambiarNvPiso"]:
+	if NvActual > UMBRAL_PUENTE:
+		return NvDestino <= UMBRAL_PUENTE
+	if NvDestino > UMBRAL_PUENTE and FlagsDestino["NoBloqueo"]:
 		return false
-	var DestinoEsAlto: bool = NvDestino > UMBRAL_PUENTE
-	var EstamosArriba: bool = NvActual > UMBRAL_PUENTE
-	# Ya estamos arriba (tras un CambiarNvPiso)
-	if EstamosArriba:
-		# Seguir en lo alto: mismo nivel de puente (o cualquier > umbral si todos los tramos comparten capa)
-		if DestinoEsAlto:
-			return false
-		# Bajar solo con conector (ya permitido arriba) → sin conector, choca
-		return true
-	# Aún abajo: tiles altos con NoBloqueo se cruzan sin cambiar de nivel
-	if DestinoEsAlto and Flags["NoBloqueo"]:
-		return false
-	# Pisos normales (0..UMBRAL)
 	if NvActual == 0 and NvDestino > 0 and NvDestino <= UMBRAL_PUENTE:
 		return false
 	if NvDestino == 0 or NvDestino == NvActual:
@@ -62,27 +51,39 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 		return true
 	return false
 
-func AplicarNivelPiso(Entidad: Entity, CasillaDestino: Vector2i) -> void:
-	var Flags: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaDestino)
-	var NvDestino: int = ObtenerNivelPiso(Entidad, CasillaDestino)
-	# Único sitio donde el nivel cambia a propósito
-	if Flags["CambiarNvPiso"]:
-		Entidad.NvPiso = NvDestino if NvDestino > 0 else 0
+## Al empezar el paso. Subir se aplica ya; pisar la rampa no cambia nada.
+func AplicarNivelAlSalir(Entidad: Entity, CasillaOrigen: Vector2i, CasillaDestino: Vector2i) -> void:
+	var FlagsOrigen: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaOrigen)
+	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaDestino)
+	if FlagsDestino["CambiarNvPiso"]:
 		return
-	# Si ya estamos arriba, pisar más tiles altos NO nos tira
+	if FlagsOrigen["CambiarNvPiso"]:
+		var NvDestino: int = ObtenerNivelPiso(Entidad, CasillaDestino)
+		if NvDestino > Entidad.NvPiso:
+			Entidad.NvPiso = NvDestino
+		return
+	_aplicar_piso_normal(Entidad, CasillaDestino, FlagsDestino)
+
+## Al terminar el paso. Bajar se aplica cuando ya llegaste a la casilla nueva.
+func AplicarNivelAlLlegar(Entidad: Entity, CasillaOrigen: Vector2i, CasillaLlegada: Vector2i) -> void:
+	var FlagsOrigen: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaOrigen)
+	if not FlagsOrigen["CambiarNvPiso"]:
+		return
+	var FlagsLlegada: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaLlegada)
+	if FlagsLlegada["CambiarNvPiso"]:
+		return
+	Entidad.NvPiso = ObtenerNivelPiso(Entidad, CasillaLlegada)
+
+func _aplicar_piso_normal(Entidad: Entity, CasillaDestino: Vector2i, FlagsDestino: Dictionary) -> void:
 	if Entidad.NvPiso > UMBRAL_PUENTE:
 		return
-	# Si aún estamos abajo, cruzar un tile alto con NoBloqueo tampoco nos sube
-	if NvDestino > UMBRAL_PUENTE and Flags["NoBloqueo"]:
+	var NvDestino: int = ObtenerNivelPiso(Entidad, CasillaDestino)
+	if NvDestino > UMBRAL_PUENTE and FlagsDestino["NoBloqueo"]:
 		return
-	# Pisos normales 1..UMBRAL
 	if NvDestino > 0 and NvDestino <= UMBRAL_PUENTE:
 		Entidad.NvPiso = NvDestino
 		return
-	# Suelo base
 	Entidad.NvPiso = 0
-
-# -- Helpers --
 
 func ObtenerNivelPiso(Entidad: Entity, Casilla: Vector2i) -> int:
 	var Datos: TileData = TileDeCasilla(Entidad, Casilla)

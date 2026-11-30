@@ -21,7 +21,10 @@ extends Node2D
 @onready var SombraChar: Sprite2D = $Sprite/Shadow
 
 var UltimaVersionGrafica: int = -1
-var NvPiso: int = 0
+var NvPiso: int = 0:
+	set(value):
+		NvPiso = value
+		z_index = value
 
 func _ready() -> void:
 	if character != null and not character.changed.is_connected(AlCambiarCharacter):

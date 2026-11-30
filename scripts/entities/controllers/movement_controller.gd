@@ -21,7 +21,10 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 			Pos = TargetPosicion
 			Presupuesto -= Distancia
 			SeMueve = false
+			var CasillaOrigen: Vector2i = CasillaActual
 			CasillaActual = CasillaDestino
+			if character.collisionController != null:
+				character.collisionController.AplicarNivelAlLlegar(character, CasillaOrigen, CasillaActual)
 		else:
 			Pos = Pos.move_toward(TargetPosicion, Presupuesto)
 			Presupuesto = 0.0
@@ -34,7 +37,7 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 				return Pos
 		CasillaDestino = CasillaActual + Vector2i(direccion)
 		if character.collisionController != null:
-			character.collisionController.AplicarNivelPiso(character, CasillaDestino)
+			character.collisionController.AplicarNivelAlSalir(character, CasillaActual, CasillaDestino)
 		TargetPosicion = Pos + (direccion * Globals.TILE_SIZE)
 		SeMueve = true
 		EsPrimerPaso = not EsPrimerPaso
@@ -45,6 +48,11 @@ func SincronizarCasilla(pos_pixeles: Vector2, character: Entity) -> void:
 	CasillaActual = Vector2i((pos_pixeles / Globals.TILE_SIZE).round())
 	CasillaDestino = CasillaActual
 	SeMueve = false
-	if character != null and character.collisionController != null:
-		var NvPisoInicial: int = character.collisionController.ObtenerNivelPiso(character, CasillaActual)
-		character.NvPiso = NvPisoInicial if NvPisoInicial > 0 else 0
+	if character == null or character.collisionController == null:
+		return
+	var Flags: Dictionary = character.collisionController.ObtenerFlagsCasilla(character, CasillaActual)
+	var Nv: int = character.collisionController.ObtenerNivelPiso(character, CasillaActual)
+	if Nv > CollisionController.UMBRAL_PUENTE and Flags["NoBloqueo"] and not Flags["CambiarNvPiso"]:
+		character.NvPiso = 0
+		return
+	character.NvPiso = Nv if Nv > 0 else 0
