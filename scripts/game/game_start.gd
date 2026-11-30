@@ -34,4 +34,4 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 		EscenaPlayer.reparent(ContenedorEventos)
 	EscenaPlayer.position = PosicionDestino
 	if EscenaPlayer.movementController != null:
-		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino)
+		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino, EscenaPlayer)

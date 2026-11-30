@@ -21,6 +21,7 @@ extends Node2D
 @onready var SombraChar: Sprite2D = $Sprite/Shadow
 
 var UltimaVersionGrafica: int = -1
+var NvPiso: int = 0
 
 func _ready() -> void:
 	if character != null and not character.changed.is_connected(AlCambiarCharacter):
@@ -28,7 +29,7 @@ func _ready() -> void:
 	z_as_relative = true
 	ActualizarGraficos()
 	if not Engine.is_editor_hint() and movementController != null:
-		movementController.SincronizarCasilla(position)
+		movementController.SincronizarCasilla(position, self)
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint() or character == null:

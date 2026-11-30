@@ -18,6 +18,12 @@ extends Resource
 			return
 		charShadowGraphic = value
 		emit_changed()
+@export var charShadowPos: Vector2 = Vector2 (-0.5, 11):
+	set(value):
+		if charShadowPos == value:
+			return
+		charShadowPos = value
+		emit_changed()
 @export var walkSpeed: float = 3.0
 @export var runSpeed: float = 6.0
 @export var charParty: Array

@@ -6,7 +6,6 @@ var SeMueve: bool = false
 var TargetPosicion: Vector2 = Vector2.ZERO
 var DireccionActual: Vector2 = Vector2.DOWN
 var EsPrimerPaso: bool = false
-
 var CasillaActual: Vector2i = Vector2i.ZERO
 var CasillaDestino: Vector2i = Vector2i.ZERO
 var Chocando: bool = false
@@ -28,17 +27,24 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 			Presupuesto = 0.0
 	if not SeMueve and direccion != Vector2.ZERO:
 		DireccionActual = direccion
-		if character.collisionController != null and character.collisionController.HayColisionEntidad(character, direccion):
-			Chocando = true
-			return Pos
+		if character.collisionController != null:
+			if character.collisionController.HayColisionEntidad(character, direccion) \
+			or character.collisionController.HayColisionMapa(character, direccion):
+				Chocando = true
+				return Pos
 		CasillaDestino = CasillaActual + Vector2i(direccion)
+		if character.collisionController != null:
+			character.collisionController.AplicarNivelPiso(character, CasillaDestino)
 		TargetPosicion = Pos + (direccion * Globals.TILE_SIZE)
 		SeMueve = true
 		EsPrimerPaso = not EsPrimerPaso
 		Pos = Pos.move_toward(TargetPosicion, Presupuesto)
 	return Pos
 
-func SincronizarCasilla(pos_pixeles: Vector2) -> void:
+func SincronizarCasilla(pos_pixeles: Vector2, character: Entity) -> void:
 	CasillaActual = Vector2i((pos_pixeles / Globals.TILE_SIZE).round())
 	CasillaDestino = CasillaActual
 	SeMueve = false
+	if character != null and character.collisionController != null:
+		var NvPisoInicial: int = character.collisionController.ObtenerNivelPiso(character, CasillaActual)
+		character.NvPiso = NvPisoInicial if NvPisoInicial > 0 else 0
