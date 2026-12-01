@@ -12,6 +12,10 @@ func _ready() -> void:
 func AplicarComportamiento(npc: Entity ,behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
 	if npc.movementController == null or npc.animController == null:
 		return
+	if npc.statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
+		npc.stateController.ActualizarEstado(npc, Vector2.ZERO, false, delta)
+		return
+	var DirPaso: Vector2 = Vector2.ZERO
 	if behaviourID == ObjEventMovement.MovementTypeID.NONE:
 		return
 	if ObjEventMovement.DIRECCIONES_PERMITIDAS.has(behaviourID):
@@ -20,8 +24,9 @@ func AplicarComportamiento(npc: Entity ,behaviourID: ObjEventMovement.MovementTy
 		VerificarRotacionHoraria(npc, behaviourID)
 	elif ObjEventMovement.DIRECCIONES_WANDER.has(behaviourID):
 		VerificarCaminarAleatoreamente(npc, behaviourID, delta)
-	npc.animController.AplicarAnimacion(npc.AnimacionChar, npc.movementController.DireccionActual, npc.movementController.SeMueve, false, npc.movementController.EsPrimerPaso)
-
+	npc.statesController.ActualizarEstado(npc, DirPaso, false, delta)
+	if npc.movementController.Chocando and DirPaso != Vector2.ZERO:
+		DesplazamientoPasos -= Vector2i(DirPaso)
 
 # --Helpers--
 func VerificarDireccionPermitida(npc: Entity ,behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:

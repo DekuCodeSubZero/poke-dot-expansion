@@ -29,6 +29,7 @@ enum owShadowID {
 const owGraphics: Dictionary = {
 	owID.OBJ_NONE: "",
 	owID.OBJ_KAEL_NORMAL: "res://graphics/obj_event/kael/normal.png",
+	owID.OBJ_KAEL_RUN: "res://graphics/obj_event/kael/run.png",
 	owID.OBJ_KAIDA_NORMAL: "res://graphics/obj_event/kaida/normal.png",
 }
 

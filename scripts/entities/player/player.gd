@@ -13,10 +13,8 @@ func _ready() -> void:
 		push_error("Player: 'character' está vacío; asígnale un CharacterGame desde el Inspector.")
 
 func _physics_process(delta: float) -> void:
-	if Engine.is_editor_hint() or character == null:
+	if Engine.is_editor_hint() or character == null or statesController == null:
 		return
-	if CooldownBump > 0.0:
-		CooldownBump -= delta
 	var Direccion: Vector2 = Vector2.ZERO
 	if Input.is_action_pressed("buttonDown"):
 		Direccion = Vector2.DOWN
@@ -26,11 +24,5 @@ func _physics_process(delta: float) -> void:
 		Direccion = Vector2.RIGHT
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
-	EstaCorriendo = Direccion != Vector2.ZERO and Input.is_action_pressed("buttonB")
-	position = movementController.AplicarMovimiento(self, character, Direccion, EstaCorriendo, delta)
-	if movementController.Chocando:
-		EstaCorriendo = false
-		if CooldownBump <= 0.0:
-			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_PLAYER_BUMP)
-			CooldownBump = 0.4
-	animController.AplicarAnimacion(AnimacionChar, movementController.DireccionActual, movementController.SeMueve, EstaCorriendo, movementController.EsPrimerPaso)
+	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
+	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
