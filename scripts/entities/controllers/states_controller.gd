@@ -26,7 +26,7 @@ func ActualizarEstado(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, d
 	match EstadoActual:
 		States.UI, States.SCRIPT:
 			EstaCorriendo = false
-			Entidad.animController.AplicarAnimacion(Entidad.AnimacionChar, Entidad.movementController.DireccionActual, false, false, false)
+			Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
 		States.IDLE:
 			EstaCorriendo = false
 			if Direccion != Vector2.ZERO:
@@ -37,7 +37,7 @@ func ActualizarEstado(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, d
 					CambiarEstado(States.MOVE)
 					_ProcesarMovimiento(Entidad, Direccion, QuiereCorrer, delta)
 					return
-			Entidad.animController.AplicarAnimacion(Entidad.AnimacionChar, Entidad.movementController.DireccionActual, false, false, false)
+			Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
 		States.TURN:
 			TiempoGiro -= delta
 			if Direccion == Vector2.ZERO:
@@ -49,7 +49,7 @@ func ActualizarEstado(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, d
 				CambiarEstado(States.MOVE)
 				_ProcesarMovimiento(Entidad, Direccion, QuiereCorrer, delta)
 				return
-			Entidad.animController.AplicarAnimacion(Entidad.AnimacionChar, Entidad.movementController.DireccionActual, false, false, false)
+			Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
 		States.MOVE:
 			_ProcesarMovimiento(Entidad, Direccion, QuiereCorrer, delta)
 		States.BUMP:
@@ -65,7 +65,7 @@ func ActualizarEstado(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, d
 				if Entidad is Player and CooldownBump <= 0.0:
 					MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_PLAYER_BUMP)
 					CooldownBump = 0.4
-				Entidad.animController.AplicarAnimacion(Entidad.AnimacionChar, Entidad.movementController.DireccionActual, true, false, Entidad.movementController.EsPrimerPaso)
+				Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
 
 func _ProcesarMovimiento(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, delta: float) -> void:
 	EstaCorriendo = (Direccion != Vector2.ZERO or Entidad.movementController.SeMueve) and QuiereCorrer
@@ -81,4 +81,4 @@ func _ProcesarMovimiento(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool
 		Entidad.character.charGraphic = ObjEvents.owID.OBJ_KAEL_RUN
 	else:
 		Entidad.character.charGraphic = ObjEvents.owID.OBJ_KAEL_NORMAL
-	Entidad.animController.AplicarAnimacion(Entidad.AnimacionChar, Entidad.movementController.DireccionActual, Entidad.movementController.SeMueve or EstadoActual == States.BUMP, EstaCorriendo, Entidad.movementController.EsPrimerPaso)
+	Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
