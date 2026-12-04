@@ -31,6 +31,7 @@ extends Node2D
 @onready var SombraChar: Sprite2D = $Sprite/Shadow
 
 var UltimaVersionGrafica: int = -1
+var GraficoAplicado: ObjEvents.owID = ObjEvents.owID.OBJ_NONE ## Gráfico que se está mostrando ahora
 var NvPiso: int = 0:
 	set(value):
 		NvPiso = value
@@ -66,6 +67,27 @@ func ActualizarGraficos() -> void:
 		return
 	UltimaVersionGrafica = int(character.charGraphic) * 1000 + int(character.charShadowGraphic)
 	graphicsController.AplicarGraficos(AnimacionChar, SombraChar, character)
+	GraficoAplicado = character.charGraphic
+
+## Gráfico que corresponde al modo actual (normal o corriendo). La variante la define el
+## catálogo ObjEvents.owVariantes según el gráfico base del personaje, así no hay que
+## configurarla en cada CharacterGame y funciona igual si el Player es Kael o Kaida.
+func ObtenerGraficoActivo(Corriendo: bool) -> ObjEvents.owID:
+	if character == null:
+		return ObjEvents.owID.OBJ_NONE
+	var Modo: ObjEvents.ModoGrafico = ObjEvents.ModoGrafico.CORRER if Corriendo else ObjEvents.ModoGrafico.NORMAL
+	return ObjEvents.GraficoParaModo(character.charGraphic, Modo)
+
+## Cambia el spritesheet según el modo, sin modificar el CharacterGame. Solo trabaja cuando el
+## gráfico realmente cambia, así que se puede llamar en cada tick.
+func AplicarGraficoPorEstado(Corriendo: bool) -> void:
+	if character == null or graphicsController == null or AnimacionChar == null:
+		return
+	var Nuevo: ObjEvents.owID = ObtenerGraficoActivo(Corriendo)
+	if Nuevo == GraficoAplicado:
+		return
+	GraficoAplicado = Nuevo
+	graphicsController.CambiarSpritesheet(AnimacionChar, Nuevo)
 
 ## En el editor dibuja la entidad con el z_index de su NvPisoInicial usando el RenderingServer,
 ## así se ve por encima o por debajo de las capas de tiles sin cambiar el z_index guardado en
@@ -89,4 +111,6 @@ func _get_configuration_warnings() -> PackedStringArray:
 		Avisos.append("Falta asignar animController.")
 	if graphicsController == null:
 		Avisos.append("Falta asignar graphicsController.")
+	if statesController == null:
+		Avisos.append("Falta asignar statesController.")
 	return Avisos

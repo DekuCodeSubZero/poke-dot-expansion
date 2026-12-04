@@ -9,11 +9,11 @@ var DesplazamientoPasos: Vector2i = Vector2i.ZERO
 func _ready() -> void:
 	TiempoRestante = randf_range(0.0, 2.5)
 
-func AplicarComportamiento(npc: Entity ,behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
-	if npc.movementController == null or npc.animController == null:
+func AplicarComportamiento(npc: Entity, behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
+	if npc.movementController == null or npc.animController == null or npc.statesController == null:
 		return
 	if npc.statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
-		npc.stateController.ActualizarEstado(npc, Vector2.ZERO, false, delta)
+		npc.statesController.ActualizarEstado(npc, Vector2.ZERO, false, delta)
 		return
 	var DirPaso: Vector2 = Vector2.ZERO
 	if behaviourID == ObjEventMovement.MovementTypeID.NONE:
@@ -23,13 +23,16 @@ func AplicarComportamiento(npc: Entity ,behaviourID: ObjEventMovement.MovementTy
 	elif ObjEventMovement.DIRECCION_HORARIA.has(behaviourID):
 		VerificarRotacionHoraria(npc, behaviourID)
 	elif ObjEventMovement.DIRECCIONES_WANDER.has(behaviourID):
-		VerificarCaminarAleatoreamente(npc, behaviourID, delta)
+		DirPaso = VerificarCaminarAleatoreamente(npc, behaviourID, delta)
+	# El StatesController es quien mueve y anima; aquí solo se decide hacia dónde.
 	npc.statesController.ActualizarEstado(npc, DirPaso, false, delta)
+	# Si la casilla estaba ocupada el paso no ocurrió: deshacemos el desplazamiento que se
+	# sumó al decidirlo, si no DesplazamientoPasos se desfasa de la posición real.
 	if npc.movementController.Chocando and DirPaso != Vector2.ZERO:
 		DesplazamientoPasos -= Vector2i(DirPaso)
 
 # --Helpers--
-func VerificarDireccionPermitida(npc: Entity ,behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
+func VerificarDireccionPermitida(npc: Entity, behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
 	var Direcciones: Array = ObjEventMovement.DIRECCIONES_PERMITIDAS[behaviourID]
 	if Direcciones.size() == 1:
 		npc.movementController.DireccionActual = Direcciones[0]
@@ -40,7 +43,7 @@ func VerificarDireccionPermitida(npc: Entity ,behaviourID: ObjEventMovement.Move
 			npc.movementController.DireccionActual = DirElegida
 			TiempoRestante = randf_range(0.8, 2.0)
 
-func VerificarRotacionHoraria(npc: Entity ,behaviourID: ObjEventMovement.MovementTypeID) -> void:
+func VerificarRotacionHoraria(npc: Entity, behaviourID: ObjEventMovement.MovementTypeID) -> void:
 	if Rotando:
 		return
 	Rotando = true
@@ -52,7 +55,9 @@ func VerificarRotacionHoraria(npc: Entity ,behaviourID: ObjEventMovement.Movemen
 				return
 	Rotando = false
 
-func VerificarCaminarAleatoreamente(npc: Entity, behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> void:
+## Regresa la dirección del paso nuevo, o Vector2.ZERO si no hay (el StatesController deja
+## terminar solo el paso que esté en curso).
+func VerificarCaminarAleatoreamente(npc: Entity, behaviourID: ObjEventMovement.MovementTypeID, delta: float) -> Vector2:
 	var DirPaso: Vector2 = Vector2.ZERO
 	if not npc.movementController.SeMueve:
 		TiempoRestante -= delta
@@ -67,8 +72,4 @@ func VerificarCaminarAleatoreamente(npc: Entity, behaviourID: ObjEventMovement.M
 			else:
 				npc.movementController.DireccionActual = Candidata
 			TiempoRestante = randf_range(1.0, 2.5)
-	npc.position = npc.movementController.AplicarMovimiento(npc, npc.character, DirPaso, false, delta)
-	# Si la casilla estaba ocupada el paso no ocurrió: deshacemos el desplazamiento que
-	# acabamos de sumar, si no DesplazamientoPasos se desfasa de la posición real.
-	if npc.movementController.Chocando:
-		DesplazamientoPasos -= Vector2i(DirPaso)
+	return DirPaso

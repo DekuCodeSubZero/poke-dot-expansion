@@ -52,5 +52,17 @@ Como agregar un NPC:
 	casilla (N12) y el NPC se dibuja con ese z_index en el editor.
 	7) correr el juego y revisar que mire o camine como se espera.
 
+Como agregar un grafico de correr:
+	1) poner el spritesheet en graphics/obj_event/<nombre>/run.png, con la misma
+	distribución de frames que el normal (el cambio solo cambia la textura del
+	atlas).
+	2) agregar el id al final del enum owID (por ejemplo OBJ_<NOMBRE>_RUN) con el
+	siguiente número, y su ruta en owGraphics.
+	3) en el diccionario owVariantes de ObjEvents agregar el gráfico base con su
+	variante de ModoGrafico.CORRER. No hay que tocar el CharacterGame de ningún
+	personaje: cualquiera que use ese gráfico base (el Player siendo Kael o Kaida,
+	o un NPC) la recibe solo. En el editor se ve el gráfico normal, el de correr
+	aparece solo en juego.
+
 Como agregar un personaje:
 	esta explicado en resources.txt, junto a ObjEvents.

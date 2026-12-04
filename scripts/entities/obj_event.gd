@@ -41,9 +41,33 @@ const owShadowGraphics: Dictionary = {
 	owShadowID.XL: "res://graphics/obj_event/shadow/shadow_extra_large.png",
 }
 
+## Modos en los que un gráfico puede tener una variante. NORMAL es el gráfico base.
+## Más adelante: BICI, SURF...
+enum ModoGrafico {
+	NORMAL = 0,
+	CORRER = 1,
+}
+
+## Variantes de un gráfico según el modo. Se declaran UNA vez por gráfico, así cualquier
+## personaje que use ese gráfico (el Player siendo Kael o Kaida, un NPC) las obtiene solo,
+## sin configurarlas en su CharacterGame. Un gráfico sin entrada, o cuya variante no tiene
+## ruta en owGraphics todavía (OBJ_KAIDA_RUN), se queda con el gráfico normal.
+const owVariantes: Dictionary = {
+	owID.OBJ_KAEL_NORMAL: {ModoGrafico.CORRER: owID.OBJ_KAEL_RUN},
+	owID.OBJ_KAIDA_NORMAL: {ModoGrafico.CORRER: owID.OBJ_KAIDA_RUN},
+}
+
 ## true si el ID tiene una entrada en owGraphics (aunque sea vacía, como OBJ_NONE).
 static func TieneGrafico(ID: owID) -> bool:
 	return owGraphics.has(ID)
 
 static func TieneSombra(ID: owShadowID) -> bool:
 	return owShadowGraphics.has(ID)
+
+## Gráfico que corresponde a un gráfico base en un modo. Si no hay variante (o aún no tiene
+## ruta) regresa el mismo gráfico base.
+static func GraficoParaModo(Base: owID, Modo: ModoGrafico) -> owID:
+	if Modo == ModoGrafico.NORMAL or not owVariantes.has(Base):
+		return Base
+	var Variante: owID = owVariantes[Base].get(Modo, Base)
+	return Variante if TieneGrafico(Variante) else Base

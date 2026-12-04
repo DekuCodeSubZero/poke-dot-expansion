@@ -49,25 +49,28 @@ Flujo general:
 	si el mapa lo pide y genera el borde.
 	3) El Player se mueve al nodo EventObj del mapa, se coloca en el punto de
 	inicio y sincroniza su casilla y su nivel de piso.
-	4) En cada physics frame el Player lee el input, MovementController calcula la
-	nueva posición (antes de iniciar cada paso le pregunta a CollisionController si
-	la casilla de destino está libre, tanto de otras entidades como de la capa
-	Behaviour/Collision del mapa) y AnimController elige la animación, mientras que
-	los gráficos se aplican con GraphicsController desde los datos del
-	CharacterGame.
+	4) En cada physics frame el Player lee el input y se lo pasa a su
+	StatesController, que decide el estado (quieto, girando, caminando o chocando)
+	y llama a MovementController para calcular la nueva posición (antes de iniciar
+	cada paso le pregunta a CollisionController si la casilla de destino está
+	libre, tanto de otras entidades como de la capa Behaviour/Collision del mapa),
+	a la Entity para el gráfico que corresponde (normal o de correr) y a
+	AnimController para la animación.
 	5) Los Npc que ya estaban en EventObj corren su propio physics frame:
 	NpcController decide hacia dónde mirar o caminar según el npcBehaviour de su
-	NpcData y usa el mismo MovementController, CollisionController y AnimController
-	que el Player.
+	NpcData y le pasa la dirección a su StatesController, que usa los mismos
+	controladores que el Player.
 
 Documentos:
 	gamestart.txt (GameStart), global.txt (Globals, pantalla e input),
 	core/musicmanager.txt (MusicManager), core/musicid.txt (MusicID),
 	entities/controllers/controllers.txt (Movement, Anim, Graphics y Collision
-	Controller, NpcController, Entity, Player y Npc), map/gamemap.txt (GameMap),
-	map/mapattributes.txt (MapAttributes y MapSection), resources/resources.txt
-	(CharacterGame, PlayerData, NpcData, ObjEvents y ObjEventMovement, incluye
-	como agregar un personaje), map/mappopup.txt (MapPopup), map/collision.txt
-	(capa de colisión y niveles de piso), guias.txt (como agregar un mapa, audio
-	y un NPC), convenciones.txt (reglas de nombres y de enums) y estado.txt (que
+	Controller, NpcController, Entity, Player y Npc),
+	entities/controllers/states.txt (StatesController),
+	entities/controllers/collision.txt (capa de colisión y niveles de piso),
+	map/gamemap.txt (GameMap), map/mapattributes.txt (MapAttributes y
+	MapSection), resources/resources.txt (CharacterGame, PlayerData, NpcData,
+	ObjEvents y ObjEventMovement, incluye como agregar un personaje),
+	map/mappopup.txt (MapPopup), guias.txt (como agregar un mapa, audio y un
+	NPC), convenciones.txt (reglas de nombres y de enums) y estado.txt (que
 	funciona y que falta).

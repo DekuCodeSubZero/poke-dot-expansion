@@ -51,22 +51,26 @@ Movement Controller:
 Anim Controller:
 	es un script dirigido a orquestar las animaciones de la entidad, contiene
 	dos métodos, uno del tipo procedimiento y el otro del tipo función, el
-	importante es AplicarAnimacion(...), que recibe de quien es la animacion que
-	en este caso es AnimatedSprite2D, la dirección, si se mueve, si esta
-	corriendo y si es primer paso. El nombre de la animación se arma como Estado
-	+ "_" + sufijo de dirección, donde Estado es "idle" si no se mueve, o
-	"first_step" / "second_step" según EsPrimerPaso (este valor viene del toggle
-	de MovementController.AplicarMovimiento y alternar entre uno y otro es lo
-	que da la naturalidad al caminar), y el sufijo lo da el método auxiliar
+	importante es AplicarAnimacion(Entidad, EstaCorriendo), que toma todo lo que
+	necesita de la propia Entity: su AnimacionChar (el AnimatedSprite2D), su
+	MovementController (SeMueve, DireccionActual y EsPrimerPaso) y su character.
+	El nombre de la animación se arma como Estado + "_" + sufijo de dirección,
+	donde Estado es "idle" si no se mueve, o "first_step" / "second_step" según
+	EsPrimerPaso (este valor viene del toggle de
+	MovementController.AplicarMovimiento y alternar entre uno y otro es lo que
+	da la naturalidad al caminar), y el sufijo lo da el método auxiliar
 	ObtenerNombre(...), que regresa un string con up, down o left según la
 	dirección y right para cualquier otra. Solo mandamos play cuando la
-	animación pedida es distinta a la actual, para no reiniciarla en cada tick.
-	Los nombres armados tienen que existir en el SpriteFrames de la entidad (por
-	ejemplo first_step_down, idle_left o second_step_up). El argumento
-	EstaCorriendo ya se recibe pero todavía no se usa, esta reservado para
-	cuando existan las animaciones de correr (OBJ_KAEL_RUN y OBJ_KAIDA_RUN). Lo
-	comparten el Player y los NPC, cada uno le pasa su propia dirección y su
-	propio estado.
+	animación pedida es distinta a la actual, para no reiniciarla en cada tick,
+	y si el AnimatedSprite2D no tiene sprite_frames no hace nada. Los nombres
+	armados tienen que existir en el SpriteFrames de la entidad (por ejemplo
+	first_step_down, idle_left o second_step_up). Además sincroniza la velocidad
+	de la animación con la del paso: calcula cuánto dura un paso (1 dividido
+	entre walkSpeed, o entre runSpeed si EstaCorriendo es true) y ajusta
+	speed_scale para que un ciclo completo de la animación dure justo un paso,
+	así correr no solo mueve más rápido sino que también anima más rápido, y
+	fuera de un paso deja speed_scale en 1.0. Lo llama el StatesController y lo
+	comparten el Player y los NPC.
 
 Graphics Controller:
 	es un script dirigido a cambiar los graficos de la entidad, tanto el
@@ -94,7 +98,11 @@ Graphics Controller:
 	busca la ruta en ObjEvents.owShadowGraphics y se la pone al Sprite2D junto
 	con la posición charShadowPos del character, si no hay ruta o el archivo no
 	existe le quita la textura y la oculta, la sombra no es un caso aparte,
-	entra por el mismo AplicarGraficos.
+	entra por el mismo AplicarGraficos. Cuando se cambia de spritesheet con el
+	juego corriendo (por ejemplo al empezar a correr), el helper _AsignarFrames
+	asigna los SpriteFrames conservando la animación, el frame y si estaba
+	reproduciéndose, tanto si salen del cache como si no, así el cambio no
+	congela ni reinicia la animación a mitad de un paso.
 
 Collision Controller:
 	es un script dirigido a todo lo que puede impedir o cambiar un paso, y se
@@ -157,8 +165,8 @@ Collision Controller:
 Entity:
 	es la base de la que salen el Player y el Npc, aqui vive lo que ambos van a
 	necesitar para no copiar el mismo codigo, tiene el CharacterGame y los
-	controladores (movement, anim, graphics y collision) como exports, y dos
-	referencias con @onready: AnimacionChar ($Sprite) y SombraChar
+	controladores (movement, anim, graphics, collision y states) como exports, y
+	dos referencias con @onready: AnimacionChar ($Sprite) y SombraChar
 	($Sprite/Shadow), por eso toda escena de entidad debe tener esos nodos con
 	esos nombres. El setter de character desconecta la señal changed del
 	anterior, conecta la del nuevo y llama a ActualizarGraficos(), de modo que
@@ -189,23 +197,27 @@ Entity:
 	aparecer y con 0 o más aparece con ese nivel fijo, por ejemplo 12 para
 	ponerla sobre un puente. En el editor, un NvPisoInicial de 0 o más se
 	previsualiza con ese z_index por medio del RenderingServer, sin cambiar el
-	z_index guardado en la escena.
+	z_index guardado en la escena. Para el gráfico por modo tiene
+	GraficoAplicado (el spritesheet que se muestra ahora, que ActualizarGraficos
+	iguala a charGraphic), ObtenerGraficoActivo(Corriendo), que le pide a
+	ObjEvents.GraficoParaModo la variante del charGraphic para el modo actual
+	(correr o normal), y AplicarGraficoPorEstado(Corriendo), que llama a
+	GraphicsController.CambiarSpritesheet solo cuando el gráfico realmente
+	cambia, así se puede llamar en cada tick y el CharacterGame nunca se
+	modifica en juego. Los avisos de configuración también marcan si falta el
+	statesController.
 
 Player:
 	hereda de Entity y es @tool para que la vista previa de los graficos siga
 	funcionando en el editor, aunque su propio código se corta en el editor con
 	Engine.is_editor_hint(). En _ready llama a super._ready() y, ya en juego, si
-	el character esta vacío manda un solo push_error. En el physics_process lee
-	el input con esta prioridad: abajo, izquierda, derecha y arriba (si hay
-	varias teclas gana la primera de la lista), EstaCorriendo es verdadero solo
-	si hay dirección y se mantiene buttonB, luego llama a
-	MovementController.AplicarMovimiento, se asigna el resultado a position, si
-	el controlador reporta Chocando pone EstaCorriendo en false y reproduce el
-	sonido SE_PLAYER_BUMP con MusicManager (con un enfriamiento, CooldownBump,
-	de 0.4 segundos para que no se repita en cada tick mientras se mantiene la
-	tecla contra el obstáculo) y por último llama a
-	AnimController.AplicarAnimacion con el estado del MovementController. El
-	Player ya no hace nada más, no sabe de graficos ni de calculos.
+	el character esta vacío manda un solo push_error. En el physics_process,
+	solo en juego y con character y statesController asignados, lee el input con
+	esta prioridad: abajo, izquierda, derecha y arriba (si hay varias teclas
+	gana la primera de la lista), ve si se mantiene buttonB (quiere correr) y le
+	pasa todo a StatesController.ActualizarEstado. El Player ya no mueve, anima
+	ni reproduce sonidos por su cuenta, todo eso lo hace la máquina de estados,
+	y tampoco sabe de graficos ni de calculos.
 
 Npc:
 	hereda de Entity y es @tool, solo agrega un export, npcController (el
@@ -221,17 +233,20 @@ Npc Controller:
 	es un script dirigido a decidir qué hace un NPC según su comportamiento, su
 	método protagonista es AplicarComportamiento(npc, behaviourID, delta), que
 	el Npc llama en cada physics_process con el npcBehaviour de su NpcData (un
-	ObjEventMovement.MovementTypeID). No mueve ni anima por sí mismo, decide y
-	se apoya en los controladores del propio npc: MovementController para
-	caminar y AnimController para la animación. Si al npc le falta el
-	movementController o el animController, o si el comportamiento es NONE, no
-	hace nada. Según en cuál diccionario de ObjEventMovement esté el
-	comportamiento llama a uno de tres helpers y al final aplica siempre la
-	animación con la dirección y el estado del MovementController (nunca
-	corriendo). Guarda su propio estado: DirElegida, TiempoRestante, Rotando y
-	DesplazamientoPasos, y en _ready le da a TiempoRestante un valor aleatorio
-	entre 0 y 2.5 para que los NPC no tomen su primera decisión todos en el
-	mismo tick.
+	ObjEventMovement.MovementTypeID). No mueve ni anima por sí mismo, decide
+	hacia dónde y le pasa esa dirección al StatesController del propio npc, que
+	es quien mueve (con el MovementController) y anima (con el AnimController).
+	Si al npc le falta el movementController, el animController o el
+	statesController, o si el comportamiento es NONE, no hace nada, y si el
+	StatesController está en UI o SCRIPT solo le pide que aplique la animación
+	sin dirección. Según en cuál diccionario de ObjEventMovement esté el
+	comportamiento llama a uno de tres helpers y al final llama a
+	StatesController.ActualizarEstado con la dirección del paso (Vector2.ZERO si
+	no hay) y sin correr, y si el paso fue bloqueado (Chocando) deshace el
+	desplazamiento que se había sumado en DesplazamientoPasos. Guarda su propio
+	estado: DirElegida, TiempoRestante, Rotando y DesplazamientoPasos, y en
+	_ready le da a TiempoRestante un valor aleatorio entre 0 y 2.5 para que los
+	NPC no tomen su primera decisión todos en el mismo tick.
 	VerificarDireccionPermitida(...) es para los comportamientos que solo miran
 	(los FACE_* y LOOK_AROUND, lista DIRECCIONES_PERMITIDAS): si la lista tiene
 	una sola dirección el NPC mira siempre hacia ella, y si tiene varias
@@ -255,11 +270,11 @@ Npc Controller:
 	absoluto, en X y en Y) el NPC da el paso: guarda el nuevo desplazamiento y
 	usa esa dirección, y si no cabe solo se voltea hacia ella sin moverse. En
 	ambos casos reinicia TiempoRestante con un valor entre 1.0 y 2.5 segundos.
-	Al final siempre llama a MovementController.AplicarMovimiento (con DirPaso
-	en Vector2.ZERO cuando no hay paso nuevo, para que termine el que está en
-	curso) y asigna el resultado a la posición del npc, caminando siempre, nunca
-	corriendo. Si el MovementController reporta Chocando (la casilla estaba
-	ocupada) el paso no ocurrió, así que se deshace el desplazamiento que se
+	Al final regresa la dirección del paso nuevo (Vector2.ZERO cuando no hay
+	paso nuevo, para que el StatesController deje terminar el que está en
+	curso), el movimiento y el choque los resuelve el StatesController. Si el
+	MovementController reporta Chocando (la casilla estaba ocupada) el paso no
+	ocurrió, así que AplicarComportamiento deshace el desplazamiento que se
 	acababa de sumar y el NPC lo intenta de nuevo cuando termine su espera.
 	DesplazamientoPasos cuenta los pasos que el NPC realmente dio, no su
 	posición real, por eso se deshace cuando un paso se bloquea.

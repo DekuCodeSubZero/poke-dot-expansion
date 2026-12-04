@@ -1,16 +1,15 @@
 Funciona:
-	movimiento del Player por casillas, caminando y corriendo (correr solo sube
-	la velocidad, todavía sin animación propia), con animaciones de caminar en
-	las cuatro direcciones y sin parpadeo entre casillas. Vista previa en el
-	editor del gráfico y la sombra de cualquier personaje al cambiarlos en el
-	Inspector. Carga de un mapa desde GameStart con el Player colocado en la
-	casilla de inicio. En el editor, el mapa muestra su contorno, su cuadrícula
-	y avisos de tiles fuera de rango. En juego, el mapa reproduce su música y
-	genera el borde repetido a partir del patrón de Behaviour/Borde. El sistema
-	de audio (BGM, ME y SE) con sus buses. NPC con comportamientos propios
-	(quedarse mirando en una o varias direcciones, rotar y caminar al azar
-	dentro de un rango) que se configuran con un NpcData. Cartel con el nombre
-	del mapa y la hora al entrar (MapPopup) en los mapas que lo piden.
+	movimiento del Player por casillas, caminando y corriendo, con animaciones
+	de caminar en las cuatro direcciones y sin parpadeo entre casillas. Vista
+	previa en el editor del gráfico y la sombra de cualquier personaje al
+	cambiarlos en el Inspector. Carga de un mapa desde GameStart con el Player
+	colocado en la casilla de inicio. En el editor, el mapa muestra su contorno,
+	su cuadrícula y avisos de tiles fuera de rango. En juego, el mapa reproduce
+	su música y genera el borde repetido a partir del patrón de Behaviour/Borde.
+	El sistema de audio (BGM, ME y SE) con sus buses. NPC con comportamientos
+	propios (quedarse mirando en una o varias direcciones, rotar y caminar al
+	azar dentro de un rango) que se configuran con un NpcData. Cartel con el
+	nombre del mapa y la hora al entrar (MapPopup) en los mapas que lo piden.
 	Herramienta del editor que alinea los ObjEvents a la cuadrícula, marca su
 	casilla y avisa si quedan fuera del mapa. Colisiones entre entidades: el
 	Player y los NPC no pueden entrar a una casilla ocupada o reservada por otra
@@ -19,21 +18,30 @@ Funciona:
 	Behaviour/Collision (límites del mapa, tiles de bloqueo) y niveles de piso
 	con puentes y rampas, donde una entidad sobre un puente y otra debajo no
 	chocan entre sí. Nivel de piso fijo para una entidad desde el Inspector
-	(NvPisoInicial), visible en el editor.
+	(NvPisoInicial), visible en el editor. Máquina de estados de comportamiento
+	(IDLE, MOVE, BUMP, TURN, UI y SCRIPT) para el Player y los NPC, con giro en
+	el sitio al tocar una dirección distinta, reintento del paso mientras se
+	mantiene la tecla contra un obstáculo, y cambio al gráfico de correr (según
+	ObjEvents.owVariantes) mientras el personaje corre, con la animación
+	sincronizada a la velocidad del paso.
 
 Pendiente:
-	Surf: los tiles de Surf bloquean el paso mientras no exista el surf. Giro en
-	el sitio sin intentar avanzar. Animaciones de correr (OBJ_KAEL_RUN y
-	OBJ_KAIDA_RUN no tienen png). Interacción con los NPC (hablarles) y el
-	comportamiento PLAYER de ObjEventMovement, que no tiene entrada en ningún
-	diccionario. Segundo mapa: MAPSEC_PUEBLO_ALBA está en el enum pero no tiene
-	escena ni entrada en mapScene. Transiciones entre mapas y mapConnection. Los
-	campos de MapAttributes marcados para más adelante, las banderas
-	allowDigEscapeRope, allowFly y requiresFlash, mapID y mapRegionID, y charID,
-	charName, charMoney y charParty de CharacterGame, que se guardan pero nada
-	los lee. Tipar charParty y bag cuando existan las clases del Pokémon y del
-	objeto. ReproducirBatalla y ReproducirEfectoMusical existen pero nadie los
-	llama todavía (ReproducirSe solo lo usa el golpe del Player). Valores
-	explícitos en los enums de MapSection, MusicID y ObjEventMovement. Proteger
+	Surf: los tiles de Surf bloquean el paso mientras no exista el surf. Gráfico
+	de correr de Kaida (OBJ_KAIDA_RUN no tiene png ni entrada en owGraphics,
+	mientras tanto Kaida corre con su gráfico normal). Usar los estados UI y
+	SCRIPT, que nadie activa todavía (entrar a ellos con la entidad a medio paso
+	la deja parada entre casillas). Que el giro en el sitio y el sonido de
+	choque sean opciones del StatesController en vez de comprobar si la entidad
+	es el Player. Interacción con los NPC (hablarles) y el comportamiento PLAYER
+	de ObjEventMovement, que no tiene entrada en ningún diccionario. Segundo
+	mapa: MAPSEC_PUEBLO_ALBA está en el enum pero no tiene escena ni entrada en
+	mapScene. Transiciones entre mapas y mapConnection. Los campos de
+	MapAttributes marcados para más adelante, las banderas allowDigEscapeRope,
+	allowFly y requiresFlash, mapID y mapRegionID, y charID, charName, charMoney
+	y charParty de CharacterGame, que se guardan pero nada los lee. Tipar
+	charParty y bag cuando existan las clases del Pokémon y del objeto.
+	ReproducirBatalla y ReproducirEfectoMusical existen pero nadie los llama
+	todavía (ReproducirSe solo lo usa el golpe del Player). Valores explícitos
+	en los enums de MapSection, MusicID y ObjEventMovement. Proteger
 	MapPopup.IniciarPopUp contra llamadas seguidas. Ajustes de project.godot:
 	escena principal y tamaño de ventana.

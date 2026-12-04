@@ -1,0 +1,62 @@
+States Controller:
+	es un script dirigido a llevar el estado de comportamiento de una entidad,
+	es decir, qué está haciendo en este momento. Cada entidad (Player y Npc)
+	tiene el suyo como nodo hijo y como export statesController. Los estados son
+	los del enum States: IDLE (quieta), MOVE (caminando o corriendo), BUMP
+	(chocando contra algo), TURN (girando en el sitio), UI (en un menú o un
+	diálogo) y SCRIPT (controlada por un script). Son estados de lógica y no de
+	gráficos: el gráfico y la animación se derivan de ellos y del modo de la
+	entidad (si corre), y no al revés, por eso no hay una segunda máquina de
+	estados para los gráficos.
+
+	guarda EstadoActual, EstaCorriendo, TiempoGiro y CooldownBump, con las
+	constantes TIEMPO_GIRO (0.15 segundos) y COOLDOWN_BUMP (0.4 segundos).
+	CambiarEstado(NuevoEstado) cambia el estado si es distinto, al entrar a TURN
+	reinicia TiempoGiro y al entrar a cualquier otro estado que no sea MOVE pone
+	EstaCorriendo en false. El método principal es ActualizarEstado(Entidad,
+	Direccion, QuiereCorrer, delta), que se llama en cada physics_process: el
+	Player le pasa la dirección del input y si se mantiene buttonB, y el
+	NpcController le pasa la dirección de su paso (Vector2.ZERO si no hay) y
+	false. Si a la entidad le falta el movementController, el animController o
+	el character no hace nada.
+
+	lo que hace depende del estado. En IDLE no corre y, si hay dirección, el
+	Player que mira hacia otro lado solo se voltea (cambia DireccionActual y
+	pasa a TURN), y en cualquier otro caso pasa a MOVE y procesa el movimiento,
+	los NPC nunca giran en el sitio. En TURN descuenta TiempoGiro: si se suelta
+	la dirección vuelve a IDLE, si se cambia a otra se voltea y reinicia el
+	tiempo, y si se mantiene la misma hasta que TiempoGiro llega a cero pasa a
+	MOVE, así un toque corto solo gira y mantener la tecla camina, como en los
+	juegos de GBA. En MOVE procesa el movimiento en cada tick. En BUMP, si se
+	suelta la dirección pasa a IDLE y, si se sigue pulsando, vuelve a intentar
+	el paso en cada tick, de modo que si el obstáculo se va la entidad sigue
+	caminando sin tener que soltar la tecla. En UI y SCRIPT no se mueve, solo
+	aplica la animación.
+
+	_ProcesarMovimiento(...) es el helper común a MOVE, BUMP y al inicio de IDLE
+	y TURN. Calcula EstaCorriendo (hay dirección o un paso en curso, y se quiere
+	correr), llama a MovementController.AplicarMovimiento y asigna la posición
+	que regresa. Si el movimiento reporta Chocando pone EstaCorriendo en false,
+	pasa a BUMP y reproduce el sonido de choque con _SonarChoque (solo para el
+	Player y con el enfriamiento CooldownBump); si hay un paso en curso pasa a
+	MOVE; y si no hay paso ni dirección pasa a IDLE. Al final le pide a la
+	Entity el gráfico que corresponde con AplicarGraficoPorEstado y aplica la
+	animación con el AnimController.
+
+	el cambio de gráfico por estado no vive en el StatesController, lo decide la
+	Entity: AplicarGraficoPorEstado(Corriendo) le pide a
+	ObjEvents.GraficoParaModo la variante del gráfico del personaje para el modo
+	actual, y solo llama a GraphicsController.CambiarSpritesheet cuando el
+	gráfico realmente cambia. Las variantes se declaran una sola vez por gráfico
+	en ObjEvents.owVariantes (por ejemplo OBJ_KAEL_NORMAL tiene OBJ_KAEL_RUN al
+	correr) y no en cada personaje, así el Player funciona igual si es Kael o
+	Kaida, y un gráfico sin variante se queda con el normal. El CharacterGame no
+	se modifica en juego. Para más modos (bici, surf) se agrega un valor a
+	ModoGrafico y una entrada en owVariantes, sin tocar los estados.
+
+	Pendiente: UI y SCRIPT todavía no los activa nadie, y si se entra a ellos
+	con la entidad a medio paso se queda parada entre dos casillas con la
+	animación de caminar, habría que esperar a que termine el paso antes de
+	cambiar. Además el StatesController conoce a Player (para el giro en el
+	sitio y el sonido de choque), más adelante conviene que esos dos
+	comportamientos sean opciones del propio nodo.

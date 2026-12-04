@@ -23,7 +23,7 @@ func CambiarSpritesheet(Animacion: AnimatedSprite2D, GraphicID: ObjEvents.owID) 
 		return
 	Animacion.visible = true
 	if not Engine.is_editor_hint() and CacheFrames.has(GraphicID):
-		Animacion.sprite_frames = CacheFrames[GraphicID]
+		_AsignarFrames(Animacion, CacheFrames[GraphicID])
 		return
 	var NuevosFrames: SpriteFrames = Animacion.sprite_frames.duplicate(true)
 	var NuevaTextura: Texture2D = load(RutaChar)
@@ -36,12 +36,21 @@ func CambiarSpritesheet(Animacion: AnimatedSprite2D, GraphicID: ObjEvents.owID) 
 				NuevosFrames.set_frame(NombreAnim, i, NuevoAtlas, NuevosFrames.get_frame_duration(NombreAnim, i))
 	if not Engine.is_editor_hint():
 		CacheFrames[GraphicID] = NuevosFrames
+	_AsignarFrames(Animacion, NuevosFrames)
+
+## Cambia los SpriteFrames conservando la animación, el frame y si estaba reproduciéndose,
+## para que el cambio de spritesheet en pleno paso (por ejemplo al empezar a correr) no
+## congele ni reinicie la animación.
+func _AsignarFrames(Animacion: AnimatedSprite2D, Frames: SpriteFrames) -> void:
 	var AnimActual: StringName = Animacion.animation
 	var FrameActual: int = Animacion.frame
+	var Jugando: bool = Animacion.is_playing()
 	Animacion.sprite_frames = null
-	Animacion.sprite_frames = NuevosFrames
+	Animacion.sprite_frames = Frames
 	Animacion.animation = AnimActual
 	Animacion.frame = FrameActual
+	if Jugando:
+		Animacion.play(AnimActual)
 	Animacion.queue_redraw()
 
 func AplicarSombra(Sombra: Sprite2D, ShadowID: ObjEvents.owShadowID, ShadowPos: Vector2) -> void:

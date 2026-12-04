@@ -2,9 +2,6 @@
 class_name Player
 extends Entity
 
-var EstaCorriendo: bool = false
-var CooldownBump: float = 0.0
-
 func _ready() -> void:
 	super._ready()
 	# Un solo aviso al iniciar (antes era un printerr en cada physics frame).

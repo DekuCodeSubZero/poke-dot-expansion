@@ -4,6 +4,8 @@ extends Node
 func AplicarAnimacion(Entidad: Entity, EstaCorriendo: bool) -> void:
 	if Entidad == null or Entidad.AnimacionChar == null or Entidad.movementController == null:
 		return
+	if Entidad.AnimacionChar.sprite_frames == null:
+		return
 	var Animacion: AnimatedSprite2D = Entidad.AnimacionChar
 	var Mov: MovementController = Entidad.movementController
 	var Datos: CharacterGame = Entidad.character

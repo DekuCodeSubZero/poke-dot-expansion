@@ -52,16 +52,27 @@ ObjEventMovement:
 	no se reordenan ni se borran los existentes.
 
 ObjEvents:
-	es un recurso @tool que solo sirve de catálogo, contiene dos enums y dos
+	es un recurso @tool que solo sirve de catálogo, contiene tres enums y tres
 	diccionarios. owID lista los graficos de personaje (OBJ_NONE,
 	OBJ_KAEL_NORMAL, OBJ_KAEL_RUN, OBJ_KAIDA_NORMAL, OBJ_KAIDA_RUN) y owShadowID
 	los tamaños de sombra (NONE, S, M, L, XL). owGraphics y owShadowGraphics
 	relacionan cada id con la ruta del png, OBJ_NONE y NONE llevan un string
-	vacío a propósito (significa sin grafico), y OBJ_KAEL_RUN y OBJ_KAIDA_RUN
-	todavía no están en owGraphics porque aún no existen sus png, mientras tanto
-	el GraphicsController avisa con un push_warning. Los métodos
-	TieneGrafico(...) y TieneSombra(...) responden si un id tiene entrada en su
-	diccionario, y los usan el GraphicsController y los avisos de Entity.
+	vacío a propósito (significa sin grafico), y OBJ_KAEL_RUN ya tiene su png
+	(graphics/obj_event/kael/run.png) pero OBJ_KAIDA_RUN todavía no está en
+	owGraphics porque aún no existe su png, mientras tanto el GraphicsController
+	avisa con un push_warning. Los métodos TieneGrafico(...) y TieneSombra(...)
+	responden si un id tiene entrada en su diccionario, y los usan el
+	GraphicsController y los avisos de Entity.
+	ModoGrafico (NORMAL y CORRER) lista los modos en los que un gráfico puede
+	tener una variante, y el diccionario owVariantes relaciona cada gráfico base
+	con su variante por modo (OBJ_KAEL_NORMAL con OBJ_KAEL_RUN y
+	OBJ_KAIDA_NORMAL con OBJ_KAIDA_RUN al correr). La variante se declara una
+	sola vez aquí y no en el CharacterGame de cada personaje, así cualquier
+	personaje que use ese gráfico base la recibe solo. GraficoParaModo(Base,
+	Modo) regresa la variante, y si el gráfico no tiene entrada, o su variante
+	todavía no tiene ruta en owGraphics (hoy OBJ_KAIDA_RUN), regresa el gráfico
+	base, por eso un personaje sin gráfico de correr simplemente se ve igual al
+	correr.
 	Regla importante: los enums se guardan como números enteros dentro de los
 	.tscn y .tres (por ejemplo charGraphic = 1 en player.tscn), por eso cada id
 	tiene un valor explícito y nunca se cambia el valor de uno existente ni se
