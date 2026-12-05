@@ -4,8 +4,6 @@ extends Entity
 
 func _ready() -> void:
 	super._ready()
-	# Un solo aviso al iniciar (antes era un printerr en cada physics frame).
-	# En el editor ya lo cubre _get_configuration_warnings() de Entity.
 	if not Engine.is_editor_hint() and character == null:
 		push_error("Player: 'character' está vacío; asígnale un CharacterGame desde el Inspector.")
 
@@ -23,14 +21,14 @@ func _physics_process(delta: float) -> void:
 		Direccion = Vector2.UP
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
-	if not movementController.SeMueve:
-		var mapa: GameMap = get_parent().get_parent() as GameMap
-		if mapa != null and mapa.mapAttributes != null and mapa.ConnectionController != null:
-			var limite: Rect2i = Rect2i(Vector2i.ZERO, mapa.mapAttributes.mapSize)
-			if not limite.has_point(movementController.CasillaActual):
-				var conn: Dictionary = mapa.ConnectionController.ObtenerConexionEnCasilla(movementController.CasillaActual)
-				if not conn.is_empty():
-					var game_start: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
-					if game_start != null:
-						var pos_nueva: Vector2 = Vector2(conn["Casilla Objetivo"]) * Globals.TILE_SIZE
-						game_start.CargarMapa(conn["Mapa ID"], pos_nueva)
+	_ChequearConexionMapa()
+
+func _ChequearConexionMapa() -> void:
+	if movementController == null:
+		return
+	var Mapa: GameMap = get_parent().get_parent() as GameMap
+	if Mapa == null or Mapa.mapAttributes == null or Mapa.ConnectionController == null:
+		return
+	var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
+	if not Limite.has_point(movementController.CasillaActual):
+		Mapa.ConnectionController.IntentarCambiarPorCasilla(movementController.CasillaActual)

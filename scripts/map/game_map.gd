@@ -206,7 +206,7 @@ func CambioEnAtributos() -> void:
 	_UltimaFirma = 0
 	_redibujar_grilla()
 	update_configuration_warnings()
-	if Engine.is_editor_hint() and ConnectionController != null:
+	if Engine.is_editor_hint() and is_inside_tree() and ConnectionController != null:
 		ConnectionController.InicializarMapa(self)
 
 class GrillaEditor extends Node2D:
