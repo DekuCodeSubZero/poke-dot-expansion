@@ -11,6 +11,12 @@ extends Node2D
 			mapAttributes.changed.connect(CambioEnAtributos)
 		CambioEnAtributos()
 
+@export_group("Controladores")
+@export var MusicController: MapMusicController
+@export var BorderController: MapBorderController
+@export var PopupController: MapPopupController
+@export var ConnectionController: MapConnectionController
+
 ## Borra las celdas pintadas fuera de mapSize. Es DESTRUCTIVO y no se puede deshacer
 ## con Ctrl+Z, por eso solo se ejecuta cuando pulsas este botón.
 @export_tool_button("Limpiar tiles fuera del mapa", "Clear")
@@ -24,7 +30,6 @@ var BotonLimpiar: Callable = _limpiar_todos_los_tiles
 @export_tool_button("Alinear ObjEvents a la cuadrícula", "SnapGrid")
 var BotonAlinear: Callable = _alinear_obj_events_manual
 
-const MARGEN_BORDE: int = 12
 ## Firma del estado anterior (mapSize + área usada de cada capa) para saber si algo cambió.
 var _UltimaFirma: int = 0
 
@@ -35,10 +40,17 @@ func _ready() -> void:
 		return
 	if mapAttributes == null:
 		return
-	MusicManager.ReproducirMapa(mapAttributes.mapMusic)
-	if (mapAttributes.showLocationName) and not (mapAttributes.isIndoor):
-		MapPopup.IniciarPopUp(mapAttributes.mapName)
-	GenerarBordeInfinito()
+	_inicializar_controladores()
+
+func _inicializar_controladores() -> void:
+	if MusicController != null:
+		MusicController.InicializarMapa(self)
+	if PopupController != null:
+		PopupController.InicializarMapa(self)
+	if BorderController != null:
+		BorderController.InicializarMapa(self)
+	if ConnectionController != null:
+		ConnectionController.InicializarMapa(self)
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint():
@@ -136,40 +148,6 @@ func _redibujar_grilla() -> void:
 	if Grilla != null:
 		Grilla.queue_redraw()
 
-func GenerarBordeInfinito() -> void:
-	if not _mapa_valido():
-		return
-	var CapaBorde: TileMapLayer = get_node_or_null("Behaviour/Borde") as TileMapLayer
-	if CapaBorde == null:
-		return
-	CapaBorde.visible = false
-	var RectPatron: Rect2i = CapaBorde.get_used_rect()
-	if not RectPatron.has_area():
-		return
-	var VisualBorde: TileMapLayer = TileMapLayer.new()
-	VisualBorde.name = "BordeGenerado"
-	VisualBorde.tile_set = CapaBorde.tile_set
-	VisualBorde.z_index = CapaBorde.z_index
-	add_child(VisualBorde)
-	var LimiteMapa: Rect2i = Rect2i(Vector2i.ZERO, mapAttributes.mapSize)
-	var MinX: int = -MARGEN_BORDE
-	var MaxX: int = mapAttributes.mapSize.x + MARGEN_BORDE
-	var MinY: int = -MARGEN_BORDE
-	var MaxY: int = mapAttributes.mapSize.y + MARGEN_BORDE
-	for x in range(MinX, MaxX):
-		for y in range(MinY, MaxY):
-			var CeldaDestino: Vector2i = Vector2i(x, y)
-			if LimiteMapa.has_point(CeldaDestino):
-				continue
-			var PatronX: int = RectPatron.position.x + posmod(x, RectPatron.size.x)
-			var PatronY: int = RectPatron.position.y + posmod(y, RectPatron.size.y)
-			var CeldaOrigen: Vector2i = Vector2i(PatronX, PatronY)
-			var SourceID: int = CapaBorde.get_cell_source_id(CeldaOrigen)
-			if SourceID != -1:
-				var AtlasCoords: Vector2i = CapaBorde.get_cell_atlas_coords(CeldaOrigen)
-				var Alternative: int = CapaBorde.get_cell_alternative_tile(CeldaOrigen)
-				VisualBorde.set_cell(CeldaDestino, SourceID, AtlasCoords, Alternative)
-
 # --- Limpieza (solo bajo demanda) ------------------------------------------
 
 func _limpiar_todos_los_tiles() -> void:
@@ -228,6 +206,8 @@ func CambioEnAtributos() -> void:
 	_UltimaFirma = 0
 	_redibujar_grilla()
 	update_configuration_warnings()
+	if Engine.is_editor_hint() and ConnectionController != null:
+		ConnectionController.InicializarMapa(self)
 
 class GrillaEditor extends Node2D:
 	const COLOR_OBJ_DENTRO: Color = Color(0.2, 0.6, 1.0, 0.35)

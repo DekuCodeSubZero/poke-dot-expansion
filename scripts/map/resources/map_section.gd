@@ -15,5 +15,6 @@ enum mapRegionID {
 
 const mapScene: Dictionary = {
 	mapID.MAPSEC_NONE: "",
-	mapID.MAPSEC_PRADO_NATAL: "res://scenes/map/prado_natal/prado_natal.tscn"
+	mapID.MAPSEC_PRADO_NATAL: "res://scenes/map/prado_natal/prado_natal.tscn",
+	mapID.MAPSEC_PUEBLO_ALBA: "res://scenes/map/pueblo_alba/pueblo_alba.tscn"
 }

@@ -68,6 +68,10 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 	if Mapa != null and Mapa.mapAttributes != null:
 		var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 		if not Limite.has_point(CasillaObjetivo):
+			if Entidad is Player and Mapa.ConnectionController != null:
+				var conn: Dictionary = Mapa.ConnectionController.ObtenerConexionEnCasilla(CasillaObjetivo)
+				if not conn.is_empty():
+					return false
 			return true
 	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaObjetivo)
 	if (FlagsDestino["Bloqueo"] and not FlagsDestino["NoBloqueo"]) or FlagsDestino["Surf"]:

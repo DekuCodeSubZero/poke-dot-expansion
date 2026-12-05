@@ -10,7 +10,16 @@ extends Resource
 		mapSize = valor
 		emit_changed()
 @export var mapScripts: String ## --para más adelante--
-@export var mapConnection: String ## --para más adelante--
+@export var mapConnection: Array[MapConnection] = []:
+	set(valor):
+		for conn in mapConnection:
+			if is_instance_valid(conn) and conn.changed.is_connected(emit_changed):
+				conn.changed.disconnect(emit_changed)
+		mapConnection = valor
+		for conn in mapConnection:
+			if is_instance_valid(conn) and not conn.changed.is_connected(emit_changed):
+				conn.changed.connect(emit_changed)
+		emit_changed()
 @export var mapMusic: MusicID.MapMusicID = MusicID.MapMusicID.BGM_NONE
 @export var mapWeather: String ## --para más adelante--
 @export var mapBattleType: String ## --para más adelante--

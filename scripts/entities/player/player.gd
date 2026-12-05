@@ -23,3 +23,14 @@ func _physics_process(delta: float) -> void:
 		Direccion = Vector2.UP
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
+	if not movementController.SeMueve:
+		var mapa: GameMap = get_parent().get_parent() as GameMap
+		if mapa != null and mapa.mapAttributes != null and mapa.ConnectionController != null:
+			var limite: Rect2i = Rect2i(Vector2i.ZERO, mapa.mapAttributes.mapSize)
+			if not limite.has_point(movementController.CasillaActual):
+				var conn: Dictionary = mapa.ConnectionController.ObtenerConexionEnCasilla(movementController.CasillaActual)
+				if not conn.is_empty():
+					var game_start: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
+					if game_start != null:
+						var pos_nueva: Vector2 = Vector2(conn["Casilla Objetivo"]) * Globals.TILE_SIZE
+						game_start.CargarMapa(conn["Mapa ID"], pos_nueva)

@@ -10,6 +10,7 @@ extends Node
 var MapaActual: GameMap
 
 func _ready() -> void:
+	add_to_group("game_start")
 	var PosPixeles: Vector2 = Vector2(Spawn) * Globals.TILE_SIZE
 	CargarMapa(MapaInicial, PosPixeles)
 
