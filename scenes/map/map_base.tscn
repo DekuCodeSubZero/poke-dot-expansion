@@ -9,19 +9,23 @@
 [ext_resource type="Script" uid="uid://dqv3fmjsc4lx0" path="res://scripts/map/controllers/border_controller.gd" id="6_t06t8"]
 [ext_resource type="Script" uid="uid://bxv220ttahc3r" path="res://scripts/map/controllers/pop_up_controller.gd" id="7_onlkm"]
 [ext_resource type="Script" uid="uid://df2v24ww4ce7o" path="res://scripts/map/controllers/connection_controller.gd" id="9_dd3r4"]
+[ext_resource type="Script" uid="uid://ccfcxx3u4kkgg" path="res://scripts/map/weather/weather_controller.gd" id="10_uexwh"]
 
 [sub_resource type="Resource" id="Resource_dslrl"]
 script = ExtResource("2_2g7oh")
 mapSize = Vector2i(30, 20)
+mapWeather = ""
+mapWeatherIntensidad = null
 metadata/_custom_type_script = "uid://dk5kmdwp2s1ox"
 
-[node name="Map" type="Node2D" unique_id=419804433 node_paths=PackedStringArray("MusicController", "BorderController", "PopupController", "ConnectionController")]
+[node name="Map" type="Node2D" unique_id=419804433 node_paths=PackedStringArray("MusicController", "BorderController", "PopupController", "ConnectionController", "weatherController")]
 script = ExtResource("1_dslrl")
 mapAttributes = SubResource("Resource_dslrl")
 MusicController = NodePath("MapControllers/MusicController")
 BorderController = NodePath("MapControllers/BorderController")
 PopupController = NodePath("MapControllers/PopUpController")
 ConnectionController = NodePath("MapControllers/ConnectionController")
+weatherController = NodePath("MapControllers/WeatherController")
 
 [node name="TileSet" type="Node2D" parent="." unique_id=1660499695]
 
@@ -71,3 +75,6 @@ script = ExtResource("7_onlkm")
 
 [node name="ConnectionController" type="Node" parent="MapControllers" unique_id=1751730548]
 script = ExtResource("9_dd3r4")
+
+[node name="WeatherController" type="Node" parent="MapControllers" unique_id=524969854]
+script = ExtResource("10_uexwh")

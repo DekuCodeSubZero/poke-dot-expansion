@@ -68,9 +68,15 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 	if Mapa != null and Mapa.mapAttributes != null:
 		var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 		if not Limite.has_point(CasillaObjetivo):
+			# Fuera del mapa: solo el player puede entrar a una conexión, y solo si el vecino lo permite.
 			if Entidad is Player and Mapa.ConnectionController != null:
-				var conn: Dictionary = Mapa.ConnectionController.ObtenerConexionEnCasilla(CasillaObjetivo)
-				if not conn.is_empty():
+				var Conn: Dictionary = Mapa.ConnectionController.ObtenerConexionEnCasilla(CasillaObjetivo)
+				if not Conn.is_empty():
+					var FlagsVecino: Dictionary = Mapa.ConnectionController.ObtenerFlagsVecino(CasillaObjetivo)
+					if FlagsVecino.is_empty():
+						return true
+					if (FlagsVecino["Bloqueo"] and not FlagsVecino["NoBloqueo"]) or FlagsVecino["Surf"]:
+						return true
 					return false
 			return true
 	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaObjetivo)

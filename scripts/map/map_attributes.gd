@@ -21,7 +21,8 @@ extends Resource
 				conn.changed.connect(emit_changed)
 		emit_changed()
 @export var mapMusic: MusicID.MapMusicID = MusicID.MapMusicID.BGM_NONE
-@export var mapWeather: String ## --para más adelante--
+@export var mapWeather: WeatherID.ID = WeatherID.ID.NONE
+@export_range(0, 9) var mapWeatherIntensidad: int = 5
 @export var mapBattleType: String ## --para más adelante--
 @export var mapWildEncounter: String ## --para más adelante--
 
