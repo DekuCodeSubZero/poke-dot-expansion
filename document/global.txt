@@ -1,7 +1,7 @@
 Globals:
-	es una clase con class_name que solo guarda constantes compartidas, no es un
-	autoload, se usa directamente como Globals.TILE_SIZE. Por ahora tiene una
-	sola, TILE_SIZE = 16, el tamaño en píxeles de una casilla, de la que
+	es una clase con class_name que solo guarda constantes compartidas, no es
+	un autoload, se usa directamente como Globals.TILE_SIZE. Por ahora tiene
+	una sola, TILE_SIZE = 16, el tamaño en píxeles de una casilla, de la que
 	dependen el movimiento por casillas, la cuadrícula y el límite del mapa.
 
 Pantalla:
@@ -16,3 +16,14 @@ Input:
 	buttonL con A, buttonR con S, buttonSelect con Backspace y buttonStart con
 	Enter. Por ahora el código solo usa las flechas (para moverse) y buttonB
 	(para correr), el resto está definido para más adelante.
+
+Autoloads:
+	el proyecto registra cinco autoloads en Project Settings, y se llaman por
+	su nombre desde cualquier script, sin instanciarlos: MusicManager (todo el
+	audio, ver core/musicmanager.txt), MapPopup (el cartel con el nombre del
+	mapa, un CanvasLayer en la capa 50), WeatherManager (el estado del clima
+	actual), WeatherRenderer (dibuja el clima, un CanvasLayer en la capa 90,
+	por encima del cartel) y MapCloud (las nubes, un Node2D con z_index 50).
+	Ninguno tiene class_name. WeatherManager, WeatherRenderer y MapCloud están
+	explicados en map/weather.txt.
+

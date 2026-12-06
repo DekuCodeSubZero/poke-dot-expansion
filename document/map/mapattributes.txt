@@ -1,31 +1,47 @@
 MapAttributes:
-	es el recurso con las propiedades editables de un mapa, es @tool y es el que
-	usa GameMap. Tiene mapName (el nombre que muestra el cartel de MapPopup),
-	mapID (MapSection.mapID), mapRegionID (MapSection.mapRegionID), mapSize
-	(Vector2i en casillas, no en píxeles) y mapMusic (MusicID.MapMusicID). El
-	mapSize hace emit_changed() en su setter y es lo que provoca que GameMap
-	redibuje el contorno y la cuadrícula. El mapMusic es la música que suena al
-	cargar el mapa: GameMap._ready llama a MusicManager.ReproducirMapa(mapMusic)
-	y con BGM_NONE se detiene la música. El mapID debe ser el mismo con el que
-	el mapa está registrado en MapSection.mapScene.
+	es el recurso con las propiedades editables de un mapa, es @tool y es el
+	que usa GameMap. Tiene mapName (el nombre que muestra el cartel de
+	MapPopup), mapID (MapSection.mapID), mapRegionID (MapSection.mapRegionID),
+	mapSize (Vector2i en casillas, no en píxeles), mapConnection
+	(Array[MapConnection], los vecinos del mapa), mapMusic
+	(MusicID.MapMusicID), mapWeather (WeatherID.ID) y mapWeatherIntensidad
+	(entero de 0 a 9, por defecto 5). El mapSize hace emit_changed() en su
+	setter y es lo que provoca que GameMap redibuje el contorno y la
+	cuadrícula. El setter de mapConnection también hace emit_changed() y
+	conecta el changed de cada MapConnection al del recurso, así editar una
+	conexión avisa a GameMap, que reconstruye la vista previa de vecinos. El
+	mapMusic es la música que suena al cargar el mapa: MapMusicController llama
+	a MusicManager.ReproducirMapa(mapMusic) y con BGM_NONE se detiene la
+	música. El mapWeather y su intensidad los lee WeatherController (ver
+	weather.txt), y con NONE el mapa no tiene clima y limpia el del mapa
+	anterior. El mapID debe ser el mismo con el que el mapa está registrado en
+	MapSection.mapScene, y ConnectionController lo usa para ignorar una
+	conexión que apunte al propio mapa.
 
 	hay un grupo de campos String marcados con "para más adelante" que todavía
-	no hacen nada: mapScripts, mapConnection, mapWeather, mapBattleType y
-	mapWildEncounter. Y las banderas bool, todas en false por defecto:
-	showLocationName, isIndoor, allowDigEscapeRope, allowFly y requiresFlash.
-	showLocationName e isIndoor ya se usan: GameMap muestra el cartel con el
-	nombre del mapa solo si showLocationName es true e isIndoor es false. Por
-	ahora mapID, mapRegionID, allowDigEscapeRope, allowFly y requiresFlash se
-	guardan pero nada los lee todavía.
+	no hacen nada: mapScripts, mapBattleType y mapWildEncounter. Y las banderas
+	bool, todas en false por defecto: showLocationName, isIndoor,
+	allowDigEscapeRope, allowFly y requiresFlash. showLocationName e isIndoor
+	ya se usan: MapPopupController muestra el cartel con el nombre del mapa
+	solo si showLocationName es true e isIndoor es false, y es lo único que
+	hace isIndoor (no apaga el clima ni las nubes). Por ahora mapRegionID,
+	allowDigEscapeRope, allowFly y requiresFlash se guardan pero nada los lee
+	todavía.
 
 MapSection:
 	es un RefCounted que solo agrupa identificadores, no se instancia. Tiene el
 	enum mapID (MAPSEC_NONE, MAPSEC_PRADO_NATAL, MAPSEC_PUEBLO_ALBA), el enum
 	mapRegionID (REGION_NONE, REGION_VALTHERION) y la constante mapScene, un
-	Dictionary que relaciona cada mapID con la ruta de su escena y es lo que usa
-	GameStart.CargarMapa para encontrarla. Por ahora solo tiene MAPSEC_NONE
-	(vacío) y MAPSEC_PRADO_NATAL, MAPSEC_PUEBLO_ALBA todavía no tiene escena y
-	si se intenta cargar CargarMapa manda un push_error. Pendiente: como mapID y
-	mapRegionID también se guardan como enteros dentro de MapAttributes,
-	conviene darles valores explícitos y seguir la misma regla de ObjEvents
-	(nunca insertar en medio, siempre agregar al final).
+	Dictionary que relaciona cada mapID con la ruta de su escena. Lo usan
+	GameStart.CargarMapa para encontrar la escena que debe cargar y
+	ConnectionController para encontrar la de cada vecino. MAPSEC_NONE tiene la
+	ruta vacía (no carga nada), MAPSEC_PRADO_NATAL apunta a
+	scenes/map/prado_natal/prado_natal.tscn y MAPSEC_PUEBLO_ALBA a
+	scenes/map/pueblo_alba/pueblo_alba.tscn, así que ya están registrados los
+	dos mapas. Un ID sin entrada en mapScene hace que CargarMapa mande un
+	push_error y que el ConnectionController ignore esa conexión. Pendiente:
+	como mapID y mapRegionID también se guardan como enteros dentro de
+	MapAttributes (y mapID dentro de MapConnection.Mapa), conviene darles
+	valores explícitos y seguir la misma regla de ObjEvents (nunca insertar en
+	medio, siempre agregar al final).
+

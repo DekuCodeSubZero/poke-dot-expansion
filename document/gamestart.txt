@@ -1,11 +1,12 @@
 GameStart:
 	es el encargado de arrancar el juego: instancia el mapa y coloca al jugador
-	en él. Usa un Node2D llamado MapContainer como almacenamiento para la escena
-	del mapa y el jugador se integra al nodo EventObj de esa escena de mapa.
-	Tiene tres exports: EscenaPlayer (el Player que ya está dentro de la escena
-	de GameStart), MapaInicial (un MapSection.mapID) y Spawn (la casilla de
-	inicio, un Vector2i en casillas y no en píxeles). En _ready convierte Spawn
-	a píxeles multiplicándolo por Globals.TILE_SIZE y llama a CargarMapa(...).
+	en él. Usa un Node2D llamado MapContainer como almacenamiento para la
+	escena del mapa y el jugador se integra al nodo EventObj de esa escena de
+	mapa. Tiene tres exports: EscenaPlayer (el Player que ya está dentro de la
+	escena de GameStart), MapaInicial (un MapSection.mapID) y Spawn (la casilla
+	de inicio, un Vector2i en casillas y no en píxeles). En _ready convierte
+	Spawn a píxeles multiplicándolo por Globals.TILE_SIZE y llama a
+	CargarMapa(...).
 
 	todo es posible gracias al método del tipo procedimiento llamado
 	CargarMapa(IDmap, PosicionDestino), que recibe un ID del MapSection y la
@@ -16,16 +17,21 @@ GameStart:
 	liberaría junto con él, y enseguida libera el mapa que estaba cargado
 	(MapaActual) con queue_free(). Tercero, busca la ruta de la escena en
 	MapSection.mapScene, si no hay ruta o el archivo no existe manda un
-	push_error con el ID y termina, por eso un ID que todavía no esté registrado
-	en mapScene (o MAPSEC_NONE) no carga nada. Cuarto, instancia la escena como
-	GameMap y la agrega a MapContainer, y en ese momento el mapa corre su propio
-	_ready, que reproduce su música y genera su borde. Quinto, busca el nodo
-	EventObj dentro del mapa y reparenta ahí al Player (si el mapa no tiene
-	EventObj el Player se queda en GameStart) le asigna la posición de destino y
-	por último le pide a su MovementController que sincronice su casilla con
-	SincronizarCasilla, para que el sistema de colisiones sepa en qué casilla
-	quedó.
+	push_error con el ID y termina, por eso un ID que todavía no esté
+	registrado en mapScene (o MAPSEC_NONE) no carga nada. Cuarto, instancia la
+	escena como GameMap y la agrega a MapContainer, y en ese momento el mapa
+	corre su propio _ready, que inicializa sus controladores (música, cartel,
+	borde, vecinos visibles y clima). Quinto, busca el nodo EventObj dentro del
+	mapa y reparenta ahí al Player (si el mapa no tiene EventObj el Player se
+	queda en GameStart) le asigna la posición de destino y por último le pide a
+	su MovementController que sincronice su casilla con SincronizarCasilla,
+	para que el sistema de colisiones sepa en qué casilla quedó.
 
-	CargarMapa ya está pensado para cambiar de mapa porque libera el anterior y
-	conserva al Player, pero por ahora solo se usa una vez al iniciar, todavía
-	no hay transiciones entre mapas.
+	CargarMapa también es el método que cambia de mapa, porque libera el
+	anterior y conserva al Player. Además de la llamada inicial de _ready, la
+	llama el ConnectionController (IntentarCambiarPorCasilla) cuando el Player
+	termina un paso fuera de su mapa, dentro de una conexión, con el ID del
+	vecino y la casilla equivalente en píxeles (ver map/conexiones.txt). Para
+	que el ConnectionController lo encuentre, GameStart se agrega en su _ready
+	al grupo "game_start".
+

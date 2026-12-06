@@ -3,17 +3,19 @@ Funciona:
 	de caminar en las cuatro direcciones y sin parpadeo entre casillas. Vista
 	previa en el editor del gráfico y la sombra de cualquier personaje al
 	cambiarlos en el Inspector. Carga de un mapa desde GameStart con el Player
-	colocado en la casilla de inicio. En el editor, el mapa muestra su contorno,
-	su cuadrícula y avisos de tiles fuera de rango. En juego, el mapa reproduce
-	su música y genera el borde repetido a partir del patrón de Behaviour/Borde.
-	El sistema de audio (BGM, ME y SE) con sus buses. NPC con comportamientos
+	colocado en la casilla de inicio. En el editor, el mapa muestra su
+	contorno, su cuadrícula, avisos de tiles fuera de rango y una vista previa
+	de sus mapas vecinos. En juego, el mapa inicializa sus controladores:
+	reproduce su música, muestra el cartel, genera el borde repetido a partir
+	del patrón de Behaviour/Borde, dibuja a sus vecinos y aplica su clima. El
+	sistema de audio (BGM, ME y SE) con sus buses. NPC con comportamientos
 	propios (quedarse mirando en una o varias direcciones, rotar y caminar al
 	azar dentro de un rango) que se configuran con un NpcData. Cartel con el
 	nombre del mapa y la hora al entrar (MapPopup) en los mapas que lo piden.
 	Herramienta del editor que alinea los ObjEvents a la cuadrícula, marca su
 	casilla y avisa si quedan fuera del mapa. Colisiones entre entidades: el
-	Player y los NPC no pueden entrar a una casilla ocupada o reservada por otra
-	entidad, se voltean hacia ella, y el Player reproduce un golpe
+	Player y los NPC no pueden entrar a una casilla ocupada o reservada por
+	otra entidad, se voltean hacia ella, y el Player reproduce un golpe
 	(SE_PLAYER_BUMP) al chocar. Colisión con el mapa a partir de la capa
 	Behaviour/Collision (límites del mapa, tiles de bloqueo) y niveles de piso
 	con puentes y rampas, donde una entidad sobre un puente y otra debajo no
@@ -23,25 +25,40 @@ Funciona:
 	el sitio al tocar una dirección distinta, reintento del paso mientras se
 	mantiene la tecla contra un obstáculo, y cambio al gráfico de correr (según
 	ObjEvents.owVariantes) mientras el personaje corre, con la animación
-	sincronizada a la velocidad del paso.
+	sincronizada a la velocidad del paso. Dos mapas (Prado Natal y Pueblo Alba)
+	conectados por el este y el oeste: el Player camina de uno a otro,
+	GameStart.CargarMapa cambia el mapa sin que se note el corte, el vecino se
+	ve pegado al mapa actual y se respeta su colisión. Clima por mapa (lluvia,
+	lluvia fuerte, tormenta con rayos, nieve, granizo, ventisca, tormenta de
+	arena, niebla y sol) con intensidad de 0 a 9, dibujado por el
+	WeatherRenderer, y nubes decorativas (MapCloud).
 
 Pendiente:
-	Surf: los tiles de Surf bloquean el paso mientras no exista el surf. Gráfico
-	de correr de Kaida (OBJ_KAIDA_RUN no tiene png ni entrada en owGraphics,
-	mientras tanto Kaida corre con su gráfico normal). Usar los estados UI y
-	SCRIPT, que nadie activa todavía (entrar a ellos con la entidad a medio paso
-	la deja parada entre casillas). Que el giro en el sitio y el sonido de
-	choque sean opciones del StatesController en vez de comprobar si la entidad
-	es el Player. Interacción con los NPC (hablarles) y el comportamiento PLAYER
-	de ObjEventMovement, que no tiene entrada en ningún diccionario. Segundo
-	mapa: MAPSEC_PUEBLO_ALBA está en el enum pero no tiene escena ni entrada en
-	mapScene. Transiciones entre mapas y mapConnection. Los campos de
-	MapAttributes marcados para más adelante, las banderas allowDigEscapeRope,
-	allowFly y requiresFlash, mapID y mapRegionID, y charID, charName, charMoney
-	y charParty de CharacterGame, que se guardan pero nada los lee. Tipar
+	Surf: los tiles de Surf bloquean el paso mientras no exista el surf.
+	Gráfico de correr de Kaida (OBJ_KAIDA_RUN no tiene png ni entrada en
+	owGraphics, mientras tanto Kaida corre con su gráfico normal). Usar los
+	estados UI y SCRIPT, que nadie activa todavía (entrar a ellos con la
+	entidad a medio paso la deja parada entre casillas). Que el giro en el
+	sitio y el sonido de choque sean opciones del StatesController en vez de
+	comprobar si la entidad es el Player. Interacción con los NPC (hablarles) y
+	el comportamiento PLAYER de ObjEventMovement, que no tiene entrada en
+	ningún diccionario. Puertas, warps y transiciones a interiores: hoy solo se
+	cambia de mapa caminando por el borde y solo lo hace el Player. Ningún mapa
+	usa todavía las conexiones NORTE y SUR ni el Offset de MapConnection. Los
+	campos de MapAttributes marcados para más adelante (mapScripts,
+	mapBattleType y mapWildEncounter), las banderas allowDigEscapeRope,
+	allowFly y requiresFlash, mapRegionID, y charID, charName, charMoney y
+	charParty de CharacterGame, que se guardan pero nada los lee. Tipar
 	charParty y bag cuando existan las clases del Pokémon y del objeto.
 	ReproducirBatalla y ReproducirEfectoMusical existen pero nadie los llama
 	todavía (ReproducirSe solo lo usa el golpe del Player). Valores explícitos
-	en los enums de MapSection, MusicID y ObjEventMovement. Proteger
-	MapPopup.IniciarPopUp contra llamadas seguidas. Ajustes de project.godot:
-	escena principal y tamaño de ventana.
+	en los enums de MapSection, MusicID, ObjEventMovement, WeatherID y
+	MapConnection.DireccionConexion. Proteger MapPopup.IniciarPopUp contra
+	llamadas seguidas. Ajustes de project.godot: escena principal y tamaño de
+	ventana. Clima y nubes: el cambio de clima no tiene fundido (WeatherManager
+	marca la transición pero el WeatherRenderer cambia de golpe), el clima y
+	las nubes no distinguen interiores (isIndoor solo afecta al cartel y nadie
+	llama a MapCloud.EstablecerExterior), WeatherController.Activar no
+	encuentra al GameMap porque el controlador cuelga de MapControllers, y
+	WeatherData.SalpicarTexturas no se usa. La caché de tamaño y colisión de
+	vecinos del ConnectionController no se invalida sola.

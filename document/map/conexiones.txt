@@ -1,0 +1,97 @@
+MapConnection:
+	es un Resource que describe a un vecino del mapa. Tiene Direccion (el enum
+	DireccionConexion con NORTE, SUR, ESTE y OESTE, el lado del mapa en el que
+	queda el vecino), Mapa (un MapSection.mapID, el vecino) y Offset (un
+	Vector2i en casillas que desplaza al vecino respecto a la alineación por
+	defecto). Sus tres setters hacen emit_changed(). Se asignan en el arreglo
+	mapConnection del MapAttributes, que reemite el changed de cada conexión,
+	así editar una en el Inspector actualiza la vista previa del mapa. Igual
+	que los demás enums, Direccion y Mapa se guardan como enteros dentro de los
+	.tscn (Direccion = 2, ESTE, en prado_natal.tscn, y Direccion = 3, OESTE, en
+	pueblo_alba.tscn), y DireccionConexion todavía no tiene valores explícitos.
+	Cada mapa declara sus propias conexiones: Prado Natal conecta con Pueblo
+	Alba por el este y Pueblo Alba con Prado Natal por el oeste, la de vuelta
+	no se crea sola.
+
+MapConnectionController:
+	es un script @tool que sabe dónde queda cada vecino, lo dibuja y cambia de
+	mapa cuando el Player llega a él. Guarda Mapa, ContenedorPreview,
+	CacheConexiones (un Dictionary por conexión con MapaID, Origen, Tamano,
+	Rect y Colision) y la bandera _Actualizando, que evita que InicializarMapa
+	se llame a sí mismo mientras trabaja. Tiene además dos cachés static,
+	CacheTamanos y CacheColision, con el tamaño y la colisión de cada vecino
+	por mapID.
+
+	InicializarMapa(NuevoMapa) reconstruye la caché con _ReconstruirCache() y
+	dibuja con ActualizarConexiones(). _ReconstruirCache() recorre
+	mapConnection y salta las conexiones nulas, las que tienen MAPSEC_NONE, las
+	que apuntan al propio mapa (compara con mapAttributes.mapID) y las de un
+	vecino sin escena registrada en MapSection.mapScene o con tamaño cero. Para
+	el resto calcula el Origen del vecino con CalcularOrigenConexion, una
+	función static que parte de la esquina superior izquierda del mapa actual
+	(casilla 0, 0) y pone al vecino en (0, -alto del vecino) si es NORTE, en
+	(0, alto actual) si es SUR, en (ancho actual, 0) si es ESTE y en (-ancho
+	del vecino, 0) si es OESTE, y al final suma el Offset. El Rect de la
+	conexión es ese origen más el tamaño del vecino, en casillas del mapa
+	actual.
+
+	_ObtenerDatosVecino(ID) devuelve el tamaño y la colisión de un vecino. Si
+	ya están en las cachés los usa, y si no carga la escena y la instancia sin
+	add_child (así no corre su _ready ni se llama otra vez a InicializarMapa),
+	lee el mapSize de su mapAttributes, extrae la colisión con _ExtraerColision
+	(recorre las celdas usadas de su capa Behaviour/Collision y guarda por
+	casilla Bloqueo, NoBloqueo, CambiarNvPiso, Surf y NvPiso) y libera la
+	instancia. Las cachés nunca se vacían solas: en el editor, un cambio de
+	mapSize o de colisión en el vecino puede no verse en la vista previa de
+	este mapa hasta que se recargue el script o el proyecto.
+
+	para mostrar al vecino, ActualizarConexiones() borra la vista anterior y
+	crea un Node2D llamado ConexionesVisuales con z_index -2, por encima del
+	borde generado (-3) y por debajo de los tiles, y con un 75% de opacidad
+	solo en el editor. Por cada conexión, InstanciarVecinoVisual instancia la
+	escena del vecino, duplica solo su contenedor TileSet (las capas de tiles,
+	sin entidades, sin colisión y sin scripts), lo llama Vecino_<MAPSEC> y lo
+	coloca en Origen por Globals.TILE_SIZE. Como esos nodos no tienen owner no
+	se guardan en la escena. En juego es lo que permite ver el mapa de al lado
+	pegado al actual mientras se camina hacia él, y en el editor sirve para
+	alinear los dos mapas con el Offset.
+
+	para el cambio de mapa hay tres métodos. ObtenerConexionEnCasilla(Casilla)
+	busca la conexión cuyo Rect contiene la casilla y regresa un Dictionary con
+	MapaID y CasillaLocal (la casilla menos el Origen, o sea la misma casilla
+	vista desde el vecino), o uno vacío si no hay.
+	ObtenerFlagsVecino(CasillaMundo) regresa las flags de colisión de esa
+	casilla en el vecino, un Dictionary vacío si no pertenece a ninguna
+	conexión y, si pertenece pero el vecino no tiene tile de colisión ahí,
+	flags de bloqueo total: en un vecino una casilla sin tile cuenta como no
+	caminable, al contrario que en el mapa propio.
+	IntentarCambiarPorCasilla(Casilla) regresa false si el mapa no tiene
+	atributos, si la casilla está dentro del mapa o si no pertenece a una
+	conexión, y si pertenece busca a GameStart en el grupo "game_start" y le
+	llama CargarMapa(MapaID, CasillaLocal por TILE_SIZE).
+
+Como cruza el Player de un mapa a otro:
+	1) el Player intenta dar un paso hacia afuera del mapa.
+	CollisionController.HayColisionMapa deja pasar solo al Player, y solo si la
+	casilla pertenece a una conexión y el tile del vecino en esa casilla no es
+	de Bloqueo sin NoBloqueo ni de Surf. Los NPC y cualquier casilla fuera de
+	las conexiones siempre bloquean.
+	2) al terminar el paso, el MovementController deja la CasillaActual del
+	Player fuera de mapSize.
+	3) Player._ChequearConexionMapa, que corre al final de cada
+	physics_process, lo detecta y llama a IntentarCambiarPorCasilla.
+	4) GameStart.CargarMapa libera el mapa actual, instancia el vecino y
+	reparenta al Player en su EventObj, en la casilla equivalente. Esa casilla
+	es la misma que ya se veía en la vista previa, por eso el cambio no mueve
+	al Player en pantalla. SincronizarCasilla vuelve a fijar su casilla y su
+	nivel de piso, y el nuevo mapa corre sus controladores (música, cartel,
+	borde, vecinos y clima).
+
+Limitaciones:
+	de un vecino solo se dibujan los tiles, sus NPC no se ven hasta cruzar. Los
+	niveles de piso no se revisan al entrar a un vecino. Para que el Player
+	pueda entrar por una casilla del vecino, esa casilla debe tener un tile de
+	colisión que no sea de Bloqueo ni de Surf (por ejemplo el de la columna 2
+	de la fila de arriba del atlas, que no trae datos), porque sin tile cuenta
+	como bloqueada. Ningún mapa usa todavía NORTE, SUR ni Offset, así que esos
+	caminos no están probados.

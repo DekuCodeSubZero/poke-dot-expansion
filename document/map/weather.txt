@@ -1,0 +1,138 @@
+Clima:
+	el clima de un mapa se define en su MapAttributes con mapWeather (un
+	WeatherID.ID) y mapWeatherIntensidad (de 0 a 9, por defecto 5). El sistema
+	tiene seis piezas: WeatherID (los ids), WeatherData (los datos de un
+	clima), WeatherCatalog (arma los WeatherData), WeatherController (el nodo
+	del mapa que lo aplica), WeatherManager (autoload con el estado actual) y
+	WeatherRenderer (autoload que lo dibuja). Las texturas están en
+	res://graphics/weather/. El clima solo se ve corriendo el juego, el editor
+	no tiene vista previa.
+
+WeatherID y WeatherData:
+	WeatherID es una clase con class_name que extiende Object y solo trae el
+	enum ID: NONE, RAIN, HEAVY_RAIN, STORM, SNOW, HAIL, BLIZZARD, SANDSTORM,
+	FOG y SUN. Igual que los otros enums de ids se guarda como entero dentro de
+	MapAttributes y todavía no tiene valores explícitos, por eso los climas
+	nuevos se agregan siempre al final.
+
+	WeatherData es un Resource con lo necesario para dibujar un clima: Id,
+	category (el enum Category: NONE, RAIN, SNOW, SAND, FOG y SUN), las
+	partículas (ParticulaTexturas, ParticulaDelta en píxeles por segundo,
+	ParticulaOpacidadDelta y MaxParticulas, por defecto 40), el overlay de
+	tiles (TileTexturas y TileDelta), el Tono de pantalla (un Color) y los
+	extras TieneRayo y SalpicarTexturas. SalpicarTexturas hoy no se usa: la
+	salpicadura de la lluvia sale de la última textura de ParticulaTexturas.
+
+WeatherCatalog:
+	es una clase con class_name que extiende Object y no se instancia.
+	ObtenerDatos(ID) regresa el WeatherData de un id, armado en _Build con un
+	match y guardado en una caché static. RAIN usa rain_1 a rain_4, HEAVY_RAIN
+	y STORM usan storm_1 a storm_4 con gotas más rápidas (STORM además tiene
+	TieneRayo), SNOW y HAIL usan hail_1 a hail_3 (con distinta velocidad y
+	tono), BLIZZARD usa blizzard_1 a blizzard_4 más el overlay blizzard_tile,
+	SANDSTORM usa sandstorm_1 a sandstorm_4 más sandstorm_tile con un tono
+	rojizo, FOG no tiene partículas y solo desliza el overlay fog_tile, y SUN
+	tampoco tiene partículas y solo pone un tono amarillo. Todos los climas con
+	partículas tienen MaxParticulas en 60. _CargarTexto carga cada png o manda
+	un push_warning si no existe, y al final se quitan las texturas nulas de
+	las dos listas, así un archivo que falte no rompe nada.
+
+WeatherController:
+	es un Node dentro de MapControllers. Su InicializarMapa(Mapa) llama a
+	Aplicar con los MapAttributes del mapa, que toma mapWeatherIntensidad (si
+	el clima no es NONE y la intensidad es 0 o menos usa INTENSIDAD_DEFECTO,
+	que es 5) y llama a WeatherManager.AplicarWeather(mapWeather, Intensidad,
+	true). Un mapa con NONE limpia el clima del mapa anterior. Tiene además un
+	método Activar() que busca al GameMap con get_parent(), pero el controlador
+	cuelga de MapControllers y no del GameMap, así que en esa estructura no lo
+	encuentra y no hace nada. Nadie lo llama hoy.
+
+WeatherManager:
+	es un autoload sin class_name que guarda el clima actual y su intensidad
+	pero no dibuja nada. Tiene las señales WeatherCambio(ViejoID, NuevoID) y
+	WeatherIntensidad(ViejoValor, NuevoValor). AplicarWeather(ID, Intensidad,
+	Fade) limita la intensidad entre 0 y 9, la pone en 0 si el id es NONE, no
+	hace nada si ya está ese clima con esa intensidad y no hay una transición
+	en curso, y si no guarda el estado, marca EsTransicion cuando Fade es true
+	y el id cambió, emite WeatherCambio y, si cambió la intensidad,
+	WeatherIntensidad. Por eso pasar entre dos mapas con el mismo clima no lo
+	reinicia. LimpiarWeather(Fade) es AplicarWeather con NONE, y
+	NotificarTransicionFinalizada() cierra la transición. También tiene
+	ObtenerCurrentID(), ObtenerCurrentIntensidad() y EsTransicion().
+
+WeatherRenderer:
+	es un autoload sin class_name, un CanvasLayer en la capa 90 con
+	PROCESS_MODE_ALWAYS. En _ready crea tres hijos: WeatherTone (un ColorRect a
+	pantalla completa para el tono), Particles y Tiles, además de una piscina
+	de 60 Sprite2D para las partículas (MAX_PARTICULAS), y se conecta a las dos
+	señales del WeatherManager. Cuando cambia el clima pide los datos al
+	WeatherCatalog y reconfigura tono, partículas y tiles. Aunque el manager
+	marca la transición, el renderer cambia de golpe y llama enseguida a
+	NotificarTransicionFinalizada, así que todavía no hay fundido.
+
+	la intensidad define cuántas partículas se ven: int((Intensidad + 1) * 60 /
+	10), limitado a 60, así que 9 muestra 60 y 5 muestra 36 (y 0 si no hay
+	clima o el clima no tiene partículas). Los tiles del overlay se ven con
+	cualquier intensidad mayor que 0, sin escalar su opacidad. El tono toma el
+	Color del WeatherData: sus canales r, g y b se convierten con 0.5 + canal *
+	0.5 (así un valor negativo oscurece y uno positivo aclara) y su alfa es el
+	valor absoluto de Tono.a por Intensidad / 9, con un tope de 0.55.
+
+	cada partícula nace en una posición aleatoria sobre la pantalla (a la
+	derecha si la dirección es más horizontal que vertical, como en la
+	ventisca, la tormenta de arena, la lluvia fuerte y la tormenta), con una
+	vida calculada según su velocidad, se mueve con ParticulaDelta por delta y
+	se reinicia al salir de pantalla, al agotar su vida o si su alfa baja de
+	0.25. En nieve y ventisca se agrega una ondulación aleatoria. En la
+	categoría RAIN los índices impares no son gotas sino salpicaduras: usan la
+	última textura, aparecen en puntos aleatorios de la pantalla, duran entre
+	0.3 y 0.5 segundos y solo se ven en los últimos 0.2. Los tiles del overlay
+	son una cuadrícula de Sprite2D con la primera de TileTexturas
+	(ceil(viewport / tile) más 2 por eje) que se desplaza con TileDelta y se
+	envuelve.
+
+	para que el clima parezca fijo al mundo, ConsumirDeltaCamara mide cuánto se
+	movió la cámara (por su zoom) y se lo resta a las partículas y a los tiles.
+	Si el salto es mayor que MAX_PUEDE_PASAR (48 píxeles, como al cambiar de
+	mapa) lo ignora. Si el WeatherData tiene TieneRayo y la intensidad es mayor
+	que 0, cada 0.5 a 6 segundos hace un destello: sube el alfa del tono a 0.75
+	en 0.05 segundos y lo regresa a su valor base en 0.2. El tamaño de pantalla
+	se lee una sola vez en _ready (480x320).
+
+MapCloud:
+	es un autoload (map_cloud.gd, sin class_name), un Node2D con z_index 50 y
+	z_as_relative en false, que dibuja nubes decorativas en el mundo, no en la
+	pantalla, por eso se mueven con la cámara. Usa la textura
+	res://graphics/weather/clouds.png y tres regiones de 128x128 de ella. Cada
+	nube es un Sprite2D con una región, una escala entre 0.6 y 1.0, un brillo y
+	una opacidad que salen de ColorBaseNubes (alfa 0.27) y una velocidad hacia
+	la izquierda entre VelocidadMin (1.5) y VelocidadMax (4.0) píxeles por
+	segundo, guardada en el metadato velocidad.
+
+	un Timer crea una nube nueva cada TiempoCreacion (1.8 segundos) hasta
+	MaximoNubesActivas (20), y la primera vez que hay cámara crea
+	NubesIniciales (8). Una nube solo nace en un anillo alrededor de la vista:
+	dentro de MargenActiva (300 píxeles) pero fuera de MargenVisible (32
+	píxeles), y a una distancia mínima de las demás (SeparacionMinimaX 60 y
+	SeparacionMinimaY 40, basta con cumplirla en uno de los dos ejes). Se hacen
+	hasta 30 intentos al azar y si no hay sitio no nace. Cuando una nube sale
+	del anillo, por ejemplo porque el jugador se alejó o cambió de mapa, se
+	reubica en otro sitio libre en vez de borrarse, una por frame. Cada 0.25
+	segundos _EvitarAlcance iguala la velocidad de una nube rápida que se
+	acerca a una lenta, para que no se junten.
+
+	EstablecerExterior(EsExterior) está pensada para apagar las nubes en los
+	interiores: Desactivar() pausa el timer y baja la opacidad a 0 en
+	DuracionTransicion (0.8 segundos) sin borrar las nubes, y Activar() hace lo
+	contrario. Hoy nadie la llama, así que las nubes aparecen en todos los
+	mapas.
+
+Como poner clima a un mapa:
+	1) en el MapAttributes del mapa elegir mapWeather (RAIN, STORM, SNOW...).
+	2) elegir mapWeatherIntensidad de 0 a 9. Con un clima distinto de NONE y
+	una intensidad de 0, WeatherController usa 5.
+	3) comprobar que el GameMap tenga asignado el export weatherController (los
+	mapas heredados de map_base ya lo traen) y correr el juego para verlo.
+	4) para un clima nuevo, agregar el id AL FINAL del enum de WeatherID, armar
+	su WeatherData en el match de WeatherCatalog._Build y poner sus png en
+	graphics/weather/.

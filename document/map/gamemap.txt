@@ -1,8 +1,8 @@
 GameMap:
 	Se encarga de dar identidad a una escena, convirtiéndola de una escena
-	genérica en un mapa jugable. Hace uso del recurso MapAttributes para definir
-	sus propiedades editables y ejecuta herramientas visuales exclusivas del
-	editor (Engine.is_editor_hint()).
+	genérica en un mapa jugable. Hace uso del recurso MapAttributes para
+	definir sus propiedades editables y ejecuta herramientas visuales
+	exclusivas del editor (Engine.is_editor_hint()).
 
 	En primer lugar, escucha los cambios de MapAttributes mediante su señal
 	"changed" (conectada a CambioEnAtributos desde el setter de mapAttributes).
@@ -13,28 +13,30 @@ GameMap:
 	guarda en la escena. Su _draw() traza el contorno exterior del mapa según
 	mapSize y Globals.TILE_SIZE, y solo se vuelve a dibujar cuando algo cambia:
 	CambioEnAtributos reinicia la firma de estado, pide redibujar con
-	_redibujar_grilla() y refresca los avisos de configuración.
+	_redibujar_grilla() y refresca los avisos de configuración. Si el mapa
+	tiene un ConnectionController, en el editor también le pide que reconstruya
+	la vista previa de los mapas vecinos (ver conexiones.txt).
 
 	En segundo lugar, vigila en _process() los nodos TileMapLayer ubicados
 	dentro del contenedor hijo "TileSet". La función auxiliar _obtener_capas()
 	devuelve solo los hijos que realmente son TileMapLayer (cualquier otro nodo
-	que haya en el contenedor se ignora), y _obtener_limite() arma el Rect2i del
-	mapa a partir de mapSize. Para no trabajar de más, _process calcula una
+	que haya en el contenedor se ignora), y _obtener_limite() arma el Rect2i
+	del mapa a partir de mapSize. Para no trabajar de más, _process calcula una
 	firma (el hash de mapSize combinado con el get_used_rect de cada capa y la
-	posición de cada ObjEvent) y solo si cambió respecto a la anterior actualiza
-	los avisos de configuración y redibuja la grilla.
+	posición de cada ObjEvent) y solo si cambió respecto a la anterior
+	actualiza los avisos de configuración y redibuja la grilla.
 
 	Las celdas fuera de rango ya no se borran solas. Si el área pintada de
 	alguna capa sobresale del límite del mapa, _get_configuration_warnings()
-	muestra el triángulo amarillo en el árbol de escena con el nombre de la capa
-	afectada (también avisa si falta el MapAttributes o si mapSize no es mayor
-	que cero en X e Y). Para borrar hay un botón en el Inspector, "Limpiar tiles
-	fuera del mapa" (@export_tool_button), que ejecuta
+	muestra el triángulo amarillo en el árbol de escena con el nombre de la
+	capa afectada (también avisa si falta el MapAttributes o si mapSize no es
+	mayor que cero en X e Y). Para borrar hay un botón en el Inspector,
+	"Limpiar tiles fuera del mapa" (@export_tool_button), que ejecuta
 	_limpiar_todos_los_tiles() como método orquestador y _limpiar_capa() como
 	función auxiliar, esta última usa erase_cell() sobre cada celda fuera de
 	rango, devuelve cuántas borró y al final se imprime el total en la consola.
-	Es destructivo y no se puede deshacer con Ctrl+Z, por eso solo ocurre cuando
-	se pulsa el botón y ya no al cambiar mapSize.
+	Es destructivo y no se puede deshacer con Ctrl+Z, por eso solo ocurre
+	cuando se pulsa el botón y ya no al cambiar mapSize.
 
 	Dentro del _draw() de GrillaEditor, además del contorno, se traza una
 	cuadrícula interna de 16x16 píxeles (Globals.TILE_SIZE) usando dos bucles
@@ -46,10 +48,10 @@ GameMap:
 	estar siempre en la esquina de una casilla, si no, todos sus pasos quedan
 	desfasados. Para esto ObtenerObjEvents() devuelve los hijos de EventObj,
 	CeldaDe(pos) convierte una posición en píxeles a la casilla del mapa y
-	PosicionAlineada(pos) la redondea a la casilla más cercana con snapped(). El
-	export AlinearObjEventsEnEditor (activo por defecto) hace que _process llame
-	a _alinear_obj_events(), que corrige la posición de cada ObjEvent que no
-	esté alineado, así que en el editor un NPC solo puede quedar en casillas
+	PosicionAlineada(pos) la redondea a la casilla más cercana con snapped().
+	El export AlinearObjEventsEnEditor (activo por defecto) hace que _process
+	llame a _alinear_obj_events(), que corrige la posición de cada ObjEvent que
+	no esté alineado, así que en el editor un NPC solo puede quedar en casillas
 	completas, ya sea que se arrastre o que se escriba la posición en el
 	Inspector (145 pasa a 144). Si se desactiva, el botón "Alinear ObjEvents a
 	la cuadrícula" hace lo mismo una sola vez y el aviso de configuración marca
@@ -64,35 +66,28 @@ GameMap:
 	_get_configuration_warnings() agrega un aviso con el nombre del nodo y su
 	casilla cuando alguno se sale de mapSize. Si el ObjEvent es una Entity con
 	un NvPisoInicial de 0 o más, GrillaEditor también escribe su nivel en la
-	casilla (por ejemplo N12), en blanco o en naranja si es de puente (mayor que
-	UMBRAL_PUENTE), y ese valor cuenta en la firma de estado para que el texto
-	se actualice al cambiarlo.
+	casilla (por ejemplo N12), en blanco o en naranja si es de puente (mayor
+	que UMBRAL_PUENTE), y ese valor cuenta en la firma de estado para que el
+	texto se actualice al cambiarlo.
 
-	Ya en juego (fuera del editor), _ready() reproduce la música del mapa con
-	MusicManager.ReproducirMapa(mapAttributes.mapMusic), muestra el cartel con
-	el nombre del mapa con MapPopup.IniciarPopUp(mapAttributes.mapName) solo si
-	showLocationName es true e isIndoor no lo es (sin esperar a que el cartel
-	termine) y llama a GenerarBordeInfinito(), que rellena con un patrón
-	repetido todo lo que queda fuera del mapa. El patrón se dibuja a mano en la
-	capa Behaviour/Borde (hoy un bloque de 2x2 casillas) y esa capa se oculta al
-	iniciar, solo sirve de molde. Se crea una capa nueva, BordeGenerado, con el
-	mismo tile_set y z_index, y se recorren todas las celdas desde -MARGEN_BORDE
-	hasta el tamaño del mapa más MARGEN_BORDE (12 casillas, suficiente porque
-	con el zoom de 2 la cámara muestra 15x10 casillas, es decir, 7.5 y 5 hacia
-	cada lado desde el jugador). Las celdas dentro del mapa se saltan con
-	has_point, y para las de afuera se busca la celda equivalente del patrón con
-	posmod(x, ancho) y posmod(y, alto), cada eje con su propia coordenada, y se
-	copian su source id, sus atlas coords y su alternative. Como se usa posmod y
-	no un simple residuo, también funciona con coordenadas negativas, que es
-	justo la zona de afuera hacia arriba y hacia la izquierda. Si el patrón no
-	tiene celdas pintadas (get_used_rect sin área) no se genera nada, y el borde
-	solo existe mientras corre el juego, en el editor no se ve.
+	Ya en juego (fuera del editor), _ready() ya no hace el trabajo por su
+	cuenta: si el mapa tiene mapAttributes llama a
+	_inicializar_controladores(), que le pasa el mapa con InicializarMapa(self)
+	a cada controlador asignado en el grupo de exports Controladores, en este
+	orden: MusicController (música), PopupController (cartel con el nombre),
+	BorderController (borde repetido), ConnectionController (vecinos visibles y
+	cambio de mapa) y weatherController (clima). Un controlador sin asignar se
+	salta. Lo que hace cada uno está en mapcontrollers.txt, conexiones.txt y
+	weather.txt.
 
 	La escena base (map_base.tscn) tiene un nodo raíz Map con el script GameMap
 	y estos hijos: TileSet (un Node2D contenedor, no confundir con la clase
 	TileSet) con cinco TileMapLayer, Tile0, Tile1 y Tile2 quedan por debajo de
 	las entidades, Tile3 (z_index 10) y Tile4 (z_index 11) por encima de ellas
 	ya que el Player tiene z_index 2; Behaviour, con las capas Borde (el patrón
-	del borde) y Collision; y dos contenedores vacíos para más adelante:
-	EventObj y Trigger. Por ahora el Player se mete dentro de EventObj al cargar
-	el mapa.
+	del borde) y Collision; EventObj, donde viven los NPC y donde se mete el
+	Player al cargar el mapa; Trigger, un contenedor vacío para más adelante; y
+	MapControllers, con un nodo por controlador (MusicController,
+	BorderController, PopUpController, ConnectionController y
+	WeatherController).
+

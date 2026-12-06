@@ -3,66 +3,96 @@ Como agregar un mapa:
 	MapSection (y si es de una región nueva, REGION_<NOMBRE> al final de
 	mapRegionID).
 	2) crear una escena heredada de scenes/map/map_base.tscn y guardarla en
-	scenes/map/<nombre>/<nombre>.tscn, como prado_natal.
-	3) registrar la ruta de esa escena en el diccionario mapScene de MapSection,
-	con el id del paso 1.
-	4) en el nodo raíz Map crear un MapAttributes nuevo en el export mapAttributes
-	(que sea propio del mapa, no el de map_base) y llenar mapName, mapID (el del
-	paso 1), mapRegionID, mapSize (en casillas) y mapMusic, y activar
-	showLocationName si quieres que aparezca el cartel con el nombre al entrar (con
-	isIndoor en false).
-	5) pintar los tiles en Tile0 a Tile4 dentro del contorno verde, lo que quede
-	fuera del mapSize muestra un triángulo amarillo en el árbol de escena y se puede
-	borrar con el botón "Limpiar tiles fuera del mapa" del Inspector.
-	6) dibujar el patrón del borde en Behaviour/Borde (por ejemplo un bloque de 2x2),
-	sin patrón no se genera borde.
-	7) para probarlo, poner el id en MapaInicial y la casilla en Spawn del nodo GameStart
-	de game_start.tscn y correr esa escena.
+	scenes/map/<nombre>/<nombre>.tscn, como prado_natal o pueblo_alba. Ya trae
+	los controladores del mapa en el nodo MapControllers.
+	3) registrar la ruta de esa escena en el diccionario mapScene de
+	MapSection, con el id del paso 1. Esta entrada también la usa el
+	ConnectionController para encontrar al mapa cuando es vecino de otro.
+	4) en el nodo raíz Map crear un MapAttributes nuevo en el export
+	mapAttributes (que sea propio del mapa, no el de map_base) y llenar
+	mapName, mapID (el del paso 1), mapRegionID, mapSize (en casillas) y
+	mapMusic, y activar showLocationName si quieres que aparezca el cartel con
+	el nombre al entrar (con isIndoor en false). Si quieres clima, ver "Como
+	poner clima a un mapa" en weather.txt.
+	5) pintar los tiles en Tile0 a Tile4 dentro del contorno verde, lo que
+	quede fuera del mapSize muestra un triángulo amarillo en el árbol de escena
+	y se puede borrar con el botón "Limpiar tiles fuera del mapa" del
+	Inspector.
+	6) dibujar el patrón del borde en Behaviour/Borde (por ejemplo un bloque de
+	2x2), sin patrón no se genera borde.
+	7) pintar la colisión en Behaviour/Collision y, si el mapa se conecta con
+	otro, seguir "Como conectar dos mapas".
+	8) para probarlo, poner el id en MapaInicial y la casilla en Spawn del nodo
+	GameStart de game_start.tscn y correr esa escena.
+
+Como conectar dos mapas:
+	1) en el MapAttributes de cada uno de los dos mapas agregar un elemento a
+	mapConnection (un MapConnection nuevo y propio). Cada mapa declara la suya,
+	la de vuelta no se crea sola.
+	2) en cada conexión elegir Mapa (el vecino, un id que ya esté en mapScene)
+	y Direccion (el lado de este mapa en el que queda el vecino): por ejemplo
+	ESTE en un mapa y OESTE en el otro.
+	3) usar Offset (en casillas) si los dos mapas no tienen el mismo alto o
+	ancho. Con (0, 0) un vecino del este o del oeste queda alineado por su
+	esquina superior y uno del norte o del sur por su esquina izquierda.
+	4) el vecino aparece en el editor, semitransparente, detrás de los tiles
+	del mapa. Si no aparece, revisar que esté registrado en mapScene, que su
+	mapSize sea mayor que cero y que su mapID sea distinto del de este mapa.
+	5) en Behaviour/Collision del vecino, dejar en la franja de entrada un tile
+	que no sea de Bloqueo ni de Surf. Una casilla del vecino sin tile cuenta
+	como bloqueada, y el Player no podría pasar.
+	6) correr el juego y caminar hacia el borde: al terminar el paso fuera del
+	mapa, GameStart.CargarMapa carga el vecino. Los detalles están en
+	conexiones.txt.
 
 Como agregar musica o un efecto de sonido:
 	1) poner el archivo .ogg en la carpeta que le toca: res://sfx/bgm/ para
 	música de mapa y de batalla, res://sfx/me/ para los jingles y res://sfx/se/
 	para los efectos de sonido.
 	2) agregar el id AL FINAL del enum que corresponda en MusicID (MapMusicID,
-	BattleMusicID, MusicEffectID o SoundEffectID), aunque quede fuera de su grupo,
-	para no mover los números de los ids ya guardados.
+	BattleMusicID, MusicEffectID o SoundEffectID), aunque quede fuera de su
+	grupo, para no mover los números de los ids ya guardados.
 	3) agregar el id y la ruta en el diccionario de ese enum (MAP_MUSIC_PATH,
-	BATTLE_MUSIC_PATH, MUSIC_EFFECT_PATH o SOUND_EFFECT_PATH), copiando el nombre
-	del archivo tal cual.
-	4) usarlo: la música de un mapa se elige en el campo mapMusic de su MapAttributes,
-	y desde código se llama a MusicManager.ReproducirBatalla(id), ReproducirEfectoMusical(id)
-	o ReproducirSe(id) según el tipo.
+	BATTLE_MUSIC_PATH, MUSIC_EFFECT_PATH o SOUND_EFFECT_PATH), copiando el
+	nombre del archivo tal cual.
+	4) usarlo: la música de un mapa se elige en el campo mapMusic de su
+	MapAttributes, y desde código se llama a
+	MusicManager.ReproducirBatalla(id), ReproducirEfectoMusical(id) o
+	ReproducirSe(id) según el tipo.
 
 Como agregar un NPC:
-	1) instanciar scenes/entities/npc/npc.tscn como hijo del nodo EventObj de la
-	escena del mapa.
-	2) en el export character crear un NpcData nuevo y propio para ese NPC, así su
-	gráfico, sus velocidades y su comportamiento no se comparten con otros.
+	1) instanciar scenes/entities/npc/npc.tscn como hijo del nodo EventObj de
+	la escena del mapa.
+	2) en el export character crear un NpcData nuevo y propio para ese NPC, así
+	su gráfico, sus velocidades y su comportamiento no se comparten con otros.
 	3) elegir charGraphic y charShadowGraphic, el cambio se ve en el editor al
 	instante.
-	4) elegir el npcBehaviour (un ObjEventMovement.MovementTypeID) y, si es de tipo
-	WANDER, el RangoMovimiento en casillas. Las velocidades ya vienen en 3.0 y 6.0.
-	5) colocarlo en una casilla: con AlinearObjEventsEnEditor activo en el GameMap
-	el editor lo alinea solo a la cuadrícula y pinta su casilla en azul, si queda
-	en rojo está fuera del mapa. Un NPC solo choca con las demás entidades si está
-	dentro de EventObj, ahí ya trae su propio CollisionController.
-	6) si el NPC debe estar sobre un puente (o en un nivel de piso distinto al del
-	tile), fijar NvPisoInicial en el grupo Piso del Inspector, por ejemplo 12. Con
-	-1 toma el nivel del tile de su casilla. El GameMap escribe el nivel en la
-	casilla (N12) y el NPC se dibuja con ese z_index en el editor.
+	4) elegir el npcBehaviour (un ObjEventMovement.MovementTypeID) y, si es de
+	tipo WANDER, el RangoMovimiento en casillas. Las velocidades ya vienen en
+	3.0 y 6.0.
+	5) colocarlo en una casilla: con AlinearObjEventsEnEditor activo en el
+	GameMap el editor lo alinea solo a la cuadrícula y pinta su casilla en
+	azul, si queda en rojo está fuera del mapa. Un NPC solo choca con las demás
+	entidades si está dentro de EventObj, ahí ya trae su propio
+	CollisionController.
+	6) si el NPC debe estar sobre un puente (o en un nivel de piso distinto al
+	del tile), fijar NvPisoInicial en el grupo Piso del Inspector, por ejemplo
+	12. Con -1 toma el nivel del tile de su casilla. El GameMap escribe el
+	nivel en la casilla (N12) y el NPC se dibuja con ese z_index en el editor.
 	7) correr el juego y revisar que mire o camine como se espera.
 
 Como agregar un grafico de correr:
-	1) poner el spritesheet en graphics/obj_event/<nombre>/run.png, con la misma
-	distribución de frames que el normal (el cambio solo cambia la textura del
-	atlas).
-	2) agregar el id al final del enum owID (por ejemplo OBJ_<NOMBRE>_RUN) con el
-	siguiente número, y su ruta en owGraphics.
-	3) en el diccionario owVariantes de ObjEvents agregar el gráfico base con su
-	variante de ModoGrafico.CORRER. No hay que tocar el CharacterGame de ningún
-	personaje: cualquiera que use ese gráfico base (el Player siendo Kael o Kaida,
-	o un NPC) la recibe solo. En el editor se ve el gráfico normal, el de correr
-	aparece solo en juego.
+	1) poner el spritesheet en graphics/obj_event/<nombre>/run.png, con la
+	misma distribución de frames que el normal (el cambio solo cambia la
+	textura del atlas).
+	2) agregar el id al final del enum owID (por ejemplo OBJ_<NOMBRE>_RUN) con
+	el siguiente número, y su ruta en owGraphics.
+	3) en el diccionario owVariantes de ObjEvents agregar el gráfico base con
+	su variante de ModoGrafico.CORRER. No hay que tocar el CharacterGame de
+	ningún personaje: cualquiera que use ese gráfico base (el Player siendo
+	Kael o Kaida, o un NPC) la recibe solo. En el editor se ve el gráfico
+	normal, el de correr aparece solo en juego.
 
 Como agregar un personaje:
 	esta explicado en resources.txt, junto a ObjEvents.
+

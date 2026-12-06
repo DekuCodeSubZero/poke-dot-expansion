@@ -7,39 +7,44 @@ MapPopup:
 	encima del mapa y de las entidades sin importar su z_index. Su script
 	(map_popup.gd) no tiene class_name, se usa por el nombre del autoload.
 
-	la escena tiene dos franjas: BG_Primary, un Sprite2D arriba (bw_primary.png,
-	en la posición (240, 24) de la pantalla de 480x320) que lleva como hijo el
-	Label Map_Name con el nombre del mapa, y BG_Secondary, otro Sprite2D abajo
-	(bw_secondary.png, en (240, 296)) con el Label Time, que muestra la hora
-	alineada a la derecha. Los dos sprites tienen un self_modulate con alfa de
-	0.6 para verse semitransparentes y los textos usan la fuente power green en
-	tamaño 24 por medio de un LabelSettings. Las posiciones son en píxeles de la
-	pantalla y no del mapa, porque un CanvasLayer no se mueve con la cámara.
+	la escena tiene dos franjas: BG_Primary, un Sprite2D arriba
+	(bw_primary.png, en la posición (240, 24) de la pantalla de 480x320) que
+	lleva como hijo el Label Map_Name con el nombre del mapa, y BG_Secondary,
+	otro Sprite2D abajo (bw_secondary.png, en (240, 296)) con el Label Time,
+	que muestra la hora alineada a la derecha. Los dos sprites tienen un
+	self_modulate con alfa de 0.6 para verse semitransparentes y los textos
+	usan la fuente power green en tamaño 24 por medio de un LabelSettings. Las
+	posiciones son en píxeles de la pantalla y no del mapa, porque un
+	CanvasLayer no se mueve con la cámara.
 
 	Popup_Anim, un AnimationPlayer, tiene tres animaciones. Entrada dura 0.3
-	segundos y desliza las franjas hacia adentro de la pantalla, la de arriba de
-	y = -24 a y = 24 y la de abajo de y = 344 a y = 296, de forma lineal. Salida
-	hace el recorrido inverso en 0.3 segundos, y RESET deja las franjas en su
-	posición visible (24 y 296).
+	segundos y desliza las franjas hacia adentro de la pantalla, la de arriba
+	de y = -24 a y = 24 y la de abajo de y = 344 a y = 296, de forma lineal.
+	Salida hace el recorrido inverso en 0.3 segundos, y RESET deja las franjas
+	en su posición visible (24 y 296).
 
-	el script guarda tres referencias con @onready (MapName, Hora y AnimPopUp) y
-	en _ready deja el cartel oculto con visible = false. El método
+	el script guarda tres referencias con @onready (MapName, Hora y AnimPopUp)
+	y en _ready deja el cartel oculto con visible = false. El método
 	IniciarPopUp(mapName) hace todo el recorrido: lo muestra, le pone el nombre
 	al Label y la hora a Hora (con _obtener_hora()), reproduce Entrada y espera
-	a que termine, espera 2.0 segundos con un timer del árbol, reproduce Salida,
-	espera a que termine y vuelve a ocultar el cartel. Como usa await,
-	IniciarPopUp es una corrutina: quien la llame sin await (como GameMap) sigue
-	con su trabajo sin esperar a que el cartel termine.
+	a que termine, espera 2.0 segundos con un timer del árbol, reproduce
+	Salida, espera a que termine y vuelve a ocultar el cartel. Como usa await,
+	IniciarPopUp es una corrutina: quien la llame sin await (como
+	MapPopupController) sigue con su trabajo sin esperar a que el cartel
+	termine.
 
-	_obtener_hora() lee Time.get_time_dict_from_system(), pasa la hora a formato
-	de 12 horas (la hora 0 se muestra como 12) y regresa un string con la forma
-	"03:07 PM" (%02d:%02d y AM o PM). Es la hora real del sistema del jugador,
-	el juego todavía no tiene un reloj propio.
+	_obtener_hora() lee Time.get_time_dict_from_system(), pasa la hora a
+	formato de 12 horas (la hora 0 se muestra como 12) y regresa un string con
+	la forma "03:07 PM" (%02d:%02d y AM o PM). Es la hora real del sistema del
+	jugador, el juego todavía no tiene un reloj propio.
 
-	se llama desde GameMap._ready(), después de reproducir la música y antes de
-	generar el borde, con MapPopup.IniciarPopUp(mapAttributes.mapName), y solo
-	si el mapa tiene showLocationName en true e isIndoor distinto de true, así
-	cada mapa decide si lo muestra y los interiores nunca lo muestran. Un mapa
-	con mapName vacío mostraría el cartel sin texto. Todavía no protege contra
-	llamadas seguidas: si se llama de nuevo mientras ya se está mostrando, las
-	dos corrutinas se pisan sobre el mismo AnimationPlayer.
+	se llama desde MapPopupController.Activar(), que GameMap inicializa después
+	del MusicController y antes del BorderController, con
+	MapPopup.IniciarPopUp(mapAttributes.mapName), y solo si el mapa tiene
+	showLocationName en true e isIndoor distinto de true, así cada mapa decide
+	si lo muestra y los interiores nunca lo muestran. Un mapa con mapName vacío
+	mostraría el cartel sin texto. Todavía no protege contra llamadas seguidas:
+	si se llama de nuevo mientras ya se está mostrando, las dos corrutinas se
+	pisan sobre el mismo AnimationPlayer, y ahora que se puede cambiar de mapa
+	caminando, cruzar dos mapas con cartel casi seguidos lo provoca.
+

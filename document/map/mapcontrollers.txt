@@ -1,0 +1,66 @@
+Controladores del mapa:
+	es la forma en que GameMap reparte su trabajo: el propio GameMap solo
+	guarda sus exports y, ya en juego, inicializa a los controladores, que son
+	nodos Node con un script cada uno. En map_base.tscn cuelgan de un nodo
+	MapControllers (MusicController, BorderController, PopUpController,
+	ConnectionController y WeatherController) y GameMap los recibe en el grupo
+	de exports Controladores (MusicController, BorderController,
+	PopupController, ConnectionController y weatherController), por eso todo
+	mapa heredado de map_base ya los trae. Los class_name no siempre coinciden
+	con el nombre del archivo: music_controller.gd es MapMusicController,
+	border_controller.gd es MapBorderController, pop_up_controller.gd es
+	MapPopupController y connection_controller.gd es MapConnectionController,
+	mientras que weather_controller.gd sí es WeatherController.
+
+	todos siguen el mismo contrato: GameMap llama a InicializarMapa(Mapa) una
+	sola vez, en su _ready y solo en juego, en este orden: MusicController,
+	PopupController, BorderController, ConnectionController y
+	weatherController. Un export sin asignar se salta, así que un mapa puede
+	prescindir de cualquiera. Los de música, cartel y borde guardan el mapa en
+	la variable Mapa, llaman a su método Activar() y no hacen nada en el editor
+	(Engine.is_editor_hint()). El ConnectionController es la excepción: también
+	corre en el editor para mostrar la vista previa de los vecinos.
+
+MapMusicController:
+	su Activar() llama a
+	MusicManager.ReproducirMapa(Mapa.mapAttributes.mapMusic). Como Reproducir
+	no hace nada si esa misma ruta ya está sonando, pasar a un mapa con la
+	misma música no la reinicia, y con BGM_NONE la música se detiene.
+
+MapPopupController:
+	su Activar() llama a MapPopup.IniciarPopUp(Mapa.mapAttributes.mapName) solo
+	si showLocationName es true e isIndoor es false. Lo hace sin await, así el
+	mapa sigue cargándose mientras el cartel se muestra.
+
+MapBorderController:
+	rellena con un patrón repetido todo lo que queda fuera del mapa. Su método
+	GenerarBordeInfinito() no hace nada en el editor, ni sin mapAttributes, ni
+	con un mapSize que no sea mayor que cero en X e Y, ni si el mapa no tiene
+	la capa Behaviour/Borde. El patrón se dibuja a mano en esa capa (hoy un
+	bloque de 2x2 casillas) y la capa se oculta al iniciar, porque solo sirve
+	de molde. Se crea una capa nueva, BordeGenerado, con el mismo tile_set y
+	z_index (-3 en map_base, por debajo de todo) y se recorren todas las celdas
+	desde -MARGEN_BORDE hasta el tamaño del mapa más MARGEN_BORDE (12 casillas,
+	suficiente porque con el zoom de 2 la cámara muestra 15x10 casillas, es
+	decir, 7.5 y 5 hacia cada lado desde el jugador). Las celdas dentro del
+	mapa se saltan con has_point, y para las de afuera se busca la celda
+	equivalente del patrón con posmod(x, ancho) y posmod(y, alto), cada eje con
+	su propia coordenada, y se copian su source id, sus atlas coords y su
+	alternative. Como se usa posmod y no un simple residuo, también funciona
+	con coordenadas negativas, que es justo la zona de afuera hacia arriba y
+	hacia la izquierda. Si el patrón no tiene celdas pintadas (get_used_rect
+	sin área) no se genera nada, y el borde solo existe mientras corre el
+	juego, en el editor no se ve. Donde hay un mapa vecino conectado, el vecino
+	se dibuja encima del borde (ver conexiones.txt).
+
+WeatherController y MapConnectionController:
+	el clima está en weather.txt y las conexiones entre mapas en
+	conexiones.txt.
+
+Como agregar un controlador:
+	1) crear el script con un método InicializarMapa(Mapa: GameMap), de
+	preferencia con un class_name que empiece con Map.
+	2) agregar un nodo con ese script dentro del nodo MapControllers de
+	map_base.tscn.
+	3) agregar su export en el grupo Controladores de GameMap y asignarlo.
+	4) llamarlo desde _inicializar_controladores() en el orden que corresponda.
