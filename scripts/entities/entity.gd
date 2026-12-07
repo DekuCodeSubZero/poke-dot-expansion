@@ -37,6 +37,9 @@ var NvPiso: int = 0:
 		NvPiso = value
 		z_index = value
 
+static var _MaterialSombraSolar: ShaderMaterial
+var SombraSolar: Sprite2D
+
 func _ready() -> void:
 	if character != null and not character.changed.is_connected(AlCambiarCharacter):
 		character.changed.connect(AlCambiarCharacter)
@@ -45,15 +48,23 @@ func _ready() -> void:
 	_previsualizar_nivel_en_editor()
 	if not Engine.is_editor_hint() and movementController != null:
 		movementController.SincronizarCasilla(position, self)
+	if not Engine.is_editor_hint():
+		_CrearSombraSolar()
 
 func _process(_delta: float) -> void:
-	if not Engine.is_editor_hint() or character == null:
+	if Engine.is_editor_hint():
+		if character == null:
+			return
+		var Version: int = int(character.charGraphic) * 1000 + int(character.charShadowGraphic)
+		if Version == UltimaVersionGrafica:
+			return
+		UltimaVersionGrafica = Version
+		ActualizarGraficos()
 		return
-	var Version: int = int(character.charGraphic) * 1000 + int(character.charShadowGraphic)
-	if Version == UltimaVersionGrafica:
-		return
-	UltimaVersionGrafica = Version
-	ActualizarGraficos()
+	# En juego: sincronizamos el frame de la sombra con la animación actual del personaje
+	if SombraSolar != null and AnimacionChar != null and AnimacionChar.sprite_frames != null:
+		SombraSolar.texture = AnimacionChar.sprite_frames.get_frame_texture(AnimacionChar.animation, AnimacionChar.frame)
+
 
 func AlCambiarCharacter() -> void:
 	ActualizarGraficos()
@@ -68,6 +79,7 @@ func ActualizarGraficos() -> void:
 	UltimaVersionGrafica = int(character.charGraphic) * 1000 + int(character.charShadowGraphic)
 	graphicsController.AplicarGraficos(AnimacionChar, SombraChar, character)
 	GraficoAplicado = character.charGraphic
+	ActualizarSombraSolar()
 
 ## Gráfico que corresponde al modo actual (normal o corriendo). La variante la define el
 ## catálogo ObjEvents.owVariantes según el gráfico base del personaje, así no hay que
@@ -97,6 +109,51 @@ func _previsualizar_nivel_en_editor() -> void:
 		return
 	var ZVisual: int = NvPisoInicial if NvPisoInicial >= 0 else z_index
 	RenderingServer.canvas_item_set_z_index(get_canvas_item(), ZVisual)
+
+func _CrearSombraSolar() -> void:
+	if AnimacionChar == null:
+		return
+	SombraSolar = Sprite2D.new()
+	SombraSolar.name = "SunShadow"
+	SombraSolar.z_index = -1
+	# Pivote exacto en los pies del personaje (sprite 32x32, sombra redonda en y = +11)
+	SombraSolar.centered = false
+	SombraSolar.offset = Vector2(-16.0, -27.0)
+	SombraSolar.position = Vector2(0.0, 11.0)
+	# Volteada hacia abajo y estirada en diagonal hacia la derecha
+	SombraSolar.scale = Vector2(1.0, -0.45)
+	SombraSolar.skew = deg_to_rad(-42.0)
+	# Reutilizamos el mismo ShaderMaterial para todos los personajes (Player y NPCs)
+	if _MaterialSombraSolar == null:
+		var ShaderSombra: Shader = Shader.new()
+		ShaderSombra.code = """
+		shader_type canvas_item;
+		void fragment() {
+			vec4 tex = texture(TEXTURE, UV);
+			COLOR = vec4(0.05, 0.08, 0.12, tex.a * 0.32);
+		}
+		"""
+		_MaterialSombraSolar = ShaderMaterial.new()
+		_MaterialSombraSolar.shader = ShaderSombra
+	SombraSolar.material = _MaterialSombraSolar
+	AnimacionChar.add_child(SombraSolar)
+	ActualizarSombraSolar()
+
+## Activa la sombra solar si el mapa tiene showSunbeams y no es interior; si no, deja la sombra redonda.
+func ActualizarSombraSolar() -> void:
+	if SombraSolar == null:
+		return
+	var TieneSol: bool = false
+	var Contenedor: Node = get_parent()
+	if Contenedor != null:
+		var Mapa: GameMap = Contenedor.get_parent() as GameMap
+		if Mapa != null and Mapa.mapAttributes != null:
+			TieneSol = Mapa.mapAttributes.showSunbeams and not Mapa.mapAttributes.isIndoor
+	SombraSolar.visible = TieneSol
+	if SombraChar != null and character != null:
+		# Si hay sombra solar ocultamos la redonda para no duplicar; si no, respetamos charShadowGraphic
+		var TieneSombraBase: bool = character.charShadowGraphic != ObjEvents.owShadowID.NONE and SombraChar.texture != null
+		SombraChar.visible = not TieneSol and TieneSombraBase
 
 ## Avisos visibles en el editor: reemplazan al printerr que se repetía 60 veces por segundo.
 func _get_configuration_warnings() -> PackedStringArray:

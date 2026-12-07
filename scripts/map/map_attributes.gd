@@ -31,3 +31,4 @@ extends Resource
 @export var allowDigEscapeRope: bool = false
 @export var allowFly: bool = false
 @export var requiresFlash: bool = false
+@export var showSunbeams: bool = false

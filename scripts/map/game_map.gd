@@ -17,6 +17,7 @@ extends Node2D
 @export var PopupController: MapPopupController
 @export var ConnectionController: MapConnectionController
 @export var weatherController: WeatherController
+@export var SunbeamController: MapSunbeamController
 
 ## Borra las celdas pintadas fuera de mapSize. Es DESTRUCTIVO y no se puede deshacer
 ## con Ctrl+Z, por eso solo se ejecuta cuando pulsas este botón.
@@ -54,6 +55,8 @@ func _inicializar_controladores() -> void:
 		ConnectionController.InicializarMapa(self)
 	if weatherController != null:
 		weatherController.InicializarMapa(self)
+	if SunbeamController != null:
+		SunbeamController.InicializarMapa(self)
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint():

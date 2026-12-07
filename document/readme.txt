@@ -90,4 +90,3 @@ Documentos:
 	(MapPopup), guias.txt (como agregar un mapa, conectar dos mapas, audio, un
 	NPC y un gráfico de correr), convenciones.txt (reglas de nombres y de
 	enums) y estado.txt (que funciona y que falta).
-
