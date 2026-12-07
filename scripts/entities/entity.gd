@@ -114,7 +114,6 @@ func _previsualizar_nivel_en_editor() -> void:
 		return
 	var ZVisual: int = NvPisoInicial if NvPisoInicial >= 0 else z_index
 	RenderingServer.canvas_item_set_z_index(get_canvas_item(), ZVisual)
-
 func _CrearSombraSolar() -> void:
 	if AnimacionChar == null:
 		return
@@ -156,6 +155,22 @@ func ActualizarSombraSolar() -> void:
 		if Mapa != null and Mapa.mapAttributes != null:
 			Hay_Mapa = true
 			TieneSol = Mapa.mapAttributes.showSunbeams and not Mapa.mapAttributes.isIndoor
+
+	if TieneSol:
+		match SunbeamManager.ObtenerFranjaActual():
+			SunbeamManager.Franja.MANANA:
+				SombraSolar.scale = Vector2(1.0, -0.45)
+				SombraSolar.skew = deg_to_rad(-38.0)
+			SunbeamManager.Franja.DIA:
+				SombraSolar.scale = Vector2(1.0, -0.35)
+				SombraSolar.skew = deg_to_rad(-30.0)
+			SunbeamManager.Franja.TARDE:
+				SombraSolar.scale = Vector2(1.0, -0.62)
+				SombraSolar.skew = deg_to_rad(-50.0)
+			SunbeamManager.Franja.NOCHE:
+				SombraSolar.scale = Vector2(1.0, -0.45)
+				SombraSolar.skew = deg_to_rad(-42.0)
+
 	_TieneSombraBase = character != null \
 			and character.charShadowGraphic != ObjEvents.owShadowID.NONE \
 			and SombraChar != null and SombraChar.texture != null
@@ -180,7 +195,8 @@ func ActualizarSombraSolar() -> void:
 func _AplicarFactorSol(Factor: float) -> void:
 	_FactorSol = Factor
 	if SombraSolar != null:
-		SombraSolar.modulate.a = Factor
+		var AlfaNoche: float = 0.75 if SunbeamManager.ObtenerFranjaActual() == SunbeamManager.Franja.NOCHE else 1.0
+		SombraSolar.modulate.a = Factor * AlfaNoche
 		SombraSolar.visible = Factor > 0.001
 	if SombraChar != null:
 		SombraChar.self_modulate.a = 1.0 - Factor
