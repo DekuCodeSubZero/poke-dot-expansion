@@ -18,6 +18,8 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 	if EscenaPlayer == null:
 		push_error("GameStart: No hay una escena Player asignada.")
 		return
+	var EraCambioDeMapa: bool = MapaActual != null
+	var PosAnterior: Vector2 = EscenaPlayer.global_position
 	if EscenaPlayer.get_parent() != self:
 		EscenaPlayer.reparent(self)
 	if MapaActual != null:
@@ -36,3 +38,5 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 	EscenaPlayer.position = PosicionDestino
 	if EscenaPlayer.movementController != null:
 		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino, EscenaPlayer)
+	if EraCambioDeMapa:
+		MapCloud.DesplazarMundo(EscenaPlayer.global_position - PosAnterior)

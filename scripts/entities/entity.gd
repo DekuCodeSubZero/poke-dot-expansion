@@ -39,6 +39,11 @@ var NvPiso: int = 0:
 
 static var _MaterialSombraSolar: ShaderMaterial
 var SombraSolar: Sprite2D
+var _SolInicializado: bool = false
+var _ObjetivoSol: float = 0.0
+var _FactorSol: float = 0.0
+var _TieneSombraBase: bool = false
+var _TweenSol: Tween
 
 func _ready() -> void:
 	if character != null and not character.changed.is_connected(AlCambiarCharacter):
@@ -144,16 +149,42 @@ func ActualizarSombraSolar() -> void:
 	if SombraSolar == null:
 		return
 	var TieneSol: bool = false
+	var Hay_Mapa: bool = false
 	var Contenedor: Node = get_parent()
 	if Contenedor != null:
 		var Mapa: GameMap = Contenedor.get_parent() as GameMap
 		if Mapa != null and Mapa.mapAttributes != null:
+			Hay_Mapa = true
 			TieneSol = Mapa.mapAttributes.showSunbeams and not Mapa.mapAttributes.isIndoor
-	SombraSolar.visible = TieneSol
-	if SombraChar != null and character != null:
-		# Si hay sombra solar ocultamos la redonda para no duplicar; si no, respetamos charShadowGraphic
-		var TieneSombraBase: bool = character.charShadowGraphic != ObjEvents.owShadowID.NONE and SombraChar.texture != null
-		SombraChar.visible = not TieneSol and TieneSombraBase
+	_TieneSombraBase = character != null \
+			and character.charShadowGraphic != ObjEvents.owShadowID.NONE \
+			and SombraChar != null and SombraChar.texture != null
+	var Objetivo: float = 1.0 if TieneSol else 0.0
+	if not _SolInicializado:
+		if _TweenSol != null:
+			_TweenSol.kill()
+		_ObjetivoSol = Objetivo
+		_AplicarFactorSol(Objetivo)
+		_SolInicializado = Hay_Mapa
+		return
+	if Objetivo != _ObjetivoSol:
+		_ObjetivoSol = Objetivo
+		if _TweenSol != null:
+			_TweenSol.kill()
+		var Duracion: float = maxf(1.2 * absf(Objetivo - _FactorSol), 0.01)
+		_TweenSol = create_tween()
+		_TweenSol.tween_method(_AplicarFactorSol, _FactorSol, Objetivo, Duracion)
+	else:
+		_AplicarFactorSol(_FactorSol)
+
+func _AplicarFactorSol(Factor: float) -> void:
+	_FactorSol = Factor
+	if SombraSolar != null:
+		SombraSolar.modulate.a = Factor
+		SombraSolar.visible = Factor > 0.001
+	if SombraChar != null:
+		SombraChar.self_modulate.a = 1.0 - Factor
+		SombraChar.visible = _TieneSombraBase and Factor < 0.999
 
 ## Avisos visibles en el editor: reemplazan al printerr que se repetía 60 veces por segundo.
 func _get_configuration_warnings() -> PackedStringArray:

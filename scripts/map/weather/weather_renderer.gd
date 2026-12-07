@@ -3,6 +3,7 @@ extends CanvasLayer
 const MAX_PARTICULAS: int = 60
 const LAYER_INDEX: int = 90
 const MAX_PUEDE_PASAR: float = 48.0
+const DURACION_FUNDIDO: float = 0.8
 
 var _TonoRect: ColorRect
 var _ParticulaRaiz: Node2D
@@ -26,6 +27,10 @@ var _ViewportSize: Vector2 = Vector2(480.0, 320.0)
 var _Camara: Camera2D
 var _PuedePrevisualizar: Vector2 = Vector2.ZERO
 var _PuedePrevisualizarValido: bool = false
+
+var _Fundido: float = 1.0
+var _TweenFundido: Tween
+var _EnTransicion: bool = false
 
 func _ready() -> void:
 	layer = LAYER_INDEX
@@ -57,12 +62,33 @@ func _process(delta: float) -> void:
 	_ActualizarTiles(delta, PuedeDelta)
 	_ActualizarRayos(delta)
 
-func CambioEnWeather(ViejoID: WeatherID.ID, NuevoID: WeatherID.ID) -> void:
-	AplicarWeather(NuevoID, WeatherManager.ObtenerCurrentIntensidad())
-	if WeatherManager.EsTransicion():
-		WeatherManager.NotificarTransicionFinalizada()
+func CambioEnWeather(_ViejoID: WeatherID.ID, _NuevoID: WeatherID.ID) -> void:
+	if _TweenFundido != null:
+		_TweenFundido.kill()
+	if not WeatherManager.EsTransicion():
+		_EnTransicion = false
+		_AplicarClimaActual()
+		_AplicarFundido(1.0)
+		return
+	_EnTransicion = true
+	_TweenFundido = create_tween()
+	var HayClimaVisible: bool = _DatoActivo != null and _DatoActivo.Id != WeatherID.ID.NONE
+	if HayClimaVisible:
+		# Primero se apaga el clima viejo...
+		var Duracion: float = maxf(DURACION_FUNDIDO * _Fundido, 0.01)
+		_TweenFundido.tween_method(_AplicarFundido, _Fundido, 0.0, Duracion)
+		_TweenFundido.tween_callback(_AplicarClimaActual)
+	else:
+		_AplicarClimaActual()
+		_AplicarFundido(0.0)
+	# ...y luego aparece el nuevo.
+	_TweenFundido.tween_method(_AplicarFundido, 0.0, 1.0, DURACION_FUNDIDO)
+	_TweenFundido.tween_callback(_FinTransicion)
 
-func CambioEnIntensidad(ViejoValor: int, NuevoValor: int) -> void:
+func CambioEnIntensidad(_ViejoValor: int, NuevoValor: int) -> void:
+	# Durante un fundido el clima nuevo se aplica con la intensidad vigente al terminar.
+	if _EnTransicion:
+		return
 	_MaxActivo = IntensidadAlMaximo(NuevoValor, _DatoActivo)
 	TonoConfiguracion()
 	_RefrescarVisibilidadParticulas()
@@ -323,3 +349,19 @@ func _ActualizarRayos(delta: float) -> void:
 	Flash.tween_property(_TonoRect, "color:a", 0.75, 0.05)
 	Flash.tween_property(_TonoRect, "color:a", _TonoBaseAlfa, 0.2)
 	_TiempoHastaFlash = randf_range(0.5, 6.0)
+
+func _AplicarClimaActual() -> void:
+	AplicarWeather(WeatherManager.ObtenerCurrentID(), WeatherManager.ObtenerCurrentIntensidad())
+
+func _FinTransicion() -> void:
+	_EnTransicion = false
+	WeatherManager.NotificarTransicionFinalizada()
+
+func _AplicarFundido(Valor: float) -> void:
+	_Fundido = Valor
+	if _TonoRect != null:
+		_TonoRect.modulate.a = Valor
+	if _ParticulaRaiz != null:
+		_ParticulaRaiz.modulate.a = Valor
+	if _TileRaiz != null:
+		_TileRaiz.modulate.a = Valor

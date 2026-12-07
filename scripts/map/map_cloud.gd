@@ -32,6 +32,7 @@ var CamaraActual: Camera2D
 var _Contenedor: Node2D
 var _InicialesCreadas: bool = false
 var _AcumConvoy: float = 0.0
+var _FramesGracia: int = 0
 
 func _ready() -> void:
 	randomize()
@@ -159,6 +160,13 @@ func _process(delta: float) -> void:
 	if not _InicialesCreadas and _DeseaNubes:
 		_InicialesCreadas = true
 		CrearNubesIniciales()
+	if _FramesGracia > 0:
+		_FramesGracia -= 1
+		for Hijo: Node in _Contenedor.get_children():
+			var N: Sprite2D = Hijo as Sprite2D
+			if N != null:
+				N.position.x += float(N.get_meta("velocidad", -2.5)) * delta
+		return
 	var Campo: Rect2 = Rect.grow(MargenActiva)
 	var IntentoReubicar: bool = false
 	for Hijo: Node in _Contenedor.get_children():
@@ -220,3 +228,12 @@ func _FadeA(Objetivo: float) -> void:
 func _SetIntensidadVisual(V: float) -> void:
 	Intensidad = V
 	modulate.a = Intensidad
+
+func DesplazarMundo(Delta: Vector2) -> void:
+	if _Contenedor == null or Delta == Vector2.ZERO:
+		return
+	for Hijo: Node in _Contenedor.get_children():
+		var Nube: Sprite2D = Hijo as Sprite2D
+		if Nube != null:
+			Nube.position += Delta
+	_FramesGracia = 3
