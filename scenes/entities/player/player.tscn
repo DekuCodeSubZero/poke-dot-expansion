@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://t685u1woo7n5" path="res://scripts/entities/controllers/graphics_controller.gd" id="7_bj7e2"]
 [ext_resource type="Script" uid="uid://c87ok6kj0t4ow" path="res://scripts/entities/controllers/collision_controller.gd" id="8_1murt"]
 [ext_resource type="Script" uid="uid://cr11dk28ebho" path="res://scripts/entities/controllers/states_controller.gd" id="9_5sj0x"]
+[ext_resource type="Script" uid="uid://4l2bsa6tnkgm" path="res://scripts/entities/controllers/movement_behaviour_controller.gd" id="10_ovg4i"]
 
 [sub_resource type="Resource" id="Resource_1mvll"]
 script = ExtResource("2_bj7e2")
@@ -219,7 +220,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Player" type="Node2D" unique_id=397066090 node_paths=PackedStringArray("movementController", "animController", "graphicsController", "collisionController", "statesController")]
+[node name="Player" type="Node2D" unique_id=397066090 node_paths=PackedStringArray("movementController", "animController", "graphicsController", "collisionController", "statesController", "movementBehaviour")]
 z_index = 2
 script = ExtResource("1_58kc7")
 character = SubResource("Resource_1mvll")
@@ -228,6 +229,7 @@ animController = NodePath("AnimController")
 graphicsController = NodePath("GraphicsController")
 collisionController = NodePath("CollisionController")
 statesController = NodePath("StatesController")
+movementBehaviour = NodePath("MovementBehaviourController")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=848743547]
 position = Vector2(8, 0)
@@ -257,3 +259,6 @@ script = ExtResource("8_1murt")
 
 [node name="StatesController" type="Node" parent="." unique_id=656762833]
 script = ExtResource("9_5sj0x")
+
+[node name="MovementBehaviourController" type="Node" parent="." unique_id=457550424]
+script = ExtResource("10_ovg4i")

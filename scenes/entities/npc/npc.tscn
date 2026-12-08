@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://c6vg7m6kh644k" path="res://scripts/entities/controllers/movement_controller.gd" id="4_fgogi"]
 [ext_resource type="Script" uid="uid://bjt2p0f5wyqw0" path="res://scripts/entities/controllers/anim_controller.gd" id="5_l1tde"]
 [ext_resource type="Script" uid="uid://t685u1woo7n5" path="res://scripts/entities/controllers/graphics_controller.gd" id="6_3v8hm"]
-[ext_resource type="Script" uid="uid://4l2bsa6tnkgm" path="res://scripts/entities/controllers/npc_controller.gd" id="8_l1tde"]
+[ext_resource type="Script" uid="uid://4l2bsa6tnkgm" path="res://scripts/entities/controllers/movement_behaviour_controller.gd" id="8_l1tde"]
 [ext_resource type="Script" uid="uid://c87ok6kj0t4ow" path="res://scripts/entities/controllers/collision_controller.gd" id="9_3v8hm"]
 [ext_resource type="Script" uid="uid://cr11dk28ebho" path="res://scripts/entities/controllers/states_controller.gd" id="10_u1x5d"]
 
@@ -221,16 +221,16 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Npc" type="Node2D" unique_id=160278220 node_paths=PackedStringArray("npcController", "movementController", "animController", "graphicsController", "collisionController", "statesController")]
+[node name="Npc" type="Node2D" unique_id=160278220 node_paths=PackedStringArray("movementController", "animController", "graphicsController", "collisionController", "statesController", "movementBehaviour")]
 z_index = 2
 script = ExtResource("1_dp77t")
-npcController = NodePath("NpcController")
 character = SubResource("Resource_6u2ft")
 movementController = NodePath("MovementController")
 animController = NodePath("AnimController")
 graphicsController = NodePath("GraphicsController")
 collisionController = NodePath("CollisionController")
 statesController = NodePath("StatesController")
+movementBehaviour = NodePath("MovementBehaviourController")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1653851430]
 position = Vector2(8, 0)
@@ -252,7 +252,7 @@ script = ExtResource("5_l1tde")
 [node name="GraphicsController" type="Node" parent="." unique_id=46935418]
 script = ExtResource("6_3v8hm")
 
-[node name="NpcController" type="Node" parent="." unique_id=1129033746]
+[node name="MovementBehaviourController" type="Node" parent="." unique_id=1129033746]
 script = ExtResource("8_l1tde")
 
 [node name="CollisionController" type="Node" parent="." unique_id=1989279819]

@@ -2,7 +2,6 @@
 class_name Npc
 extends Entity
 
-@export var npcController: NpcController
 @export var eventScript: GDScript
 
 var _EnEvento: bool = false
@@ -37,6 +36,6 @@ func _physics_process(delta: float) -> void:
 	if Engine.is_editor_hint():
 		return
 	var Datos:NpcData = character as NpcData
-	if Datos == null or npcController == null:
+	if Datos == null or movementBehaviour == null:
 		return
-	npcController.AplicarComportamiento(self, Datos.npcBehaviour, delta)
+	movementBehaviour.AplicarComportamiento(self, Datos.npcBehaviour, delta)

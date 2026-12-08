@@ -34,6 +34,19 @@ func Ejecutar() -> void:
 		\"jeje, me gusta esto.\"
 		])
 	playse(MusicID.SoundEffectID.SE_PKMN_LEVEL_UP)
+	await applymovement(Jugador, [
+		WALK_LEFT,
+		WALK_LEFT,
+		FACE_UP,
+		DELAY_SHORT,
+		WALK_IN_PLACE_UP,
+		RUN_RIGHT,
+		FACE_DOWN
+	])
+	setweather(WeatherID.ID.RAIN, 5)
+	wait(5)
+	setweather(WeatherID.ID.NONE)
+	warp(MapSection.mapID.MAPSEC_PUEBLO_ALBA, Vector2i(5,5))
 "
 
 [sub_resource type="Resource" id="Resource_gqvq0"]
