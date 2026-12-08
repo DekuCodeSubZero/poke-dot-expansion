@@ -115,8 +115,8 @@ func warp(MapaID: MapSection.mapID, Casilla: Vector2i) -> void:
 func setweather(ClimaID: WeatherID.ID, Intensidad: int = 5, Fade: bool = true) -> void:
 	if ClimaID != WeatherID.ID.NONE and Intensidad <= 0:
 		Intensidad = WeatherController.INTENSIDAD_DEFECTO
-	WeatherManager.AplicarWeather(ClimaID, Intensidad, Fade)
-
+	WeatherManager.AplicarWeather(ClimaID, Intensidad, Fade, true)
+	
 func givemoney(Cantidad: float) -> void:
 	if Jugador != null and Jugador.character != null:
 		Jugador.character.charMoney = maxf(0.0, Jugador.character.charMoney + Cantidad)

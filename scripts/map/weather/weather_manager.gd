@@ -18,11 +18,11 @@ func ObtenerCurrentIntensidad() -> int:
 func EsTransicion() -> bool:
 	return _EsTransicion
 
-func AplicarWeather(ID: WeatherID.ID, Intensidad: int = 0, Fade: bool = true) -> void:
+func AplicarWeather(ID: WeatherID.ID, Intensidad: int = 0, Fade: bool = true, Forzar: bool = false) -> void:
 	Intensidad = clampi(Intensidad, 0, 9)
 	if ID == WeatherID.ID.NONE:
 		Intensidad = 0
-	if ID == _CurrentID and Intensidad == _CurrentIntensidad and not _EsTransicion:
+	if not Forzar and ID == _CurrentID and Intensidad == _CurrentIntensidad and not _EsTransicion:
 		return
 	var ViejoID: WeatherID.ID = _CurrentID
 	var ViejaIntensidad: int = _CurrentIntensidad

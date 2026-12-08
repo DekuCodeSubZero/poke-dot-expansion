@@ -57,6 +57,8 @@ func _inicializar_controladores() -> void:
 		weatherController.InicializarMapa(self)
 	if SunbeamController != null:
 		SunbeamController.InicializarMapa(self)
+	if mapAttributes != null:
+		MapCloud.EstablecerExterior(not mapAttributes.isIndoor)
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint():
