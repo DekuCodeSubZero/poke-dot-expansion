@@ -45,6 +45,7 @@ func MostrarDialogo(Mensajes: Variant) -> void:
 	for Linea: String in Lista:
 		await _EscribirPagina(Linea)
 	visible = false
+	await get_tree().physics_frame
 	_Activo = false
 
 func _EscribirPagina(Texto: String) -> void:

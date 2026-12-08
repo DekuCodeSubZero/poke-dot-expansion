@@ -2,6 +2,8 @@
 class_name Player
 extends Entity
 
+var _PuedeInteractuar: bool = true
+
 func _ready() -> void:
 	super._ready()
 	if not Engine.is_editor_hint() and character == null:
@@ -9,6 +11,11 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if Engine.is_editor_hint() or character == null or statesController == null:
+		return
+	if not Input.is_action_pressed("buttonA"):
+		_PuedeInteractuar = true
+	if statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
+		statesController.ActualizarEstado(self, Vector2.ZERO, false, delta)
 		return
 	var Direccion: Vector2 = Vector2.ZERO
 	if Input.is_action_pressed("buttonDown"):
@@ -20,7 +27,8 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
 	if statesController.EstadoActual == StatesController.States.IDLE and not movementController.SeMueve:
-		if Input.is_action_just_pressed("buttonA"):
+		if _PuedeInteractuar and Input.is_action_just_pressed("buttonA"):
+			_PuedeInteractuar = false
 			_IntentarInteractuar()
 			return
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")

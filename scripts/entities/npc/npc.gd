@@ -5,18 +5,23 @@ extends Entity
 @export var npcController: NpcController
 @export var eventScript: GDScript
 
+var _EnEvento: bool = false
+
 func Interactuar(jugador: Player) -> void:
-	if eventScript == null:
+	if eventScript == null or _EnEvento:
 		return
+	_EnEvento = true
 	var NodoScript: Node = Node.new()
 	NodoScript.set_script(eventScript)
 	if not NodoScript is EventScript:
 		push_error("NPC: el script asignado en 'eventScript' no hereda de EventScript.")
 		NodoScript.free()
+		_EnEvento = false
 		return
 	add_child(NodoScript)
 	await (NodoScript as EventScript).IniciarEvento(jugador, self)
 	NodoScript.queue_free()
+	_EnEvento = false
 
 func _ready() -> void:
 	super._ready()
