@@ -170,3 +170,21 @@ func TileDeCasilla(Entidad: Entity, Casilla: Vector2i) -> TileData:
 	if Capa.get_cell_source_id(Casilla) == -1:
 		return null
 	return Capa.get_cell_tile_data(Casilla)
+
+func ObtenerEntidadFrente(Entidad: Entity) -> Entity:
+	if Entidad == null or Entidad.movementController == null:
+		return null
+	var ContenedorEventos: Node = Entidad.get_parent()
+	if ContenedorEventos == null:
+		return null
+	var CasillaFrente: Vector2i = Entidad.movementController.CasillaActual + Vector2i(Entidad.movementController.DireccionActual)
+	for Otro in ContenedorEventos.get_children():
+		if Otro == Entidad or not Otro is Entity:
+			continue
+		var OtroEnt: Entity = Otro as Entity
+		if OtroEnt.movementController == null:
+			continue
+		if not OtroEnt.movementController.SeMueve and OtroEnt.movementController.CasillaActual == CasillaFrente:
+			if NivelesCompatibles(Entidad.NvPiso, OtroEnt.NvPiso):
+				return OtroEnt
+	return null

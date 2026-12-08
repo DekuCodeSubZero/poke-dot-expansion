@@ -3,6 +3,20 @@ class_name Npc
 extends Entity
 
 @export var npcController: NpcController
+@export var eventScript: GDScript
+
+func Interactuar(jugador: Player) -> void:
+	if eventScript == null:
+		return
+	var NodoScript: Node = Node.new()
+	NodoScript.set_script(eventScript)
+	if not NodoScript is EventScript:
+		push_error("NPC: el script asignado en 'eventScript' no hereda de EventScript.")
+		NodoScript.free()
+		return
+	add_child(NodoScript)
+	await (NodoScript as EventScript).IniciarEvento(jugador, self)
+	NodoScript.queue_free()
 
 func _ready() -> void:
 	super._ready()

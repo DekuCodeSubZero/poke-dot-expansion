@@ -24,6 +24,13 @@ showLocationName = true
 showSunbeams = true
 metadata/_custom_type_script = "uid://dk5kmdwp2s1ox"
 
+[sub_resource type="GDScript" id="GDScript_5sj0x"]
+script/source = "extends EventScript
+
+func Ejecutar() -> void:
+	msgbox([\"Estas bien?, te veo palido, hermanito.\", \"jeje, me gusta esto.\"])
+"
+
 [sub_resource type="Resource" id="Resource_gqvq0"]
 script = ExtResource("4_aubj7")
 RangoMovimiento = Vector2i(5, 5)
@@ -56,5 +63,6 @@ tile_map_data = PackedByteArray("AAAIAAUAAAADAAAAAAAJAAUAAAADAAAAAAAKAAUAAAADAAA
 
 [node name="Npc" parent="EventObj" parent_id_path=PackedInt32Array(786117529) index="0" unique_id=160278220 instance=ExtResource("3_kvubs")]
 position = Vector2(160, 160)
+eventScript = SubResource("GDScript_5sj0x")
 character = SubResource("Resource_gqvq0")
 NvPisoInicial = 1

@@ -19,6 +19,10 @@ func _physics_process(delta: float) -> void:
 		Direccion = Vector2.RIGHT
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
+	if statesController.EstadoActual == StatesController.States.IDLE and not movementController.SeMueve:
+		if Input.is_action_just_pressed("buttonA"):
+			_IntentarInteractuar()
+			return
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
 	_ChequearConexionMapa()
@@ -32,3 +36,10 @@ func _ChequearConexionMapa() -> void:
 	var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 	if not Limite.has_point(movementController.CasillaActual):
 		Mapa.ConnectionController.IntentarCambiarPorCasilla(movementController.CasillaActual)
+
+func _IntentarInteractuar() -> void:
+	if collisionController == null:
+		return
+	var Objetivo: Entity = collisionController.ObtenerEntidadFrente(self)
+	if Objetivo is Npc:
+		(Objetivo as Npc).Interactuar(self)
