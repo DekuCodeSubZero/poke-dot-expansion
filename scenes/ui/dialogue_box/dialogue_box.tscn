@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dxo76ugm52iwt"]
+
+[ext_resource type="Texture2D" uid="uid://cnfef6las2emi" path="res://graphics/window_skin/speech pl 3.png" id="1_erajq"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="2_jlkl2"]
+[ext_resource type="Texture2D" uid="uid://c5h3kftw0ysyq" path="res://graphics/window_skin/pause_arrow.png" id="3_sl0vy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_htemk"]
+font = ExtResource("2_jlkl2")
+font_size = 24
+font_color = Color(0.3882353, 0.3882353, 0.3882353, 1)
+shadow_color = Color(0.8392157, 0.8392157, 0.80784315, 1)
+shadow_offset = Vector2(2, 1)
+
+[node name="DialogueBox" type="CanvasLayer" unique_id=2035326179]
+layer = 100
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=366761535]
+offset_top = 232.0
+offset_right = 480.0
+offset_bottom = 320.0
+texture = ExtResource("1_erajq")
+region_rect = Rect2(0.50375366, 0, 95.49625, 48)
+patch_margin_left = 23
+patch_margin_top = 32
+patch_margin_right = 44
+patch_margin_bottom = 32
+
+[node name="Text" type="Label" parent="NinePatchRect" unique_id=655445906]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 14.0
+offset_right = 432.0
+offset_bottom = 69.0
+text = "Todo esta saliendo como lo esperabamos, verdad?"
+label_settings = SubResource("LabelSettings_htemk")
+autowrap_mode = 3
+
+[node name="Arrow" type="Sprite2D" parent="NinePatchRect" unique_id=1518654592]
+position = Vector2(457, 64)
+texture = ExtResource("3_sl0vy")
+hframes = 4

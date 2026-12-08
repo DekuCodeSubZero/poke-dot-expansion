@@ -78,7 +78,7 @@ func _ActualizarPorHora(Instantaneo: bool = false) -> void:
 func _AplicarVisualFranja(Instantaneo: bool) -> void:
 	var ColorAmbiente: Color = Color.WHITE
 	match _FranjaActual:
-		Franja.NOCHE:
+		Franja.MANANA:
 			# Fresco y limpio, ligeramente rosado/dorado de amanecer
 			ColorAmbiente = Color(1.0, 0.97, 0.95)
 			_ColorResplandor = Color(1.0, 0.94, 0.76)
@@ -90,7 +90,7 @@ func _AplicarVisualFranja(Instantaneo: bool) -> void:
 			# Melocotón suave que calienta sin volver marrón el pasto
 			ColorAmbiente = Color(1.0, 0.86, 0.72)
 			_ColorResplandor = Color(1.0, 0.68, 0.36)
-		Franja.MANANA:
+		Franja.NOCHE:
 			# Azul cobalto luminoso estilo Pokémon DS (nítido, nunca grisáceo)
 			ColorAmbiente = Color(0.62, 0.68, 0.95)
 			_ColorResplandor = Color(0.55, 0.80, 1.0)
