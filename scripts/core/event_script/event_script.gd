@@ -27,6 +27,7 @@ const DELAY_LONG = ObjEventMovement.ActionID.DELAY_LONG
 
 var Jugador: Player
 var Objetivo: Entity
+var EstadosBloqueados: Dictionary = {}
 
 func Ejecutar() -> void:
 	pass
@@ -34,9 +35,7 @@ func Ejecutar() -> void:
 func IniciarEvento(player: Player, EntidadObjeto: Entity = null) -> void:
 	Jugador = player
 	Objetivo = EntidadObjeto
-	lock()
 	await Ejecutar()
-	release()
 
 func lock() -> void:
 	if Jugador != null and Jugador.statesController != null:
@@ -49,6 +48,45 @@ func release() -> void:
 		Jugador.statesController.CambiarEstado(StatesController.States.IDLE)
 	if Objetivo != null and Objetivo.statesController != null:
 		Objetivo.statesController.CambiarEstado(StatesController.States.IDLE)
+
+func lockall() -> void:
+	EstadosBloqueados.clear()
+	var Mapa: GameMap = _ObtenerMapaActual()
+	if Mapa == null:
+		return
+	# Jugador
+	if Jugador != null and Jugador.statesController != null:
+		EstadosBloqueados[Jugador] = Jugador.statesController.EstadoActual
+		Jugador.statesController.CambiarEstado(StatesController.States.UI)
+	# Resto de entidades del mapa
+	for Nodo: Node2D in Mapa.ObtenerObjEvents():
+		var Entidad: Entity = Nodo as Entity
+		if Entidad == null or Entidad == Jugador:
+			continue
+		if Entidad.statesController == null:
+			continue
+		EstadosBloqueados[Entidad] = Entidad.statesController.EstadoActual
+		Entidad.statesController.CambiarEstado(StatesController.States.SCRIPT)
+
+func releaseall() -> void:
+	for Entidad: Entity in EstadosBloqueados.keys():
+		if not is_instance_valid(Entidad) or Entidad.statesController == null:
+			continue
+		var EstadoAnterior: StatesController.States = EstadosBloqueados[Entidad]
+		# Si quedó en SCRIPT/UI por el lock, volvemos a IDLE (o al que tenía)
+		if EstadoAnterior == StatesController.States.SCRIPT \
+				or EstadoAnterior == StatesController.States.UI:
+			EstadoAnterior = StatesController.States.IDLE
+		Entidad.statesController.CambiarEstado(EstadoAnterior)
+	EstadosBloqueados.clear()
+
+func _ObtenerMapaActual() -> GameMap:
+	if Jugador == null:
+		return null
+	var Padre: Node = Jugador.get_parent()
+	if Padre != null:
+		return Padre.get_parent() as GameMap
+	return get_tree().get_first_node_in_group("game_map") as GameMap
 
 # --- Comandos de Diálogo y Audio ---
 func msgbox(Texto: Variant) -> void:
