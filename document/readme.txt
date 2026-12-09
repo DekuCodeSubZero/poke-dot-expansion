@@ -34,6 +34,7 @@ Estructura de carpetas:
 		ui/map_popup/            escena del cartel (autoload MapPopup)
 	scripts/
 		core/music/              MusicID y MusicManager
+		core/event_script/       EventScript
 		entities/                Entity, controladores, Player, Npc, recursos y
 								 catálogos (ObjEvents y ObjEventMovement)
 		game/                    GameStart
@@ -42,7 +43,7 @@ Estructura de carpetas:
 								 y conexiones)
 		map/resources/           MapSection
 		map/weather/             clima (WeatherID, WeatherData, WeatherCatalog,
-								 WeatherController, WeatherManager y WeatherRenderer)
+								 WeatherController, WeatherManager, WeatherRenderer y SunBeam)
 		ui/map_popup/            MapPopup
 	sfx/
 		bgm/  me/  se/           audio en .ogg
@@ -89,4 +90,6 @@ Documentos:
 	ObjEventMovement, incluye como agregar un personaje), map/mappopup.txt
 	(MapPopup), guias.txt (como agregar un mapa, conectar dos mapas, audio, un
 	NPC y un gráfico de correr), convenciones.txt (reglas de nombres y de
-	enums) y estado.txt (que funciona y que falta).
+	enums) y estado.txt (que funciona y que falta). 
+	core/eventscript.txt (EventScript), map/weather.txt (clima, nubes y
+	setweather),

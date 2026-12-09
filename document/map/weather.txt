@@ -1,12 +1,12 @@
 Clima:
 	el clima de un mapa se define en su MapAttributes con mapWeather (un
 	WeatherID.ID) y mapWeatherIntensidad (de 0 a 9, por defecto 5). El sistema
-	tiene seis piezas: WeatherID (los ids), WeatherData (los datos de un
-	clima), WeatherCatalog (arma los WeatherData), WeatherController (el nodo
-	del mapa que lo aplica), WeatherManager (autoload con el estado actual) y
-	WeatherRenderer (autoload que lo dibuja). Las texturas están en
-	res://graphics/weather/. El clima solo se ve corriendo el juego, el editor
-	no tiene vista previa.
+	tiene seis piezas de clima: WeatherID (los ids), WeatherData (los datos de
+	un clima), WeatherCatalog (arma los WeatherData), WeatherController (el
+	nodo del mapa que lo aplica), WeatherManager (autoload con el estado
+	actual) y WeatherRenderer (autoload que lo dibuja). Las nubes van aparte
+	en el autoload MapCloud. Las texturas están en res://graphics/weather/. El
+	clima solo se ve corriendo el juego, el editor no tiene vista previa.
 
 WeatherID y WeatherData:
 	WeatherID es una clase con class_name que extiende Object y solo trae el
@@ -32,33 +32,40 @@ WeatherCatalog:
 	tono), BLIZZARD usa blizzard_1 a blizzard_4 más el overlay blizzard_tile,
 	SANDSTORM usa sandstorm_1 a sandstorm_4 más sandstorm_tile con un tono
 	rojizo, FOG no tiene partículas y solo desliza el overlay fog_tile, y SUN
-	tampoco tiene partículas y solo pone un tono amarillo. Todos los climas con
-	partículas tienen MaxParticulas en 60. _CargarTexto carga cada png o manda
-	un push_warning si no existe, y al final se quitan las texturas nulas de
-	las dos listas, así un archivo que falte no rompe nada.
+	tampoco tiene partículas y solo pone un tono cálido. Si el canal alpha de
+	ese Tono queda en 0, el renderer no pinta nada aunque el clima esté
+	activo, por eso SUN necesita un alpha mayor que 0 (por ejemplo 0.35) para
+	verse. Todos los climas con partículas tienen MaxParticulas en 60.
+	_CargarTexto carga cada png o manda un push_warning si no existe, y al
+	final se quitan las texturas nulas de las dos listas, así un archivo que
+	falte no rompe nada.
 
 WeatherController:
-	es un Node dentro de MapControllers. Su InicializarMapa(Mapa) llama a
-	Aplicar con los MapAttributes del mapa, que toma mapWeatherIntensidad (si
-	el clima no es NONE y la intensidad es 0 o menos usa INTENSIDAD_DEFECTO,
-	que es 5) y llama a WeatherManager.AplicarWeather(mapWeather, Intensidad,
-	true). Un mapa con NONE limpia el clima del mapa anterior. Tiene además un
-	método Activar() que busca al GameMap con get_parent(), pero el controlador
-	cuelga de MapControllers y no del GameMap, así que en esa estructura no lo
-	encuentra y no hace nada. Nadie lo llama hoy.
+	es un Node con class_name WeatherController, exportado en GameMap como
+	weatherController. Su InicializarMapa(Mapa) llama a Aplicar con los
+	MapAttributes del mapa, que toma mapWeatherIntensidad (si el clima no es
+	NONE y la intensidad es 0 o menos usa INTENSIDAD_DEFECTO, que es 5) y
+	llama a WeatherManager.AplicarWeather(mapWeather, Intensidad, true). Un
+	mapa con NONE limpia el clima del mapa anterior. Activar() busca al
+	GameMap con get_parent() y vuelve a Aplicar; solo funciona si el nodo cuelga
+	directo del GameMap (si vive dentro de un contenedor MapControllers,
+	get_parent() no es el mapa y no hace nada). Nadie llama a Activar hoy:
+	el camino normal es InicializarMapa desde GameMap._inicializar_controladores.
 
 WeatherManager:
 	es un autoload sin class_name que guarda el clima actual y su intensidad
 	pero no dibuja nada. Tiene las señales WeatherCambio(ViejoID, NuevoID) y
 	WeatherIntensidad(ViejoValor, NuevoValor). AplicarWeather(ID, Intensidad,
-	Fade) limita la intensidad entre 0 y 9, la pone en 0 si el id es NONE, no
-	hace nada si ya está ese clima con esa intensidad y no hay una transición
-	en curso, y si no guarda el estado, marca EsTransicion cuando Fade es true
-	y el id cambió, emite WeatherCambio y, si cambió la intensidad,
-	WeatherIntensidad. Por eso pasar entre dos mapas con el mismo clima no lo
-	reinicia. LimpiarWeather(Fade) es AplicarWeather con NONE, y
-	NotificarTransicionFinalizada() cierra la transición. También tiene
-	ObtenerCurrentID(), ObtenerCurrentIntensidad() y EsTransicion().
+	Fade, Forzar = false) limita la intensidad entre 0 y 9, la pone en 0 si el
+	id es NONE, y si Forzar es false no hace nada cuando ya está ese clima con
+	esa intensidad y no hay una transición en curso. Si aplica, guarda el
+	estado, marca EsTransicion cuando Fade es true y el id cambió, emite
+	WeatherCambio y, si cambió la intensidad, WeatherIntensidad. Por eso pasar
+	entre dos mapas con el mismo clima y la misma intensidad no reinicia las
+	partículas. LimpiarWeather(Fade) es AplicarWeather con NONE, y
+	NotificarTransicionFinalizada() cierra la transición cuando el renderer
+	termina el fundido. También tiene ObtenerCurrentID(),
+	ObtenerCurrentIntensidad() y EsTransicion().
 
 WeatherRenderer:
 	es un autoload sin class_name, un CanvasLayer en la capa 90 con
@@ -66,9 +73,16 @@ WeatherRenderer:
 	pantalla completa para el tono), Particles y Tiles, además de una piscina
 	de 60 Sprite2D para las partículas (MAX_PARTICULAS), y se conecta a las dos
 	señales del WeatherManager. Cuando cambia el clima pide los datos al
-	WeatherCatalog y reconfigura tono, partículas y tiles. Aunque el manager
-	marca la transición, el renderer cambia de golpe y llama enseguida a
-	NotificarTransicionFinalizada, así que todavía no hay fundido.
+	WeatherCatalog y reconfigura tono, partículas y tiles.
+
+	si WeatherManager.EsTransicion() es true, el renderer no cambia de golpe:
+	con DURACION_FUNDIDO (0.8 segundos) baja el modulate.a del tono, de las
+	partículas y de los tiles a 0, aplica el clima nuevo (_AplicarClimaActual),
+	sube el alfa otra vez a 1 y al terminar llama a
+	NotificarTransicionFinalizada. Si no hay transición (mismo id, Fade false
+	o solo cambió la intensidad), aplica el clima al instante y deja el fundido
+	en 1. Durante un fundido, CambioEnIntensidad se ignora para no reconfigurar
+	a medias.
 
 	la intensidad define cuántas partículas se ven: int((Intensidad + 1) * 60 /
 	10), limitado a 60, así que 9 muestra 60 y 5 muestra 36 (y 0 si no hay
@@ -119,13 +133,25 @@ MapCloud:
 	del anillo, por ejemplo porque el jugador se alejó o cambió de mapa, se
 	reubica en otro sitio libre en vez de borrarse, una por frame. Cada 0.25
 	segundos _EvitarAlcance iguala la velocidad de una nube rápida que se
-	acerca a una lenta, para que no se junten.
+	acerca a una lenta, para que no se junten. DesplazarMundo(Delta) mueve
+	todas las nubes el mismo vector (útil al recentrar el mundo en un cambio
+	de mapa) y da unos frames de gracia para no reubicar de más.
 
-	EstablecerExterior(EsExterior) está pensada para apagar las nubes en los
-	interiores: Desactivar() pausa el timer y baja la opacidad a 0 en
-	DuracionTransicion (0.8 segundos) sin borrar las nubes, y Activar() hace lo
-	contrario. Hoy nadie la llama, así que las nubes aparecen en todos los
-	mapas.
+	EstablecerExterior(EsExterior) apaga o enciende las nubes según el mapa
+	sea interior o exterior: Desactivar() pausa el timer y baja la opacidad a 0
+	en DuracionTransicion (0.8 segundos) sin borrar las nubes, y Activar() hace
+	lo contrario. GameMap._inicializar_controladores debe llamarlo con
+	not mapAttributes.isIndoor; si nadie lo llama, las nubes aparecen en todos
+	los mapas.
+
+EventScript y clima:
+	EventScript.setweather(ClimaID, Intensidad = 5, Fade = true) termina en
+	WeatherManager.AplicarWeather. Si se llama con el mismo id e intensidad que
+	ya están activos y Forzar no va en true, el manager no emite señales y no
+	se ve ningún cambio. El clima puesto por script vive solo en el estado
+	global del WeatherManager: al cargar otro mapa, WeatherController del
+	destino vuelve a Aplicar el mapWeather de ese MapAttributes y pisa el del
+	script. No escribe en el MapAttributes del mapa actual.
 
 Como poner clima a un mapa:
 	1) en el MapAttributes del mapa elegir mapWeather (RAIN, STORM, SNOW...).
@@ -136,3 +162,6 @@ Como poner clima a un mapa:
 	4) para un clima nuevo, agregar el id AL FINAL del enum de WeatherID, armar
 	su WeatherData en el match de WeatherCatalog._Build y poner sus png en
 	graphics/weather/.
+	5) desde un EventScript se puede cambiar en caliente con
+	setweather(WeatherID.ID.STORM, 7); el fundido dura DURACION_FUNDIDO si Fade
+	queda en true.

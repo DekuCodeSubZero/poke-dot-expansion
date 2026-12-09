@@ -1,0 +1,50 @@
+EventScript:
+	es una clase con class_name que extiende Node y sirve de base para los
+	scripts de evento (hablar con un NPC, un cartel, un trigger). La subclase
+	implementa Ejecutar() y el flujo arranca con IniciarEvento(player,
+	EntidadObjeto), que guarda Jugador y Objetivo, hace lock(), await
+	Ejecutar() y release(). Los comandos son métodos del propio EventScript y
+	muchos son awaitables.
+
+lock y release:
+	lock() pone al Jugador en StatesController.States.UI y al Objetivo en
+	SCRIPT, si existen y tienen statesController. release() los devuelve a
+	IDLE. No recorre el resto de entidades del mapa.
+
+lockall y releaseall:
+	si están implementados, lockall recorre el GameMap actual (por la
+	jerarquía del Jugador o por el grupo game_map), guarda el estado anterior
+	de cada Entity con statesController y pone al Jugador en UI y a los demás
+	en SCRIPT. releaseall restaura esos estados (o IDLE si el anterior era UI
+	o SCRIPT) y limpia el diccionario. Un NPC que spawnee a mitad del evento
+	no queda bloqueado porque no estaba en el diccionario.
+
+Diálogo y audio:
+	msgbox(Texto) espera a DialogueBox.MostrarDialogo (string o array de
+	strings), con velocidad normal o rápida si se mantiene buttonA/buttonB, y
+	cierra con confirmación. playse, playme (opcionalmente espera al finished
+	del ME), playbgm y restorebgm (vuelve a la mapMusic del GameMap del
+	jugador) delegan en MusicManager. wait(Segundos) usa un timer de la escena.
+
+Movimiento:
+	faceplayer() orienta al Objetivo hacia el Jugador. turn(Entidad, Dir)
+	acepta Vector2 o string (up/down/left/right y sus equivalentes en
+	español) y actualiza DireccionActual más la animación. applymovement
+	(Entidad, Acciones) pone a la entidad en SCRIPT, espera
+	movementBehaviour.EjecutarSecuencia con un array de
+	ObjEventMovement.ActionID y restaura el estado anterior. Las constantes
+	FACE_*, WALK_*, RUN_*, WALK_IN_PLACE_* y DELAY_* son atajos a ese enum.
+
+Mundo:
+	warp(MapaID, Casilla) busca un nodo del grupo game_start y llama a
+	CargarMapa con la posición en píxeles (Casilla * TILE_SIZE). setweather
+	(ClimaID, Intensidad = 5, Fade = true) llama a
+	WeatherManager.AplicarWeather; con el mismo clima e intensidad ya activos
+	y sin forzar, no se ve cambio, y al cambiar de mapa el WeatherController
+	del destino puede pisarlo con el mapWeather del MapAttributes. givemoney
+	suma (o resta con suelo 0) en character.charMoney del Jugador.
+
+Pendiente:
+	no hay aún un comando genérico de “esperar al fundido del clima”, ni
+	flags de progreso, ni menús; la interacción que dispara IniciarEvento
+	(hablar al NPC de frente, pisar un script) vive fuera de esta clase.

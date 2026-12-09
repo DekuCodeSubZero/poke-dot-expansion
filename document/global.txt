@@ -18,11 +18,14 @@ Input:
 	(para correr), el resto está definido para más adelante.
 
 Autoloads:
-	el proyecto registra cinco autoloads en Project Settings, y se llaman por
-	su nombre desde cualquier script, sin instanciarlos: MusicManager (todo el
+	el proyecto registra autoloads en Project Settings y se llaman por su
+	nombre desde cualquier script, sin instanciarlos: MusicManager (todo el
 	audio, ver core/musicmanager.txt), MapPopup (el cartel con el nombre del
 	mapa, un CanvasLayer en la capa 50), WeatherManager (el estado del clima
 	actual), WeatherRenderer (dibuja el clima, un CanvasLayer en la capa 90,
-	por encima del cartel) y MapCloud (las nubes, un Node2D con z_index 50).
-	Ninguno tiene class_name. WeatherManager, WeatherRenderer y MapCloud están
-	explicados en map/weather.txt.
+	por encima del cartel), MapCloud (las nubes, un Node2D con z_index 50),
+	SunbeamManager (resplandor por franja horaria) y DialogueBox (caja de
+	texto de los eventos, CanvasLayer en la capa 100). Ninguno tiene
+	class_name. WeatherManager, WeatherRenderer, MapCloud y el clima en
+	general están explicados en map/weather.txt; DialogueBox y los comandos
+	que lo usan, en core/eventscript.txt.
