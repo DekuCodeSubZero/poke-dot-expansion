@@ -31,6 +31,12 @@ func EjecutarWarp(jugador: Player) -> void:
 	MusicManager.ReproducirSe(sonidoWarp)
 	await FadeScreen.FadeOut(0.35)
 	GameStartNodo.CargarMapa(mapaDestino, Vector2(casillaDestino) * Globals.TILE_SIZE)
+	var ContenedorNuevo: Node = jugador._ObtenerContenedorTriggers()
+	if ContenedorNuevo != null:
+		for Hijo in ContenedorNuevo.get_children():
+			if Hijo is WarpEvent and (Hijo as WarpEvent).ObtenerCasilla() == casillaDestino:
+				jugador._UltimoWarpPisado = Hijo as WarpEvent
+				break
 	if direccionAlLlegar != Vector2.ZERO and jugador.movementController != null:
 		jugador.movementController.DireccionActual = direccionAlLlegar
 		jugador.animController.AplicarAnimacion(jugador, false)

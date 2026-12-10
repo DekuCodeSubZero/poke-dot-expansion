@@ -53,6 +53,8 @@ func SincronizarCasilla(pos_pixeles: Vector2, character: Entity) -> void:
 	SeMueve = false
 	if character == null:
 		return
+	if character is Player:
+		(character as Player)._UltimaCasillaRevisada = Vector2i(-999, -999)
 	character.ActualizarSombraSolar()
 	# Nivel fijado en el Inspector (NvPisoInicial): manda sobre el del tile.
 	if character.NvPisoInicial >= 0:

@@ -7,6 +7,7 @@ var _CooldownInteraccion: float = 0.0
 var _UltimoCoordEvent: CoordEvent = null
 var _UltimaCasillaRevisada: Vector2i = Vector2i(-999, -999)
 var _EnWarp: bool = false
+var _UltimoWarpPisado: WarpEvent = null
 
 func _ready() -> void:
 	super._ready()
@@ -70,10 +71,16 @@ func _ChequearWarpPisar() -> bool:
 	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()
 	if ContenedorTriggers == null:
 		return false
+	if is_instance_valid(_UltimoWarpPisado):
+		if _UltimoWarpPisado.ObtenerCasilla() != movementController.CasillaActual:
+			_UltimoWarpPisado = null
 	for Hijo in ContenedorTriggers.get_children():
 		if Hijo is WarpEvent:
 			var Warp: WarpEvent = Hijo as WarpEvent
+			if Warp == _UltimoWarpPisado:
+				continue
 			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_PISAR and Warp.ObtenerCasilla() == movementController.CasillaActual:
+				_UltimoWarpPisado = Warp
 				_EnWarp = true
 				await Warp.EjecutarWarp(self)
 				_EnWarp = false

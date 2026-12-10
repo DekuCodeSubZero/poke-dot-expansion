@@ -229,7 +229,7 @@ func addvar(ID: VarsID.ID, Cantidad: int) -> void:
 func getvar(ID: VarsID.ID) -> int:
 	return VarsManager.GetVar(ID)
 
-func ObtenerNpc(IDoNombre: String) -> Npc:
+func getnpc(IDoNombre: String) -> Npc:
 	var Mapa: GameMap = _ObtenerMapaActual()
 	if Mapa == null:
 		return null
