@@ -9,9 +9,11 @@ var EsPrimerPaso: bool = false
 var CasillaActual: Vector2i = Vector2i.ZERO
 var CasillaDestino: Vector2i = Vector2i.ZERO
 var Chocando: bool = false
+var PasoTerminado: bool = false
 
 func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector2, EstaCorriendo: bool, delta: float) -> Vector2:
 	Chocando = false
+	PasoTerminado = false
 	var speed: float = data.runSpeed if EstaCorriendo else data.walkSpeed
 	var Presupuesto: float = speed * Globals.TILE_SIZE * delta
 	var Pos: Vector2 = character.position
@@ -21,6 +23,7 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 			Pos = TargetPosicion
 			Presupuesto -= Distancia
 			SeMueve = false
+			PasoTerminado = true
 			var CasillaOrigen: Vector2i = CasillaActual
 			CasillaActual = CasillaDestino
 			if character.collisionController != null:

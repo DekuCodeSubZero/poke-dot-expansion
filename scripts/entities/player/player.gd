@@ -5,6 +5,8 @@ extends Entity
 var _PuedeInteractuar: bool = true
 var _CooldownInteraccion: float = 0.0
 var _UltimoCoordEvent: CoordEvent = null
+var _UltimaCasillaRevisada: Vector2i = Vector2i(-999, -999)
+var _EnWarp: bool = false
 
 func _ready() -> void:
 	super._ready()
@@ -12,7 +14,7 @@ func _ready() -> void:
 		push_error("Player: 'character' está vacío; asígnale un CharacterGame desde el Inspector.")
 
 func _physics_process(delta: float) -> void:
-	if Engine.is_editor_hint() or character == null or statesController == null:
+	if Engine.is_editor_hint() or character == null or statesController == null or _EnWarp:
 		return
 	if _CooldownInteraccion > 0.0:
 		_CooldownInteraccion -= delta
@@ -38,24 +40,60 @@ func _physics_process(delta: float) -> void:
 			_PuedeInteractuar = false
 			_IntentarInteractuar()
 			return
+		if Direccion != Vector2.ZERO and await _ChequearWarpEmpuje(Direccion):
+			return
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
+	if await _ChequearWarpPisar():
+		return
 	_ChequearCoordEvents()
 	_ChequearConexionMapa()
 
-func _ChequearCoordEvents() -> void:
+func _ChequearWarpEmpuje(Direccion: Vector2) -> bool:
+	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()
+	if ContenedorTriggers == null:
+		return false
+	for Hijo in ContenedorTriggers.get_children():
+		if Hijo is WarpEvent:
+			var Warp: WarpEvent = Hijo as WarpEvent
+			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_EMPUJAR_DIRECCION:
+				if Warp.ObtenerCasilla() == movementController.CasillaActual and Warp.direccionEmpuje == Direccion:
+					_EnWarp = true
+					await Warp.EjecutarWarp(self)
+					_EnWarp = false
+					return true
+	return false
+
+func _ChequearWarpPisar() -> bool:
 	if movementController == null or movementController.SeMueve:
+		return false
+	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()
+	if ContenedorTriggers == null:
+		return false
+	for Hijo in ContenedorTriggers.get_children():
+		if Hijo is WarpEvent:
+			var Warp: WarpEvent = Hijo as WarpEvent
+			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_PISAR and Warp.ObtenerCasilla() == movementController.CasillaActual:
+				_EnWarp = true
+				await Warp.EjecutarWarp(self)
+				_EnWarp = false
+				return true
+	return false
+
+func _ChequearCoordEvents() -> void:
+	if movementController == null:
 		return
-	if statesController.EstadoActual != StatesController.States.IDLE:
+	if statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
 		return
-	var Mapa: GameMap = get_parent().get_parent() as GameMap
-	if Mapa == null:
+	var CasillaActual: Vector2i = movementController.CasillaActual
+	if CasillaActual == _UltimaCasillaRevisada:
 		return
-	var ContenedorTriggers: Node = Mapa.get_node_or_null("Trigger")
+	_UltimaCasillaRevisada = CasillaActual
+	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()
 	if ContenedorTriggers == null:
 		return
 	if is_instance_valid(_UltimoCoordEvent):
-		if not _UltimoCoordEvent.ObtenerRectCasillas().has_point(movementController.CasillaActual):
+		if not _UltimoCoordEvent.ObtenerRectCasillas().has_point(CasillaActual):
 			_UltimoCoordEvent = null
 	for Hijo in ContenedorTriggers.get_children():
 		if Hijo is CoordEvent:
@@ -64,10 +102,45 @@ func _ChequearCoordEvents() -> void:
 				continue
 			if Evento.CoincideConJugador(self):
 				_UltimoCoordEvent = Evento
+				if movementController.SeMueve:
+					movementController.SeMueve = false
+					movementController.CasillaDestino = movementController.CasillaActual
+					position = Vector2(movementController.CasillaActual) * Globals.TILE_SIZE
+					animController.AplicarAnimacion(self, false)
 				var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
 				if GameStartNodo != null:
-					GameStartNodo.EjecutarEvento(Evento.script, null)
+					GameStartNodo.EjecutarEvento(Evento.eventscript, null)
 				break
+
+func _IntentarInteractuar() -> void:
+	if collisionController == null:
+		return
+	var Objetivo: Entity = collisionController.ObtenerEntidadFrente(self)
+	if Objetivo is Npc:
+		await (Objetivo as Npc).Interactuar(self)
+		_CooldownInteraccion = 0.25
+		return
+	var ContenedorTriggers := _ObtenerContenedorTriggers()
+	if ContenedorTriggers == null:
+		return
+	var CasillaFrente: Vector2i = movementController.CasillaActual + Vector2i(movementController.DireccionActual)
+	for Hijo in ContenedorTriggers.get_children():
+		if Hijo is SignEvent:
+			var Cartel := Hijo as SignEvent
+			if Cartel.PuedeExaminar(self, CasillaFrente):
+				var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
+				if GameStartNodo != null:
+					await GameStartNodo.EjecutarEvento(Cartel.eventscript, null)
+					_CooldownInteraccion = 0.25
+				return
+
+func _ObtenerContenedorTriggers() -> Node:
+	if get_parent() == null:
+		return null
+	var Mapa: GameMap = get_parent().get_parent() as GameMap
+	if Mapa == null:
+		return null
+	return Mapa.get_node_or_null("Trigger")
 
 func _ChequearConexionMapa() -> void:
 	if movementController == null:
@@ -78,11 +151,3 @@ func _ChequearConexionMapa() -> void:
 	var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 	if not Limite.has_point(movementController.CasillaActual):
 		Mapa.ConnectionController.IntentarCambiarPorCasilla(movementController.CasillaActual)
-
-func _IntentarInteractuar() -> void:
-	if collisionController == null:
-		return
-	var Objetivo: Entity = collisionController.ObtenerEntidadFrente(self)
-	if Objetivo is Npc:
-		await (Objetivo as Npc).Interactuar(self)
-		_CooldownInteraccion = 0.25 

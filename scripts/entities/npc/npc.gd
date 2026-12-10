@@ -3,6 +3,7 @@ class_name Npc
 extends Entity
 
 @export var eventScript: GDScript
+@export var LocalID: StringName = &""
 
 var _EnEvento: bool = false
 

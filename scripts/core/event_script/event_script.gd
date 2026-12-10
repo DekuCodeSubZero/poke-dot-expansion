@@ -228,3 +228,23 @@ func addvar(ID: VarsID.ID, Cantidad: int) -> void:
 
 func getvar(ID: VarsID.ID) -> int:
 	return VarsManager.GetVar(ID)
+
+func ObtenerNpc(IDoNombre: String) -> Npc:
+	var Mapa: GameMap = _ObtenerMapaActual()
+	if Mapa == null:
+		return null
+	for Nodo: Node2D in Mapa.ObtenerObjEvents():
+		if Nodo is Npc:
+			var npc: Npc = Nodo as Npc
+			if (npc.LocalID != &"" and str(npc.LocalID) == IDoNombre) or npc.name == IDoNombre:
+				return npc
+	return null
+
+func setobjectxy(Entidad: Entity, Casilla: Vector2i, Direccion: Variant = null) -> void:
+	if Entidad == null:
+		return
+	Entidad.position = Vector2(Casilla) * Globals.TILE_SIZE
+	if Entidad.movementController != null:
+		Entidad.movementController.SincronizarCasilla(Entidad.position, Entidad)
+	if Direccion != null:
+		turn(Entidad, Direccion)
