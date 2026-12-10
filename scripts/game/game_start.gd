@@ -40,6 +40,15 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino, EscenaPlayer)
 	if EraCambioDeMapa:
 		MapCloud.DesplazarMundo(EscenaPlayer.global_position - PosAnterior)
+	if MapaActual.mapAttributes != null and MapaActual.mapAttributes.mapScripts != null:
+		var mapScript: MapScripts = MapaActual.mapAttributes.mapScripts
+		if mapScript.onTransition != null:
+			await EjecutarEvento(mapScript.onTransition, null)
+		for Entrada: MapFrameScript in mapScript.onWarpIntoMapTable:
+			if Entrada != null and Entrada.mapEventScript != null and Entrada.variable != VarsID.ID.VAR_NONE:
+				if VarsManager.GetVar(Entrada.variable) == Entrada.valor:
+					await EjecutarEvento(Entrada.mapEventScript, null)
+					break
 
 func EjecutarEvento(ScriptEvento: GDScript, EntidadObjetivo: Entity = null) -> void:
 	if ScriptEvento == null or EscenaPlayer == null:

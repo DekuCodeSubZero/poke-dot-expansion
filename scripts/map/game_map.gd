@@ -35,6 +35,8 @@ var BotonAlinear: Callable = _alinear_obj_events_manual
 ## Firma del estado anterior (mapSize + área usada de cada capa) para saber si algo cambió.
 var _UltimaFirma: int = 0
 
+var _EjecutandoFrameScript: bool = false
+
 func _ready() -> void:
 	AsegurarGrilla()
 	if Engine.is_editor_hint():
@@ -62,6 +64,7 @@ func _inicializar_controladores() -> void:
 
 func _process(_delta: float) -> void:
 	if not Engine.is_editor_hint():
+		_EvaluarOnFrameTable()
 		return
 	if AlinearObjEventsEnEditor:
 		_alinear_obj_events()
@@ -102,6 +105,23 @@ func _calcular_firma() -> int:
 		if Obj is Entity:
 			Firma = Firma * 31 + (Obj as Entity).NvPisoInicial
 	return Firma
+
+func _EvaluarOnFrameTable() -> void:
+	if _EjecutandoFrameScript or mapAttributes == null or mapAttributes.mapScripts == null:
+		return
+	var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
+	if GameStartNodo == null or GameStartNodo.EscenaPlayer == null:
+		return
+	if GameStartNodo.EscenaPlayer.statesController.EstadoActual != StatesController.States.IDLE:
+		return
+	for Entrada: MapFrameScript in mapAttributes.mapScripts.onFrameTable:
+		if Entrada != null and Entrada.mapEventScript != null and Entrada.variable != VarsID.ID.VAR_NONE:
+			if VarsManager.GetVar(Entrada.variable) == Entrada.valor:
+				_EjecutandoFrameScript = true
+				await GameStartNodo.EjecutarEvento(Entrada.mapEventScript, null)
+				if is_instance_valid(self):
+					_EjecutandoFrameScript = false
+				break
 
 # --- ObjEvents sobre la cuadrícula -------------------------------------------
 

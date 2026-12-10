@@ -4,6 +4,7 @@ extends Entity
 
 var _PuedeInteractuar: bool = true
 var _CooldownInteraccion: float = 0.0
+var _UltimoCoordEvent: CoordEvent = null
 
 func _ready() -> void:
 	super._ready()
@@ -39,7 +40,34 @@ func _physics_process(delta: float) -> void:
 			return
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
+	_ChequearCoordEvents()
 	_ChequearConexionMapa()
+
+func _ChequearCoordEvents() -> void:
+	if movementController == null or movementController.SeMueve:
+		return
+	if statesController.EstadoActual != StatesController.States.IDLE:
+		return
+	var Mapa: GameMap = get_parent().get_parent() as GameMap
+	if Mapa == null:
+		return
+	var ContenedorTriggers: Node = Mapa.get_node_or_null("Trigger")
+	if ContenedorTriggers == null:
+		return
+	if is_instance_valid(_UltimoCoordEvent):
+		if not _UltimoCoordEvent.ObtenerRectCasillas().has_point(movementController.CasillaActual):
+			_UltimoCoordEvent = null
+	for Hijo in ContenedorTriggers.get_children():
+		if Hijo is CoordEvent:
+			var Evento: CoordEvent = Hijo as CoordEvent
+			if Evento == _UltimoCoordEvent:
+				continue
+			if Evento.CoincideConJugador(self):
+				_UltimoCoordEvent = Evento
+				var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
+				if GameStartNodo != null:
+					GameStartNodo.EjecutarEvento(Evento.script, null)
+				break
 
 func _ChequearConexionMapa() -> void:
 	if movementController == null:

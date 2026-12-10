@@ -25,7 +25,7 @@ func CheckFlag(ID: FlagsID.ID) -> bool:
 	return bool(_Flags.get(ID, false))
 
 ## Helpers para obtener todas las flags
-func ObtenerTodas() -> void:
+func ObtenerTodas() -> Dictionary:
 	return _Flags.duplicate()
 
 func CargarTodas(Datos: Dictionary) -> void:

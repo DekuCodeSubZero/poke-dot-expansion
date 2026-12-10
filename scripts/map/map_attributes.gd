@@ -9,7 +9,7 @@ extends Resource
 	set(valor):
 		mapSize = valor
 		emit_changed()
-@export var mapScripts: String ## --para más adelante--
+@export var mapScripts: MapScripts
 @export var mapConnection: Array[MapConnection] = []:
 	set(valor):
 		for conn in mapConnection:

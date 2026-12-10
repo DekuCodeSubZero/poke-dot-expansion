@@ -218,3 +218,13 @@ func clearflag(ID: FlagsID.ID) -> void:
 
 func checkflag(ID: FlagsID.ID) -> bool:
 	return FlagsManager.CheckFlag(ID)
+
+## Vars
+func setvar(ID: VarsID.ID, Valor: int) -> void:
+	VarsManager.SetVar(ID, Valor)
+
+func addvar(ID: VarsID.ID, Cantidad: int) -> void:
+	VarsManager.AddVar(ID, Cantidad)
+
+func getvar(ID: VarsID.ID) -> int:
+	return VarsManager.GetVar(ID)
