@@ -14,8 +14,8 @@ func Activar() -> void:
 		return
 	Aplicar(Mapa.mapAttributes)
 
-func Aplicar(Atributos: MapAttributes) -> void:
+func Aplicar(Atributos: MapAttributes, Fade: bool = true) -> void:
 	var Intensidad: int = Atributos.mapWeatherIntensidad
 	if Atributos.mapWeather != WeatherID.ID.NONE and Intensidad <= 0:
 		Intensidad = INTENSIDAD_DEFECTO
-	WeatherManager.AplicarWeather(Atributos.mapWeather, Intensidad, true)
+	WeatherManager.AplicarWeather(Atributos.mapWeather, Intensidad, Fade)

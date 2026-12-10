@@ -21,6 +21,9 @@ var _Objetivo: bool = false
 var _ColorResplandor: Color = Color(1.0, 0.90, 0.51)
 var _TweenFundido: Tween
 var _TweenRespiro: Tween
+var _TweenTinte: Tween
+var _RespiroActivo: bool = true
+var _PrimeraConfiguracion: bool = true
 
 func _ready() -> void:
 	layer = LAYER_INDEX
@@ -57,6 +60,7 @@ func _ready() -> void:
 	_TweenRespiro.set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	_TweenRespiro.tween_method(_SetRespiro, RESPIRO_MAX, RESPIRO_MIN, 4.0)
 	_TweenRespiro.tween_method(_SetRespiro, RESPIRO_MIN, RESPIRO_MAX, 4.0)
+	_ActualizarRespiro()
 
 func ObtenerFranjaActual() -> Franja:
 	var Hora: int = Time.get_time_dict_from_system().hour
@@ -98,13 +102,20 @@ func _AplicarVisualFranja(Instantaneo: bool) -> void:
 		ColorAmbiente = Color.WHITE
 	_AplicarAlfa()
 	if _TinteAmbiental != null:
+		# Un solo tween de tinte a la vez: si llega otro cambio, el anterior se cancela.
+		if _TweenTinte != null:
+			_TweenTinte.kill()
 		if Instantaneo:
 			_TinteAmbiental.color = ColorAmbiente
 		else:
-			var Tw := create_tween()
-			Tw.tween_property(_TinteAmbiental, "color", ColorAmbiente, DURACION_FUNDIDO)
+			_TweenTinte = create_tween()
+			_TweenTinte.tween_property(_TinteAmbiental, "color", ColorAmbiente, DURACION_FUNDIDO)
 
 func EstablecerActivo(Activo: bool, Instantaneo: bool = false) -> void:
+	# La primera vez (al arrancar el juego) no hay nada que fundir: se muestra de una vez.
+	if _PrimeraConfiguracion:
+		_PrimeraConfiguracion = false
+		Instantaneo = true
 	_ActualizarPorHora(Instantaneo)
 	if Activo == _Objetivo and not Instantaneo:
 		return
@@ -125,6 +136,20 @@ func EstablecerActivo(Activo: bool, Instantaneo: bool = false) -> void:
 func _SetPresencia(Valor: float) -> void:
 	_Presencia = Valor
 	_AplicarAlfa()
+	_ActualizarRespiro()
+
+## El "respiro" del resplandor no se anima mientras el rayo está invisible (ahorra batería).
+func _ActualizarRespiro() -> void:
+	if _TweenRespiro == null:
+		return
+	var Debe: bool = _Presencia > 0.001
+	if Debe == _RespiroActivo:
+		return
+	_RespiroActivo = Debe
+	if Debe:
+		_TweenRespiro.play()
+	else:
+		_TweenRespiro.pause()
 
 func _SetRespiro(Valor: float) -> void:
 	_Respiro = Valor

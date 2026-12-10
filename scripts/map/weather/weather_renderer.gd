@@ -31,6 +31,10 @@ var _PuedePrevisualizarValido: bool = false
 var _Fundido: float = 1.0
 var _TweenFundido: Tween
 var _EnTransicion: bool = false
+## Intensidad del clima que se está MOSTRANDO. Durante un fundido puede ser distinta a la del
+## WeatherManager (que ya tiene la del clima de destino), por eso no se lee de ahí.
+var _IntensidadActiva: int = 0
+var _FlashTween: Tween
 
 func _ready() -> void:
 	layer = LAYER_INDEX
@@ -89,12 +93,17 @@ func CambioEnIntensidad(_ViejoValor: int, NuevoValor: int) -> void:
 	# Durante un fundido el clima nuevo se aplica con la intensidad vigente al terminar.
 	if _EnTransicion:
 		return
+	_IntensidadActiva = NuevoValor
 	_MaxActivo = IntensidadAlMaximo(NuevoValor, _DatoActivo)
 	TonoConfiguracion()
 	_RefrescarVisibilidadParticulas()
 
 func AplicarWeather(ID: WeatherID.ID, Intensidad: int) -> void:
 	_PuedePrevisualizarValido = false
+	# Un destello a medias terminaría dejando el tono del clima anterior.
+	if _FlashTween != null:
+		_FlashTween.kill()
+	_IntensidadActiva = Intensidad
 	_DatoActivo = WeatherCatalog.ObtenerDatos(ID)
 	_MaxActivo = IntensidadAlMaximo(Intensidad, _DatoActivo)
 	_TileX = 0.0
@@ -117,7 +126,7 @@ func TonoConfiguracion() -> void:
 		_TonoBaseAlfa = 0.0
 		return
 	var Tono: Color = _DatoActivo.Tono
-	var Fuerza: float = float(WeatherManager.ObtenerCurrentIntensidad()) / 9.0
+	var Fuerza: float = float(_IntensidadActiva) / 9.0
 	_TonoBaseAlfa = clampf(absf(Tono.a) * Fuerza, 0.0, 0.55)
 	var r: float = clampf(0.5 + Tono.r * 0.5, 0.0, 1.0)
 	var g: float = clampf(0.5 + Tono.g * 0.5, 0.0, 1.0)
@@ -302,7 +311,7 @@ func _TilesConfiguracion() -> void:
 		return
 	_TileAncho = int(ceil(_ViewportSize.x / TileAncho)) + 2
 	_TileAlto = int(ceil(_ViewportSize.y / TileAlto)) + 2
-	var Mostrar: bool = WeatherManager.ObtenerCurrentIntensidad() > 0
+	var Mostrar: bool = _IntensidadActiva > 0
 	for i: int in range(_TileAncho * _TileAlto):
 		var Sprite: Sprite2D = Sprite2D.new()
 		Sprite.texture = _DatoActivo.TileTexturas[i % _DatoActivo.TileTexturas.size()]
@@ -330,7 +339,7 @@ func _ActualizarTiles(delta: float, PuedeDelta: Vector2) -> void:
 		_TileY += TileAlto
 	while _TileY > 0.0:
 		_TileY -= TileAlto
-	var Mostrar: bool = WeatherManager.ObtenerCurrentIntensidad() > 0
+	var Mostrar: bool = _IntensidadActiva > 0
 	for i: int in range(_Tiles.size()):
 		var Columna: int = i % _TileAncho
 		var Fila: int = int(i / _TileAncho)
@@ -340,14 +349,16 @@ func _ActualizarTiles(delta: float, PuedeDelta: Vector2) -> void:
 func _ActualizarRayos(delta: float) -> void:
 	if _DatoActivo == null or not _DatoActivo.TieneRayo:
 		return
-	if WeatherManager.ObtenerCurrentIntensidad() <= 0:
+	if _IntensidadActiva <= 0:
 		return
 	_TiempoHastaFlash -= delta
 	if _TiempoHastaFlash > 0.0:
 		return
-	var Flash: Tween = create_tween()
-	Flash.tween_property(_TonoRect, "color:a", 0.75, 0.05)
-	Flash.tween_property(_TonoRect, "color:a", _TonoBaseAlfa, 0.2)
+	if _FlashTween != null:
+		_FlashTween.kill()
+	_FlashTween = create_tween()
+	_FlashTween.tween_property(_TonoRect, "color:a", 0.75, 0.05)
+	_FlashTween.tween_property(_TonoRect, "color:a", _TonoBaseAlfa, 0.2)
 	_TiempoHastaFlash = randf_range(0.5, 6.0)
 
 func _AplicarClimaActual() -> void:
@@ -355,6 +366,10 @@ func _AplicarClimaActual() -> void:
 
 func _FinTransicion() -> void:
 	_EnTransicion = false
+	# Si la intensidad cambió mientras se fundía (cambios de mapa seguidos), se pone al día ahora.
+	var IntensidadVigente: int = WeatherManager.ObtenerCurrentIntensidad()
+	if IntensidadVigente != _IntensidadActiva:
+		CambioEnIntensidad(_IntensidadActiva, IntensidadVigente)
 	WeatherManager.NotificarTransicionFinalizada()
 
 func _AplicarFundido(Valor: float) -> void:

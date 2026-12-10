@@ -15,6 +15,5 @@ func Activar() -> void:
 	if Mapa == null or Mapa.mapAttributes == null:
 		return
 	var Quiere: bool = Mapa.mapAttributes.showSunbeams and not Mapa.mapAttributes.isIndoor
-	# Instantáneo solo en la primera carga del juego; entre mapas se funde.
-	var Primera: bool = Mapa.get_tree().get_first_node_in_group("game_start") == null
-	SunbeamManager.EstablecerActivo(Quiere, Primera)
+	# El propio SunbeamManager hace instantánea la primera llamada del juego; entre mapas funde.
+	SunbeamManager.EstablecerActivo(Quiere)

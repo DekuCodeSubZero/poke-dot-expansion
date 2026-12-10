@@ -30,8 +30,9 @@ States Controller:
 	juegos de GBA. En MOVE procesa el movimiento en cada tick. En BUMP, si se
 	suelta la dirección pasa a IDLE y, si se sigue pulsando, vuelve a intentar
 	el paso en cada tick, de modo que si el obstáculo se va la entidad sigue
-	caminando sin tener que soltar la tecla. En UI y SCRIPT no se mueve, solo
-	aplica la animación.
+	caminando sin tener que soltar la tecla. En UI y SCRIPT no empieza pasos
+	nuevos: si ya iba a medio paso lo termina, para no quedarse parada entre dos
+	casillas, y después solo aplica la animación.
 
 	_ProcesarMovimiento(...) es el helper común a MOVE, BUMP y al inicio de IDLE
 	y TURN. Calcula EstaCorriendo (hay dirección o un paso en curso, y se quiere
@@ -54,9 +55,6 @@ States Controller:
 	se modifica en juego. Para más modos (bici, surf) se agrega un valor a
 	ModoGrafico y una entrada en owVariantes, sin tocar los estados.
 
-	Pendiente: UI y SCRIPT todavía no los activa nadie, y si se entra a ellos
-	con la entidad a medio paso se queda parada entre dos casillas con la
-	animación de caminar, habría que esperar a que termine el paso antes de
-	cambiar. Además el StatesController conoce a Player (para el giro en el
-	sitio y el sonido de choque), más adelante conviene que esos dos
-	comportamientos sean opciones del propio nodo.
+	Pendiente: el StatesController conoce a Player (para el giro en el sitio y
+	el sonido de choque), más adelante conviene que esos dos comportamientos
+	sean opciones del propio nodo.

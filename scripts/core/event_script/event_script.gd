@@ -25,6 +25,17 @@ const DELAY_SHORT = ObjEventMovement.ActionID.DELAY_SHORT
 const DELAY_MEDIUM = ObjEventMovement.ActionID.DELAY_MEDIUM
 const DELAY_LONG = ObjEventMovement.ActionID.DELAY_LONG
 
+const WEATHER_NONE = WeatherID.ID.NONE
+const WEATHER_RAIN = WeatherID.ID.RAIN
+const WEATHER_HEAVY_RAIN = WeatherID.ID.HEAVY_RAIN
+const WEATHER_STORM = WeatherID.ID.STORM
+const WEATHER_SNOW = WeatherID.ID.SNOW
+const WEATHER_HAIL = WeatherID.ID.HAIL
+const WEATHER_BLIZZARD = WeatherID.ID.BLIZZARD
+const WEATHER_SANDSTORM = WeatherID.ID.SANDSTORM
+const WEATHER_FOG = WeatherID.ID.FOG
+const WEATHER_SUN = WeatherID.ID.SUN
+
 var Jugador: Player
 var Objetivo: Entity
 var EstadosBloqueados: Dictionary = {}
@@ -104,10 +115,9 @@ func playbgm(ID: MusicID.MapMusicID) -> void:
 	MusicManager.ReproducirMapa(ID)
 
 func restorebgm() -> void:
-	if Jugador != null and Jugador.get_parent() != null:
-		var Mapa: GameMap = Jugador.get_parent().get_parent() as GameMap
-		if Mapa != null and Mapa.mapAttributes != null:
-			MusicManager.ReproducirMapa(Mapa.mapAttributes.mapMusic)
+	var Mapa: GameMap = _ObtenerMapaActual()
+	if Mapa != null and Mapa.mapAttributes != null:
+		MusicManager.ReproducirMapa(Mapa.mapAttributes.mapMusic)
 
 func wait(Segundos: float) -> void:
 	await get_tree().create_timer(Segundos).timeout
@@ -150,11 +160,26 @@ func warp(MapaID: MapSection.mapID, Casilla: Vector2i) -> void:
 	if GameStartNodo != null:
 		GameStartNodo.CargarMapa(MapaID, Vector2(Casilla) * Globals.TILE_SIZE)
 
-func setweather(ClimaID: WeatherID.ID, Intensidad: int = 5, Fade: bool = true) -> void:
+## Cambia el clima: setweather(WEATHER_RAIN, 7). Siempre se aplica (Forzar), aunque ya esté
+## ese clima. Con Fade en false cambia de golpe, y con Esperar en true el evento espera a que
+## termine el fundido (await setweather(...)). Dura hasta que se carga otro mapa, que aplica
+## el suyo, o hasta resetweather().
+func setweather(ClimaID: WeatherID.ID, Intensidad: int = 5, Fade: bool = true, Esperar: bool = false) -> void:
 	if ClimaID != WeatherID.ID.NONE and Intensidad <= 0:
 		Intensidad = WeatherController.INTENSIDAD_DEFECTO
 	WeatherManager.AplicarWeather(ClimaID, Intensidad, Fade, true)
-	
+	if Esperar and WeatherManager.EsTransicion():
+		await WeatherManager.TransicionTerminada
+
+## Regresa al clima que define el MapAttributes del mapa actual.
+func resetweather(Fade: bool = true, Esperar: bool = false) -> void:
+	var Mapa: GameMap = _ObtenerMapaActual()
+	if Mapa == null or Mapa.mapAttributes == null or Mapa.weatherController == null:
+		return
+	Mapa.weatherController.Aplicar(Mapa.mapAttributes, Fade)
+	if Esperar and WeatherManager.EsTransicion():
+		await WeatherManager.TransicionTerminada
+
 func givemoney(Cantidad: float) -> void:
 	if Jugador != null and Jugador.character != null:
 		Jugador.character.charMoney = maxf(0.0, Jugador.character.charMoney + Cantidad)

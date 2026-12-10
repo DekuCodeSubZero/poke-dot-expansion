@@ -2,6 +2,9 @@ extends Node
 
 signal WeatherCambio(ViejoID: WeatherID.ID, NuevoID: WeatherID.ID)
 signal WeatherIntensidad(ViejoValor: int, NuevoValor: int)
+## Se emite cuando termina un fundido, o cuando otro cambio de clima lo deja superado.
+## Sirve para esperarlo con await (por ejemplo desde EventScript.setweather).
+signal TransicionTerminada
 
 var _CurrentID: WeatherID.ID = WeatherID.ID.NONE
 var _CurrentIntensidad: int = 0
@@ -26,15 +29,20 @@ func AplicarWeather(ID: WeatherID.ID, Intensidad: int = 0, Fade: bool = true, Fo
 		return
 	var ViejoID: WeatherID.ID = _CurrentID
 	var ViejaIntensidad: int = _CurrentIntensidad
+	# Cambia el clima en sí (o se fuerza). Si solo cambia la intensidad no hay fundido ni se
+	# reinician las partículas: el renderer solo ajusta cuántas se ven y el tono.
+	var CambiaClima: bool = Forzar or ID != ViejoID
+	# Si había un fundido en curso y este cambio lo deja superado, se libera a quien lo esperaba.
+	if CambiaClima and _EsTransicion:
+		_EsTransicion = false
+		TransicionTerminada.emit()
 	_CurrentID = ID
 	_CurrentIntensidad = Intensidad
 	_TargetID = ID
 	_TargetIntensidad = Intensidad
-	if Fade and ViejoID != ID:
-		_EsTransicion = true
-	else:
-		_EsTransicion = false
-	WeatherCambio.emit(ViejoID, ID)
+	if CambiaClima:
+		_EsTransicion = Fade and ViejoID != ID
+		WeatherCambio.emit(ViejoID, ID)
 	if ViejaIntensidad != Intensidad:
 		WeatherIntensidad.emit(ViejaIntensidad, Intensidad)
 
@@ -45,3 +53,4 @@ func NotificarTransicionFinalizada() -> void:
 	_EsTransicion = false
 	_TargetID = _CurrentID
 	_TargetIntensidad = _CurrentIntensidad
+	TransicionTerminada.emit()

@@ -163,11 +163,20 @@ func VerificarRotacionHoraria(Entidad: Entity, BehaviourID: ObjEventMovement.Mov
 	Rotando = true
 	var DireccionesHorarias: Array = ObjEventMovement.DIRECCION_HORARIA[BehaviourID]
 	for i in DireccionesHorarias:
+		# No toca la dirección mientras el NPC está en un evento (hablando, applymovement...):
+		# antes seguía girando y deshacía el faceplayer en plena conversación.
+		while is_instance_valid(Entidad) and _EstaPausado(Entidad):
+			await get_tree().physics_frame
+		if not is_instance_valid(Entidad):
+			return
 		Entidad.movementController.DireccionActual = i
 		await get_tree().create_timer(1.0).timeout
 		if not is_instance_valid(Entidad):
 			return
 	Rotando = false
+
+func _EstaPausado(Entidad: Entity) -> bool:
+	return _EnSecuencia or Entidad.statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]
 
 func VerificarCaminarAleatoreamente(Entidad: Entity, BehaviourID: ObjEventMovement.MovementTypeID, delta: float) -> Vector2:
 	var DirPaso: Vector2 = Vector2.ZERO

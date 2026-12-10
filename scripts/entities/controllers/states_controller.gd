@@ -34,6 +34,10 @@ func ActualizarEstado(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool, d
 	match EstadoActual:
 		States.UI, States.SCRIPT:
 			EstaCorriendo = false
+			# Si ya iba a medio paso lo termina en vez de quedarse parada entre dos casillas
+			# con la animación de caminar (pasa con lockall, que congela a todos a la vez).
+			if Mov.SeMueve:
+				Entidad.position = Mov.AplicarMovimiento(Entidad, Entidad.character, Vector2.ZERO, false, delta)
 			Entidad.animController.AplicarAnimacion(Entidad, EstaCorriendo)
 		States.IDLE:
 			EstaCorriendo = false
