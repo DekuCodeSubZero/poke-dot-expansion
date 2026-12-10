@@ -8,6 +8,7 @@ var _UltimoCoordEvent: CoordEvent = null
 var _UltimaCasillaRevisada: Vector2i = Vector2i(-999, -999)
 var _EnWarp: bool = false
 var _UltimoWarpPisado: WarpEvent = null
+var _EnInteraccion: bool = false
 
 func _ready() -> void:
 	super._ready()
@@ -21,7 +22,7 @@ func _physics_process(delta: float) -> void:
 		_CooldownInteraccion -= delta
 	if not Input.is_action_pressed("buttonA"):
 		_PuedeInteractuar = true
-	if statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
+	if _EnInteraccion or statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
 		if movementBehaviour != null:
 			movementBehaviour.AplicarComportamiento(self, ObjEventMovement.MovementTypeID.NONE, delta)
 		else:
@@ -37,15 +38,15 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
 	if statesController.EstadoActual == StatesController.States.IDLE and not movementController.SeMueve:
-		if _PuedeInteractuar and _CooldownInteraccion <= 0.0 and Input.is_action_just_pressed("buttonA"):
+		if _PuedeInteractuar and _CooldownInteraccion <= 0.0 and not DialogueBox._Activo and Input.is_action_just_pressed("buttonA"):
 			_PuedeInteractuar = false
 			_IntentarInteractuar()
 			return
-		if Direccion != Vector2.ZERO and await _ChequearWarpEmpuje(Direccion):
+		if Direccion != Vector2.ZERO and _ChequearWarpEmpuje(Direccion):
 			return
 	var QuiereCorrer: bool = Input.is_action_pressed("buttonB")
 	statesController.ActualizarEstado(self, Direccion, QuiereCorrer, delta)
-	if await _ChequearWarpPisar():
+	if _ChequearWarpPisar():
 		return
 	_ChequearCoordEvents()
 	_ChequearConexionMapa()
@@ -58,15 +59,13 @@ func _ChequearWarpEmpuje(Direccion: Vector2) -> bool:
 		if Hijo is WarpEvent:
 			var Warp: WarpEvent = Hijo as WarpEvent
 			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_EMPUJAR_DIRECCION:
-				if Warp.ObtenerCasilla() == movementController.CasillaActual and Warp.direccionEmpuje == Direccion:
-					_EnWarp = true
-					await Warp.EjecutarWarp(self)
-					_EnWarp = false
+				if Warp.PuedeActivar(self) and Warp.direccionEmpuje == Direccion:
+					Warp.EjecutarWarp(self)
 					return true
 	return false
 
 func _ChequearWarpPisar() -> bool:
-	if movementController == null or movementController.SeMueve:
+	if movementController == null or not movementController.PasoTerminado:
 		return false
 	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()
 	if ContenedorTriggers == null:
@@ -79,11 +78,14 @@ func _ChequearWarpPisar() -> bool:
 			var Warp: WarpEvent = Hijo as WarpEvent
 			if Warp == _UltimoWarpPisado:
 				continue
-			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_PISAR and Warp.ObtenerCasilla() == movementController.CasillaActual:
+			if Warp.tipoActivacion == WarpEvent.TipoActivacion.AL_PISAR and Warp.PuedeActivar(self):
 				_UltimoWarpPisado = Warp
-				_EnWarp = true
-				await Warp.EjecutarWarp(self)
-				_EnWarp = false
+				if movementController.SeMueve:
+					movementController.SeMueve = false
+					movementController.CasillaDestino = movementController.CasillaActual
+					position = Vector2(movementController.CasillaActual) * Globals.TILE_SIZE
+					animController.AplicarAnimacion(self, false)
+				Warp.EjecutarWarp(self)
 				return true
 	return false
 
@@ -120,12 +122,14 @@ func _ChequearCoordEvents() -> void:
 				break
 
 func _IntentarInteractuar() -> void:
-	if collisionController == null:
+	if collisionController == null or _EnInteraccion:
 		return
 	var Objetivo: Entity = collisionController.ObtenerEntidadFrente(self)
 	if Objetivo is Npc:
+		_EnInteraccion = true
 		await (Objetivo as Npc).Interactuar(self)
-		_CooldownInteraccion = 0.25
+		_CooldownInteraccion = 0.3
+		_EnInteraccion = false
 		return
 	var ContenedorTriggers := _ObtenerContenedorTriggers()
 	if ContenedorTriggers == null:
@@ -137,8 +141,10 @@ func _IntentarInteractuar() -> void:
 			if Cartel.PuedeExaminar(self, CasillaFrente):
 				var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
 				if GameStartNodo != null:
+					_EnInteraccion = true
 					await GameStartNodo.EjecutarEvento(Cartel.eventscript, null)
-					_CooldownInteraccion = 0.25
+					_CooldownInteraccion = 0.3
+					_EnInteraccion = false
 				return
 
 func _ObtenerContenedorTriggers() -> Node:
