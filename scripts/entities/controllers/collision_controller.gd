@@ -15,6 +15,8 @@ func HayColisionEntidad(Entidad: Entity, Direccion: Vector2) -> bool:
 	for Otro in ContenedorEventos.get_children():
 		if Otro == Entidad or not Otro is Entity:
 			continue
+		if not (Otro as Entity).visible:
+			continue
 		var OtroMov: MovementController = (Otro as Entity).movementController
 		if OtroMov == null:
 			continue
@@ -182,6 +184,8 @@ func ObtenerEntidadFrente(Entidad: Entity) -> Entity:
 		if Otro == Entidad or not Otro is Entity:
 			continue
 		var OtroEnt: Entity = Otro as Entity
+		if not OtroEnt.visible or OtroEnt.movementController == null:
+			continue
 		if OtroEnt.movementController == null:
 			continue
 		if not OtroEnt.movementController.SeMueve and OtroEnt.movementController.CasillaActual == CasillaFrente:

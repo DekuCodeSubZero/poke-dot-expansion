@@ -39,6 +39,7 @@ const WEATHER_SUN = WeatherID.ID.SUN
 var Jugador: Player
 var Objetivo: Entity
 var EstadosBloqueados: Dictionary = {}
+var _Finalizado: bool = false
 
 func Ejecutar() -> void:
 	pass
@@ -46,18 +47,21 @@ func Ejecutar() -> void:
 func IniciarEvento(player: Player, EntidadObjeto: Entity = null) -> void:
 	Jugador = player
 	Objetivo = EntidadObjeto
+	_Finalizado = false
 	await Ejecutar()
+	if not _Finalizado:
+		end()
 
 func lock() -> void:
-	if Jugador != null and Jugador.statesController != null:
+	if is_instance_valid(Jugador) and Jugador.statesController != null:
 		Jugador.statesController.CambiarEstado(StatesController.States.UI)
-	if Objetivo != null and Objetivo.statesController != null:
+	if is_instance_valid(Objetivo) and Objetivo.statesController != null:
 		Objetivo.statesController.CambiarEstado(StatesController.States.SCRIPT)
 
 func release() -> void:
-	if Jugador != null and Jugador.statesController != null:
+	if is_instance_valid(Jugador) and Jugador.statesController != null:
 		Jugador.statesController.CambiarEstado(StatesController.States.IDLE)
-	if Objetivo != null and Objetivo.statesController != null:
+	if is_instance_valid(Objetivo) and Objetivo.statesController != null:
 		Objetivo.statesController.CambiarEstado(StatesController.States.IDLE)
 
 func lockall() -> void:
@@ -90,6 +94,15 @@ func releaseall() -> void:
 			EstadoAnterior = StatesController.States.IDLE
 		Entidad.statesController.CambiarEstado(EstadoAnterior)
 	EstadosBloqueados.clear()
+
+func end() -> void:
+	if _Finalizado:
+		return
+	_Finalizado = true
+	if not EstadosBloqueados.is_empty():
+		releaseall()
+	else:
+		release()
 
 func _ObtenerMapaActual() -> GameMap:
 	if Jugador == null:
@@ -155,10 +168,15 @@ func _ResolverDireccion(Dir: Variant) -> Vector2:
 	return Vector2.ZERO
 
 # --- Comandos de Mundo y Progreso ---
-func warp(MapaID: MapSection.mapID, Casilla: Vector2i) -> void:
+func warp(MapaID: MapSection.mapID, Casilla: Vector2i, ConFade: bool = true) -> void:
 	var GameStartNodo: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
-	if GameStartNodo != null:
-		GameStartNodo.CargarMapa(MapaID, Vector2(Casilla) * Globals.TILE_SIZE)
+	if GameStartNodo == null:
+		return
+	if ConFade:
+		await FadeScreen.FadeOut(0.35)
+	GameStartNodo.CargarMapa(MapaID, Vector2(Casilla) * Globals.TILE_SIZE)
+	if ConFade:
+		await FadeScreen.FadeIn(0.35)
 
 ## Cambia el clima: setweather(WEATHER_RAIN, 7). Siempre se aplica (Forzar), aunque ya esté
 ## ese clima. Con Fade en false cambia de golpe, y con Esperar en true el evento espera a que
@@ -183,3 +201,20 @@ func resetweather(Fade: bool = true, Esperar: bool = false) -> void:
 func givemoney(Cantidad: float) -> void:
 	if Jugador != null and Jugador.character != null:
 		Jugador.character.charMoney = maxf(0.0, Jugador.character.charMoney + Cantidad)
+
+## Fundido de pantalla: Oscurecer = true (FadeOut), false (FadeIn).
+func fadescreen(Oscurecer: bool, Duracion: float = 0.268, ColoFade: Color = Color.BLACK) -> void:
+	if Oscurecer:
+		await FadeScreen.FadeOut(Duracion, ColoFade)
+	else:
+		await FadeScreen.FadeIn(Duracion)
+
+## Flags
+func setflag(ID: FlagsID.ID) -> void:
+	FlagsManager.SetFlag(ID)
+
+func clearflag(ID: FlagsID.ID) -> void:
+	FlagsManager.ClearFlag(ID)
+
+func checkflag(ID: FlagsID.ID) -> bool:
+	return FlagsManager.CheckFlag(ID)

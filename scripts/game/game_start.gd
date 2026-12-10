@@ -40,3 +40,16 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino, EscenaPlayer)
 	if EraCambioDeMapa:
 		MapCloud.DesplazarMundo(EscenaPlayer.global_position - PosAnterior)
+
+func EjecutarEvento(ScriptEvento: GDScript, EntidadObjetivo: Entity = null) -> void:
+	if ScriptEvento == null or EscenaPlayer == null:
+		return
+	var NodoScript: Node = Node.new()
+	NodoScript.set_script(ScriptEvento)
+	if not NodoScript is EventScript:
+		push_error("GameStart: el script asignado no hereda de EventScript.")
+		NodoScript.free()
+		return
+	add_child(NodoScript)
+	await (NodoScript as EventScript).IniciarEvento(EscenaPlayer, EntidadObjetivo)
+	NodoScript.queue_free()
