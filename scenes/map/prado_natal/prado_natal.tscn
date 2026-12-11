@@ -45,13 +45,10 @@ func Ejecutar() -> void:
 script/source = "extends EventScript
 
 func Ejecutar() -> void:
-	# 1. Prueba MSGBOX_NPC_NAME (gira hacia ti + muestra BoxName con su charName)
 	await msgbox(\"¡Hola, Kael! Estoy probando el nuevo sistema de opciones.\", MSGBOX_NPC_NAME)
-	# 2. Prueba yesnobox (mantiene el texto abierto mientras aparece Sí / No)
 	if await yesnobox(\"¿Quieres que cambiemos el clima del mapa?\", MSGBOX_NPC_NAME):
-		# 3. Prueba MSGBOX_AUTOCLOSE + multichoice de 4 opciones
-		await msgbox(\"¡Genial! Elige qué clima prefieres:\", MSGBOX_AUTOCLOSE)
-		var opcion: int = await multichoice([\"Soleado\", \"Lluvia\", \"Tormenta\", \"Despejar\"], true)
+		msgbox(\"¡Genial! Elige qué clima prefieres:\", MSGBOX_DEFAULT)
+		var opcion: int = await multichoice([\"Soleado\", \"Lluvia\", \"Tormenta\", \"Despejar\", \"Nieve\"], true)
 		match opcion:
 			0:
 				setweather(WEATHER_SUN, 6)
@@ -65,6 +62,9 @@ func Ejecutar() -> void:
 			3:
 				setweather(WEATHER_NONE, 0)
 				await msgbox(\"¡Cielo completamente despejado!\", MSGBOX_NPC_NAME)
+			4:
+				setweather(WEATHER_HAIL, 6)
+				await  msgbox(\"Hace algo de frio jeje.\", MSGBOX_NPC_NAME)
 			-1:
 				await msgbox(\"Oh, cancelaste con B. Lo dejamos como estaba.\", MSGBOX_NPC_NAME)
 	else:

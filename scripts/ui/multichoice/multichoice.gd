@@ -2,6 +2,11 @@ extends CanvasLayer
 
 signal OpcionElegida(Indice: int)
 
+const MARGEN_IZQ_LISTA: float = 28.0
+const MARGEN_SUP_LISTA: float = 12.0
+const MARGEN_DER_MARCO: float = 18.0
+const MARGEN_INF_MARCO: float = 12.0
+
 @onready var Marco: NinePatchRect = $Marco
 @onready var Lista: VBoxContainer = $Marco/Lista
 @onready var Cursor: Sprite2D = $Marco/Cursor
@@ -16,12 +21,13 @@ func _ready() -> void:
 	layer = 105
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	visible = false
+	Lista.position = Vector2(MARGEN_IZQ_LISTA, MARGEN_SUP_LISTA)
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if not _Activo:
 		return
 	if Input.is_action_just_pressed("buttonUp"):
-		_IndiceActual = posmod(_IndiceActual -1, _TotalOpciones)
+		_IndiceActual = posmod(_IndiceActual - 1, _TotalOpciones)
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CURSOR)
 		_ActualizarCursor()
 	elif Input.is_action_just_pressed("buttonDown"):
@@ -30,6 +36,9 @@ func _process(delta: float) -> void:
 		_ActualizarCursor()
 	elif Input.is_action_just_pressed("buttonA"):
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
+		_Cerrar(_IndiceActual) # <-- Devuelve el índice seleccionado, no -1
+	elif _PermiteCancelar and Input.is_action_just_pressed("buttonB"):
+		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CANCEL)
 		_Cerrar(-1)
 
 func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
@@ -38,6 +47,11 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 	for Lbl: Label in _Labels:
 		Lbl.queue_free()
 	_Labels.clear()
+
+	# Reseteamos el tamaño del contenedor para que se ajuste exactamente a las nuevas opciones
+	Lista.size = Vector2.ZERO
+	Lista.position = Vector2(MARGEN_IZQ_LISTA, MARGEN_SUP_LISTA)
+
 	_TotalOpciones = Opciones.size()
 	for Op in Opciones:
 		var Lbl: Label = Label.new()
@@ -46,15 +60,20 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 			Lbl.label_settings = DialogueBox.TextoLabel.label_settings
 		Lista.add_child(Lbl)
 		_Labels.append(Lbl)
+
 	visible = true
 	await get_tree().process_frame
-	var MargenH: float = Marco.patch_margin_left + Marco.patch_margin_right + 28.0
-	var MargenV: float = Marco.patch_margin_top + Marco.patch_margin_bottom + 8.0
-	Marco.size = Vector2(Lista.size.x + MargenH, Lista.size.y + MargenV)
-	Marco.position = Vector2(480.0 - Marco.size.x, 232.0 - Marco.size.y + 4.0)
-	_IndiceActual = clampi(IndiceInicial, 0, _TotalOpciones -1)
+
+	var TamLista: Vector2 = Lista.get_combined_minimum_size()
+	var AnchoMarco: float = maxf(64.0, MARGEN_IZQ_LISTA + TamLista.x + MARGEN_DER_MARCO)
+	var AltoMarco: float = maxf(40.0, MARGEN_SUP_LISTA + TamLista.y + MARGEN_INF_MARCO)
+	Marco.size = Vector2(AnchoMarco, AltoMarco)
+	Marco.position = Vector2(480.0 - AnchoMarco, 232.0 - AltoMarco + 4.0)
+
+	_IndiceActual = clampi(IndiceInicial, 0, _TotalOpciones - 1)
 	_PermiteCancelar = PermitirCancelar
 	_ActualizarCursor()
+
 	_Activo = true
 	var Resultado: int = await OpcionElegida
 	await get_tree().physics_frame
