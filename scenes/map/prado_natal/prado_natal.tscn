@@ -41,6 +41,37 @@ func Ejecutar() -> void:
 	end()
 "
 
+[sub_resource type="GDScript" id="GDScript_jlkl2"]
+script/source = "extends EventScript
+
+func Ejecutar() -> void:
+	# 1. Prueba MSGBOX_NPC_NAME (gira hacia ti + muestra BoxName con su charName)
+	await msgbox(\"¡Hola, Kael! Estoy probando el nuevo sistema de opciones.\", MSGBOX_NPC_NAME)
+	# 2. Prueba yesnobox (mantiene el texto abierto mientras aparece Sí / No)
+	if await yesnobox(\"¿Quieres que cambiemos el clima del mapa?\", MSGBOX_NPC_NAME):
+		# 3. Prueba MSGBOX_AUTOCLOSE + multichoice de 4 opciones
+		await msgbox(\"¡Genial! Elige qué clima prefieres:\", MSGBOX_AUTOCLOSE)
+		var opcion: int = await multichoice([\"Soleado\", \"Lluvia\", \"Tormenta\", \"Despejar\"], true)
+		match opcion:
+			0:
+				setweather(WEATHER_SUN, 6)
+				await msgbox(\"¡Qué buen sol hace ahora!\", MSGBOX_NPC_NAME)
+			1:
+				setweather(WEATHER_RAIN, 6)
+				await msgbox(\"¡A cubrirse de la lluvia!\", MSGBOX_NPC_NAME)
+			2:
+				setweather(WEATHER_STORM, 8)
+				await msgbox(\"¡Cuidado con los rayos!\", MSGBOX_NPC_NAME)
+			3:
+				setweather(WEATHER_NONE, 0)
+				await msgbox(\"¡Cielo completamente despejado!\", MSGBOX_NPC_NAME)
+			-1:
+				await msgbox(\"Oh, cancelaste con B. Lo dejamos como estaba.\", MSGBOX_NPC_NAME)
+	else:
+		await msgbox(\"Está bien, quizá en otro momento.\", MSGBOX_NPC_NAME)
+	return end()
+"
+
 [sub_resource type="Resource" id="Resource_mt84m"]
 script = ExtResource("4_aubj7")
 charName = "Kaida"
@@ -83,7 +114,6 @@ tile_map_data = PackedByteArray("AAAIAAUAAAADAAAAAAAJAAUAAAADAAAAAAAKAAUAAAADAAA
 position = Vector2(128, 192)
 script = ExtResource("6_r8ta2")
 mapaDestino = 2
-warpDestinoID = null
 elevation = 1
 metadata/_custom_type_script = "uid://bqmc63r2fxabk"
 
@@ -96,12 +126,12 @@ metadata/_custom_type_script = "uid://1w1k8t6vrv44"
 
 [node name="Npc" parent="EventObj" parent_id_path=PackedInt32Array(786117529) index="0" unique_id=160278220 instance=ExtResource("3_kvubs")]
 position = Vector2(160, 160)
+eventScript = SubResource("GDScript_jlkl2")
 LocalID = &"Kaida"
 character = SubResource("Resource_mt84m")
 NvPisoInicial = 1
 
 [node name="Npc2" parent="EventObj" parent_id_path=PackedInt32Array(786117529) index="1" unique_id=2027040133 instance=ExtResource("3_kvubs")]
 position = Vector2(144, 224)
-LocalID = null
 character = SubResource("Resource_gqvq0")
 NvPisoInicial = 1

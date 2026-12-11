@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d2wirgp6grcj2"]
+
+[ext_resource type="Script" uid="uid://ctld0tgt0p17r" path="res://scripts/ui/multichoice/multichoice.gd" id="1_jrpg7"]
+[ext_resource type="Texture2D" uid="uid://cxc51x15sqn85" path="res://graphics/window_skin/choice 1.png" id="2_0got8"]
+[ext_resource type="Texture2D" uid="uid://wwqddk0uiffl" path="res://graphics/ui/sel_arrow.png" id="3_4sru7"]
+
+[node name="Multichoice" type="CanvasLayer" unique_id=280987275]
+layer = 105
+script = ExtResource("1_jrpg7")
+
+[node name="Marco" type="NinePatchRect" parent="." unique_id=1654261125]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_0got8")
+patch_margin_left = 16
+patch_margin_top = 16
+patch_margin_right = 16
+patch_margin_bottom = 16
+
+[node name="Lista" type="VBoxContainer" parent="Marco" unique_id=1796599181]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 2
+
+[node name="Cursor" type="Sprite2D" parent="Marco" unique_id=421488579]
+position = Vector2(6, 14)
+texture = ExtResource("3_4sru7")

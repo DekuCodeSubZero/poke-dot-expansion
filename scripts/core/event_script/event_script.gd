@@ -1,30 +1,42 @@
 class_name EventScript
 extends Node
 
+enum MsgBoxType {
+	DEFAULT = 0,
+	NPC = 1,
+	SIGN = 2,
+	AUTOCLOSE = 3,
+	NAME = 4,
+	NPC_NAME = 5,
+}
+## Msgbox Type
+const MSGBOX_DEFAULT = MsgBoxType.DEFAULT
+const MSGBOX_NPC = MsgBoxType.NPC
+const MSGBOX_SIGN = MsgBoxType.SIGN
+const MSGBOX_AUTOCLOSE = MsgBoxType.AUTOCLOSE
+const MSGBOX_NAME = MsgBoxType.NAME
+const MSGBOX_NPC_NAME = MsgBoxType.NPC_NAME
+## Movimientos
 const FACE_DOWN = ObjEventMovement.ActionID.FACE_DOWN
 const FACE_UP = ObjEventMovement.ActionID.FACE_UP
 const FACE_LEFT = ObjEventMovement.ActionID.FACE_LEFT
 const FACE_RIGHT = ObjEventMovement.ActionID.FACE_RIGHT
-
 const WALK_DOWN = ObjEventMovement.ActionID.WALK_DOWN
 const WALK_UP = ObjEventMovement.ActionID.WALK_UP
 const WALK_LEFT = ObjEventMovement.ActionID.WALK_LEFT
 const WALK_RIGHT = ObjEventMovement.ActionID.WALK_RIGHT
-
 const RUN_DOWN = ObjEventMovement.ActionID.RUN_DOWN
 const RUN_UP = ObjEventMovement.ActionID.RUN_UP
 const RUN_LEFT = ObjEventMovement.ActionID.RUN_LEFT
 const RUN_RIGHT = ObjEventMovement.ActionID.RUN_RIGHT
-
 const WALK_IN_PLACE_DOWN = ObjEventMovement.ActionID.WALK_IN_PLACE_DOWN
 const WALK_IN_PLACE_UP = ObjEventMovement.ActionID.WALK_IN_PLACE_UP
 const WALK_IN_PLACE_LEFT = ObjEventMovement.ActionID.WALK_IN_PLACE_LEFT
 const WALK_IN_PLACE_RIGHT = ObjEventMovement.ActionID.WALK_IN_PLACE_RIGHT
-
 const DELAY_SHORT = ObjEventMovement.ActionID.DELAY_SHORT
 const DELAY_MEDIUM = ObjEventMovement.ActionID.DELAY_MEDIUM
 const DELAY_LONG = ObjEventMovement.ActionID.DELAY_LONG
-
+## Climas
 const WEATHER_NONE = WeatherID.ID.NONE
 const WEATHER_RAIN = WeatherID.ID.RAIN
 const WEATHER_HEAVY_RAIN = WeatherID.ID.HEAVY_RAIN
@@ -113,8 +125,22 @@ func _ObtenerMapaActual() -> GameMap:
 	return get_tree().get_first_node_in_group("game_map") as GameMap
 
 # --- Comandos de Diálogo y Audio ---
-func msgbox(Texto: Variant) -> void:
-	await DialogueBox.MostrarDialogo(Texto)
+func msgbox(Texto: Variant, Tipo: MsgBoxType = MsgBoxType.DEFAULT, NombreManual: String = "") -> void:
+	var Nombre: String = ""
+	var AutoCerrar: bool = false
+	match Tipo:
+		MsgBoxType.NPC:
+			faceplayer()
+		MsgBoxType.SIGN:
+			lock()
+		MsgBoxType.AUTOCLOSE:
+			AutoCerrar = true
+		MsgBoxType.NAME:
+			Nombre = _ResolverNombreHablante(NombreManual)
+		MsgBoxType.NPC_NAME:
+			faceplayer()
+			Nombre = _ResolverNombreHablante(NombreManual)
+	await DialogueBox.MostrarDialogo(Texto, Nombre, AutoCerrar)
 
 func playse(ID: MusicID.SoundEffectID) -> void:
 	MusicManager.ReproducirSe(ID)
@@ -134,6 +160,33 @@ func restorebgm() -> void:
 
 func wait(Segundos: float) -> void:
 	await get_tree().create_timer(Segundos).timeout
+
+func yesnobox(Pregunta: Variant, Tipo: MsgBoxType = MsgBoxType.DEFAULT, NombreManual: String = "", DefaultNo: bool = false) -> bool:
+	var Nombre: String = ""
+	if Tipo == MsgBoxType.NPC or Tipo == MsgBoxType.NPC_NAME:
+		faceplayer()
+	if Tipo == MsgBoxType.NAME or Tipo == MsgBoxType.NPC_NAME:
+		Nombre = _ResolverNombreHablante(NombreManual)
+	await DialogueBox.MostrarDialogo(Pregunta, Nombre, false, true)
+	var Eleccion: int = await Multichoice.MostrarOpciones(["Si", "No"], true, 1 if DefaultNo else 0)
+	await DialogueBox.CerrarCaja()
+	var Acepto: bool = (Eleccion == 0)
+	setvar(VarsID.ID.VAR_RESULT, 1 if Acepto else 0)
+	return Acepto
+
+func multichoice(Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
+	var Indice: int = await Multichoice.MostrarOpciones(Opciones, PermitirCancelar, IndiceInicial)
+	if DialogueBox.visible:
+		await DialogueBox.CerrarCaja()
+	setvar(VarsID.ID.VAR_RESULT, Indice)
+	return Indice
+
+func _ResolverNombreHablante(NombreManual: String) -> String:
+	if not NombreManual.strip_edges().is_empty():
+		return NombreManual
+	if is_instance_valid(Objetivo) and Objetivo.character != null:
+		return Objetivo.character.charName
+	return ""
 
 # --- Comandos de Movimiento y Giro ---
 func faceplayer() -> void:

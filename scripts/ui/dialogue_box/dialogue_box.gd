@@ -8,6 +8,8 @@ const VELOCIDAD_RAPIDA: float = 110.0
 @onready var Caja: NinePatchRect = $NinePatchRect
 @onready var TextoLabel: Label = $NinePatchRect/Text
 @onready var Flecha: Sprite2D = $NinePatchRect/Arrow
+@onready var CajaNombre: NinePatchRect = $BoxName
+@onready var NombreLabel: Label = $BoxName/Text
 var _Activo: bool = false
 var _EsperandoConfirmacion: bool = false
 var _TiempoFlecha: float = 0.0
@@ -17,6 +19,8 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	visible = false
 	Flecha.visible = false
+	if CajaNombre != null:
+		CajaNombre.visible = false
 
 func _process(delta: float) -> void:
 	if not _Activo:
@@ -31,7 +35,7 @@ func _process(delta: float) -> void:
 			Flecha.visible = false
 			TextoTerminado.emit() 
 
-func MostrarDialogo(Mensajes: Variant) -> void:
+func MostrarDialogo(Mensajes: Variant, NombreHablante: String = "", AutoCerrar: bool = false, MantenerAbierto: bool = false) -> void:
 	var Lista: Array[String] = []
 	if Mensajes is String:
 		Lista.append(Mensajes)
@@ -40,15 +44,30 @@ func MostrarDialogo(Mensajes: Variant) -> void:
 			Lista.append(str(m))
 	if Lista.is_empty():
 		return
+	_ConfigurarNombre(NombreHablante)
 	_Activo = true
 	visible = true
-	for Linea: String in Lista:
-		await _EscribirPagina(Linea)
-	visible = false
-	await get_tree().physics_frame
-	_Activo = false
+	for i: int in range(Lista.size()):
+		var EsUltima: bool = (i == Lista.size() - 1)
+		var EsperarTecla: bool = not ((AutoCerrar or MantenerAbierto) and EsUltima)
+		await _EscribirPagina(Lista[i], EsperarTecla)
+	if not MantenerAbierto:
+		CerrarCaja()
 
-func _EscribirPagina(Texto: String) -> void:
+func _ConfigurarNombre(Nombre: String) -> void:
+	if CajaNombre == null or NombreLabel == null:
+		return
+	var Limpio: String = Nombre.strip_edges()
+	if Limpio.is_empty():
+		CajaNombre.visible = false
+		return
+	NombreLabel.text = Limpio
+	CajaNombre.visible = true
+	var AnchoTexto: float = NombreLabel.get_theme_font("font").get_string_size(Limpio, HORIZONTAL_ALIGNMENT_LEFT, -1, NombreLabel.get_theme_font_size("font_size")).x
+	var MargenHorizontal: float = CajaNombre.patch_margin_left + CajaNombre.patch_margin_right + 12.0
+	CajaNombre.size.x = maxf(64.0, AnchoTexto + MargenHorizontal)
+
+func _EscribirPagina(Texto: String, EsperarConfirmacion: bool = true) -> void:
 	TextoLabel.text = Texto
 	TextoLabel.visible_characters = 0
 	Flecha.visible = false
@@ -62,5 +81,13 @@ func _EscribirPagina(Texto: String) -> void:
 		TextoLabel.visible_characters = mini(int(CharsMostradas), TotalChar)
 		await  get_tree().process_frame
 	TextoLabel.visible_characters = -1
-	_EsperandoConfirmacion = true
-	await  TextoTerminado
+	if EsperarConfirmacion:
+		_EsperandoConfirmacion = true
+		await  TextoTerminado
+
+func CerrarCaja() -> void:
+	visible = false
+	if CajaNombre != null:
+		CajaNombre.visible = false
+	await get_tree().physics_frame
+	_Activo = false
