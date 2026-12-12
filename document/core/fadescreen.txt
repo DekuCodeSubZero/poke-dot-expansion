@@ -1,0 +1,26 @@
+FadeScreen:
+	es el autoload (scripts/core/fade_screen/fade_screen.gd, sin class_name)
+	que oscurece y aclara la pantalla, es un CanvasLayer en la capa 110 con
+	PROCESS_MODE_ALWAYS, por encima de todo lo demás (DialogueBox está en la
+	100 y Multichoice en la 105). En _ready crea un ColorRect a pantalla
+	completa llamado FadeRect, transparente e invisible, que ignora el mouse.
+
+	FadeOut(Duracion, ColorFade) lo hace visible, le pone el color pedido (por
+	defecto negro) y sube su alfa a 1 con un Tween, y FadeIn(Duracion) baja el
+	alfa a 0 y vuelve a ocultar el rectángulo. Los dos son corrutinas: con
+	await se espera a que termine el fundido, y con una duración de 0 o menos
+	el cambio es instantáneo. La duración por defecto es DURACION_DEFECTO
+	(0.268 segundos). Transicion(Accion, Duracion, ColorFade) hace FadeOut,
+	ejecuta un Callable (con await, así que puede ser una corrutina) y hace
+	FadeIn. EstaOscurecido() dice si la pantalla está oscurecida o en camino de
+	estarlo.
+
+	lo usan EventScript.warp y EventScript.fadescreen, y
+	GameStart.EjecutarWarp, que hace un fundido a negro de 0.35 segundos
+	mientras cambia de mapa.
+
+	Limitación: cada fundido nuevo mata el Tween del anterior. Un Tween
+	terminado a la fuerza no emite finished, así que la corrutina que esperaba
+	al fundido interrumpido se queda esperando para siempre. Hoy no pasa porque
+	los fundidos se encadenan en secuencia (FadeOut, trabajo y FadeIn), pero
+	hay que evitar lanzar dos fundidos a la vez.

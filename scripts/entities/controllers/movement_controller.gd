@@ -51,6 +51,8 @@ func SincronizarCasilla(pos_pixeles: Vector2, character: Entity) -> void:
 	CasillaActual = Vector2i((pos_pixeles / Globals.TILE_SIZE).round())
 	CasillaDestino = CasillaActual
 	SeMueve = false
+	PasoTerminado = false
+	Chocando = false
 	if character == null:
 		return
 	if character is Player:

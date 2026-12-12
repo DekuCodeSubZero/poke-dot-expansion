@@ -3,19 +3,20 @@ Controladores del mapa:
 	guarda sus exports y, ya en juego, inicializa a los controladores, que son
 	nodos Node con un script cada uno. En map_base.tscn cuelgan de un nodo
 	MapControllers (MusicController, BorderController, PopUpController,
-	ConnectionController y WeatherController) y GameMap los recibe en el grupo
-	de exports Controladores (MusicController, BorderController,
-	PopupController, ConnectionController y weatherController), por eso todo
-	mapa heredado de map_base ya los trae. Los class_name no siempre coinciden
-	con el nombre del archivo: music_controller.gd es MapMusicController,
-	border_controller.gd es MapBorderController, pop_up_controller.gd es
-	MapPopupController y connection_controller.gd es MapConnectionController,
-	mientras que weather_controller.gd sí es WeatherController.
+	ConnectionController, WeatherController y SunbeamController) y GameMap los
+	recibe en el grupo de exports Controladores (MusicController,
+	BorderController, PopupController, ConnectionController, weatherController
+	y SunbeamController), por eso todo mapa heredado de map_base ya los trae.
+	Los class_name no siempre coinciden con el nombre del archivo:
+	music_controller.gd es MapMusicController, border_controller.gd es
+	MapBorderController, pop_up_controller.gd es MapPopupController y
+	connection_controller.gd es MapConnectionController, mientras que
+	weather_controller.gd sí es WeatherController.
 
 	todos siguen el mismo contrato: GameMap llama a InicializarMapa(Mapa) una
 	sola vez, en su _ready y solo en juego, en este orden: MusicController,
-	PopupController, BorderController, ConnectionController y
-	weatherController. Un export sin asignar se salta, así que un mapa puede
+	PopupController, BorderController, ConnectionController, weatherController
+	y SunbeamController. Un export sin asignar se salta, así que un mapa puede
 	prescindir de cualquiera. Los de música, cartel y borde guardan el mapa en
 	la variable Mapa, llaman a su método Activar() y no hacen nada en el editor
 	(Engine.is_editor_hint()). El ConnectionController es la excepción: también
@@ -55,7 +56,16 @@ MapBorderController:
 
 WeatherController y MapConnectionController:
 	el clima está en weather.txt y las conexiones entre mapas en
-	conexiones.txt.
+	conexiones.txt. WeatherController guarda el mapa que le pasa
+	InicializarMapa y su Activar() vuelve a aplicar el clima de ese mapa.
+
+MapSunbeamController:
+	su Activar() le dice al autoload SunbeamManager si el mapa quiere rayos
+	solares, con EstablecerActivo(showSunbeams and not isIndoor). El resplandor
+	no vive dentro del mapa sino en el autoload, así no se corta de golpe al
+	cambiar de mapa sino que se funde (ver weather.txt). La primera llamada del
+	juego es instantánea.
+
 
 Como agregar un controlador:
 	1) crear el script con un método InicializarMapa(Mapa: GameMap), de

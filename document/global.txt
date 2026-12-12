@@ -7,25 +7,37 @@ Globals:
 Pantalla:
 	el viewport es de 480x320 (240x160 de la GBA al doble), con stretch mode
 	viewport, filtro de texturas nearest para que el pixel art no se suavice y
-	el renderer GL Compatibility.
+	el renderer GL Compatibility. La ventana abre al doble de ese tamaño
+	(960x640) por window_width_override y window_height_override. La cámara del
+	Player tiene zoom 2, así que el mundo se ve en 15x10 casillas.
 
 Input:
 	las acciones usan los nombres de los botones de la GBA y están definidas en
 	el Input Map del proyecto, con teclas físicas: buttonUp, buttonDown,
 	buttonLeft y buttonRight con las flechas, buttonA con Z, buttonB con X,
 	buttonL con A, buttonR con S, buttonSelect con Backspace y buttonStart con
-	Enter. Por ahora el código solo usa las flechas (para moverse) y buttonB
-	(para correr), el resto está definido para más adelante.
+	Enter. Hoy el código usa las flechas (moverse y mover el cursor de los
+	menús), buttonA (examinar y hablar, avanzar el diálogo y elegir una opción)
+	y buttonB (correr, acelerar el texto y cancelar una opción). buttonL,
+	buttonR, buttonSelect y buttonStart están definidos para más adelante.
 
 Autoloads:
 	el proyecto registra autoloads en Project Settings y se llaman por su
-	nombre desde cualquier script, sin instanciarlos: MusicManager (todo el
-	audio, ver core/musicmanager.txt), MapPopup (el cartel con el nombre del
-	mapa, un CanvasLayer en la capa 50), WeatherManager (el estado del clima
-	actual), WeatherRenderer (dibuja el clima, un CanvasLayer en la capa 90,
-	por encima del cartel), MapCloud (las nubes, un Node2D con z_index 50),
-	SunbeamManager (resplandor por franja horaria) y DialogueBox (caja de
-	texto de los eventos, CanvasLayer en la capa 100). Ninguno tiene
-	class_name. WeatherManager, WeatherRenderer, MapCloud y el clima en
-	general están explicados en map/weather.txt; DialogueBox y los comandos
-	que lo usan, en core/eventscript.txt.
+	nombre desde cualquier script, sin instanciarlos. El orden de carga es el
+	de esta lista, y ninguno tiene class_name: MusicManager (todo el audio, ver
+	core/musicmanager.txt), MapPopup (el cartel con el nombre del mapa, un
+	CanvasLayer en la capa 50), WeatherManager (el estado del clima actual),
+	WeatherRenderer (dibuja el clima, un CanvasLayer en la capa 90, por encima
+	del cartel), MapCloud (las nubes, un Node2D con z_index 50), SunbeamManager
+	(resplandor y tinte por franja horaria, un CanvasLayer en la capa 20),
+	DialogueBox (caja de texto de los eventos, capa 100), FadeScreen (fundidos
+	de pantalla, capa 110), FlagsManager y VarsManager (el progreso del juego)
+	y Multichoice (menú de opciones, capa 105).
+
+	WeatherManager, WeatherRenderer, MapCloud y SunbeamManager están explicados
+	en map/weather.txt, DialogueBox y Multichoice en ui/dialogue.txt,
+	FadeScreen en core/fadescreen.txt, FlagsManager y VarsManager en
+	core/flags_vars.txt y los comandos que usan todos ellos en
+	core/eventscript.txt. Un autoload puede usar a los que se cargan antes en
+	su _ready (WeatherRenderer se conecta a WeatherManager); entre autoloads
+	que solo se llaman en juego el orden no importa.

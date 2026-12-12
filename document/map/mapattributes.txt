@@ -18,13 +18,16 @@ MapAttributes:
 	MapSection.mapScene, y ConnectionController lo usa para ignorar una
 	conexión que apunte al propio mapa.
 
-	hay un grupo de campos String marcados con "para más adelante" que todavía
-	no hacen nada: mapScripts, mapBattleType y mapWildEncounter. Y las banderas
-	bool, todas en false por defecto: showLocationName, isIndoor,
-	allowDigEscapeRope, allowFly y requiresFlash. showLocationName e isIndoor
-	ya se usan: MapPopupController muestra el cartel con el nombre del mapa
-	solo si showLocationName es true e isIndoor es false, y es lo único que
-	hace isIndoor (no apaga el clima ni las nubes). Por ahora mapRegionID,
+	mapScripts es un MapScripts con los scripts que corren al cargar el mapa
+	(ver triggers.txt). mapBattleType y mapWildEncounter son campos String
+	marcados con "para más adelante" que todavía no hacen nada. Las banderas
+	bool, todas en false por defecto, son showLocationName, isIndoor,
+	allowDigEscapeRope, allowFly, requiresFlash y showSunbeams.
+	MapPopupController muestra el cartel con el nombre del mapa solo si
+	showLocationName es true e isIndoor es false. isIndoor además apaga las
+	nubes (GameMap llama a MapCloud.EstablecerExterior(not isIndoor)) y, junto
+	con showSunbeams, decide si el mapa tiene rayos solares y sombra solar en
+	las entidades; no apaga el clima. Por ahora mapRegionID,
 	allowDigEscapeRope, allowFly y requiresFlash se guardan pero nada los lee
 	todavía.
 
@@ -44,4 +47,3 @@ MapSection:
 	MapAttributes (y mapID dentro de MapConnection.Mapa), conviene darles
 	valores explícitos y seguir la misma regla de ObjEvents (nunca insertar en
 	medio, siempre agregar al final).
-

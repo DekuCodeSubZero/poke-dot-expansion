@@ -81,11 +81,9 @@ func lockall() -> void:
 	var Mapa: GameMap = _ObtenerMapaActual()
 	if Mapa == null:
 		return
-	# Jugador
 	if Jugador != null and Jugador.statesController != null:
 		EstadosBloqueados[Jugador] = Jugador.statesController.EstadoActual
 		Jugador.statesController.CambiarEstado(StatesController.States.UI)
-	# Resto de entidades del mapa
 	for Nodo: Node2D in Mapa.ObtenerObjEvents():
 		var Entidad: Entity = Nodo as Entity
 		if Entidad == null or Entidad == Jugador:
@@ -100,7 +98,6 @@ func releaseall() -> void:
 		if not is_instance_valid(Entidad) or Entidad.statesController == null:
 			continue
 		var EstadoAnterior: StatesController.States = EstadosBloqueados[Entidad]
-		# Si quedó en SCRIPT/UI por el lock, volvemos a IDLE (o al que tenía)
 		if EstadoAnterior == StatesController.States.SCRIPT \
 				or EstadoAnterior == StatesController.States.UI:
 			EstadoAnterior = StatesController.States.IDLE
@@ -117,11 +114,15 @@ func end() -> void:
 		release()
 
 func _ObtenerMapaActual() -> GameMap:
-	if Jugador == null:
-		return null
-	var Padre: Node = Jugador.get_parent()
-	if Padre != null:
-		return Padre.get_parent() as GameMap
+	if is_instance_valid(Jugador):
+		var Padre: Node = Jugador.get_parent()
+		if Padre != null:
+			var Mapa: GameMap = Padre.get_parent() as GameMap
+			if Mapa != null:
+				return Mapa
+	var Inicio: GameStart = get_tree().get_first_node_in_group("game_start") as GameStart
+	if Inicio != null and is_instance_valid(Inicio.MapaActual):
+		return Inicio.MapaActual
 	return get_tree().get_first_node_in_group("game_map") as GameMap
 
 # --- Comandos de Diálogo y Audio ---
@@ -227,7 +228,7 @@ func warp(MapaID: MapSection.mapID, Casilla: Vector2i, ConFade: bool = true) -> 
 		return
 	if ConFade:
 		await FadeScreen.FadeOut(0.35)
-	GameStartNodo.CargarMapa(MapaID, Vector2(Casilla) * Globals.TILE_SIZE)
+	await GameStartNodo.CargarMapa(MapaID, Vector2(Casilla) * Globals.TILE_SIZE)
 	if ConFade:
 		await FadeScreen.FadeIn(0.35)
 

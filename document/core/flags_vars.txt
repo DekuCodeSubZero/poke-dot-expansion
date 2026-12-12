@@ -1,0 +1,45 @@
+Flags y variables:
+	son el progreso del juego, al estilo de pokeemerald. Una flag es un
+	booleano (¿ya pasó esto?) y una variable es un entero (¿en qué etapa va
+	esto?). Cada una se identifica con un id de un enum, FlagsID.ID y VarsID.ID
+	(clases con class_name que extienden RefCounted y no se instancian), y se
+	guardan en dos autoloads, FlagsManager y VarsManager, que se llaman por su
+	nombre desde cualquier script.
+
+	los ids siguen la regla de siempre (ver convenciones.txt): se guardan como
+	números enteros dentro de los .tscn y .tres (por ejemplo flagOcultar en un
+	NpcData o variable en un CoordEvent), así que nunca se borra ni se reordena
+	uno existente, los nuevos van al final con el siguiente número y FLAG_ y
+	VAR_ son los prefijos. Los dos enums ya tienen valores explícitos.
+	FLAG_NONE (0) y VAR_NONE (0) significan "ninguna" y todos los métodos los
+	ignoran: una flag NONE siempre es false y una variable NONE siempre vale 0.
+	Hoy hay FLAG_TEST1 y FLAG_TEST2, y VAR_PRADO_NATAL_STATE,
+	VAR_PUEBLO_ALBA_STATE y VAR_RESULT.
+
+FlagsManager:
+	SetFlag(ID) la pone en true, ClearFlag(ID) la quita y CheckFlag(ID)
+	responde si está en true. Solo guarda las que están en true, así que una
+	flag que nunca se tocó y una que se quitó son lo mismo. La señal
+	FlagCambiada(ID, Valor) se emite solo cuando el valor realmente cambia, y
+	es la que usa el Npc para mostrarse u ocultarse al instante (ver
+	resources.txt). ObtenerTodas() regresa una copia del diccionario y
+	CargarTodas(Datos) lo reemplaza, pensados para guardar y cargar partida
+	(todavía no hay sistema de guardado). CargarTodas no emite FlagCambiada,
+	así que lo que dependa de las flags (como la visibilidad de los NPC) hay
+	que refrescarlo a mano después de cargar.
+
+VarsManager:
+	SetVar(ID, Valor), AddVar(ID, Cantidad) y GetVar(ID). Una variable que
+	nunca se tocó vale 0 y asignarle 0 la borra del diccionario. La señal
+	VarCambiada(ID, ViejoValor, NuevoValor) se emite solo si el valor cambia.
+	También tiene ObtenerTodas() y CargarTodas(Datos), con la misma salvedad de
+	las flags. VAR_RESULT es la variable donde yesnobox y multichoice dejan la
+	respuesta del jugador (1 o 0 en yesnobox, el índice elegido o -1 en
+	multichoice).
+
+Donde se usan:
+	los scripts de evento las manejan con setflag, clearflag, checkflag,
+	setvar, addvar y getvar (ver core/eventscript.txt). NpcData tiene
+	flagMostrar y flagOcultar para que un NPC aparezca o desaparezca según las
+	flags. CoordEvent y MapFrameScript comparan una variable con un valor para
+	decidir si se dispara su script (ver map/triggers.txt).

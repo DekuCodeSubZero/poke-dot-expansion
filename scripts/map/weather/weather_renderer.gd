@@ -118,6 +118,7 @@ func IntensidadAlMaximo(Intensidad: int, Dato: WeatherData) -> int:
 		return 0
 	if Dato.MaxParticulas <= 0:
 		return 0
+	@warning_ignore("integer_division")
 	return clampi(int((Intensidad + 1) * MAX_PARTICULAS / 10), 0, MAX_PARTICULAS)
 
 func TonoConfiguracion() -> void:
@@ -342,6 +343,7 @@ func _ActualizarTiles(delta: float, PuedeDelta: Vector2) -> void:
 	var Mostrar: bool = _IntensidadActiva > 0
 	for i: int in range(_Tiles.size()):
 		var Columna: int = i % _TileAncho
+		@warning_ignore("integer_division")
 		var Fila: int = int(i / _TileAncho)
 		_Tiles[i].position = Vector2(_TileX + float(Columna) * TileAncho, _TileY + float(Fila) * TileAlto)
 		_Tiles[i].modulate.a = 1.0 if Mostrar else 0.0

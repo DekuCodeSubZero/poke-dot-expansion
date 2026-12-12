@@ -79,7 +79,11 @@ Como agregar un NPC:
 	del tile), fijar NvPisoInicial en el grupo Piso del Inspector, por ejemplo
 	12. Con -1 toma el nivel del tile de su casilla. El GameMap escribe el
 	nivel en la casilla (N12) y el NPC se dibuja con ese z_index en el editor.
-	7) correr el juego y revisar que mire o camine como se espera.
+	7) si debe hablar, asignar en eventScript un script que extienda
+	EventScript (ver "Como hacer que un NPC hable"), y si otros scripts lo
+	buscan con getnpc, ponerle un LocalID. Con flagMostrar o flagOcultar en su
+	NpcData aparece o desaparece según una flag.
+	8) correr el juego y revisar que mire, camine y hable como se espera.
 
 Como agregar un grafico de correr:
 	1) poner el spritesheet en graphics/obj_event/<nombre>/run.png, con la
@@ -95,3 +99,51 @@ Como agregar un grafico de correr:
 
 Como agregar un personaje:
 	esta explicado en resources.txt, junto a ObjEvents.
+
+
+Como hacer que un NPC hable:
+	1) crear un script, por ejemplo scripts/events/pueblo_alba/guia.gd (la
+	carpeta es una sugerencia), que extienda EventScript y sobrescriba
+	Ejecutar(). Los comandos son corrutinas, hay que usar await:
+		extends EventScript
+		func Ejecutar() -> void:
+			lock()
+			await msgbox("Bienvenido.", MSGBOX_NPC_NAME)
+			if await yesnobox("¿Quieres escuchar la historia?", MSGBOX_NPC_NAME):
+				setflag(FlagsID.ID.FLAG_TEST1)
+	2) arrastrar el script al campo eventScript del Npc. Al terminar Ejecutar()
+	el evento se cierra solo con end() y libera al Player y al NPC.
+	3) con MSGBOX_NAME o MSGBOX_NPC_NAME el nombre del hablante sale del
+	charName del NpcData del NPC.
+
+Como agregar un cartel:
+	1) agregar un nodo SignEvent dentro del nodo Trigger del mapa y colocarlo en
+	la casilla del cartel (el editor lo alinea a la cuadrícula).
+	2) asignar en eventscript un script que extienda EventScript y muestre el
+	texto con await msgbox("...", MSGBOX_SIGN).
+	3) si solo debe leerse mirándolo de frente, elegir la direccionRequerida
+	(por ejemplo ARRIBA para un cartel en la pared de arriba). Si está sobre un
+	puente, fijar elevation. Los detalles están en triggers.txt.
+
+Como agregar un warp:
+	1) en el mapa de salida agregar un WarpEvent dentro de Trigger, en la
+	casilla de la puerta o la alfombra, y darle un warpID único dentro de ese
+	mapa.
+	2) elegir mapaDestino (un id ya registrado en mapScene) y warpDestinoID, el
+	warpID del WarpEvent de llegada en el mapa destino.
+	3) en el mapa destino agregar el WarpEvent de llegada con ese warpID. Su
+	direccionAlLlegar es hacia donde mira el Player al aparecer, y con
+	tipoLlegada DAR_PASO_SALIDA da además un paso en esa dirección.
+	4) elegir tipoActivacion: AL_PISAR para alfombras y escaleras,
+	AL_EMPUJAR_DIRECCION (con direccionEmpuje) para puertas que se empujan.
+	Para que el viaje de vuelta funcione, el mapa destino necesita su propio
+	warp de salida apuntando de regreso.
+
+Como usar flags y variables:
+	1) agregar el id AL FINAL del enum FlagsID.ID (FLAG_<NOMBRE>) o VarsID.ID
+	(VAR_<NOMBRE>) con el siguiente número, aunque quede fuera de su grupo.
+	2) en un script de evento: setflag, clearflag y checkflag para flags, y
+	setvar, addvar y getvar para variables.
+	3) para que un NPC aparezca u oculte según una flag, elegirla en flagMostrar
+	o flagOcultar de su NpcData. Para lanzar un script al pisar una zona,
+	agregar un CoordEvent con una variable y el valor que debe tener.

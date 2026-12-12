@@ -3,7 +3,7 @@ class_name CharacterGame
 extends Resource
 
 @export var charName: String = ""
-@export var charMoney: float = 0.0
+@export var charMoney: int = 0
 @export var charGraphic: ObjEvents.owID = ObjEvents.owID.OBJ_NONE:
 	set(value):
 		if charGraphic == value:

@@ -1,0 +1,57 @@
+DialogueBox:
+	es la caja de texto de los eventos. Es un autoload cuya escena es
+	scenes/ui/dialogue_box/dialogue_box.tscn y cuyo nodo raíz es un CanvasLayer
+	en la capa 100 con PROCESS_MODE_ALWAYS, así que se dibuja sobre el mapa y
+	funciona aunque el árbol esté en pausa. Su script no tiene class_name, se
+	usa por el nombre del autoload. La escena tiene dos cajas hechas con
+	NinePatchRect: NinePatchRect, la caja de texto abajo (y = 232, 480x88) con
+	el Label Text y un Sprite2D Arrow de 4 frames (la flecha que parpadea al
+	terminar una página), y BoxName, la caja del nombre del hablante encima de
+	la anterior (y = 180) con su propio Label Text. Los dos textos usan el
+	LabelSettings con la fuente power green en tamaño 24.
+
+	MostrarDialogo(Mensajes, NombreHablante, AutoCerrar, MantenerAbierto) es el
+	método principal y una corrutina. Mensajes es un String o un Array (cada
+	elemento es una página). Si NombreHablante no está vacío muestra la caja
+	del nombre y la ajusta al texto, si no la oculta. Cada página se escribe
+	letra por letra a VELOCIDAD_TEXTO (45 caracteres por segundo), o a
+	VELOCIDAD_RAPIDA (110) mientras se mantiene buttonA o buttonB, y al
+	terminar espera a que el jugador pulse A o B (suena SE_GUI_SEL_DECISION y
+	se emite TextoTerminado). La última página no espera la tecla si AutoCerrar
+	o MantenerAbierto son true. Al final, si no es MantenerAbierto, cierra la
+	caja con CerrarCaja(). MantenerAbierto sirve para dejar la pregunta en
+	pantalla mientras se muestra un Multichoice (lo usa yesnobox).
+
+	_ConfigurarNombre(Nombre) calcula el ancho de la caja del nombre con la
+	fuente y el tamaño del LabelSettings del Label (no con los del tema por
+	defecto), más los márgenes del NinePatchRect y 12 píxeles, con un mínimo de
+	64. El Label del nombre no hace autowrap, así que un nombre largo ensancha
+	la caja en vez de partirse en dos líneas.
+
+	CerrarCaja() oculta las dos cajas y espera un physics_frame antes de poner
+	_Activo en false. Esa espera es a propósito: el Player no interactúa
+	mientras EstaActivo() sea true, así la misma pulsación de buttonA que cerró
+	la caja no vuelve a abrir la conversación en el mismo instante. Los demás
+	scripts deben preguntar por EstaActivo() en vez de leer _Activo.
+
+Multichoice:
+	es el menú de opciones (Si/No y similares), también un autoload con su
+	escena en scenes/ui/multichoice/multichoice.tscn, un CanvasLayer en la capa
+	105 con PROCESS_MODE_ALWAYS. Tiene un Marco (NinePatchRect con choice
+	1.png), una Lista (VBoxContainer con 2 píxeles de separación) y un Cursor
+	(Sprite2D con sel_arrow.png).
+
+	MostrarOpciones(Opciones, PermitirCancelar, IndiceInicial) es una corrutina
+	que regresa el índice elegido, o -1 si se canceló. Borra las opciones
+	anteriores, crea un Label por opción (con el mismo LabelSettings del
+	DialogueBox), espera un frame para que el contenedor calcule su tamaño,
+	ajusta el Marco al contenido y lo coloca abajo a la derecha, justo encima
+	de la caja de diálogo. Con buttonUp y buttonDown se mueve el cursor (da la
+	vuelta al llegar a los extremos, SE_GUI_SEL_CURSOR), con buttonA se elige
+	(SE_GUI_SEL_DECISION) y con buttonB se cancela (SE_GUI_SEL_CANCEL) si
+	PermitirCancelar es true. Al terminar espera un physics_frame, por la misma
+	razón que CerrarCaja.
+
+	se usa desde los scripts de evento con yesnobox y multichoice (ver
+	core/eventscript.txt). Los textos de las opciones se muestran tal cual;
+	yesnobox muestra "Si" y "No" (sin tilde).

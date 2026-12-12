@@ -43,8 +43,8 @@ MapPopup:
 	MapPopup.IniciarPopUp(mapAttributes.mapName), y solo si el mapa tiene
 	showLocationName en true e isIndoor distinto de true, así cada mapa decide
 	si lo muestra y los interiores nunca lo muestran. Un mapa con mapName vacío
-	mostraría el cartel sin texto. Todavía no protege contra llamadas seguidas:
-	si se llama de nuevo mientras ya se está mostrando, las dos corrutinas se
-	pisan sobre el mismo AnimationPlayer, y ahora que se puede cambiar de mapa
-	caminando, cruzar dos mapas con cartel casi seguidos lo provoca.
-
+	mostraría el cartel sin texto. Sí protege contra llamadas seguidas: cada
+	llamada incrementa un _Token, detiene el AnimationPlayer y arranca de
+	nuevo, y después de cada espera la corrutina anterior se retira si el token
+	ya no es el suyo, así cruzar dos mapas con cartel casi seguidos solo
+	muestra el último.

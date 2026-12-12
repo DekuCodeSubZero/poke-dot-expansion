@@ -42,16 +42,15 @@ WeatherCatalog:
 	las dos listas, así un archivo que falte no rompe nada.
 
 WeatherController:
-	es un Node dentro de MapControllers. Su InicializarMapa(Mapa) llama a
-	Aplicar con los MapAttributes del mapa, que toma mapWeatherIntensidad (si el
-	clima no es NONE y la intensidad es 0 o menos usa INTENSIDAD_DEFECTO, que es
-	5) y llama a WeatherManager.AplicarWeather(mapWeather, Intensidad, Fade).
-	Fade es un segundo parámetro de Aplicar (por defecto true) que usa
+	es un Node dentro de MapControllers. Guarda el mapa que le pasa
+	InicializarMapa(NuevoMapa) y llama a Activar(), que toma sus MapAttributes
+	y llama a Aplicar. Aplicar toma mapWeatherIntensidad (si el clima no es
+	NONE y la intensidad es 0 o menos usa INTENSIDAD_DEFECTO, que es 5) y llama
+	a WeatherManager.AplicarWeather(mapWeather, Intensidad, Fade). Fade es un
+	segundo parámetro de Aplicar (por defecto true) que usa
 	EventScript.resetweather. Un mapa con NONE limpia el clima del mapa
-	anterior. Tiene además un método Activar() que busca al GameMap con
-	get_parent(), pero el controlador cuelga de MapControllers y no del GameMap,
-	así que en esa estructura no lo encuentra y no hace nada. Nadie lo llama
-	hoy.
+	anterior.
+
 
 WeatherManager:
 	es un autoload sin class_name que guarda el clima actual y su intensidad
@@ -180,9 +179,10 @@ SunbeamManager:
 	con showSunbeams y not isIndoor del mapa: lleva _Presencia a 1 o a 0 y el
 	tinte a su color en DURACION_FUNDIDO (1.5 segundos), cancelando el tween
 	anterior si había uno, y la primera llamada del juego es siempre
-	instantánea. Al cambiar de franja el tinte y el color del resplandor también
-	se funden. ObtenerFranjaActual() es pública por si otra parte del juego
-	necesita saber la franja.
+	instantánea. Al cambiar de franja el tinte y el color del resplandor
+	también se funden. ObtenerFranjaActual() es pública: la usa Entity para
+	orientar y aclarar su sombra solar (SunShadow) según la franja, solo cuando
+	coloca a la entidad.
 
 Cambiar el clima desde un evento:
 	dentro de un script que extienda EventScript, setweather(WEATHER_RAIN, 7)

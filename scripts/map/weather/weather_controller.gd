@@ -2,17 +2,18 @@ class_name WeatherController
 extends Node
 
 const INTENSIDAD_DEFECTO: int = 5 ## Intensidad por Defecto
+var _Mapa: GameMap
 
-func InicializarMapa(Mapa: GameMap) -> void:
-	if Mapa == null or Mapa.mapAttributes == null:
+func InicializarMapa(NuevoMapa: GameMap) -> void:
+	_Mapa = NuevoMapa
+	if _Mapa == null or _Mapa.mapAttributes == null:
 		return
-	Aplicar(Mapa.mapAttributes)
+	Aplicar(_Mapa.mapAttributes)
 
 func Activar() -> void:
-	var Mapa: GameMap = get_parent() as GameMap
-	if Mapa == null or Mapa.mapAttributes == null:
+	if _Mapa == null or _Mapa.mapAttributes == null:
 		return
-	Aplicar(Mapa.mapAttributes)
+	Aplicar(_Mapa.mapAttributes)
 
 func Aplicar(Atributos: MapAttributes, Fade: bool = true) -> void:
 	var Intensidad: int = Atributos.mapWeatherIntensidad

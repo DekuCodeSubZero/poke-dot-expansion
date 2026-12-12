@@ -7,7 +7,7 @@ enum DireccionRequerida { CUALQUIERA, ARRIBA, ABAJO, IZQUIERDA, DERECHA}
 @export var direccionRequerida: DireccionRequerida = DireccionRequerida.CUALQUIERA
 @export_range(0, 14) var elevation: int = 0
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if Engine.is_editor_hint():
 		var Alineada: Vector2 = position.snapped(Vector2(Globals.TILE_SIZE, Globals.TILE_SIZE))
 		if not position.is_equal_approx(Alineada):

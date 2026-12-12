@@ -100,11 +100,40 @@ func _calcular_firma() -> int:
 	var Firma: int = hash(mapAttributes.mapSize)
 	for Capa in _obtener_capas():
 		Firma = Firma * 31 + hash(Capa.get_used_rect())
+	Firma = Firma * 31 + _calcular_firma_colision()
 	for Obj in ObtenerObjEvents():
 		Firma = Firma * 31 + hash(Obj.position)
 		if Obj is Entity:
 			Firma = Firma * 31 + (Obj as Entity).NvPisoInicial
 	return Firma
+
+func _calcular_firma_colision() -> int:
+	var Capa: TileMapLayer = get_node_or_null("Behaviour/Collision") as TileMapLayer
+	if Capa == null:
+		return 0
+	var Celdas: Array[Vector2i] = Capa.get_used_cells()
+	Celdas.sort_custom(func(A: Vector2i, B: Vector2i) -> bool:
+		if A.y == B.x:
+			return A.x < B.x
+		return A.y < B.y
+		)
+	var DatosFirma: Array = []
+	for Celda: Vector2i in Celdas:
+		var Datos: TileData = Capa.get_cell_tile_data(Celda)
+		if Datos == null:
+			continue
+		DatosFirma.append([
+			Celda,
+			Capa.get_cell_source_id(Celda),
+			Capa.get_cell_atlas_coords(Celda),
+			Capa.get_cell_alternative_tile(Celda),
+			bool(Datos.get_custom_data("Bloqueo")),
+			bool(Datos.get_custom_data("NoBloqueo")),
+			bool(Datos.get_custom_data("CambiarNvPiso")),
+			bool(Datos.get_custom_data("Surf")),
+			int(Datos.get_custom_data("NvPiso"))
+		])
+	return hash(DatosFirma)
 
 func _EvaluarOnFrameTable() -> void:
 	if _EjecutandoFrameScript or mapAttributes == null or mapAttributes.mapScripts == null:

@@ -21,6 +21,11 @@ func _ready() -> void:
 	Flecha.visible = false
 	if CajaNombre != null:
 		CajaNombre.visible = false
+	if NombreLabel != null:
+		NombreLabel.autowrap_mode = TextServer.AUTOWRAP_OFF
+
+func EstaActivo() -> bool:
+	return _Activo
 
 func _process(delta: float) -> void:
 	if not _Activo:
@@ -63,6 +68,12 @@ func _ConfigurarNombre(Nombre: String) -> void:
 		return
 	NombreLabel.text = Limpio
 	CajaNombre.visible = true
+	var Fuente: Font = NombreLabel.get_theme_font("font")
+	var TamFuente: int = NombreLabel.get_theme_font_size("font_size")
+	if NombreLabel.label_settings != null:
+		if NombreLabel.label_settings.font != null:
+			Fuente = NombreLabel.label_settings.font
+		TamFuente = NombreLabel.label_settings.font_size
 	var AnchoTexto: float = NombreLabel.get_theme_font("font").get_string_size(Limpio, HORIZONTAL_ALIGNMENT_LEFT, -1, NombreLabel.get_theme_font_size("font_size")).x
 	var MargenHorizontal: float = CajaNombre.patch_margin_left + CajaNombre.patch_margin_right + 12.0
 	CajaNombre.size.x = maxf(64.0, AnchoTexto + MargenHorizontal)

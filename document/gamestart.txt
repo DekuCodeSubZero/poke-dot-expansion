@@ -4,33 +4,73 @@ GameStart:
 	escena del mapa y el jugador se integra al nodo EventObj de esa escena de
 	mapa. Tiene tres exports: EscenaPlayer (el Player que ya está dentro de la
 	escena de GameStart), MapaInicial (un MapSection.mapID) y Spawn (la casilla
-	de inicio, un Vector2i en casillas y no en píxeles). En _ready convierte
-	Spawn a píxeles multiplicándolo por Globals.TILE_SIZE y llama a
-	CargarMapa(...).
+	de inicio, un Vector2i en casillas y no en píxeles). En _ready se agrega al
+	grupo "game_start" (así lo encuentran el ConnectionController, los triggers
+	y EventScript), convierte Spawn a píxeles multiplicándolo por
+	Globals.TILE_SIZE y llama a CargarMapa(...). Guarda el mapa cargado en
+	MapaActual.
 
-	todo es posible gracias al método del tipo procedimiento llamado
-	CargarMapa(IDmap, PosicionDestino), que recibe un ID del MapSection y la
-	posición de destino del player en píxeles, y trabaja en este orden. Primero
-	comprueba que EscenaPlayer esté asignado, si no manda un push_error y
-	termina. Segundo, si el Player no es hijo directo de GameStart lo reparenta
-	ahí, esto es importante porque si se quedara dentro del mapa anterior se
-	liberaría junto con él, y enseguida libera el mapa que estaba cargado
-	(MapaActual) con queue_free(). Tercero, busca la ruta de la escena en
-	MapSection.mapScene, si no hay ruta o el archivo no existe manda un
-	push_error con el ID y termina, por eso un ID que todavía no esté
-	registrado en mapScene (o MAPSEC_NONE) no carga nada. Cuarto, instancia la
-	escena como GameMap y la agrega a MapContainer, y en ese momento el mapa
-	corre su propio _ready, que inicializa sus controladores (música, cartel,
-	borde, vecinos visibles y clima). Quinto, busca el nodo EventObj dentro del
-	mapa y reparenta ahí al Player (si el mapa no tiene EventObj el Player se
-	queda en GameStart) le asigna la posición de destino y por último le pide a
-	su MovementController que sincronice su casilla con SincronizarCasilla,
-	para que el sistema de colisiones sepa en qué casilla quedó.
+CargarMapa:
+	CargarMapa(IDmap, PosicionDestino, EjecutarScripts) recibe un ID del
+	MapSection, la posición de destino del Player en píxeles y si debe correr
+	al final los scripts del mapa (por defecto true). Es una corrutina que
+	regresa un bool: true si cargó el mapa y false si no pudo. Trabaja en este
+	orden. Primero comprueba que EscenaPlayer esté asignado. Segundo, y antes
+	de tocar nada, valida el destino: busca la ruta en MapSection.mapScene,
+	comprueba que el archivo exista, que cargue como PackedScene y que su raíz
+	sea un GameMap. Si algo falla manda un push_error y regresa false SIN
+	liberar el mapa actual, así un ID sin registrar (o MAPSEC_NONE) no deja al
+	juego sin mapa. Tercero, si el Player no es hijo directo de GameStart lo
+	reparenta ahí, esto es importante porque si se quedara dentro del mapa
+	anterior se liberaría junto con él, y enseguida libera con queue_free() el
+	mapa que estaba cargado. Cuarto, agrega el mapa nuevo a MapContainer y en
+	ese momento corre su propio _ready, que inicializa sus controladores.
+	Quinto, busca el nodo EventObj dentro del mapa y reparenta ahí al Player
+	(si el mapa no tiene EventObj el Player se queda en GameStart), le asigna
+	la posición de destino y le pide a su MovementController que sincronice su
+	casilla con SincronizarCasilla. Sexto, si había un mapa antes le avisa a
+	MapCloud con DesplazarMundo de cuánto se movió el Player, para que las
+	nubes queden en el mismo sitio de la pantalla. Por último, si
+	EjecutarScripts es true, espera a EjecutarScriptsDeMapa.
 
 	CargarMapa también es el método que cambia de mapa, porque libera el
 	anterior y conserva al Player. Además de la llamada inicial de _ready, la
-	llama el ConnectionController (IntentarCambiarPorCasilla) cuando el Player
-	termina un paso fuera de su mapa, dentro de una conexión, con el ID del
-	vecino y la casilla equivalente en píxeles (ver map/conexiones.txt). Para
-	que el ConnectionController lo encuentre, GameStart se agrega en su _ready
-	al grupo "game_start".
+	llaman el ConnectionController (IntentarCambiarPorCasilla) cuando el Player
+	termina un paso fuera de su mapa, con el ID del vecino y la casilla
+	equivalente en píxeles (ver map/conexiones.txt), y EventScript.warp. Cuando
+	se llama sin await, como hace el ConnectionController, el cambio de mapa
+	ocurre de inmediato y los scripts del mapa corren en segundo plano.
+
+EjecutarScriptsDeMapa:
+	corre los scripts del MapScripts del mapa actual (ver map/triggers.txt):
+	primero onTransition y luego la primera entrada de onWarpIntoMapTable cuya
+	variable valga lo pedido, cada una con await EjecutarEvento. Si el mapa no
+	tiene MapScripts no hace nada, y si un script cambia de mapa se corta el
+	resto. Está separado de CargarMapa para que EjecutarWarp y EventScript.warp
+	lo corran con el Player ya colocado y la pantalla todavía en negro.
+
+EjecutarEvento:
+	EjecutarEvento(ScriptEvento, EntidadObjetivo) lanza un script de evento.
+	Crea un Node, le pone el script con set_script, comprueba que sea un
+	EventScript (si no, push_error y lo libera), lo agrega como hijo de
+	GameStart, espera a IniciarEvento(EscenaPlayer, EntidadObjetivo) y al
+	terminar lo libera. Lo usan el Npc (con él mismo de objetivo), el Player
+	para los SignEvent y los CoordEvent, los scripts del mapa y GameMap para su
+	onFrameTable. Ver core/eventscript.txt.
+
+EjecutarWarp:
+	EjecutarWarp(warp_origen) lo llama un WarpEvent. Ignora la llamada si el
+	warp no tiene mapa de destino o si ya hay un warp en curso (_EnWarp del
+	Player). Si no, pone al Player en estado UI y _EnWarp en true (el Player no
+	lee input mientras tanto), suena el sonidoWarp y hace FadeOut de 0.35
+	segundos. Carga el mapa con CargarMapa(..., Vector2.ZERO, false), y si el
+	destino no existe hace FadeIn, devuelve al Player a IDLE y termina,
+	quedándose donde estaba. Si cargó, busca en el mapa nuevo el WarpEvent cuyo
+	warpID sea el warpDestinoID, coloca al Player en su casilla, lo voltea
+	hacia direccionAlLlegar, lo marca como último warp pisado (para que no se
+	dispare al aparecer encima) y sincroniza su casilla. Luego corre
+	EjecutarScriptsDeMapa, hace FadeIn de 0.35 segundos y, si el warp de
+	llegada es DAR_PASO_SALIDA, el Player da un paso en esa dirección con
+	EjecutarSecuencia. Al final lo devuelve a IDLE y pone _EnWarp en false. Si
+	no hay un WarpEvent con ese warpID manda un push_warning y el Player
+	aparece en la casilla (0, 0).

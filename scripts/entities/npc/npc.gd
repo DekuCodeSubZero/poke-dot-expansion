@@ -32,7 +32,6 @@ func _ready() -> void:
 		FlagsManager.FlagCambiada.connect(_AlCambiarFlag)
 	ActualizarVisibilidadPorFlag()
 
-
 func _AlCambiarFlag(ID: FlagsID.ID, _Valor: bool) -> void:
 	var Datos: NpcData = character as NpcData
 	if Datos == null:

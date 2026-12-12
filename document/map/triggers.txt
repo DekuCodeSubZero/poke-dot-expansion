@@ -1,0 +1,90 @@
+Triggers del mapa:
+	son los nodos que hacen que algo pase cuando el Player pisa, empuja o
+	examina una casilla: WarpEvent, CoordEvent y SignEvent. Los tres son Node2D
+	con @tool y viven dentro del nodo Trigger del mapa (un Node2D vacío en
+	map_base.tscn). Su casilla es la posición dividida entre Globals.TILE_SIZE,
+	y en el editor se alinean solos a la cuadrícula y se dibujan como un
+	rectángulo de color con una letra (W y su warpID en rosa, T en verde o
+	naranja si es de puente y S en azul) para verlos al diseñar el mapa; en
+	juego no se dibujan. Los tres tienen un export elevation (de 0 a 14): con 0
+	se activan a cualquier nivel de piso y con un valor mayor solo si el NvPiso
+	del Player es exactamente ese.
+
+	quien los busca es el Player: recorre los hijos de Trigger de su propio
+	mapa (el contenedor se saca de su GameMap) y revisa los warps y los eventos
+	de coordenada cuando termina un paso, y los carteles cuando se pulsa
+	buttonA. Todo se ejecuta con GameStart (ver gamestart.txt), que se
+	encuentra por el grupo game_start.
+
+WarpEvent:
+	lleva al Player a otro mapa. Exports: warpID (el número de este warp dentro
+	de su mapa, como en Porymap), mapaDestino (un MapSection.mapID, con
+	MAPSEC_NONE no hace nada) y warpDestinoID (el warpID del WarpEvent en el
+	mapa destino donde aparecerá el Player). En el grupo Comportamiento:
+	tipoActivacion, que es AL_PISAR (se activa al terminar un paso sobre su
+	casilla, como una alfombra) o AL_EMPUJAR_DIRECCION (se activa cuando el
+	Player está parado sobre su casilla y empuja hacia direccionEmpuje, como
+	una puerta); tipoLlegada, que es NORMAL o DAR_PASO_SALIDA (el Player
+	aparece y da un paso hacia direccionAlLlegar, como al salir de una casa);
+	direccionAlLlegar, hacia donde mira el Player al aparecer; y sonidoWarp (un
+	SoundEffectID, por defecto SE_DOOR_ENTER).
+
+	PuedeActivar(Jugador) comprueba que haya mapa de destino, que la casilla
+	sea la del Player y que se cumpla la elevación. Player._ChequearWarpPisar
+	solo revisa cuando acaba de terminar un paso (PasoTerminado del
+	MovementController) y recuerda el último warp pisado para no activarlo otra
+	vez mientras siga sobre él; GameStart.EjecutarWarp deja marcado como último
+	warp pisado al de llegada, por eso no se vuelve a disparar al aparecer
+	encima de él. Player._ChequearWarpEmpuje revisa mientras está parado. El
+	recorrido completo del cambio de mapa está en gamestart.txt.
+
+CoordEvent:
+	dispara un script cuando el Player termina un paso dentro de su área.
+	Exports: variable y valor (solo se dispara si VarsManager.GetVar(variable)
+	es igual a valor; un CoordEvent con VAR_NONE o sin eventscript nunca se
+	dispara), eventscript (un GDScript que extiende EventScript) y, en el grupo
+	Área y Altura, tamanoCasillas (Vector2i, mínimo 1x1, el rectángulo que
+	cubre desde su casilla) y elevation. Player._ChequearCoordEvents corre en
+	cada physics_process, no hace nada si el Player está en UI o SCRIPT, y solo
+	revisa cuando la casilla del Player cambió. Si el Player iba a medio paso
+	lo deja exactamente en su casilla antes de lanzar el evento. Recuerda el
+	último CoordEvent disparado y no lo repite hasta que el Player sale de su
+	área. El evento se ejecuta con GameStart.EjecutarEvento sin objetivo
+	(Objetivo es null), y el script debe bloquear al Player con lock() o
+	lockall() si no quiere que camine mientras corre.
+
+SignEvent:
+	es un cartel o cualquier cosa que se examina de frente. Exports:
+	eventscript, direccionRequerida (CUALQUIERA, ARRIBA, ABAJO, IZQUIERDA o
+	DERECHA: la dirección en la que debe mirar el Player) y elevation.
+	PuedeExaminar(Jugador, CasillaFrente) responde true si el script existe, la
+	casilla del cartel es la que está frente al Player y se cumplen la
+	elevación y la dirección. Se examina con buttonA desde
+	Player._IntentarInteractuar, que primero busca un Npc de frente
+	(CollisionController.ObtenerEntidadFrente) y solo si no hay ninguno busca
+	un SignEvent. Para que pueda interactuar, el Player debe estar en IDLE, no
+	estar en medio de un paso, no estar ya en una interacción, que
+	DialogueBox.EstaActivo() sea false y que haya pasado el enfriamiento de 0.3
+	segundos desde el último evento. Hablar con un Npc sigue el mismo camino
+	(Npc.Interactuar lanza su eventScript con GameStart.EjecutarEvento y a sí
+	mismo como Objetivo).
+
+MapScripts y MapFrameScript:
+	MapScripts es un Resource (@tool) que se asigna en el campo mapScripts del
+	MapAttributes y agrupa los scripts que corren por el mapa en sí.
+	onTransition es un GDScript que corre al cargar el mapa, antes de quitar el
+	fundido a negro (sirve para mover NPC o cambiar clima o música).
+	onWarpIntoMapTable es una tabla de MapFrameScript: corre una sola vez, al
+	caer en el mapa y antes de que el Player pueda moverse, la primera entrada
+	cuya variable valga lo pedido. onFrameTable es otra tabla de MapFrameScript
+	que GameMap evalúa en cada frame mientras el Player esté en IDLE y no haya
+	ya un script de tabla corriendo; mientras la condición se cumpla el script
+	se vuelve a lanzar apenas termina, por eso normalmente cambia la variable
+	al final. onResume (al volver al mundo tras un menú o una batalla) todavía
+	no lo llama nadie.
+
+	MapFrameScript es un Resource con tres campos: variable (un VarsID.ID),
+	valor (entero) y mapEventScript (el GDScript). Una entrada con VAR_NONE o
+	sin script se ignora. Los scripts de tabla y de transición se ejecutan con
+	GameStart.EjecutarEvento, y GameStart.CargarMapa o EjecutarWarp son quienes
+	llaman a EjecutarScriptsDeMapa (ver gamestart.txt).

@@ -1,31 +1,35 @@
 CharacterGame:
 	es el recurso con los datos de cualquier personaje del juego, es @tool para
-	que los cambios se vean en el editor. Tiene charID (todavía sin uso),
-	charName, charMoney (float), charGraphic (ObjEvents.owID),
-	charShadowGraphic (ObjEvents.owShadowID), charShadowPos (Vector2, dónde
-	queda la sombra respecto al sprite, por defecto (-0.5, 11)), walkSpeed
-	(3.0), runSpeed (6.0) y charParty (Array, la party del personaje, todavía
-	sin tipar), las velocidades están en casillas por segundo y
-	MovementController las multiplica por Globals.TILE_SIZE. Los setters de
-	charGraphic, charShadowGraphic y charShadowPos solo hacen emit_changed() si
-	el valor realmente es distinto, de ahí se entera la Entity para actualizar
-	los graficos.
+	que los cambios se vean en el editor. Tiene charName, charMoney (int, lo
+	usa givemoney), charGraphic (ObjEvents.owID), charShadowGraphic
+	(ObjEvents.owShadowID), charShadowPos (Vector2, dónde queda la sombra
+	respecto al sprite, por defecto (-0.5, 11)), walkSpeed (3.0), runSpeed
+	(6.0) y charParty (Array, la party del personaje, todavía sin tipar), las
+	velocidades están en casillas por segundo y MovementController las
+	multiplica por Globals.TILE_SIZE. Los setters de charGraphic,
+	charShadowGraphic y charShadowPos solo hacen emit_changed() si el valor
+	realmente es distinto, de ahí se entera la Entity para actualizar los
+	graficos.
 
 PlayerData:
 	hereda de CharacterGame y le agrega lo propio del jugador, por ahora solo
 	bag (Dictionary), sin tipar porque todavía no existe la clase del objeto.
-	La party ya no es exclusiva del jugador: charParty está en CharacterGame y
-	también la heredan los NPC. Cuando existan las clases del Pokémon y del
-	objeto conviene tiparlos.
+	También tiene PlayerGender (el enum PlayerGenderID con MALE y FEMALE,
+	todavía sin uso). La party ya no es exclusiva del jugador: charParty está
+	en CharacterGame y también la heredan los NPC. Cuando existan las clases
+	del Pokémon y del objeto conviene tiparlos.
 
 NpcData:
 	hereda de CharacterGame y le agrega lo propio de un NPC: npcBehaviour
 	(ObjEventMovement.MovementTypeID, por defecto NONE), que le dice al
-	NpcController qué hacer, y RangoMovimiento (Vector2i en casillas, por
-	defecto (1, 1)), el máximo de casillas que el NPC puede alejarse de su
-	punto de inicio en X y en Y, solo lo usan los comportamientos WANDER_*.
-	Cada NPC debe tener su propio NpcData, porque su gráfico, sus velocidades y
-	su comportamiento van dentro de él.
+	MovementBehaviourController qué hacer, y RangoMovimiento (Vector2i en
+	casillas, por defecto (1, 1)), el máximo de casillas que el NPC puede
+	alejarse de su punto de inicio en X y en Y, solo lo usan los
+	comportamientos WANDER_*. En el grupo Flags tiene flagMostrar y flagOcultar
+	(FlagsID.ID, por defecto FLAG_NONE): el NPC solo se ve si flagMostrar es
+	NONE o está puesta, y si flagOcultar es NONE o no está puesta. Cada NPC
+	debe tener su propio NpcData, porque su gráfico, sus velocidades y su
+	comportamiento van dentro de él.
 
 ObjEventMovement:
 	es un RefCounted que solo agrupa los comportamientos de los NPC, no se
@@ -36,20 +40,23 @@ ObjEventMovement:
 	FACE_LEFT, FACE_RIGHT, PLAYER, las combinaciones de FACE_* entre varias
 	direcciones, ROTATE_COUNTERCLOCKWISE y ROTATE_CLOCKWISE) y tres
 	diccionarios que agrupan los comportamientos según cómo los resuelve el
-	NpcController: DIRECCIONES_PERMITIDAS (los que miran, con las direcciones
-	entre las que eligen), DIRECCION_HORARIA (los que rotan, con su secuencia
-	de direcciones) y DIRECCIONES_WANDER (los que caminan, con las direcciones
-	por las que pueden dar un paso). Un comportamiento solo funciona si está en
-	uno de los tres diccionarios, NONE no necesita estar porque no hace nada, y
-	PLAYER todavía no tiene entrada en ninguno, así que hoy tampoco hace nada.
-	Los pares WANDER_UP_AND_DOWN y WANDER_DOWN_AND_UP (y LEFT_AND_RIGHT con
-	RIGHT_AND_LEFT) hoy se comportan igual, porque el orden de la lista no
-	influye al elegir una dirección al azar. Regla importante: igual que owID,
-	MovementTypeID se guarda como número entero dentro de los .tscn y .tres
-	(npcBehaviour = 22 en npc.tscn es ROTATE_COUNTERCLOCKWISE solo por su
-	posición en el enum) y todavía no tiene valores explícitos, por eso los
-	comportamientos nuevos se agregan siempre al final y no se reordenan ni se
-	borran los existentes.
+	MovementBehaviourController: DIRECCIONES_PERMITIDAS (los que miran, con las
+	direcciones entre las que eligen), DIRECCION_HORARIA (los que rotan, con su
+	secuencia de direcciones) y DIRECCIONES_WANDER (los que caminan, con las
+	direcciones por las que pueden dar un paso). Un comportamiento solo
+	funciona si está en uno de los tres diccionarios, NONE no necesita estar
+	porque no hace nada, y PLAYER todavía no tiene entrada en ninguno, así que
+	hoy tampoco hace nada. Los pares WANDER_UP_AND_DOWN y WANDER_DOWN_AND_UP (y
+	LEFT_AND_RIGHT con RIGHT_AND_LEFT) hoy se comportan igual, porque el orden
+	de la lista no influye al elegir una dirección al azar. También tiene el
+	enum ActionID (FACE_*, WALK_*, RUN_*, WALK_IN_PLACE_* y DELAY_SHORT,
+	DELAY_MEDIUM y DELAY_LONG de 0.25, 0.5 y 1.0 segundos), las acciones
+	sueltas que usa EventScript.applymovement; no se guarda en escenas. Regla
+	importante: igual que owID, MovementTypeID se guarda como número entero
+	dentro de los .tscn y .tres (npcBehaviour = 22 en npc.tscn es
+	ROTATE_COUNTERCLOCKWISE solo por su posición en el enum) y todavía no tiene
+	valores explícitos, por eso los comportamientos nuevos se agregan siempre
+	al final y no se reordenan ni se borran los existentes.
 
 ObjEvents:
 	es un recurso @tool que solo sirve de catálogo, contiene tres enums y tres
@@ -91,4 +98,3 @@ Como agregar un personaje:
 	el id y su ruta en owGraphics. 4) asignar el id en charGraphic del
 	CharacterGame de la entidad desde el Inspector, el cambio se ve en el
 	editor al instante.
-

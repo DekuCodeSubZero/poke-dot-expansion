@@ -39,30 +39,51 @@ Funciona:
 	pueden cambiar el clima con setweather y volver al del mapa con
 	resetweather.
 
+	Eventos al estilo pokeemerald: scripts que extienden EventScript con
+	comandos de diálogo (msgbox con nombre del hablante, yesnobox,
+	multichoice), movimiento (applymovement, turn, faceplayer, setobjectxy),
+	audio, clima, fundidos, flags y variables. Hablar con los NPC y examinar
+	carteles con buttonA, eventos por coordenada (CoordEvent), warps
+	(WarpEvent, al pisar o al empujar) con fundido y sonido, y scripts de mapa
+	(onTransition, onWarpIntoMapTable y onFrameTable). Los NPC se muestran u
+	ocultan según flags. Rayos solares, tinte del mundo por franja horaria y
+	sombra solar de las entidades. Un id de mapa inexistente ya no destruye el
+	mapa actual al cargar.
+
 Pendiente:
-	Surf: los tiles de Surf bloquean el paso mientras no exista el surf. Gráfico
-	de correr de Kaida (OBJ_KAIDA_RUN no tiene png ni entrada en owGraphics,
-	mientras tanto Kaida corre con su gráfico normal). Que el giro en el sitio y
-	el sonido de choque sean opciones del StatesController en vez de comprobar
-	si la entidad es el Player. Interacción con los NPC (hablarles) y el
+	Verificar: la copia revisada no incluye
+	scenes/map/prado_natal/prado_natal.tscn, pero MapSection, game_start.tscn
+	(MapaInicial = 1) y pueblo_alba.tscn lo usan. Sin esa escena el juego
+	arranca sin mapa. Surf: los tiles de Surf bloquean el paso mientras no
+	exista el surf. Gráfico de correr de Kaida (OBJ_KAIDA_RUN no tiene png ni
+	entrada en owGraphics, mientras tanto Kaida corre con su gráfico normal).
+	Que el giro en el sitio y el sonido de choque sean opciones del
+	StatesController en vez de comprobar si la entidad es el Player. El
 	comportamiento PLAYER de ObjEventMovement, que no tiene entrada en ningún
-	diccionario. Puertas, warps y transiciones a interiores: hoy solo se cambia
-	de mapa caminando por el borde y solo lo hace el Player. Ningún mapa usa
-	todavía las conexiones NORTE y SUR ni el Offset de MapConnection. Los campos
-	de MapAttributes marcados para más adelante (mapScripts, mapBattleType y
-	mapWildEncounter), las banderas allowDigEscapeRope, allowFly y
-	requiresFlash, mapRegionID, y charID, charName, charMoney y charParty de
-	CharacterGame, que se guardan pero nada los lee. Tipar charParty y bag
-	cuando existan las clases del Pokémon y del objeto. ReproducirBatalla y
-	ReproducirEfectoMusical existen pero nadie los llama todavía (ReproducirSe
-	solo lo usa el golpe del Player). Valores explícitos en los enums de
-	MapSection, MusicID, ObjEventMovement, WeatherID y
-	MapConnection.DireccionConexion. Proteger MapPopup.IniciarPopUp contra
-	llamadas seguidas. Ajustes de project.godot: escena principal y tamaño de
-	ventana. Clima y nubes: el cambio de clima no tiene fundido (WeatherManager
-	marca la transición pero el WeatherRenderer cambia de golpe), el clima y las
-	nubes no distinguen interiores (isIndoor solo afecta al cartel y nadie llama
-	a MapCloud.EstablecerExterior), WeatherController.Activar no encuentra al
-	GameMap porque el controlador cuelga de MapControllers, y
-	WeatherData.SalpicarTexturas no se usa. La caché de tamaño y colisión de
-	vecinos del ConnectionController no se invalida sola.
+	diccionario. Ningún mapa usa todavía las conexiones NORTE y SUR ni el
+	Offset de MapConnection, y el WarpEvent de pueblo_alba es de prueba (apunta
+	a Prado Natal con elevation 1). Los campos de MapAttributes marcados para
+	más adelante (mapBattleType y mapWildEncounter), MapScripts.onResume, las
+	banderas allowDigEscapeRope, allowFly y requiresFlash, mapRegionID, y
+	charName, charMoney y charParty de CharacterGame, bag y PlayerGender de
+	PlayerData, que se guardan pero nada los lee salvo givemoney. Tipar
+	charParty y bag cuando existan las clases del Pokémon y del objeto.
+	Guardado de partida: FlagsManager y VarsManager ya tienen ObtenerTodas y
+	CargarTodas pero no hay quien las use. ReproducirBatalla no lo llama nadie
+	todavía. Valores explícitos en los enums de MapSection, MusicID,
+	ObjEventMovement, WeatherID y MapConnection.DireccionConexion.
+
+	Eventos: un EventScript lanzado desde otro libera al Player al terminar
+	(hace falta un contador de bloqueos), applymovement sobre un NPC oculto no
+	termina, IniciarEvento no bloquea al Player por sí solo y un onFrameTable
+	se repite cada frame mientras su variable valga lo pedido. FadeScreen: dos
+	fundidos a la vez dejan colgada la corrutina del primero. yesnobox escribe
+	"Si" sin tilde (comprobar si la fuente power green soporta la í).
+
+	Clima y entidades: WeatherData.SalpicarTexturas no se usa, la sombra solar
+	de las entidades solo se actualiza al colocarlas (no al cambiar de franja
+	horaria con el mapa abierto, haría falta una señal en SunbeamManager) y
+	MusicManager lleva @tool sin necesitarlo, lo que lo hace correr en el
+	editor. La caché de tamaño y colisión de vecinos del ConnectionController
+	ya no se usa en el editor; en juego no se invalida, pero los mapas no
+	cambian mientras se juega.

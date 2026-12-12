@@ -70,15 +70,20 @@ GameMap:
 	que UMBRAL_PUENTE), y ese valor cuenta en la firma de estado para que el
 	texto se actualice al cambiarlo.
 
-	Ya en juego (fuera del editor), _ready() ya no hace el trabajo por su
-	cuenta: si el mapa tiene mapAttributes llama a
-	_inicializar_controladores(), que le pasa el mapa con InicializarMapa(self)
-	a cada controlador asignado en el grupo de exports Controladores, en este
-	orden: MusicController (música), PopupController (cartel con el nombre),
-	BorderController (borde repetido), ConnectionController (vecinos visibles y
-	cambio de mapa) y weatherController (clima). Un controlador sin asignar se
-	salta. Lo que hace cada uno está en mapcontrollers.txt, conexiones.txt y
-	weather.txt.
+	Ya en juego (fuera del editor), _ready() se agrega al grupo game_map,
+	oculta la capa Behaviour/Collision (solo se lee por sus datos,
+	map_base.tscn la deja visible con poca opacidad para verla en el editor) y,
+	si el mapa tiene mapAttributes, llama a _inicializar_controladores(), que
+	le pasa el mapa con InicializarMapa(self) a cada controlador asignado en el
+	grupo de exports Controladores, en este orden: MusicController (música),
+	PopupController (cartel con el nombre), BorderController (borde repetido),
+	ConnectionController (vecinos visibles y cambio de mapa), weatherController
+	(clima) y SunbeamController (rayos solares). Un controlador sin asignar se
+	salta. Al final llama a MapCloud.EstablecerExterior(not isIndoor) para las
+	nubes. Lo que hace cada uno está en mapcontrollers.txt, conexiones.txt y
+	weather.txt. También en juego, _process llama a _EvaluarOnFrameTable(), que
+	lanza los scripts de la tabla onFrameTable del MapScripts (ver
+	triggers.txt) mientras el Player esté en IDLE.
 
 	La escena base (map_base.tscn) tiene un nodo raíz Map con el script GameMap
 	y estos hijos: TileSet (un Node2D contenedor, no confundir con la clase
@@ -86,8 +91,7 @@ GameMap:
 	las entidades, Tile3 (z_index 10) y Tile4 (z_index 11) por encima de ellas
 	ya que el Player tiene z_index 2; Behaviour, con las capas Borde (el patrón
 	del borde) y Collision; EventObj, donde viven los NPC y donde se mete el
-	Player al cargar el mapa; Trigger, un contenedor vacío para más adelante; y
-	MapControllers, con un nodo por controlador (MusicController,
-	BorderController, PopUpController, ConnectionController y
-	WeatherController).
-
+	Player al cargar el mapa; Trigger, el contenedor de los WarpEvent,
+	CoordEvent y SignEvent (ver triggers.txt); y MapControllers, con un nodo
+	por controlador (MusicController, BorderController, PopUpController,
+	ConnectionController, WeatherController y SunbeamController).

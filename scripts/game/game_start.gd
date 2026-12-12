@@ -14,23 +14,32 @@ func _ready() -> void:
 	var PosPixeles: Vector2 = Vector2(Spawn) * Globals.TILE_SIZE
 	CargarMapa(MapaInicial, PosPixeles)
 
-func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
+func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2, EjecutarScripts: bool = true) -> bool:
 	if EscenaPlayer == null:
 		push_error("GameStart: No hay una escena Player asignada.")
-		return
+		return false
+	# Todo se valida ANTES de liberar el mapa actual, así un id inválido no deja el juego sin mapa.
+	var RutaMapa: String = MapSection.mapScene.get(IDmap, "")
+	if RutaMapa.is_empty() or not ResourceLoader.exists(RutaMapa):
+		push_error("GameStart: No se encontró el mapa con ID %s" % IDmap)
+		return false
+	var NuevaEscena: PackedScene = load(RutaMapa) as PackedScene
+	if NuevaEscena == null:
+		push_error("GameStart: %s no es una escena." % RutaMapa)
+		return false
+	var Nodo: Node = NuevaEscena.instantiate()
+	var NuevoMapa: GameMap = Nodo as GameMap
+	if NuevoMapa == null:
+		push_error("GameStart: la raíz de %s no es un GameMap." % RutaMapa)
+		Nodo.free()
+		return false
 	var EraCambioDeMapa: bool = MapaActual != null
 	var PosAnterior: Vector2 = EscenaPlayer.global_position
 	if EscenaPlayer.get_parent() != self:
 		EscenaPlayer.reparent(self)
 	if MapaActual != null:
 		MapaActual.queue_free()
-		MapaActual = null
-	var RutaMapa: String = MapSection.mapScene.get(IDmap, "")
-	if RutaMapa.is_empty() or not ResourceLoader.exists(RutaMapa):
-		push_error("GameStart: No se encontró el mapa con ID %s" % IDmap)
-		return
-	var NuevaEscena: PackedScene = load(RutaMapa) as PackedScene
-	MapaActual = NuevaEscena.instantiate() as GameMap
+	MapaActual = NuevoMapa
 	MapContainer.add_child(MapaActual)
 	var ContenedorEventos: Node = MapaActual.get_node_or_null("EventObj")
 	if ContenedorEventos != null:
@@ -40,14 +49,23 @@ func CargarMapa(IDmap: MapSection.mapID, PosicionDestino: Vector2) -> void:
 		EscenaPlayer.movementController.SincronizarCasilla(PosicionDestino, EscenaPlayer)
 	if EraCambioDeMapa:
 		MapCloud.DesplazarMundo(EscenaPlayer.global_position - PosAnterior)
-	if MapaActual.mapAttributes != null and MapaActual.mapAttributes.mapScripts != null:
-		var mapScript: MapScripts = MapaActual.mapAttributes.mapScripts
-		if mapScript.onTransition != null:
-			await EjecutarEvento(mapScript.onTransition, null)
-		for Entrada: MapFrameScript in mapScript.onWarpIntoMapTable:
+	if EjecutarScripts:
+		await EjecutarScriptsDeMapa()
+	return true
+
+func EjecutarScriptsDeMapa() -> void:
+	var Mapa: GameMap = MapaActual
+	if not is_instance_valid(Mapa) or Mapa.mapAttributes == null or Mapa.mapAttributes.mapScripts == null:
+		return
+	var Scripts: MapScripts = Mapa.mapAttributes.mapScripts
+	if Scripts.onTransition != null:
+		await EjecutarEvento(Scripts.onTransition, null)
+		if Mapa != MapaActual:
+			return
+		for Entrada: MapFrameScript in Scripts.onWarpIntoMapTable:
 			if Entrada != null and Entrada.mapEventScript != null and Entrada.variable != VarsID.ID.VAR_NONE:
 				if VarsManager.GetVar(Entrada.variable) == Entrada.valor:
-					await EjecutarEvento(Entrada.mapEventScript, null)
+					await  EjecutarEvento(Entrada.mapEventScript, null)
 					break
 
 func EjecutarEvento(ScriptEvento: GDScript, EntidadObjetivo: Entity = null) -> void:
@@ -63,40 +81,48 @@ func EjecutarEvento(ScriptEvento: GDScript, EntidadObjetivo: Entity = null) -> v
 	await (NodoScript as EventScript).IniciarEvento(EscenaPlayer, EntidadObjetivo)
 	NodoScript.queue_free()
 
-func EjecutarWarp(warp_origen: WarpEvent) -> void:
-	if warp_origen == null or warp_origen.mapaDestino == MapSection.mapID.MAPSEC_NONE or EscenaPlayer == null:
+func EjecutarWarp(WarpOrigen: WarpEvent) -> void:
+	if WarpOrigen == null or WarpOrigen.mapaDestino == MapSection.mapID.MAPSEC_NONE or EscenaPlayer == null:
 		return
-	var mapa_id: MapSection.mapID = warp_origen.mapaDestino
-	var id_destino: int = warp_origen.warpDestinoID
-	var sonido: MusicID.SoundEffectID = warp_origen.sonidoWarp
+	if EscenaPlayer._EnWarp:
+		return
+	var MapaID: MapSection.mapID = WarpOrigen.mapaDestino
+	var IDdestino: int = WarpOrigen.warpDestinoID
+	var Sonido: MusicID.SoundEffectID = WarpOrigen.sonidoWarp
 	EscenaPlayer._EnWarp = true
 	EscenaPlayer.statesController.CambiarEstado(StatesController.States.UI)
-	MusicManager.ReproducirSe(sonido)
+	MusicManager.ReproducirSe(Sonido)
 	await FadeScreen.FadeOut(0.35)
-	CargarMapa(mapa_id, Vector2.ZERO)
-	var warp_destino: WarpEvent = _BuscarWarpPorID(id_destino)
-	var casilla_llegada: Vector2i = Vector2i.ZERO
-	var dir_llegada: Vector2 = Vector2.DOWN
-	var dar_paso: bool = false
-	if warp_destino != null:
-		casilla_llegada = warp_destino.ObtenerCasilla()
-		dir_llegada = warp_destino.direccionAlLlegar
-		dar_paso = warp_destino.tipoLlegada == WarpEvent.TipoLlegada.DAR_PASO_SALIDA
-		EscenaPlayer._UltimoWarpPisado = warp_destino
+	var Cargado: bool = await CargarMapa(MapaID, Vector2.ZERO, false)
+	if not Cargado:
+		await FadeScreen.FadeIn(0.35)
+		EscenaPlayer.statesController.CambiarEstado(StatesController.States.IDLE)
+		EscenaPlayer._EnWarp = false
+		return
+	var WarpDestino: WarpEvent = _BuscarWarpPorID(IDdestino)
+	var CasillaLlegada: Vector2i = Vector2i.ZERO
+	var DirLlegada: Vector2 = Vector2.DOWN
+	var DarPaso: bool = false
+	if WarpDestino != null:
+		CasillaLlegada = WarpDestino.ObtenerCasilla()
+		DirLlegada = WarpDestino.direccionAlLlegar
+		DarPaso = WarpDestino.tipoLlegada == WarpEvent.TipoLlegada.DAR_PASO_SALIDA
+		EscenaPlayer._UltimoWarpPisado = WarpDestino
 	else:
-		push_warning("GameStart: no se encontró WarpEvent con warpID %d en el mapa destino." % id_destino)
-	var pos_final: Vector2 = Vector2(casilla_llegada) * Globals.TILE_SIZE
+		push_warning("GameStart: no se encontró WarpEvent con warpID %d en el mapa destino." % IDdestino)
+	var pos_final: Vector2 = Vector2(CasillaLlegada) * Globals.TILE_SIZE
 	EscenaPlayer.position = pos_final
 	if EscenaPlayer.movementController != null:
 		EscenaPlayer.movementController.SincronizarCasilla(pos_final, EscenaPlayer)
-		if dir_llegada != Vector2.ZERO:
-			EscenaPlayer.movementController.DireccionActual = dir_llegada
+		if DirLlegada != Vector2.ZERO:
+			EscenaPlayer.movementController.DireccionActual = DirLlegada
 		EscenaPlayer.animController.AplicarAnimacion(EscenaPlayer, false)
+	await EjecutarScriptsDeMapa()
 	await FadeScreen.FadeIn(0.35)
-	if dar_paso and EscenaPlayer.movementBehaviour != null:
-		var accion_paso := _DireccionAAccionWalk(dir_llegada)
+	if DarPaso and EscenaPlayer.movementBehaviour != null:
+		var AccionPaso: ObjEventMovement.ActionID = _DireccionAAccionWalk(DirLlegada)
 		EscenaPlayer.statesController.CambiarEstado(StatesController.States.SCRIPT)
-		await EscenaPlayer.movementBehaviour.EjecutarSecuencia(EscenaPlayer, [accion_paso])
+		await EscenaPlayer.movementBehaviour.EjecutarSecuencia(EscenaPlayer, [AccionPaso])
 	EscenaPlayer.statesController.CambiarEstado(StatesController.States.IDLE)
 	EscenaPlayer._EnWarp = false
 

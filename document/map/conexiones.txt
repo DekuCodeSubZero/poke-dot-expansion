@@ -41,9 +41,10 @@ MapConnectionController:
 	lee el mapSize de su mapAttributes, extrae la colisión con _ExtraerColision
 	(recorre las celdas usadas de su capa Behaviour/Collision y guarda por
 	casilla Bloqueo, NoBloqueo, CambiarNvPiso, Surf y NvPiso) y libera la
-	instancia. Las cachés nunca se vacían solas: en el editor, un cambio de
-	mapSize o de colisión en el vecino puede no verse en la vista previa de
-	este mapa hasta que se recargue el script o el proyecto.
+	instancia. En el editor las cachés no se usan (cada reconstrucción vuelve a
+	leer al vecino), así un cambio de mapSize o de colisión del vecino se ve al
+	instante; en juego sí se guardan y nunca se vacían, porque los mapas no
+	cambian mientras se juega.
 
 	para mostrar al vecino, ActualizarConexiones() borra la vista anterior y
 	crea un Node2D llamado ConexionesVisuales con z_index -2, por encima del
@@ -68,7 +69,9 @@ MapConnectionController:
 	IntentarCambiarPorCasilla(Casilla) regresa false si el mapa no tiene
 	atributos, si la casilla está dentro del mapa o si no pertenece a una
 	conexión, y si pertenece busca a GameStart en el grupo "game_start" y le
-	llama CargarMapa(MapaID, CasillaLocal por TILE_SIZE).
+	llama CargarMapa(MapaID, CasillaLocal por TILE_SIZE) sin esperarlo, así los
+	scripts del mapa vecino corren en segundo plano mientras el Player sigue
+	caminando.
 
 Como cruza el Player de un mapa a otro:
 	1) el Player intenta dar un paso hacia afuera del mapa.

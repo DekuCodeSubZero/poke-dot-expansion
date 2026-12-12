@@ -7,8 +7,18 @@ var ContenedorPreview: Node2D
 var CacheConexiones: Array[Dictionary] = []
 var _Actualizando: bool = false
 
+static var CacheEscenas: Dictionary = {}
 static var CacheTamanos: Dictionary = {}
 static var CacheColision: Dictionary = {}
+static var CacheFirmas: Dictionary = {}
+
+const FLAGS_BLOQUEO: Dictionary = {
+	"Bloqueo": true,
+	"NoBloqueo": false,
+	"CambiarNvPiso": false,
+	"Surf": false,
+	"NvPiso": 0,
+}
 
 func InicializarMapa(NuevoMapa: GameMap) -> void:
 	if _Actualizando:
@@ -47,27 +57,35 @@ func _ReconstruirCache() -> void:
 			"Colision": Datos["Colision"],
 		})
 
-func _ObtenerDatosVecino(ID: MapSection.mapID) -> Dictionary:
-	if CacheTamanos.has(ID) and CacheColision.has(ID):
-		return { "Tamano": CacheTamanos[ID], "Colision": CacheColision[ID] }
+func _InstanciarMapa(ID: MapSection.mapID) -> GameMap:
 	var Ruta: String = MapSection.mapScene.get(ID, "")
 	if Ruta.is_empty() or not ResourceLoader.exists(Ruta):
-		return { "Tamano": Vector2i.ZERO, "Colision": {} }
-	var Escena: PackedScene = load(Ruta) as PackedScene
+		return null
+	var Escena: PackedScene = CacheEscenas.get(ID)
 	if Escena == null:
-		return { "Tamano": Vector2i.ZERO, "Colision": {} }
-	# Sin add_child: no entra al árbol (evita recursión con InicializarMapa).
-	var Instancia: GameMap = Escena.instantiate() as GameMap
+		Escena = load(Ruta) as PackedScene
+		if Escena == null:
+			return null
+		CacheEscenas[ID] = Escena
+	return Escena.instantiate() as GameMap
+
+func _ObtenerDatosVecino(ID: MapSection.mapID) -> Dictionary:
+	var Instancia: GameMap = _InstanciarMapa(ID)
 	if Instancia == null or Instancia.mapAttributes == null:
 		if Instancia != null:
-			Instancia.queue_free()
+			Instancia.free()
 		return { "Tamano": Vector2i.ZERO, "Colision": {} }
+	var Firma: int = Instancia._calcular_firma()
+	if (CacheFirmas.get(ID, -1) == Firma and CacheTamanos.has(ID) and CacheColision.has(ID)):
+		Instancia.free()
+		return { "Tamano": CacheTamanos[ID], "Colision": CacheColision[ID] }
 	var Tamano: Vector2i = Instancia.mapAttributes.mapSize
 	var Colision: Dictionary = _ExtraerColision(Instancia)
 	CacheTamanos[ID] = Tamano
 	CacheColision[ID] = Colision
-	Instancia.queue_free()
-	return { "Tamano": Tamano, "Colision": Colision }
+	CacheFirmas[ID] = Firma
+	Instancia.free()
+	return { "Tamano": Tamano, "Colision": Colision}
 
 func _ExtraerColision(Instancia: GameMap) -> Dictionary:
 	var Resultado: Dictionary = {}
@@ -111,13 +129,7 @@ func LimpiarPreviews() -> void:
 
 func InstanciarVecinoVisual(Entrada: Dictionary) -> void:
 	var ID: MapSection.mapID = Entrada["MapaID"]
-	var Ruta: String = MapSection.mapScene.get(ID, "")
-	if Ruta.is_empty() or not ResourceLoader.exists(Ruta):
-		return
-	var Escena: PackedScene = load(Ruta) as PackedScene
-	if Escena == null:
-		return
-	var Vecino: GameMap = Escena.instantiate() as GameMap
+	var Vecino: GameMap = _InstanciarMapa(ID)
 	if Vecino == null:
 		return
 	var TilesVecino: Node2D = Vecino.get_node_or_null("TileSet")
@@ -169,14 +181,7 @@ func ObtenerFlagsVecino(CasillaMundo: Vector2i) -> Dictionary:
 		var Colision: Dictionary = Entrada["Colision"]
 		if Colision.has(Local):
 			return Colision[Local]
-		# Sin tile de colisión = no caminable
-		return {
-			"Bloqueo": true,
-			"NoBloqueo": false,
-			"CambiarNvPiso": false,
-			"Surf": false,
-			"NvPiso": 0,
-		}
+		return FLAGS_BLOQUEO
 	return {}
 
 func IntentarCambiarPorCasilla(Casilla: Vector2i) -> bool:
