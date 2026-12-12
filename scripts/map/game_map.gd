@@ -113,7 +113,7 @@ func _calcular_firma_colision() -> int:
 		return 0
 	var Celdas: Array[Vector2i] = Capa.get_used_cells()
 	Celdas.sort_custom(func(A: Vector2i, B: Vector2i) -> bool:
-		if A.y == B.x:
+		if A.y == B.y:
 			return A.x < B.x
 		return A.y < B.y
 		)

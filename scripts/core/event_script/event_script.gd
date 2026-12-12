@@ -94,8 +94,12 @@ func lockall() -> void:
 		Entidad.statesController.CambiarEstado(StatesController.States.SCRIPT)
 
 func releaseall() -> void:
-	for Entidad: Entity in EstadosBloqueados.keys():
-		if not is_instance_valid(Entidad) or Entidad.statesController == null:
+	# La clave se lee como Variant: tipar el bucle (Entity) falla si la entidad ya fue liberada.
+	for Clave: Variant in EstadosBloqueados.keys():
+		if not is_instance_valid(Clave):
+			continue
+		var Entidad: Entity = Clave as Entity
+		if Entidad == null or Entidad.statesController == null:
 			continue
 		var EstadoAnterior: StatesController.States = EstadosBloqueados[Entidad]
 		if EstadoAnterior == StatesController.States.SCRIPT \
@@ -252,14 +256,14 @@ func resetweather(Fade: bool = true, Esperar: bool = false) -> void:
 	if Esperar and WeatherManager.EsTransicion():
 		await WeatherManager.TransicionTerminada
 
-func givemoney(Cantidad: float) -> void:
+func givemoney(Cantidad: int) -> void:
 	if Jugador != null and Jugador.character != null:
-		Jugador.character.charMoney = maxf(0.0, Jugador.character.charMoney + Cantidad)
+		Jugador.character.charMoney = maxi(0, Jugador.character.charMoney + Cantidad)
 
 ## Fundido de pantalla: Oscurecer = true (FadeOut), false (FadeIn).
-func fadescreen(Oscurecer: bool, Duracion: float = 0.268, ColoFade: Color = Color.BLACK) -> void:
+func fadescreen(Oscurecer: bool, Duracion: float = 0.268, ColorFade: Color = Color.BLACK) -> void:
 	if Oscurecer:
-		await FadeScreen.FadeOut(Duracion, ColoFade)
+		await FadeScreen.FadeOut(Duracion, ColorFade)
 	else:
 		await FadeScreen.FadeIn(Duracion)
 

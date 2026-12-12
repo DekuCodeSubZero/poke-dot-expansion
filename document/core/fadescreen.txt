@@ -19,8 +19,12 @@ FadeScreen:
 	GameStart.EjecutarWarp, que hace un fundido a negro de 0.35 segundos
 	mientras cambia de mapa.
 
-	Limitación: cada fundido nuevo mata el Tween del anterior. Un Tween
-	terminado a la fuerza no emite finished, así que la corrutina que esperaba
-	al fundido interrumpido se queda esperando para siempre. Hoy no pasa porque
-	los fundidos se encadenan en secuencia (FadeOut, trabajo y FadeIn), pero
-	hay que evitar lanzar dos fundidos a la vez.
+	Fundidos simultáneos: cada fundido nuevo cancela el Tween del anterior.
+	Un Tween cancelado con kill() no emite finished, por eso FadeOut y FadeIn
+	no esperan esa señal sino que sondean el Tween (_Esperar) hasta que
+	termine o sea cancelado: la corrutina del fundido interrumpido se libera
+	en el siguiente frame en vez de quedarse esperando para siempre, y no
+	toca el estado del fundido que le tomó el control.
+
+
+

@@ -70,14 +70,12 @@ Pendiente:
 	charParty y bag cuando existan las clases del Pokémon y del objeto.
 	Guardado de partida: FlagsManager y VarsManager ya tienen ObtenerTodas y
 	CargarTodas pero no hay quien las use. ReproducirBatalla no lo llama nadie
-	todavía. Valores explícitos en los enums de MapSection, MusicID,
-	ObjEventMovement, WeatherID y MapConnection.DireccionConexion.
+	todavía.
 
 	Eventos: un EventScript lanzado desde otro libera al Player al terminar
 	(hace falta un contador de bloqueos), applymovement sobre un NPC oculto no
 	termina, IniciarEvento no bloquea al Player por sí solo y un onFrameTable
-	se repite cada frame mientras su variable valga lo pedido. FadeScreen: dos
-	fundidos a la vez dejan colgada la corrutina del primero. yesnobox escribe
+	se repite cada frame mientras su variable valga lo pedido. yesnobox escribe
 	"Si" sin tilde (comprobar si la fuente power green soporta la í).
 
 	Clima y entidades: WeatherData.SalpicarTexturas no se usa, la sombra solar
@@ -87,3 +85,6 @@ Pendiente:
 	editor. La caché de tamaño y colisión de vecinos del ConnectionController
 	ya no se usa en el editor; en juego no se invalida, pero los mapas no
 	cambian mientras se juega.
+
+
+

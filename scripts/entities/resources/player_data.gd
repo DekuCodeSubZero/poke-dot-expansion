@@ -2,7 +2,10 @@
 class_name PlayerData
 extends CharacterGame
 
-enum PlayerGenderID{MALE, FEMALE}
+enum PlayerGenderID{MALE = 0, FEMALE = 1}
 
 @export var bag: Dictionary
 @export var PlayerGender: PlayerGenderID = PlayerGenderID.MALE
+
+
+

@@ -22,8 +22,9 @@ func CambiarSpritesheet(Animacion: AnimatedSprite2D, GraphicID: ObjEvents.owID) 
 		Animacion.visible = false
 		return
 	Animacion.visible = true
-	if not Engine.is_editor_hint() and CacheFrames.has(GraphicID):
-		_AsignarFrames(Animacion, CacheFrames[GraphicID])
+	var Clave: String = _ClaveCache(Animacion, GraphicID)
+	if not Engine.is_editor_hint() and CacheFrames.has(Clave):
+		_AsignarFrames(Animacion, CacheFrames[Clave])
 		return
 	var NuevosFrames: SpriteFrames = Animacion.sprite_frames.duplicate(true)
 	var NuevaTextura: Texture2D = load(RutaChar)
@@ -35,8 +36,16 @@ func CambiarSpritesheet(Animacion: AnimatedSprite2D, GraphicID: ObjEvents.owID) 
 				NuevoAtlas.atlas = NuevaTextura
 				NuevosFrames.set_frame(NombreAnim, i, NuevoAtlas, NuevosFrames.get_frame_duration(NombreAnim, i))
 	if not Engine.is_editor_hint():
-		CacheFrames[GraphicID] = NuevosFrames
+		CacheFrames[Clave] = NuevosFrames
 	_AsignarFrames(Animacion, NuevosFrames)
+
+## La caché se separa por escena de origen (player.tscn, npc.tscn...): cada una trae sus
+## propios SpriteFrames (por ejemplo con distinto "loop") y compartirlos por gráfico haría que
+## un Npc con el gráfico del Player heredara las animaciones del Player, o al revés.
+func _ClaveCache(Animacion: AnimatedSprite2D, GraphicID: ObjEvents.owID) -> String:
+	var Dueno: Node = Animacion.owner if Animacion.owner != null else Animacion.get_parent()
+	var Escena: String = Dueno.scene_file_path if Dueno != null else ""
+	return "%s|%d" % [Escena, GraphicID]
 
 ## Cambia los SpriteFrames conservando la animación, el frame y si estaba reproduciéndose,
 ## para que el cambio de spritesheet en pleno paso (por ejemplo al empezar a correr) no
@@ -64,3 +73,6 @@ func AplicarSombra(Sombra: Sprite2D, ShadowID: ObjEvents.owShadowID, ShadowPos: 
 	else:
 		Sombra.texture = null
 		Sombra.visible = false
+
+
+

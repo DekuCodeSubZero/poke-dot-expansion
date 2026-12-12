@@ -96,7 +96,8 @@ Graphics Controller:
 	el sprite_frames y se lo volvemos a asignar al AnimatedSprite2D con la
 	animación y el frame que tenía, y con queue_redraw se ve el cambio en la
 	vista de la escena sin correr el juego. Fuera del editor guardamos esos
-	frames en CacheFrames (un Dictionary static con el id como llave) para no
+	frames en CacheFrames (un Dictionary static cuya llave es la escena de origen del sprite, player.tscn
+	o npc.tscn, más el id, porque cada escena trae sus propios SpriteFrames) para no
 	repetir el mismo trabajo, en el editor nunca se usa el cache para que cada
 	cambio en el Inspector se vea. AplicarSombra hace lo mismo pero más simple,
 	busca la ruta en ObjEvents.owShadowGraphics y se la pone al Sprite2D junto
@@ -296,8 +297,10 @@ Movement Behaviour Controller:
 	0.8 y 2.0 segundos. Nunca camina. VerificarRotacionHoraria(...) es para
 	ROTATE_COUNTERCLOCKWISE y ROTATE_CLOCKWISE (diccionario DIRECCION_HORARIA),
 	es una corrutina que recorre las cuatro direcciones y espera un segundo en
-	cada una (abajo, izquierda, arriba y derecha el primero, abajo, derecha,
-	arriba e izquierda el segundo). La bandera Rotando evita que se inicie otra
+	cada una, en el sentido real de giro en pantalla (como un reloj: horario
+	es abajo, izquierda, arriba y derecha, y antihorario es abajo, derecha,
+	arriba e izquierda; así lo describe DIRECCION_HORARIA en
+	ObjEventMovement). La bandera Rotando evita que se inicie otra
 	vuelta mientras la primera sigue en curso, y la corrutina se queda
 	esperando mientras la entidad esté en un evento (UI, SCRIPT o secuencia),
 	para no deshacer un faceplayer en plena conversación.
@@ -310,3 +313,6 @@ Movement Behaviour Controller:
 	voltea hacia ella. En ambos casos reinicia TiempoRestante con un valor
 	entre 1.0 y 2.5 segundos. DesplazamientoPasos cuenta los pasos que el NPC
 	realmente dio, por eso se deshace cuando un paso se bloquea.
+
+
+

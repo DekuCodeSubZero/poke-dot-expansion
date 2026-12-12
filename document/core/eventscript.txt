@@ -79,7 +79,7 @@ Mundo y progreso:
 	intensidad 0 usa 5 y con Esperar en true espera a que termine el fundido.
 	Dura hasta que se carga otro mapa, que aplica el suyo, o hasta
 	resetweather(Fade, Esperar), que regresa al clima del MapAttributes.
-	givemoney(Cantidad) suma (o resta, con piso en 0) a charMoney del Jugador,
+	givemoney(Cantidad, un entero) suma (o resta, con piso en 0) a charMoney del Jugador,
 	que es un entero.
 
 	setflag, clearflag y checkflag manejan flags, y setvar, addvar y getvar
@@ -92,3 +92,6 @@ Limitaciones:
 	oculto por flag no termina, porque su physics_process está apagado. Todavía
 	no hay comandos de tienda, batalla ni menús de juego, ni un comando
 	genérico de esperar al fundido del clima fuera de setweather.
+
+
+

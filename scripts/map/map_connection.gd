@@ -1,7 +1,7 @@
 class_name MapConnection
 extends Resource
 
-enum DireccionConexion {NORTE, SUR, ESTE, OESTE}
+enum DireccionConexion {NORTE = 0, SUR = 1, ESTE = 2, OESTE = 3}
 @export var Direccion: DireccionConexion = DireccionConexion.NORTE:
 	set(valor):
 		Direccion = valor
@@ -14,3 +14,6 @@ enum DireccionConexion {NORTE, SUR, ESTE, OESTE}
 	set(valor):
 		Offset = valor
 		emit_changed()
+
+
+

@@ -41,7 +41,7 @@ func Reproducir(Ruta: String) -> void:
 	if  not ResourceLoader.exists(Ruta):
 		push_warning("MusicManager: no existe: %s" % Ruta)
 		return
-	if Ruta == rutaActual and Bgm.playing:
+	if Ruta == rutaActual and (Bgm.playing or BgmPausadaPorMe):
 		return
 	var Nueva: AudioStream = load(Ruta) as AudioStream
 	if Nueva == null:
@@ -122,5 +122,8 @@ func RutaActual() -> String:
 func  ResolverBus(Preferido: StringName) -> StringName:
 	if AudioServer.get_bus_index(Preferido) >= 0:
 		return Preferido
-	push_warning("MusicManager: Falta bus '%s' -> Master. Crea buses Music y Sfx." % Preferido)
+	push_warning("MusicManager: Falta bus '%s' -> Master. Crea buses Music y SFX." % Preferido)
 	return &"Master"
+
+
+

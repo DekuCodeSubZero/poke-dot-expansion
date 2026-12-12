@@ -23,10 +23,14 @@ MusicID:
 	dentro de los .tscn y .tres, por ejemplo pueblo_alba.tscn tiene mapMusic =
 	2, que es BGM_LAPPET_TOWN solo por ser la tercera entrada de MapMusicID (y
 	prado_natal.tscn tiene mapMusic = 17, que es BGM_NATURAL_PARK), y estos
-	enums todavía no tienen valores explícitos. Como están agrupados por temas
+	enums ya tienen valores explícitos (= N en cada entrada). Como están agrupados por temas
 	es fácil querer meter una canción nueva dentro de su grupo, pero eso corre
 	el número de todas las que siguen y cambia en silencio la música de los
 	mapas ya guardados. Por eso los ids nuevos se agregan siempre al final del
 	enum, aunque queden fuera de su grupo, y no se borran ni se reordenan los
-	existentes. Pendiente: darles valores explícitos.
+	existentes, y al agregar uno se escribe también su número, el siguiente al
+	último.
+
+
+
 

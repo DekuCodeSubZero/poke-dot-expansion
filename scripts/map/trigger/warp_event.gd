@@ -2,8 +2,8 @@
 class_name WarpEvent
 extends Node2D
 
-enum TipoActivacion { AL_PISAR, AL_EMPUJAR_DIRECCION }
-enum TipoLlegada { NORMAL, DAR_PASO_SALIDA }
+enum TipoActivacion { AL_PISAR = 0, AL_EMPUJAR_DIRECCION = 1 }
+enum TipoLlegada { NORMAL = 0, DAR_PASO_SALIDA = 1 }
 
 ## ID único de ESTE warp dentro del mapa actual (0, 1, 2... como en Porymap).
 @export var warpID: int = 0
@@ -56,3 +56,6 @@ func _draw() -> void:
 	var Fuente: Font = ThemeDB.fallback_font
 	draw_string_outline(Fuente, Vector2(2, 11), "W%d" % warpID, HORIZONTAL_ALIGNMENT_LEFT, -1, 8, 2, Color.BLACK)
 	draw_string(Fuente, Vector2(2, 11), "W%d" % warpID, HORIZONTAL_ALIGNMENT_LEFT, -1, 8, Color.WHITE)
+
+
+

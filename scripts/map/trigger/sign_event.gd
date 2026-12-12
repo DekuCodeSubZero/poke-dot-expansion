@@ -2,7 +2,7 @@
 class_name SignEvent
 extends Node2D
 
-enum DireccionRequerida { CUALQUIERA, ARRIBA, ABAJO, IZQUIERDA, DERECHA}
+enum DireccionRequerida { CUALQUIERA = 0, ARRIBA = 1, ABAJO = 2, IZQUIERDA = 3, DERECHA = 4}
 @export var eventscript: GDScript
 @export var direccionRequerida: DireccionRequerida = DireccionRequerida.CUALQUIERA
 @export_range(0, 14) var elevation: int = 0

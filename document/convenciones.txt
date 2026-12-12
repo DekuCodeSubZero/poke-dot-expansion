@@ -7,14 +7,15 @@ Enums de ids:
 	sola regla para todos: nunca insertar un id en medio, nunca borrar ni
 	reordenar uno existente, siempre agregar al final con el siguiente número,
 	aunque quede fuera de su grupo temático. Si no, los datos ya guardados
-	cambian de significado sin ningún error. Hoy owID, owShadowID, FlagsID.ID y
-	VarsID.ID ya tienen valores explícitos, y todavía no los tienen
-	MapSection.mapID, MapSection.mapRegionID, los enums de MusicID ni
-	ObjEventMovement.MovementTypeID, WeatherID.ID ni
-	MapConnection.DireccionConexion (npcBehaviour = 22 en npc.tscn es
-	ROTATE_COUNTERCLOCKWISE solo por su posición en el enum, y Direccion = 2 en
-	prado_natal.tscn es ESTE solo por la suya). ObjEventMovement.ActionID y
-	EventScript.MsgBoxType no se guardan en escenas, pero conviene tratarlos
+	cambian de significado sin ningún error. Todos los enums que se guardan
+	en escenas tienen ya valores explícitos (= N en cada entrada): owID,
+	owShadowID, FlagsID.ID, VarsID.ID, MapSection.mapID y mapRegionID, los
+	cuatro enums de MusicID, ObjEventMovement.MovementTypeID, WeatherID.ID,
+	MapConnection.DireccionConexion, SignEvent.DireccionRequerida,
+	WarpEvent.TipoActivacion y TipoLlegada, y PlayerData.PlayerGenderID.
+	Al agregar una entrada nueva hay que escribir también su número (el
+	siguiente al último). ObjEventMovement.ActionID, StatesController.States
+	y EventScript.MsgBoxType no se guardan en escenas, pero conviene tratarlos
 	igual.
 
 Nombres:
@@ -44,3 +45,6 @@ Comentarios y documentación:
 	sangría de tab, unas 76 columnas por línea y ortografía con acentos. Cuando
 	el código cambia hay que revisar su documento, y la lista de documentos
 	está en el README.
+
+
+

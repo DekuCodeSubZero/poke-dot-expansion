@@ -180,13 +180,16 @@ func _EstaPausado(Entidad: Entity) -> bool:
 
 func VerificarCaminarAleatoreamente(Entidad: Entity, BehaviourID: ObjEventMovement.MovementTypeID, delta: float) -> Vector2:
 	var DirPaso: Vector2 = Vector2.ZERO
+	var Datos: NpcData = Entidad.character as NpcData
+	if Datos == null:
+		return DirPaso
 	if not Entidad.movementController.SeMueve:
 		TiempoRestante -= delta
 		if TiempoRestante <= 0.0:
 			var Dirs: Array = ObjEventMovement.DIRECCIONES_WANDER[BehaviourID]
 			var Candidata: Vector2 = Dirs.pick_random()
 			var NuevoDesplazamiento: Vector2i = DesplazamientoPasos + Vector2i(Candidata)
-			var Rango: Vector2i = (Entidad.character as NpcData).RangoMovimiento
+			var Rango: Vector2i = Datos.RangoMovimiento
 			if abs(NuevoDesplazamiento.x) <= Rango.x and abs(NuevoDesplazamiento.y) <= Rango.y:
 				DirPaso = Candidata
 				DesplazamientoPasos = NuevoDesplazamiento

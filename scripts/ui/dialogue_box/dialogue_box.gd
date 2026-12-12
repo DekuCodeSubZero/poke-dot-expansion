@@ -57,7 +57,9 @@ func MostrarDialogo(Mensajes: Variant, NombreHablante: String = "", AutoCerrar: 
 		var EsperarTecla: bool = not ((AutoCerrar or MantenerAbierto) and EsUltima)
 		await _EscribirPagina(Lista[i], EsperarTecla)
 	if not MantenerAbierto:
-		CerrarCaja()
+		# Con await: si no, _Activo se apagaría un frame DESPUÉS de que el siguiente msgbox
+		# del mismo evento ya lo hubiera encendido, y ese segundo cuadro no aceptaría teclas.
+		await CerrarCaja()
 
 func _ConfigurarNombre(Nombre: String) -> void:
 	if CajaNombre == null or NombreLabel == null:
