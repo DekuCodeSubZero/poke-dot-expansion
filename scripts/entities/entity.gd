@@ -72,7 +72,6 @@ func _process(_delta: float) -> void:
 	if SombraSolar != null and AnimacionChar != null and AnimacionChar.sprite_frames != null:
 		SombraSolar.texture = AnimacionChar.sprite_frames.get_frame_texture(AnimacionChar.animation, AnimacionChar.frame)
 
-
 func AlCambiarCharacter() -> void:
 	ActualizarGraficos()
 
@@ -116,6 +115,7 @@ func _previsualizar_nivel_en_editor() -> void:
 		return
 	var ZVisual: int = NvPisoInicial if NvPisoInicial >= 0 else z_index
 	RenderingServer.canvas_item_set_z_index(get_canvas_item(), ZVisual)
+
 func _CrearSombraSolar() -> void:
 	if AnimacionChar == null:
 		return

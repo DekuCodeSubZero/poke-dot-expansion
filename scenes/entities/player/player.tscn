@@ -221,7 +221,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Player" type="Node2D" unique_id=397066090 node_paths=PackedStringArray("movementController", "animController", "graphicsController", "collisionController", "statesController", "movementBehaviour")]
+[node name="Player" type="Node2D" unique_id=397066090 node_paths=PackedStringArray("movementController", "animController", "graphicsController", "collisionController", "statesController", "movementBehaviour", "tileBehaviorController")]
 z_index = 2
 script = ExtResource("1_58kc7")
 character = SubResource("Resource_1mvll")
@@ -231,6 +231,7 @@ graphicsController = NodePath("GraphicsController")
 collisionController = NodePath("CollisionController")
 statesController = NodePath("StatesController")
 movementBehaviour = NodePath("MovementBehaviourController")
+tileBehaviorController = NodePath("TileBehaviorController")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=848743547]
 position = Vector2(8, 0)

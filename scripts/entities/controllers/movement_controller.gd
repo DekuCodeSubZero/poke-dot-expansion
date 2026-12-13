@@ -33,6 +33,13 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 			Presupuesto = 0.0
 	if not SeMueve and direccion != Vector2.ZERO:
 		DireccionActual = direccion
+		var Desplazamiento: Vector2 = direccion
+		var EsTransicionEscalera: bool = false
+		if character.tileBehaviorController != null:
+			var DiagEscalera: Vector2 = character.tileBehaviorController.ResolverEscalera(character, CasillaActual, direccion)
+			if DiagEscalera != Vector2.ZERO:
+				Desplazamiento = DiagEscalera
+				EsTransicionEscalera = true
 		if character.collisionController != null:
 			if character.collisionController.HayColisionEntidad(character, direccion) \
 			or character.collisionController.HayColisionMapa(character, direccion):

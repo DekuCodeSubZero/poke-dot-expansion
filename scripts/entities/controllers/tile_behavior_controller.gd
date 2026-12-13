@@ -8,10 +8,20 @@ const DIR_SALTO: Dictionary = {
 	TileBehaviour.BehaviourID.MB_JUMP_RIGHT: Vector2.RIGHT,
 }
 
+const DIAGONAL_ESCALERA: Dictionary = {
+	TileBehaviour.BehaviourID.MB_STAIRS_RIGHT_LOWER: Vector2(1, -1),
+	TileBehaviour.BehaviourID.MB_STAIRS_RIGHT_UPPER: Vector2(-1, 1),
+	TileBehaviour.BehaviourID.MB_STAIRS_LEFT_LOWER: Vector2(-1, -1),
+	TileBehaviour.BehaviourID.MB_STAIRS_LEFT_UPPER: Vector2(1, 1),
+}
+
 var _Saltando: bool = false
 
 func EstaSaltando() -> bool:
 	return _Saltando
+
+static func EsEscalera(Behavior: TileBehaviour.BehaviourID) -> bool:
+	return DIAGONAL_ESCALERA.has(Behavior)
 
 func ObtenerBehaviorCasilla(Entidad: Entity, Casilla: Vector2i) -> TileBehaviour.BehaviourID:
 	if Entidad == null or Entidad.get_parent() == null:
@@ -33,7 +43,7 @@ func EvaluarPaso(Entidad: Entity, CasillaObjetivo: Vector2i, Direccion: Vector2)
 	var Behavior: TileBehaviour.BehaviourID = ObtenerBehaviorCasilla(Entidad, CasillaObjetivo)
 	if DIR_SALTO.has(Behavior):
 		var DirPermitida: Vector2 = DIR_SALTO[Behavior]
-		if Entidad as Player and Direccion == DirPermitida:
+		if Direccion == DirPermitida:
 			var CasillaAterrizaje: Vector2i = CasillaObjetivo + Vector2i(DirPermitida)
 			if _PuedeAterrizarEn(Entidad, CasillaAterrizaje, DirPermitida):
 				EjecutarSaltoLedge(Entidad, CasillaAterrizaje, DirPermitida)
@@ -50,7 +60,7 @@ func _PuedeAterrizarEn(Entidad: Entity, CasillaAterrizaje: Vector2i, Direccion: 
 	Entidad.movementController.CasillaActual = CasillaReal
 	return not Bloqueado
 
-func EjecutarSaltoLedge(Entidad: Player, CasillaAterrizaje: Vector2i, Direccion: Vector2) -> void:
+func EjecutarSaltoLedge(Entidad: Entity, CasillaAterrizaje: Vector2i, Direccion: Vector2) -> void:
 	if _Saltando or Entidad == null:
 		return
 	_Saltando = true
@@ -85,3 +95,22 @@ func EjecutarSaltoLedge(Entidad: Player, CasillaAterrizaje: Vector2i, Direccion:
 	Entidad.animController.AplicarAnimacion(Entidad, false)
 	Entidad.statesController.CambiarEstado(EstadoAnterior)
 	_Saltando = false
+
+func ResolverEscalera(Entidad: Entity, CasillaActual: Vector2i, DireccionInput: Vector2) -> Vector2:
+	if DireccionInput.x == 0.0 or DireccionInput.y != 0.0:
+		return Vector2.ZERO
+	var CasillaFrente: Vector2i = CasillaActual + Vector2i(DireccionInput)
+	var BehaviorFrente: TileBehaviour.BehaviourID = ObtenerBehaviorCasilla(Entidad, CasillaFrente)
+	var Diag: Vector2 = _DiagonalParaDireccion(BehaviorFrente, DireccionInput)
+	if Diag != Vector2.ZERO:
+		return Diag
+	var BehaviorActual: TileBehaviour.BehaviourID = ObtenerBehaviorCasilla(Entidad, CasillaActual)
+	return _DiagonalParaDireccion(BehaviorActual, DireccionInput)
+
+func _DiagonalParaDireccion(Behavior: TileBehaviour.BehaviourID, DireccionInput: Vector2) -> Vector2:
+	if not DIAGONAL_ESCALERA.has(Behavior):
+		return Vector2.ZERO
+	var Diag: Vector2 = DIAGONAL_ESCALERA[Behavior]
+	if DireccionInput.x * Diag.x > 0.0:
+		return Diag
+	return Vector2.ZERO
