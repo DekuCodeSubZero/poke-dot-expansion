@@ -42,6 +42,9 @@ func _ready() -> void:
 	if Engine.is_editor_hint():
 		CambioEnAtributos()
 		return
+	var CapaBehavior: TileMapLayer = get_node_or_null("Behaviour/TileBehavior") as TileMapLayer
+	if CapaBehavior != null:
+		CapaBehavior.visible = false
 	if mapAttributes == null:
 		return
 	_inicializar_controladores()

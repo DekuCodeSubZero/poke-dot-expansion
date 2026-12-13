@@ -18,6 +18,7 @@ extends Node2D
 @export var collisionController: CollisionController
 @export var statesController: StatesController
 @export var movementBehaviour: MovementBehaviourController
+@export var tileBehaviorController: TileBehaviorController
 
 @export_group("Piso")
 ## Nivel de suelo con el que aparece la entidad. -1 = automático (lo toma del tile de la capa
