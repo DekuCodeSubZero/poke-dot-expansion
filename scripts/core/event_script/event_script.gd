@@ -62,7 +62,7 @@ func IniciarEvento(player: Player, EntidadObjeto: Entity = null) -> void:
 	_Finalizado = false
 	await Ejecutar()
 	if not _Finalizado:
-		end()
+		await end()
 
 func lock() -> void:
 	if is_instance_valid(Jugador) and Jugador.statesController != null:
@@ -112,6 +112,7 @@ func end() -> void:
 	if _Finalizado:
 		return
 	_Finalizado = true
+	await closemessage()
 	if not EstadosBloqueados.is_empty():
 		releaseall()
 	else:
@@ -146,6 +147,10 @@ func msgbox(Texto: Variant, Tipo: MsgBoxType = MsgBoxType.DEFAULT, NombreManual:
 			faceplayer()
 			Nombre = _ResolverNombreHablante(NombreManual)
 	await DialogueBox.MostrarDialogo(Texto, Nombre, AutoCerrar)
+
+func closemessage() -> void:
+	if DialogueBox.visible or DialogueBox.EstaActivo():
+		await DialogueBox.CerrarCaja()
 
 func playse(ID: MusicID.SoundEffectID) -> void:
 	MusicManager.ReproducirSe(ID)

@@ -47,11 +47,8 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 	for Lbl: Label in _Labels:
 		Lbl.queue_free()
 	_Labels.clear()
-
-	# Reseteamos el tamaño del contenedor para que se ajuste exactamente a las nuevas opciones
 	Lista.size = Vector2.ZERO
 	Lista.position = Vector2(MARGEN_IZQ_LISTA, MARGEN_SUP_LISTA)
-
 	_TotalOpciones = Opciones.size()
 	for Op in Opciones:
 		var Lbl: Label = Label.new()
@@ -60,20 +57,16 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 			Lbl.label_settings = DialogueBox.TextoLabel.label_settings
 		Lista.add_child(Lbl)
 		_Labels.append(Lbl)
-
-	visible = true
 	await get_tree().process_frame
-
+	visible = true
 	var TamLista: Vector2 = Lista.get_combined_minimum_size()
 	var AnchoMarco: float = maxf(64.0, MARGEN_IZQ_LISTA + TamLista.x + MARGEN_DER_MARCO)
 	var AltoMarco: float = maxf(40.0, MARGEN_SUP_LISTA + TamLista.y + MARGEN_INF_MARCO)
 	Marco.size = Vector2(AnchoMarco, AltoMarco)
 	Marco.position = Vector2(480.0 - AnchoMarco, 232.0 - AltoMarco + 4.0)
-
 	_IndiceActual = clampi(IndiceInicial, 0, _TotalOpciones - 1)
 	_PermiteCancelar = PermitirCancelar
 	_ActualizarCursor()
-
 	_Activo = true
 	var Resultado: int = await OpcionElegida
 	await get_tree().physics_frame

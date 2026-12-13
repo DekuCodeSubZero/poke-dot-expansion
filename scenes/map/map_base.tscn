@@ -7,6 +7,7 @@
 [ext_resource type="TileSet" uid="uid://cvv4xygym06li" path="res://data/resources/map/collision/collision.tres" id="4_5w1yu"]
 [ext_resource type="Script" uid="uid://drefi23kax4cr" path="res://scripts/map/controllers/music_controller.gd" id="5_2xfqj"]
 [ext_resource type="Script" uid="uid://dqv3fmjsc4lx0" path="res://scripts/map/controllers/border_controller.gd" id="6_t06t8"]
+[ext_resource type="TileSet" uid="uid://d1mt1hfff8lni" path="res://data/resources/map/behaviour/behavior.tres" id="6_tri5w"]
 [ext_resource type="Script" uid="uid://bxv220ttahc3r" path="res://scripts/map/controllers/pop_up_controller.gd" id="7_onlkm"]
 [ext_resource type="Script" uid="uid://df2v24ww4ce7o" path="res://scripts/map/controllers/connection_controller.gd" id="9_dd3r4"]
 [ext_resource type="Script" uid="uid://ccfcxx3u4kkgg" path="res://scripts/map/weather/weather_controller.gd" id="10_uexwh"]
@@ -55,6 +56,10 @@ tile_set = ExtResource("3_5w1yu")
 [node name="Collision" type="TileMapLayer" parent="Behaviour" unique_id=1489655530]
 modulate = Color(1, 1, 1, 0.22745098)
 tile_set = ExtResource("4_5w1yu")
+
+[node name="TileBehavior" type="TileMapLayer" parent="Behaviour" unique_id=468686301]
+modulate = Color(1, 1, 1, 0)
+tile_set = ExtResource("6_tri5w")
 
 [node name="Trigger" type="Node2D" parent="." unique_id=45998574]
 
