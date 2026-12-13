@@ -33,7 +33,7 @@ func EvaluarPaso(Entidad: Entity, CasillaObjetivo: Vector2i, Direccion: Vector2)
 	var Behavior: TileBehaviour.BehaviourID = ObtenerBehaviorCasilla(Entidad, CasillaObjetivo)
 	if DIR_SALTO.has(Behavior):
 		var DirPermitida: Vector2 = DIR_SALTO[Behavior]
-		if Direccion == DirPermitida:
+		if Entidad as Player and Direccion == DirPermitida:
 			var CasillaAterrizaje: Vector2i = CasillaObjetivo + Vector2i(DirPermitida)
 			if _PuedeAterrizarEn(Entidad, CasillaAterrizaje, DirPermitida):
 				EjecutarSaltoLedge(Entidad, CasillaAterrizaje, DirPermitida)

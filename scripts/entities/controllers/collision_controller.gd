@@ -84,6 +84,9 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 	var FlagsDestino: Dictionary = ObtenerFlagsCasilla(Entidad, CasillaObjetivo)
 	if (FlagsDestino["Bloqueo"] and not FlagsDestino["NoBloqueo"]) or FlagsDestino["Surf"]:
 		return true
+	if Entidad.tileBehaviorController != null:
+		if Entidad.tileBehaviorController.EvaluarPaso(Entidad, CasillaObjetivo, Direccion):
+			return true
 	var FlagsActual: Dictionary = ObtenerFlagsCasilla(Entidad, Entidad.movementController.CasillaActual)
 	if FlagsActual["CambiarNvPiso"] or FlagsDestino["CambiarNvPiso"]:
 		return false
@@ -99,9 +102,6 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 		return false
 	if NvDestino > 0 and NvDestino <= UMBRAL_PUENTE and NvDestino != NvActual:
 		return true
-	if Entidad.tileBehaviorController != null:
-		if Entidad.tileBehaviorController.EvaluarPaso(Entidad, CasillaObjetivo, Direccion):
-			return true
 	return false
 
 ## Al empezar el paso. Subir se aplica ya; pisar la rampa no cambia nada.
