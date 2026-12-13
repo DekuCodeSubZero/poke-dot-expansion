@@ -60,7 +60,7 @@ func NivelAlTerminarPaso(Entidad: Entity, Origen: Vector2i, Destino: Vector2i) -
 		return NvDestino
 	return 0
 
-func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
+func HayColisionMapa(Entidad: Entity, Direccion: Vector2, EsTransicionEscalera: bool = false) -> bool:
 	if Direccion == Vector2.ZERO or Entidad.movementController == null:
 		return false
 	var CasillaObjetivo: Vector2i = Entidad.movementController.CasillaActual + Vector2i(Direccion)
@@ -88,7 +88,7 @@ func HayColisionMapa(Entidad: Entity, Direccion: Vector2) -> bool:
 		if Entidad.tileBehaviorController.EvaluarPaso(Entidad, CasillaObjetivo, Direccion):
 			return true
 	var FlagsActual: Dictionary = ObtenerFlagsCasilla(Entidad, Entidad.movementController.CasillaActual)
-	if FlagsActual["CambiarNvPiso"] or FlagsDestino["CambiarNvPiso"]:
+	if EsTransicionEscalera or FlagsActual["CambiarNvPiso"] or FlagsDestino["CambiarNvPiso"]:
 		return false
 	var NvDestino: int = ObtenerNivelPiso(Entidad, CasillaObjetivo)
 	var NvActual: int = Entidad.NvPiso

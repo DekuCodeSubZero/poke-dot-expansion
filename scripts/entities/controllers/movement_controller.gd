@@ -42,7 +42,7 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 				EsTransicionEscalera = true
 		if character.collisionController != null:
 			if character.collisionController.HayColisionEntidad(character, direccion) \
-			or character.collisionController.HayColisionMapa(character, direccion):
+			or character.collisionController.HayColisionMapa(character, Desplazamiento, EsTransicionEscalera):
 				Chocando = true
 				return Pos
 		CasillaDestino = CasillaActual + Vector2i(direccion)
