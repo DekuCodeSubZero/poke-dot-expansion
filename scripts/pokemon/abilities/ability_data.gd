@@ -10,4 +10,5 @@ extends Resource
 @export var cantBeSwapped: bool = false
 @export var cantBeTraced: bool = false
 @export var cantBeSuppressed: bool = false
-@export var breakable: bool = true ##Ignore Mold Breaker
+@export var cantBeOverwritten: bool = false
+@export var breakable: bool = true ## Ignorada por Rompemoldes (Mold Breaker)

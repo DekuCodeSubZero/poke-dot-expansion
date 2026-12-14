@@ -1,0 +1,31 @@
+@tool
+class_name FormChangeEntry
+extends Resource
+
+enum Method {
+	FORM_CHANGE_NONE = 0,
+	FORM_CHANGE_ITEM_HOLD = 1,
+	FORM_CHANGE_ITEM_USE = 2,
+	FORM_CHANGE_ITEM_USE_MULTICHOICE = 3,
+	FORM_CHANGE_MOVE = 4,
+	FORM_CHANGE_WITHDRAW = 5,
+	FORM_CHANGE_FAINT = 6,
+	FORM_CHANGE_END_BATTLE = 7,
+	FORM_CHANGE_BATTLE_SWITCH = 8,
+	FORM_CHANGE_BATTLE_HP_PERCENT = 9,
+	FORM_CHANGE_BATTLE_TURN_END = 10,
+	FORM_CHANGE_TIME_OF_DAY = 11,
+	FORM_CHANGE_WEATHER = 12,
+	FORM_CHANGE_BEGIN_BATTLE = 13,
+	FORM_CHANGE_MEGA_EVOLUTION = 14,
+	FORM_CHANGE_PRIMAL_REVERSION = 15,
+	FORM_CHANGE_ULTRA_BURST = 16,
+	FORM_CHANGE_GIGANTAMAX = 17,
+	FORM_CHANGE_TERASTALLIZATION = 18,
+}
+
+@export var metodo: Method = Method.FORM_CHANGE_NONE
+@export var especieDestino: SpeciesID.ID = SpeciesID.ID.SPECIES_NONE
+## ItemID, MoveID, WeatherID, porcentaje de PS o franja horaria según el método
+@export var parametro: int = 0
+@export var parametro2: int = 0

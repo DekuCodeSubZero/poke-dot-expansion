@@ -4,6 +4,7 @@ extends Resource
 
 @export_group("Identidad")
 @export var speciesID: SpeciesID.ID = SpeciesID.ID.SPECIES_NONE
+@export var baseSpecies: SpeciesID.ID = SpeciesID.ID.SPECIES_NONE
 @export var nationalDexNum: int = 0
 @export var speciesName: String = ""
 @export var categoryName: String = ""
@@ -14,9 +15,11 @@ extends Resource
 @export_group("Tipos y Habilidades")
 @export var type1: PokemonEnums.TypeID = PokemonEnums.TypeID.TYPE_NONE
 @export var type2: PokemonEnums.TypeID = PokemonEnums.TypeID.TYPE_NONE
-@export var abilities: Array[int] = [0, 0, 0]
+@export var forceTeraType: PokemonEnums.TypeID = PokemonEnums.TypeID.TYPE_NONE
+## [Habilidad 1, Habilidad 2, Habilidad Oculta] (AbilityID.ID)
+@export var abilities: Array[AbilityID.ID] = [AbilityID.ID.ABILITY_NONE, AbilityID.ID.ABILITY_NONE, AbilityID.ID.ABILITY_NONE]
 
-@export_group("Estadisticas Base")
+@export_group("Estadísticas Base")
 @export_range(1, 255) var baseHP: int = 1
 @export_range(1, 255) var baseAttack: int = 1
 @export_range(1, 255) var baseDefense: int = 1
@@ -41,22 +44,34 @@ extends Resource
 @export_range(0, 255) var friendship: int = 50
 @export var eggGroup1: PokemonEnums.EggGroupID = PokemonEnums.EggGroupID.EGG_GROUP_MONSTER
 @export var eggGroup2: PokemonEnums.EggGroupID = PokemonEnums.EggGroupID.EGG_GROUP_GRASS
-@export var itemCommon: int = 0 # ItemID (50% probabilidad salvaje)
-@export var itemRare: int = 0 # ItemID (5% probabilidad salvaje)
+@export var itemCommon: ItemID.ID = ItemID.ID.ITEM_NONE
+@export var itemRare: ItemID.ID = ItemID.ID.ITEM_NONE
+@export_range(0, 6) var perfectIVCount: int = 0
 
-@export_group("Clasificación Especial")
+@export_group("Clasificación y Formas")
 @export var isLegendary: bool = false
 @export var isMythical: bool = false
 @export var isUltraBeast: bool = false
 @export var isParadox: bool = false
+@export var isTotem: bool = false
 @export var isMegaEvolution: bool = false
-@export var isRegionalForm: bool = false
+@export var isPrimalReversion: bool = false
+@export var isUltraBurst: bool = false
+@export var isGigantamax: bool = false
+@export var isTeraForm: bool = false
+@export var isAlolanForm: bool = false
+@export var isGalarianForm: bool = false
+@export var isHisuianForm: bool = false
+@export var isPaldeanForm: bool = false
 @export var cannotBeTraded: bool = false
+@export var allPerfectIVs: bool = false
+@export var formSpeciesIdTable: Array[SpeciesID.ID] = []
+@export var formChangeTable: Array[FormChangeEntry] = []
 
 @export_group("Movimientos y Evolución")
 @export var levelUpLearnset: Array[LearnsetEntry] = []
-@export var teachableLearnset: Array[MoveID.ID] = [] # Lista de MoveID que aprende por MT/Tutor
-@export var eggMoves: Array[MoveID.ID] = [] # Lista de MoveID huevo
+@export var teachableLearnset: Array[MoveID.ID] = []
+@export var eggMoves: Array[MoveID.ID] = []
 @export var evolutions: Array[EvolutionEntry] = []
 
 @export_group("Gráficos y Audio")
@@ -65,5 +80,12 @@ extends Resource
 @export var frontShinySprite: Texture2D
 @export var backShinySprite: Texture2D
 @export var iconSprite: Texture2D
+@export var footprintSprite: Texture2D
+@export var overworldSprite: ObjEvents.owID = ObjEvents.owID.OBJ_NONE
 @export var cryAudio: AudioStream
-@export var frontAnimYOffset: int = 0 ## no se usara de momento.
+@export var frontAnimYOffset: int = 0
+
+@export_group("Coordenadas Graficos")
+@export var front: Vector2i = Vector2i(0, 0)
+@export var altura: Vector2i = Vector2i(0, 0) ## Solo para el front
+@export var back: Vector2i = Vector2i(0, 0)
