@@ -39,12 +39,13 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 		if character.tileBehaviorController != null:
 				Desplazamiento = character.tileBehaviorController.ResolverDesplazamiento(character, CasillaActual, direccion)
 		var EsTransicionEscalera: bool = Desplazamiento != direccion
+		var CasillaObjetivo: Vector2i = CasillaActual + Vector2i(Desplazamiento)
 		if character.collisionController != null:
-			if character.collisionController.HayColisionEntidad(character, direccion) \
+			if character.collisionController.HayColisionEntidadEnCasilla(character, CasillaObjetivo) \
 			or character.collisionController.HayColisionMapa(character, Desplazamiento, EsTransicionEscalera):
 				Chocando = true
 				return Pos
-		CasillaDestino = CasillaActual + Vector2i(Desplazamiento)
+		CasillaDestino = CasillaObjetivo
 		if character.collisionController != null:
 			character.collisionController.AplicarNivelAlSalir(character, CasillaActual, CasillaDestino)
 		TargetPosicion = Pos + (Desplazamiento * Globals.TILE_SIZE)

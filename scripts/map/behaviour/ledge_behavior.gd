@@ -30,12 +30,12 @@ func _PuedeAterrizarEn(Entidad: Entity, CasillaAterrizaje: Vector2i, Direccion: 
 	if Entidad.collisionController == null or Entidad.movementController == null:
 		return true
 	var CasillaReal: Vector2i = Entidad.movementController.CasillaActual
-	Entidad.movementController.CasillaActual = CasillaAterrizaje - Vector2i(Direccion)
-	var BloqueadoEntidad: bool = Entidad.collisionController.HayColisionEntidad(Entidad, Direccion)
-	var Bloqueado: bool = Entidad.collisionController.HayColisionEntidad(Entidad, Direccion) \
-					or Entidad.collisionController.HayColisionMapa(Entidad, Direccion)
+	var CasillaOrigenSalto: Vector2i = CasillaAterrizaje - Vector2i(Direccion)
+	Entidad.movementController.CasillaActual = CasillaOrigenSalto
+	var BloqueadoEntidad: bool = Entidad.collisionController.HayColisionEntidadEnCasilla(Entidad, CasillaAterrizaje)
+	var BloqueadoMapa: bool = Entidad.collisionController.HayColisionMapa(Entidad, Direccion)
 	Entidad.movementController.CasillaActual = CasillaReal
-	return not Bloqueado and not BloqueadoEntidad
+	return not BloqueadoEntidad and not BloqueadoMapa
 
 func _EjecutarSalto(Entidad: Entity, CasillaAterrizaje: Vector2i, Direccion: Vector2) -> void:
 	if EstaOcupado(Entidad) or Entidad == null:

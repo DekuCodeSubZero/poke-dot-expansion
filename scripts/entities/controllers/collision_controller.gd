@@ -7,10 +7,14 @@ func HayColisionEntidad(Entidad: Entity, Direccion: Vector2) -> bool:
 	if Direccion == Vector2.ZERO or Entidad.movementController == null:
 		return false
 	var CasillaObjetivo: Vector2i = Entidad.movementController.CasillaActual + Vector2i(Direccion)
+	return HayColisionEntidadEnCasilla(Entidad, CasillaObjetivo)
+
+func HayColisionEntidadEnCasilla(Entidad: Entity, CasillaObjetivo: Vector2i) -> bool:
+	if Entidad == null or Entidad.movementController == null:
+		return false
 	var ContenedorEventos: Node = Entidad.get_parent()
 	if ContenedorEventos == null:
 		return false
-	# Nivel que tendrá esta entidad al terminar el paso (no el que tiene ahora).
 	var MiNivel: int = NivelAlTerminarPaso(Entidad, Entidad.movementController.CasillaActual, CasillaObjetivo)
 	for Otro in ContenedorEventos.get_children():
 		if Otro == Entidad or not Otro is Entity:
@@ -21,7 +25,6 @@ func HayColisionEntidad(Entidad: Entity, Direccion: Vector2) -> bool:
 		if OtroMov == null:
 			continue
 		if OtroMov.CasillaActual == CasillaObjetivo or OtroMov.CasillaDestino == CasillaObjetivo:
-			# Ocupan la misma casilla, pero solo chocan si están en el mismo "piso".
 			if NivelesCompatibles(MiNivel, NivelOcupante(Otro as Entity, CasillaObjetivo)):
 				return true
 	return false
