@@ -28,27 +28,26 @@ func AplicarMovimiento(character: Entity, data: CharacterGame, direccion: Vector
 			CasillaActual = CasillaDestino
 			if character.collisionController != null:
 				character.collisionController.AplicarNivelAlLlegar(character, CasillaOrigen, CasillaActual)
+			if character.tileBehaviorController != null:
+				character.tileBehaviorController.NotificarAlPisar(character, CasillaActual)
 		else:
 			Pos = Pos.move_toward(TargetPosicion, Presupuesto)
 			Presupuesto = 0.0
 	if not SeMueve and direccion != Vector2.ZERO:
 		DireccionActual = direccion
 		var Desplazamiento: Vector2 = direccion
-		var EsTransicionEscalera: bool = false
 		if character.tileBehaviorController != null:
-			var DiagEscalera: Vector2 = character.tileBehaviorController.ResolverEscalera(character, CasillaActual, direccion)
-			if DiagEscalera != Vector2.ZERO:
-				Desplazamiento = DiagEscalera
-				EsTransicionEscalera = true
+				Desplazamiento = character.tileBehaviorController.ResolverDesplazamiento(character, CasillaActual, direccion)
+		var EsTransicionEscalera: bool = Desplazamiento != direccion
 		if character.collisionController != null:
 			if character.collisionController.HayColisionEntidad(character, direccion) \
 			or character.collisionController.HayColisionMapa(character, Desplazamiento, EsTransicionEscalera):
 				Chocando = true
 				return Pos
-		CasillaDestino = CasillaActual + Vector2i(direccion)
+		CasillaDestino = CasillaActual + Vector2i(Desplazamiento)
 		if character.collisionController != null:
 			character.collisionController.AplicarNivelAlSalir(character, CasillaActual, CasillaDestino)
-		TargetPosicion = Pos + (direccion * Globals.TILE_SIZE)
+		TargetPosicion = Pos + (Desplazamiento * Globals.TILE_SIZE)
 		SeMueve = true
 		EsPrimerPaso = not EsPrimerPaso
 		Pos = Pos.move_toward(TargetPosicion, Presupuesto)

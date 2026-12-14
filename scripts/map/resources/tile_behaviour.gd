@@ -53,3 +53,28 @@ enum BehaviourID {
 	MB_POKEMON_CENTER_SIGN = 56,
 	MB_POKEMART_SIGN = 57,
 }
+
+const BEHAVIOUR_SCRIPTS: Dictionary = {
+	BehaviourID.MB_JUMP_DOWN: "res://scripts/map/behaviour/ledge_behavior.gd",
+	BehaviourID.MB_JUMP_UP: "res://scripts/map/behaviour/ledge_behavior.gd",
+	BehaviourID.MB_JUMP_LEFT: "res://scripts/map/behaviour/ledge_behavior.gd",
+	BehaviourID.MB_JUMP_RIGHT: "res://scripts/map/behaviour/ledge_behavior.gd",
+	BehaviourID.MB_STAIRS_RIGHT_LOWER: "res://scripts/map/behaviour/stairs_behavior.gd",
+	BehaviourID.MB_STAIRS_RIGHT_UPPER: "res://scripts/map/behaviour/stairs_behavior.gd",
+	BehaviourID.MB_STAIRS_LEFT_LOWER: "res://scripts/map/behaviour/stairs_behavior.gd",
+	BehaviourID.MB_STAIRS_LEFT_UPPER: "res://scripts/map/behaviour/stairs_behavior.gd",
+}
+
+
+static var _Instancias: Dictionary = {}
+
+static func ObtenerHandler(ID: BehaviourID) -> BaseTileBehavior:
+	var Ruta: String = BEHAVIOUR_SCRIPTS.get(ID, "")
+	if Ruta.is_empty():
+		return null
+	if not _Instancias.has(Ruta):
+		var Clase: GDScript = load(Ruta) as GDScript
+		if Clase == null:
+			return null
+		_Instancias[Ruta] = Clase.new()
+	return _Instancias[Ruta] as BaseTileBehavior

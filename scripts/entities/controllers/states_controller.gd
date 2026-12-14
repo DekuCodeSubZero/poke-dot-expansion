@@ -95,7 +95,7 @@ func _ProcesarMovimiento(Entidad: Entity, Direccion: Vector2, QuiereCorrer: bool
 func _SonarChoque(Entidad: Entity) -> void:
 	if not Entidad is Player or CooldownBump > 0.0:
 		return
-	if Entidad.tileBehaviorController != null and Entidad.tileBehaviorController.EstaSaltando():
+	if Entidad.tileBehaviorController != null and Entidad.tileBehaviorController.EstaOcupado(Entidad):
 		return
 	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_PLAYER_BUMP)
 	CooldownBump = COOLDOWN_BUMP

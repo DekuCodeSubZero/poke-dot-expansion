@@ -146,6 +146,8 @@ func _IntentarInteractuar() -> void:
 					_CooldownInteraccion = 0.3
 					_EnInteraccion = false
 				return
+	if tileBehaviorController != null and tileBehaviorController.IntentarExaminarFrente(self, CasillaFrente):
+		return
 
 func _ObtenerContenedorTriggers() -> Node:
 	if get_parent() == null:

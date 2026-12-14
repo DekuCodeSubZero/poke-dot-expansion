@@ -43,8 +43,10 @@ func _ready() -> void:
 		CambioEnAtributos()
 		return
 	var CapaBehavior: TileMapLayer = get_node_or_null("Behaviour/TileBehavior") as TileMapLayer
-	if CapaBehavior != null:
+	var CapaColision: TileMapLayer = get_node_or_null("Behaviour/Collision") as TileMapLayer
+	if CapaBehavior != null and CapaColision != null:
 		CapaBehavior.visible = false
+		CapaColision.visible = false
 	if mapAttributes == null:
 		return
 	_inicializar_controladores()

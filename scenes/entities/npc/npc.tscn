@@ -235,13 +235,13 @@ movementBehaviour = NodePath("MovementBehaviourController")
 tileBehaviorController = NodePath("TileBehaviorController")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1653851430]
+z_index = 1
 position = Vector2(8, 0)
 sprite_frames = SubResource("SpriteFrames_e63gi")
 animation = &"idle_down"
 
 [node name="Shadow" type="Sprite2D" parent="Sprite" unique_id=1047433831]
 modulate = Color(1, 1, 1, 0.29411766)
-z_index = -1
 position = Vector2(-0.5, 11)
 texture = ExtResource("2_xjnpb")
 
