@@ -81,7 +81,7 @@ extends Resource
 @export var backShinySprite: Texture2D
 @export var iconSprite: Texture2D
 @export var footprintSprite: Texture2D
-@export var overworldSprite: ObjEvents.owID = ObjEvents.owID.OBJ_NONE
+@export var overworldSprite: SpeciesOwGraphics.ID = SpeciesOwGraphics.ID.OBJ_NONE
 @export var cryAudio: AudioStream
 @export var frontAnimYOffset: int = 0
 

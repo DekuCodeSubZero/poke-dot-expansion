@@ -3,6 +3,8 @@ extends RefCounted
 
 const MOVE_DATA_PATH: Dictionary = {
 	MoveID.ID.MOVE_NONE: "",
+	MoveID.ID.MOVE_GROWL: "res://data/resources/pokemon/moves/growl.tres",
+	MoveID.ID.MOVE_TACKLE: "res://data/resources/pokemon/moves/tackle.tres",
 }
 
 static var _Cache: Dictionary = {}

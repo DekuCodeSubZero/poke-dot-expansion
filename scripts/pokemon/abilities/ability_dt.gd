@@ -3,6 +3,8 @@ extends RefCounted
 
 const ABILITY_DATA_PATH: Dictionary = {
 	AbilityID.ID.ABILITY_NONE: "",
+	AbilityID.ID.ABILITY_OVERGROW: "res://data/resources/pokemon/abilities/overgrow.tres",
+	AbilityID.ID.ABILITY_CHLOROPHYLL: "res://data/resources/pokemon/abilities/chlorophyll.tres",
 }
 
 static var _Cache: Dictionary = {}

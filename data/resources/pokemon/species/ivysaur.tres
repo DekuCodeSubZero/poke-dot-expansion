@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlurff6t085pt"]
+
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="1_bh2x6"]
+[ext_resource type="Texture2D" uid="uid://dlpcmum5hmkk" path="res://graphics/pokemon/ivysaur/back_shiny.png" id="1_pepkf"]
+[ext_resource type="Texture2D" uid="uid://tmjcfkvjasen" path="res://graphics/pokemon/ivysaur/back.png" id="2_fc7jf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="2_gd0js"]
+[ext_resource type="AudioStream" uid="uid://dr1su2cxs8tn8" path="res://sfx/se/cries/ivysaur.wav" id="3_h85yc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="3_ma8vo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="4_35wxh"]
+[ext_resource type="Texture2D" uid="uid://chimx2d6uwdm" path="res://graphics/pokemon/ivysaur/front_shiny.png" id="6_k2cm8"]
+[ext_resource type="Texture2D" uid="uid://ta8248f1lygg" path="res://graphics/pokemon/ivysaur/front.png" id="7_o78ll"]
+[ext_resource type="Texture2D" uid="uid://c174tmpyp7cj" path="res://graphics/pokemon/ivysaur/icon.png" id="8_7wqxl"]
+
+[sub_resource type="Resource" id="Resource_qxv6s"]
+script = ExtResource("1_bh2x6")
+metodo = 4
+parametro = 32
+especieDestino = 3
+metadata/_custom_type_script = "uid://cqlhu0s0spiv0"
+
+[sub_resource type="Resource" id="Resource_yvabk"]
+script = ExtResource("3_ma8vo")
+moveID = 22
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_dylfv"]
+script = ExtResource("3_ma8vo")
+moveID = 33
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_pepkf"]
+script = ExtResource("3_ma8vo")
+moveID = 45
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_fc7jf"]
+script = ExtResource("3_ma8vo")
+moveID = 74
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_h85yc"]
+script = ExtResource("3_ma8vo")
+nivel = 9
+moveID = 73
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_k2cm8"]
+script = ExtResource("3_ma8vo")
+nivel = 12
+moveID = 75
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_o78ll"]
+script = ExtResource("3_ma8vo")
+nivel = 15
+moveID = 77
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_7wqxl"]
+script = ExtResource("3_ma8vo")
+nivel = 15
+moveID = 79
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_inf1c"]
+script = ExtResource("3_ma8vo")
+nivel = 20
+moveID = 402
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_kkot4"]
+script = ExtResource("3_ma8vo")
+nivel = 25
+moveID = 36
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_r053b"]
+script = ExtResource("3_ma8vo")
+nivel = 30
+moveID = 230
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_bhimc"]
+script = ExtResource("3_ma8vo")
+nivel = 35
+moveID = 235
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_q0nwu"]
+script = ExtResource("3_ma8vo")
+nivel = 40
+moveID = 388
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[sub_resource type="Resource" id="Resource_nx5h3"]
+script = ExtResource("3_ma8vo")
+nivel = 45
+moveID = 438
+metadata/_custom_type_script = "uid://cgowierjwm4nl"
+
+[resource]
+script = ExtResource("4_35wxh")
+speciesID = 2
+baseSpecies = 2
+nationalDexNum = 2
+speciesName = "Ivysaur"
+categoryName = "Semilla"
+description = "Soporta el peso del bulbo gracias a sus
+fuertes patas y a su tronco. Si pasa
+mucho tiempo al sol, el bulbo se
+convierte en una enorme flor."
+heightDecimeters = 10
+weightHectograms = 130
+type1 = 13
+type2 = 4
+abilities = Array[int]([65, 0, 34])
+baseHP = 60
+baseAttack = 62
+baseDefense = 63
+baseSpeed = 60
+baseSpAttack = 80
+baseSpDefense = 80
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+expYield = 142
+genderRatio = 13
+levelUpLearnset = Array[ExtResource("3_ma8vo")]([SubResource("Resource_yvabk"), SubResource("Resource_dylfv"), SubResource("Resource_pepkf"), SubResource("Resource_fc7jf"), SubResource("Resource_h85yc"), SubResource("Resource_k2cm8"), SubResource("Resource_o78ll"), SubResource("Resource_7wqxl"), SubResource("Resource_inf1c"), SubResource("Resource_kkot4"), SubResource("Resource_r053b"), SubResource("Resource_bhimc"), SubResource("Resource_q0nwu"), SubResource("Resource_nx5h3")])
+evolutions = Array[ExtResource("1_bh2x6")]([SubResource("Resource_qxv6s")])
+frontSprite = ExtResource("7_o78ll")
+backSprite = ExtResource("2_fc7jf")
+frontShinySprite = ExtResource("6_k2cm8")
+backShinySprite = ExtResource("1_pepkf")
+iconSprite = ExtResource("8_7wqxl")
+overworldSprite = 2
+cryAudio = ExtResource("3_h85yc")
+front = Vector2i(0, 9)
+back = Vector2i(0, 9)
+metadata/_custom_type_script = "uid://b6iepdmp2lex3"

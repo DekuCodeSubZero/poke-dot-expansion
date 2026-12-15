@@ -13,6 +13,3 @@ enum ID {
 	FOG = 8,
 	SUN = 9
 }
-
-
-

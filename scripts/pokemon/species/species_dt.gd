@@ -3,6 +3,9 @@ extends RefCounted
 
 const SPECIES_DATA_PATH: Dictionary = {
 	SpeciesID.ID.SPECIES_NONE: "",
+	SpeciesID.ID.SPECIES_BULBASAUR: "res://data/resources/pokemon/species/bulbasaur.tres",
+	SpeciesID.ID.SPECIES_IVYSAUR: "res://data/resources/pokemon/species/ivysaur.tres",
+	SpeciesID.ID.SPECIES_VENUSAUR: "res://data/resources/pokemon/species/venusaur.tres",
 }
 
 static var _Cache: Dictionary = {}

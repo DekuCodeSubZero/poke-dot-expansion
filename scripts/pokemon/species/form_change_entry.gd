@@ -38,7 +38,7 @@ enum Method {
 	FORM_CHANGE_OVERWORLD_WEATHER = 32,
 	FORM_CHANGE_DEPOSIT = 33,
 	FORM_CHANGE_BEGIN_WILD_ENCOUNTER = 34,
-	## Atajos legibles (equivalen a métodos de combate / gimmick de arriba).
+
 	FORM_CHANGE_MEGA_EVOLUTION = FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,
 	FORM_CHANGE_PRIMAL_REVERSION = FORM_CHANGE_BATTLE_PRIMAL_REVERSION,
 	FORM_CHANGE_ULTRA_BURST = FORM_CHANGE_BATTLE_ULTRA_BURST,
@@ -70,13 +70,41 @@ enum FaintArg {
 	DONT_REVERT_FORM_AFTER_FAINTING_IN_BATTLE = 2,
 }
 
+enum TimeOfDay {
+	NONE = 0,
+	DAY = 1,
+	NIGHT = 2,
+	DUSK = 3,
+}
+
+@export_group("Forma")
 @export var metodo: Method = Method.FORM_CHANGE_NONE
 @export var especieDestino: SpeciesID.ID = SpeciesID.ID.SPECIES_NONE
-## param1: ItemID, MoveID, AbilityID, weather, etc. según método
-@export var parametro: int = 0
-## param2: tiempo, comparador HP, WHEN_LEARNED, move a reemplazar, etc.
-@export var parametro2: int = 0
-## param3: status ilegal, umbral HP %, move nuevo, etc.
-@export var parametro3: int = 0
-## param4: nivel mínimo u otros (HP% tables de expansion)
-@export var parametro4: int = 0
+
+@export_group("Objeto - Movimiento - Habilidad")
+## ITEM_HOLD, ITEM_USE, MEGA por objeto, BEGIN/END_BATTLE (objeto opcional), etc.
+@export var item: ItemID.ID = ItemID.ID.ITEM_NONE
+## MOVE, MEGA por move, BEFORE/AFTER_MOVE, move a sustituir en batalla, etc.
+@export var move: MoveID.ID = MoveID.ID.MOVE_NONE
+## Move nuevo al cambiar de forma (BEGIN/END_BATTLE con reemplazo de move).
+@export var moveNuevo: MoveID.ID = MoveID.ID.MOVE_NONE
+## SWITCH_IN/OUT, HP_PERCENT_*, ITEM_HOLD (habilidad opcional), etc.
+@export var ability: AbilityID.ID = AbilityID.ID.ABILITY_NONE
+
+@export_group("Condiciones")
+## OVERWORLD_WEATHER / BATTLE_WEATHER
+@export var weather: WeatherID.ID = WeatherID.ID.NONE
+## FORM_CHANGE_STATUS u “estados ilegales” en ITEM_USE
+@export var status: PokemonEnums.StatusID = PokemonEnums.StatusID.STATUS_NONE
+## HIT_BY_MOVE_CATEGORY / BEFORE_MOVE_CATEGORY
+@export var categoriaMovimiento: MoveEnums.Category = MoveEnums.Category.NONE
+@export var tiempoUsoItem: ItemUseTime = ItemUseTime.NONE
+@export var momentoAprendizaje: MoveLearnArg = MoveLearnArg.NONE
+@export var argumentoDebilitado: FaintArg = FaintArg.NONE
+@export var franjaHoraria: TimeOfDay = TimeOfDay.NONE
+@export var comparadorHP: HPCompare = HPCompare.NONE
+@export_range(0, 100) var porcentajeHP: int = 0
+@export_range(0, 100) var nivelMinimo: int = 0
+@export var diasTranscurridos: int = 0
+## END_BATTLE_ENVIRONMENT u otros enteros raros sin enum propio
+@export var entornoBatalla: int = 0
