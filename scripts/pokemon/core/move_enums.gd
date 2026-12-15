@@ -524,3 +524,46 @@ enum MultiHitType {
 	THREE_HITS_INCREASING = 3, # Triple Axel / Triple Patada
 	TEN_HITS = 4, # Proliferación / Population Bomb
 }
+
+enum BattleWeather {
+	BATTLE_WEATHER_NONE = 0,
+	BATTLE_WEATHER_RAIN = 1,
+	BATTLE_WEATHER_RAIN_PRIMAL = 2,
+	BATTLE_WEATHER_RAIN_DOWNPOUR = 3,
+	BATTLE_WEATHER_SUN = 4,
+	BATTLE_WEATHER_SUN_PRIMAL = 5,
+	BATTLE_WEATHER_SANDSTORM = 6,
+	BATTLE_WEATHER_HAIL = 7,
+	BATTLE_WEATHER_SNOW = 8,
+	BATTLE_WEATHER_FOG = 9,
+	BATTLE_WEATHER_STRONG_WINDS = 10,
+}
+
+enum BattleTerrain {
+	B_TERRAIN_NONE = 0,
+	B_TERRAIN_GRASSY = 1,
+	B_TERRAIN_MISTY = 2,
+	B_TERRAIN_ELECTRIC = 3,
+	B_TERRAIN_PSYCHIC = 4,
+}
+
+enum BattleRoom {
+	B_ROOM_MAGIC = 0,
+	B_ROOM_TRICK = 1,
+	B_ROOM_WONDER = 2,
+}
+
+enum SemiInvulnerable {
+	NONE = 0,
+	UNDERGROUND = 1,
+	UNDERWATER = 2,
+	ON_AIR = 3,
+	PHANTOM = 4,
+	SKY_DROP = 5,
+}
+
+enum TerrainGroundCheck {
+	NONE = 0,
+	GROUNDED = 1,
+	UNGROUNDED = 2,
+}

@@ -11,7 +11,8 @@ extends Resource
 @export var cantBeTraced: bool = false
 @export var cantBeSuppressed: bool = false
 @export var cantBeOverwritten: bool = false
-@export var breakable: bool = true ## Ignorada por Rompemoldes (Mold Breaker)
+@export var breakable: bool = false ## Ignorada por Rompemoldes (Mold Breaker)
+@export var failsOnImposter: bool = false
 
 @export_group("Efecto Habilidad")
 @export var battleAbilityEffectScript: GDScript

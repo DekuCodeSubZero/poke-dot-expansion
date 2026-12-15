@@ -47,9 +47,17 @@ extends Resource
 @export var itemCommon: ItemID.ID = ItemID.ID.ITEM_NONE
 @export var itemRare: ItemID.ID = ItemID.ID.ITEM_NONE
 @export_range(0, 6) var perfectIVCount: int = 0
+@export_range(0, 255) var safariZoneFleeRate: int = 0
+@export var bodyColor: PokemonEnums.BodyColor = PokemonEnums.BodyColor.BODY_COLOR_RED
+@export var noFlip: bool = false
+@export var jumpType: PokemonEnums.JumpType = PokemonEnums.JumpType.PKMN_JUMP_TYPE_NONE
+@export var enemyMonElevation: int = 0
+@export var eggGraphic: PokemonEnums.EggID = PokemonEnums.EggID.EGG_NORMAL
 
-@export_group("Clasificación y Formas")
-@export var isLegendary: bool = false
+
+@export_group("Clasificacion y Formas")
+@export var isRestrictedLegendary: bool = false
+@export var isSubLegendary: bool = false
 @export var isMythical: bool = false
 @export var isUltraBeast: bool = false
 @export var isParadox: bool = false
@@ -64,7 +72,11 @@ extends Resource
 @export var isHisuianForm: bool = false
 @export var isPaldeanForm: bool = false
 @export var cannotBeTraded: bool = false
-@export var allPerfectIVs: bool = false
+@export var dexForceRequired: bool = false
+@export var isFrontierBanned: bool = false
+@export var isSkyBattleBanned: bool = false
+@export var isTelekinesisBanned: bool = false
+@export var isDynamaxBanned: bool = false
 @export var formSpeciesIdTable: Array[SpeciesID.ID] = []
 @export var formChangeTable: Array[FormChangeEntry] = []
 
