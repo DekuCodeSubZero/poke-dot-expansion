@@ -9,7 +9,7 @@ extends Resource
 
 @export_group("Combate")
 @export var type: PokemonEnums.TypeID = PokemonEnums.TypeID.TYPE_NORMAL
-@export var category: MoveEnums.Category = MoveEnums.Category.PHYSICAL
+@export var category: MoveEnums.Category = MoveEnums.Category.NONE
 @export var power: int = 0
 @export_range(0, 100) var accuracy: int = 100 # 0 = nunca falla
 @export var pp: int = 35
@@ -88,3 +88,6 @@ extends Resource
 @export var ignoreTypeIfFlyingAndUngrounded: bool = false
 @export var dampBanned: bool = false
 @export var validApprenticeMove: bool = false
+
+@export_group("Animación Batalla")
+@export var battleAnimScript: GDScript

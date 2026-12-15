@@ -12,3 +12,6 @@ extends Resource
 @export var cantBeSuppressed: bool = false
 @export var cantBeOverwritten: bool = false
 @export var breakable: bool = true ## Ignorada por Rompemoldes (Mold Breaker)
+
+@export_group("Efecto Habilidad")
+@export var battleAbilityEffectScript: GDScript
