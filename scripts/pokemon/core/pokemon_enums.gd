@@ -95,80 +95,46 @@ enum EggGroupID {
 }
 
 enum EvolutionMethod {
-	EVO_NONE = 0,
-	EVO_LEVEL = 1,
-	EVO_TRADE = 2,
-	EVO_ITEM = 3,
-	EVO_SPLIT_FROM_EVO = 4,
-	EVO_SCRIPT_TRIGGER = 5,
-	EVO_LEVEL_BATTLE_ONLY = 6,
-	EVO_BATTLE_END = 7,
-	EVO_SPIN = 8,
+	NONE = 0,                # Offspring que no puede evolucionar (formas regionales)  
+	LEVEL = 1,               # Alcanza un nivel  
+	TRADE = 2,               # Intercambio  
+	ITEM = 3,                # Usar objeto (piedras)  
+	SPLIT_FROM_EVO = 4,      # Se genera un clon al evolucionar otro (Shedinja)  
+	SCRIPT_TRIGGER = 5,      # Trigger de overworld  
+	LEVEL_BATTLE_ONLY = 6,   # Subir de nivel, solo en batalla (Tandemaus)  
+	BATTLE_END = 7,          # Al terminar combate  
+	SPIN = 8,                # Girar en el overworld (Milcery)  
 }
 
 enum EvolutionCondition {
-	IF_GENDER = 0,
-	IF_TIME = 1,
-	IF_NOT_TIME = 2,
-	IF_MIN_FRIENDSHIP = 3,
-	IF_ATK_GT_DEF = 4,
-	IF_ATK_EQ_DEF = 5,
-	IF_ATK_LT_DEF = 6,
-	IF_HOLD_ITEM = 7,
-	IF_PID_UPPER_MODULO_10_GT = 8,
-	IF_PID_UPPER_MODULO_10_EQ = 9,
-	IF_PID_UPPER_MODULO_10_LT = 10,
-	IF_MIN_BEAUTY = 11,
-	IF_MIN_COOLNESS = 12,
-	IF_MIN_SMARTNESS = 13,
-	IF_MIN_TOUGHNESS = 14,
-	IF_MIN_CUTENESS = 15,
-	IF_SPECIES_IN_PARTY = 16,
-	IF_IN_MAP = 17,
-	IF_IN_MAPSEC = 18,
-	IF_KNOWS_MOVE = 19,
-	IF_TRADE_PARTNER_SPECIES = 20,
-	IF_TYPE_IN_PARTY = 21,
-	IF_WEATHER = 22,
-	IF_KNOWS_MOVE_TYPE = 23,
-	IF_NATURE = 24,
-	IF_AMPED_NATURE = 25,
-	IF_LOW_KEY_NATURE = 26,
-	IF_RECOIL_DAMAGE_GE = 27,
-	IF_CURRENT_DAMAGE_GE = 28,
-	IF_CRITICAL_HITS_GE = 29,
-	IF_USED_MOVE_X_TIMES = 30,
-	IF_DEFEAT_X_WITH_ITEMS = 31,
-	IF_PID_MODULO_100_GT = 32,
-	IF_PID_MODULO_100_EQ = 33,
-	IF_PID_MODULO_100_LT = 34,
-	IF_MIN_OVERWORLD_STEPS = 35,
-	IF_BAG_ITEM_COUNT = 36,
-	IF_REGION = 37,
-	IF_NOT_REGION = 38,
-}
-
-enum EvoTime {
-	TIME_NONE = 0,
-	TIME_DAY = 1,
-	TIME_NIGHT = 2,
-	TIME_DUSK = 3,
-}
-
-enum EvoSpin {
-	SPIN_NONE = 0,
-	SPIN_CW_SHORT = 1,
-	SPIN_CW_LONG = 2,
-	SPIN_CCW_SHORT = 3,
-	SPIN_CCW_LONG = 4,
-	SPIN_EITHER = 5,
-}
-
-enum EvoTrigger {
-	EVO_TRIGGER_NONE = 0,
-	EVO_TRIGGER_TABLET_CURSE = 1,
-	EVO_TRIGGER_DARK_SCROLL = 2,
-	EVO_TRIGGER_WATER_SCROLL = 3,
+	NONE = 0,
+	GENDER_MALE = 1,
+	GENDER_FEMALE = 2,
+	TIME_DAY = 3,
+	TIME_NIGHT = 4,
+	TIME_DUSK = 5,
+	FRIENDSHIP_MIN = 6,        # arg1 = umbral  
+	HELD_ITEM = 7,             # arg1 = item id  
+	KNOWS_MOVE = 8,            # arg1 = move id  
+	KNOWS_MOVE_TYPE = 9,       # arg1 = type id  
+	LOCATION = 10,              # arg1 = map/zone id  
+	IN_REGION = 11,             # arg1 = region id  
+	NOT_IN_REGION = 12,  
+	WEATHER = 13,               # arg1 = weather id  
+	LEVEL_UP_IN_BATTLE = 14,  
+	TRADE_FOR_SPECIES = 15,     # arg1 = species id (Karrablast <-> Shelmet)  
+	TRADE_WITH_ITEM = 16,       # arg1 = item id  
+	STAT_ATK_GT_DEF = 17,       # Hitmonlee  
+	STAT_ATK_LT_DEF = 18,       # Hitmonchan  
+	STAT_ATK_EQ_DEF = 19,       # Hitmontop  
+	BEAUTY_MIN = 20,            # arg1 = umbral (Feebas)  
+	CRITICAL_HITS_IN_BATTLE = 21, # arg1 = cantidad (Sirfetch'd)  
+	DAMAGE_TAKEN = 22,          # arg1 = cantidad (Galarian Yamask)  
+	USE_MOVE_TIMES = 23,        # arg1 = move id, arg2 = veces (Bisharp->Kingambit style)  
+	SPIN_DIRECTION = 24,        # arg1 = dirección, arg2 = duración  
+	ITEM_IS_TYPE = 25,          # arg1 = type id (piedras genéricas)  
+	RANDOM = 26,                # arg1 = probabilidad / personalidad (Wurmple)  
+	AMBIENT_TERASTAL = 27,      # condiciones especiales}
 }
 
 enum BodyColor {
