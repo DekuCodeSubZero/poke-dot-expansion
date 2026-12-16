@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxqoxcf86q4nr"]
+
+[ext_resource type="Texture2D" uid="uid://caw8oeu62rqm7" path="res://graphics/pokemon/drifloon/back.png" id="1_3g65n"]
+[ext_resource type="Texture2D" uid="uid://b80k3e1xtuugl" path="res://graphics/pokemon/drifloon/back_shiny.png" id="2_mypw4"]
+[ext_resource type="AudioStream" uid="uid://dwjyvhs8jwmhb" path="res://sfx/se/cries/drifloon.wav" id="3_rxdto"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mf000"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vs1fm"]
+[ext_resource type="Texture2D" uid="uid://cvfkofrpacrrx" path="res://graphics/pokemon/drifloon/front.png" id="6_8r07q"]
+[ext_resource type="Texture2D" uid="uid://sj7x31r6joww" path="res://graphics/pokemon/drifloon/front_shiny.png" id="7_gutnu"]
+[ext_resource type="Texture2D" uid="uid://cr7qw14usebk3" path="res://graphics/pokemon/drifloon/icon.png" id="8_wmpt8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1rpa6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ifgx5"]
+
+[sub_resource type="Resource" id="Resource_k4ff0"]
+script = ExtResource("4_mf000")
+metodo = 1
+param = 28
+especieDestino = 426
+
+[sub_resource type="Resource" id="Resource_habjn"]
+script = ExtResource("9_1rpa6")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_beypp"]
+script = ExtResource("9_1rpa6")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_hhrjw"]
+script = ExtResource("9_1rpa6")
+nivel = 4
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_eun1i"]
+script = ExtResource("9_1rpa6")
+nivel = 8
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_8oky3"]
+script = ExtResource("9_1rpa6")
+nivel = 12
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_coqw2"]
+script = ExtResource("9_1rpa6")
+nivel = 16
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_7t4g0"]
+script = ExtResource("9_1rpa6")
+nivel = 20
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_f34sk"]
+script = ExtResource("9_1rpa6")
+nivel = 24
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_1ksf6"]
+script = ExtResource("9_1rpa6")
+nivel = 24
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_u62jy"]
+script = ExtResource("9_1rpa6")
+nivel = 24
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_fmoyr"]
+script = ExtResource("9_1rpa6")
+nivel = 29
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_8weja"]
+script = ExtResource("9_1rpa6")
+nivel = 32
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_rp2on"]
+script = ExtResource("9_1rpa6")
+nivel = 36
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_npjmd"]
+script = ExtResource("9_1rpa6")
+nivel = 40
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_qh6my"]
+script = ExtResource("9_1rpa6")
+nivel = 44
+moveID = 153
+
+[resource]
+script = ExtResource("10_ifgx5")
+id = 425
+baseHP = 90
+baseAttack = 50
+baseDefense = 34
+baseSpeed = 70
+baseSpAttack = 60
+baseSpDefense = 44
+types = Array[int]([8, 3])
+catchRate = 125
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 30
+growthRate = 2
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([106, 84, 138])
+categoryName = "Balloon"
+speciesName = "Drifloon"
+cryID = ExtResource("3_rxdto")
+natDexNum = 425
+height = 0.4
+weight = 1.2
+description = "Because of the way it floats aimlessly,
+an old folktale calls it a “Signpost for
+Wandering Spirits.” Children holding
+them sometimes vanish."
+bodyColor = 6
+frontNormal = ExtResource("6_8r07q")
+frontShiny = ExtResource("7_gutnu")
+backNormal = ExtResource("1_3g65n")
+backShiny = ExtResource("2_mypw4")
+icon = ExtResource("8_wmpt8")
+frontPicYOffset = 7
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_1rpa6")]([SubResource("Resource_habjn"), SubResource("Resource_beypp"), SubResource("Resource_hhrjw"), SubResource("Resource_eun1i"), SubResource("Resource_8oky3"), SubResource("Resource_coqw2"), SubResource("Resource_7t4g0"), SubResource("Resource_f34sk"), SubResource("Resource_1ksf6"), SubResource("Resource_u62jy"), SubResource("Resource_fmoyr"), SubResource("Resource_8weja"), SubResource("Resource_rp2on"), SubResource("Resource_npjmd"), SubResource("Resource_qh6my")])
+evolutions = Array[ExtResource("4_mf000")]([SubResource("Resource_k4ff0")])

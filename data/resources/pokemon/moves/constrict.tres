@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://br5fvhek8827y"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ml6v5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_a1gu5"]
+
+[sub_resource type="Resource" id="Resource_shmmp"]
+script = ExtResource("1_ml6v5")
+moveEffect = 16
+chance = 10
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_a1gu5")
+id = 132
+moveName = "Constrict"
+description = "Constricts to inflict pain.
+May lower Speed."
+type = 1
+power = 10
+pp = 35
+makesContact = true
+additionalEffects = Array[ExtResource("1_ml6v5")]([SubResource("Resource_shmmp")])

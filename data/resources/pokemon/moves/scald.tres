@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cg2yv7bsbbvrp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_juage"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_foe57"]
+
+[sub_resource type="Resource" id="Resource_ljs75"]
+script = ExtResource("1_juage")
+moveEffect = 3
+chance = 30
+
+[resource]
+script = ExtResource("2_foe57")
+id = 503
+moveName = "Scald"
+description = "Shoots boiling water at the
+foe. May inflict a burn."
+type = 12
+category = 2
+power = 80
+pp = 15
+thawsUser = true
+additionalEffects = Array[ExtResource("1_juage")]([SubResource("Resource_ljs75")])

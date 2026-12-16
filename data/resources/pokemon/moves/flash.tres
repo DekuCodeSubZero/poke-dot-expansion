@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://mag4l45t44ol"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ndgd3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_wye67"]
+
+[sub_resource type="Resource" id="Resource_a6rae"]
+script = ExtResource("1_ndgd3")
+moveEffect = 16
+stageAccuracy = 1
+
+[resource]
+script = ExtResource("2_wye67")
+id = 148
+moveName = "Flash"
+description = "Looses a powerful blast of
+light that lowers accuracy."
+effect = 2
+type = 1
+category = 3
+pp = 20
+zMoveValue = 26
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ndgd3")]([SubResource("Resource_a6rae")])

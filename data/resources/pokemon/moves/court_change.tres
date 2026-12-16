@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cvp156fp0qtfs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_an6vx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hrbqh"]
+
+[sub_resource type="Resource" id="Resource_pgkrw"]
+script = ExtResource("1_an6vx")
+moveEffect = 139
+
+[resource]
+script = ExtResource("2_hrbqh")
+id = 702
+moveName = "Court Change"
+description = "The user swaps effects on
+either side of the field."
+effect = 241
+type = 1
+category = 3
+target = 9
+pp = 10
+ignoresProtect = true
+additionalEffects = Array[ExtResource("1_an6vx")]([SubResource("Resource_pgkrw")])

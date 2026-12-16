@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dg6f8c6wttn7p"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_04h6v"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jh1bj"]
+
+[sub_resource type="Resource" id="Resource_xvict"]
+script = ExtResource("1_04h6v")
+moveEffect = 5
+chance = 30
+
+[resource]
+script = ExtResource("2_jh1bj")
+id = 340
+moveName = "Bounce"
+description = "Bounces up, then down the
+next turn. May paralyze."
+effect = 90
+type = 3
+power = 85
+accuracy = 85
+makesContact = true
+gravityBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+validApprenticeMove = true
+semiInvulnerableState = 3
+additionalEffects = Array[ExtResource("1_04h6v")]([SubResource("Resource_xvict")])

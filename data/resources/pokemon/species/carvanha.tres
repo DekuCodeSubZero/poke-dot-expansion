@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://yu1q88u8cyej"]
+
+[ext_resource type="Texture2D" uid="uid://c71c61pjk1bu2" path="res://graphics/pokemon/carvanha/back.png" id="1_chkey"]
+[ext_resource type="Texture2D" uid="uid://c88jxmkv78d5w" path="res://graphics/pokemon/carvanha/back_shiny.png" id="2_ogdkb"]
+[ext_resource type="AudioStream" uid="uid://blhgw1m01kl67" path="res://sfx/se/cries/carvanha.wav" id="3_gidh8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e0nvr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m6i2k"]
+[ext_resource type="Texture2D" uid="uid://baijxeete1ktl" path="res://graphics/pokemon/carvanha/front.png" id="6_arrhc"]
+[ext_resource type="Texture2D" uid="uid://b26r2tuagxfls" path="res://graphics/pokemon/carvanha/front_shiny.png" id="7_jqcfd"]
+[ext_resource type="Texture2D" uid="uid://cdqc2ucwkfqu5" path="res://graphics/pokemon/carvanha/icon.png" id="8_vr4gi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1jk3s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qsj7s"]
+
+[sub_resource type="Resource" id="Resource_rht3k"]
+script = ExtResource("4_e0nvr")
+metodo = 1
+param = 30
+especieDestino = 319
+
+[sub_resource type="Resource" id="Resource_30f18"]
+script = ExtResource("9_1jk3s")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_onu55"]
+script = ExtResource("9_1jk3s")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_tkfdb"]
+script = ExtResource("9_1jk3s")
+nivel = 4
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_yd6fv"]
+script = ExtResource("9_1jk3s")
+nivel = 8
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_d64er"]
+script = ExtResource("9_1jk3s")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_27x5l"]
+script = ExtResource("9_1jk3s")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ogf3a"]
+script = ExtResource("9_1jk3s")
+nivel = 20
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_xhdvi"]
+script = ExtResource("9_1jk3s")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_yb3dm"]
+script = ExtResource("9_1jk3s")
+nivel = 28
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_chlo5"]
+script = ExtResource("9_1jk3s")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_pgu03"]
+script = ExtResource("9_1jk3s")
+nivel = 36
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_wdnma"]
+script = ExtResource("9_1jk3s")
+nivel = 40
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_lalpn"]
+script = ExtResource("9_1jk3s")
+nivel = 44
+moveID = 36
+
+[resource]
+script = ExtResource("10_qsj7s")
+id = 318
+baseHP = 45
+baseAttack = 90
+baseDefense = 20
+baseSpeed = 65
+baseSpAttack = 65
+baseSpDefense = 20
+types = Array[int]([12, 18])
+catchRate = 225
+evYieldAttack = 1
+itemRare = 399
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([24, 0, 3])
+categoryName = "Savage"
+speciesName = "Carvanha"
+cryID = ExtResource("3_gidh8")
+natDexNum = 318
+height = 0.8
+weight = 20.8
+description = "Carvanha attack ships in swarms, making
+them sink. Although it is said to be a very
+vicious Pokémon, it timidly flees as soon
+as it finds itself alone."
+frontNormal = ExtResource("6_arrhc")
+frontShiny = ExtResource("7_jqcfd")
+backNormal = ExtResource("1_chkey")
+backShiny = ExtResource("2_ogdkb")
+icon = ExtResource("8_vr4gi")
+frontPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_1jk3s")]([SubResource("Resource_30f18"), SubResource("Resource_onu55"), SubResource("Resource_tkfdb"), SubResource("Resource_yd6fv"), SubResource("Resource_d64er"), SubResource("Resource_27x5l"), SubResource("Resource_ogf3a"), SubResource("Resource_xhdvi"), SubResource("Resource_yb3dm"), SubResource("Resource_chlo5"), SubResource("Resource_pgu03"), SubResource("Resource_wdnma"), SubResource("Resource_lalpn")])
+evolutions = Array[ExtResource("4_e0nvr")]([SubResource("Resource_rht3k")])

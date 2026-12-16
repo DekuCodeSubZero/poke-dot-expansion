@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b0e8a5v1pxrep"]
+
+[ext_resource type="Texture2D" uid="uid://crix78ltjrleq" path="res://graphics/pokemon/registeel/back.png" id="1_uce7q"]
+[ext_resource type="Texture2D" uid="uid://drilrqkg7hnyf" path="res://graphics/pokemon/registeel/back_shiny.png" id="2_riu1i"]
+[ext_resource type="AudioStream" uid="uid://b375louf3rng6" path="res://sfx/se/cries/registeel.wav" id="3_epgpc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ggtah"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tlicv"]
+[ext_resource type="Texture2D" uid="uid://th7kv2pj8ws8" path="res://graphics/pokemon/registeel/front.png" id="6_vyx80"]
+[ext_resource type="Texture2D" uid="uid://dvpabt50ulxbs" path="res://graphics/pokemon/registeel/front_shiny.png" id="7_on6hr"]
+[ext_resource type="Texture2D" uid="uid://ccn8u24q0eh3u" path="res://graphics/pokemon/registeel/icon.png" id="8_6esv0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ebvj5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y2i40"]
+
+[sub_resource type="Resource" id="Resource_xnr54"]
+script = ExtResource("9_ebvj5")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_18gy0"]
+script = ExtResource("9_ebvj5")
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_eeynu"]
+script = ExtResource("9_ebvj5")
+nivel = 6
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_1cjub"]
+script = ExtResource("9_ebvj5")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_as44s"]
+script = ExtResource("9_ebvj5")
+nivel = 18
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_w6lkh"]
+script = ExtResource("9_ebvj5")
+nivel = 24
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_b8mfw"]
+script = ExtResource("9_ebvj5")
+nivel = 24
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_d3s8l"]
+script = ExtResource("9_ebvj5")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_s5j3f"]
+script = ExtResource("9_ebvj5")
+nivel = 36
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_81wh4"]
+script = ExtResource("9_ebvj5")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_u3sf5"]
+script = ExtResource("9_ebvj5")
+nivel = 42
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_srr0g"]
+script = ExtResource("9_ebvj5")
+nivel = 48
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_tr2iq"]
+script = ExtResource("9_ebvj5")
+nivel = 54
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_nqukw"]
+script = ExtResource("9_ebvj5")
+nivel = 60
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_mbtmt"]
+script = ExtResource("9_ebvj5")
+nivel = 66
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_fdt5c"]
+script = ExtResource("9_ebvj5")
+nivel = 72
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_pldx4"]
+script = ExtResource("9_ebvj5")
+nivel = 78
+moveID = 153
+
+[resource]
+script = ExtResource("10_y2i40")
+id = 379
+baseHP = 80
+baseAttack = 75
+baseDefense = 150
+baseSpeed = 50
+baseSpAttack = 75
+baseSpDefense = 150
+types = Array[int]([9, 9])
+catchRate = 3
+expYield = 290
+evYieldDefense = 2
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([29, 0, 135])
+categoryName = "Iron"
+speciesName = "Registeel"
+cryID = ExtResource("3_epgpc")
+natDexNum = 379
+height = 1.9
+weight = 205.0
+description = "Its body is harder than any other kind of
+metal. The body metal is composed of a
+mysterious substance. Not only is it hard,
+it shrinks and stretches flexibly."
+bodyColor = 7
+frontNormal = ExtResource("6_vyx80")
+frontShiny = ExtResource("7_on6hr")
+backNormal = ExtResource("1_uce7q")
+backShiny = ExtResource("2_riu1i")
+icon = ExtResource("8_6esv0")
+levelUpLearnset = Array[ExtResource("9_ebvj5")]([SubResource("Resource_xnr54"), SubResource("Resource_18gy0"), SubResource("Resource_eeynu"), SubResource("Resource_1cjub"), SubResource("Resource_as44s"), SubResource("Resource_w6lkh"), SubResource("Resource_b8mfw"), SubResource("Resource_d3s8l"), SubResource("Resource_s5j3f"), SubResource("Resource_81wh4"), SubResource("Resource_u3sf5"), SubResource("Resource_srr0g"), SubResource("Resource_tr2iq"), SubResource("Resource_nqukw"), SubResource("Resource_mbtmt"), SubResource("Resource_fdt5c"), SubResource("Resource_pldx4")])
+isSubLegendary = true

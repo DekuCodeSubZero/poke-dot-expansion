@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lc5ri55brn67"]
+
+[ext_resource type="Texture2D" uid="uid://dhm0x73fwrw38" path="res://graphics/pokemon/oinkologne/f/back.png" id="1_m3r0n"]
+[ext_resource type="Texture2D" uid="uid://hip772ng8ktb" path="res://graphics/pokemon/oinkologne/f/back_shiny.png" id="2_sunvu"]
+[ext_resource type="AudioStream" uid="uid://cai61h0mfnsg8" path="res://sfx/se/cries/oinkologne_f.wav" id="3_44suh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_47u2e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1jyrh"]
+[ext_resource type="Texture2D" uid="uid://cmdplqnqhmu07" path="res://graphics/pokemon/oinkologne/f/front.png" id="6_0up4t"]
+[ext_resource type="Texture2D" uid="uid://b5mnp7n1ik548" path="res://graphics/pokemon/oinkologne/f/front_shiny.png" id="7_knhnj"]
+[ext_resource type="Texture2D" uid="uid://byr6xmmkxb5ku" path="res://graphics/pokemon/oinkologne/f/icon.png" id="8_53vyl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f3mqe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jkbhc"]
+
+[sub_resource type="Resource" id="Resource_yn5hk"]
+script = ExtResource("9_f3mqe")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_g3kcl"]
+script = ExtResource("9_f3mqe")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_a7hg5"]
+script = ExtResource("9_f3mqe")
+nivel = 3
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_e6ira"]
+script = ExtResource("9_f3mqe")
+nivel = 6
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_o4exs"]
+script = ExtResource("9_f3mqe")
+nivel = 9
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_0kibp"]
+script = ExtResource("9_f3mqe")
+nivel = 12
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_cj0hc"]
+script = ExtResource("9_f3mqe")
+nivel = 15
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_lc74h"]
+script = ExtResource("9_f3mqe")
+nivel = 17
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_q6j6e"]
+script = ExtResource("9_f3mqe")
+nivel = 23
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_if3qf"]
+script = ExtResource("9_f3mqe")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_a638l"]
+script = ExtResource("9_f3mqe")
+nivel = 30
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_ifyf5"]
+script = ExtResource("9_f3mqe")
+nivel = 34
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_egdut"]
+script = ExtResource("9_f3mqe")
+nivel = 39
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_d4crb"]
+script = ExtResource("9_f3mqe")
+nivel = 45
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_hxein"]
+script = ExtResource("9_f3mqe")
+nivel = 51
+moveID = 562
+
+[resource]
+script = ExtResource("10_jkbhc")
+id = 1300
+baseHP = 115
+baseAttack = 90
+baseDefense = 70
+baseSpeed = 65
+baseSpAttack = 59
+baseSpDefense = 90
+types = Array[int]([1, 1])
+catchRate = 100
+expYield = 171
+evYieldHP = 2
+genderRatio = 254
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([165, 82, 47])
+categoryName = "Hog"
+speciesName = "Oinkologne"
+cryID = ExtResource("3_44suh")
+natDexNum = 1299
+height = 1.0
+weight = 120.0
+description = "This is a meticulous Pokémon that
+likes to keep things tidy. It
+shrouds itself in a floral aroma that
+soothes the Pokémon around it."
+bodyColor = 7
+frontNormal = ExtResource("6_0up4t")
+frontShiny = ExtResource("7_knhnj")
+backNormal = ExtResource("1_m3r0n")
+backShiny = ExtResource("2_sunvu")
+icon = ExtResource("8_53vyl")
+frontPicYOffset = 7
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_f3mqe")]([SubResource("Resource_yn5hk"), SubResource("Resource_g3kcl"), SubResource("Resource_a7hg5"), SubResource("Resource_e6ira"), SubResource("Resource_o4exs"), SubResource("Resource_0kibp"), SubResource("Resource_cj0hc"), SubResource("Resource_lc74h"), SubResource("Resource_q6j6e"), SubResource("Resource_if3qf"), SubResource("Resource_a638l"), SubResource("Resource_ifyf5"), SubResource("Resource_egdut"), SubResource("Resource_d4crb"), SubResource("Resource_hxein")])
+formSpeciesIDTable = Array[int]([1299, 1300])

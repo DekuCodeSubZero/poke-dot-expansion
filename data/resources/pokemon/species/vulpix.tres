@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://baaxbslbwc3p3"]
+
+[ext_resource type="Texture2D" uid="uid://occgbxpexbbn" path="res://graphics/pokemon/vulpix/back.png" id="1_0skl0"]
+[ext_resource type="Texture2D" uid="uid://dveqfat7gq6r6" path="res://graphics/pokemon/vulpix/back_shiny.png" id="2_3v048"]
+[ext_resource type="AudioStream" uid="uid://g4pawmrm0dwb" path="res://sfx/se/cries/vulpix.wav" id="3_4ttwh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_eruuh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ylaxm"]
+[ext_resource type="Texture2D" uid="uid://svhmhavsdb46" path="res://graphics/pokemon/vulpix/front.png" id="6_pbcms"]
+[ext_resource type="Texture2D" uid="uid://s75x21uhx7av" path="res://graphics/pokemon/vulpix/front_shiny.png" id="7_vuwk4"]
+[ext_resource type="Texture2D" uid="uid://cvao35ae2wuii" path="res://graphics/pokemon/vulpix/icon.png" id="8_e3upa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m6mrh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eduw5"]
+
+[sub_resource type="Resource" id="Resource_32x13"]
+script = ExtResource("4_eruuh")
+metodo = 3
+param = 211
+especieDestino = 38
+
+[sub_resource type="Resource" id="Resource_hi6ke"]
+script = ExtResource("9_m6mrh")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ubvo3"]
+script = ExtResource("9_m6mrh")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_k30rg"]
+script = ExtResource("9_m6mrh")
+nivel = 4
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_mm2lo"]
+script = ExtResource("9_m6mrh")
+nivel = 8
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_dpe81"]
+script = ExtResource("9_m6mrh")
+nivel = 12
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_l4g41"]
+script = ExtResource("9_m6mrh")
+nivel = 16
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_v3pyc"]
+script = ExtResource("9_m6mrh")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_vp8eh"]
+script = ExtResource("9_m6mrh")
+nivel = 24
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_n4q3k"]
+script = ExtResource("9_m6mrh")
+nivel = 28
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_hkuqy"]
+script = ExtResource("9_m6mrh")
+nivel = 32
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_djvxs"]
+script = ExtResource("9_m6mrh")
+nivel = 36
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_psjaq"]
+script = ExtResource("9_m6mrh")
+nivel = 40
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_pd3f5"]
+script = ExtResource("9_m6mrh")
+nivel = 44
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_m3yct"]
+script = ExtResource("9_m6mrh")
+nivel = 48
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_fwclc"]
+script = ExtResource("9_m6mrh")
+nivel = 52
+moveID = 126
+
+[resource]
+script = ExtResource("10_eduw5")
+id = 37
+baseHP = 38
+baseAttack = 41
+baseDefense = 40
+baseSpeed = 65
+baseSpDefense = 65
+types = Array[int]([11, 11])
+catchRate = 190
+evYieldSpeed = 1
+itemRare = 426
+genderRatio = 191
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([18, 0, 70])
+categoryName = "Fox"
+speciesName = "Vulpix"
+cryID = ExtResource("3_4ttwh")
+natDexNum = 37
+height = 0.6
+weight = 9.9
+description = "It can freely control fire, making fiery
+orbs fly like will-o'-the-wisps. Just
+before evolution, its six tails grow hot 
+as if on fire."
+bodyColor = 5
+frontNormal = ExtResource("6_pbcms")
+frontShiny = ExtResource("7_vuwk4")
+backNormal = ExtResource("1_0skl0")
+backShiny = ExtResource("2_3v048")
+icon = ExtResource("8_e3upa")
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_m6mrh")]([SubResource("Resource_hi6ke"), SubResource("Resource_ubvo3"), SubResource("Resource_k30rg"), SubResource("Resource_mm2lo"), SubResource("Resource_dpe81"), SubResource("Resource_l4g41"), SubResource("Resource_v3pyc"), SubResource("Resource_vp8eh"), SubResource("Resource_n4q3k"), SubResource("Resource_hkuqy"), SubResource("Resource_djvxs"), SubResource("Resource_psjaq"), SubResource("Resource_pd3f5"), SubResource("Resource_m3yct"), SubResource("Resource_fwclc")])
+evolutions = Array[ExtResource("4_eruuh")]([SubResource("Resource_32x13")])
+formSpeciesIDTable = Array[int]([37, 961])

@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bhaucawvxfjna"]
+
+[ext_resource type="Texture2D" uid="uid://cpswmbr7px5x1" path="res://graphics/pokemon/chesnaught/mega/back.png" id="1_isfdx"]
+[ext_resource type="Texture2D" uid="uid://dxyu1d0mx4ayk" path="res://graphics/pokemon/chesnaught/mega/back_shiny.png" id="2_yivxi"]
+[ext_resource type="AudioStream" uid="uid://dslsysvsjjo1n" path="res://sfx/se/cries/chesnaught_mega.wav" id="3_o4a43"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_01fha"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_344ol"]
+[ext_resource type="Texture2D" uid="uid://c6y06se152iam" path="res://graphics/pokemon/chesnaught/mega/front.png" id="6_og2ai"]
+[ext_resource type="Texture2D" uid="uid://jc3i0fmfolfx" path="res://graphics/pokemon/chesnaught/mega/front_shiny.png" id="7_xom7y"]
+[ext_resource type="Texture2D" uid="uid://dqekuqcsul6xj" path="res://graphics/pokemon/chesnaught/mega/icon.png" id="8_1pana"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y62h4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k1s2j"]
+
+[sub_resource type="Resource" id="Resource_m5dju"]
+script = ExtResource("5_344ol")
+metodo = 14
+especieDestino = 1538
+item = 843
+
+[sub_resource type="Resource" id="Resource_2et7s"]
+script = ExtResource("5_344ol")
+metodo = 5
+especieDestino = 652
+
+[sub_resource type="Resource" id="Resource_iqgk4"]
+script = ExtResource("5_344ol")
+metodo = 7
+especieDestino = 652
+
+[sub_resource type="Resource" id="Resource_32yne"]
+script = ExtResource("9_y62h4")
+nivel = 0
+moveID = 596
+
+[sub_resource type="Resource" id="Resource_mw8rr"]
+script = ExtResource("9_y62h4")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_xgsfo"]
+script = ExtResource("9_y62h4")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_fovl5"]
+script = ExtResource("9_y62h4")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_qlod3"]
+script = ExtResource("9_y62h4")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_56wn5"]
+script = ExtResource("9_y62h4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_adt0c"]
+script = ExtResource("9_y62h4")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_xlkcw"]
+script = ExtResource("9_y62h4")
+nivel = 11
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_bv7lk"]
+script = ExtResource("9_y62h4")
+nivel = 15
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_06v2p"]
+script = ExtResource("9_y62h4")
+nivel = 19
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_ia854"]
+script = ExtResource("9_y62h4")
+nivel = 29
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_fpgsw"]
+script = ExtResource("9_y62h4")
+nivel = 35
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_tjnab"]
+script = ExtResource("9_y62h4")
+nivel = 41
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_4v7mj"]
+script = ExtResource("9_y62h4")
+nivel = 48
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_mnsrd"]
+script = ExtResource("9_y62h4")
+nivel = 54
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_d8n7q"]
+script = ExtResource("9_y62h4")
+nivel = 60
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_f5sdm"]
+script = ExtResource("9_y62h4")
+nivel = 66
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_0j2ku"]
+script = ExtResource("9_y62h4")
+nivel = 78
+moveID = 416
+
+[resource]
+script = ExtResource("10_k1s2j")
+id = 1538
+baseHP = 88
+baseAttack = 137
+baseDefense = 172
+baseSpeed = 44
+baseSpAttack = 74
+baseSpDefense = 115
+types = Array[int]([13, 2])
+catchRate = 45
+expYield = 265
+evYieldDefense = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([171, 171, 171])
+categoryName = "Spiny Armor"
+speciesName = "Chesnaught"
+cryID = ExtResource("3_o4a43")
+natDexNum = 652
+height = 1.6
+weight = 90.0
+description = "It has fortified armor and a
+will to defend at all costs.
+Both are absurdly strong."
+bodyColor = 8
+frontNormal = ExtResource("6_og2ai")
+frontShiny = ExtResource("7_xom7y")
+backNormal = ExtResource("1_isfdx")
+backShiny = ExtResource("2_yivxi")
+icon = ExtResource("8_1pana")
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_y62h4")]([SubResource("Resource_32yne"), SubResource("Resource_mw8rr"), SubResource("Resource_xgsfo"), SubResource("Resource_fovl5"), SubResource("Resource_qlod3"), SubResource("Resource_56wn5"), SubResource("Resource_adt0c"), SubResource("Resource_xlkcw"), SubResource("Resource_bv7lk"), SubResource("Resource_06v2p"), SubResource("Resource_ia854"), SubResource("Resource_fpgsw"), SubResource("Resource_tjnab"), SubResource("Resource_4v7mj"), SubResource("Resource_mnsrd"), SubResource("Resource_d8n7q"), SubResource("Resource_f5sdm"), SubResource("Resource_0j2ku")])
+formSpeciesIDTable = Array[int]([652, 1538])
+formChangeTable = Array[ExtResource("5_344ol")]([SubResource("Resource_m5dju"), SubResource("Resource_2et7s"), SubResource("Resource_iqgk4")])
+isMegaEvolution = true

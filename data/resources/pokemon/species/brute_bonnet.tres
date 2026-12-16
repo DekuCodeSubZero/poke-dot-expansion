@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://m7qqjunq30so"]
+
+[ext_resource type="Texture2D" uid="uid://cipdy8rrujiyf" path="res://graphics/pokemon/brute_bonnet/back.png" id="1_fm76b"]
+[ext_resource type="Texture2D" uid="uid://bddl5f1gyi30m" path="res://graphics/pokemon/brute_bonnet/back_shiny.png" id="2_fhugf"]
+[ext_resource type="AudioStream" uid="uid://4t71cvbipunf" path="res://sfx/se/cries/brute_bonnet.wav" id="3_ic6ud"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dbr8j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e0whu"]
+[ext_resource type="Texture2D" uid="uid://c4lgtiu5cvow7" path="res://graphics/pokemon/brute_bonnet/front.png" id="6_mlxan"]
+[ext_resource type="Texture2D" uid="uid://b0g2b3gbhqg5f" path="res://graphics/pokemon/brute_bonnet/front_shiny.png" id="7_2mqc8"]
+[ext_resource type="Texture2D" uid="uid://byi3jvtxlb01l" path="res://graphics/pokemon/brute_bonnet/icon.png" id="8_pjwuv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2r73h"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1ctqu"]
+
+[sub_resource type="Resource" id="Resource_7fk0x"]
+script = ExtResource("9_2r73h")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_rhiex"]
+script = ExtResource("9_2r73h")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_hwti8"]
+script = ExtResource("9_2r73h")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_c8g4p"]
+script = ExtResource("9_2r73h")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_16skw"]
+script = ExtResource("9_2r73h")
+nivel = 7
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_7rfl2"]
+script = ExtResource("9_2r73h")
+nivel = 14
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_c7632"]
+script = ExtResource("9_2r73h")
+nivel = 21
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_jdo7i"]
+script = ExtResource("9_2r73h")
+nivel = 28
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_mtf1v"]
+script = ExtResource("9_2r73h")
+nivel = 35
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_2m3ka"]
+script = ExtResource("9_2r73h")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_j04c0"]
+script = ExtResource("9_2r73h")
+nivel = 49
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_ou7jq"]
+script = ExtResource("9_2r73h")
+nivel = 56
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_8wbno"]
+script = ExtResource("9_2r73h")
+nivel = 63
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_um42c"]
+script = ExtResource("9_2r73h")
+nivel = 70
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_hsiim"]
+script = ExtResource("9_2r73h")
+nivel = 77
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_m5e00"]
+script = ExtResource("9_2r73h")
+nivel = 91
+moveID = 76
+
+[resource]
+script = ExtResource("10_1ctqu")
+id = 1378
+baseHP = 111
+baseAttack = 127
+baseDefense = 99
+baseSpeed = 55
+baseSpAttack = 79
+baseSpDefense = 99
+types = Array[int]([13, 18])
+catchRate = 50
+expYield = 285
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Brute Bonnet"
+cryID = ExtResource("3_ic6ud")
+natDexNum = 1378
+height = 1.2
+weight = 21.0
+description = "It bears a slight resemblance to a
+Pokémon described in a dubious
+magazine as a cross between a dinosaur
+and a mushroom."
+bodyColor = 8
+frontNormal = ExtResource("6_mlxan")
+frontShiny = ExtResource("7_2mqc8")
+backNormal = ExtResource("1_fm76b")
+backShiny = ExtResource("2_fhugf")
+icon = ExtResource("8_pjwuv")
+frontPicYOffset = 7
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_2r73h")]([SubResource("Resource_7fk0x"), SubResource("Resource_rhiex"), SubResource("Resource_hwti8"), SubResource("Resource_c8g4p"), SubResource("Resource_16skw"), SubResource("Resource_7rfl2"), SubResource("Resource_c7632"), SubResource("Resource_jdo7i"), SubResource("Resource_mtf1v"), SubResource("Resource_2m3ka"), SubResource("Resource_j04c0"), SubResource("Resource_ou7jq"), SubResource("Resource_8wbno"), SubResource("Resource_um42c"), SubResource("Resource_hsiim"), SubResource("Resource_m5e00")])
+isParadox = true

@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://vvpj5mjpxvgo"]
+
+[ext_resource type="Texture2D" uid="uid://l01d21vawv1h" path="res://graphics/pokemon/spewpa/back.png" id="1_kkurx"]
+[ext_resource type="Texture2D" uid="uid://de4sshai5qo5u" path="res://graphics/pokemon/spewpa/back_shiny.png" id="2_55nna"]
+[ext_resource type="AudioStream" uid="uid://drowblh7xra7r" path="res://sfx/se/cries/spewpa.wav" id="3_do8y3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tbug5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0yb8u"]
+[ext_resource type="Texture2D" uid="uid://bxxxill32trpf" path="res://graphics/pokemon/spewpa/front.png" id="6_bwusi"]
+[ext_resource type="Texture2D" uid="uid://glcbk8w2krwv" path="res://graphics/pokemon/spewpa/front_shiny.png" id="7_g2lje"]
+[ext_resource type="Texture2D" uid="uid://dq8xcevj476he" path="res://graphics/pokemon/spewpa/icon.png" id="8_kogiw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cougq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u6204"]
+
+[sub_resource type="Resource" id="Resource_ko35j"]
+script = ExtResource("4_tbug5")
+metodo = 1
+param = 12
+especieDestino = 1120
+
+[sub_resource type="Resource" id="Resource_3n58f"]
+script = ExtResource("9_cougq")
+nivel = 0
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_snoih"]
+script = ExtResource("9_cougq")
+moveID = 106
+
+[resource]
+script = ExtResource("10_u6204")
+id = 1463
+baseHP = 45
+baseAttack = 22
+baseDefense = 60
+baseSpeed = 29
+baseSpAttack = 27
+baseSpDefense = 30
+types = Array[int]([7, 7])
+catchRate = 120
+expYield = 75
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([61, 0, 132])
+categoryName = "Scatterdust"
+speciesName = "Spewpa"
+cryID = ExtResource("3_do8y3")
+natDexNum = 665
+height = 0.3
+weight = 8.4
+description = "It lives hidden within thicket shadows.
+When predators attack, it quickly bristles
+the fur covering its body in an effort to
+threaten them."
+bodyColor = 4
+frontNormal = ExtResource("6_bwusi")
+frontShiny = ExtResource("7_g2lje")
+backNormal = ExtResource("1_kkurx")
+backShiny = ExtResource("2_55nna")
+icon = ExtResource("8_kogiw")
+frontPicYOffset = 11
+backPicYOffset = 12
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_cougq")]([SubResource("Resource_3n58f"), SubResource("Resource_snoih")])
+evolutions = Array[ExtResource("4_tbug5")]([SubResource("Resource_ko35j")])
+formSpeciesIDTable = Array[int]([665, 1457, 1458, 1459, 1460, 1461, 1462, 1463, 1464, 1465, 1466, 1467, 1468, 1469, 1470, 1471, 1472, 1473, 1474, 1475])

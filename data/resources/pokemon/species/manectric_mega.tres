@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b18agh6tkhd4c"]
+
+[ext_resource type="Texture2D" uid="uid://klnba2vkivvr" path="res://graphics/pokemon/manectric/mega/back.png" id="1_6rtw7"]
+[ext_resource type="Texture2D" uid="uid://diul3wcnltf5k" path="res://graphics/pokemon/manectric/mega/back_shiny.png" id="2_p4i6d"]
+[ext_resource type="AudioStream" uid="uid://jskmicyf4sv2" path="res://sfx/se/cries/manectric_mega.wav" id="3_y84g2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tn1i4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0l5fr"]
+[ext_resource type="Texture2D" uid="uid://cvdlq6rj01w6o" path="res://graphics/pokemon/manectric/mega/front.png" id="6_5v2qt"]
+[ext_resource type="Texture2D" uid="uid://drwbvf1db4i1s" path="res://graphics/pokemon/manectric/mega/front_shiny.png" id="7_1yia8"]
+[ext_resource type="Texture2D" uid="uid://ccxbxtfdufi3a" path="res://graphics/pokemon/manectric/mega/icon.png" id="8_pa2ba"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hwr0e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dwaqa"]
+
+[sub_resource type="Resource" id="Resource_tb416"]
+script = ExtResource("5_0l5fr")
+metodo = 14
+especieDestino = 935
+item = 321
+
+[sub_resource type="Resource" id="Resource_1mik6"]
+script = ExtResource("5_0l5fr")
+metodo = 5
+especieDestino = 310
+
+[sub_resource type="Resource" id="Resource_85l38"]
+script = ExtResource("5_0l5fr")
+metodo = 7
+especieDestino = 310
+
+[sub_resource type="Resource" id="Resource_ik1fy"]
+script = ExtResource("9_hwr0e")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_2028d"]
+script = ExtResource("9_hwr0e")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_25u66"]
+script = ExtResource("9_hwr0e")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_yi8v8"]
+script = ExtResource("9_hwr0e")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cigw5"]
+script = ExtResource("9_hwr0e")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_qfsyf"]
+script = ExtResource("9_hwr0e")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_oct8e"]
+script = ExtResource("9_hwr0e")
+nivel = 16
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_5lrdv"]
+script = ExtResource("9_hwr0e")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sbbso"]
+script = ExtResource("9_hwr0e")
+nivel = 24
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_2iyb5"]
+script = ExtResource("9_hwr0e")
+nivel = 30
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_t2r27"]
+script = ExtResource("9_hwr0e")
+nivel = 36
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_ia6jl"]
+script = ExtResource("9_hwr0e")
+nivel = 42
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_cogb6"]
+script = ExtResource("9_hwr0e")
+nivel = 48
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_bipa0"]
+script = ExtResource("9_hwr0e")
+nivel = 54
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_cfv6n"]
+script = ExtResource("9_hwr0e")
+nivel = 60
+moveID = 604
+
+[resource]
+script = ExtResource("10_dwaqa")
+id = 935
+baseHP = 70
+baseAttack = 75
+baseDefense = 80
+baseSpeed = 135
+baseSpAttack = 135
+baseSpDefense = 80
+types = Array[int]([14, 14])
+catchRate = 45
+expYield = 201
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 22, 22])
+categoryName = "Discharge"
+speciesName = "Manectric"
+cryID = ExtResource("3_y84g2")
+natDexNum = 310
+height = 1.8
+weight = 44.0
+description = "Too much electricity has built up in its
+body, irritating Manectric. Its explosive
+speed is equal to that of a lightning bolt."
+bodyColor = 2
+frontNormal = ExtResource("6_5v2qt")
+frontShiny = ExtResource("7_1yia8")
+backNormal = ExtResource("1_6rtw7")
+backShiny = ExtResource("2_p4i6d")
+icon = ExtResource("8_pa2ba")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_hwr0e")]([SubResource("Resource_ik1fy"), SubResource("Resource_2028d"), SubResource("Resource_25u66"), SubResource("Resource_yi8v8"), SubResource("Resource_cigw5"), SubResource("Resource_qfsyf"), SubResource("Resource_oct8e"), SubResource("Resource_5lrdv"), SubResource("Resource_sbbso"), SubResource("Resource_2iyb5"), SubResource("Resource_t2r27"), SubResource("Resource_ia6jl"), SubResource("Resource_cogb6"), SubResource("Resource_bipa0"), SubResource("Resource_cfv6n")])
+formSpeciesIDTable = Array[int]([310, 935])
+formChangeTable = Array[ExtResource("5_0l5fr")]([SubResource("Resource_tb416"), SubResource("Resource_1mik6"), SubResource("Resource_85l38")])
+isMegaEvolution = true

@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://db6bvgq7yev3b"]
+
+[ext_resource type="Texture2D" uid="uid://bbqvddvrkypov" path="res://graphics/pokemon/tympole/back.png" id="1_3ql4w"]
+[ext_resource type="Texture2D" uid="uid://d04nw1t1jvlie" path="res://graphics/pokemon/tympole/back_shiny.png" id="2_mphv1"]
+[ext_resource type="AudioStream" uid="uid://7kfwmiajkeji" path="res://sfx/se/cries/tympole.wav" id="3_qofur"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k8huj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_miqrb"]
+[ext_resource type="Texture2D" uid="uid://d35bipbn3no6f" path="res://graphics/pokemon/tympole/front.png" id="6_j32qr"]
+[ext_resource type="Texture2D" uid="uid://dmet2yabet11y" path="res://graphics/pokemon/tympole/front_shiny.png" id="7_2j6ow"]
+[ext_resource type="Texture2D" uid="uid://db282ac4kdx57" path="res://graphics/pokemon/tympole/icon.png" id="8_nhtwi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7vco5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8i18s"]
+
+[sub_resource type="Resource" id="Resource_rmytn"]
+script = ExtResource("4_k8huj")
+metodo = 1
+param = 25
+especieDestino = 536
+
+[sub_resource type="Resource" id="Resource_6bogu"]
+script = ExtResource("9_7vco5")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_uggp2"]
+script = ExtResource("9_7vco5")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pyff4"]
+script = ExtResource("9_7vco5")
+nivel = 4
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_kbydb"]
+script = ExtResource("9_7vco5")
+nivel = 8
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_dy04a"]
+script = ExtResource("9_7vco5")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_ydb1r"]
+script = ExtResource("9_7vco5")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_6k3ch"]
+script = ExtResource("9_7vco5")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_bd4i8"]
+script = ExtResource("9_7vco5")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_7gkj7"]
+script = ExtResource("9_7vco5")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_wnb0a"]
+script = ExtResource("9_7vco5")
+nivel = 32
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_c6aii"]
+script = ExtResource("9_7vco5")
+nivel = 36
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_ylx5d"]
+script = ExtResource("9_7vco5")
+nivel = 40
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_wrwx2"]
+script = ExtResource("9_7vco5")
+nivel = 44
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_wenfv"]
+script = ExtResource("9_7vco5")
+nivel = 48
+moveID = 56
+
+[resource]
+script = ExtResource("10_8i18s")
+id = 535
+baseHP = 50
+baseAttack = 50
+baseDefense = 40
+baseSpeed = 64
+baseSpAttack = 50
+baseSpDefense = 40
+types = Array[int]([12, 12])
+expYield = 59
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([33, 93, 11])
+categoryName = "Tadpole"
+speciesName = "Tympole"
+cryID = ExtResource("3_qofur")
+natDexNum = 535
+height = 0.5
+weight = 4.5
+description = "By vibrating its cheeks, it emits sound
+waves imperceptible to humans. It uses
+the rhythm of these sounds to talk and
+warns others of danger."
+bodyColor = 1
+frontNormal = ExtResource("6_j32qr")
+frontShiny = ExtResource("7_2j6ow")
+backNormal = ExtResource("1_3ql4w")
+backShiny = ExtResource("2_mphv1")
+icon = ExtResource("8_nhtwi")
+frontPicYOffset = 14
+backPicYOffset = 17
+levelUpLearnset = Array[ExtResource("9_7vco5")]([SubResource("Resource_6bogu"), SubResource("Resource_uggp2"), SubResource("Resource_pyff4"), SubResource("Resource_kbydb"), SubResource("Resource_dy04a"), SubResource("Resource_ydb1r"), SubResource("Resource_6k3ch"), SubResource("Resource_bd4i8"), SubResource("Resource_7gkj7"), SubResource("Resource_wnb0a"), SubResource("Resource_c6aii"), SubResource("Resource_ylx5d"), SubResource("Resource_wrwx2"), SubResource("Resource_wenfv")])
+evolutions = Array[ExtResource("4_k8huj")]([SubResource("Resource_rmytn")])

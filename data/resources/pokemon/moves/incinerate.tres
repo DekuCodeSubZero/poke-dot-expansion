@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bv61nh6dnbnlp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3e77q"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_iupmv"]
+
+[sub_resource type="Resource" id="Resource_y3iwo"]
+script = ExtResource("1_3e77q")
+moveEffect = 33
+
+[resource]
+script = ExtResource("2_iupmv")
+id = 510
+moveName = "Incinerate"
+description = "Burns up certain items,
+making them unusable."
+type = 11
+category = 2
+power = 60
+target = 4
+pp = 15
+additionalEffects = Array[ExtResource("1_3e77q")]([SubResource("Resource_y3iwo")])

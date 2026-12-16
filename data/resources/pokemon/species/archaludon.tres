@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6rhw73v2qkhr"]
+
+[ext_resource type="Texture2D" uid="uid://bndroa5sop8o5" path="res://graphics/pokemon/archaludon/back.png" id="1_sc0g4"]
+[ext_resource type="Texture2D" uid="uid://ch3m5s540fq7m" path="res://graphics/pokemon/archaludon/back_shiny.png" id="2_o6pg2"]
+[ext_resource type="AudioStream" uid="uid://2g7bi64c3t61" path="res://sfx/se/cries/archaludon.wav" id="3_o10jl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vdwrs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_g81p7"]
+[ext_resource type="Texture2D" uid="uid://cyve1junmhebb" path="res://graphics/pokemon/archaludon/front.png" id="6_lupse"]
+[ext_resource type="Texture2D" uid="uid://c0fqnvf3gxkyt" path="res://graphics/pokemon/archaludon/front_shiny.png" id="7_h5kes"]
+[ext_resource type="Texture2D" uid="uid://c0dpunoo4gcq8" path="res://graphics/pokemon/archaludon/icon.png" id="8_8qf3e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_esp7m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_485ow"]
+
+[sub_resource type="Resource" id="Resource_qww8c"]
+script = ExtResource("9_esp7m")
+nivel = 0
+moveID = 833
+
+[sub_resource type="Resource" id="Resource_q7v82"]
+script = ExtResource("9_esp7m")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_mypdp"]
+script = ExtResource("9_esp7m")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_usthx"]
+script = ExtResource("9_esp7m")
+nivel = 6
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_vfr8x"]
+script = ExtResource("9_esp7m")
+nivel = 12
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_repjr"]
+script = ExtResource("9_esp7m")
+nivel = 18
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_amdnq"]
+script = ExtResource("9_esp7m")
+nivel = 24
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_o7xkl"]
+script = ExtResource("9_esp7m")
+nivel = 30
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_8ba6d"]
+script = ExtResource("9_esp7m")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_qyecq"]
+script = ExtResource("9_esp7m")
+nivel = 42
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_kn6wk"]
+script = ExtResource("9_esp7m")
+nivel = 48
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_isnbt"]
+script = ExtResource("9_esp7m")
+nivel = 54
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_cmwsi"]
+script = ExtResource("9_esp7m")
+nivel = 60
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_d1bsh"]
+script = ExtResource("9_esp7m")
+nivel = 66
+moveID = 63
+
+[resource]
+script = ExtResource("10_485ow")
+id = 1425
+baseHP = 90
+baseAttack = 105
+baseDefense = 130
+baseSpeed = 85
+baseSpAttack = 125
+baseSpDefense = 65
+types = Array[int]([9, 17])
+catchRate = 10
+expYield = 300
+evYieldDefense = 3
+genderRatio = 127
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([10, 14])
+abilities = Array[int]([192, 5, 242])
+categoryName = "Alloy"
+speciesName = "Archaludon"
+cryID = ExtResource("3_o10jl")
+natDexNum = 1425
+height = 2.0
+weight = 60.0
+description = "It gathers static electricity
+from its surroundings. The beams
+it launches when down on all fours
+are tremendously powerful."
+bodyColor = 8
+frontNormal = ExtResource("6_lupse")
+frontShiny = ExtResource("7_h5kes")
+backNormal = ExtResource("1_sc0g4")
+backShiny = ExtResource("2_o6pg2")
+icon = ExtResource("8_8qf3e")
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_esp7m")]([SubResource("Resource_qww8c"), SubResource("Resource_q7v82"), SubResource("Resource_mypdp"), SubResource("Resource_usthx"), SubResource("Resource_vfr8x"), SubResource("Resource_repjr"), SubResource("Resource_amdnq"), SubResource("Resource_o7xkl"), SubResource("Resource_8ba6d"), SubResource("Resource_qyecq"), SubResource("Resource_kn6wk"), SubResource("Resource_isnbt"), SubResource("Resource_cmwsi"), SubResource("Resource_d1bsh")])

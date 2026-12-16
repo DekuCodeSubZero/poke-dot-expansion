@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcp1h3rilqdf1"]
+
+[ext_resource type="Texture2D" uid="uid://0rfjsmso3ygf" path="res://graphics/pokemon/escavalier/back.png" id="1_71ch3"]
+[ext_resource type="Texture2D" uid="uid://dso8lvax4u5ek" path="res://graphics/pokemon/escavalier/back_shiny.png" id="2_bmuqf"]
+[ext_resource type="AudioStream" uid="uid://d3p7dpgp4mlhs" path="res://sfx/se/cries/escavalier.wav" id="3_nxrsq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lnil2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u2lja"]
+[ext_resource type="Texture2D" uid="uid://x0nqvcenxj6r" path="res://graphics/pokemon/escavalier/front.png" id="6_5t7db"]
+[ext_resource type="Texture2D" uid="uid://dpgxcij3qcjnu" path="res://graphics/pokemon/escavalier/front_shiny.png" id="7_84vua"]
+[ext_resource type="Texture2D" uid="uid://wgsjeaecr7bk" path="res://graphics/pokemon/escavalier/icon.png" id="8_y5gux"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jf1ww"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yq55w"]
+
+[sub_resource type="Resource" id="Resource_dpflt"]
+script = ExtResource("9_jf1ww")
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_dm7f2"]
+script = ExtResource("9_jf1ww")
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_7oqwn"]
+script = ExtResource("9_jf1ww")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_cjmj1"]
+script = ExtResource("9_jf1ww")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ypsh5"]
+script = ExtResource("9_jf1ww")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_8qu3n"]
+script = ExtResource("9_jf1ww")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_7jcm8"]
+script = ExtResource("9_jf1ww")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_i5f70"]
+script = ExtResource("9_jf1ww")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_x2ihr"]
+script = ExtResource("9_jf1ww")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_km2gn"]
+script = ExtResource("9_jf1ww")
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_6sggn"]
+script = ExtResource("9_jf1ww")
+nivel = 12
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_gst4m"]
+script = ExtResource("9_jf1ww")
+nivel = 16
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_s7cca"]
+script = ExtResource("9_jf1ww")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_p355w"]
+script = ExtResource("9_jf1ww")
+nivel = 24
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_b3l73"]
+script = ExtResource("9_jf1ww")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_6cb28"]
+script = ExtResource("9_jf1ww")
+nivel = 32
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_ieem6"]
+script = ExtResource("9_jf1ww")
+nivel = 36
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_q6tu3"]
+script = ExtResource("9_jf1ww")
+nivel = 40
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_s5mv3"]
+script = ExtResource("9_jf1ww")
+nivel = 44
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_6bim4"]
+script = ExtResource("9_jf1ww")
+nivel = 48
+moveID = 416
+
+[sub_resource type="Resource" id="Resource_oeaqj"]
+script = ExtResource("9_jf1ww")
+nivel = 52
+moveID = 368
+
+[resource]
+script = ExtResource("10_yq55w")
+id = 589
+baseHP = 70
+baseAttack = 135
+baseDefense = 105
+baseSpeed = 20
+baseSpAttack = 60
+baseSpDefense = 105
+types = Array[int]([7, 9])
+catchRate = 75
+expYield = 173
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 75, 142])
+categoryName = "Cavalry"
+speciesName = "Escavalier"
+cryID = ExtResource("3_nxrsq")
+natDexNum = 589
+height = 1.0
+weight = 33.0
+description = "Wearing the shell covering they stole
+from Shelmet, they defend themselves and
+attack with two lances. The steel armor
+protects their whole body."
+bodyColor = 7
+frontNormal = ExtResource("6_5t7db")
+frontShiny = ExtResource("7_84vua")
+backNormal = ExtResource("1_71ch3")
+backShiny = ExtResource("2_bmuqf")
+icon = ExtResource("8_y5gux")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_jf1ww")]([SubResource("Resource_dpflt"), SubResource("Resource_dm7f2"), SubResource("Resource_7oqwn"), SubResource("Resource_cjmj1"), SubResource("Resource_ypsh5"), SubResource("Resource_8qu3n"), SubResource("Resource_7jcm8"), SubResource("Resource_i5f70"), SubResource("Resource_x2ihr"), SubResource("Resource_km2gn"), SubResource("Resource_6sggn"), SubResource("Resource_gst4m"), SubResource("Resource_s7cca"), SubResource("Resource_p355w"), SubResource("Resource_b3l73"), SubResource("Resource_6cb28"), SubResource("Resource_ieem6"), SubResource("Resource_q6tu3"), SubResource("Resource_s5mv3"), SubResource("Resource_6bim4"), SubResource("Resource_oeaqj")])

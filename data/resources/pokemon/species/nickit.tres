@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnntdik8w11b"]
+
+[ext_resource type="Texture2D" uid="uid://cvbg54ewlu72g" path="res://graphics/pokemon/nickit/back.png" id="1_u4l3d"]
+[ext_resource type="Texture2D" uid="uid://ct002gm5x66n1" path="res://graphics/pokemon/nickit/back_shiny.png" id="2_qd3mg"]
+[ext_resource type="AudioStream" uid="uid://c2mgg75gp8rwc" path="res://sfx/se/cries/nickit.wav" id="3_6icm4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3aj4b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fnitd"]
+[ext_resource type="Texture2D" uid="uid://bsbjitypcey1m" path="res://graphics/pokemon/nickit/front.png" id="6_056jc"]
+[ext_resource type="Texture2D" uid="uid://cwbgugwkjglc1" path="res://graphics/pokemon/nickit/front_shiny.png" id="7_0pxb6"]
+[ext_resource type="Texture2D" uid="uid://b6x7hu71v32m3" path="res://graphics/pokemon/nickit/icon.png" id="8_nyi6i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lcx2r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hpaxi"]
+
+[sub_resource type="Resource" id="Resource_tf1sx"]
+script = ExtResource("4_3aj4b")
+metodo = 1
+param = 18
+especieDestino = 828
+
+[sub_resource type="Resource" id="Resource_432wx"]
+script = ExtResource("9_lcx2r")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_nrhj7"]
+script = ExtResource("9_lcx2r")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_f0t24"]
+script = ExtResource("9_lcx2r")
+nivel = 4
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_dxh6k"]
+script = ExtResource("9_lcx2r")
+nivel = 8
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_81t6d"]
+script = ExtResource("9_lcx2r")
+nivel = 12
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_nikk7"]
+script = ExtResource("9_lcx2r")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_eggwo"]
+script = ExtResource("9_lcx2r")
+nivel = 20
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_0i3jb"]
+script = ExtResource("9_lcx2r")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_p0kai"]
+script = ExtResource("9_lcx2r")
+nivel = 28
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_325iw"]
+script = ExtResource("9_lcx2r")
+nivel = 32
+moveID = 541
+
+[sub_resource type="Resource" id="Resource_pu66f"]
+script = ExtResource("9_lcx2r")
+nivel = 36
+moveID = 492
+
+[resource]
+script = ExtResource("10_hpaxi")
+id = 827
+baseHP = 40
+baseAttack = 28
+baseDefense = 28
+baseSpeed = 50
+baseSpAttack = 47
+baseSpDefense = 52
+types = Array[int]([18, 18])
+expYield = 49
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 84, 198])
+categoryName = "Fox"
+speciesName = "Nickit"
+cryID = ExtResource("3_6icm4")
+natDexNum = 827
+height = 0.6
+weight = 8.9
+description = "Aided by the soft pads on its feet, it
+silently raids the food stores of other
+Pokémon. It survives off its
+ill-gotten gains."
+bodyColor = 5
+frontNormal = ExtResource("6_056jc")
+frontShiny = ExtResource("7_0pxb6")
+backNormal = ExtResource("1_u4l3d")
+backShiny = ExtResource("2_qd3mg")
+icon = ExtResource("8_nyi6i")
+frontPicYOffset = 9
+backPicYOffset = 5
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_lcx2r")]([SubResource("Resource_432wx"), SubResource("Resource_nrhj7"), SubResource("Resource_f0t24"), SubResource("Resource_dxh6k"), SubResource("Resource_81t6d"), SubResource("Resource_nikk7"), SubResource("Resource_eggwo"), SubResource("Resource_0i3jb"), SubResource("Resource_p0kai"), SubResource("Resource_325iw"), SubResource("Resource_pu66f")])
+evolutions = Array[ExtResource("4_3aj4b")]([SubResource("Resource_tf1sx")])

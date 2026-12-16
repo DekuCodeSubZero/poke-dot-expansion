@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://vl87xrolin5f"]
+
+[ext_resource type="Texture2D" uid="uid://gd1fnk773dn7" path="res://graphics/pokemon/dipplin/back.png" id="1_2mbj1"]
+[ext_resource type="Texture2D" uid="uid://bjpt6iehliy56" path="res://graphics/pokemon/dipplin/back_shiny.png" id="2_mwtal"]
+[ext_resource type="AudioStream" uid="uid://b76iax2o3nboa" path="res://sfx/se/cries/dipplin.wav" id="3_j4a71"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kbh5d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ams4n"]
+[ext_resource type="Texture2D" uid="uid://dghg2er2m6dmu" path="res://graphics/pokemon/dipplin/front.png" id="6_uexdb"]
+[ext_resource type="Texture2D" uid="uid://dsmw5x1vdken7" path="res://graphics/pokemon/dipplin/front_shiny.png" id="7_104ef"]
+[ext_resource type="Texture2D" uid="uid://bh6dgwq3lpdia" path="res://graphics/pokemon/dipplin/icon.png" id="8_3taw1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mjep4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_asgrv"]
+
+[sub_resource type="Resource" id="Resource_sqhiv"]
+script = ExtResource("4_kbh5d")
+metodo = 1
+especieDestino = 1426
+
+[sub_resource type="Resource" id="Resource_x16in"]
+script = ExtResource("9_mjep4")
+nivel = 0
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_25s0p"]
+script = ExtResource("9_mjep4")
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_41xku"]
+script = ExtResource("9_mjep4")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_kqgc6"]
+script = ExtResource("9_mjep4")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_m3f13"]
+script = ExtResource("9_mjep4")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_dcbae"]
+script = ExtResource("9_mjep4")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_0nc7m"]
+script = ExtResource("9_mjep4")
+nivel = 4
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_rshjm"]
+script = ExtResource("9_mjep4")
+nivel = 8
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_41rxi"]
+script = ExtResource("9_mjep4")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_msxym"]
+script = ExtResource("9_mjep4")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_laq1n"]
+script = ExtResource("9_mjep4")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_7yx84"]
+script = ExtResource("9_mjep4")
+nivel = 28
+moveID = 831
+
+[sub_resource type="Resource" id="Resource_x8tqu"]
+script = ExtResource("9_mjep4")
+nivel = 32
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_74aqq"]
+script = ExtResource("9_mjep4")
+nivel = 36
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_8ebq5"]
+script = ExtResource("9_mjep4")
+nivel = 40
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_ewy6j"]
+script = ExtResource("9_mjep4")
+nivel = 44
+moveID = 164
+
+[resource]
+script = ExtResource("10_asgrv")
+id = 1408
+baseHP = 80
+baseAttack = 80
+baseDefense = 110
+baseSpeed = 40
+baseSpAttack = 95
+baseSpDefense = 80
+types = Array[int]([13, 17])
+catchRate = 45
+expYield = 170
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([306, 82, 60])
+categoryName = "Candy Apple"
+speciesName = "Dipplin"
+cryID = ExtResource("3_j4a71")
+natDexNum = 1408
+height = 0.4
+weight = 4.4
+description = "Dipplin is two creatures in one Pokémon.
+Its evolution was triggered by a special
+apple grown only in one place."
+bodyColor = 3
+frontNormal = ExtResource("6_uexdb")
+frontShiny = ExtResource("7_104ef")
+backNormal = ExtResource("1_2mbj1")
+backShiny = ExtResource("2_mwtal")
+icon = ExtResource("8_3taw1")
+frontPicYOffset = 5
+backPicYOffset = 1
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_mjep4")]([SubResource("Resource_x16in"), SubResource("Resource_25s0p"), SubResource("Resource_41xku"), SubResource("Resource_kqgc6"), SubResource("Resource_m3f13"), SubResource("Resource_dcbae"), SubResource("Resource_0nc7m"), SubResource("Resource_rshjm"), SubResource("Resource_41rxi"), SubResource("Resource_msxym"), SubResource("Resource_laq1n"), SubResource("Resource_7yx84"), SubResource("Resource_x8tqu"), SubResource("Resource_74aqq"), SubResource("Resource_8ebq5"), SubResource("Resource_ewy6j")])
+evolutions = Array[ExtResource("4_kbh5d")]([SubResource("Resource_sqhiv")])

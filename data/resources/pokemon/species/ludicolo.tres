@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ceiat8hv37rqb"]
+
+[ext_resource type="Texture2D" uid="uid://dkfmsbaps4144" path="res://graphics/pokemon/ludicolo/back.png" id="1_w0q1o"]
+[ext_resource type="Texture2D" uid="uid://cfkkr2qep3y3x" path="res://graphics/pokemon/ludicolo/back_shiny.png" id="2_omvb8"]
+[ext_resource type="AudioStream" uid="uid://cs4f3m0plcts4" path="res://sfx/se/cries/ludicolo.wav" id="3_em0hx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jcc8h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kdl04"]
+[ext_resource type="Texture2D" uid="uid://d1x2vq7sclvm3" path="res://graphics/pokemon/ludicolo/front.png" id="6_bjuj8"]
+[ext_resource type="Texture2D" uid="uid://ckqvtthg8wxpb" path="res://graphics/pokemon/ludicolo/front_shiny.png" id="7_k4mc0"]
+[ext_resource type="Texture2D" uid="uid://daesin73ywroo" path="res://graphics/pokemon/ludicolo/icon.png" id="8_dch1r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c6o56"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hmimu"]
+
+[sub_resource type="Resource" id="Resource_qgn27"]
+script = ExtResource("9_c6o56")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_mj7j6"]
+script = ExtResource("9_c6o56")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_xnus4"]
+script = ExtResource("9_c6o56")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_rfv3q"]
+script = ExtResource("9_c6o56")
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_brqjp"]
+script = ExtResource("9_c6o56")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_deqvu"]
+script = ExtResource("9_c6o56")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_kvsy3"]
+script = ExtResource("9_c6o56")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_765dd"]
+script = ExtResource("9_c6o56")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_t2usm"]
+script = ExtResource("9_c6o56")
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_saxkd"]
+script = ExtResource("9_c6o56")
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_h6ae1"]
+script = ExtResource("9_c6o56")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_rfyu4"]
+script = ExtResource("9_c6o56")
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_5vfnx"]
+script = ExtResource("9_c6o56")
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_qg7ew"]
+script = ExtResource("9_c6o56")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_updf6"]
+script = ExtResource("9_c6o56")
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_2kcbt"]
+script = ExtResource("9_c6o56")
+moveID = 61
+
+[resource]
+script = ExtResource("10_hmimu")
+id = 272
+baseHP = 80
+baseAttack = 70
+baseDefense = 70
+baseSpeed = 70
+baseSpAttack = 90
+baseSpDefense = 100
+types = Array[int]([12, 13])
+catchRate = 45
+expYield = 240
+evYieldSpDefense = 3
+itemRare = 464
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([2, 7])
+abilities = Array[int]([33, 44, 20])
+categoryName = "Carefree"
+speciesName = "Ludicolo"
+cryID = ExtResource("3_em0hx")
+natDexNum = 272
+height = 1.5
+weight = 55.0
+description = "When it hears festive music, all the cells
+in its body become stimulated, and it
+begins moving in rhythm. It does not
+quail even when it faces a tough opponent."
+bodyColor = 3
+frontNormal = ExtResource("6_bjuj8")
+frontShiny = ExtResource("7_k4mc0")
+backNormal = ExtResource("1_w0q1o")
+backShiny = ExtResource("2_omvb8")
+icon = ExtResource("8_dch1r")
+levelUpLearnset = Array[ExtResource("9_c6o56")]([SubResource("Resource_qgn27"), SubResource("Resource_mj7j6"), SubResource("Resource_xnus4"), SubResource("Resource_rfv3q"), SubResource("Resource_brqjp"), SubResource("Resource_deqvu"), SubResource("Resource_kvsy3"), SubResource("Resource_765dd"), SubResource("Resource_t2usm"), SubResource("Resource_saxkd"), SubResource("Resource_h6ae1"), SubResource("Resource_rfyu4"), SubResource("Resource_5vfnx"), SubResource("Resource_qg7ew"), SubResource("Resource_updf6"), SubResource("Resource_2kcbt")])

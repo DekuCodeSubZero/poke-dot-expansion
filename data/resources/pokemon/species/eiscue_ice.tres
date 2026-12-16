@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmt2earlknu2k"]
+
+[ext_resource type="Texture2D" uid="uid://cs2ebvla2mrfg" path="res://graphics/pokemon/eiscue/back.png" id="1_oqdfj"]
+[ext_resource type="Texture2D" uid="uid://c23greh223eew" path="res://graphics/pokemon/eiscue/back_shiny.png" id="2_eqaom"]
+[ext_resource type="AudioStream" uid="uid://33wrhj32r385" path="res://sfx/se/cries/eiscue_ice.wav" id="3_my7o8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ejkf0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_458n2"]
+[ext_resource type="Texture2D" uid="uid://cepbr8n7v1kqh" path="res://graphics/pokemon/eiscue/front.png" id="6_rhvkl"]
+[ext_resource type="Texture2D" uid="uid://nn8dobyplfbe" path="res://graphics/pokemon/eiscue/front_shiny.png" id="7_jrina"]
+[ext_resource type="Texture2D" uid="uid://ttmovtrklo8t" path="res://graphics/pokemon/eiscue/icon.png" id="8_lybd5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vjknc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gd501"]
+
+[sub_resource type="Resource" id="Resource_v23ng"]
+script = ExtResource("5_458n2")
+metodo = 17
+especieDestino = 875
+ability = 248
+
+[sub_resource type="Resource" id="Resource_1abdc"]
+script = ExtResource("5_458n2")
+metodo = 25
+especieDestino = 1224
+ability = 248
+
+[sub_resource type="Resource" id="Resource_237dv"]
+script = ExtResource("5_458n2")
+metodo = 24
+especieDestino = 1224
+ability = 248
+
+[sub_resource type="Resource" id="Resource_nknlw"]
+script = ExtResource("5_458n2")
+metodo = 7
+especieDestino = 875
+
+[sub_resource type="Resource" id="Resource_34siy"]
+script = ExtResource("9_vjknc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cboky"]
+script = ExtResource("9_vjknc")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_hq7kg"]
+script = ExtResource("9_vjknc")
+nivel = 6
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_ivl2s"]
+script = ExtResource("9_vjknc")
+nivel = 12
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_gud43"]
+script = ExtResource("9_vjknc")
+nivel = 18
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_j2wsv"]
+script = ExtResource("9_vjknc")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_hvlvm"]
+script = ExtResource("9_vjknc")
+nivel = 30
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_vo8ql"]
+script = ExtResource("9_vjknc")
+nivel = 36
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_xhyka"]
+script = ExtResource("9_vjknc")
+nivel = 42
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_7ug4s"]
+script = ExtResource("9_vjknc")
+nivel = 48
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_8h2gy"]
+script = ExtResource("9_vjknc")
+nivel = 54
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_ae8js"]
+script = ExtResource("9_vjknc")
+nivel = 60
+moveID = 59
+
+[resource]
+script = ExtResource("10_gd501")
+id = 875
+baseHP = 75
+baseAttack = 80
+baseDefense = 110
+baseSpeed = 50
+baseSpAttack = 65
+baseSpDefense = 90
+types = Array[int]([16, 16])
+catchRate = 60
+expYield = 165
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([248, 0, 0])
+categoryName = "Penguin"
+speciesName = "Eiscue"
+cryID = ExtResource("3_my7o8")
+natDexNum = 875
+height = 1.4
+weight = 89.0
+description = "It drifted in on the flow of ocean waters
+from a frigid place. It keeps its head
+iced constantly to make sure it stays
+nice and cold."
+bodyColor = 1
+frontNormal = ExtResource("6_rhvkl")
+frontShiny = ExtResource("7_jrina")
+backNormal = ExtResource("1_oqdfj")
+backShiny = ExtResource("2_eqaom")
+icon = ExtResource("8_lybd5")
+levelUpLearnset = Array[ExtResource("9_vjknc")]([SubResource("Resource_34siy"), SubResource("Resource_cboky"), SubResource("Resource_hq7kg"), SubResource("Resource_ivl2s"), SubResource("Resource_gud43"), SubResource("Resource_j2wsv"), SubResource("Resource_hvlvm"), SubResource("Resource_vo8ql"), SubResource("Resource_xhyka"), SubResource("Resource_7ug4s"), SubResource("Resource_8h2gy"), SubResource("Resource_ae8js")])
+formSpeciesIDTable = Array[int]([875, 1224])
+formChangeTable = Array[ExtResource("5_458n2")]([SubResource("Resource_v23ng"), SubResource("Resource_1abdc"), SubResource("Resource_237dv"), SubResource("Resource_nknlw")])

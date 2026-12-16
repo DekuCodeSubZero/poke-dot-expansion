@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://barekqy027nro"]
+
+[ext_resource type="Texture2D" uid="uid://dtkopiehjivw5" path="res://graphics/pokemon/gligar/back.png" id="1_7xqyh"]
+[ext_resource type="Texture2D" uid="uid://e4j6t5ttwwxu" path="res://graphics/pokemon/gligar/back_shiny.png" id="2_58nj2"]
+[ext_resource type="AudioStream" uid="uid://cjqbkygbdkyut" path="res://sfx/se/cries/gligar.wav" id="3_7v3sh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vyugl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ngcuv"]
+[ext_resource type="Texture2D" uid="uid://cwtbsnaot0ogg" path="res://graphics/pokemon/gligar/front.png" id="6_n3i5k"]
+[ext_resource type="Texture2D" uid="uid://c3ssyxkfxby3x" path="res://graphics/pokemon/gligar/front_shiny.png" id="7_dii1p"]
+[ext_resource type="Texture2D" uid="uid://b7ya860fqieuf" path="res://graphics/pokemon/gligar/icon.png" id="8_ldw72"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vwx4r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_no4jv"]
+
+[sub_resource type="Resource" id="Resource_andc7"]
+script = ExtResource("4_vyugl")
+metodo = 1
+especieDestino = 472
+
+[sub_resource type="Resource" id="Resource_4d67b"]
+script = ExtResource("4_vyugl")
+metodo = 3
+param = 493
+especieDestino = 472
+
+[sub_resource type="Resource" id="Resource_bkrig"]
+script = ExtResource("9_vwx4r")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_dnstr"]
+script = ExtResource("9_vwx4r")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_gfvik"]
+script = ExtResource("9_vwx4r")
+nivel = 7
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_awcur"]
+script = ExtResource("9_vwx4r")
+nivel = 10
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_manee"]
+script = ExtResource("9_vwx4r")
+nivel = 13
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_p22wk"]
+script = ExtResource("9_vwx4r")
+nivel = 16
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_itpth"]
+script = ExtResource("9_vwx4r")
+nivel = 19
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_88e18"]
+script = ExtResource("9_vwx4r")
+nivel = 22
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_20lpw"]
+script = ExtResource("9_vwx4r")
+nivel = 27
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_vn31a"]
+script = ExtResource("9_vwx4r")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_0yxwd"]
+script = ExtResource("9_vwx4r")
+nivel = 35
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_665tm"]
+script = ExtResource("9_vwx4r")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_rnbcy"]
+script = ExtResource("9_vwx4r")
+nivel = 45
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_xigu1"]
+script = ExtResource("9_vwx4r")
+nivel = 50
+moveID = 14
+
+[resource]
+script = ExtResource("10_no4jv")
+id = 207
+baseHP = 65
+baseAttack = 75
+baseDefense = 105
+baseSpeed = 85
+baseSpAttack = 35
+baseSpDefense = 65
+types = Array[int]([5, 3])
+catchRate = 60
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([52, 8, 17])
+categoryName = "Fly Scorpion"
+speciesName = "Gligar"
+cryID = ExtResource("3_7v3sh")
+natDexNum = 207
+height = 1.1
+weight = 64.8
+description = "It glides without making a single sound.
+It grasps the face of its foe using its
+hind and large front claws, then stabs
+with its poison barb."
+bodyColor = 6
+frontNormal = ExtResource("6_n3i5k")
+frontShiny = ExtResource("7_dii1p")
+backNormal = ExtResource("1_7xqyh")
+backShiny = ExtResource("2_58nj2")
+icon = ExtResource("8_ldw72")
+levelUpLearnset = Array[ExtResource("9_vwx4r")]([SubResource("Resource_bkrig"), SubResource("Resource_dnstr"), SubResource("Resource_gfvik"), SubResource("Resource_awcur"), SubResource("Resource_manee"), SubResource("Resource_p22wk"), SubResource("Resource_itpth"), SubResource("Resource_88e18"), SubResource("Resource_20lpw"), SubResource("Resource_vn31a"), SubResource("Resource_0yxwd"), SubResource("Resource_665tm"), SubResource("Resource_rnbcy"), SubResource("Resource_xigu1")])
+evolutions = Array[ExtResource("4_vyugl")]([SubResource("Resource_andc7"), SubResource("Resource_4d67b")])

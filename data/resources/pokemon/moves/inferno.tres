@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://2gm8pk0i4hcv"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_xatdv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0dscd"]
+
+[sub_resource type="Resource" id="Resource_n40rm"]
+script = ExtResource("1_xatdv")
+moveEffect = 3
+chance = 100
+
+[resource]
+script = ExtResource("2_0dscd")
+id = 517
+moveName = "Inferno"
+description = "Powerful and sure to inflict
+a burn, but inaccurate."
+type = 11
+category = 2
+power = 100
+accuracy = 50
+additionalEffects = Array[ExtResource("1_xatdv")]([SubResource("Resource_n40rm")])

@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c00dpbkaj1kmh"]
+
+[ext_resource type="Texture2D" uid="uid://c2n6wxdgn81ow" path="res://graphics/pokemon/okidogi/back.png" id="1_lm1uh"]
+[ext_resource type="Texture2D" uid="uid://c1dhyb505qiv8" path="res://graphics/pokemon/okidogi/back_shiny.png" id="2_hc83k"]
+[ext_resource type="AudioStream" uid="uid://1xcq68437x4u" path="res://sfx/se/cries/okidogi.wav" id="3_68dkb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8uyar"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q64bt"]
+[ext_resource type="Texture2D" uid="uid://wxlsyjoqgf2c" path="res://graphics/pokemon/okidogi/front.png" id="6_etr8h"]
+[ext_resource type="Texture2D" uid="uid://cv6cmqtlkp16t" path="res://graphics/pokemon/okidogi/front_shiny.png" id="7_1jltc"]
+[ext_resource type="Texture2D" uid="uid://caurdpoo3c43v" path="res://graphics/pokemon/okidogi/icon.png" id="8_1xtat"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eu8en"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_w2awp"]
+
+[sub_resource type="Resource" id="Resource_cdknp"]
+script = ExtResource("9_eu8en")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1ptq5"]
+script = ExtResource("9_eu8en")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_5tacq"]
+script = ExtResource("9_eu8en")
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_htua3"]
+script = ExtResource("9_eu8en")
+nivel = 8
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_b36kv"]
+script = ExtResource("9_eu8en")
+nivel = 16
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_xn1bf"]
+script = ExtResource("9_eu8en")
+nivel = 24
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_327r8"]
+script = ExtResource("9_eu8en")
+nivel = 32
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_ukxyq"]
+script = ExtResource("9_eu8en")
+nivel = 40
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_rxifl"]
+script = ExtResource("9_eu8en")
+nivel = 48
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_skbyj"]
+script = ExtResource("9_eu8en")
+nivel = 56
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_1ejqw"]
+script = ExtResource("9_eu8en")
+nivel = 64
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_l1y5g"]
+script = ExtResource("9_eu8en")
+nivel = 72
+moveID = 416
+
+[resource]
+script = ExtResource("10_w2awp")
+id = 1413
+baseHP = 88
+baseAttack = 128
+baseDefense = 115
+baseSpeed = 80
+baseSpAttack = 58
+baseSpDefense = 86
+types = Array[int]([4, 2])
+catchRate = 3
+expYield = 278
+evYieldAttack = 3
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([305, 0, 275])
+categoryName = "Retainer"
+speciesName = "Okidogi"
+cryID = ExtResource("3_68dkb")
+natDexNum = 1413
+height = 1.8
+weight = 92.0
+description = "After all its muscles were stimulated
+by the toxic chain around its neck,
+Okidogi transformed and gained
+a powerful physique."
+bodyColor = 4
+frontNormal = ExtResource("6_etr8h")
+frontShiny = ExtResource("7_1jltc")
+backNormal = ExtResource("1_lm1uh")
+backShiny = ExtResource("2_hc83k")
+icon = ExtResource("8_1xtat")
+frontPicYOffset = 2
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_eu8en")]([SubResource("Resource_cdknp"), SubResource("Resource_1ptq5"), SubResource("Resource_5tacq"), SubResource("Resource_htua3"), SubResource("Resource_b36kv"), SubResource("Resource_xn1bf"), SubResource("Resource_327r8"), SubResource("Resource_ukxyq"), SubResource("Resource_rxifl"), SubResource("Resource_skbyj"), SubResource("Resource_1ejqw"), SubResource("Resource_l1y5g")])
+isSubLegendary = true

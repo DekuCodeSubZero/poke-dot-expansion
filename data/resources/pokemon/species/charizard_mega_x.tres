@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0wgcexeqtd60"]
+
+[ext_resource type="Texture2D" uid="uid://c06s7fx0tq7ts" path="res://graphics/pokemon/charizard/mega_x/back.png" id="1_0yjlu"]
+[ext_resource type="Texture2D" uid="uid://cda7x6x2gea4k" path="res://graphics/pokemon/charizard/mega_x/back_shiny.png" id="2_mnpge"]
+[ext_resource type="AudioStream" uid="uid://djy3x6omy0ort" path="res://sfx/se/cries/charizard_mega_x.wav" id="3_rbvjh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_j2sxo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3uigx"]
+[ext_resource type="Texture2D" uid="uid://d35o4ceddddni" path="res://graphics/pokemon/charizard/mega_x/front.png" id="6_dtxxd"]
+[ext_resource type="Texture2D" uid="uid://crmpg223v4uv0" path="res://graphics/pokemon/charizard/mega_x/front_shiny.png" id="7_dlv72"]
+[ext_resource type="Texture2D" uid="uid://b8cjvdeqmej32" path="res://graphics/pokemon/charizard/mega_x/icon.png" id="8_lfrb7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7itu7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lc2q1"]
+
+[sub_resource type="Resource" id="Resource_citw3"]
+script = ExtResource("5_3uigx")
+metodo = 14
+especieDestino = 907
+item = 293
+
+[sub_resource type="Resource" id="Resource_5ph8g"]
+script = ExtResource("5_3uigx")
+metodo = 14
+especieDestino = 908
+item = 294
+
+[sub_resource type="Resource" id="Resource_pficp"]
+script = ExtResource("5_3uigx")
+metodo = 20
+especieDestino = 1491
+
+[sub_resource type="Resource" id="Resource_7ipvf"]
+script = ExtResource("5_3uigx")
+metodo = 5
+especieDestino = 6
+
+[sub_resource type="Resource" id="Resource_ts0bi"]
+script = ExtResource("5_3uigx")
+metodo = 7
+especieDestino = 6
+
+[sub_resource type="Resource" id="Resource_0amdn"]
+script = ExtResource("9_7itu7")
+nivel = 0
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_r3j53"]
+script = ExtResource("9_7itu7")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_m5lt1"]
+script = ExtResource("9_7itu7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6yf4j"]
+script = ExtResource("9_7itu7")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_fbqbw"]
+script = ExtResource("9_7itu7")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_tuvpg"]
+script = ExtResource("9_7itu7")
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_20i1w"]
+script = ExtResource("9_7itu7")
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_towvx"]
+script = ExtResource("9_7itu7")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_stunk"]
+script = ExtResource("9_7itu7")
+nivel = 19
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_p5vsf"]
+script = ExtResource("9_7itu7")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_l1em2"]
+script = ExtResource("9_7itu7")
+nivel = 30
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_ob250"]
+script = ExtResource("9_7itu7")
+nivel = 39
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_v0kgs"]
+script = ExtResource("9_7itu7")
+nivel = 46
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_wbob7"]
+script = ExtResource("9_7itu7")
+nivel = 54
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_fclk6"]
+script = ExtResource("9_7itu7")
+nivel = 62
+moveID = 394
+
+[resource]
+script = ExtResource("10_lc2q1")
+id = 907
+baseHP = 78
+baseAttack = 130
+baseDefense = 111
+baseSpeed = 100
+baseSpAttack = 130
+baseSpDefense = 85
+types = Array[int]([11, 17])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([181, 181, 181])
+categoryName = "Flame"
+speciesName = "Charizard"
+cryID = ExtResource("3_rbvjh")
+natDexNum = 6
+height = 1.7
+weight = 110.5
+description = "The overwhelming power that fills its
+entire body causes it to turn black
+and creates intense blue flames."
+bodyColor = 4
+frontNormal = ExtResource("6_dtxxd")
+frontShiny = ExtResource("7_dlv72")
+backNormal = ExtResource("1_0yjlu")
+backShiny = ExtResource("2_mnpge")
+icon = ExtResource("8_lfrb7")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_7itu7")]([SubResource("Resource_0amdn"), SubResource("Resource_r3j53"), SubResource("Resource_m5lt1"), SubResource("Resource_6yf4j"), SubResource("Resource_fbqbw"), SubResource("Resource_tuvpg"), SubResource("Resource_20i1w"), SubResource("Resource_towvx"), SubResource("Resource_stunk"), SubResource("Resource_p5vsf"), SubResource("Resource_l1em2"), SubResource("Resource_ob250"), SubResource("Resource_v0kgs"), SubResource("Resource_wbob7"), SubResource("Resource_fclk6")])
+formSpeciesIDTable = Array[int]([6, 907, 908, 1491])
+formChangeTable = Array[ExtResource("5_3uigx")]([SubResource("Resource_citw3"), SubResource("Resource_5ph8g"), SubResource("Resource_pficp"), SubResource("Resource_7ipvf"), SubResource("Resource_ts0bi")])
+isMegaEvolution = true

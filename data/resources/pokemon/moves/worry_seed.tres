@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dppwhj7fbhri4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_w4e3r"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ne8qu"]
+
+[sub_resource type="Resource" id="Resource_lnphh"]
+script = ExtResource("1_w4e3r")
+moveEffect = 93
+
+[resource]
+script = ExtResource("2_ne8qu")
+id = 388
+moveName = "Worry Seed"
+description = "Plants a seed on the foe
+giving it Insomnia."
+effect = 95
+type = 13
+category = 3
+pp = 10
+zMoveValue = 14
+magicCoatAffected = true
+overwriteAbility = 15
+additionalEffects = Array[ExtResource("1_w4e3r")]([SubResource("Resource_lnphh")])

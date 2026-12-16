@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://jfr14vkj02et"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5j5mh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_3s1sm"]
+
+[sub_resource type="Resource" id="Resource_717fb"]
+script = ExtResource("1_5j5mh")
+moveEffect = 16
+chance = 100
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_3s1sm")
+id = 196
+moveName = "Icy Wind"
+description = "A chilling attack that
+lowers the foes' Speed."
+type = 16
+category = 2
+power = 55
+accuracy = 95
+target = 4
+pp = 15
+windMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_5j5mh")]([SubResource("Resource_717fb")])

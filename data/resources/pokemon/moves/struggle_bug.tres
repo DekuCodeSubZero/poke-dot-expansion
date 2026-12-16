@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cchc83c5us384"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ka60d"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_db68v"]
+
+[sub_resource type="Resource" id="Resource_f5ai8"]
+script = ExtResource("1_ka60d")
+moveEffect = 16
+chance = 100
+stageSpAtk = -1
+
+[resource]
+script = ExtResource("2_db68v")
+id = 522
+moveName = "Struggle Bug"
+description = "Resisting, the user attacks
+the foes. Lowers Sp. Atk."
+type = 7
+category = 2
+power = 50
+target = 4
+pp = 20
+additionalEffects = Array[ExtResource("1_ka60d")]([SubResource("Resource_f5ai8")])

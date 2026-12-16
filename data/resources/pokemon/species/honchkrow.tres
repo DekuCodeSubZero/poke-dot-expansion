@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dbkg5hddnohrh"]
+
+[ext_resource type="Texture2D" uid="uid://cmi2ebvxffhhd" path="res://graphics/pokemon/honchkrow/back.png" id="1_sl8p4"]
+[ext_resource type="Texture2D" uid="uid://dbvk2mqbmeqsy" path="res://graphics/pokemon/honchkrow/back_shiny.png" id="2_kdeaj"]
+[ext_resource type="AudioStream" uid="uid://dj23vy17gldyr" path="res://sfx/se/cries/honchkrow.wav" id="3_eg4lx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_65wtm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jwxmg"]
+[ext_resource type="Texture2D" uid="uid://b4jgxgpajejns" path="res://graphics/pokemon/honchkrow/front.png" id="6_fhjeh"]
+[ext_resource type="Texture2D" uid="uid://d3hcbvoiccyhf" path="res://graphics/pokemon/honchkrow/front_shiny.png" id="7_gn7gh"]
+[ext_resource type="Texture2D" uid="uid://bp41wi1funxhh" path="res://graphics/pokemon/honchkrow/icon.png" id="8_jaubo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wabdo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_keleq"]
+
+[sub_resource type="Resource" id="Resource_xyi2x"]
+script = ExtResource("9_wabdo")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_4omjo"]
+script = ExtResource("9_wabdo")
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_nmfr0"]
+script = ExtResource("9_wabdo")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_jb5xi"]
+script = ExtResource("9_wabdo")
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_jskuf"]
+script = ExtResource("9_wabdo")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_jpvgl"]
+script = ExtResource("9_wabdo")
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_sh1pi"]
+script = ExtResource("9_wabdo")
+nivel = 25
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_f6fgq"]
+script = ExtResource("9_wabdo")
+nivel = 35
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_n1e8n"]
+script = ExtResource("9_wabdo")
+nivel = 45
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_1nl2x"]
+script = ExtResource("9_wabdo")
+nivel = 55
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_6o7x4"]
+script = ExtResource("9_wabdo")
+nivel = 65
+moveID = 820
+
+[resource]
+script = ExtResource("10_keleq")
+id = 430
+baseHP = 100
+baseAttack = 125
+baseDefense = 52
+baseSpeed = 71
+baseSpAttack = 105
+baseSpDefense = 52
+types = Array[int]([18, 3])
+catchRate = 30
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([15, 105, 153])
+categoryName = "Big Boss"
+speciesName = "Honchkrow"
+cryID = ExtResource("3_eg4lx")
+natDexNum = 430
+height = 0.9
+weight = 27.3
+description = "Becoming active at night, it is known
+to swarm with numerous Murkrow in tow.
+It is said that it never forgives the
+mistakes of its cronies."
+bodyColor = 4
+frontNormal = ExtResource("6_fhjeh")
+frontShiny = ExtResource("7_gn7gh")
+backNormal = ExtResource("1_sl8p4")
+backShiny = ExtResource("2_kdeaj")
+icon = ExtResource("8_jaubo")
+frontPicYOffset = 6
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_wabdo")]([SubResource("Resource_xyi2x"), SubResource("Resource_4omjo"), SubResource("Resource_nmfr0"), SubResource("Resource_jb5xi"), SubResource("Resource_jskuf"), SubResource("Resource_jpvgl"), SubResource("Resource_sh1pi"), SubResource("Resource_f6fgq"), SubResource("Resource_n1e8n"), SubResource("Resource_1nl2x"), SubResource("Resource_6o7x4")])

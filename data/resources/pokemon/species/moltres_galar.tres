@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://utik158b8y8a"]
+
+[ext_resource type="Texture2D" uid="uid://dlitfsmj8mrpn" path="res://graphics/pokemon/moltres/galar/back.png" id="1_5g6e1"]
+[ext_resource type="Texture2D" uid="uid://bp44g8nybcxlf" path="res://graphics/pokemon/moltres/galar/back_shiny.png" id="2_3uho8"]
+[ext_resource type="AudioStream" uid="uid://oa6ce66hoq6f" path="res://sfx/se/cries/moltres.wav" id="3_ohrrl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4rx4p"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tpx5l"]
+[ext_resource type="Texture2D" uid="uid://cte6fc3b2jp7l" path="res://graphics/pokemon/moltres/galar/front.png" id="6_ty8ra"]
+[ext_resource type="Texture2D" uid="uid://bd7srt0sdc8sx" path="res://graphics/pokemon/moltres/galar/front_shiny.png" id="7_cqafg"]
+[ext_resource type="Texture2D" uid="uid://dn1k7h7lhkvd5" path="res://graphics/pokemon/moltres/galar/icon.png" id="8_goxkb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5j3lw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ibfw1"]
+
+[sub_resource type="Resource" id="Resource_m58rg"]
+script = ExtResource("9_5j3lw")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_txd1o"]
+script = ExtResource("9_5j3lw")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_sd6rs"]
+script = ExtResource("9_5j3lw")
+nivel = 5
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_fy8dy"]
+script = ExtResource("9_5j3lw")
+nivel = 10
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_dnsau"]
+script = ExtResource("9_5j3lw")
+nivel = 15
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_tjpv8"]
+script = ExtResource("9_5j3lw")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_t2g2l"]
+script = ExtResource("9_5j3lw")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_fjwsf"]
+script = ExtResource("9_5j3lw")
+nivel = 30
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_dxpdq"]
+script = ExtResource("9_5j3lw")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_xsjgu"]
+script = ExtResource("9_5j3lw")
+nivel = 40
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_0anxe"]
+script = ExtResource("9_5j3lw")
+nivel = 45
+moveID = 750
+
+[sub_resource type="Resource" id="Resource_2kqj6"]
+script = ExtResource("9_5j3lw")
+nivel = 50
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_se77k"]
+script = ExtResource("9_5j3lw")
+nivel = 55
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_htaa6"]
+script = ExtResource("9_5j3lw")
+nivel = 60
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_k720t"]
+script = ExtResource("9_5j3lw")
+nivel = 65
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_8rn63"]
+script = ExtResource("9_5j3lw")
+nivel = 70
+moveID = 143
+
+[resource]
+script = ExtResource("10_ibfw1")
+id = 984
+baseHP = 90
+baseAttack = 85
+baseDefense = 90
+baseSpeed = 90
+baseSpAttack = 100
+baseSpDefense = 125
+types = Array[int]([18, 3])
+catchRate = 3
+expYield = 290
+evYieldSpDefense = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([201, 0, 0])
+categoryName = "Malevolent"
+speciesName = "Moltres"
+cryID = ExtResource("3_ohrrl")
+natDexNum = 146
+height = 2.0
+weight = 66.0
+description = "This Pokémon's sinister, flame-like aura
+will consume the spirit of any creature
+it hits. Victims become burned-out
+shadows of themselves."
+frontNormal = ExtResource("6_ty8ra")
+frontShiny = ExtResource("7_cqafg")
+backNormal = ExtResource("1_5g6e1")
+backShiny = ExtResource("2_3uho8")
+icon = ExtResource("8_goxkb")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_5j3lw")]([SubResource("Resource_m58rg"), SubResource("Resource_txd1o"), SubResource("Resource_sd6rs"), SubResource("Resource_fy8dy"), SubResource("Resource_dnsau"), SubResource("Resource_tjpv8"), SubResource("Resource_t2g2l"), SubResource("Resource_fjwsf"), SubResource("Resource_dxpdq"), SubResource("Resource_xsjgu"), SubResource("Resource_0anxe"), SubResource("Resource_2kqj6"), SubResource("Resource_se77k"), SubResource("Resource_htaa6"), SubResource("Resource_k720t"), SubResource("Resource_8rn63")])
+formSpeciesIDTable = Array[int]([146, 984])
+isSubLegendary = true
+isGalarianForm = true

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://utoqrh13b55"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_7m6fm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6c1ot"]
+
+[sub_resource type="Resource" id="Resource_mfeyp"]
+script = ExtResource("1_7m6fm")
+moveEffect = 15
+stageAtk = 1
+stageDef = 1
+stageSpAtk = 1
+stageSpDef = 1
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_6c1ot")
+id = 703
+moveName = "Clangorous Soul"
+description = "The user uses some of its
+HP to raise all its stats."
+effect = 237
+type = 17
+category = 3
+accuracy = 0
+target = 5
+ignoresProtect = true
+snatchAffected = true
+soundMove = true
+danceMove = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_7m6fm")]([SubResource("Resource_mfeyp")])

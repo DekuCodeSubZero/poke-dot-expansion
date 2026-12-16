@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyk2pvj12j1a7"]
+
+[ext_resource type="Texture2D" uid="uid://cmy3wt3f2tqmm" path="res://graphics/pokemon/grookey/back.png" id="1_qdbrx"]
+[ext_resource type="Texture2D" uid="uid://tqtpumiitqy0" path="res://graphics/pokemon/grookey/back_shiny.png" id="2_fwaom"]
+[ext_resource type="AudioStream" uid="uid://nh8tcka3j2v7" path="res://sfx/se/cries/grookey.wav" id="3_vbtkg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jq8dp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m4gtd"]
+[ext_resource type="Texture2D" uid="uid://colwq50k3exp8" path="res://graphics/pokemon/grookey/front.png" id="6_wq4no"]
+[ext_resource type="Texture2D" uid="uid://b8asiu712a83b" path="res://graphics/pokemon/grookey/front_shiny.png" id="7_dmocb"]
+[ext_resource type="Texture2D" uid="uid://byqr13nkfoia4" path="res://graphics/pokemon/grookey/icon.png" id="8_4y68b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vpgy1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3jj8u"]
+
+[sub_resource type="Resource" id="Resource_1apj8"]
+script = ExtResource("4_jq8dp")
+metodo = 1
+param = 16
+especieDestino = 811
+
+[sub_resource type="Resource" id="Resource_d01ak"]
+script = ExtResource("9_vpgy1")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_52s1k"]
+script = ExtResource("9_vpgy1")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gyqq8"]
+script = ExtResource("9_vpgy1")
+nivel = 6
+moveID = 713
+
+[sub_resource type="Resource" id="Resource_vpmro"]
+script = ExtResource("9_vpgy1")
+nivel = 8
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_mdls3"]
+script = ExtResource("9_vpgy1")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_oertj"]
+script = ExtResource("9_vpgy1")
+nivel = 17
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_aynrm"]
+script = ExtResource("9_vpgy1")
+nivel = 20
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_gw2yb"]
+script = ExtResource("9_vpgy1")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_2s7wn"]
+script = ExtResource("9_vpgy1")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_5upgl"]
+script = ExtResource("9_vpgy1")
+nivel = 32
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_nqnsl"]
+script = ExtResource("9_vpgy1")
+nivel = 36
+moveID = 283
+
+[resource]
+script = ExtResource("10_3jj8u")
+id = 810
+baseHP = 50
+baseAttack = 65
+baseDefense = 50
+baseSpeed = 65
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 62
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 229])
+categoryName = "Chimp"
+speciesName = "Grookey"
+cryID = ExtResource("3_vbtkg")
+natDexNum = 810
+height = 0.3
+weight = 5.0
+description = "When it uses its special stick to strike up
+a beat, the sound waves produced carry
+revitalizing energy to the plants and
+flowers in the area."
+bodyColor = 3
+frontNormal = ExtResource("6_wq4no")
+frontShiny = ExtResource("7_dmocb")
+backNormal = ExtResource("1_qdbrx")
+backShiny = ExtResource("2_fwaom")
+icon = ExtResource("8_4y68b")
+frontPicYOffset = 12
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_vpgy1")]([SubResource("Resource_d01ak"), SubResource("Resource_52s1k"), SubResource("Resource_gyqq8"), SubResource("Resource_vpmro"), SubResource("Resource_mdls3"), SubResource("Resource_oertj"), SubResource("Resource_aynrm"), SubResource("Resource_gw2yb"), SubResource("Resource_2s7wn"), SubResource("Resource_5upgl"), SubResource("Resource_nqnsl")])
+evolutions = Array[ExtResource("4_jq8dp")]([SubResource("Resource_1apj8")])

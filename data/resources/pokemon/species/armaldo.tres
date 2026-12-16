@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b21ftyctywjkk"]
+
+[ext_resource type="Texture2D" uid="uid://dvq4d52yogkyk" path="res://graphics/pokemon/armaldo/back.png" id="1_pofkt"]
+[ext_resource type="Texture2D" uid="uid://dqg2hmxwl7rtc" path="res://graphics/pokemon/armaldo/back_shiny.png" id="2_ys12h"]
+[ext_resource type="AudioStream" uid="uid://2ys2rw1u81vx" path="res://sfx/se/cries/armaldo.wav" id="3_l4g5b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_53o60"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ka3ua"]
+[ext_resource type="Texture2D" uid="uid://cahd2lyej30w1" path="res://graphics/pokemon/armaldo/front.png" id="6_16ya7"]
+[ext_resource type="Texture2D" uid="uid://chrmpfcif4ssf" path="res://graphics/pokemon/armaldo/front_shiny.png" id="7_ovkir"]
+[ext_resource type="Texture2D" uid="uid://devqp8nov514v" path="res://graphics/pokemon/armaldo/icon.png" id="8_4sx3w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bqxq0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s3svj"]
+
+[sub_resource type="Resource" id="Resource_fy4h6"]
+script = ExtResource("9_bqxq0")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_pxeq2"]
+script = ExtResource("9_bqxq0")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_etb4v"]
+script = ExtResource("9_bqxq0")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_b4y7k"]
+script = ExtResource("9_bqxq0")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_hm67a"]
+script = ExtResource("9_bqxq0")
+nivel = 12
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_5ky70"]
+script = ExtResource("9_bqxq0")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ocdbr"]
+script = ExtResource("9_bqxq0")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_s1piv"]
+script = ExtResource("9_bqxq0")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_86qwh"]
+script = ExtResource("9_bqxq0")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_bwo1w"]
+script = ExtResource("9_bqxq0")
+nivel = 32
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_fvuba"]
+script = ExtResource("9_bqxq0")
+nivel = 36
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_vr15e"]
+script = ExtResource("9_bqxq0")
+nivel = 43
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_v48wu"]
+script = ExtResource("9_bqxq0")
+nivel = 48
+moveID = 404
+
+[resource]
+script = ExtResource("10_s3svj")
+id = 348
+baseHP = 75
+baseAttack = 125
+baseDefense = 100
+baseSpeed = 45
+baseSpAttack = 70
+baseSpDefense = 80
+types = Array[int]([6, 7])
+catchRate = 45
+expYield = 173
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([4, 0, 33])
+categoryName = "Plate"
+speciesName = "Armaldo"
+cryID = ExtResource("3_l4g5b")
+natDexNum = 348
+height = 1.5
+weight = 68.2
+description = "Armaldo usually lives on land. However,
+when it hunts for prey, it dives beneath
+the ocean. It swims around using its two
+large wings."
+bodyColor = 7
+frontNormal = ExtResource("6_16ya7")
+frontShiny = ExtResource("7_ovkir")
+backNormal = ExtResource("1_pofkt")
+backShiny = ExtResource("2_ys12h")
+icon = ExtResource("8_4sx3w")
+levelUpLearnset = Array[ExtResource("9_bqxq0")]([SubResource("Resource_fy4h6"), SubResource("Resource_pxeq2"), SubResource("Resource_etb4v"), SubResource("Resource_b4y7k"), SubResource("Resource_hm67a"), SubResource("Resource_5ky70"), SubResource("Resource_ocdbr"), SubResource("Resource_s1piv"), SubResource("Resource_86qwh"), SubResource("Resource_bwo1w"), SubResource("Resource_fvuba"), SubResource("Resource_vr15e"), SubResource("Resource_v48wu")])

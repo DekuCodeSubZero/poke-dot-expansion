@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://f3v81fdv3piu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_py3v2"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_j2bhc"]
+
+[sub_resource type="Resource" id="Resource_mnij1"]
+script = ExtResource("1_py3v2")
+moveEffect = 15
+stageAtk = 7
+
+[resource]
+script = ExtResource("2_j2bhc")
+id = 187
+moveName = "Belly Drum"
+description = "Maximizes Attack while
+sacrificing half the max HP."
+effect = 83
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 6
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_py3v2")]([SubResource("Resource_mnij1")])

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dl33ouyg2k2en"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l65p2"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jva8l"]
+
+[sub_resource type="Resource" id="Resource_kys17"]
+script = ExtResource("1_l65p2")
+moveEffect = 23
+selfTarget = true
+
+[resource]
+script = ExtResource("2_jva8l")
+id = 790
+moveName = "Glaive Rush"
+description = "Foe attacks next turn can't
+miss and do double damage."
+type = 17
+power = 120
+makesContact = true
+additionalEffects = Array[ExtResource("1_l65p2")]([SubResource("Resource_kys17")])

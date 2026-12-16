@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8dwb6op5yi1f"]
+
+[ext_resource type="Texture2D" uid="uid://c6q53eocotihh" path="res://graphics/pokemon/muk/back.png" id="1_1ioiw"]
+[ext_resource type="Texture2D" uid="uid://cvjv2igrrnmeq" path="res://graphics/pokemon/muk/back_shiny.png" id="2_d0s7c"]
+[ext_resource type="AudioStream" uid="uid://f1tud6kkmmqk" path="res://sfx/se/cries/muk.wav" id="3_51ikh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v1um7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1ejpa"]
+[ext_resource type="Texture2D" uid="uid://c1rrtjaxonb6o" path="res://graphics/pokemon/muk/front.png" id="6_exd1v"]
+[ext_resource type="Texture2D" uid="uid://tf0p0xykbwjb" path="res://graphics/pokemon/muk/front_shiny.png" id="7_v1iib"]
+[ext_resource type="Texture2D" uid="uid://b2sjbxv7r5vup" path="res://graphics/pokemon/muk/icon.png" id="8_u8rfb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sj32f"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v84ql"]
+
+[sub_resource type="Resource" id="Resource_rilj7"]
+script = ExtResource("9_sj32f")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_pga5o"]
+script = ExtResource("9_sj32f")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_orrw5"]
+script = ExtResource("9_sj32f")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_0jqll"]
+script = ExtResource("9_sj32f")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_ocq07"]
+script = ExtResource("9_sj32f")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_csmt5"]
+script = ExtResource("9_sj32f")
+nivel = 15
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_mbws4"]
+script = ExtResource("9_sj32f")
+nivel = 18
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_b3lg1"]
+script = ExtResource("9_sj32f")
+nivel = 21
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_tkcf1"]
+script = ExtResource("9_sj32f")
+nivel = 26
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_f2oed"]
+script = ExtResource("9_sj32f")
+nivel = 29
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_ror4h"]
+script = ExtResource("9_sj32f")
+nivel = 32
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_3a81d"]
+script = ExtResource("9_sj32f")
+nivel = 37
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_76alt"]
+script = ExtResource("9_sj32f")
+nivel = 40
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_4w5b0"]
+script = ExtResource("9_sj32f")
+nivel = 46
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_1cvji"]
+script = ExtResource("9_sj32f")
+nivel = 52
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_ctcbk"]
+script = ExtResource("9_sj32f")
+nivel = 57
+moveID = 262
+
+[resource]
+script = ExtResource("10_v84ql")
+id = 89
+baseHP = 105
+baseAttack = 105
+baseDefense = 75
+baseSpeed = 50
+baseSpAttack = 65
+types = Array[int]([4, 4])
+catchRate = 75
+evYieldHP = 1
+evYieldAttack = 1
+itemRare = 487
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([1, 60, 143])
+categoryName = "Sludge"
+speciesName = "Muk"
+cryID = ExtResource("3_51ikh")
+natDexNum = 89
+height = 1.2
+weight = 30.0
+description = "It prefers warm and humid habitats.
+In the summertime, the toxic substances
+in its body intensify, making Muk reek like
+putrid kitchen garbage."
+bodyColor = 6
+frontNormal = ExtResource("6_exd1v")
+frontShiny = ExtResource("7_v1iib")
+backNormal = ExtResource("1_1ioiw")
+backShiny = ExtResource("2_d0s7c")
+icon = ExtResource("8_u8rfb")
+levelUpLearnset = Array[ExtResource("9_sj32f")]([SubResource("Resource_rilj7"), SubResource("Resource_pga5o"), SubResource("Resource_orrw5"), SubResource("Resource_0jqll"), SubResource("Resource_ocq07"), SubResource("Resource_csmt5"), SubResource("Resource_mbws4"), SubResource("Resource_b3lg1"), SubResource("Resource_tkcf1"), SubResource("Resource_f2oed"), SubResource("Resource_ror4h"), SubResource("Resource_3a81d"), SubResource("Resource_76alt"), SubResource("Resource_4w5b0"), SubResource("Resource_1cvji"), SubResource("Resource_ctcbk")])
+formSpeciesIDTable = Array[int]([89, 971])

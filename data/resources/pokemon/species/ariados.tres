@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxwpov6gu0goh"]
+
+[ext_resource type="Texture2D" uid="uid://fjabjvlxaakh" path="res://graphics/pokemon/ariados/back.png" id="1_8poue"]
+[ext_resource type="Texture2D" uid="uid://c0x1hoonxee0q" path="res://graphics/pokemon/ariados/back_shiny.png" id="2_kndct"]
+[ext_resource type="AudioStream" uid="uid://dw563jg15nplx" path="res://sfx/se/cries/ariados.wav" id="3_qym4h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_psn5t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7r6xd"]
+[ext_resource type="Texture2D" uid="uid://bn8ld4ek57djt" path="res://graphics/pokemon/ariados/front.png" id="6_6mhsg"]
+[ext_resource type="Texture2D" uid="uid://bq7ah7i54n4sr" path="res://graphics/pokemon/ariados/front_shiny.png" id="7_gfmis"]
+[ext_resource type="Texture2D" uid="uid://d3c16kkjgrck0" path="res://graphics/pokemon/ariados/icon.png" id="8_3d1s3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_whb2u"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bcb03"]
+
+[sub_resource type="Resource" id="Resource_tcfbs"]
+script = ExtResource("9_whb2u")
+nivel = 0
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_8tmv0"]
+script = ExtResource("9_whb2u")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_vd51s"]
+script = ExtResource("9_whb2u")
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_e613k"]
+script = ExtResource("9_whb2u")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_thxuv"]
+script = ExtResource("9_whb2u")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_0d0eh"]
+script = ExtResource("9_whb2u")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_mylqe"]
+script = ExtResource("9_whb2u")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_2ffnb"]
+script = ExtResource("9_whb2u")
+nivel = 8
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_f4cj3"]
+script = ExtResource("9_whb2u")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_olxbr"]
+script = ExtResource("9_whb2u")
+nivel = 15
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_eboff"]
+script = ExtResource("9_whb2u")
+nivel = 19
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_agdqd"]
+script = ExtResource("9_whb2u")
+nivel = 23
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ushxk"]
+script = ExtResource("9_whb2u")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_6fnha"]
+script = ExtResource("9_whb2u")
+nivel = 31
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_n5prq"]
+script = ExtResource("9_whb2u")
+nivel = 35
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_3tvb6"]
+script = ExtResource("9_whb2u")
+nivel = 41
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_q4xes"]
+script = ExtResource("9_whb2u")
+nivel = 46
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_4a2vy"]
+script = ExtResource("9_whb2u")
+nivel = 50
+moveID = 440
+
+[sub_resource type="Resource" id="Resource_q1msv"]
+script = ExtResource("9_whb2u")
+nivel = 54
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_wv1e6"]
+script = ExtResource("9_whb2u")
+nivel = 59
+moveID = 635
+
+[resource]
+script = ExtResource("10_bcb03")
+id = 168
+baseHP = 70
+baseAttack = 90
+baseDefense = 70
+baseSpeed = 40
+baseSpAttack = 60
+types = Array[int]([7, 4])
+catchRate = 90
+expYield = 140
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 15, 97])
+categoryName = "Long Leg"
+speciesName = "Ariados"
+cryID = ExtResource("3_qym4h")
+natDexNum = 168
+height = 1.1
+weight = 33.5
+description = "Its feet are tipped with tiny hooked claws
+that enable it to scuttle on ceilings and
+vertical walls. It constricts its foe with
+thin and strong silk webbing."
+frontNormal = ExtResource("6_6mhsg")
+frontShiny = ExtResource("7_gfmis")
+backNormal = ExtResource("1_8poue")
+backShiny = ExtResource("2_kndct")
+icon = ExtResource("8_3d1s3")
+levelUpLearnset = Array[ExtResource("9_whb2u")]([SubResource("Resource_tcfbs"), SubResource("Resource_8tmv0"), SubResource("Resource_vd51s"), SubResource("Resource_e613k"), SubResource("Resource_thxuv"), SubResource("Resource_0d0eh"), SubResource("Resource_mylqe"), SubResource("Resource_2ffnb"), SubResource("Resource_f4cj3"), SubResource("Resource_olxbr"), SubResource("Resource_eboff"), SubResource("Resource_agdqd"), SubResource("Resource_ushxk"), SubResource("Resource_6fnha"), SubResource("Resource_n5prq"), SubResource("Resource_3tvb6"), SubResource("Resource_q4xes"), SubResource("Resource_4a2vy"), SubResource("Resource_q1msv"), SubResource("Resource_wv1e6")])

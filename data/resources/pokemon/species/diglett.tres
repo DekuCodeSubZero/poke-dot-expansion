@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfam3onlqhik2"]
+
+[ext_resource type="Texture2D" uid="uid://dm4eg2o7kxanb" path="res://graphics/pokemon/diglett/back.png" id="1_tkmqi"]
+[ext_resource type="Texture2D" uid="uid://btvfgijg7iy82" path="res://graphics/pokemon/diglett/back_shiny.png" id="2_yh6p0"]
+[ext_resource type="AudioStream" uid="uid://bts0l0uhyig0g" path="res://sfx/se/cries/diglett.wav" id="3_34xgb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6wx58"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a361i"]
+[ext_resource type="Texture2D" uid="uid://b7pem3ihx5gpe" path="res://graphics/pokemon/diglett/front.png" id="6_w3wiy"]
+[ext_resource type="Texture2D" uid="uid://dgx70wl71c5l3" path="res://graphics/pokemon/diglett/front_shiny.png" id="7_c80kp"]
+[ext_resource type="Texture2D" uid="uid://ug87jdha73iu" path="res://graphics/pokemon/diglett/icon.png" id="8_abjck"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wa2ig"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gq2sv"]
+
+[sub_resource type="Resource" id="Resource_dsh2f"]
+script = ExtResource("4_6wx58")
+metodo = 1
+param = 26
+especieDestino = 51
+
+[sub_resource type="Resource" id="Resource_uyx3b"]
+script = ExtResource("9_wa2ig")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_m8nw8"]
+script = ExtResource("9_wa2ig")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_i0r8m"]
+script = ExtResource("9_wa2ig")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5h6sq"]
+script = ExtResource("9_wa2ig")
+nivel = 8
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7pt7x"]
+script = ExtResource("9_wa2ig")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_u3ou0"]
+script = ExtResource("9_wa2ig")
+nivel = 16
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_vqnvh"]
+script = ExtResource("9_wa2ig")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_40tfc"]
+script = ExtResource("9_wa2ig")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_0aw6y"]
+script = ExtResource("9_wa2ig")
+nivel = 28
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_e2lpo"]
+script = ExtResource("9_wa2ig")
+nivel = 32
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_ju2ty"]
+script = ExtResource("9_wa2ig")
+nivel = 36
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_ce5rl"]
+script = ExtResource("9_wa2ig")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_3reks"]
+script = ExtResource("9_wa2ig")
+nivel = 44
+moveID = 90
+
+[resource]
+script = ExtResource("10_gq2sv")
+id = 50
+baseHP = 10
+baseAttack = 55
+baseDefense = 25
+baseSpeed = 95
+baseSpDefense = 45
+types = Array[int]([5, 5])
+evYieldSpeed = 1
+itemRare = 433
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 71, 159])
+categoryName = "Mole"
+speciesName = "Diglett"
+cryID = ExtResource("3_34xgb")
+natDexNum = 50
+height = 0.2
+weight = 0.8
+description = "Diglett are raised in most farms.
+The reason is simple--wherever they
+burrow, the soil is left perfectly tilled
+for growing delicious crops."
+bodyColor = 5
+frontNormal = ExtResource("6_w3wiy")
+frontShiny = ExtResource("7_c80kp")
+backNormal = ExtResource("1_tkmqi")
+backShiny = ExtResource("2_yh6p0")
+icon = ExtResource("8_abjck")
+levelUpLearnset = Array[ExtResource("9_wa2ig")]([SubResource("Resource_uyx3b"), SubResource("Resource_m8nw8"), SubResource("Resource_i0r8m"), SubResource("Resource_5h6sq"), SubResource("Resource_7pt7x"), SubResource("Resource_u3ou0"), SubResource("Resource_vqnvh"), SubResource("Resource_40tfc"), SubResource("Resource_0aw6y"), SubResource("Resource_e2lpo"), SubResource("Resource_ju2ty"), SubResource("Resource_ce5rl"), SubResource("Resource_3reks")])
+evolutions = Array[ExtResource("4_6wx58")]([SubResource("Resource_dsh2f")])
+formSpeciesIDTable = Array[int]([50, 963])
+isTelekinesisBanned = true

@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bkl0vwgi0qtun"]
+
+[ext_resource type="Texture2D" uid="uid://d27tn1wnueytl" path="res://graphics/pokemon/mantyke/back.png" id="1_ddns0"]
+[ext_resource type="Texture2D" uid="uid://dhgtlgo1qael2" path="res://graphics/pokemon/mantyke/back_shiny.png" id="2_74mia"]
+[ext_resource type="AudioStream" uid="uid://djylmmw7kounc" path="res://sfx/se/cries/mantyke.wav" id="3_k5rbf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_83pby"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_30061"]
+[ext_resource type="Texture2D" uid="uid://bf5gu8x7wrxih" path="res://graphics/pokemon/mantyke/front.png" id="6_damf8"]
+[ext_resource type="Texture2D" uid="uid://dygp2ter76yi7" path="res://graphics/pokemon/mantyke/front_shiny.png" id="7_a1tth"]
+[ext_resource type="Texture2D" uid="uid://8477ts0enqak" path="res://graphics/pokemon/mantyke/icon.png" id="8_u4kmi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w7w8n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fltsq"]
+
+[sub_resource type="Resource" id="Resource_3brpb"]
+script = ExtResource("4_83pby")
+metodo = 1
+especieDestino = 226
+
+[sub_resource type="Resource" id="Resource_mwitx"]
+script = ExtResource("9_w7w8n")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0bmn8"]
+script = ExtResource("9_w7w8n")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_3odsq"]
+script = ExtResource("9_w7w8n")
+nivel = 4
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_4rkvp"]
+script = ExtResource("9_w7w8n")
+nivel = 8
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_q4v2a"]
+script = ExtResource("9_w7w8n")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_5haqq"]
+script = ExtResource("9_w7w8n")
+nivel = 16
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_xsf1y"]
+script = ExtResource("9_w7w8n")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_7b1kq"]
+script = ExtResource("9_w7w8n")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_cyd6o"]
+script = ExtResource("9_w7w8n")
+nivel = 28
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_krbli"]
+script = ExtResource("9_w7w8n")
+nivel = 32
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_l5r0x"]
+script = ExtResource("9_w7w8n")
+nivel = 36
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_tdi8c"]
+script = ExtResource("9_w7w8n")
+nivel = 40
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_hix05"]
+script = ExtResource("9_w7w8n")
+nivel = 44
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_b64m1"]
+script = ExtResource("9_w7w8n")
+nivel = 48
+moveID = 56
+
+[resource]
+script = ExtResource("10_fltsq")
+id = 458
+baseHP = 45
+baseAttack = 20
+baseDefense = 50
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 120
+types = Array[int]([12, 3])
+catchRate = 25
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([33, 11, 41])
+categoryName = "Kite"
+speciesName = "Mantyke"
+cryID = ExtResource("3_k5rbf")
+natDexNum = 458
+height = 1.0
+weight = 65.0
+description = "When it swims close to the surface
+of the ocean, people aboard ships are
+able to observe the pattern on its back.
+It often swims in a school of Remoraid."
+bodyColor = 1
+frontNormal = ExtResource("6_damf8")
+frontShiny = ExtResource("7_a1tth")
+backNormal = ExtResource("1_ddns0")
+backShiny = ExtResource("2_74mia")
+icon = ExtResource("8_u4kmi")
+frontPicYOffset = 12
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_w7w8n")]([SubResource("Resource_mwitx"), SubResource("Resource_0bmn8"), SubResource("Resource_3odsq"), SubResource("Resource_4rkvp"), SubResource("Resource_q4v2a"), SubResource("Resource_5haqq"), SubResource("Resource_xsf1y"), SubResource("Resource_7b1kq"), SubResource("Resource_cyd6o"), SubResource("Resource_krbli"), SubResource("Resource_l5r0x"), SubResource("Resource_tdi8c"), SubResource("Resource_hix05"), SubResource("Resource_b64m1")])
+evolutions = Array[ExtResource("4_83pby")]([SubResource("Resource_3brpb")])

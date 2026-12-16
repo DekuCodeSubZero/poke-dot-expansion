@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b221eu2rx87qf"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_05f5k"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_d8yyr"]
+
+[sub_resource type="Resource" id="Resource_g4cux"]
+script = ExtResource("1_05f5k")
+moveEffect = 97
+
+[resource]
+script = ExtResource("2_d8yyr")
+id = 470
+moveName = "Guard Split"
+description = "Averages changes to Defense
+and Sp. Def with the foe."
+effect = 167
+type = 15
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 14
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_05f5k")]([SubResource("Resource_g4cux")])

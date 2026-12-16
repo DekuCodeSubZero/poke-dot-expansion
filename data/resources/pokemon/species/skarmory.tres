@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c08cyfyc2ulvw"]
+
+[ext_resource type="Texture2D" uid="uid://wdmdfm51kpe7" path="res://graphics/pokemon/skarmory/back.png" id="1_3l7uy"]
+[ext_resource type="Texture2D" uid="uid://dndytdlsfovc5" path="res://graphics/pokemon/skarmory/back_shiny.png" id="2_lvkbb"]
+[ext_resource type="AudioStream" uid="uid://sy17j0tat4o4" path="res://sfx/se/cries/skarmory.wav" id="3_12wic"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ifs6s"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1fud7"]
+[ext_resource type="Texture2D" uid="uid://cwy52h7n65cju" path="res://graphics/pokemon/skarmory/front.png" id="6_vv3ng"]
+[ext_resource type="Texture2D" uid="uid://vema3raj5o7i" path="res://graphics/pokemon/skarmory/front_shiny.png" id="7_hjv0i"]
+[ext_resource type="Texture2D" uid="uid://c5pbgry5scjic" path="res://graphics/pokemon/skarmory/icon.png" id="8_54weu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_74rxj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f1fwq"]
+
+[sub_resource type="Resource" id="Resource_wj6uw"]
+script = ExtResource("5_1fud7")
+metodo = 14
+especieDestino = 1530
+item = 835
+
+[sub_resource type="Resource" id="Resource_w18p7"]
+script = ExtResource("5_1fud7")
+metodo = 5
+especieDestino = 227
+
+[sub_resource type="Resource" id="Resource_pe3to"]
+script = ExtResource("5_1fud7")
+metodo = 7
+especieDestino = 227
+
+[sub_resource type="Resource" id="Resource_rp7y4"]
+script = ExtResource("9_74rxj")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_rddww"]
+script = ExtResource("9_74rxj")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_mo3jg"]
+script = ExtResource("9_74rxj")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_ts4gx"]
+script = ExtResource("9_74rxj")
+nivel = 8
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_wdcxv"]
+script = ExtResource("9_74rxj")
+nivel = 12
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_2h7yq"]
+script = ExtResource("9_74rxj")
+nivel = 16
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_kvlui"]
+script = ExtResource("9_74rxj")
+nivel = 20
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_gpnbk"]
+script = ExtResource("9_74rxj")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_p1chh"]
+script = ExtResource("9_74rxj")
+nivel = 28
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_030m7"]
+script = ExtResource("9_74rxj")
+nivel = 32
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_f4l5j"]
+script = ExtResource("9_74rxj")
+nivel = 36
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_uyi0y"]
+script = ExtResource("9_74rxj")
+nivel = 40
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_e0owd"]
+script = ExtResource("9_74rxj")
+nivel = 44
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_ranpu"]
+script = ExtResource("9_74rxj")
+nivel = 48
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_xpfeb"]
+script = ExtResource("9_74rxj")
+nivel = 52
+moveID = 413
+
+[resource]
+script = ExtResource("10_f1fwq")
+id = 227
+baseHP = 65
+baseAttack = 80
+baseDefense = 140
+baseSpeed = 70
+baseSpAttack = 40
+baseSpDefense = 70
+types = Array[int]([9, 3])
+catchRate = 25
+expYield = 163
+evYieldDefense = 2
+itemRare = 441
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 5, 133])
+categoryName = "Armor Bird"
+speciesName = "Skarmory"
+cryID = ExtResource("3_12wic")
+natDexNum = 227
+height = 1.7
+weight = 50.5
+description = "A Pokémon that has a body and wings of
+steel. People in the past used feathers
+fallen from Skarmory to make swords and
+knives."
+bodyColor = 7
+frontNormal = ExtResource("6_vv3ng")
+frontShiny = ExtResource("7_hjv0i")
+backNormal = ExtResource("1_3l7uy")
+backShiny = ExtResource("2_lvkbb")
+icon = ExtResource("8_54weu")
+levelUpLearnset = Array[ExtResource("9_74rxj")]([SubResource("Resource_rp7y4"), SubResource("Resource_rddww"), SubResource("Resource_mo3jg"), SubResource("Resource_ts4gx"), SubResource("Resource_wdcxv"), SubResource("Resource_2h7yq"), SubResource("Resource_kvlui"), SubResource("Resource_gpnbk"), SubResource("Resource_p1chh"), SubResource("Resource_030m7"), SubResource("Resource_f4l5j"), SubResource("Resource_uyi0y"), SubResource("Resource_e0owd"), SubResource("Resource_ranpu"), SubResource("Resource_xpfeb")])
+formSpeciesIDTable = Array[int]([227, 1530])
+formChangeTable = Array[ExtResource("5_1fud7")]([SubResource("Resource_wj6uw"), SubResource("Resource_w18p7"), SubResource("Resource_pe3to")])

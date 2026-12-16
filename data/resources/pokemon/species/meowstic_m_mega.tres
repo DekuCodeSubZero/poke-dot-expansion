@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyafnoynuwo6s"]
+
+[ext_resource type="Texture2D" uid="uid://km1ivb4ji15q" path="res://graphics/pokemon/meowstic/back.png" id="1_dovdu"]
+[ext_resource type="Texture2D" uid="uid://cgvoj8ub0krkr" path="res://graphics/pokemon/meowstic/back_shiny.png" id="2_x7v8p"]
+[ext_resource type="AudioStream" uid="uid://c0bko7emyssj8" path="res://sfx/se/cries/meowstic_mega.wav" id="3_dqe4y"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pmd8n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uhkt3"]
+[ext_resource type="Texture2D" uid="uid://bq1n0hr54sf71" path="res://graphics/pokemon/meowstic/front.png" id="6_b7xpx"]
+[ext_resource type="Texture2D" uid="uid://b5cs0yyfwqs7" path="res://graphics/pokemon/meowstic/front_shiny.png" id="7_nupwn"]
+[ext_resource type="Texture2D" uid="uid://cjduidbpx6m37" path="res://graphics/pokemon/meowstic/icon.png" id="8_nkuek"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hakeh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_svsyu"]
+
+[sub_resource type="Resource" id="Resource_85nuw"]
+script = ExtResource("5_uhkt3")
+metodo = 14
+especieDestino = 1561
+item = 866
+
+[sub_resource type="Resource" id="Resource_id8c2"]
+script = ExtResource("5_uhkt3")
+metodo = 5
+especieDestino = 678
+
+[sub_resource type="Resource" id="Resource_2xabq"]
+script = ExtResource("5_uhkt3")
+metodo = 7
+especieDestino = 678
+
+[sub_resource type="Resource" id="Resource_li3ki"]
+script = ExtResource("9_hakeh")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_d0t4j"]
+script = ExtResource("9_hakeh")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_auryp"]
+script = ExtResource("9_hakeh")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_x2nsg"]
+script = ExtResource("9_hakeh")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_87agg"]
+script = ExtResource("9_hakeh")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2b6yr"]
+script = ExtResource("9_hakeh")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_qxp40"]
+script = ExtResource("9_hakeh")
+nivel = 12
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_2snc6"]
+script = ExtResource("9_hakeh")
+nivel = 15
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_gm7ud"]
+script = ExtResource("9_hakeh")
+nivel = 18
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_83h3c"]
+script = ExtResource("9_hakeh")
+nivel = 21
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_0ca01"]
+script = ExtResource("9_hakeh")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_p1x7k"]
+script = ExtResource("9_hakeh")
+nivel = 29
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_vn5lo"]
+script = ExtResource("9_hakeh")
+nivel = 34
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_scbxa"]
+script = ExtResource("9_hakeh")
+nivel = 34
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_20q30"]
+script = ExtResource("9_hakeh")
+nivel = 39
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_dsem5"]
+script = ExtResource("9_hakeh")
+nivel = 44
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_bxkl5"]
+script = ExtResource("9_hakeh")
+nivel = 49
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_mb3x3"]
+script = ExtResource("9_hakeh")
+nivel = 54
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_70fhy"]
+script = ExtResource("9_hakeh")
+nivel = 59
+moveID = 581
+
+[resource]
+script = ExtResource("10_svsyu")
+id = 1561
+baseHP = 74
+baseAttack = 48
+baseDefense = 76
+baseSpeed = 124
+baseSpAttack = 143
+baseSpDefense = 101
+types = Array[int]([15, 15])
+catchRate = 75
+expYield = 163
+evYieldSpeed = 2
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([36, 36, 36])
+categoryName = "Constraint"
+speciesName = "Meowstic"
+cryID = ExtResource("3_dqe4y")
+natDexNum = 678
+height = 0.8
+weight = 10.1
+description = "Mega Meowstic can use its psychic power
+to compress or expand anything. It
+overwhelms foes by contorting space
+itself."
+bodyColor = 8
+frontNormal = ExtResource("6_b7xpx")
+frontShiny = ExtResource("7_nupwn")
+backNormal = ExtResource("1_dovdu")
+backShiny = ExtResource("2_x7v8p")
+icon = ExtResource("8_nkuek")
+backPicYOffset = 3
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_hakeh")]([SubResource("Resource_li3ki"), SubResource("Resource_d0t4j"), SubResource("Resource_auryp"), SubResource("Resource_x2nsg"), SubResource("Resource_87agg"), SubResource("Resource_2b6yr"), SubResource("Resource_qxp40"), SubResource("Resource_2snc6"), SubResource("Resource_gm7ud"), SubResource("Resource_83h3c"), SubResource("Resource_0ca01"), SubResource("Resource_p1x7k"), SubResource("Resource_vn5lo"), SubResource("Resource_scbxa"), SubResource("Resource_20q30"), SubResource("Resource_dsem5"), SubResource("Resource_bxkl5"), SubResource("Resource_mb3x3"), SubResource("Resource_70fhy")])
+formSpeciesIDTable = Array[int]([678, 1155, 1561, 1562])
+formChangeTable = Array[ExtResource("5_uhkt3")]([SubResource("Resource_85nuw"), SubResource("Resource_id8c2"), SubResource("Resource_2xabq")])
+isMegaEvolution = true

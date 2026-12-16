@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2neu28x8uc3k"]
+
+[ext_resource type="Texture2D" uid="uid://hs2tebfrc3l3" path="res://graphics/pokemon/absol/mega/back.png" id="1_us4d0"]
+[ext_resource type="Texture2D" uid="uid://cntakqjdgcf8b" path="res://graphics/pokemon/absol/mega/back_shiny.png" id="2_xuxji"]
+[ext_resource type="AudioStream" uid="uid://cngjf44cl7uqb" path="res://sfx/se/cries/absol_mega.wav" id="3_g778d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xfheu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6jch0"]
+[ext_resource type="Texture2D" uid="uid://c6rx0fs40g3ey" path="res://graphics/pokemon/absol/mega/front.png" id="6_2gyac"]
+[ext_resource type="Texture2D" uid="uid://4xej6eith4qd" path="res://graphics/pokemon/absol/mega/front_shiny.png" id="7_ujvg3"]
+[ext_resource type="Texture2D" uid="uid://5ymex2kx7fy7" path="res://graphics/pokemon/absol/mega/icon.png" id="8_xlpe2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tls60"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g51pd"]
+
+[sub_resource type="Resource" id="Resource_y2rmn"]
+script = ExtResource("5_6jch0")
+metodo = 14
+especieDestino = 940
+item = 326
+
+[sub_resource type="Resource" id="Resource_wh0vq"]
+script = ExtResource("5_6jch0")
+metodo = 14
+especieDestino = 1556
+item = 861
+
+[sub_resource type="Resource" id="Resource_chpv3"]
+script = ExtResource("5_6jch0")
+metodo = 5
+especieDestino = 359
+
+[sub_resource type="Resource" id="Resource_fcbno"]
+script = ExtResource("5_6jch0")
+metodo = 7
+especieDestino = 359
+
+[sub_resource type="Resource" id="Resource_vs3yh"]
+script = ExtResource("9_tls60")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_wfup5"]
+script = ExtResource("9_tls60")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5y32f"]
+script = ExtResource("9_tls60")
+nivel = 5
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_wb7c1"]
+script = ExtResource("9_tls60")
+nivel = 10
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_gi2ot"]
+script = ExtResource("9_tls60")
+nivel = 15
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_f787y"]
+script = ExtResource("9_tls60")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_qfr4a"]
+script = ExtResource("9_tls60")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_qpn1u"]
+script = ExtResource("9_tls60")
+nivel = 30
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_uj6uk"]
+script = ExtResource("9_tls60")
+nivel = 35
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_tcg2l"]
+script = ExtResource("9_tls60")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hq5mq"]
+script = ExtResource("9_tls60")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_ltjyc"]
+script = ExtResource("9_tls60")
+nivel = 50
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_bdhk5"]
+script = ExtResource("9_tls60")
+nivel = 55
+moveID = 195
+
+[resource]
+script = ExtResource("10_g51pd")
+id = 940
+baseHP = 65
+baseAttack = 150
+baseDefense = 60
+baseSpeed = 115
+baseSpAttack = 115
+baseSpDefense = 60
+types = Array[int]([18, 18])
+catchRate = 30
+expYield = 198
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([156, 156, 156])
+categoryName = "Disaster"
+speciesName = "Absol"
+cryID = ExtResource("3_g778d")
+natDexNum = 359
+height = 1.2
+weight = 49.0
+description = "As the energy of Mega Evolution fills it,
+its fur bristles. What you see on its back
+are not true wings, and this Pokémon isn't
+able to fly."
+bodyColor = 8
+frontNormal = ExtResource("6_2gyac")
+frontShiny = ExtResource("7_ujvg3")
+backNormal = ExtResource("1_us4d0")
+backShiny = ExtResource("2_xuxji")
+icon = ExtResource("8_xlpe2")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_tls60")]([SubResource("Resource_vs3yh"), SubResource("Resource_wfup5"), SubResource("Resource_5y32f"), SubResource("Resource_wb7c1"), SubResource("Resource_gi2ot"), SubResource("Resource_f787y"), SubResource("Resource_qfr4a"), SubResource("Resource_qpn1u"), SubResource("Resource_uj6uk"), SubResource("Resource_tcg2l"), SubResource("Resource_hq5mq"), SubResource("Resource_ltjyc"), SubResource("Resource_bdhk5")])
+formSpeciesIDTable = Array[int]([359, 940, 1556])
+formChangeTable = Array[ExtResource("5_6jch0")]([SubResource("Resource_y2rmn"), SubResource("Resource_wh0vq"), SubResource("Resource_chpv3"), SubResource("Resource_fcbno")])
+isMegaEvolution = true

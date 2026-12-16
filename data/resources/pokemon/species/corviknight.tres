@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dr82pcxgnduyg"]
+
+[ext_resource type="Texture2D" uid="uid://b5rjrry0p2l00" path="res://graphics/pokemon/corviknight/back.png" id="1_i5cwh"]
+[ext_resource type="Texture2D" uid="uid://cddo1ojasltnq" path="res://graphics/pokemon/corviknight/back_shiny.png" id="2_d58jq"]
+[ext_resource type="AudioStream" uid="uid://bbcy2gc2vpk5j" path="res://sfx/se/cries/corviknight.wav" id="3_qwfmj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7827m"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l5ndt"]
+[ext_resource type="Texture2D" uid="uid://bsuudgjh8py4a" path="res://graphics/pokemon/corviknight/front.png" id="6_ue4tp"]
+[ext_resource type="Texture2D" uid="uid://b65r2v7fid2im" path="res://graphics/pokemon/corviknight/front_shiny.png" id="7_ojlf1"]
+[ext_resource type="Texture2D" uid="uid://bo6esnjk021qu" path="res://graphics/pokemon/corviknight/icon.png" id="8_8ljsi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gtve3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ehif6"]
+
+[sub_resource type="Resource" id="Resource_2y4xh"]
+script = ExtResource("5_l5ndt")
+metodo = 20
+especieDestino = 1506
+
+[sub_resource type="Resource" id="Resource_idg1b"]
+script = ExtResource("5_l5ndt")
+metodo = 5
+especieDestino = 823
+
+[sub_resource type="Resource" id="Resource_ch5h1"]
+script = ExtResource("5_l5ndt")
+metodo = 7
+especieDestino = 823
+
+[sub_resource type="Resource" id="Resource_ipf3x"]
+script = ExtResource("9_gtve3")
+nivel = 0
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_f1hs5"]
+script = ExtResource("9_gtve3")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_byqbd"]
+script = ExtResource("9_gtve3")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_wssbg"]
+script = ExtResource("9_gtve3")
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_60gx5"]
+script = ExtResource("9_gtve3")
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_nb6im"]
+script = ExtResource("9_gtve3")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_dab7d"]
+script = ExtResource("9_gtve3")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_20i4g"]
+script = ExtResource("9_gtve3")
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_wln3f"]
+script = ExtResource("9_gtve3")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_72rtp"]
+script = ExtResource("9_gtve3")
+nivel = 16
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_sukph"]
+script = ExtResource("9_gtve3")
+nivel = 22
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_5hscn"]
+script = ExtResource("9_gtve3")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_fe645"]
+script = ExtResource("9_gtve3")
+nivel = 34
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_gtcjp"]
+script = ExtResource("9_gtve3")
+nivel = 42
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_qebat"]
+script = ExtResource("9_gtve3")
+nivel = 50
+moveID = 413
+
+[resource]
+script = ExtResource("10_ehif6")
+id = 823
+baseHP = 98
+baseAttack = 87
+baseDefense = 105
+baseSpeed = 67
+baseSpAttack = 53
+baseSpDefense = 85
+types = Array[int]([3, 9])
+catchRate = 45
+expYield = 248
+evYieldDefense = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([46, 127, 240])
+categoryName = "Raven"
+speciesName = "Corviknight"
+cryID = ExtResource("3_qwfmj")
+natDexNum = 823
+height = 2.2
+weight = 75.0
+description = "This Pokémon reigns supreme in the skies
+of the Galar region. The black luster of
+its steel body could drive terror into
+the heart of any foe."
+bodyColor = 6
+frontNormal = ExtResource("6_ue4tp")
+frontShiny = ExtResource("7_ojlf1")
+backNormal = ExtResource("1_i5cwh")
+backShiny = ExtResource("2_d58jq")
+icon = ExtResource("8_8ljsi")
+frontPicYOffset = 2
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_gtve3")]([SubResource("Resource_ipf3x"), SubResource("Resource_f1hs5"), SubResource("Resource_byqbd"), SubResource("Resource_wssbg"), SubResource("Resource_60gx5"), SubResource("Resource_nb6im"), SubResource("Resource_dab7d"), SubResource("Resource_20i4g"), SubResource("Resource_wln3f"), SubResource("Resource_72rtp"), SubResource("Resource_sukph"), SubResource("Resource_5hscn"), SubResource("Resource_fe645"), SubResource("Resource_gtcjp"), SubResource("Resource_qebat")])
+formSpeciesIDTable = Array[int]([823, 1506])
+formChangeTable = Array[ExtResource("5_l5ndt")]([SubResource("Resource_2y4xh"), SubResource("Resource_idg1b"), SubResource("Resource_ch5h1")])

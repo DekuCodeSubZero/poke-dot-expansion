@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bjwfo484ur11b"]
+
+[ext_resource type="Texture2D" uid="uid://bmvi6cknqbe3g" path="res://graphics/pokemon/swalot/back.png" id="1_g2ail"]
+[ext_resource type="Texture2D" uid="uid://cmtbrlqelpdlh" path="res://graphics/pokemon/swalot/back_shiny.png" id="2_cm2pe"]
+[ext_resource type="AudioStream" uid="uid://q1csealmtfry" path="res://sfx/se/cries/swalot.wav" id="3_p5iy4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3yg1v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_07y42"]
+[ext_resource type="Texture2D" uid="uid://cpt753482q61c" path="res://graphics/pokemon/swalot/front.png" id="6_xr857"]
+[ext_resource type="Texture2D" uid="uid://5cybh41nrgjf" path="res://graphics/pokemon/swalot/front_shiny.png" id="7_vmxrf"]
+[ext_resource type="Texture2D" uid="uid://dqb7rs253052m" path="res://graphics/pokemon/swalot/icon.png" id="8_w3q1l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vga1p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xm88m"]
+
+[sub_resource type="Resource" id="Resource_lf55b"]
+script = ExtResource("9_vga1p")
+nivel = 0
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_mxbxf"]
+script = ExtResource("9_vga1p")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_20bcc"]
+script = ExtResource("9_vga1p")
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_cncga"]
+script = ExtResource("9_vga1p")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_a4304"]
+script = ExtResource("9_vga1p")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_emvxq"]
+script = ExtResource("9_vga1p")
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_eo8xm"]
+script = ExtResource("9_vga1p")
+nivel = 12
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_uuob8"]
+script = ExtResource("9_vga1p")
+nivel = 17
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_ffmm3"]
+script = ExtResource("9_vga1p")
+nivel = 20
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_6yl37"]
+script = ExtResource("9_vga1p")
+nivel = 25
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_20804"]
+script = ExtResource("9_vga1p")
+nivel = 30
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_0ftps"]
+script = ExtResource("9_vga1p")
+nivel = 30
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_vc607"]
+script = ExtResource("9_vga1p")
+nivel = 30
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_l44pc"]
+script = ExtResource("9_vga1p")
+nivel = 37
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_k6tjr"]
+script = ExtResource("9_vga1p")
+nivel = 42
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_frtub"]
+script = ExtResource("9_vga1p")
+nivel = 49
+moveID = 562
+
+[resource]
+script = ExtResource("10_xm88m")
+id = 317
+baseHP = 100
+baseAttack = 73
+baseDefense = 83
+baseSpeed = 55
+baseSpAttack = 73
+baseSpDefense = 83
+types = Array[int]([4, 4])
+catchRate = 75
+evYieldHP = 2
+itemCommon = 520
+itemRare = 523
+genderRatio = 127
+eggCycles = 20
+growthRate = 2
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([64, 60, 82])
+categoryName = "Poison Bag"
+speciesName = "Swalot"
+cryID = ExtResource("3_p5iy4")
+natDexNum = 317
+height = 1.7
+weight = 80.0
+description = "Its powerful stomach acid is capable of
+digesting almost anything. The one thing
+in the whole world a Swalot can't digest is
+its own stomach."
+bodyColor = 6
+frontNormal = ExtResource("6_xr857")
+frontShiny = ExtResource("7_vmxrf")
+backNormal = ExtResource("1_g2ail")
+backShiny = ExtResource("2_cm2pe")
+icon = ExtResource("8_w3q1l")
+levelUpLearnset = Array[ExtResource("9_vga1p")]([SubResource("Resource_lf55b"), SubResource("Resource_mxbxf"), SubResource("Resource_20bcc"), SubResource("Resource_cncga"), SubResource("Resource_a4304"), SubResource("Resource_emvxq"), SubResource("Resource_eo8xm"), SubResource("Resource_uuob8"), SubResource("Resource_ffmm3"), SubResource("Resource_6yl37"), SubResource("Resource_20804"), SubResource("Resource_0ftps"), SubResource("Resource_vc607"), SubResource("Resource_l44pc"), SubResource("Resource_k6tjr"), SubResource("Resource_frtub")])

@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cc7dxc3jhxa2t"]
+
+[ext_resource type="Texture2D" uid="uid://dycngy3eiil3y" path="res://graphics/pokemon/parasect/back.png" id="1_qxfse"]
+[ext_resource type="Texture2D" uid="uid://dye24mabo727s" path="res://graphics/pokemon/parasect/back_shiny.png" id="2_c17ur"]
+[ext_resource type="AudioStream" uid="uid://brkqkbd4naj5u" path="res://sfx/se/cries/parasect.wav" id="3_tsfeb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p6tv6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vrfi2"]
+[ext_resource type="Texture2D" uid="uid://ved81hp1w4x1" path="res://graphics/pokemon/parasect/front.png" id="6_dd5g6"]
+[ext_resource type="Texture2D" uid="uid://3egha4t8pjp6" path="res://graphics/pokemon/parasect/front_shiny.png" id="7_e14nq"]
+[ext_resource type="Texture2D" uid="uid://dhp6dvd87saae" path="res://graphics/pokemon/parasect/icon.png" id="8_2fg0y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pfprn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_myod0"]
+
+[sub_resource type="Resource" id="Resource_lm34x"]
+script = ExtResource("9_pfprn")
+moveID = 440
+
+[sub_resource type="Resource" id="Resource_fn2ow"]
+script = ExtResource("9_pfprn")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_w8a7q"]
+script = ExtResource("9_pfprn")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_yojql"]
+script = ExtResource("9_pfprn")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_vo1or"]
+script = ExtResource("9_pfprn")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_xyfb2"]
+script = ExtResource("9_pfprn")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_44cxx"]
+script = ExtResource("9_pfprn")
+nivel = 6
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_r0puq"]
+script = ExtResource("9_pfprn")
+nivel = 11
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_hdj8p"]
+script = ExtResource("9_pfprn")
+nivel = 17
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_t7jcl"]
+script = ExtResource("9_pfprn")
+nivel = 22
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_i247r"]
+script = ExtResource("9_pfprn")
+nivel = 29
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_3g6jh"]
+script = ExtResource("9_pfprn")
+nivel = 37
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_b4rbc"]
+script = ExtResource("9_pfprn")
+nivel = 44
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_k1s15"]
+script = ExtResource("9_pfprn")
+nivel = 51
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_n2rte"]
+script = ExtResource("9_pfprn")
+nivel = 59
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_140bg"]
+script = ExtResource("9_pfprn")
+nivel = 66
+moveID = 404
+
+[resource]
+script = ExtResource("10_myod0")
+id = 47
+baseHP = 60
+baseAttack = 95
+baseDefense = 80
+baseSpeed = 30
+baseSpDefense = 80
+types = Array[int]([7, 13])
+catchRate = 75
+evYieldAttack = 2
+evYieldDefense = 1
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 7])
+abilities = Array[int]([27, 87, 6])
+categoryName = "Mushroom"
+speciesName = "Parasect"
+cryID = ExtResource("3_tsfeb")
+natDexNum = 47
+height = 1.0
+weight = 29.5
+description = "Parasect are known to infest the roots of
+large trees en masse and drain nutrients.
+When an infested tree dies, they move
+onto another tree all at once."
+frontNormal = ExtResource("6_dd5g6")
+frontShiny = ExtResource("7_e14nq")
+backNormal = ExtResource("1_qxfse")
+backShiny = ExtResource("2_c17ur")
+icon = ExtResource("8_2fg0y")
+levelUpLearnset = Array[ExtResource("9_pfprn")]([SubResource("Resource_lm34x"), SubResource("Resource_fn2ow"), SubResource("Resource_w8a7q"), SubResource("Resource_yojql"), SubResource("Resource_vo1or"), SubResource("Resource_xyfb2"), SubResource("Resource_44cxx"), SubResource("Resource_r0puq"), SubResource("Resource_hdj8p"), SubResource("Resource_t7jcl"), SubResource("Resource_i247r"), SubResource("Resource_3g6jh"), SubResource("Resource_b4rbc"), SubResource("Resource_k1s15"), SubResource("Resource_n2rte"), SubResource("Resource_140bg")])

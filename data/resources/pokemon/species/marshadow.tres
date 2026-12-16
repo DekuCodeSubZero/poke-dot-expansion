@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmhj857epf3d0"]
+
+[ext_resource type="Texture2D" uid="uid://d37dr4q32x3r1" path="res://graphics/pokemon/marshadow/back.png" id="1_0k402"]
+[ext_resource type="Texture2D" uid="uid://i7kxmklwfr6f" path="res://graphics/pokemon/marshadow/back_shiny.png" id="2_1d877"]
+[ext_resource type="AudioStream" uid="uid://dpfw7axj364ui" path="res://sfx/se/cries/marshadow.wav" id="3_6yhpg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s1wtc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xoibd"]
+[ext_resource type="Texture2D" uid="uid://dymd15rmohdjc" path="res://graphics/pokemon/marshadow/front.png" id="6_43s5x"]
+[ext_resource type="Texture2D" uid="uid://bina114wtml1n" path="res://graphics/pokemon/marshadow/front_shiny.png" id="7_2es8t"]
+[ext_resource type="Texture2D" uid="uid://baypcpni8fkk5" path="res://graphics/pokemon/marshadow/icon.png" id="8_qkiyf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wn8sy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_suk55"]
+
+[sub_resource type="Resource" id="Resource_6rpcb"]
+script = ExtResource("9_wn8sy")
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_l4wwe"]
+script = ExtResource("9_wn8sy")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_3x0pe"]
+script = ExtResource("9_wn8sy")
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_lcxou"]
+script = ExtResource("9_wn8sy")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_ihk4o"]
+script = ExtResource("9_wn8sy")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_2no2f"]
+script = ExtResource("9_wn8sy")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_ledkk"]
+script = ExtResource("9_wn8sy")
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_srwof"]
+script = ExtResource("9_wn8sy")
+nivel = 9
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_kgq1v"]
+script = ExtResource("9_wn8sy")
+nivel = 18
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_m6f40"]
+script = ExtResource("9_wn8sy")
+nivel = 27
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_7kq8i"]
+script = ExtResource("9_wn8sy")
+nivel = 36
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_6udxj"]
+script = ExtResource("9_wn8sy")
+nivel = 45
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_7mb73"]
+script = ExtResource("9_wn8sy")
+nivel = 54
+moveID = 409
+
+[sub_resource type="Resource" id="Resource_7qm32"]
+script = ExtResource("9_wn8sy")
+nivel = 63
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_lno0t"]
+script = ExtResource("9_wn8sy")
+nivel = 72
+moveID = 666
+
+[sub_resource type="Resource" id="Resource_a6jyn"]
+script = ExtResource("9_wn8sy")
+nivel = 81
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_oeern"]
+script = ExtResource("9_wn8sy")
+nivel = 90
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_xljy3"]
+script = ExtResource("9_wn8sy")
+nivel = 99
+moveID = 370
+
+[resource]
+script = ExtResource("10_suk55")
+id = 802
+baseHP = 90
+baseAttack = 125
+baseDefense = 80
+baseSpeed = 125
+baseSpAttack = 90
+baseSpDefense = 90
+types = Array[int]([2, 8])
+catchRate = 3
+evYieldAttack = 2
+evYieldSpeed = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([101, 0, 0])
+categoryName = "Gloomdwellr"
+speciesName = "Marshadow"
+cryID = ExtResource("3_6yhpg")
+natDexNum = 802
+height = 0.7
+weight = 22.2
+description = "Able to conceal itself in the shadows of
+others, it never appears before humans,
+so its very existence is the stuff of myth.
+This Pokémon is craven and cowering."
+bodyColor = 7
+frontNormal = ExtResource("6_43s5x")
+frontShiny = ExtResource("7_2es8t")
+backNormal = ExtResource("1_0k402")
+backShiny = ExtResource("2_1d877")
+icon = ExtResource("8_qkiyf")
+frontPicYOffset = 9
+backPicYOffset = 6
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_wn8sy")]([SubResource("Resource_6rpcb"), SubResource("Resource_l4wwe"), SubResource("Resource_3x0pe"), SubResource("Resource_lcxou"), SubResource("Resource_ihk4o"), SubResource("Resource_2no2f"), SubResource("Resource_ledkk"), SubResource("Resource_srwof"), SubResource("Resource_kgq1v"), SubResource("Resource_m6f40"), SubResource("Resource_7kq8i"), SubResource("Resource_6udxj"), SubResource("Resource_7mb73"), SubResource("Resource_7qm32"), SubResource("Resource_lno0t"), SubResource("Resource_a6jyn"), SubResource("Resource_oeern"), SubResource("Resource_xljy3")])
+isMythical = true
+isFrontierBanned = true

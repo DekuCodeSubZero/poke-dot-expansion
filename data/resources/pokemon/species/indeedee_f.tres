@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://clemeoehmag1u"]
+
+[ext_resource type="Texture2D" uid="uid://6bmecxjtl8xn" path="res://graphics/pokemon/indeedee/f/back.png" id="1_3s5hg"]
+[ext_resource type="Texture2D" uid="uid://oufeomeua8v5" path="res://graphics/pokemon/indeedee/f/back_shiny.png" id="2_j21xp"]
+[ext_resource type="AudioStream" uid="uid://csosm4axoyysk" path="res://sfx/se/cries/indeedee_f.wav" id="3_r5l5f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pey32"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3f7wi"]
+[ext_resource type="Texture2D" uid="uid://hpyai1pvl5mt" path="res://graphics/pokemon/indeedee/f/front.png" id="6_10t24"]
+[ext_resource type="Texture2D" uid="uid://co4js3iv8q1n" path="res://graphics/pokemon/indeedee/f/front_shiny.png" id="7_non4f"]
+[ext_resource type="Texture2D" uid="uid://o535uevntykj" path="res://graphics/pokemon/indeedee/f/icon.png" id="8_1tpmn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eiqgl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dvuox"]
+
+[sub_resource type="Resource" id="Resource_5pcww"]
+script = ExtResource("9_eiqgl")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_ua1tq"]
+script = ExtResource("9_eiqgl")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_mih24"]
+script = ExtResource("9_eiqgl")
+nivel = 5
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_geoxt"]
+script = ExtResource("9_eiqgl")
+nivel = 10
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_sh1dt"]
+script = ExtResource("9_eiqgl")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_0tb86"]
+script = ExtResource("9_eiqgl")
+nivel = 20
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_s2ht3"]
+script = ExtResource("9_eiqgl")
+nivel = 25
+moveID = 266
+
+[sub_resource type="Resource" id="Resource_g8a42"]
+script = ExtResource("9_eiqgl")
+nivel = 30
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_eex0r"]
+script = ExtResource("9_eiqgl")
+nivel = 35
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_udk66"]
+script = ExtResource("9_eiqgl")
+nivel = 40
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_dqmwm"]
+script = ExtResource("9_eiqgl")
+nivel = 45
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_2m8n7"]
+script = ExtResource("9_eiqgl")
+nivel = 50
+moveID = 641
+
+[resource]
+script = ExtResource("10_dvuox")
+id = 1225
+baseHP = 70
+baseAttack = 55
+baseDefense = 65
+baseSpeed = 85
+baseSpAttack = 95
+baseSpDefense = 105
+types = Array[int]([15, 1])
+catchRate = 30
+expYield = 166
+evYieldSpDefense = 2
+genderRatio = 254
+eggCycles = 40
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([20, 28, 227])
+categoryName = "Emotion"
+speciesName = "Indeedee"
+cryID = ExtResource("3_r5l5f")
+natDexNum = 876
+height = 0.9
+weight = 28.0
+description = "They diligently serve people and
+Pokémon so they can gather feelings
+of gratitude. The females are
+particularly good at babysitting."
+bodyColor = 6
+frontNormal = ExtResource("6_10t24")
+frontShiny = ExtResource("7_non4f")
+backNormal = ExtResource("1_3s5hg")
+backShiny = ExtResource("2_j21xp")
+icon = ExtResource("8_1tpmn")
+frontPicYOffset = 9
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_eiqgl")]([SubResource("Resource_5pcww"), SubResource("Resource_ua1tq"), SubResource("Resource_mih24"), SubResource("Resource_geoxt"), SubResource("Resource_sh1dt"), SubResource("Resource_0tb86"), SubResource("Resource_s2ht3"), SubResource("Resource_g8a42"), SubResource("Resource_eex0r"), SubResource("Resource_udk66"), SubResource("Resource_dqmwm"), SubResource("Resource_2m8n7")])
+formSpeciesIDTable = Array[int]([876, 1225])

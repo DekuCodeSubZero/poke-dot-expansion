@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b0f1ue2crn160"]
+
+[ext_resource type="Texture2D" uid="uid://7scnln06b2b5" path="res://graphics/pokemon/venusaur/mega/back.png" id="1_v5wrt"]
+[ext_resource type="Texture2D" uid="uid://hahs7gfnasko" path="res://graphics/pokemon/venusaur/mega/back_shiny.png" id="2_amn1r"]
+[ext_resource type="AudioStream" uid="uid://drp7qsea2xp8" path="res://sfx/se/cries/venusaur_mega.wav" id="3_lf0gm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8n4k3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u5a1h"]
+[ext_resource type="Texture2D" uid="uid://cmbty64ht4kan" path="res://graphics/pokemon/venusaur/mega/front.png" id="6_3ujx2"]
+[ext_resource type="Texture2D" uid="uid://b8qisk2vtflbw" path="res://graphics/pokemon/venusaur/mega/front_shiny.png" id="7_vm7ne"]
+[ext_resource type="Texture2D" uid="uid://bg4rt3xpa3n74" path="res://graphics/pokemon/venusaur/mega/icon.png" id="8_xgo1h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3cekl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fhma2"]
+
+[sub_resource type="Resource" id="Resource_tnip5"]
+script = ExtResource("5_u5a1h")
+metodo = 14
+especieDestino = 906
+item = 292
+
+[sub_resource type="Resource" id="Resource_7g448"]
+script = ExtResource("5_u5a1h")
+metodo = 20
+especieDestino = 1489
+
+[sub_resource type="Resource" id="Resource_fctes"]
+script = ExtResource("5_u5a1h")
+metodo = 5
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3sh00"]
+script = ExtResource("5_u5a1h")
+metodo = 7
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3hcew"]
+script = ExtResource("9_3cekl")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_ybnfq"]
+script = ExtResource("9_3cekl")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_3jv32"]
+script = ExtResource("9_3cekl")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_5i6x2"]
+script = ExtResource("9_3cekl")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_tueuv"]
+script = ExtResource("9_3cekl")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hoa4o"]
+script = ExtResource("9_3cekl")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_u45es"]
+script = ExtResource("9_3cekl")
+nivel = 9
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_is0t8"]
+script = ExtResource("9_3cekl")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_3fwxt"]
+script = ExtResource("9_3cekl")
+nivel = 15
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_h86tv"]
+script = ExtResource("9_3cekl")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_v5tfa"]
+script = ExtResource("9_3cekl")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_cuta0"]
+script = ExtResource("9_3cekl")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6ahpc"]
+script = ExtResource("9_3cekl")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_sf0vu"]
+script = ExtResource("9_3cekl")
+nivel = 37
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_kucl5"]
+script = ExtResource("9_3cekl")
+nivel = 44
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_w1071"]
+script = ExtResource("9_3cekl")
+nivel = 51
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_blnpp"]
+script = ExtResource("9_3cekl")
+nivel = 58
+moveID = 76
+
+[resource]
+script = ExtResource("10_fhma2")
+id = 906
+baseHP = 80
+baseAttack = 100
+baseDefense = 123
+baseSpeed = 80
+baseSpAttack = 122
+baseSpDefense = 120
+types = Array[int]([13, 4])
+catchRate = 45
+evYieldSpAttack = 2
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([47, 47, 47])
+categoryName = "Seed"
+speciesName = "Venusaur"
+cryID = ExtResource("3_lf0gm")
+natDexNum = 3
+height = 2.4
+weight = 155.5
+description = "In order to support its flower, which
+has grown larger due to Mega Evolution,
+its back and legs have become stronger."
+bodyColor = 3
+frontNormal = ExtResource("6_3ujx2")
+frontShiny = ExtResource("7_vm7ne")
+backNormal = ExtResource("1_v5wrt")
+backShiny = ExtResource("2_amn1r")
+icon = ExtResource("8_xgo1h")
+frontPicYOffset = 3
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_3cekl")]([SubResource("Resource_3hcew"), SubResource("Resource_ybnfq"), SubResource("Resource_3jv32"), SubResource("Resource_5i6x2"), SubResource("Resource_tueuv"), SubResource("Resource_hoa4o"), SubResource("Resource_u45es"), SubResource("Resource_is0t8"), SubResource("Resource_3fwxt"), SubResource("Resource_h86tv"), SubResource("Resource_v5tfa"), SubResource("Resource_cuta0"), SubResource("Resource_6ahpc"), SubResource("Resource_sf0vu"), SubResource("Resource_kucl5"), SubResource("Resource_w1071"), SubResource("Resource_blnpp")])
+formSpeciesIDTable = Array[int]([3, 906, 1489])
+formChangeTable = Array[ExtResource("5_u5a1h")]([SubResource("Resource_tnip5"), SubResource("Resource_7g448"), SubResource("Resource_fctes"), SubResource("Resource_3sh00")])
+isMegaEvolution = true

@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cte6ei6jbxys3"]
+
+[ext_resource type="Texture2D" uid="uid://caikpqldhi1xc" path="res://graphics/pokemon/annihilape/back.png" id="1_0gmce"]
+[ext_resource type="Texture2D" uid="uid://dwixh6v4x3d5" path="res://graphics/pokemon/annihilape/back_shiny.png" id="2_lo17j"]
+[ext_resource type="AudioStream" uid="uid://bbyavgm4p1eaj" path="res://sfx/se/cries/annihilape.wav" id="3_vyfqe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8a2ht"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p36fm"]
+[ext_resource type="Texture2D" uid="uid://22ngkh0x5kpp" path="res://graphics/pokemon/annihilape/front.png" id="6_gos5g"]
+[ext_resource type="Texture2D" uid="uid://bijlte2elerkx" path="res://graphics/pokemon/annihilape/front_shiny.png" id="7_nkd6n"]
+[ext_resource type="Texture2D" uid="uid://c18rj7prba7cq" path="res://graphics/pokemon/annihilape/icon.png" id="8_mvqdr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_78u5x"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_efskh"]
+
+[sub_resource type="Resource" id="Resource_lwbss"]
+script = ExtResource("9_78u5x")
+nivel = 0
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_8ktmy"]
+script = ExtResource("9_78u5x")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_g4ftf"]
+script = ExtResource("9_78u5x")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_snn3k"]
+script = ExtResource("9_78u5x")
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_gfmjg"]
+script = ExtResource("9_78u5x")
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_2p4ba"]
+script = ExtResource("9_78u5x")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_hx3ix"]
+script = ExtResource("9_78u5x")
+nivel = 5
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_e5ir5"]
+script = ExtResource("9_78u5x")
+nivel = 8
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_g7sam"]
+script = ExtResource("9_78u5x")
+nivel = 12
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_m045x"]
+script = ExtResource("9_78u5x")
+nivel = 17
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_bitwg"]
+script = ExtResource("9_78u5x")
+nivel = 22
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_7neig"]
+script = ExtResource("9_78u5x")
+nivel = 26
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_m0p7u"]
+script = ExtResource("9_78u5x")
+nivel = 30
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_6nlg8"]
+script = ExtResource("9_78u5x")
+nivel = 35
+moveID = 815
+
+[sub_resource type="Resource" id="Resource_qtaa1"]
+script = ExtResource("9_78u5x")
+nivel = 39
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_txag4"]
+script = ExtResource("9_78u5x")
+nivel = 44
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_2j2ub"]
+script = ExtResource("9_78u5x")
+nivel = 48
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_nfqph"]
+script = ExtResource("9_78u5x")
+nivel = 53
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_bf2ch"]
+script = ExtResource("9_78u5x")
+nivel = 57
+moveID = 515
+
+[resource]
+script = ExtResource("10_efskh")
+id = 1370
+baseHP = 110
+baseAttack = 115
+baseDefense = 80
+baseSpeed = 90
+baseSpAttack = 50
+baseSpDefense = 90
+types = Array[int]([2, 8])
+catchRate = 45
+expYield = 268
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([72, 39, 128])
+categoryName = "Rage Monkey"
+speciesName = "Annihilape"
+cryID = ExtResource("3_vyfqe")
+natDexNum = 1370
+height = 1.2
+weight = 56.0
+description = "When its anger rose beyond a
+critical point, this Pokémon gained power
+that is unfettered by the limits of
+its physical body."
+bodyColor = 7
+frontNormal = ExtResource("6_gos5g")
+frontShiny = ExtResource("7_nkd6n")
+backNormal = ExtResource("1_0gmce")
+backShiny = ExtResource("2_lo17j")
+icon = ExtResource("8_mvqdr")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_78u5x")]([SubResource("Resource_lwbss"), SubResource("Resource_8ktmy"), SubResource("Resource_g4ftf"), SubResource("Resource_snn3k"), SubResource("Resource_gfmjg"), SubResource("Resource_2p4ba"), SubResource("Resource_hx3ix"), SubResource("Resource_e5ir5"), SubResource("Resource_g7sam"), SubResource("Resource_m045x"), SubResource("Resource_bitwg"), SubResource("Resource_7neig"), SubResource("Resource_m0p7u"), SubResource("Resource_6nlg8"), SubResource("Resource_qtaa1"), SubResource("Resource_txag4"), SubResource("Resource_2j2ub"), SubResource("Resource_nfqph"), SubResource("Resource_bf2ch")])

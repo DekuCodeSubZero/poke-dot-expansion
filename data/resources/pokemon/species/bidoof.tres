@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dj1tfxj603o6s"]
+
+[ext_resource type="Texture2D" uid="uid://bwjc21itfrytk" path="res://graphics/pokemon/bidoof/back.png" id="1_kattd"]
+[ext_resource type="Texture2D" uid="uid://cwo07cr6w7udf" path="res://graphics/pokemon/bidoof/back_shiny.png" id="2_68idq"]
+[ext_resource type="AudioStream" uid="uid://87n4p87velyk" path="res://sfx/se/cries/bidoof.wav" id="3_eldje"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5p8me"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_owpav"]
+[ext_resource type="Texture2D" uid="uid://b48h1iclmmmrc" path="res://graphics/pokemon/bidoof/front.png" id="6_a8abu"]
+[ext_resource type="Texture2D" uid="uid://c4j3ur3f47xat" path="res://graphics/pokemon/bidoof/front_shiny.png" id="7_lx476"]
+[ext_resource type="Texture2D" uid="uid://bwbjr58frvw6n" path="res://graphics/pokemon/bidoof/icon.png" id="8_ruow2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bmrs8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s05co"]
+
+[sub_resource type="Resource" id="Resource_nwnjf"]
+script = ExtResource("4_5p8me")
+metodo = 1
+param = 15
+especieDestino = 400
+
+[sub_resource type="Resource" id="Resource_48okp"]
+script = ExtResource("9_bmrs8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vvlkb"]
+script = ExtResource("9_bmrs8")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pvjas"]
+script = ExtResource("9_bmrs8")
+nivel = 5
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_s7ibs"]
+script = ExtResource("9_bmrs8")
+nivel = 9
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_x4t5k"]
+script = ExtResource("9_bmrs8")
+nivel = 13
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_jvj58"]
+script = ExtResource("9_bmrs8")
+nivel = 17
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_0wogo"]
+script = ExtResource("9_bmrs8")
+nivel = 21
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_63pti"]
+script = ExtResource("9_bmrs8")
+nivel = 25
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_p6xer"]
+script = ExtResource("9_bmrs8")
+nivel = 29
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_jc5tu"]
+script = ExtResource("9_bmrs8")
+nivel = 33
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_bliwd"]
+script = ExtResource("9_bmrs8")
+nivel = 37
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_bespr"]
+script = ExtResource("9_bmrs8")
+nivel = 41
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_p70ts"]
+script = ExtResource("9_bmrs8")
+nivel = 45
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_xr6oe"]
+script = ExtResource("9_bmrs8")
+nivel = 49
+moveID = 174
+
+[resource]
+script = ExtResource("10_s05co")
+id = 399
+baseHP = 59
+baseAttack = 45
+baseDefense = 40
+baseSpeed = 31
+baseSpAttack = 35
+baseSpDefense = 40
+types = Array[int]([1, 1])
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([86, 109, 141])
+categoryName = "Plump Mouse"
+speciesName = "Bidoof"
+cryID = ExtResource("3_eldje")
+natDexNum = 399
+height = 0.5
+weight = 20.0
+description = "A comparison revealed that Bidoof's front
+teeth grow at the same rate as Rattata's.
+It constantly gnaws on logs and rocks to
+whittle down its front teeth."
+bodyColor = 5
+frontNormal = ExtResource("6_a8abu")
+frontShiny = ExtResource("7_lx476")
+backNormal = ExtResource("1_kattd")
+backShiny = ExtResource("2_68idq")
+icon = ExtResource("8_ruow2")
+frontPicYOffset = 12
+backPicYOffset = 13
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_bmrs8")]([SubResource("Resource_48okp"), SubResource("Resource_vvlkb"), SubResource("Resource_pvjas"), SubResource("Resource_s7ibs"), SubResource("Resource_x4t5k"), SubResource("Resource_jvj58"), SubResource("Resource_0wogo"), SubResource("Resource_63pti"), SubResource("Resource_p6xer"), SubResource("Resource_jc5tu"), SubResource("Resource_bliwd"), SubResource("Resource_bespr"), SubResource("Resource_p70ts"), SubResource("Resource_xr6oe")])
+evolutions = Array[ExtResource("4_5p8me")]([SubResource("Resource_nwnjf")])

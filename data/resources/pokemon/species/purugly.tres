@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyni8i3bsph2f"]
+
+[ext_resource type="Texture2D" uid="uid://dtk5b406qdsb7" path="res://graphics/pokemon/purugly/back.png" id="1_r8qjl"]
+[ext_resource type="Texture2D" uid="uid://n0xkwktqq20o" path="res://graphics/pokemon/purugly/back_shiny.png" id="2_jetu5"]
+[ext_resource type="AudioStream" uid="uid://bv4sospniuicf" path="res://sfx/se/cries/purugly.wav" id="3_yigfv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nk8bw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ha80r"]
+[ext_resource type="Texture2D" uid="uid://546q0bmgxhl7" path="res://graphics/pokemon/purugly/front.png" id="6_kvunk"]
+[ext_resource type="Texture2D" uid="uid://caowrskxmfor2" path="res://graphics/pokemon/purugly/front_shiny.png" id="7_ao7fp"]
+[ext_resource type="Texture2D" uid="uid://dmdvcgswqennl" path="res://graphics/pokemon/purugly/icon.png" id="8_scyad"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_re5j0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_p2als"]
+
+[sub_resource type="Resource" id="Resource_j6k5x"]
+script = ExtResource("9_re5j0")
+nivel = 0
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_hdqjg"]
+script = ExtResource("9_re5j0")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_b085s"]
+script = ExtResource("9_re5j0")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_wr7uq"]
+script = ExtResource("9_re5j0")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_lhrub"]
+script = ExtResource("9_re5j0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_50h41"]
+script = ExtResource("9_re5j0")
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_dde5m"]
+script = ExtResource("9_re5j0")
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_0vy2w"]
+script = ExtResource("9_re5j0")
+nivel = 5
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_rqt6o"]
+script = ExtResource("9_re5j0")
+nivel = 8
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_q8oon"]
+script = ExtResource("9_re5j0")
+nivel = 13
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_ju4fu"]
+script = ExtResource("9_re5j0")
+nivel = 17
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_qm5x2"]
+script = ExtResource("9_re5j0")
+nivel = 20
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ou5h8"]
+script = ExtResource("9_re5j0")
+nivel = 25
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_doilf"]
+script = ExtResource("9_re5j0")
+nivel = 29
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_0qp4s"]
+script = ExtResource("9_re5j0")
+nivel = 32
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_7fqni"]
+script = ExtResource("9_re5j0")
+nivel = 37
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_5kre5"]
+script = ExtResource("9_re5j0")
+nivel = 45
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_jv08k"]
+script = ExtResource("9_re5j0")
+nivel = 52
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_6h5ag"]
+script = ExtResource("9_re5j0")
+nivel = 60
+moveID = 468
+
+[resource]
+script = ExtResource("10_p2als")
+id = 432
+baseHP = 71
+baseAttack = 82
+baseDefense = 64
+baseSpeed = 112
+baseSpAttack = 64
+baseSpDefense = 59
+types = Array[int]([1, 1])
+catchRate = 75
+evYieldSpeed = 2
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([47, 20, 128])
+categoryName = "Tiger Cat"
+speciesName = "Purugly"
+cryID = ExtResource("3_yigfv")
+natDexNum = 432
+height = 1.0
+weight = 43.8
+description = "It is a brazen brute that barges its way
+into another Pokémon's nest and claims
+it as its own. It binds its body with its
+tails to make itself look bigger."
+bodyColor = 7
+frontNormal = ExtResource("6_kvunk")
+frontShiny = ExtResource("7_ao7fp")
+backNormal = ExtResource("1_r8qjl")
+backShiny = ExtResource("2_jetu5")
+icon = ExtResource("8_scyad")
+frontPicYOffset = 5
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_re5j0")]([SubResource("Resource_j6k5x"), SubResource("Resource_hdqjg"), SubResource("Resource_b085s"), SubResource("Resource_wr7uq"), SubResource("Resource_lhrub"), SubResource("Resource_50h41"), SubResource("Resource_dde5m"), SubResource("Resource_0vy2w"), SubResource("Resource_rqt6o"), SubResource("Resource_q8oon"), SubResource("Resource_ju4fu"), SubResource("Resource_qm5x2"), SubResource("Resource_ou5h8"), SubResource("Resource_doilf"), SubResource("Resource_0qp4s"), SubResource("Resource_7fqni"), SubResource("Resource_5kre5"), SubResource("Resource_jv08k"), SubResource("Resource_6h5ag")])

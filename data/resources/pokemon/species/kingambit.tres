@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dj0wx81w20ihw"]
+
+[ext_resource type="Texture2D" uid="uid://c3v64pdykjsrm" path="res://graphics/pokemon/kingambit/back.png" id="1_wgfr3"]
+[ext_resource type="Texture2D" uid="uid://bc4tlairhmdm4" path="res://graphics/pokemon/kingambit/back_shiny.png" id="2_r1xn5"]
+[ext_resource type="AudioStream" uid="uid://csugyvofp6kd8" path="res://sfx/se/cries/kingambit.wav" id="3_ymbjy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dj8ku"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ssktf"]
+[ext_resource type="Texture2D" uid="uid://vnjn76vplbgk" path="res://graphics/pokemon/kingambit/front.png" id="6_yhlpe"]
+[ext_resource type="Texture2D" uid="uid://c7kbi35r7mkpy" path="res://graphics/pokemon/kingambit/front_shiny.png" id="7_swu1n"]
+[ext_resource type="Texture2D" uid="uid://jeyn1jdfq8qn" path="res://graphics/pokemon/kingambit/icon.png" id="8_2of1h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ds7os"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gc86y"]
+
+[sub_resource type="Resource" id="Resource_ygoeo"]
+script = ExtResource("9_ds7os")
+nivel = 0
+moveID = 797
+
+[sub_resource type="Resource" id="Resource_spj3a"]
+script = ExtResource("9_ds7os")
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_5v216"]
+script = ExtResource("9_ds7os")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_a4box"]
+script = ExtResource("9_ds7os")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_qwavd"]
+script = ExtResource("9_ds7os")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_odpuh"]
+script = ExtResource("9_ds7os")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_i85pr"]
+script = ExtResource("9_ds7os")
+nivel = 15
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_pnolw"]
+script = ExtResource("9_ds7os")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_0edbd"]
+script = ExtResource("9_ds7os")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_q315e"]
+script = ExtResource("9_ds7os")
+nivel = 30
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_vwtb5"]
+script = ExtResource("9_ds7os")
+nivel = 35
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_u0v6r"]
+script = ExtResource("9_ds7os")
+nivel = 40
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_nfoh6"]
+script = ExtResource("9_ds7os")
+nivel = 45
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_n8ikx"]
+script = ExtResource("9_ds7os")
+nivel = 50
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_7wn5c"]
+script = ExtResource("9_ds7os")
+nivel = 57
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_wf5e2"]
+script = ExtResource("9_ds7os")
+nivel = 64
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_hs1f4"]
+script = ExtResource("9_ds7os")
+nivel = 71
+moveID = 12
+
+[resource]
+script = ExtResource("10_gc86y")
+id = 1375
+baseHP = 100
+baseAttack = 135
+baseDefense = 120
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 85
+types = Array[int]([18, 9])
+catchRate = 25
+expYield = 275
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([128, 293, 46])
+categoryName = "Big Blade"
+speciesName = "Kingambit"
+cryID = ExtResource("3_ymbjy")
+natDexNum = 1375
+height = 2.0
+weight = 120.0
+description = "Though it commands a massive army
+in battle, it's not skilled at
+devising complex strategies. It just uses
+brute strength to keep pushing."
+bodyColor = 4
+frontNormal = ExtResource("6_yhlpe")
+frontShiny = ExtResource("7_swu1n")
+backNormal = ExtResource("1_wgfr3")
+backShiny = ExtResource("2_r1xn5")
+icon = ExtResource("8_2of1h")
+levelUpLearnset = Array[ExtResource("9_ds7os")]([SubResource("Resource_ygoeo"), SubResource("Resource_spj3a"), SubResource("Resource_5v216"), SubResource("Resource_a4box"), SubResource("Resource_qwavd"), SubResource("Resource_odpuh"), SubResource("Resource_i85pr"), SubResource("Resource_pnolw"), SubResource("Resource_0edbd"), SubResource("Resource_q315e"), SubResource("Resource_vwtb5"), SubResource("Resource_u0v6r"), SubResource("Resource_nfoh6"), SubResource("Resource_n8ikx"), SubResource("Resource_7wn5c"), SubResource("Resource_wf5e2"), SubResource("Resource_hs1f4")])

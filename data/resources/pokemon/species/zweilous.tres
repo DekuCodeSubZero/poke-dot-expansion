@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cy81fscvfd7xp"]
+
+[ext_resource type="Texture2D" uid="uid://c5f83jpiakgic" path="res://graphics/pokemon/zweilous/back.png" id="1_afk02"]
+[ext_resource type="Texture2D" uid="uid://dpbmqtspydasi" path="res://graphics/pokemon/zweilous/back_shiny.png" id="2_k435x"]
+[ext_resource type="AudioStream" uid="uid://bbps5mgm7ku4u" path="res://sfx/se/cries/zweilous.wav" id="3_vxgxy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2sayj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h7fs7"]
+[ext_resource type="Texture2D" uid="uid://c8q4xetq1vvth" path="res://graphics/pokemon/zweilous/front.png" id="6_6tl0x"]
+[ext_resource type="Texture2D" uid="uid://df2bv58jyyssh" path="res://graphics/pokemon/zweilous/front_shiny.png" id="7_vc5o7"]
+[ext_resource type="Texture2D" uid="uid://cxvhxjxrrmcu3" path="res://graphics/pokemon/zweilous/icon.png" id="8_oylpa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yjo6g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5mqpn"]
+
+[sub_resource type="Resource" id="Resource_cdr1a"]
+script = ExtResource("4_2sayj")
+metodo = 1
+param = 64
+especieDestino = 635
+
+[sub_resource type="Resource" id="Resource_etofa"]
+script = ExtResource("9_yjo6g")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kcpu5"]
+script = ExtResource("9_yjo6g")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_krh1c"]
+script = ExtResource("9_yjo6g")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_wl3ac"]
+script = ExtResource("9_yjo6g")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_65x8c"]
+script = ExtResource("9_yjo6g")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_mhxdc"]
+script = ExtResource("9_yjo6g")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_2p3tm"]
+script = ExtResource("9_yjo6g")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ylsba"]
+script = ExtResource("9_yjo6g")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_olheq"]
+script = ExtResource("9_yjo6g")
+nivel = 24
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_hmg6f"]
+script = ExtResource("9_yjo6g")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_t6njy"]
+script = ExtResource("9_yjo6g")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_e0hhb"]
+script = ExtResource("9_yjo6g")
+nivel = 36
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_51tdh"]
+script = ExtResource("9_yjo6g")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_jhdhe"]
+script = ExtResource("9_yjo6g")
+nivel = 44
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_rctpv"]
+script = ExtResource("9_yjo6g")
+nivel = 48
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_pbmxa"]
+script = ExtResource("9_yjo6g")
+nivel = 54
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_d4omd"]
+script = ExtResource("9_yjo6g")
+nivel = 60
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_vqug2"]
+script = ExtResource("9_yjo6g")
+nivel = 66
+moveID = 200
+
+[resource]
+script = ExtResource("10_5mqpn")
+id = 634
+baseHP = 72
+baseAttack = 85
+baseDefense = 70
+baseSpeed = 58
+baseSpAttack = 65
+baseSpDefense = 70
+types = Array[int]([18, 17])
+catchRate = 45
+expYield = 147
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([55, 0, 0])
+categoryName = "Hostile"
+speciesName = "Zweilous"
+cryID = ExtResource("3_vxgxy")
+natDexNum = 634
+height = 1.4
+weight = 50.0
+description = "After it has eaten up all the food in its
+territory, it moves on to another area.
+Whichever head eats more than the other
+gets to be the leader."
+bodyColor = 1
+frontNormal = ExtResource("6_6tl0x")
+frontShiny = ExtResource("7_vc5o7")
+backNormal = ExtResource("1_afk02")
+backShiny = ExtResource("2_k435x")
+icon = ExtResource("8_oylpa")
+frontPicYOffset = 6
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_yjo6g")]([SubResource("Resource_etofa"), SubResource("Resource_kcpu5"), SubResource("Resource_krh1c"), SubResource("Resource_wl3ac"), SubResource("Resource_65x8c"), SubResource("Resource_mhxdc"), SubResource("Resource_2p3tm"), SubResource("Resource_ylsba"), SubResource("Resource_olheq"), SubResource("Resource_hmg6f"), SubResource("Resource_t6njy"), SubResource("Resource_e0hhb"), SubResource("Resource_51tdh"), SubResource("Resource_jhdhe"), SubResource("Resource_rctpv"), SubResource("Resource_pbmxa"), SubResource("Resource_d4omd"), SubResource("Resource_vqug2")])
+evolutions = Array[ExtResource("4_2sayj")]([SubResource("Resource_cdr1a")])

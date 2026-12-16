@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://db8bcdnmsrgs7"]
+
+[ext_resource type="Texture2D" uid="uid://ddr2utfmoxhru" path="res://graphics/pokemon/dewott/back.png" id="1_mhpgt"]
+[ext_resource type="Texture2D" uid="uid://c88yjqwrjwait" path="res://graphics/pokemon/dewott/back_shiny.png" id="2_anov2"]
+[ext_resource type="AudioStream" uid="uid://bsi8wvvhyfsa6" path="res://sfx/se/cries/dewott.wav" id="3_qxcah"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b6yyg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xyk5k"]
+[ext_resource type="Texture2D" uid="uid://ctao0i1tcy3yc" path="res://graphics/pokemon/dewott/front.png" id="6_wpfu6"]
+[ext_resource type="Texture2D" uid="uid://dmwvfhqxv688m" path="res://graphics/pokemon/dewott/front_shiny.png" id="7_ej51q"]
+[ext_resource type="Texture2D" uid="uid://knwecw57dscw" path="res://graphics/pokemon/dewott/icon.png" id="8_q814e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1iwf3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vwgxh"]
+
+[sub_resource type="Resource" id="Resource_rqkl5"]
+script = ExtResource("4_b6yyg")
+metodo = 1
+param = 36
+especieDestino = 503
+
+[sub_resource type="Resource" id="Resource_tat2r"]
+script = ExtResource("4_b6yyg")
+metodo = 1
+param = 36
+especieDestino = 1000
+
+[sub_resource type="Resource" id="Resource_01tvq"]
+script = ExtResource("9_1iwf3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_b0om2"]
+script = ExtResource("9_1iwf3")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_226ge"]
+script = ExtResource("9_1iwf3")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_aseq0"]
+script = ExtResource("9_1iwf3")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_0q6mr"]
+script = ExtResource("9_1iwf3")
+nivel = 13
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_tgg1r"]
+script = ExtResource("9_1iwf3")
+nivel = 18
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_j2m8b"]
+script = ExtResource("9_1iwf3")
+nivel = 21
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_ujs8v"]
+script = ExtResource("9_1iwf3")
+nivel = 26
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_df3gs"]
+script = ExtResource("9_1iwf3")
+nivel = 29
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_csje6"]
+script = ExtResource("9_1iwf3")
+nivel = 34
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_u7kqa"]
+script = ExtResource("9_1iwf3")
+nivel = 37
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_t2i31"]
+script = ExtResource("9_1iwf3")
+nivel = 42
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_co4xs"]
+script = ExtResource("9_1iwf3")
+nivel = 45
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_k0577"]
+script = ExtResource("9_1iwf3")
+nivel = 50
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_1kocc"]
+script = ExtResource("9_1iwf3")
+nivel = 53
+moveID = 56
+
+[resource]
+script = ExtResource("10_vwgxh")
+id = 502
+baseHP = 75
+baseAttack = 75
+baseDefense = 60
+baseSpeed = 60
+baseSpAttack = 83
+baseSpDefense = 60
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 145
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([67, 0, 75])
+categoryName = "Discipline"
+speciesName = "Dewott"
+cryID = ExtResource("3_qxcah")
+natDexNum = 502
+height = 0.8
+weight = 24.5
+description = "Strict training and disclipine leads it
+to master its flowing double-scalchop
+technique. Scalchop techniques differ
+from one Dewott to another."
+bodyColor = 1
+frontNormal = ExtResource("6_wpfu6")
+frontShiny = ExtResource("7_ej51q")
+backNormal = ExtResource("1_mhpgt")
+backShiny = ExtResource("2_anov2")
+icon = ExtResource("8_q814e")
+frontPicYOffset = 7
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_1iwf3")]([SubResource("Resource_01tvq"), SubResource("Resource_b0om2"), SubResource("Resource_226ge"), SubResource("Resource_aseq0"), SubResource("Resource_0q6mr"), SubResource("Resource_tgg1r"), SubResource("Resource_j2m8b"), SubResource("Resource_ujs8v"), SubResource("Resource_df3gs"), SubResource("Resource_csje6"), SubResource("Resource_u7kqa"), SubResource("Resource_t2i31"), SubResource("Resource_co4xs"), SubResource("Resource_k0577"), SubResource("Resource_1kocc")])
+evolutions = Array[ExtResource("4_b6yyg")]([SubResource("Resource_rqkl5"), SubResource("Resource_tat2r")])

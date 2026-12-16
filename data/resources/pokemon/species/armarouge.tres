@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://biemstwf6ywwt"]
+
+[ext_resource type="Texture2D" uid="uid://0it8qkw03mi0" path="res://graphics/pokemon/armarouge/back.png" id="1_qy5e8"]
+[ext_resource type="Texture2D" uid="uid://ctgndcc4kot6i" path="res://graphics/pokemon/armarouge/back_shiny.png" id="2_xa4yd"]
+[ext_resource type="AudioStream" uid="uid://dq63rrnibyywn" path="res://sfx/se/cries/armarouge.wav" id="3_sn51s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_352ek"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wc36b"]
+[ext_resource type="Texture2D" uid="uid://chqsnivib2njd" path="res://graphics/pokemon/armarouge/front.png" id="6_f611f"]
+[ext_resource type="Texture2D" uid="uid://b7wueb6wk1vcj" path="res://graphics/pokemon/armarouge/front_shiny.png" id="7_pnqvr"]
+[ext_resource type="Texture2D" uid="uid://7eblxshgyi47" path="res://graphics/pokemon/armarouge/icon.png" id="8_rmjov"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6ih57"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_38kxn"]
+
+[sub_resource type="Resource" id="Resource_lct36"]
+script = ExtResource("9_6ih57")
+nivel = 0
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_5ub8i"]
+script = ExtResource("9_6ih57")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_dqmfi"]
+script = ExtResource("9_6ih57")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_nwwwb"]
+script = ExtResource("9_6ih57")
+moveID = 595
+
+[sub_resource type="Resource" id="Resource_ke380"]
+script = ExtResource("9_6ih57")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_k7xei"]
+script = ExtResource("9_6ih57")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_du0og"]
+script = ExtResource("9_6ih57")
+nivel = 8
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_0e7sp"]
+script = ExtResource("9_6ih57")
+nivel = 12
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_5ru56"]
+script = ExtResource("9_6ih57")
+nivel = 16
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_xfoqs"]
+script = ExtResource("9_6ih57")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_dh7jt"]
+script = ExtResource("9_6ih57")
+nivel = 24
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_lxk56"]
+script = ExtResource("9_6ih57")
+nivel = 28
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_efk60"]
+script = ExtResource("9_6ih57")
+nivel = 32
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_dwgi4"]
+script = ExtResource("9_6ih57")
+nivel = 37
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_gkaoj"]
+script = ExtResource("9_6ih57")
+nivel = 42
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_lubbm"]
+script = ExtResource("9_6ih57")
+nivel = 48
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_p2fur"]
+script = ExtResource("9_6ih57")
+nivel = 56
+moveID = 725
+
+[sub_resource type="Resource" id="Resource_mv7ue"]
+script = ExtResource("9_6ih57")
+nivel = 62
+moveID = 816
+
+[resource]
+script = ExtResource("10_38kxn")
+id = 1324
+baseHP = 85
+baseAttack = 60
+baseDefense = 100
+baseSpeed = 75
+baseSpAttack = 125
+baseSpDefense = 80
+types = Array[int]([11, 15])
+catchRate = 25
+expYield = 263
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 35
+friendship = 20
+growthRate = 5
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([18, 0, 133])
+categoryName = "Fire Warrior"
+speciesName = "Armarouge"
+cryID = ExtResource("3_sn51s")
+natDexNum = 1324
+height = 1.5
+weight = 85.0
+description = "Armarouge evolved through the use
+of a set of armor that belonged to
+a distinguished warrior. This
+Pokémon is incredibly loyal."
+frontNormal = ExtResource("6_f611f")
+frontShiny = ExtResource("7_pnqvr")
+backNormal = ExtResource("1_qy5e8")
+backShiny = ExtResource("2_xa4yd")
+icon = ExtResource("8_rmjov")
+frontPicYOffset = 1
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_6ih57")]([SubResource("Resource_lct36"), SubResource("Resource_5ub8i"), SubResource("Resource_dqmfi"), SubResource("Resource_nwwwb"), SubResource("Resource_ke380"), SubResource("Resource_k7xei"), SubResource("Resource_du0og"), SubResource("Resource_0e7sp"), SubResource("Resource_5ru56"), SubResource("Resource_xfoqs"), SubResource("Resource_dh7jt"), SubResource("Resource_lxk56"), SubResource("Resource_efk60"), SubResource("Resource_dwgi4"), SubResource("Resource_gkaoj"), SubResource("Resource_lubbm"), SubResource("Resource_p2fur"), SubResource("Resource_mv7ue")])

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bpooslioo76lr"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_q17sl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_shit4"]
+
+[sub_resource type="Resource" id="Resource_37ftj"]
+script = ExtResource("1_q17sl")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_shit4")
+id = 624
+moveName = "Baneful Bunker"
+description = "Protects user and poisons
+foes on contact."
+effect = 59
+type = 4
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 11
+priority = 4
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+protectMethod = 4
+additionalEffects = Array[ExtResource("1_q17sl")]([SubResource("Resource_37ftj")])

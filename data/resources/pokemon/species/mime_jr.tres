@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rlakuic5uwdk"]
+
+[ext_resource type="Texture2D" uid="uid://5gyicjnklnho" path="res://graphics/pokemon/mime_jr/back.png" id="1_5yjrn"]
+[ext_resource type="Texture2D" uid="uid://d24o7q0a6xpqm" path="res://graphics/pokemon/mime_jr/back_shiny.png" id="2_v8xps"]
+[ext_resource type="AudioStream" uid="uid://dlr4rd83576r2" path="res://sfx/se/cries/mime_jr.wav" id="3_42xrc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bst7k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a2jr1"]
+[ext_resource type="Texture2D" uid="uid://y8ingao628gf" path="res://graphics/pokemon/mime_jr/front.png" id="6_74ek1"]
+[ext_resource type="Texture2D" uid="uid://dtanfk3k7moed" path="res://graphics/pokemon/mime_jr/front_shiny.png" id="7_ge33v"]
+[ext_resource type="Texture2D" uid="uid://da2emu54qt21m" path="res://graphics/pokemon/mime_jr/icon.png" id="8_tdfmh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1v7d8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_70h2l"]
+
+[sub_resource type="Resource" id="Resource_d3vbw"]
+script = ExtResource("4_bst7k")
+metodo = 1
+especieDestino = 122
+
+[sub_resource type="Resource" id="Resource_gmmcd"]
+script = ExtResource("4_bst7k")
+metodo = 1
+especieDestino = 981
+
+[sub_resource type="Resource" id="Resource_aeyec"]
+script = ExtResource("9_1v7d8")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_mvcf5"]
+script = ExtResource("9_1v7d8")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_tujsq"]
+script = ExtResource("9_1v7d8")
+nivel = 4
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_dccxp"]
+script = ExtResource("9_1v7d8")
+nivel = 8
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_3xo5h"]
+script = ExtResource("9_1v7d8")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_hrld0"]
+script = ExtResource("9_1v7d8")
+nivel = 16
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_ae40s"]
+script = ExtResource("9_1v7d8")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_e4ds1"]
+script = ExtResource("9_1v7d8")
+nivel = 24
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_nt4em"]
+script = ExtResource("9_1v7d8")
+nivel = 28
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ct2j0"]
+script = ExtResource("9_1v7d8")
+nivel = 32
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_l01f5"]
+script = ExtResource("9_1v7d8")
+nivel = 36
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_vbuio"]
+script = ExtResource("9_1v7d8")
+nivel = 36
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_jmwy5"]
+script = ExtResource("9_1v7d8")
+nivel = 36
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_81bqf"]
+script = ExtResource("9_1v7d8")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_8jh50"]
+script = ExtResource("9_1v7d8")
+nivel = 44
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_u4tpu"]
+script = ExtResource("9_1v7d8")
+nivel = 48
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_uwls1"]
+script = ExtResource("9_1v7d8")
+nivel = 52
+moveID = 298
+
+[resource]
+script = ExtResource("10_70h2l")
+id = 439
+baseHP = 20
+baseAttack = 25
+baseDefense = 45
+baseSpeed = 60
+baseSpAttack = 70
+baseSpDefense = 90
+types = Array[int]([15, 19])
+catchRate = 145
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([43, 111, 101])
+categoryName = "Mime"
+speciesName = "Mime Jr."
+cryID = ExtResource("3_42xrc")
+natDexNum = 439
+height = 0.6
+weight = 13.0
+description = "In an attempt to confuse its enemy,
+it mimics the enemy's movements.
+Once mimicked, the foe cannot take
+its eyes off this Pokémon."
+bodyColor = 9
+frontNormal = ExtResource("6_74ek1")
+frontShiny = ExtResource("7_ge33v")
+backNormal = ExtResource("1_5yjrn")
+backShiny = ExtResource("2_v8xps")
+icon = ExtResource("8_tdfmh")
+frontPicYOffset = 9
+backPicYOffset = 1
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_1v7d8")]([SubResource("Resource_aeyec"), SubResource("Resource_mvcf5"), SubResource("Resource_tujsq"), SubResource("Resource_dccxp"), SubResource("Resource_3xo5h"), SubResource("Resource_hrld0"), SubResource("Resource_ae40s"), SubResource("Resource_e4ds1"), SubResource("Resource_nt4em"), SubResource("Resource_ct2j0"), SubResource("Resource_l01f5"), SubResource("Resource_vbuio"), SubResource("Resource_jmwy5"), SubResource("Resource_81bqf"), SubResource("Resource_8jh50"), SubResource("Resource_u4tpu"), SubResource("Resource_uwls1")])
+evolutions = Array[ExtResource("4_bst7k")]([SubResource("Resource_d3vbw"), SubResource("Resource_gmmcd")])

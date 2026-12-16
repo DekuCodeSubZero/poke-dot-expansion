@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmjsdhluay2pg"]
+
+[ext_resource type="Texture2D" uid="uid://yfvadlxjdm6f" path="res://graphics/pokemon/karrablast/back.png" id="1_jaete"]
+[ext_resource type="Texture2D" uid="uid://6bgofrfbdm41" path="res://graphics/pokemon/karrablast/back_shiny.png" id="2_q420l"]
+[ext_resource type="AudioStream" uid="uid://csyl0h8hbqjbp" path="res://sfx/se/cries/karrablast.wav" id="3_4lvfh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_88y14"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lk0po"]
+[ext_resource type="Texture2D" uid="uid://ci4fcoyxioh1a" path="res://graphics/pokemon/karrablast/front.png" id="6_evw52"]
+[ext_resource type="Texture2D" uid="uid://c0il6vnhw56py" path="res://graphics/pokemon/karrablast/front_shiny.png" id="7_pvm8h"]
+[ext_resource type="Texture2D" uid="uid://c5iifsn8tmg48" path="res://graphics/pokemon/karrablast/icon.png" id="8_e6roc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kbutc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6fr2i"]
+
+[sub_resource type="Resource" id="Resource_3e37h"]
+script = ExtResource("4_88y14")
+metodo = 2
+especieDestino = 589
+
+[sub_resource type="Resource" id="Resource_ttapj"]
+script = ExtResource("9_kbutc")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_o1nyv"]
+script = ExtResource("9_kbutc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_jkjpn"]
+script = ExtResource("9_kbutc")
+nivel = 4
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_bhp3r"]
+script = ExtResource("9_kbutc")
+nivel = 8
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_iuaru"]
+script = ExtResource("9_kbutc")
+nivel = 12
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_lf8gv"]
+script = ExtResource("9_kbutc")
+nivel = 16
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_3vqv8"]
+script = ExtResource("9_kbutc")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_ijbj1"]
+script = ExtResource("9_kbutc")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_5lyj3"]
+script = ExtResource("9_kbutc")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_vtd4p"]
+script = ExtResource("9_kbutc")
+nivel = 32
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_1xokm"]
+script = ExtResource("9_kbutc")
+nivel = 36
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_mbiqi"]
+script = ExtResource("9_kbutc")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_tjikg"]
+script = ExtResource("9_kbutc")
+nivel = 44
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_v8hs4"]
+script = ExtResource("9_kbutc")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_6fr2i")
+id = 588
+baseHP = 50
+baseAttack = 75
+baseDefense = 45
+baseSpeed = 60
+baseSpAttack = 40
+baseSpDefense = 45
+types = Array[int]([7, 7])
+catchRate = 200
+expYield = 63
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 61, 99])
+categoryName = "Clamping"
+speciesName = "Karrablast"
+cryID = ExtResource("3_4lvfh")
+natDexNum = 588
+height = 0.5
+weight = 5.9
+description = "When they feel threatened, they spit an
+acidic liquid to drive attackers away.
+For some reason they evolve while they
+are in the same place as Shelmet."
+bodyColor = 1
+frontNormal = ExtResource("6_evw52")
+frontShiny = ExtResource("7_pvm8h")
+backNormal = ExtResource("1_jaete")
+backShiny = ExtResource("2_q420l")
+icon = ExtResource("8_e6roc")
+frontPicYOffset = 13
+backPicYOffset = 14
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_kbutc")]([SubResource("Resource_ttapj"), SubResource("Resource_o1nyv"), SubResource("Resource_jkjpn"), SubResource("Resource_bhp3r"), SubResource("Resource_iuaru"), SubResource("Resource_lf8gv"), SubResource("Resource_3vqv8"), SubResource("Resource_ijbj1"), SubResource("Resource_5lyj3"), SubResource("Resource_vtd4p"), SubResource("Resource_1xokm"), SubResource("Resource_mbiqi"), SubResource("Resource_tjikg"), SubResource("Resource_v8hs4")])
+evolutions = Array[ExtResource("4_88y14")]([SubResource("Resource_3e37h")])

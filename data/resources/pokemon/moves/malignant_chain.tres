@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ch3vk1e7lb7gm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s6s5q"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kbvco"]
+
+[sub_resource type="Resource" id="Resource_2pt5q"]
+script = ExtResource("1_s6s5q")
+moveEffect = 6
+chance = 50
+
+[resource]
+script = ExtResource("2_kbvco")
+id = 847
+moveName = "Malignant Chain"
+description = "A corrosive chain attack
+that may badly poison."
+type = 4
+category = 2
+power = 100
+additionalEffects = Array[ExtResource("1_s6s5q")]([SubResource("Resource_2pt5q")])

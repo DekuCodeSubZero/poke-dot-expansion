@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyk5jr0yb6fcy"]
+
+[ext_resource type="Texture2D" uid="uid://d08eksjw6oeh0" path="res://graphics/pokemon/groudon/back.png" id="1_xl4xd"]
+[ext_resource type="Texture2D" uid="uid://c4u08dvatq57p" path="res://graphics/pokemon/groudon/back_shiny.png" id="2_nam7q"]
+[ext_resource type="AudioStream" uid="uid://bjspeuryl0iwf" path="res://sfx/se/cries/groudon.wav" id="3_wkw4w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nbsie"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ciytw"]
+[ext_resource type="Texture2D" uid="uid://l1juacbby8sn" path="res://graphics/pokemon/groudon/front.png" id="6_vceqg"]
+[ext_resource type="Texture2D" uid="uid://bhsdl12vlnuao" path="res://graphics/pokemon/groudon/front_shiny.png" id="7_wwn2x"]
+[ext_resource type="Texture2D" uid="uid://bw7i3x3xvuj6t" path="res://graphics/pokemon/groudon/icon.png" id="8_ucvb0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m4230"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c05sf"]
+
+[sub_resource type="Resource" id="Resource_ca04u"]
+script = ExtResource("5_ciytw")
+metodo = 16
+especieDestino = 955
+item = 290
+
+[sub_resource type="Resource" id="Resource_hggxa"]
+script = ExtResource("5_ciytw")
+metodo = 7
+especieDestino = 383
+
+[sub_resource type="Resource" id="Resource_vqbya"]
+script = ExtResource("9_m4230")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1sbip"]
+script = ExtResource("9_m4230")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_bdqi3"]
+script = ExtResource("9_m4230")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_xckne"]
+script = ExtResource("9_m4230")
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_86ssm"]
+script = ExtResource("9_m4230")
+moveID = 619
+
+[sub_resource type="Resource" id="Resource_ah7pr"]
+script = ExtResource("9_m4230")
+nivel = 9
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_5jrlp"]
+script = ExtResource("9_m4230")
+nivel = 18
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_flv1l"]
+script = ExtResource("9_m4230")
+nivel = 27
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_pfe4b"]
+script = ExtResource("9_m4230")
+nivel = 36
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_barur"]
+script = ExtResource("9_m4230")
+nivel = 45
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_boc4l"]
+script = ExtResource("9_m4230")
+nivel = 54
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_llxfp"]
+script = ExtResource("9_m4230")
+nivel = 72
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_pliiy"]
+script = ExtResource("9_m4230")
+nivel = 81
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_jn204"]
+script = ExtResource("9_m4230")
+nivel = 90
+moveID = 284
+
+[resource]
+script = ExtResource("10_c05sf")
+id = 383
+baseHP = 100
+baseAttack = 150
+baseDefense = 140
+baseSpeed = 90
+baseSpAttack = 100
+baseSpDefense = 90
+types = Array[int]([5, 5])
+catchRate = 3
+expYield = 335
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([70, 0, 0])
+categoryName = "Continent"
+speciesName = "Groudon"
+cryID = ExtResource("3_wkw4w")
+natDexNum = 383
+height = 3.5
+weight = 950.0
+description = "Groudon has appeared in mythology as the
+creator of the land. It sleeps in magma
+underground and is said to make volcanoes
+erupt on awakening."
+frontNormal = ExtResource("6_vceqg")
+frontShiny = ExtResource("7_wwn2x")
+backNormal = ExtResource("1_xl4xd")
+backShiny = ExtResource("2_nam7q")
+icon = ExtResource("8_ucvb0")
+levelUpLearnset = Array[ExtResource("9_m4230")]([SubResource("Resource_vqbya"), SubResource("Resource_1sbip"), SubResource("Resource_bdqi3"), SubResource("Resource_xckne"), SubResource("Resource_86ssm"), SubResource("Resource_ah7pr"), SubResource("Resource_5jrlp"), SubResource("Resource_flv1l"), SubResource("Resource_pfe4b"), SubResource("Resource_barur"), SubResource("Resource_boc4l"), SubResource("Resource_llxfp"), SubResource("Resource_pliiy"), SubResource("Resource_jn204")])
+formSpeciesIDTable = Array[int]([383, 955])
+formChangeTable = Array[ExtResource("5_ciytw")]([SubResource("Resource_ca04u"), SubResource("Resource_hggxa")])
+isRestrictedLegendary = true
+isFrontierBanned = true

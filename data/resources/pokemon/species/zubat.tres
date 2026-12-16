@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7gfs07k3g3xh"]
+
+[ext_resource type="Texture2D" uid="uid://0sjoftl7qmln" path="res://graphics/pokemon/zubat/back.png" id="1_dqel4"]
+[ext_resource type="Texture2D" uid="uid://dardyfjo8m4d3" path="res://graphics/pokemon/zubat/back_shiny.png" id="2_855f4"]
+[ext_resource type="AudioStream" uid="uid://bgaci2fl8ou2p" path="res://sfx/se/cries/zubat.wav" id="3_cwrjq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_16ned"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mesem"]
+[ext_resource type="Texture2D" uid="uid://b8us0eqtlts7k" path="res://graphics/pokemon/zubat/front.png" id="6_8v2u0"]
+[ext_resource type="Texture2D" uid="uid://ik26hllmwt0l" path="res://graphics/pokemon/zubat/front_shiny.png" id="7_3fytc"]
+[ext_resource type="Texture2D" uid="uid://cpwi3qqa08hdq" path="res://graphics/pokemon/zubat/icon.png" id="8_50t5a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ugpjn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bqxn2"]
+
+[sub_resource type="Resource" id="Resource_iaaww"]
+script = ExtResource("4_16ned")
+metodo = 1
+param = 22
+especieDestino = 42
+
+[sub_resource type="Resource" id="Resource_iufdp"]
+script = ExtResource("9_ugpjn")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_r1ay0"]
+script = ExtResource("9_ugpjn")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_k2340"]
+script = ExtResource("9_ugpjn")
+nivel = 5
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_3poc6"]
+script = ExtResource("9_ugpjn")
+nivel = 10
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_j6nr8"]
+script = ExtResource("9_ugpjn")
+nivel = 15
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_id0qg"]
+script = ExtResource("9_ugpjn")
+nivel = 20
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_lxx08"]
+script = ExtResource("9_ugpjn")
+nivel = 25
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_t2tu4"]
+script = ExtResource("9_ugpjn")
+nivel = 30
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_jtxkp"]
+script = ExtResource("9_ugpjn")
+nivel = 35
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_3jnde"]
+script = ExtResource("9_ugpjn")
+nivel = 40
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_jg5ip"]
+script = ExtResource("9_ugpjn")
+nivel = 45
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_jy3wt"]
+script = ExtResource("9_ugpjn")
+nivel = 50
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_5ntxe"]
+script = ExtResource("9_ugpjn")
+nivel = 55
+moveID = 141
+
+[resource]
+script = ExtResource("10_bqxn2")
+id = 41
+baseHP = 40
+baseAttack = 45
+baseDefense = 35
+baseSpeed = 55
+baseSpDefense = 40
+types = Array[int]([4, 3])
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([39, 0, 151])
+categoryName = "Bat"
+speciesName = "Zubat"
+cryID = ExtResource("3_cwrjq")
+natDexNum = 41
+height = 0.8
+weight = 7.5
+description = "While living in pitch-black caverns, their
+eyes gradually grew shut and deprived
+them of vision. They use ultrasonic waves
+to detect obstacles."
+bodyColor = 6
+frontNormal = ExtResource("6_8v2u0")
+frontShiny = ExtResource("7_3fytc")
+backNormal = ExtResource("1_dqel4")
+backShiny = ExtResource("2_855f4")
+icon = ExtResource("8_50t5a")
+levelUpLearnset = Array[ExtResource("9_ugpjn")]([SubResource("Resource_iufdp"), SubResource("Resource_r1ay0"), SubResource("Resource_k2340"), SubResource("Resource_3poc6"), SubResource("Resource_j6nr8"), SubResource("Resource_id0qg"), SubResource("Resource_lxx08"), SubResource("Resource_t2tu4"), SubResource("Resource_jtxkp"), SubResource("Resource_3jnde"), SubResource("Resource_jg5ip"), SubResource("Resource_jy3wt"), SubResource("Resource_5ntxe")])
+evolutions = Array[ExtResource("4_16ned")]([SubResource("Resource_iaaww")])

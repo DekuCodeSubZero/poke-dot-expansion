@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpc6670tdarw"]
+
+[ext_resource type="Texture2D" uid="uid://belsyowql46co" path="res://graphics/pokemon/stunky/back.png" id="1_san7d"]
+[ext_resource type="Texture2D" uid="uid://b27y31parby18" path="res://graphics/pokemon/stunky/back_shiny.png" id="2_3bf8u"]
+[ext_resource type="AudioStream" uid="uid://c88ouuwysd0i0" path="res://sfx/se/cries/stunky.wav" id="3_8xslm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bcc3x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_eyf00"]
+[ext_resource type="Texture2D" uid="uid://dvm1njdxtdbq6" path="res://graphics/pokemon/stunky/front.png" id="6_67u6y"]
+[ext_resource type="Texture2D" uid="uid://cq8v6px7h3bvy" path="res://graphics/pokemon/stunky/front_shiny.png" id="7_id0f1"]
+[ext_resource type="Texture2D" uid="uid://d4c5dtww0y8n6" path="res://graphics/pokemon/stunky/icon.png" id="8_g2cl0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m6old"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f1wst"]
+
+[sub_resource type="Resource" id="Resource_iogly"]
+script = ExtResource("4_bcc3x")
+metodo = 1
+param = 34
+especieDestino = 435
+
+[sub_resource type="Resource" id="Resource_6utb2"]
+script = ExtResource("9_m6old")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_7is4b"]
+script = ExtResource("9_m6old")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_ui5cx"]
+script = ExtResource("9_m6old")
+nivel = 3
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_bwnv0"]
+script = ExtResource("9_m6old")
+nivel = 6
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_53bxv"]
+script = ExtResource("9_m6old")
+nivel = 9
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_m7ui6"]
+script = ExtResource("9_m6old")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_vp7n0"]
+script = ExtResource("9_m6old")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_8d8fl"]
+script = ExtResource("9_m6old")
+nivel = 18
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_pi2rm"]
+script = ExtResource("9_m6old")
+nivel = 21
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_3i61k"]
+script = ExtResource("9_m6old")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_f2ibs"]
+script = ExtResource("9_m6old")
+nivel = 27
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_wjl5o"]
+script = ExtResource("9_m6old")
+nivel = 30
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_uuhk8"]
+script = ExtResource("9_m6old")
+nivel = 33
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_0cuks"]
+script = ExtResource("9_m6old")
+nivel = 36
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_cc84g"]
+script = ExtResource("9_m6old")
+nivel = 39
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_kbggc"]
+script = ExtResource("9_m6old")
+nivel = 42
+moveID = 153
+
+[resource]
+script = ExtResource("10_f1wst")
+id = 434
+baseHP = 63
+baseAttack = 63
+baseDefense = 47
+baseSpeed = 74
+baseSpAttack = 41
+baseSpDefense = 41
+types = Array[int]([4, 18])
+catchRate = 225
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([1, 106, 51])
+categoryName = "Skunk"
+speciesName = "Stunky"
+cryID = ExtResource("3_8xslm")
+natDexNum = 434
+height = 0.4
+weight = 19.2
+description = "It protects itself by spraying a
+nose-curling, stinky fluid from its rear
+to repel attackers. The stench lingers
+for 24 hours."
+bodyColor = 6
+frontNormal = ExtResource("6_67u6y")
+frontShiny = ExtResource("7_id0f1")
+backNormal = ExtResource("1_san7d")
+backShiny = ExtResource("2_3bf8u")
+icon = ExtResource("8_g2cl0")
+frontPicYOffset = 13
+backPicYOffset = 6
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_m6old")]([SubResource("Resource_6utb2"), SubResource("Resource_7is4b"), SubResource("Resource_ui5cx"), SubResource("Resource_bwnv0"), SubResource("Resource_53bxv"), SubResource("Resource_m7ui6"), SubResource("Resource_vp7n0"), SubResource("Resource_8d8fl"), SubResource("Resource_pi2rm"), SubResource("Resource_3i61k"), SubResource("Resource_f2ibs"), SubResource("Resource_wjl5o"), SubResource("Resource_uuhk8"), SubResource("Resource_0cuks"), SubResource("Resource_cc84g"), SubResource("Resource_kbggc")])
+evolutions = Array[ExtResource("4_bcc3x")]([SubResource("Resource_iogly")])

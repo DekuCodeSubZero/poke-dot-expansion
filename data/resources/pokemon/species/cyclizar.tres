@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://r6qs3yxy8oxu"]
+
+[ext_resource type="Texture2D" uid="uid://cy6aurtecahyx" path="res://graphics/pokemon/cyclizar/back.png" id="1_py1hr"]
+[ext_resource type="Texture2D" uid="uid://bv5mrjh2tlr1d" path="res://graphics/pokemon/cyclizar/back_shiny.png" id="2_6d1ty"]
+[ext_resource type="AudioStream" uid="uid://c5wslet6srco6" path="res://sfx/se/cries/cyclizar.wav" id="3_2sl0v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k2aaa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xfgw1"]
+[ext_resource type="Texture2D" uid="uid://b4neivtyag7lb" path="res://graphics/pokemon/cyclizar/front.png" id="6_ymnak"]
+[ext_resource type="Texture2D" uid="uid://bj8pq0agkdlj1" path="res://graphics/pokemon/cyclizar/front_shiny.png" id="7_ugmpr"]
+[ext_resource type="Texture2D" uid="uid://bp8f2en11ryp5" path="res://graphics/pokemon/cyclizar/icon.png" id="8_b37yx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a50ur"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_aut40"]
+
+[sub_resource type="Resource" id="Resource_yn0ra"]
+script = ExtResource("9_a50ur")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_m3fns"]
+script = ExtResource("9_a50ur")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_hrhfe"]
+script = ExtResource("9_a50ur")
+nivel = 7
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_c10da"]
+script = ExtResource("9_a50ur")
+nivel = 11
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fdcs0"]
+script = ExtResource("9_a50ur")
+nivel = 14
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_xsuby"]
+script = ExtResource("9_a50ur")
+nivel = 18
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_by45q"]
+script = ExtResource("9_a50ur")
+nivel = 23
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_6c73h"]
+script = ExtResource("9_a50ur")
+nivel = 27
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_o8c3t"]
+script = ExtResource("9_a50ur")
+nivel = 31
+moveID = 806
+
+[sub_resource type="Resource" id="Resource_b2uyx"]
+script = ExtResource("9_a50ur")
+nivel = 36
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_28ndq"]
+script = ExtResource("9_a50ur")
+nivel = 40
+moveID = 508
+
+[sub_resource type="Resource" id="Resource_8tqgs"]
+script = ExtResource("9_a50ur")
+nivel = 45
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_rjvwn"]
+script = ExtResource("9_a50ur")
+nivel = 51
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ytgrt"]
+script = ExtResource("9_a50ur")
+nivel = 57
+moveID = 407
+
+[resource]
+script = ExtResource("10_aut40")
+id = 1356
+baseHP = 70
+baseAttack = 95
+baseDefense = 65
+baseSpeed = 121
+baseSpAttack = 85
+baseSpDefense = 65
+types = Array[int]([17, 1])
+catchRate = 190
+expYield = 175
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 30
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([61, 0, 144])
+categoryName = "Mount"
+speciesName = "Cyclizar"
+cryID = ExtResource("3_2sl0v")
+natDexNum = 1356
+height = 1.6
+weight = 63.0
+description = "It can sprint at over 70 mph while
+carrying a human. The rider's body
+heat warms Cyclizar's back and lifts
+the Pokémon's spirit."
+bodyColor = 3
+frontNormal = ExtResource("6_ymnak")
+frontShiny = ExtResource("7_ugmpr")
+backNormal = ExtResource("1_py1hr")
+backShiny = ExtResource("2_6d1ty")
+icon = ExtResource("8_b37yx")
+frontPicYOffset = 3
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_a50ur")]([SubResource("Resource_yn0ra"), SubResource("Resource_m3fns"), SubResource("Resource_hrhfe"), SubResource("Resource_c10da"), SubResource("Resource_fdcs0"), SubResource("Resource_xsuby"), SubResource("Resource_by45q"), SubResource("Resource_6c73h"), SubResource("Resource_o8c3t"), SubResource("Resource_b2uyx"), SubResource("Resource_28ndq"), SubResource("Resource_8tqgs"), SubResource("Resource_rjvwn"), SubResource("Resource_ytgrt")])

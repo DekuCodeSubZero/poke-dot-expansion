@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bb05p0pcixews"]
+
+[ext_resource type="Texture2D" uid="uid://bbgly7ghpk6fm" path="res://graphics/pokemon/poliwrath/back.png" id="1_sg3oa"]
+[ext_resource type="Texture2D" uid="uid://dsyl3axij0s1c" path="res://graphics/pokemon/poliwrath/back_shiny.png" id="2_c84bf"]
+[ext_resource type="AudioStream" uid="uid://cvgy2fjqdrtxn" path="res://sfx/se/cries/poliwrath.wav" id="3_0vujt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qxtf2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_teemg"]
+[ext_resource type="Texture2D" uid="uid://ne76jnn2nvcs" path="res://graphics/pokemon/poliwrath/front.png" id="6_smfj8"]
+[ext_resource type="Texture2D" uid="uid://ckd01l2fv0t4" path="res://graphics/pokemon/poliwrath/front_shiny.png" id="7_utlrg"]
+[ext_resource type="Texture2D" uid="uid://bcqw8rj5ki0eo" path="res://graphics/pokemon/poliwrath/icon.png" id="8_8k14p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2wo5c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q12sj"]
+
+[sub_resource type="Resource" id="Resource_vkc5t"]
+script = ExtResource("9_2wo5c")
+nivel = 0
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_klnk0"]
+script = ExtResource("9_2wo5c")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_kvshx"]
+script = ExtResource("9_2wo5c")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_y28ji"]
+script = ExtResource("9_2wo5c")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_3xmhv"]
+script = ExtResource("9_2wo5c")
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_2u5qt"]
+script = ExtResource("9_2wo5c")
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_0xr5a"]
+script = ExtResource("9_2wo5c")
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_1qjki"]
+script = ExtResource("9_2wo5c")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_ld5ah"]
+script = ExtResource("9_2wo5c")
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_akuc2"]
+script = ExtResource("9_2wo5c")
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_ylhia"]
+script = ExtResource("9_2wo5c")
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_5rpkw"]
+script = ExtResource("9_2wo5c")
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_bwsv8"]
+script = ExtResource("9_2wo5c")
+moveID = 95
+
+[resource]
+script = ExtResource("10_q12sj")
+id = 62
+baseHP = 90
+baseDefense = 95
+baseSpeed = 70
+baseSpAttack = 70
+types = Array[int]([12, 2])
+catchRate = 45
+expYield = 255
+evYieldDefense = 3
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([11, 6, 33])
+categoryName = "Tadpole"
+speciesName = "Poliwrath"
+cryID = ExtResource("3_0vujt")
+natDexNum = 62
+height = 1.3
+weight = 54.0
+description = "Its highly developed muscles never grow
+fatigued, however much it exercises.
+This Pokémon can swim back and forth
+across the Pacific Ocean without effort."
+bodyColor = 1
+frontNormal = ExtResource("6_smfj8")
+frontShiny = ExtResource("7_utlrg")
+backNormal = ExtResource("1_sg3oa")
+backShiny = ExtResource("2_c84bf")
+icon = ExtResource("8_8k14p")
+levelUpLearnset = Array[ExtResource("9_2wo5c")]([SubResource("Resource_vkc5t"), SubResource("Resource_klnk0"), SubResource("Resource_kvshx"), SubResource("Resource_y28ji"), SubResource("Resource_3xmhv"), SubResource("Resource_2u5qt"), SubResource("Resource_0xr5a"), SubResource("Resource_1qjki"), SubResource("Resource_ld5ah"), SubResource("Resource_akuc2"), SubResource("Resource_ylhia"), SubResource("Resource_5rpkw"), SubResource("Resource_bwsv8")])

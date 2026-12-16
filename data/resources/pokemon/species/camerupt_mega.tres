@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3oer5fdjm7k"]
+
+[ext_resource type="Texture2D" uid="uid://2dyc4084iu1d" path="res://graphics/pokemon/camerupt/mega/back.png" id="1_gp472"]
+[ext_resource type="Texture2D" uid="uid://cyvi8ybll66eq" path="res://graphics/pokemon/camerupt/mega/back_shiny.png" id="2_cipsb"]
+[ext_resource type="AudioStream" uid="uid://ddsfco0t3qlhg" path="res://sfx/se/cries/camerupt_mega.wav" id="3_hconf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cv0ub"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0ebim"]
+[ext_resource type="Texture2D" uid="uid://dy77xuioun6sq" path="res://graphics/pokemon/camerupt/mega/front.png" id="6_6wq67"]
+[ext_resource type="Texture2D" uid="uid://d1umups3nmis3" path="res://graphics/pokemon/camerupt/mega/front_shiny.png" id="7_fyoax"]
+[ext_resource type="Texture2D" uid="uid://kwt0juyexnn8" path="res://graphics/pokemon/camerupt/mega/icon.png" id="8_i6ulw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_45fgo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rvsbv"]
+
+[sub_resource type="Resource" id="Resource_2kngu"]
+script = ExtResource("5_0ebim")
+metodo = 14
+especieDestino = 937
+item = 323
+
+[sub_resource type="Resource" id="Resource_xlfwj"]
+script = ExtResource("5_0ebim")
+metodo = 5
+especieDestino = 323
+
+[sub_resource type="Resource" id="Resource_gvbdj"]
+script = ExtResource("5_0ebim")
+metodo = 7
+especieDestino = 323
+
+[sub_resource type="Resource" id="Resource_mwv8j"]
+script = ExtResource("9_45fgo")
+nivel = 0
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_sosbk"]
+script = ExtResource("9_45fgo")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jem47"]
+script = ExtResource("9_45fgo")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_vufm5"]
+script = ExtResource("9_45fgo")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_kugrs"]
+script = ExtResource("9_45fgo")
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_kpvf3"]
+script = ExtResource("9_45fgo")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_nc4x5"]
+script = ExtResource("9_45fgo")
+moveID = 284
+
+[sub_resource type="Resource" id="Resource_iflmg"]
+script = ExtResource("9_45fgo")
+nivel = 12
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_c84a5"]
+script = ExtResource("9_45fgo")
+nivel = 15
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_t1jkc"]
+script = ExtResource("9_45fgo")
+nivel = 19
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_0h4x7"]
+script = ExtResource("9_45fgo")
+nivel = 22
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_qvv24"]
+script = ExtResource("9_45fgo")
+nivel = 26
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_q1st0"]
+script = ExtResource("9_45fgo")
+nivel = 29
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_5ai42"]
+script = ExtResource("9_45fgo")
+nivel = 31
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3c672"]
+script = ExtResource("9_45fgo")
+nivel = 39
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_libkb"]
+script = ExtResource("9_45fgo")
+nivel = 46
+moveID = 89
+
+[resource]
+script = ExtResource("10_rvsbv")
+id = 937
+baseHP = 70
+baseAttack = 120
+baseDefense = 100
+baseSpeed = 20
+baseSpAttack = 145
+baseSpDefense = 105
+types = Array[int]([11, 5])
+catchRate = 150
+expYield = 196
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([125, 125, 125])
+categoryName = "Eruption"
+speciesName = "Camerupt"
+cryID = ExtResource("3_hconf")
+natDexNum = 323
+height = 2.5
+weight = 320.5
+description = "The humps on its back have transformed
+into one large and very active volcano. It
+has a deep hatred of water or any moisture
+and has an explosive personality."
+frontNormal = ExtResource("6_6wq67")
+frontShiny = ExtResource("7_fyoax")
+backNormal = ExtResource("1_gp472")
+backShiny = ExtResource("2_cipsb")
+icon = ExtResource("8_i6ulw")
+frontPicYOffset = 4
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_45fgo")]([SubResource("Resource_mwv8j"), SubResource("Resource_sosbk"), SubResource("Resource_jem47"), SubResource("Resource_vufm5"), SubResource("Resource_kugrs"), SubResource("Resource_kpvf3"), SubResource("Resource_nc4x5"), SubResource("Resource_iflmg"), SubResource("Resource_c84a5"), SubResource("Resource_t1jkc"), SubResource("Resource_0h4x7"), SubResource("Resource_qvv24"), SubResource("Resource_q1st0"), SubResource("Resource_5ai42"), SubResource("Resource_3c672"), SubResource("Resource_libkb")])
+formSpeciesIDTable = Array[int]([323, 937])
+formChangeTable = Array[ExtResource("5_0ebim")]([SubResource("Resource_2kngu"), SubResource("Resource_xlfwj"), SubResource("Resource_gvbdj")])
+isMegaEvolution = true

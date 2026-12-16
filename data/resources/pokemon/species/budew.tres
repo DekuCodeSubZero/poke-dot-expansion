@@ -1,0 +1,71 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://68f5ol6hiwhv"]
+
+[ext_resource type="Texture2D" uid="uid://bsrl25temtf5q" path="res://graphics/pokemon/budew/back.png" id="1_rgt83"]
+[ext_resource type="Texture2D" uid="uid://6xv56i2gorf8" path="res://graphics/pokemon/budew/back_shiny.png" id="2_ntvjc"]
+[ext_resource type="AudioStream" uid="uid://b2ubuacnmct5h" path="res://sfx/se/cries/budew.wav" id="3_px3jy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ed2w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m5fj1"]
+[ext_resource type="Texture2D" uid="uid://bmc4cjnsas78" path="res://graphics/pokemon/budew/front.png" id="6_m2yya"]
+[ext_resource type="Texture2D" uid="uid://cimvyjmjrs01r" path="res://graphics/pokemon/budew/front_shiny.png" id="7_01von"]
+[ext_resource type="Texture2D" uid="uid://bph3pvap5vowm" path="res://graphics/pokemon/budew/icon.png" id="8_ubin8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ellib"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ejbjd"]
+
+[sub_resource type="Resource" id="Resource_tt0oi"]
+script = ExtResource("4_0ed2w")
+metodo = 1
+especieDestino = 315
+
+[sub_resource type="Resource" id="Resource_urndk"]
+script = ExtResource("9_ellib")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_sowaw"]
+script = ExtResource("9_ellib")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_g1m47"]
+script = ExtResource("9_ellib")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_7h48l"]
+script = ExtResource("9_ellib")
+moveID = 388
+
+[resource]
+script = ExtResource("10_ejbjd")
+id = 406
+baseHP = 40
+baseAttack = 30
+baseDefense = 35
+baseSpeed = 55
+baseSpAttack = 50
+baseSpDefense = 70
+types = Array[int]([13, 4])
+evYieldSpAttack = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([30, 38, 102])
+categoryName = "Bud"
+speciesName = "Budew"
+cryID = ExtResource("3_px3jy")
+natDexNum = 406
+height = 0.2
+weight = 1.2
+description = "Over the winter, it closes its bud and
+endures the cold. Sensitive to changing
+temperature, the bud is said to bloom
+when it feels the sun's warm touch."
+bodyColor = 3
+frontNormal = ExtResource("6_m2yya")
+frontShiny = ExtResource("7_01von")
+backNormal = ExtResource("1_rgt83")
+backShiny = ExtResource("2_ntvjc")
+icon = ExtResource("8_ubin8")
+frontPicYOffset = 14
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ellib")]([SubResource("Resource_urndk"), SubResource("Resource_sowaw"), SubResource("Resource_g1m47"), SubResource("Resource_7h48l")])
+evolutions = Array[ExtResource("4_0ed2w")]([SubResource("Resource_tt0oi")])

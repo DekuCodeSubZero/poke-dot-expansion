@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlurff6t085pt"]
+
+[ext_resource type="Texture2D" uid="uid://tmjcfkvjasen" path="res://graphics/pokemon/ivysaur/back.png" id="1_pepkf"]
+[ext_resource type="Texture2D" uid="uid://dlpcmum5hmkk" path="res://graphics/pokemon/ivysaur/back_shiny.png" id="2_fc7jf"]
+[ext_resource type="AudioStream" uid="uid://dr1su2cxs8tn8" path="res://sfx/se/cries/ivysaur.wav" id="3_h85yc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k2cm8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o78ll"]
+[ext_resource type="Texture2D" uid="uid://ta8248f1lygg" path="res://graphics/pokemon/ivysaur/front.png" id="6_7wqxl"]
+[ext_resource type="Texture2D" uid="uid://chimx2d6uwdm" path="res://graphics/pokemon/ivysaur/front_shiny.png" id="7_inf1c"]
+[ext_resource type="Texture2D" uid="uid://c174tmpyp7cj" path="res://graphics/pokemon/ivysaur/icon.png" id="8_kkot4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r053b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bhimc"]
+
+[sub_resource type="Resource" id="Resource_q0nwu"]
+script = ExtResource("4_k2cm8")
+metodo = 1
+param = 32
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_nx5h3"]
+script = ExtResource("9_r053b")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_qxv6s"]
+script = ExtResource("9_r053b")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vhkqa"]
+script = ExtResource("9_r053b")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_515x0"]
+script = ExtResource("9_r053b")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_jlamd"]
+script = ExtResource("9_r053b")
+nivel = 9
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_uapee"]
+script = ExtResource("9_r053b")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_sg5lg"]
+script = ExtResource("9_r053b")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_al5qn"]
+script = ExtResource("9_r053b")
+nivel = 15
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_xkrbn"]
+script = ExtResource("9_r053b")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_5mqqc"]
+script = ExtResource("9_r053b")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_kjnns"]
+script = ExtResource("9_r053b")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_478bj"]
+script = ExtResource("9_r053b")
+nivel = 35
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_ug2q4"]
+script = ExtResource("9_r053b")
+nivel = 40
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_hjqh0"]
+script = ExtResource("9_r053b")
+nivel = 45
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_sihay"]
+script = ExtResource("9_r053b")
+nivel = 50
+moveID = 76
+
+[resource]
+script = ExtResource("10_bhimc")
+id = 2
+baseHP = 60
+baseAttack = 62
+baseDefense = 63
+baseSpeed = 60
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([13, 4])
+catchRate = 45
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 34])
+categoryName = "Seed"
+speciesName = "Ivysaur"
+cryID = ExtResource("3_h85yc")
+natDexNum = 2
+height = 1.0
+weight = 13.0
+description = "To support its bulb, Ivysaur's legs
+grow sturdy. If it spends more time lying in
+the sunlight, the bud will soon bloom into
+a large flower."
+bodyColor = 3
+frontNormal = ExtResource("6_7wqxl")
+frontShiny = ExtResource("7_inf1c")
+backNormal = ExtResource("1_pepkf")
+backShiny = ExtResource("2_fc7jf")
+icon = ExtResource("8_kkot4")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_r053b")]([SubResource("Resource_nx5h3"), SubResource("Resource_qxv6s"), SubResource("Resource_vhkqa"), SubResource("Resource_515x0"), SubResource("Resource_jlamd"), SubResource("Resource_uapee"), SubResource("Resource_sg5lg"), SubResource("Resource_al5qn"), SubResource("Resource_xkrbn"), SubResource("Resource_5mqqc"), SubResource("Resource_kjnns"), SubResource("Resource_478bj"), SubResource("Resource_ug2q4"), SubResource("Resource_hjqh0"), SubResource("Resource_sihay")])
+evolutions = Array[ExtResource("4_k2cm8")]([SubResource("Resource_q0nwu")])

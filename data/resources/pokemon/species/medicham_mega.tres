@@ -1,0 +1,156 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ba325txq61868"]
+
+[ext_resource type="Texture2D" uid="uid://flotndd4nla8" path="res://graphics/pokemon/medicham/mega/back.png" id="1_3rfnf"]
+[ext_resource type="Texture2D" uid="uid://cnyhsf75l6ljd" path="res://graphics/pokemon/medicham/mega/back_shiny.png" id="2_dtf4y"]
+[ext_resource type="AudioStream" uid="uid://cm04litshhou2" path="res://sfx/se/cries/medicham_mega.wav" id="3_ifkf8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1e4lk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fc8dq"]
+[ext_resource type="Texture2D" uid="uid://16wy837urqkl" path="res://graphics/pokemon/medicham/mega/front.png" id="6_5demo"]
+[ext_resource type="Texture2D" uid="uid://caql5e5ixydd6" path="res://graphics/pokemon/medicham/mega/front_shiny.png" id="7_w5ryk"]
+[ext_resource type="Texture2D" uid="uid://dkry6oht7fsp0" path="res://graphics/pokemon/medicham/mega/icon.png" id="8_u3fya"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h4pcy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3bbyd"]
+
+[sub_resource type="Resource" id="Resource_wq5mj"]
+script = ExtResource("5_fc8dq")
+metodo = 14
+especieDestino = 934
+item = 320
+
+[sub_resource type="Resource" id="Resource_ca6vv"]
+script = ExtResource("5_fc8dq")
+metodo = 5
+especieDestino = 308
+
+[sub_resource type="Resource" id="Resource_8dv5y"]
+script = ExtResource("5_fc8dq")
+metodo = 7
+especieDestino = 308
+
+[sub_resource type="Resource" id="Resource_0icxl"]
+script = ExtResource("9_h4pcy")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_bv5ua"]
+script = ExtResource("9_h4pcy")
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_51lf5"]
+script = ExtResource("9_h4pcy")
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_oohqv"]
+script = ExtResource("9_h4pcy")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_8trcy"]
+script = ExtResource("9_h4pcy")
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_841jv"]
+script = ExtResource("9_h4pcy")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_vnpld"]
+script = ExtResource("9_h4pcy")
+nivel = 12
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_uag2y"]
+script = ExtResource("9_h4pcy")
+nivel = 15
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_rk25o"]
+script = ExtResource("9_h4pcy")
+nivel = 17
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_rh6ka"]
+script = ExtResource("9_h4pcy")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_qtdsp"]
+script = ExtResource("9_h4pcy")
+nivel = 23
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_3e8i4"]
+script = ExtResource("9_h4pcy")
+nivel = 25
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_qtthi"]
+script = ExtResource("9_h4pcy")
+nivel = 28
+moveID = 136
+
+[sub_resource type="Resource" id="Resource_1ikwd"]
+script = ExtResource("9_h4pcy")
+nivel = 31
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_w8n1t"]
+script = ExtResource("9_h4pcy")
+nivel = 33
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_hro87"]
+script = ExtResource("9_h4pcy")
+nivel = 36
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_a26p0"]
+script = ExtResource("9_h4pcy")
+nivel = 47
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_3bvgj"]
+script = ExtResource("9_h4pcy")
+nivel = 53
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_26l81"]
+script = ExtResource("9_h4pcy")
+nivel = 53
+moveID = 781
+
+[resource]
+script = ExtResource("10_3bbyd")
+id = 934
+baseHP = 60
+baseAttack = 100
+baseDefense = 85
+baseSpeed = 100
+baseSpAttack = 80
+baseSpDefense = 85
+types = Array[int]([2, 15])
+catchRate = 90
+expYield = 179
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([74, 74, 74])
+categoryName = "Meditate"
+speciesName = "Medicham"
+cryID = ExtResource("3_ifkf8")
+natDexNum = 308
+height = 1.3
+weight = 31.5
+description = "It uses its amped-up willpower to create
+additional arms for itself. The more it
+has trained its spirit, the more realistic
+and dexterous these arms become."
+frontNormal = ExtResource("6_5demo")
+frontShiny = ExtResource("7_w5ryk")
+backNormal = ExtResource("1_3rfnf")
+backShiny = ExtResource("2_dtf4y")
+icon = ExtResource("8_u3fya")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_h4pcy")]([SubResource("Resource_0icxl"), SubResource("Resource_bv5ua"), SubResource("Resource_51lf5"), SubResource("Resource_oohqv"), SubResource("Resource_8trcy"), SubResource("Resource_841jv"), SubResource("Resource_vnpld"), SubResource("Resource_uag2y"), SubResource("Resource_rk25o"), SubResource("Resource_rh6ka"), SubResource("Resource_qtdsp"), SubResource("Resource_3e8i4"), SubResource("Resource_qtthi"), SubResource("Resource_1ikwd"), SubResource("Resource_w8n1t"), SubResource("Resource_hro87"), SubResource("Resource_a26p0"), SubResource("Resource_3bvgj"), SubResource("Resource_26l81")])
+formSpeciesIDTable = Array[int]([308, 934])
+formChangeTable = Array[ExtResource("5_fc8dq")]([SubResource("Resource_wq5mj"), SubResource("Resource_ca6vv"), SubResource("Resource_8dv5y")])
+isMegaEvolution = true

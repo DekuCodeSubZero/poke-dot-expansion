@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cm6aohs31d4fh"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l7uf3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4dbaa"]
+
+[sub_resource type="Resource" id="Resource_p64ii"]
+script = ExtResource("1_l7uf3")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_4dbaa")
+id = 764
+moveName = "Mountain Gale"
+description = "Giant chunks of ice damage
+the foe. It may flinch."
+type = 16
+power = 120
+accuracy = 85
+pp = 10
+additionalEffects = Array[ExtResource("1_l7uf3")]([SubResource("Resource_p64ii")])

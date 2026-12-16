@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dxkl06fu7viij"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_req11"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xh75w"]
+
+[sub_resource type="Resource" id="Resource_d4a4s"]
+script = ExtResource("1_req11")
+moveEffect = 6
+chance = 50
+
+[resource]
+script = ExtResource("2_xh75w")
+id = 305
+moveName = "Poison Fang"
+description = "A sharp-fanged attack.
+May badly poison the foe."
+type = 4
+power = 50
+pp = 15
+makesContact = true
+bitingMove = true
+additionalEffects = Array[ExtResource("1_req11")]([SubResource("Resource_d4a4s")])

@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfhgpcnm8n1s7"]
+
+[ext_resource type="Texture2D" uid="uid://wff6aejo3sef" path="res://graphics/pokemon/komala/back.png" id="1_0x0p4"]
+[ext_resource type="Texture2D" uid="uid://dnypx4xwm12am" path="res://graphics/pokemon/komala/back_shiny.png" id="2_qfa7w"]
+[ext_resource type="AudioStream" uid="uid://d0dl187nd3kn5" path="res://sfx/se/cries/komala.wav" id="3_14bbe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lopdx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wx00e"]
+[ext_resource type="Texture2D" uid="uid://b08d263xb4ix6" path="res://graphics/pokemon/komala/front.png" id="6_jrohc"]
+[ext_resource type="Texture2D" uid="uid://j2lnqd0bsroh" path="res://graphics/pokemon/komala/front_shiny.png" id="7_l6fpo"]
+[ext_resource type="Texture2D" uid="uid://4p6gmrqt3dyk" path="res://graphics/pokemon/komala/icon.png" id="8_cuqvs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hr57a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kfpoi"]
+
+[sub_resource type="Resource" id="Resource_0lh1y"]
+script = ExtResource("9_hr57a")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_cy25g"]
+script = ExtResource("9_hr57a")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_7478y"]
+script = ExtResource("9_hr57a")
+nivel = 6
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_7kcal"]
+script = ExtResource("9_hr57a")
+nivel = 6
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_1ui35"]
+script = ExtResource("9_hr57a")
+nivel = 6
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_y4eik"]
+script = ExtResource("9_hr57a")
+nivel = 11
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_lr1ec"]
+script = ExtResource("9_hr57a")
+nivel = 16
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_gc357"]
+script = ExtResource("9_hr57a")
+nivel = 21
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_t6rwe"]
+script = ExtResource("9_hr57a")
+nivel = 26
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_0sbem"]
+script = ExtResource("9_hr57a")
+nivel = 31
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_c50kk"]
+script = ExtResource("9_hr57a")
+nivel = 36
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_jbjb6"]
+script = ExtResource("9_hr57a")
+nivel = 41
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_ydgij"]
+script = ExtResource("9_hr57a")
+nivel = 46
+moveID = 37
+
+[resource]
+script = ExtResource("10_kfpoi")
+id = 775
+baseHP = 65
+baseAttack = 115
+baseDefense = 65
+baseSpeed = 65
+baseSpAttack = 75
+baseSpDefense = 95
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 168
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([213, 0, 0])
+categoryName = "Drowsing"
+speciesName = "Komala"
+cryID = ExtResource("3_14bbe")
+natDexNum = 775
+height = 0.4
+weight = 19.9
+description = "It is born asleep, and it dies asleep.
+All its movements are apparently no more
+than the results of it tossing and turning
+in its dreams."
+bodyColor = 1
+frontNormal = ExtResource("6_jrohc")
+frontShiny = ExtResource("7_l6fpo")
+backNormal = ExtResource("1_0x0p4")
+backShiny = ExtResource("2_qfa7w")
+icon = ExtResource("8_cuqvs")
+frontPicYOffset = 12
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_hr57a")]([SubResource("Resource_0lh1y"), SubResource("Resource_cy25g"), SubResource("Resource_7478y"), SubResource("Resource_7kcal"), SubResource("Resource_1ui35"), SubResource("Resource_y4eik"), SubResource("Resource_lr1ec"), SubResource("Resource_gc357"), SubResource("Resource_t6rwe"), SubResource("Resource_0sbem"), SubResource("Resource_c50kk"), SubResource("Resource_jbjb6"), SubResource("Resource_ydgij")])

@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bvmj5otlt0hqw"]
+
+[ext_resource type="Texture2D" uid="uid://df02qbllhg2g0" path="res://graphics/pokemon/raboot/back.png" id="1_265j5"]
+[ext_resource type="Texture2D" uid="uid://dbbiov030c7fl" path="res://graphics/pokemon/raboot/back_shiny.png" id="2_qhf0v"]
+[ext_resource type="AudioStream" uid="uid://fqfanma4436" path="res://sfx/se/cries/raboot.wav" id="3_oa3ty"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ldoau"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x5753"]
+[ext_resource type="Texture2D" uid="uid://cov62mjiwfcj5" path="res://graphics/pokemon/raboot/front.png" id="6_h81so"]
+[ext_resource type="Texture2D" uid="uid://bfxgrmsxiduv" path="res://graphics/pokemon/raboot/front_shiny.png" id="7_qjlec"]
+[ext_resource type="Texture2D" uid="uid://bmo855lxeueoi" path="res://graphics/pokemon/raboot/icon.png" id="8_qjrdb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6u6i6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2be8f"]
+
+[sub_resource type="Resource" id="Resource_emukp"]
+script = ExtResource("4_ldoau")
+metodo = 1
+param = 35
+especieDestino = 815
+
+[sub_resource type="Resource" id="Resource_5a6p3"]
+script = ExtResource("9_6u6i6")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2rt06"]
+script = ExtResource("9_6u6i6")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_v0jl1"]
+script = ExtResource("9_6u6i6")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_6yk0s"]
+script = ExtResource("9_6u6i6")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jfif7"]
+script = ExtResource("9_6u6i6")
+nivel = 12
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_xgn1e"]
+script = ExtResource("9_6u6i6")
+nivel = 19
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_k7xgr"]
+script = ExtResource("9_6u6i6")
+nivel = 24
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_r3k63"]
+script = ExtResource("9_6u6i6")
+nivel = 30
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_vhahb"]
+script = ExtResource("9_6u6i6")
+nivel = 36
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_35hoy"]
+script = ExtResource("9_6u6i6")
+nivel = 42
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_oknb1"]
+script = ExtResource("9_6u6i6")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_2be8f")
+id = 814
+baseHP = 65
+baseAttack = 86
+baseDefense = 60
+baseSpeed = 94
+baseSpAttack = 55
+baseSpDefense = 60
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 147
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([66, 0, 236])
+categoryName = "Rabbit"
+speciesName = "Raboot"
+cryID = ExtResource("3_oa3ty")
+natDexNum = 814
+height = 0.6
+weight = 9.0
+description = "Its thick and fluffy fur protects it
+from the cold and enables it to use
+hotter fire moves."
+bodyColor = 7
+frontNormal = ExtResource("6_h81so")
+frontShiny = ExtResource("7_qjlec")
+backNormal = ExtResource("1_265j5")
+backShiny = ExtResource("2_qhf0v")
+icon = ExtResource("8_qjrdb")
+frontPicYOffset = 7
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_6u6i6")]([SubResource("Resource_5a6p3"), SubResource("Resource_2rt06"), SubResource("Resource_v0jl1"), SubResource("Resource_6yk0s"), SubResource("Resource_jfif7"), SubResource("Resource_xgn1e"), SubResource("Resource_k7xgr"), SubResource("Resource_r3k63"), SubResource("Resource_vhahb"), SubResource("Resource_35hoy"), SubResource("Resource_oknb1")])
+evolutions = Array[ExtResource("4_ldoau")]([SubResource("Resource_emukp")])

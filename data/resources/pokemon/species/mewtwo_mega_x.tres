@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddas6eovpojud"]
+
+[ext_resource type="Texture2D" uid="uid://dcpfpdhxv6kn5" path="res://graphics/pokemon/mewtwo/mega_x/back.png" id="1_qdaqd"]
+[ext_resource type="Texture2D" uid="uid://dlrn1j420d0aj" path="res://graphics/pokemon/mewtwo/mega_x/back_shiny.png" id="2_gyygd"]
+[ext_resource type="AudioStream" uid="uid://btmll5amchsg0" path="res://sfx/se/cries/mewtwo_mega_x.wav" id="3_liwvp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c8alh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jfld6"]
+[ext_resource type="Texture2D" uid="uid://felxt85svmda" path="res://graphics/pokemon/mewtwo/mega_x/front.png" id="6_q7olj"]
+[ext_resource type="Texture2D" uid="uid://c5skf11pt7krc" path="res://graphics/pokemon/mewtwo/mega_x/front_shiny.png" id="7_ole7p"]
+[ext_resource type="Texture2D" uid="uid://fnxdo5powykx" path="res://graphics/pokemon/mewtwo/mega_x/icon.png" id="8_nadyo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7ts50"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fohq7"]
+
+[sub_resource type="Resource" id="Resource_6xqck"]
+script = ExtResource("5_jfld6")
+metodo = 14
+especieDestino = 919
+item = 305
+
+[sub_resource type="Resource" id="Resource_3d06e"]
+script = ExtResource("5_jfld6")
+metodo = 14
+especieDestino = 920
+item = 306
+
+[sub_resource type="Resource" id="Resource_lxfwh"]
+script = ExtResource("5_jfld6")
+metodo = 5
+especieDestino = 150
+
+[sub_resource type="Resource" id="Resource_wkokx"]
+script = ExtResource("5_jfld6")
+metodo = 7
+especieDestino = 150
+
+[sub_resource type="Resource" id="Resource_4ld1a"]
+script = ExtResource("9_7ts50")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_3o6go"]
+script = ExtResource("9_7ts50")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_jker1"]
+script = ExtResource("9_7ts50")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_h2lid"]
+script = ExtResource("9_7ts50")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_02owy"]
+script = ExtResource("9_7ts50")
+nivel = 8
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_pkfaf"]
+script = ExtResource("9_7ts50")
+nivel = 16
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_s5hmt"]
+script = ExtResource("9_7ts50")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_g5npf"]
+script = ExtResource("9_7ts50")
+nivel = 32
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_gmekn"]
+script = ExtResource("9_7ts50")
+nivel = 40
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_8ae4t"]
+script = ExtResource("9_7ts50")
+nivel = 48
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_yh5l3"]
+script = ExtResource("9_7ts50")
+nivel = 56
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_sn4hp"]
+script = ExtResource("9_7ts50")
+nivel = 56
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_dtspp"]
+script = ExtResource("9_7ts50")
+nivel = 64
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_y8iml"]
+script = ExtResource("9_7ts50")
+nivel = 72
+moveID = 540
+
+[sub_resource type="Resource" id="Resource_r4wef"]
+script = ExtResource("9_7ts50")
+nivel = 80
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_rxhy6"]
+script = ExtResource("9_7ts50")
+nivel = 88
+moveID = 248
+
+[resource]
+script = ExtResource("10_fohq7")
+id = 919
+baseHP = 106
+baseAttack = 190
+baseDefense = 100
+baseSpeed = 130
+baseSpAttack = 154
+baseSpDefense = 100
+types = Array[int]([15, 2])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([80, 80, 80])
+categoryName = "Genetic"
+speciesName = "Mewtwo"
+cryID = ExtResource("3_liwvp")
+natDexNum = 150
+height = 2.3
+weight = 127.0
+description = "Psychic power has augmented its muscles.
+It has a grip strength of one ton and can
+sprint a hundred meters in two seconds
+flat!"
+bodyColor = 6
+frontNormal = ExtResource("6_q7olj")
+frontShiny = ExtResource("7_ole7p")
+backNormal = ExtResource("1_qdaqd")
+backShiny = ExtResource("2_gyygd")
+icon = ExtResource("8_nadyo")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_7ts50")]([SubResource("Resource_4ld1a"), SubResource("Resource_3o6go"), SubResource("Resource_jker1"), SubResource("Resource_h2lid"), SubResource("Resource_02owy"), SubResource("Resource_pkfaf"), SubResource("Resource_s5hmt"), SubResource("Resource_g5npf"), SubResource("Resource_gmekn"), SubResource("Resource_8ae4t"), SubResource("Resource_yh5l3"), SubResource("Resource_sn4hp"), SubResource("Resource_dtspp"), SubResource("Resource_y8iml"), SubResource("Resource_r4wef"), SubResource("Resource_rxhy6")])
+formSpeciesIDTable = Array[int]([150, 919, 920])
+formChangeTable = Array[ExtResource("5_jfld6")]([SubResource("Resource_6xqck"), SubResource("Resource_3d06e"), SubResource("Resource_lxfwh"), SubResource("Resource_wkokx")])
+isRestrictedLegendary = true
+isMegaEvolution = true
+isFrontierBanned = true

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://8arbx3dd36je"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_07sjj"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_2dtxj"]
+
+[sub_resource type="Resource" id="Resource_frl4b"]
+script = ExtResource("1_07sjj")
+moveEffect = 2
+chance = 10
+
+[resource]
+script = ExtResource("2_2dtxj")
+id = 482
+moveName = "Sludge Wave"
+description = "Swamps all others with a wave
+of sludge. May also poison."
+type = 4
+category = 2
+power = 95
+target = 6
+pp = 10
+additionalEffects = Array[ExtResource("1_07sjj")]([SubResource("Resource_frl4b")])

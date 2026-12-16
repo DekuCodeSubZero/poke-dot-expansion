@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7hdj61adxhel"]
+
+[ext_resource type="Texture2D" uid="uid://b72jntpcmj3pv" path="res://graphics/pokemon/zoroark/back.png" id="1_hmg1n"]
+[ext_resource type="Texture2D" uid="uid://bamackh61umxa" path="res://graphics/pokemon/zoroark/back_shiny.png" id="2_2e45n"]
+[ext_resource type="AudioStream" uid="uid://ctjp6wf0rvg1r" path="res://sfx/se/cries/zoroark.wav" id="3_ohysi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f8rdl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2lq3o"]
+[ext_resource type="Texture2D" uid="uid://cq06he3gbn8m7" path="res://graphics/pokemon/zoroark/front.png" id="6_p6gbi"]
+[ext_resource type="Texture2D" uid="uid://c4yr1pq2ijf20" path="res://graphics/pokemon/zoroark/front_shiny.png" id="7_kbvta"]
+[ext_resource type="Texture2D" uid="uid://rn08mbrqwnp3" path="res://graphics/pokemon/zoroark/icon.png" id="8_kgjuq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5idjf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_d4dak"]
+
+[sub_resource type="Resource" id="Resource_l7llr"]
+script = ExtResource("9_5idjf")
+nivel = 0
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_2svuy"]
+script = ExtResource("9_5idjf")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_a6lka"]
+script = ExtResource("9_5idjf")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_jxhyb"]
+script = ExtResource("9_5idjf")
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_j3fa2"]
+script = ExtResource("9_5idjf")
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_yi1k3"]
+script = ExtResource("9_5idjf")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_x1ayu"]
+script = ExtResource("9_5idjf")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_vjh8l"]
+script = ExtResource("9_5idjf")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fg238"]
+script = ExtResource("9_5idjf")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_qfdr7"]
+script = ExtResource("9_5idjf")
+nivel = 28
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_ijxob"]
+script = ExtResource("9_5idjf")
+nivel = 34
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_w20kq"]
+script = ExtResource("9_5idjf")
+nivel = 40
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_dh3ev"]
+script = ExtResource("9_5idjf")
+nivel = 46
+moveID = 539
+
+[sub_resource type="Resource" id="Resource_1tyhn"]
+script = ExtResource("9_5idjf")
+nivel = 52
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_onjwm"]
+script = ExtResource("9_5idjf")
+nivel = 58
+moveID = 492
+
+[resource]
+script = ExtResource("10_d4dak")
+id = 571
+baseHP = 60
+baseAttack = 105
+baseDefense = 60
+baseSpeed = 105
+baseSpAttack = 120
+baseSpDefense = 60
+types = Array[int]([18, 18])
+catchRate = 45
+expYield = 179
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([149, 0, 0])
+categoryName = "Illusion Fox"
+speciesName = "Zoroark"
+cryID = ExtResource("3_ohysi")
+natDexNum = 571
+height = 1.6
+weight = 81.1
+description = "Bonds between these Pokémon are very
+strong. It protects the safety of its
+pack by tricking its opponents. They
+defend their lair with illusory scenery."
+bodyColor = 7
+frontNormal = ExtResource("6_p6gbi")
+frontShiny = ExtResource("7_kbvta")
+backNormal = ExtResource("1_hmg1n")
+backShiny = ExtResource("2_2e45n")
+icon = ExtResource("8_kgjuq")
+frontPicYOffset = 2
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_5idjf")]([SubResource("Resource_l7llr"), SubResource("Resource_2svuy"), SubResource("Resource_a6lka"), SubResource("Resource_jxhyb"), SubResource("Resource_j3fa2"), SubResource("Resource_yi1k3"), SubResource("Resource_x1ayu"), SubResource("Resource_vjh8l"), SubResource("Resource_fg238"), SubResource("Resource_qfdr7"), SubResource("Resource_ijxob"), SubResource("Resource_w20kq"), SubResource("Resource_dh3ev"), SubResource("Resource_1tyhn"), SubResource("Resource_onjwm")])
+formSpeciesIDTable = Array[int]([571, 1003])

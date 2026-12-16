@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwvwdelgyojyp"]
+
+[ext_resource type="Texture2D" uid="uid://djdg7q8vthw7o" path="res://graphics/pokemon/goodra/back.png" id="1_m8h0b"]
+[ext_resource type="Texture2D" uid="uid://bvon64y87sw5g" path="res://graphics/pokemon/goodra/back_shiny.png" id="2_ww36l"]
+[ext_resource type="AudioStream" uid="uid://n2rbocm0uevu" path="res://sfx/se/cries/goodra.wav" id="3_yjbh3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3sf6e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6f36i"]
+[ext_resource type="Texture2D" uid="uid://073puniugfbi" path="res://graphics/pokemon/goodra/front.png" id="6_rbriu"]
+[ext_resource type="Texture2D" uid="uid://dd1sbtm5hmcbg" path="res://graphics/pokemon/goodra/front_shiny.png" id="7_i4clh"]
+[ext_resource type="Texture2D" uid="uid://026m3lo2wcik" path="res://graphics/pokemon/goodra/icon.png" id="8_07eud"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vua72"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5fe74"]
+
+[sub_resource type="Resource" id="Resource_o5s08"]
+script = ExtResource("9_vua72")
+nivel = 0
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_4haix"]
+script = ExtResource("9_vua72")
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_uct5u"]
+script = ExtResource("9_vua72")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_ck1hr"]
+script = ExtResource("9_vua72")
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_ca7uo"]
+script = ExtResource("9_vua72")
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_smevo"]
+script = ExtResource("9_vua72")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_2mre0"]
+script = ExtResource("9_vua72")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_5qv73"]
+script = ExtResource("9_vua72")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_j3ih3"]
+script = ExtResource("9_vua72")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_q4xt6"]
+script = ExtResource("9_vua72")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_3ywe0"]
+script = ExtResource("9_vua72")
+nivel = 20
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_06hpk"]
+script = ExtResource("9_vua72")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_2ldlm"]
+script = ExtResource("9_vua72")
+nivel = 30
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_gcxhe"]
+script = ExtResource("9_vua72")
+nivel = 43
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_ocgqe"]
+script = ExtResource("9_vua72")
+nivel = 49
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_jerbp"]
+script = ExtResource("9_vua72")
+nivel = 58
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_ymxo2"]
+script = ExtResource("9_vua72")
+nivel = 67
+moveID = 438
+
+[resource]
+script = ExtResource("10_5fe74")
+id = 706
+baseHP = 90
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 80
+baseSpAttack = 110
+baseSpDefense = 150
+types = Array[int]([17, 17])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([157, 93, 183])
+categoryName = "Dragon"
+speciesName = "Goodra"
+cryID = ExtResource("3_yjbh3")
+natDexNum = 706
+height = 2.0
+weight = 150.5
+description = "It gets picked on because it's meek.
+But then, whoever teased it gets to feel
+the full force of its horns and a good
+swatting from its thick tail."
+bodyColor = 6
+frontNormal = ExtResource("6_rbriu")
+frontShiny = ExtResource("7_i4clh")
+backNormal = ExtResource("1_m8h0b")
+backShiny = ExtResource("2_ww36l")
+icon = ExtResource("8_07eud")
+levelUpLearnset = Array[ExtResource("9_vua72")]([SubResource("Resource_o5s08"), SubResource("Resource_4haix"), SubResource("Resource_uct5u"), SubResource("Resource_ck1hr"), SubResource("Resource_ca7uo"), SubResource("Resource_smevo"), SubResource("Resource_2mre0"), SubResource("Resource_5qv73"), SubResource("Resource_j3ih3"), SubResource("Resource_q4xt6"), SubResource("Resource_3ywe0"), SubResource("Resource_06hpk"), SubResource("Resource_2ldlm"), SubResource("Resource_gcxhe"), SubResource("Resource_ocgqe"), SubResource("Resource_jerbp"), SubResource("Resource_ymxo2")])
+formSpeciesIDTable = Array[int]([706, 1006])

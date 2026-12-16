@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ccyd1aii2uquq"]
+
+[ext_resource type="Texture2D" uid="uid://dfc6mdb3mp8fn" path="res://graphics/pokemon/stonjourner/back.png" id="1_p6ro4"]
+[ext_resource type="Texture2D" uid="uid://dcuv0lg77gbia" path="res://graphics/pokemon/stonjourner/back_shiny.png" id="2_gbxmx"]
+[ext_resource type="AudioStream" uid="uid://c74j5vm51tql7" path="res://sfx/se/cries/stonjourner.wav" id="3_sdcj2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uxbmg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6eyt2"]
+[ext_resource type="Texture2D" uid="uid://cinqs7awrlxgn" path="res://graphics/pokemon/stonjourner/front.png" id="6_fjdtw"]
+[ext_resource type="Texture2D" uid="uid://dheoncsfir5es" path="res://graphics/pokemon/stonjourner/front_shiny.png" id="7_whsb1"]
+[ext_resource type="Texture2D" uid="uid://db1yqy83jeecv" path="res://graphics/pokemon/stonjourner/icon.png" id="8_i62rb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_u67l3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n2o5h"]
+
+[sub_resource type="Resource" id="Resource_jdcy4"]
+script = ExtResource("9_u67l3")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_xop0h"]
+script = ExtResource("9_u67l3")
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_76nmd"]
+script = ExtResource("9_u67l3")
+nivel = 6
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_o6cto"]
+script = ExtResource("9_u67l3")
+nivel = 12
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_m24ne"]
+script = ExtResource("9_u67l3")
+nivel = 18
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_61511"]
+script = ExtResource("9_u67l3")
+nivel = 24
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_yc64n"]
+script = ExtResource("9_u67l3")
+nivel = 30
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_k0yiw"]
+script = ExtResource("9_u67l3")
+nivel = 36
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_0be75"]
+script = ExtResource("9_u67l3")
+nivel = 42
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_llnrp"]
+script = ExtResource("9_u67l3")
+nivel = 48
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_0hb8l"]
+script = ExtResource("9_u67l3")
+nivel = 54
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_liifq"]
+script = ExtResource("9_u67l3")
+nivel = 60
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_vnvft"]
+script = ExtResource("9_u67l3")
+nivel = 66
+moveID = 25
+
+[resource]
+script = ExtResource("10_n2o5h")
+id = 874
+baseHP = 100
+baseAttack = 125
+baseDefense = 135
+baseSpeed = 70
+baseSpAttack = 20
+baseSpDefense = 20
+types = Array[int]([6, 6])
+catchRate = 60
+expYield = 165
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([249, 0, 0])
+categoryName = "Big Rock"
+speciesName = "Stonjourner"
+cryID = ExtResource("3_sdcj2")
+natDexNum = 874
+height = 2.5
+weight = 520.0
+description = "It stands in grasslands, watching the
+sun's descent from zenith to horizon. This
+Pokémon has a talent for delivering
+dynamic kicks."
+bodyColor = 7
+frontNormal = ExtResource("6_fjdtw")
+frontShiny = ExtResource("7_whsb1")
+backNormal = ExtResource("1_p6ro4")
+backShiny = ExtResource("2_gbxmx")
+icon = ExtResource("8_i62rb")
+frontPicYOffset = 2
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_u67l3")]([SubResource("Resource_jdcy4"), SubResource("Resource_xop0h"), SubResource("Resource_76nmd"), SubResource("Resource_o6cto"), SubResource("Resource_m24ne"), SubResource("Resource_61511"), SubResource("Resource_yc64n"), SubResource("Resource_k0yiw"), SubResource("Resource_0be75"), SubResource("Resource_llnrp"), SubResource("Resource_0hb8l"), SubResource("Resource_liifq"), SubResource("Resource_vnvft")])

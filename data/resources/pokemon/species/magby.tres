@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpr0k2ykbnjx6"]
+
+[ext_resource type="Texture2D" uid="uid://bimx3u716pygo" path="res://graphics/pokemon/magby/back.png" id="1_bd1lr"]
+[ext_resource type="Texture2D" uid="uid://diyou7grbg1ap" path="res://graphics/pokemon/magby/back_shiny.png" id="2_0cs8i"]
+[ext_resource type="AudioStream" uid="uid://wo4svlycu3vd" path="res://sfx/se/cries/magby.wav" id="3_g6bec"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fvwai"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_digh6"]
+[ext_resource type="Texture2D" uid="uid://d7866jrf7ko8" path="res://graphics/pokemon/magby/front.png" id="6_tfqi4"]
+[ext_resource type="Texture2D" uid="uid://bvsl41j76u5l8" path="res://graphics/pokemon/magby/front_shiny.png" id="7_vi672"]
+[ext_resource type="Texture2D" uid="uid://bl6ndf5avm4eg" path="res://graphics/pokemon/magby/icon.png" id="8_fc8v4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dp75h"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3j2mj"]
+
+[sub_resource type="Resource" id="Resource_3e5q1"]
+script = ExtResource("4_fvwai")
+metodo = 1
+param = 30
+especieDestino = 126
+
+[sub_resource type="Resource" id="Resource_333tu"]
+script = ExtResource("9_dp75h")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_anuwb"]
+script = ExtResource("9_dp75h")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_gk7wx"]
+script = ExtResource("9_dp75h")
+nivel = 4
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_retmx"]
+script = ExtResource("9_dp75h")
+nivel = 8
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_elsuj"]
+script = ExtResource("9_dp75h")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_okshi"]
+script = ExtResource("9_dp75h")
+nivel = 16
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_eu25s"]
+script = ExtResource("9_dp75h")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ck1d3"]
+script = ExtResource("9_dp75h")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_dpua6"]
+script = ExtResource("9_dp75h")
+nivel = 28
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_s0ace"]
+script = ExtResource("9_dp75h")
+nivel = 32
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_jl8on"]
+script = ExtResource("9_dp75h")
+nivel = 36
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_0mwyb"]
+script = ExtResource("9_dp75h")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_35j1p"]
+script = ExtResource("9_dp75h")
+nivel = 44
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_ndw35"]
+script = ExtResource("9_dp75h")
+nivel = 48
+moveID = 126
+
+[resource]
+script = ExtResource("10_3j2mj")
+id = 240
+baseHP = 45
+baseAttack = 75
+baseDefense = 37
+baseSpeed = 83
+baseSpAttack = 70
+baseSpDefense = 55
+types = Array[int]([11, 11])
+catchRate = 45
+evYieldSpeed = 1
+itemRare = 231
+genderRatio = 63
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([49, 0, 72])
+categoryName = "Live Coal"
+speciesName = "Magby"
+cryID = ExtResource("3_g6bec")
+natDexNum = 240
+height = 0.7
+weight = 21.4
+description = "If a Magby is spouting yellow flames from
+its mouth, it is in good health. When it is
+fatigued, black smoke will be mixed in with
+the flames."
+frontNormal = ExtResource("6_tfqi4")
+frontShiny = ExtResource("7_vi672")
+backNormal = ExtResource("1_bd1lr")
+backShiny = ExtResource("2_0cs8i")
+icon = ExtResource("8_fc8v4")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_dp75h")]([SubResource("Resource_333tu"), SubResource("Resource_anuwb"), SubResource("Resource_gk7wx"), SubResource("Resource_retmx"), SubResource("Resource_elsuj"), SubResource("Resource_okshi"), SubResource("Resource_eu25s"), SubResource("Resource_ck1d3"), SubResource("Resource_dpua6"), SubResource("Resource_s0ace"), SubResource("Resource_jl8on"), SubResource("Resource_0mwyb"), SubResource("Resource_35j1p"), SubResource("Resource_ndw35")])
+evolutions = Array[ExtResource("4_fvwai")]([SubResource("Resource_3e5q1")])

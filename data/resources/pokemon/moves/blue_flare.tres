@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bq5rt6ql8jda"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5p02i"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7g2v5"]
+
+[sub_resource type="Resource" id="Resource_2m1q8"]
+script = ExtResource("1_5p02i")
+moveEffect = 3
+chance = 20
+
+[resource]
+script = ExtResource("2_7g2v5")
+id = 551
+moveName = "Blue Flare"
+description = "Engulfs the foe in a blue
+flame. May inflict a burn."
+type = 11
+category = 2
+power = 130
+accuracy = 85
+additionalEffects = Array[ExtResource("1_5p02i")]([SubResource("Resource_2m1q8")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bfux024ltrw1y"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ublyc"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vx2jh"]
+
+[sub_resource type="Resource" id="Resource_pgpnt"]
+script = ExtResource("1_ublyc")
+moveEffect = 172
+preAttackEffect = true
+
+[resource]
+script = ExtResource("2_vx2jh")
+id = 801
+moveName = "Raging Bull"
+description = "Tackle that breaks barriers.
+User's form determines type."
+effect = 256
+type = 1
+power = 90
+pp = 10
+makesContact = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_ublyc")]([SubResource("Resource_pgpnt")])

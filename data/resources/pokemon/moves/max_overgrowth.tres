@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://delisirt87lml"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3vbut"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_fv0o6"]
+
+[sub_resource type="Resource" id="Resource_gwfkq"]
+script = ExtResource("1_3vbut")
+moveEffect = 154
+
+[resource]
+script = ExtResource("2_fv0o6")
+id = 895
+moveName = "Max Overgrowth"
+description = "Grass Dynamax attack.
+Turns the terrain grassy."
+effect = 255
+type = 13
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_3vbut")]([SubResource("Resource_gwfkq")])

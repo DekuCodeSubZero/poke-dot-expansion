@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://n7y67tsjdauw"]
+
+[ext_resource type="Texture2D" uid="uid://ceeh5j3qvn0sk" path="res://graphics/pokemon/buizel/back.png" id="1_jidan"]
+[ext_resource type="Texture2D" uid="uid://dy1xx8cmkojdj" path="res://graphics/pokemon/buizel/back_shiny.png" id="2_8wrpt"]
+[ext_resource type="AudioStream" uid="uid://c44qtyliuo54x" path="res://sfx/se/cries/buizel.wav" id="3_o7sav"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_anl83"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cw8xf"]
+[ext_resource type="Texture2D" uid="uid://sowrt170s3ji" path="res://graphics/pokemon/buizel/front.png" id="6_7ienu"]
+[ext_resource type="Texture2D" uid="uid://byto5bck7ig2c" path="res://graphics/pokemon/buizel/front_shiny.png" id="7_djogn"]
+[ext_resource type="Texture2D" uid="uid://rtto2wflqj11" path="res://graphics/pokemon/buizel/icon.png" id="8_86b8q"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a2o2o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s7f4e"]
+
+[sub_resource type="Resource" id="Resource_s0p0l"]
+script = ExtResource("4_anl83")
+metodo = 1
+param = 26
+especieDestino = 419
+
+[sub_resource type="Resource" id="Resource_vfdcp"]
+script = ExtResource("9_a2o2o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2e2t8"]
+script = ExtResource("9_a2o2o")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_lwys7"]
+script = ExtResource("9_a2o2o")
+nivel = 7
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_62cxu"]
+script = ExtResource("9_a2o2o")
+nivel = 11
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_0ph1r"]
+script = ExtResource("9_a2o2o")
+nivel = 15
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_x3wr6"]
+script = ExtResource("9_a2o2o")
+nivel = 18
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_p2uy7"]
+script = ExtResource("9_a2o2o")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_eccup"]
+script = ExtResource("9_a2o2o")
+nivel = 24
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_a1yya"]
+script = ExtResource("9_a2o2o")
+nivel = 27
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_fkksn"]
+script = ExtResource("9_a2o2o")
+nivel = 31
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_fdofv"]
+script = ExtResource("9_a2o2o")
+nivel = 35
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_ot4a1"]
+script = ExtResource("9_a2o2o")
+nivel = 38
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_hqnxv"]
+script = ExtResource("9_a2o2o")
+nivel = 41
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_kax7g"]
+script = ExtResource("9_a2o2o")
+nivel = 45
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_rdwk2"]
+script = ExtResource("9_a2o2o")
+nivel = 49
+moveID = 762
+
+[resource]
+script = ExtResource("10_s7f4e")
+id = 418
+baseHP = 55
+baseAttack = 65
+baseDefense = 35
+baseSpeed = 85
+baseSpAttack = 60
+baseSpDefense = 30
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([33, 0, 41])
+categoryName = "Sea Weasel"
+speciesName = "Buizel"
+cryID = ExtResource("3_o7sav")
+natDexNum = 418
+height = 0.7
+weight = 29.5
+description = "It inflates its flotation sac, keeping its
+face above water in order to watch for
+prey movement. It swims by rotating its
+two tails like a screw."
+bodyColor = 5
+frontNormal = ExtResource("6_7ienu")
+frontShiny = ExtResource("7_djogn")
+backNormal = ExtResource("1_jidan")
+backShiny = ExtResource("2_8wrpt")
+icon = ExtResource("8_86b8q")
+frontPicYOffset = 10
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_a2o2o")]([SubResource("Resource_vfdcp"), SubResource("Resource_2e2t8"), SubResource("Resource_lwys7"), SubResource("Resource_62cxu"), SubResource("Resource_0ph1r"), SubResource("Resource_x3wr6"), SubResource("Resource_p2uy7"), SubResource("Resource_eccup"), SubResource("Resource_a1yya"), SubResource("Resource_fkksn"), SubResource("Resource_fdofv"), SubResource("Resource_ot4a1"), SubResource("Resource_hqnxv"), SubResource("Resource_kax7g"), SubResource("Resource_rdwk2")])
+evolutions = Array[ExtResource("4_anl83")]([SubResource("Resource_s0p0l")])

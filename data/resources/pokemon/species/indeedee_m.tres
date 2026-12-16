@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b35tm87xlif3r"]
+
+[ext_resource type="Texture2D" uid="uid://b3yt65h23y3og" path="res://graphics/pokemon/indeedee/back.png" id="1_p74le"]
+[ext_resource type="Texture2D" uid="uid://bvfy270kn8677" path="res://graphics/pokemon/indeedee/back_shiny.png" id="2_noyrf"]
+[ext_resource type="AudioStream" uid="uid://x2evc2ght3tw" path="res://sfx/se/cries/indeedee_m.wav" id="3_2iv1i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wb24n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5kj74"]
+[ext_resource type="Texture2D" uid="uid://h8whxf107k38" path="res://graphics/pokemon/indeedee/front.png" id="6_8j30p"]
+[ext_resource type="Texture2D" uid="uid://7oficmgehdje" path="res://graphics/pokemon/indeedee/front_shiny.png" id="7_uda2t"]
+[ext_resource type="Texture2D" uid="uid://v7plvsr5rgki" path="res://graphics/pokemon/indeedee/icon.png" id="8_hoyhu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1wxjs"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xntck"]
+
+[sub_resource type="Resource" id="Resource_0ul4k"]
+script = ExtResource("9_1wxjs")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_335rd"]
+script = ExtResource("9_1wxjs")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_p00au"]
+script = ExtResource("9_1wxjs")
+nivel = 5
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_7dc7s"]
+script = ExtResource("9_1wxjs")
+nivel = 10
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_mmb1q"]
+script = ExtResource("9_1wxjs")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_w1s4y"]
+script = ExtResource("9_1wxjs")
+nivel = 20
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_kkftg"]
+script = ExtResource("9_1wxjs")
+nivel = 25
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_d1mx4"]
+script = ExtResource("9_1wxjs")
+nivel = 30
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_bfa5a"]
+script = ExtResource("9_1wxjs")
+nivel = 35
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_ugrbu"]
+script = ExtResource("9_1wxjs")
+nivel = 40
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_4epyw"]
+script = ExtResource("9_1wxjs")
+nivel = 45
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_e5pbb"]
+script = ExtResource("9_1wxjs")
+nivel = 50
+moveID = 641
+
+[sub_resource type="Resource" id="Resource_5b2kb"]
+script = ExtResource("9_1wxjs")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_xntck")
+id = 876
+baseHP = 60
+baseAttack = 65
+baseDefense = 55
+baseSpeed = 95
+baseSpAttack = 105
+baseSpDefense = 95
+types = Array[int]([15, 1])
+catchRate = 30
+expYield = 166
+evYieldSpAttack = 2
+eggCycles = 40
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([39, 28, 227])
+categoryName = "Emotion"
+speciesName = "Indeedee"
+cryID = ExtResource("3_2iv1i")
+natDexNum = 876
+height = 0.9
+weight = 28.0
+description = "It uses the horns on its head to sense the
+emotions of others. Males will act as
+valets for those they serve, looking
+after their every need."
+bodyColor = 6
+frontNormal = ExtResource("6_8j30p")
+frontShiny = ExtResource("7_uda2t")
+backNormal = ExtResource("1_p74le")
+backShiny = ExtResource("2_noyrf")
+icon = ExtResource("8_hoyhu")
+frontPicYOffset = 9
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_1wxjs")]([SubResource("Resource_0ul4k"), SubResource("Resource_335rd"), SubResource("Resource_p00au"), SubResource("Resource_7dc7s"), SubResource("Resource_mmb1q"), SubResource("Resource_w1s4y"), SubResource("Resource_kkftg"), SubResource("Resource_d1mx4"), SubResource("Resource_bfa5a"), SubResource("Resource_ugrbu"), SubResource("Resource_4epyw"), SubResource("Resource_e5pbb"), SubResource("Resource_5b2kb")])
+formSpeciesIDTable = Array[int]([876, 1225])

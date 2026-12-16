@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1tkwpabcxl2o"]
+
+[ext_resource type="Texture2D" uid="uid://bjsamxl8vgb5" path="res://graphics/pokemon/dragapult/back.png" id="1_hrnib"]
+[ext_resource type="Texture2D" uid="uid://ce6i81oxc1anh" path="res://graphics/pokemon/dragapult/back_shiny.png" id="2_rjsmh"]
+[ext_resource type="AudioStream" uid="uid://drffledqgqfyl" path="res://sfx/se/cries/dragapult.wav" id="3_3ugw6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2gyr2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cidgw"]
+[ext_resource type="Texture2D" uid="uid://cde26nsgomfd4" path="res://graphics/pokemon/dragapult/front.png" id="6_vxipk"]
+[ext_resource type="Texture2D" uid="uid://dmicsjqqkxam8" path="res://graphics/pokemon/dragapult/front_shiny.png" id="7_kdqkc"]
+[ext_resource type="Texture2D" uid="uid://cnkf8ruuy5cci" path="res://graphics/pokemon/dragapult/icon.png" id="8_x5ovf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7fsf4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_adnai"]
+
+[sub_resource type="Resource" id="Resource_vq8cx"]
+script = ExtResource("9_7fsf4")
+nivel = 0
+moveID = 697
+
+[sub_resource type="Resource" id="Resource_yudie"]
+script = ExtResource("9_7fsf4")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ioyse"]
+script = ExtResource("9_7fsf4")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_kpi6h"]
+script = ExtResource("9_7fsf4")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_y6m1t"]
+script = ExtResource("9_7fsf4")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_a5rqw"]
+script = ExtResource("9_7fsf4")
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_k80sa"]
+script = ExtResource("9_7fsf4")
+nivel = 6
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_nlvx8"]
+script = ExtResource("9_7fsf4")
+nivel = 12
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_sajl8"]
+script = ExtResource("9_7fsf4")
+nivel = 18
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_qgovs"]
+script = ExtResource("9_7fsf4")
+nivel = 24
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_huqhw"]
+script = ExtResource("9_7fsf4")
+nivel = 30
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_sjty1"]
+script = ExtResource("9_7fsf4")
+nivel = 36
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_0acee"]
+script = ExtResource("9_7fsf4")
+nivel = 42
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_h6m7j"]
+script = ExtResource("9_7fsf4")
+nivel = 48
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_a3tuh"]
+script = ExtResource("9_7fsf4")
+nivel = 54
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_lus62"]
+script = ExtResource("9_7fsf4")
+nivel = 63
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_ref41"]
+script = ExtResource("9_7fsf4")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_wqqqv"]
+script = ExtResource("9_7fsf4")
+nivel = 78
+moveID = 387
+
+[resource]
+script = ExtResource("10_adnai")
+id = 887
+baseHP = 88
+baseAttack = 120
+baseDefense = 75
+baseSpeed = 142
+baseSpAttack = 100
+baseSpDefense = 75
+types = Array[int]([17, 8])
+catchRate = 45
+expYield = 300
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([11, 14])
+abilities = Array[int]([29, 151, 130])
+categoryName = "Stealth"
+speciesName = "Dragapult"
+cryID = ExtResource("3_3ugw6")
+natDexNum = 887
+height = 3.0
+weight = 50.0
+description = "When it isn't battling, it keeps Dreepy
+in the holes on its horns. Once a fight
+starts, it launches the Dreepy like
+supersonic missiles."
+bodyColor = 3
+frontNormal = ExtResource("6_vxipk")
+frontShiny = ExtResource("7_kdqkc")
+backNormal = ExtResource("1_hrnib")
+backShiny = ExtResource("2_rjsmh")
+icon = ExtResource("8_x5ovf")
+frontPicYOffset = 2
+backPicYOffset = 4
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_7fsf4")]([SubResource("Resource_vq8cx"), SubResource("Resource_yudie"), SubResource("Resource_ioyse"), SubResource("Resource_kpi6h"), SubResource("Resource_y6m1t"), SubResource("Resource_a5rqw"), SubResource("Resource_k80sa"), SubResource("Resource_nlvx8"), SubResource("Resource_sajl8"), SubResource("Resource_qgovs"), SubResource("Resource_huqhw"), SubResource("Resource_sjty1"), SubResource("Resource_0acee"), SubResource("Resource_h6m7j"), SubResource("Resource_a3tuh"), SubResource("Resource_lus62"), SubResource("Resource_ref41"), SubResource("Resource_wqqqv")])

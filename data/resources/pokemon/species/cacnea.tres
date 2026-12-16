@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://4dnfb2loomuh"]
+
+[ext_resource type="Texture2D" uid="uid://1vsy2itoyiho" path="res://graphics/pokemon/cacnea/back.png" id="1_wasgj"]
+[ext_resource type="Texture2D" uid="uid://bv0tjqp34pa18" path="res://graphics/pokemon/cacnea/back_shiny.png" id="2_bdpfm"]
+[ext_resource type="AudioStream" uid="uid://dm0p4x2uwct8k" path="res://sfx/se/cries/cacnea.wav" id="3_65igj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gb6s0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hfi2l"]
+[ext_resource type="Texture2D" uid="uid://ji0v1230f2ft" path="res://graphics/pokemon/cacnea/front.png" id="6_rr5gp"]
+[ext_resource type="Texture2D" uid="uid://dygiwqal3ctk7" path="res://graphics/pokemon/cacnea/front_shiny.png" id="7_f7c84"]
+[ext_resource type="Texture2D" uid="uid://btbart60h5fqj" path="res://graphics/pokemon/cacnea/icon.png" id="8_1ny6h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dyqel"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dcnc4"]
+
+[sub_resource type="Resource" id="Resource_msj1q"]
+script = ExtResource("4_gb6s0")
+metodo = 1
+param = 32
+especieDestino = 332
+
+[sub_resource type="Resource" id="Resource_m6s7v"]
+script = ExtResource("9_dyqel")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_rj1cu"]
+script = ExtResource("9_dyqel")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2qxlw"]
+script = ExtResource("9_dyqel")
+nivel = 4
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_jlcgr"]
+script = ExtResource("9_dyqel")
+nivel = 7
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_s3tss"]
+script = ExtResource("9_dyqel")
+nivel = 10
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_02ix2"]
+script = ExtResource("9_dyqel")
+nivel = 13
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_gxmmm"]
+script = ExtResource("9_dyqel")
+nivel = 16
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_e1pp4"]
+script = ExtResource("9_dyqel")
+nivel = 19
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_u1wpw"]
+script = ExtResource("9_dyqel")
+nivel = 22
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_b1vte"]
+script = ExtResource("9_dyqel")
+nivel = 26
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_6i8qc"]
+script = ExtResource("9_dyqel")
+nivel = 30
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_5pb8j"]
+script = ExtResource("9_dyqel")
+nivel = 34
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_5dp8r"]
+script = ExtResource("9_dyqel")
+nivel = 38
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_h8bbs"]
+script = ExtResource("9_dyqel")
+nivel = 42
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_4i0vk"]
+script = ExtResource("9_dyqel")
+nivel = 46
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_8pb20"]
+script = ExtResource("9_dyqel")
+nivel = 50
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_bfhe6"]
+script = ExtResource("9_dyqel")
+nivel = 54
+moveID = 194
+
+[resource]
+script = ExtResource("10_dcnc4")
+id = 331
+baseHP = 50
+baseAttack = 85
+baseDefense = 40
+baseSpeed = 35
+baseSpAttack = 85
+baseSpDefense = 40
+types = Array[int]([13, 13])
+catchRate = 190
+evYieldSpAttack = 1
+itemRare = 489
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+eggGroups = Array[int]([7, 8])
+abilities = Array[int]([8, 0, 11])
+categoryName = "Cactus"
+speciesName = "Cacnea"
+cryID = ExtResource("3_65igj")
+natDexNum = 331
+height = 0.4
+weight = 51.3
+description = "Cacnea live in deserts with virtually no
+rainfall. It battles by swinging its thick,
+spiked arms. Once a year, a yellow flower
+blooms."
+bodyColor = 3
+frontNormal = ExtResource("6_rr5gp")
+frontShiny = ExtResource("7_f7c84")
+backNormal = ExtResource("1_wasgj")
+backShiny = ExtResource("2_bdpfm")
+icon = ExtResource("8_1ny6h")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_dyqel")]([SubResource("Resource_m6s7v"), SubResource("Resource_rj1cu"), SubResource("Resource_2qxlw"), SubResource("Resource_jlcgr"), SubResource("Resource_s3tss"), SubResource("Resource_02ix2"), SubResource("Resource_gxmmm"), SubResource("Resource_e1pp4"), SubResource("Resource_u1wpw"), SubResource("Resource_b1vte"), SubResource("Resource_6i8qc"), SubResource("Resource_5pb8j"), SubResource("Resource_5dp8r"), SubResource("Resource_h8bbs"), SubResource("Resource_4i0vk"), SubResource("Resource_8pb20"), SubResource("Resource_bfhe6")])
+evolutions = Array[ExtResource("4_gb6s0")]([SubResource("Resource_msj1q")])

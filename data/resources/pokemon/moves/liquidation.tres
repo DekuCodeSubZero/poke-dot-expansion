@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ixknpnsyyv4e"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hbqf8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_uhp7t"]
+
+[sub_resource type="Resource" id="Resource_cnt5o"]
+script = ExtResource("1_hbqf8")
+moveEffect = 16
+chance = 20
+stageDef = -1
+
+[resource]
+script = ExtResource("2_uhp7t")
+id = 664
+moveName = "Liquidation"
+description = "Slams the foe with water.
+Can lower Defense."
+type = 12
+power = 85
+pp = 10
+makesContact = true
+additionalEffects = Array[ExtResource("1_hbqf8")]([SubResource("Resource_cnt5o")])

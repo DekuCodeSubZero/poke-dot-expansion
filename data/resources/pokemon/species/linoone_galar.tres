@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnwdvd34fydqn"]
+
+[ext_resource type="Texture2D" uid="uid://c8nptw52tnr3h" path="res://graphics/pokemon/linoone/galar/back.png" id="1_m2jv1"]
+[ext_resource type="Texture2D" uid="uid://cv3fylyassac0" path="res://graphics/pokemon/linoone/galar/back_shiny.png" id="2_ub42t"]
+[ext_resource type="AudioStream" uid="uid://dtap7xv2heenv" path="res://sfx/se/cries/linoone.wav" id="3_8iywp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8421l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k7ab0"]
+[ext_resource type="Texture2D" uid="uid://bqaa8rgc3r6yy" path="res://graphics/pokemon/linoone/galar/front.png" id="6_85dai"]
+[ext_resource type="Texture2D" uid="uid://b7y8t0p1a0lw0" path="res://graphics/pokemon/linoone/galar/front_shiny.png" id="7_ij7sw"]
+[ext_resource type="Texture2D" uid="uid://cyoy1okypadg0" path="res://graphics/pokemon/linoone/galar/icon.png" id="8_08jam"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hetcy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n2pbt"]
+
+[sub_resource type="Resource" id="Resource_a3p5o"]
+script = ExtResource("4_8421l")
+metodo = 1
+param = 35
+especieDestino = 862
+
+[sub_resource type="Resource" id="Resource_qrkru"]
+script = ExtResource("9_hetcy")
+nivel = 0
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_dskj5"]
+script = ExtResource("9_hetcy")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_fgubg"]
+script = ExtResource("9_hetcy")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_sob85"]
+script = ExtResource("9_hetcy")
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_s5uwc"]
+script = ExtResource("9_hetcy")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_qqptx"]
+script = ExtResource("9_hetcy")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_6xixr"]
+script = ExtResource("9_hetcy")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hdxxd"]
+script = ExtResource("9_hetcy")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_fywl6"]
+script = ExtResource("9_hetcy")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_ylv1d"]
+script = ExtResource("9_hetcy")
+nivel = 9
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_4texg"]
+script = ExtResource("9_hetcy")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_6joef"]
+script = ExtResource("9_hetcy")
+nivel = 15
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_mlajr"]
+script = ExtResource("9_hetcy")
+nivel = 18
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_yjgb6"]
+script = ExtResource("9_hetcy")
+nivel = 23
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_qhq4n"]
+script = ExtResource("9_hetcy")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ybde4"]
+script = ExtResource("9_hetcy")
+nivel = 33
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_8bfno"]
+script = ExtResource("9_hetcy")
+nivel = 38
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_sqo3s"]
+script = ExtResource("9_hetcy")
+nivel = 43
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_csjks"]
+script = ExtResource("9_hetcy")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_n2pbt")
+id = 988
+baseHP = 78
+baseAttack = 70
+baseDefense = 61
+baseSpeed = 100
+baseSpAttack = 50
+baseSpDefense = 61
+types = Array[int]([18, 1])
+catchRate = 90
+expYield = 147
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 82, 95])
+categoryName = "Rushing"
+speciesName = "Linoone"
+cryID = ExtResource("3_8iywp")
+natDexNum = 264
+height = 0.5
+weight = 32.5
+description = "This very aggressive Pokémon will
+recklessly challenge opponents stronger
+than itself. It uses its long tongue to
+taunt them to then tackle forcefully."
+bodyColor = 8
+frontNormal = ExtResource("6_85dai")
+frontShiny = ExtResource("7_ij7sw")
+backNormal = ExtResource("1_m2jv1")
+backShiny = ExtResource("2_ub42t")
+icon = ExtResource("8_08jam")
+frontPicYOffset = 13
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_hetcy")]([SubResource("Resource_qrkru"), SubResource("Resource_dskj5"), SubResource("Resource_fgubg"), SubResource("Resource_sob85"), SubResource("Resource_s5uwc"), SubResource("Resource_qqptx"), SubResource("Resource_6xixr"), SubResource("Resource_hdxxd"), SubResource("Resource_fywl6"), SubResource("Resource_ylv1d"), SubResource("Resource_4texg"), SubResource("Resource_6joef"), SubResource("Resource_mlajr"), SubResource("Resource_yjgb6"), SubResource("Resource_qhq4n"), SubResource("Resource_ybde4"), SubResource("Resource_8bfno"), SubResource("Resource_sqo3s"), SubResource("Resource_csjks")])
+evolutions = Array[ExtResource("4_8421l")]([SubResource("Resource_a3p5o")])
+formSpeciesIDTable = Array[int]([264, 988])
+isGalarianForm = true

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bkrfk0jya1rmn"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nx5kl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5tw6l"]
+
+[sub_resource type="Resource" id="Resource_1mrg8"]
+script = ExtResource("1_nx5kl")
+moveEffect = 16
+stageAtk = 1
+stageSpAtk = 1
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_5tw6l")
+id = 599
+moveName = "Venom Drench"
+description = "Lowers the Attack, Sp. Atk
+and Speed of poisoned foes."
+effect = 185
+type = 4
+category = 3
+target = 4
+pp = 20
+zMoveValue = 11
+magicCoatAffected = true
+argStatus = 2
+additionalEffects = Array[ExtResource("1_nx5kl")]([SubResource("Resource_1mrg8")])

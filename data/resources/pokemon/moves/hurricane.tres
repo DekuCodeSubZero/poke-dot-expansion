@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://chtpbnjcn78w"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hieph"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_yaqd8"]
+
+[sub_resource type="Resource" id="Resource_de3o7"]
+script = ExtResource("1_hieph")
+moveEffect = 8
+chance = 30
+
+[resource]
+script = ExtResource("2_yaqd8")
+id = 542
+moveName = "Hurricane"
+description = "Traps the foe in a fierce
+wind. May cause confusion."
+type = 3
+category = 2
+power = 110
+accuracy = 70
+pp = 10
+windMove = true
+damagesAirborne = true
+alwaysHitsInRain = true
+accuracy50InSun = true
+additionalEffects = Array[ExtResource("1_hieph")]([SubResource("Resource_de3o7")])

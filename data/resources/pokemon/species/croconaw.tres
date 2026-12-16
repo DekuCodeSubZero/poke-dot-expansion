@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqhav3530vvhr"]
+
+[ext_resource type="Texture2D" uid="uid://by3ajnj7i2btv" path="res://graphics/pokemon/croconaw/back.png" id="1_tt5wq"]
+[ext_resource type="Texture2D" uid="uid://cyhpx0hs13h1x" path="res://graphics/pokemon/croconaw/back_shiny.png" id="2_iy31s"]
+[ext_resource type="AudioStream" uid="uid://de8kctnxjy017" path="res://sfx/se/cries/croconaw.wav" id="3_kpcxe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cjegb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v1b54"]
+[ext_resource type="Texture2D" uid="uid://1x7dw3cf6xls" path="res://graphics/pokemon/croconaw/front.png" id="6_jk6i5"]
+[ext_resource type="Texture2D" uid="uid://cqam4dqrbn3fe" path="res://graphics/pokemon/croconaw/front_shiny.png" id="7_bxvqx"]
+[ext_resource type="Texture2D" uid="uid://cxvc0xgljyyof" path="res://graphics/pokemon/croconaw/icon.png" id="8_m1jgo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vm8sp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eemt6"]
+
+[sub_resource type="Resource" id="Resource_64lnc"]
+script = ExtResource("4_cjegb")
+metodo = 1
+param = 30
+especieDestino = 160
+
+[sub_resource type="Resource" id="Resource_vrj68"]
+script = ExtResource("9_vm8sp")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_wib01"]
+script = ExtResource("9_vm8sp")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vb4br"]
+script = ExtResource("9_vm8sp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_lri8b"]
+script = ExtResource("9_vm8sp")
+nivel = 13
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_vgf2p"]
+script = ExtResource("9_vm8sp")
+nivel = 15
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_dbw2y"]
+script = ExtResource("9_vm8sp")
+nivel = 21
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_4cvpq"]
+script = ExtResource("9_vm8sp")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_hglng"]
+script = ExtResource("9_vm8sp")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_6frbp"]
+script = ExtResource("9_vm8sp")
+nivel = 34
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_fyjfj"]
+script = ExtResource("9_vm8sp")
+nivel = 37
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_2mpb5"]
+script = ExtResource("9_vm8sp")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_f32do"]
+script = ExtResource("9_vm8sp")
+nivel = 47
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_ai5fe"]
+script = ExtResource("9_vm8sp")
+nivel = 50
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_tgmem"]
+script = ExtResource("9_vm8sp")
+nivel = 55
+moveID = 56
+
+[resource]
+script = ExtResource("10_eemt6")
+id = 159
+baseHP = 65
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 58
+baseSpAttack = 59
+baseSpDefense = 63
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 125])
+categoryName = "Big Jaw"
+speciesName = "Croconaw"
+cryID = ExtResource("3_kpcxe")
+natDexNum = 159
+height = 1.1
+weight = 25.0
+description = "Once its jaws clamp down on its foe, it will
+absolutely not let go. Because the tips of
+its fangs are forked back like fishhooks,
+they become irremovably embedded."
+bodyColor = 1
+frontNormal = ExtResource("6_jk6i5")
+frontShiny = ExtResource("7_bxvqx")
+backNormal = ExtResource("1_tt5wq")
+backShiny = ExtResource("2_iy31s")
+icon = ExtResource("8_m1jgo")
+levelUpLearnset = Array[ExtResource("9_vm8sp")]([SubResource("Resource_vrj68"), SubResource("Resource_wib01"), SubResource("Resource_vb4br"), SubResource("Resource_lri8b"), SubResource("Resource_vgf2p"), SubResource("Resource_dbw2y"), SubResource("Resource_4cvpq"), SubResource("Resource_hglng"), SubResource("Resource_6frbp"), SubResource("Resource_fyjfj"), SubResource("Resource_2mpb5"), SubResource("Resource_f32do"), SubResource("Resource_ai5fe"), SubResource("Resource_tgmem")])
+evolutions = Array[ExtResource("4_cjegb")]([SubResource("Resource_64lnc")])

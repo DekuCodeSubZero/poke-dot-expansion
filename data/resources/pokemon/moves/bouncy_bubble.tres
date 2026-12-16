@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dup40l3xiae86"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vmvpo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bof4m"]
+
+[sub_resource type="Resource" id="Resource_l2lix"]
+script = ExtResource("1_vmvpo")
+moveEffect = 10
+porcentaje = 100
+
+[resource]
+script = ExtResource("2_bof4m")
+id = 680
+moveName = "Bouncy Bubble"
+description = "Shoots bubbles that absorb
+all the damage inflicted."
+type = 12
+category = 2
+power = 60
+pp = 20
+healingMove = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_vmvpo")]([SubResource("Resource_l2lix")])

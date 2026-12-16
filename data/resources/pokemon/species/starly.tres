@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1jb6nifaf3eq"]
+
+[ext_resource type="Texture2D" uid="uid://cpqgak72m8vdy" path="res://graphics/pokemon/starly/back.png" id="1_ropas"]
+[ext_resource type="Texture2D" uid="uid://cwtidw0pltc36" path="res://graphics/pokemon/starly/back_shiny.png" id="2_byr1r"]
+[ext_resource type="AudioStream" uid="uid://cppt4oc12evrv" path="res://sfx/se/cries/starly.wav" id="3_a0q4o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fpy6l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_out0l"]
+[ext_resource type="Texture2D" uid="uid://dqv4ryurcku07" path="res://graphics/pokemon/starly/front.png" id="6_ecod1"]
+[ext_resource type="Texture2D" uid="uid://dl3x72roisbuj" path="res://graphics/pokemon/starly/front_shiny.png" id="7_n62gu"]
+[ext_resource type="Texture2D" uid="uid://c26lg004g5sc3" path="res://graphics/pokemon/starly/icon.png" id="8_3qr01"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hc5g3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2e5hw"]
+
+[sub_resource type="Resource" id="Resource_dks62"]
+script = ExtResource("4_fpy6l")
+metodo = 1
+param = 14
+especieDestino = 397
+
+[sub_resource type="Resource" id="Resource_p31he"]
+script = ExtResource("9_hc5g3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v37h3"]
+script = ExtResource("9_hc5g3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_owddr"]
+script = ExtResource("9_hc5g3")
+nivel = 5
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_qlkvf"]
+script = ExtResource("9_hc5g3")
+nivel = 9
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_ls1gy"]
+script = ExtResource("9_hc5g3")
+nivel = 13
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_t7ahr"]
+script = ExtResource("9_hc5g3")
+nivel = 17
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_h8nac"]
+script = ExtResource("9_hc5g3")
+nivel = 21
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_53xfn"]
+script = ExtResource("9_hc5g3")
+nivel = 25
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_1dcn1"]
+script = ExtResource("9_hc5g3")
+nivel = 29
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_h1r2o"]
+script = ExtResource("9_hc5g3")
+nivel = 33
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_l6uus"]
+script = ExtResource("9_hc5g3")
+nivel = 37
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_4gybs"]
+script = ExtResource("9_hc5g3")
+nivel = 41
+moveID = 515
+
+[resource]
+script = ExtResource("10_2e5hw")
+id = 396
+baseHP = 40
+baseAttack = 55
+baseDefense = 30
+baseSpeed = 60
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([1, 3])
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 0, 120])
+categoryName = "Starling"
+speciesName = "Starly"
+cryID = ExtResource("3_a0q4o")
+natDexNum = 396
+height = 0.3
+weight = 2.0
+description = "They flock around mountains and fields,
+chasing after bug Pokémon. However,
+they bicker if the group grows too big.
+Their singing is noisy and annoying."
+bodyColor = 5
+frontNormal = ExtResource("6_ecod1")
+frontShiny = ExtResource("7_n62gu")
+backNormal = ExtResource("1_ropas")
+backShiny = ExtResource("2_byr1r")
+icon = ExtResource("8_3qr01")
+frontPicYOffset = 12
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_hc5g3")]([SubResource("Resource_p31he"), SubResource("Resource_v37h3"), SubResource("Resource_owddr"), SubResource("Resource_qlkvf"), SubResource("Resource_ls1gy"), SubResource("Resource_t7ahr"), SubResource("Resource_h8nac"), SubResource("Resource_53xfn"), SubResource("Resource_1dcn1"), SubResource("Resource_h1r2o"), SubResource("Resource_l6uus"), SubResource("Resource_4gybs")])
+evolutions = Array[ExtResource("4_fpy6l")]([SubResource("Resource_dks62")])

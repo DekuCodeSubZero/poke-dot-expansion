@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c23pe3j5o6wex"]
+
+[ext_resource type="Texture2D" uid="uid://dptikliha6pxe" path="res://graphics/pokemon/skiploom/back.png" id="1_bbf7j"]
+[ext_resource type="Texture2D" uid="uid://biphu3h1ylpj4" path="res://graphics/pokemon/skiploom/back_shiny.png" id="2_benhx"]
+[ext_resource type="AudioStream" uid="uid://7tbxq0sk85gg" path="res://sfx/se/cries/skiploom.wav" id="3_qg0wv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ltsew"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_grshf"]
+[ext_resource type="Texture2D" uid="uid://c4tbqnp4npsne" path="res://graphics/pokemon/skiploom/front.png" id="6_bn5dh"]
+[ext_resource type="Texture2D" uid="uid://c4xpnwh7nxwt5" path="res://graphics/pokemon/skiploom/front_shiny.png" id="7_cgbyr"]
+[ext_resource type="Texture2D" uid="uid://3hp2bgrv2pw" path="res://graphics/pokemon/skiploom/icon.png" id="8_ke3vf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dqcww"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1ni6q"]
+
+[sub_resource type="Resource" id="Resource_tvfpu"]
+script = ExtResource("4_ltsew")
+metodo = 1
+param = 27
+especieDestino = 189
+
+[sub_resource type="Resource" id="Resource_lexv2"]
+script = ExtResource("9_dqcww")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_bad85"]
+script = ExtResource("9_dqcww")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_r1g0h"]
+script = ExtResource("9_dqcww")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_pcpx1"]
+script = ExtResource("9_dqcww")
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_y071j"]
+script = ExtResource("9_dqcww")
+nivel = 8
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_l8t5i"]
+script = ExtResource("9_dqcww")
+nivel = 10
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_reyl1"]
+script = ExtResource("9_dqcww")
+nivel = 12
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_8pij6"]
+script = ExtResource("9_dqcww")
+nivel = 12
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_vjpf6"]
+script = ExtResource("9_dqcww")
+nivel = 12
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_wvuiu"]
+script = ExtResource("9_dqcww")
+nivel = 15
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_2fj54"]
+script = ExtResource("9_dqcww")
+nivel = 20
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_rpm5s"]
+script = ExtResource("9_dqcww")
+nivel = 24
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_a7slm"]
+script = ExtResource("9_dqcww")
+nivel = 28
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_unsxq"]
+script = ExtResource("9_dqcww")
+nivel = 31
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_gkftg"]
+script = ExtResource("9_dqcww")
+nivel = 34
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_6xh5o"]
+script = ExtResource("9_dqcww")
+nivel = 37
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_d60q3"]
+script = ExtResource("9_dqcww")
+nivel = 41
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_lr78n"]
+script = ExtResource("9_dqcww")
+nivel = 44
+moveID = 262
+
+[resource]
+script = ExtResource("10_1ni6q")
+id = 188
+baseHP = 55
+baseAttack = 45
+baseDefense = 50
+baseSpeed = 80
+baseSpAttack = 45
+baseSpDefense = 65
+types = Array[int]([13, 3])
+catchRate = 120
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([6, 7])
+abilities = Array[int]([34, 102, 151])
+categoryName = "Cottonweed"
+speciesName = "Skiploom"
+cryID = ExtResource("3_qg0wv")
+natDexNum = 188
+height = 0.6
+weight = 1.0
+description = "It blossoms when the temperature rises
+above 64 degrees F. Because its flower's
+blooming changes with the temperature,
+it is sometimes used as a thermometer."
+bodyColor = 3
+frontNormal = ExtResource("6_bn5dh")
+frontShiny = ExtResource("7_cgbyr")
+backNormal = ExtResource("1_bbf7j")
+backShiny = ExtResource("2_benhx")
+icon = ExtResource("8_ke3vf")
+frontPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_dqcww")]([SubResource("Resource_lexv2"), SubResource("Resource_bad85"), SubResource("Resource_r1g0h"), SubResource("Resource_pcpx1"), SubResource("Resource_y071j"), SubResource("Resource_l8t5i"), SubResource("Resource_reyl1"), SubResource("Resource_8pij6"), SubResource("Resource_vjpf6"), SubResource("Resource_wvuiu"), SubResource("Resource_2fj54"), SubResource("Resource_rpm5s"), SubResource("Resource_a7slm"), SubResource("Resource_unsxq"), SubResource("Resource_gkftg"), SubResource("Resource_6xh5o"), SubResource("Resource_d60q3"), SubResource("Resource_lr78n")])
+evolutions = Array[ExtResource("4_ltsew")]([SubResource("Resource_tvfpu")])

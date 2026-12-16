@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://g3b0om8e7v8x"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5urjh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_oge6i"]
+
+[sub_resource type="Resource" id="Resource_io1ly"]
+script = ExtResource("1_5urjh")
+moveEffect = 48
+selfTarget = true
+
+[resource]
+script = ExtResource("2_oge6i")
+id = 684
+moveName = "Baddy Bad"
+description = "Acts bad and puts up a wall
+to weaken physical moves."
+type = 18
+category = 2
+power = 80
+accuracy = 95
+pp = 15
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_5urjh")]([SubResource("Resource_io1ly")])

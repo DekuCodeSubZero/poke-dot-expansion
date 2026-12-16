@@ -1,0 +1,156 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ccaym1a4ad7rd"]
+
+[ext_resource type="Texture2D" uid="uid://buid7mg316r7k" path="res://graphics/pokemon/blaziken/back.png" id="1_bggnn"]
+[ext_resource type="Texture2D" uid="uid://qj251dy5618y" path="res://graphics/pokemon/blaziken/back_shiny.png" id="2_c3kid"]
+[ext_resource type="AudioStream" uid="uid://cleuelxpau2j0" path="res://sfx/se/cries/blaziken.wav" id="3_p4ilc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1oedp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1hu3m"]
+[ext_resource type="Texture2D" uid="uid://b2d3crv7lfqot" path="res://graphics/pokemon/blaziken/front.png" id="6_eb3gb"]
+[ext_resource type="Texture2D" uid="uid://dm7u8l4slf42h" path="res://graphics/pokemon/blaziken/front_shiny.png" id="7_6yfwk"]
+[ext_resource type="Texture2D" uid="uid://caabf5wxthxu4" path="res://graphics/pokemon/blaziken/icon.png" id="8_11o1w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ubfht"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5qxxw"]
+
+[sub_resource type="Resource" id="Resource_31ofx"]
+script = ExtResource("5_1hu3m")
+metodo = 14
+especieDestino = 928
+item = 314
+
+[sub_resource type="Resource" id="Resource_hu56g"]
+script = ExtResource("5_1hu3m")
+metodo = 5
+especieDestino = 257
+
+[sub_resource type="Resource" id="Resource_2bjot"]
+script = ExtResource("5_1hu3m")
+metodo = 7
+especieDestino = 257
+
+[sub_resource type="Resource" id="Resource_wt6gn"]
+script = ExtResource("9_ubfht")
+nivel = 0
+moveID = 299
+
+[sub_resource type="Resource" id="Resource_sh7ex"]
+script = ExtResource("9_ubfht")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_f13ob"]
+script = ExtResource("9_ubfht")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_75s65"]
+script = ExtResource("9_ubfht")
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_63s8x"]
+script = ExtResource("9_ubfht")
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_cy2ar"]
+script = ExtResource("9_ubfht")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_quj01"]
+script = ExtResource("9_ubfht")
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_xi3p0"]
+script = ExtResource("9_ubfht")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_syr8a"]
+script = ExtResource("9_ubfht")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_i7ark"]
+script = ExtResource("9_ubfht")
+nivel = 9
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_a6p26"]
+script = ExtResource("9_ubfht")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_poulg"]
+script = ExtResource("9_ubfht")
+nivel = 15
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_trr6j"]
+script = ExtResource("9_ubfht")
+nivel = 20
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_yce55"]
+script = ExtResource("9_ubfht")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_pwjqg"]
+script = ExtResource("9_ubfht")
+nivel = 30
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_a2rw6"]
+script = ExtResource("9_ubfht")
+nivel = 35
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_si06x"]
+script = ExtResource("9_ubfht")
+nivel = 42
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_agjln"]
+script = ExtResource("9_ubfht")
+nivel = 49
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_lqsn1"]
+script = ExtResource("9_ubfht")
+nivel = 56
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_663fk"]
+script = ExtResource("9_ubfht")
+nivel = 63
+moveID = 413
+
+[resource]
+script = ExtResource("10_5qxxw")
+id = 257
+baseHP = 80
+baseAttack = 120
+baseDefense = 70
+baseSpeed = 80
+baseSpAttack = 110
+baseSpDefense = 70
+types = Array[int]([11, 2])
+catchRate = 45
+expYield = 265
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 3])
+categoryName = "Blaze"
+speciesName = "Blaziken"
+cryID = ExtResource("3_p4ilc")
+natDexNum = 257
+height = 1.9
+weight = 52.0
+description = "It learns martial arts that use punches
+and kicks. Every several years, its old
+feathers burn off, and new, supple
+feathers grow back in their place."
+frontNormal = ExtResource("6_eb3gb")
+frontShiny = ExtResource("7_6yfwk")
+backNormal = ExtResource("1_bggnn")
+backShiny = ExtResource("2_c3kid")
+icon = ExtResource("8_11o1w")
+levelUpLearnset = Array[ExtResource("9_ubfht")]([SubResource("Resource_wt6gn"), SubResource("Resource_sh7ex"), SubResource("Resource_f13ob"), SubResource("Resource_75s65"), SubResource("Resource_63s8x"), SubResource("Resource_cy2ar"), SubResource("Resource_quj01"), SubResource("Resource_xi3p0"), SubResource("Resource_syr8a"), SubResource("Resource_i7ark"), SubResource("Resource_a6p26"), SubResource("Resource_poulg"), SubResource("Resource_trr6j"), SubResource("Resource_yce55"), SubResource("Resource_pwjqg"), SubResource("Resource_a2rw6"), SubResource("Resource_si06x"), SubResource("Resource_agjln"), SubResource("Resource_lqsn1"), SubResource("Resource_663fk")])
+formSpeciesIDTable = Array[int]([257, 928])
+formChangeTable = Array[ExtResource("5_1hu3m")]([SubResource("Resource_31ofx"), SubResource("Resource_hu56g"), SubResource("Resource_2bjot")])

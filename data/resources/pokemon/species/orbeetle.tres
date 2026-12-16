@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcjeat5432yq8"]
+
+[ext_resource type="Texture2D" uid="uid://5x3jq7rdrlr4" path="res://graphics/pokemon/orbeetle/back.png" id="1_5h4n6"]
+[ext_resource type="Texture2D" uid="uid://csgfw3h5t8xjj" path="res://graphics/pokemon/orbeetle/back_shiny.png" id="2_f2yh1"]
+[ext_resource type="AudioStream" uid="uid://sljuafhvlcae" path="res://sfx/se/cries/orbeetle.wav" id="3_it5ue"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2f7dc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_efcgm"]
+[ext_resource type="Texture2D" uid="uid://21vs6pjoxdej" path="res://graphics/pokemon/orbeetle/front.png" id="6_4fp56"]
+[ext_resource type="Texture2D" uid="uid://ps2nm7t2uiwt" path="res://graphics/pokemon/orbeetle/front_shiny.png" id="7_dyw7i"]
+[ext_resource type="Texture2D" uid="uid://diere1lhufdoj" path="res://graphics/pokemon/orbeetle/icon.png" id="8_anh6l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eoap2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m3mfs"]
+
+[sub_resource type="Resource" id="Resource_e2j7r"]
+script = ExtResource("5_efcgm")
+metodo = 20
+especieDestino = 1507
+
+[sub_resource type="Resource" id="Resource_j8mxl"]
+script = ExtResource("5_efcgm")
+metodo = 5
+especieDestino = 826
+
+[sub_resource type="Resource" id="Resource_am5ft"]
+script = ExtResource("5_efcgm")
+metodo = 7
+especieDestino = 826
+
+[sub_resource type="Resource" id="Resource_sdwx4"]
+script = ExtResource("9_eoap2")
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_qstva"]
+script = ExtResource("9_eoap2")
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_pot2p"]
+script = ExtResource("9_eoap2")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_see30"]
+script = ExtResource("9_eoap2")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_edi4d"]
+script = ExtResource("9_eoap2")
+nivel = 4
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_x7cpq"]
+script = ExtResource("9_eoap2")
+nivel = 8
+moveID = 277
+
+[sub_resource type="Resource" id="Resource_c2hj1"]
+script = ExtResource("9_eoap2")
+nivel = 12
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_dimgt"]
+script = ExtResource("9_eoap2")
+nivel = 16
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_vsqxq"]
+script = ExtResource("9_eoap2")
+nivel = 20
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_16tkh"]
+script = ExtResource("9_eoap2")
+nivel = 24
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_snj2b"]
+script = ExtResource("9_eoap2")
+nivel = 28
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_c5i4t"]
+script = ExtResource("9_eoap2")
+nivel = 32
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_qn2ej"]
+script = ExtResource("9_eoap2")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_yrw1r"]
+script = ExtResource("9_eoap2")
+nivel = 40
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_fpv4n"]
+script = ExtResource("9_eoap2")
+nivel = 44
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_5xtii"]
+script = ExtResource("9_eoap2")
+nivel = 48
+moveID = 641
+
+[resource]
+script = ExtResource("10_m3mfs")
+id = 826
+baseHP = 60
+baseAttack = 45
+baseDefense = 110
+baseSpeed = 90
+baseSpAttack = 80
+baseSpDefense = 120
+types = Array[int]([7, 15])
+catchRate = 45
+expYield = 253
+evYieldSpDefense = 3
+itemRare = 452
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 119, 140])
+categoryName = "Seven Spot"
+speciesName = "Orbeetle"
+cryID = ExtResource("3_it5ue")
+natDexNum = 826
+height = 0.4
+weight = 40.8
+description = "It's famous for its high level of
+intelligence, and the large size of its
+brain is proof that it also possesses
+immense psychic power."
+frontNormal = ExtResource("6_4fp56")
+frontShiny = ExtResource("7_dyw7i")
+backNormal = ExtResource("1_5h4n6")
+backShiny = ExtResource("2_f2yh1")
+icon = ExtResource("8_anh6l")
+frontPicYOffset = 4
+backPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_eoap2")]([SubResource("Resource_sdwx4"), SubResource("Resource_qstva"), SubResource("Resource_pot2p"), SubResource("Resource_see30"), SubResource("Resource_edi4d"), SubResource("Resource_x7cpq"), SubResource("Resource_c2hj1"), SubResource("Resource_dimgt"), SubResource("Resource_vsqxq"), SubResource("Resource_16tkh"), SubResource("Resource_snj2b"), SubResource("Resource_c5i4t"), SubResource("Resource_qn2ej"), SubResource("Resource_yrw1r"), SubResource("Resource_fpv4n"), SubResource("Resource_5xtii")])
+formSpeciesIDTable = Array[int]([826, 1507])
+formChangeTable = Array[ExtResource("5_efcgm")]([SubResource("Resource_e2j7r"), SubResource("Resource_j8mxl"), SubResource("Resource_am5ft")])

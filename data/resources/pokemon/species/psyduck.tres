@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://txr326nbaun8"]
+
+[ext_resource type="Texture2D" uid="uid://dsg2sgfksm2x8" path="res://graphics/pokemon/psyduck/back.png" id="1_3endp"]
+[ext_resource type="Texture2D" uid="uid://rss705cjelc2" path="res://graphics/pokemon/psyduck/back_shiny.png" id="2_nwyui"]
+[ext_resource type="AudioStream" uid="uid://box8dvvm5pic5" path="res://sfx/se/cries/psyduck.wav" id="3_el1jd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0odhq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7g0ag"]
+[ext_resource type="Texture2D" uid="uid://c4jovfh0rykvc" path="res://graphics/pokemon/psyduck/front.png" id="6_n7l7a"]
+[ext_resource type="Texture2D" uid="uid://buduo12ssg8cc" path="res://graphics/pokemon/psyduck/front_shiny.png" id="7_12njt"]
+[ext_resource type="Texture2D" uid="uid://cgubxjvk1qhwy" path="res://graphics/pokemon/psyduck/icon.png" id="8_msyy1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0ehwp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j4353"]
+
+[sub_resource type="Resource" id="Resource_u1ntk"]
+script = ExtResource("4_0odhq")
+metodo = 1
+param = 33
+especieDestino = 55
+
+[sub_resource type="Resource" id="Resource_32bko"]
+script = ExtResource("9_0ehwp")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_a4uv8"]
+script = ExtResource("9_0ehwp")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_bue71"]
+script = ExtResource("9_0ehwp")
+nivel = 3
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_rs38x"]
+script = ExtResource("9_0ehwp")
+nivel = 6
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_pf21a"]
+script = ExtResource("9_0ehwp")
+nivel = 9
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_o30sc"]
+script = ExtResource("9_0ehwp")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_82q7s"]
+script = ExtResource("9_0ehwp")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_r7nu7"]
+script = ExtResource("9_0ehwp")
+nivel = 18
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_hsd5q"]
+script = ExtResource("9_0ehwp")
+nivel = 21
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_7g4ql"]
+script = ExtResource("9_0ehwp")
+nivel = 24
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_pj7w1"]
+script = ExtResource("9_0ehwp")
+nivel = 27
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_jwqqm"]
+script = ExtResource("9_0ehwp")
+nivel = 30
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_wmd32"]
+script = ExtResource("9_0ehwp")
+nivel = 34
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_pkmtt"]
+script = ExtResource("9_0ehwp")
+nivel = 39
+moveID = 472
+
+[resource]
+script = ExtResource("10_j4353")
+id = 54
+baseHP = 50
+baseAttack = 52
+baseDefense = 48
+baseSpeed = 55
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([6, 13, 33])
+categoryName = "Duck"
+speciesName = "Psyduck"
+cryID = ExtResource("3_el1jd")
+natDexNum = 54
+height = 0.8
+weight = 19.6
+description = "When its headache intensifies, it starts
+using strange powers. However, it has no
+recollection of its powers, so it always
+looks befuddled and bewildered."
+bodyColor = 2
+frontNormal = ExtResource("6_n7l7a")
+frontShiny = ExtResource("7_12njt")
+backNormal = ExtResource("1_3endp")
+backShiny = ExtResource("2_nwyui")
+icon = ExtResource("8_msyy1")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_0ehwp")]([SubResource("Resource_32bko"), SubResource("Resource_a4uv8"), SubResource("Resource_bue71"), SubResource("Resource_rs38x"), SubResource("Resource_pf21a"), SubResource("Resource_o30sc"), SubResource("Resource_82q7s"), SubResource("Resource_r7nu7"), SubResource("Resource_hsd5q"), SubResource("Resource_7g4ql"), SubResource("Resource_pj7w1"), SubResource("Resource_jwqqm"), SubResource("Resource_wmd32"), SubResource("Resource_pkmtt")])
+evolutions = Array[ExtResource("4_0odhq")]([SubResource("Resource_u1ntk")])

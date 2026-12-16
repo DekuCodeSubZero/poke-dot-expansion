@@ -1,0 +1,77 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwavp8jpcge7r"]
+
+[ext_resource type="Texture2D" uid="uid://chfd3t4a2v1bl" path="res://graphics/pokemon/feebas/back.png" id="1_70a52"]
+[ext_resource type="Texture2D" uid="uid://b6aeo4kcje4up" path="res://graphics/pokemon/feebas/back_shiny.png" id="2_7e60n"]
+[ext_resource type="AudioStream" uid="uid://caoqd81iiatin" path="res://sfx/se/cries/feebas.wav" id="3_x486v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kwd5x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_etk2s"]
+[ext_resource type="Texture2D" uid="uid://ba3xi3ihdm3n0" path="res://graphics/pokemon/feebas/front.png" id="6_jbjnr"]
+[ext_resource type="Texture2D" uid="uid://dvwbusmlk2k1t" path="res://graphics/pokemon/feebas/front_shiny.png" id="7_kgr70"]
+[ext_resource type="Texture2D" uid="uid://jwt6qru3chnk" path="res://graphics/pokemon/feebas/icon.png" id="8_f58td"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g8vaq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8l0jy"]
+
+[sub_resource type="Resource" id="Resource_e03o0"]
+script = ExtResource("4_kwd5x")
+metodo = 1
+especieDestino = 350
+
+[sub_resource type="Resource" id="Resource_1bqio"]
+script = ExtResource("4_kwd5x")
+metodo = 2
+especieDestino = 350
+
+[sub_resource type="Resource" id="Resource_v0otd"]
+script = ExtResource("4_kwd5x")
+metodo = 3
+param = 234
+especieDestino = 350
+
+[sub_resource type="Resource" id="Resource_5dqse"]
+script = ExtResource("9_g8vaq")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_ti6ta"]
+script = ExtResource("9_g8vaq")
+nivel = 15
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_o73p2"]
+script = ExtResource("9_g8vaq")
+nivel = 25
+moveID = 175
+
+[resource]
+script = ExtResource("10_8l0jy")
+id = 349
+baseHP = 20
+baseAttack = 15
+baseDefense = 20
+baseSpeed = 80
+baseSpAttack = 10
+baseSpDefense = 55
+types = Array[int]([12, 12])
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([33, 12, 91])
+categoryName = "Fish"
+speciesName = "Feebas"
+cryID = ExtResource("3_x486v")
+natDexNum = 349
+height = 0.6
+weight = 7.4
+description = "Feebas live in ponds that are heavily
+infested with weeds. Because of its
+hopelessly shabby appearance, it
+seems as if few Trainers raise it."
+bodyColor = 5
+frontNormal = ExtResource("6_jbjnr")
+frontShiny = ExtResource("7_kgr70")
+backNormal = ExtResource("1_70a52")
+backShiny = ExtResource("2_7e60n")
+icon = ExtResource("8_f58td")
+levelUpLearnset = Array[ExtResource("9_g8vaq")]([SubResource("Resource_5dqse"), SubResource("Resource_ti6ta"), SubResource("Resource_o73p2")])
+evolutions = Array[ExtResource("4_kwd5x")]([SubResource("Resource_e03o0"), SubResource("Resource_1bqio"), SubResource("Resource_v0otd")])

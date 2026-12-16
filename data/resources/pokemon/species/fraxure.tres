@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ct7a6ycas1dml"]
+
+[ext_resource type="Texture2D" uid="uid://cx02ir3dhcj3f" path="res://graphics/pokemon/fraxure/back.png" id="1_ocvxy"]
+[ext_resource type="Texture2D" uid="uid://deda8aovasrmn" path="res://graphics/pokemon/fraxure/back_shiny.png" id="2_1dxoe"]
+[ext_resource type="AudioStream" uid="uid://cl1uh31y0xy26" path="res://sfx/se/cries/fraxure.wav" id="3_tc0t2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cfvit"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_peseq"]
+[ext_resource type="Texture2D" uid="uid://tub8ywxfpny8" path="res://graphics/pokemon/fraxure/front.png" id="6_2xfx2"]
+[ext_resource type="Texture2D" uid="uid://l1hsytbjwuvn" path="res://graphics/pokemon/fraxure/front_shiny.png" id="7_d8pjr"]
+[ext_resource type="Texture2D" uid="uid://c6dk4vfcx76ql" path="res://graphics/pokemon/fraxure/icon.png" id="8_d76ud"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1pqq5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ekxo5"]
+
+[sub_resource type="Resource" id="Resource_afyh7"]
+script = ExtResource("4_cfvit")
+metodo = 1
+param = 48
+especieDestino = 612
+
+[sub_resource type="Resource" id="Resource_e2gee"]
+script = ExtResource("9_1pqq5")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_rrfaw"]
+script = ExtResource("9_1pqq5")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_lbxkk"]
+script = ExtResource("9_1pqq5")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ykwxm"]
+script = ExtResource("9_1pqq5")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_yvrgi"]
+script = ExtResource("9_1pqq5")
+nivel = 9
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_s8ahl"]
+script = ExtResource("9_1pqq5")
+nivel = 12
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_g0iye"]
+script = ExtResource("9_1pqq5")
+nivel = 15
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_g0mle"]
+script = ExtResource("9_1pqq5")
+nivel = 18
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_g42l5"]
+script = ExtResource("9_1pqq5")
+nivel = 21
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_6jfy0"]
+script = ExtResource("9_1pqq5")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_u1n5d"]
+script = ExtResource("9_1pqq5")
+nivel = 27
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_kyteg"]
+script = ExtResource("9_1pqq5")
+nivel = 30
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_4eg4s"]
+script = ExtResource("9_1pqq5")
+nivel = 33
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ike3o"]
+script = ExtResource("9_1pqq5")
+nivel = 36
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_nkcfi"]
+script = ExtResource("9_1pqq5")
+nivel = 41
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_1cuim"]
+script = ExtResource("9_1pqq5")
+nivel = 46
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_0gmy3"]
+script = ExtResource("9_1pqq5")
+nivel = 51
+moveID = 12
+
+[sub_resource type="Resource" id="Resource_70ckq"]
+script = ExtResource("9_1pqq5")
+nivel = 56
+moveID = 416
+
+[resource]
+script = ExtResource("10_ekxo5")
+id = 611
+baseHP = 66
+baseAttack = 117
+baseDefense = 70
+baseSpeed = 67
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([17, 17])
+catchRate = 60
+expYield = 144
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([79, 104, 127])
+categoryName = "Axe Jaw"
+speciesName = "Fraxure"
+cryID = ExtResource("3_tc0t2")
+natDexNum = 611
+height = 1.0
+weight = 36.0
+description = "Their tusks can shatter rocks.
+A broken tusk will not grow back,
+so it diligently sharpens its tusks on
+river rocks after the end of a battle."
+bodyColor = 3
+frontNormal = ExtResource("6_2xfx2")
+frontShiny = ExtResource("7_d8pjr")
+backNormal = ExtResource("1_ocvxy")
+backShiny = ExtResource("2_1dxoe")
+icon = ExtResource("8_d76ud")
+frontPicYOffset = 5
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_1pqq5")]([SubResource("Resource_e2gee"), SubResource("Resource_rrfaw"), SubResource("Resource_lbxkk"), SubResource("Resource_ykwxm"), SubResource("Resource_yvrgi"), SubResource("Resource_s8ahl"), SubResource("Resource_g0iye"), SubResource("Resource_g0mle"), SubResource("Resource_g42l5"), SubResource("Resource_6jfy0"), SubResource("Resource_u1n5d"), SubResource("Resource_kyteg"), SubResource("Resource_4eg4s"), SubResource("Resource_ike3o"), SubResource("Resource_nkcfi"), SubResource("Resource_1cuim"), SubResource("Resource_0gmy3"), SubResource("Resource_70ckq")])
+evolutions = Array[ExtResource("4_cfvit")]([SubResource("Resource_afyh7")])

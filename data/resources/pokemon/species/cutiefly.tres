@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dac70wn4llg5v"]
+
+[ext_resource type="Texture2D" uid="uid://xndgwffswp7n" path="res://graphics/pokemon/cutiefly/back.png" id="1_xqfyr"]
+[ext_resource type="Texture2D" uid="uid://b0avbhkjdcs3m" path="res://graphics/pokemon/cutiefly/back_shiny.png" id="2_6twq0"]
+[ext_resource type="AudioStream" uid="uid://bkofpewrnub21" path="res://sfx/se/cries/cutiefly.wav" id="3_xmw5f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ybrqx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kajnv"]
+[ext_resource type="Texture2D" uid="uid://beyouseb80s4" path="res://graphics/pokemon/cutiefly/front.png" id="6_rok6i"]
+[ext_resource type="Texture2D" uid="uid://ddk0f0dbg0nl6" path="res://graphics/pokemon/cutiefly/front_shiny.png" id="7_vp1pp"]
+[ext_resource type="Texture2D" uid="uid://btt83w6gwn5hk" path="res://graphics/pokemon/cutiefly/icon.png" id="8_io8vg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4r0pa"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mvmqs"]
+
+[sub_resource type="Resource" id="Resource_uyhme"]
+script = ExtResource("4_ybrqx")
+metodo = 1
+param = 25
+especieDestino = 743
+
+[sub_resource type="Resource" id="Resource_60iv1"]
+script = ExtResource("4_ybrqx")
+especieDestino = 1484
+
+[sub_resource type="Resource" id="Resource_80cku"]
+script = ExtResource("9_4r0pa")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_j88y2"]
+script = ExtResource("9_4r0pa")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_ru2pk"]
+script = ExtResource("9_4r0pa")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_fau2y"]
+script = ExtResource("9_4r0pa")
+nivel = 12
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_6xsdp"]
+script = ExtResource("9_4r0pa")
+nivel = 18
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_phk5l"]
+script = ExtResource("9_4r0pa")
+nivel = 24
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_cgpxn"]
+script = ExtResource("9_4r0pa")
+nivel = 30
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_nrbmf"]
+script = ExtResource("9_4r0pa")
+nivel = 36
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_6e7wp"]
+script = ExtResource("9_4r0pa")
+nivel = 42
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_sgdcw"]
+script = ExtResource("9_4r0pa")
+nivel = 48
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_4crk1"]
+script = ExtResource("9_4r0pa")
+nivel = 54
+moveID = 483
+
+[resource]
+script = ExtResource("10_mvmqs")
+id = 742
+baseHP = 40
+baseAttack = 45
+baseDefense = 40
+baseSpeed = 84
+baseSpAttack = 55
+baseSpDefense = 40
+types = Array[int]([7, 19])
+catchRate = 190
+expYield = 61
+evYieldSpeed = 1
+itemCommon = 153
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 6])
+abilities = Array[int]([118, 19, 175])
+categoryName = "Bee Fly"
+speciesName = "Cutiefly"
+cryID = ExtResource("3_xmw5f")
+natDexNum = 742
+height = 0.1
+weight = 0.2
+description = "Myriads of Cutiefly flutter above the
+heads of people who have auras resembling
+those of flowers. It can identify which
+flowers are about to bloom."
+bodyColor = 2
+frontNormal = ExtResource("6_rok6i")
+frontShiny = ExtResource("7_vp1pp")
+backNormal = ExtResource("1_xqfyr")
+backShiny = ExtResource("2_6twq0")
+icon = ExtResource("8_io8vg")
+frontPicYOffset = 16
+backPicYOffset = 15
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_4r0pa")]([SubResource("Resource_80cku"), SubResource("Resource_j88y2"), SubResource("Resource_ru2pk"), SubResource("Resource_fau2y"), SubResource("Resource_6xsdp"), SubResource("Resource_phk5l"), SubResource("Resource_cgpxn"), SubResource("Resource_nrbmf"), SubResource("Resource_6e7wp"), SubResource("Resource_sgdcw"), SubResource("Resource_4crk1")])
+evolutions = Array[ExtResource("4_ybrqx")]([SubResource("Resource_uyhme"), SubResource("Resource_60iv1")])

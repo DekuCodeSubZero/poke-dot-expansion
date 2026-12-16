@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2ny0mf12c6hj"]
+
+[ext_resource type="Texture2D" uid="uid://dx4vw2ylg1miu" path="res://graphics/pokemon/venomoth/back.png" id="1_spfmd"]
+[ext_resource type="Texture2D" uid="uid://ddn4g6bmgsbdr" path="res://graphics/pokemon/venomoth/back_shiny.png" id="2_tqapt"]
+[ext_resource type="AudioStream" uid="uid://yy2thqfghuhh" path="res://sfx/se/cries/venomoth.wav" id="3_sxhja"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_clw13"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ao0ql"]
+[ext_resource type="Texture2D" uid="uid://dr8cjb0jlvfep" path="res://graphics/pokemon/venomoth/front.png" id="6_r48gu"]
+[ext_resource type="Texture2D" uid="uid://dposmfluq3fu8" path="res://graphics/pokemon/venomoth/front_shiny.png" id="7_vk8wh"]
+[ext_resource type="Texture2D" uid="uid://bwoq63uknhlpg" path="res://graphics/pokemon/venomoth/icon.png" id="8_6yjqv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_57a6o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nyvbp"]
+
+[sub_resource type="Resource" id="Resource_kx5g0"]
+script = ExtResource("9_57a6o")
+nivel = 0
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_s1lcf"]
+script = ExtResource("9_57a6o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_mvpb1"]
+script = ExtResource("9_57a6o")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_n73qv"]
+script = ExtResource("9_57a6o")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_tmefy"]
+script = ExtResource("9_57a6o")
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_8hyhy"]
+script = ExtResource("9_57a6o")
+nivel = 11
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_lrmhv"]
+script = ExtResource("9_57a6o")
+nivel = 13
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_26yd4"]
+script = ExtResource("9_57a6o")
+nivel = 17
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_br8lp"]
+script = ExtResource("9_57a6o")
+nivel = 23
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_oeuy6"]
+script = ExtResource("9_57a6o")
+nivel = 25
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_qc0s6"]
+script = ExtResource("9_57a6o")
+nivel = 29
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_2efni"]
+script = ExtResource("9_57a6o")
+nivel = 37
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_6te2b"]
+script = ExtResource("9_57a6o")
+nivel = 41
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_aemm0"]
+script = ExtResource("9_57a6o")
+nivel = 47
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_31fnl"]
+script = ExtResource("9_57a6o")
+nivel = 55
+moveID = 94
+
+[resource]
+script = ExtResource("10_nyvbp")
+id = 49
+baseHP = 70
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 90
+baseSpAttack = 90
+types = Array[int]([7, 4])
+catchRate = 75
+evYieldSpeed = 1
+evYieldSpAttack = 1
+itemRare = 490
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 110, 147])
+categoryName = "Poison Moth"
+speciesName = "Venomoth"
+cryID = ExtResource("3_sxhja")
+natDexNum = 49
+height = 1.5
+weight = 12.5
+description = "Venomoth are nocturnal--they are only
+active at night. Their favorite prey are
+insects that gather around streetlights,
+attracted by the light in the darkness."
+bodyColor = 6
+frontNormal = ExtResource("6_r48gu")
+frontShiny = ExtResource("7_vk8wh")
+backNormal = ExtResource("1_spfmd")
+backShiny = ExtResource("2_tqapt")
+icon = ExtResource("8_6yjqv")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_57a6o")]([SubResource("Resource_kx5g0"), SubResource("Resource_s1lcf"), SubResource("Resource_mvpb1"), SubResource("Resource_n73qv"), SubResource("Resource_tmefy"), SubResource("Resource_8hyhy"), SubResource("Resource_lrmhv"), SubResource("Resource_26yd4"), SubResource("Resource_br8lp"), SubResource("Resource_oeuy6"), SubResource("Resource_qc0s6"), SubResource("Resource_2efni"), SubResource("Resource_6te2b"), SubResource("Resource_aemm0"), SubResource("Resource_31fnl")])

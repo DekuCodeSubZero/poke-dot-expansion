@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bflk0ncg7t8bs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_grpht"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_gb1df"]
+
+[sub_resource type="Resource" id="Resource_bxvbw"]
+script = ExtResource("1_grpht")
+moveEffect = 11
+onSide = true
+efectosAleatorios = Array[int]([5, 2, 1])
+
+[resource]
+script = ExtResource("2_gb1df")
+id = 905
+moveName = "G-Max Befuddle"
+description = "G-Max Butterfree attack.
+Poison/paralyze/sleep foes."
+effect = 255
+type = 7
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_grpht")]([SubResource("Resource_bxvbw")])

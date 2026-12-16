@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2u8deckyp8qe"]
+
+[ext_resource type="Texture2D" uid="uid://bmb3bdqva7rig" path="res://graphics/pokemon/kyurem/white/back.png" id="1_lawhm"]
+[ext_resource type="Texture2D" uid="uid://coj5t1pryifdk" path="res://graphics/pokemon/kyurem/white/back_shiny.png" id="2_fok4s"]
+[ext_resource type="AudioStream" uid="uid://bnorfliesjswl" path="res://sfx/se/cries/kyurem_white.wav" id="3_np4mt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2nbck"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fuvm6"]
+[ext_resource type="Texture2D" uid="uid://3v510uwwo3rh" path="res://graphics/pokemon/kyurem/white/front.png" id="6_d8wvj"]
+[ext_resource type="Texture2D" uid="uid://cef723veb05iq" path="res://graphics/pokemon/kyurem/white/front_shiny.png" id="7_ss2to"]
+[ext_resource type="Texture2D" uid="uid://jjj3ilvwfg5q" path="res://graphics/pokemon/kyurem/white/icon.png" id="8_cotm7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_obpjm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6l581"]
+
+[sub_resource type="Resource" id="Resource_wjglu"]
+script = ExtResource("9_obpjm")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_uvnxm"]
+script = ExtResource("9_obpjm")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_t74fl"]
+script = ExtResource("9_obpjm")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_7hi75"]
+script = ExtResource("9_obpjm")
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_1los5"]
+script = ExtResource("9_obpjm")
+nivel = 8
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_d6el6"]
+script = ExtResource("9_obpjm")
+nivel = 16
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_1lsne"]
+script = ExtResource("9_obpjm")
+nivel = 24
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_dmnkg"]
+script = ExtResource("9_obpjm")
+nivel = 32
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_7wvn5"]
+script = ExtResource("9_obpjm")
+nivel = 40
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_dl5bk"]
+script = ExtResource("9_obpjm")
+nivel = 48
+moveID = 558
+
+[sub_resource type="Resource" id="Resource_fvttd"]
+script = ExtResource("9_obpjm")
+nivel = 56
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_lodg1"]
+script = ExtResource("9_obpjm")
+nivel = 64
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_a57hk"]
+script = ExtResource("9_obpjm")
+nivel = 72
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_gino3"]
+script = ExtResource("9_obpjm")
+nivel = 80
+moveID = 554
+
+[sub_resource type="Resource" id="Resource_x5v2u"]
+script = ExtResource("9_obpjm")
+nivel = 88
+moveID = 329
+
+[resource]
+script = ExtResource("10_6l581")
+id = 1104
+baseHP = 125
+baseAttack = 120
+baseDefense = 90
+baseSpeed = 95
+baseSpAttack = 170
+baseSpDefense = 100
+types = Array[int]([17, 16])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([163, 0, 0])
+categoryName = "Boundary"
+speciesName = "Kyurem"
+cryID = ExtResource("3_np4mt")
+natDexNum = 646
+height = 3.6
+weight = 325.0
+description = "The sameness of Reshiram's and
+Kyurem's genes allowed Kyurem to
+absorb Reshiram. Kyurem can now use the
+power of both fire and ice."
+bodyColor = 7
+frontNormal = ExtResource("6_d8wvj")
+frontShiny = ExtResource("7_ss2to")
+backNormal = ExtResource("1_lawhm")
+backShiny = ExtResource("2_fok4s")
+icon = ExtResource("8_cotm7")
+levelUpLearnset = Array[ExtResource("9_obpjm")]([SubResource("Resource_wjglu"), SubResource("Resource_uvnxm"), SubResource("Resource_t74fl"), SubResource("Resource_7hi75"), SubResource("Resource_1los5"), SubResource("Resource_d6el6"), SubResource("Resource_1lsne"), SubResource("Resource_dmnkg"), SubResource("Resource_7wvn5"), SubResource("Resource_dl5bk"), SubResource("Resource_fvttd"), SubResource("Resource_lodg1"), SubResource("Resource_a57hk"), SubResource("Resource_gino3"), SubResource("Resource_x5v2u")])
+formSpeciesIDTable = Array[int]([646, 1104, 1105])
+isRestrictedLegendary = true
+cannotBeTraded = true
+isFrontierBanned = true

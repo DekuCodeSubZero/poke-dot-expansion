@@ -1,0 +1,97 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bk27rye20r24f"]
+
+[ext_resource type="Texture2D" uid="uid://dkqoc3a8ox60b" path="res://graphics/pokemon/happiny/back.png" id="1_t4ekc"]
+[ext_resource type="Texture2D" uid="uid://bfcf6u5k65ui3" path="res://graphics/pokemon/happiny/back_shiny.png" id="2_ki538"]
+[ext_resource type="AudioStream" uid="uid://cxrgn6ml8xy17" path="res://sfx/se/cries/happiny.wav" id="3_gngxh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rv5x3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xd4he"]
+[ext_resource type="Texture2D" uid="uid://bonqhtu6w25ag" path="res://graphics/pokemon/happiny/front.png" id="6_8dy4c"]
+[ext_resource type="Texture2D" uid="uid://8s7ncxmajvjv" path="res://graphics/pokemon/happiny/front_shiny.png" id="7_dcfi3"]
+[ext_resource type="Texture2D" uid="uid://ckewsyateeiig" path="res://graphics/pokemon/happiny/icon.png" id="8_axv1e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w1gak"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2wy24"]
+
+[sub_resource type="Resource" id="Resource_a3iht"]
+script = ExtResource("4_rv5x3")
+metodo = 1
+especieDestino = 113
+
+[sub_resource type="Resource" id="Resource_va25x"]
+script = ExtResource("4_rv5x3")
+metodo = 3
+param = 237
+especieDestino = 113
+
+[sub_resource type="Resource" id="Resource_k1lvb"]
+script = ExtResource("9_w1gak")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_b06t3"]
+script = ExtResource("9_w1gak")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_ec5bf"]
+script = ExtResource("9_w1gak")
+nivel = 4
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_y02ml"]
+script = ExtResource("9_w1gak")
+nivel = 8
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_tskbg"]
+script = ExtResource("9_w1gak")
+nivel = 12
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_ycy0k"]
+script = ExtResource("9_w1gak")
+nivel = 16
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_bylhh"]
+script = ExtResource("9_w1gak")
+nivel = 20
+moveID = 204
+
+[resource]
+script = ExtResource("10_2wy24")
+id = 440
+baseHP = 100
+baseAttack = 5
+baseDefense = 5
+baseSpeed = 30
+baseSpAttack = 15
+baseSpDefense = 65
+types = Array[int]([1, 1])
+catchRate = 130
+evYieldHP = 1
+itemRare = 237
+genderRatio = 254
+eggCycles = 40
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([30, 32, 132])
+categoryName = "Playhouse"
+speciesName = "Happiny"
+cryID = ExtResource("3_gngxh")
+natDexNum = 440
+height = 0.6
+weight = 24.4
+description = "It carries a round white rock in its
+belly pouch. If it gets along well with
+someone, it will sometimes give that
+person the rock."
+bodyColor = 9
+frontNormal = ExtResource("6_8dy4c")
+frontShiny = ExtResource("7_dcfi3")
+backNormal = ExtResource("1_t4ekc")
+backShiny = ExtResource("2_ki538")
+icon = ExtResource("8_axv1e")
+frontPicYOffset = 12
+backPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_w1gak")]([SubResource("Resource_k1lvb"), SubResource("Resource_b06t3"), SubResource("Resource_ec5bf"), SubResource("Resource_y02ml"), SubResource("Resource_tskbg"), SubResource("Resource_ycy0k"), SubResource("Resource_bylhh")])
+evolutions = Array[ExtResource("4_rv5x3")]([SubResource("Resource_a3iht"), SubResource("Resource_va25x")])

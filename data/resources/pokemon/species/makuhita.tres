@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dag02nsrs58rn"]
+
+[ext_resource type="Texture2D" uid="uid://bcspxnpwsivaa" path="res://graphics/pokemon/makuhita/back.png" id="1_ovru1"]
+[ext_resource type="Texture2D" uid="uid://cotldb08el7tg" path="res://graphics/pokemon/makuhita/back_shiny.png" id="2_32ia5"]
+[ext_resource type="AudioStream" uid="uid://bdss6rr51uge4" path="res://sfx/se/cries/makuhita.wav" id="3_4yqof"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_egdtv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3xwjm"]
+[ext_resource type="Texture2D" uid="uid://chwy27w6hwmtu" path="res://graphics/pokemon/makuhita/front.png" id="6_7dndn"]
+[ext_resource type="Texture2D" uid="uid://bo4qnhd07bvhe" path="res://graphics/pokemon/makuhita/front_shiny.png" id="7_4e27s"]
+[ext_resource type="Texture2D" uid="uid://3qwkxrregrwc" path="res://graphics/pokemon/makuhita/icon.png" id="8_j4kbg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_50268"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jicou"]
+
+[sub_resource type="Resource" id="Resource_of26s"]
+script = ExtResource("4_egdtv")
+metodo = 1
+param = 24
+especieDestino = 297
+
+[sub_resource type="Resource" id="Resource_2ktty"]
+script = ExtResource("9_50268")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ck8f2"]
+script = ExtResource("9_50268")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_xmb0f"]
+script = ExtResource("9_50268")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_d8iqm"]
+script = ExtResource("9_50268")
+nivel = 7
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_bem1m"]
+script = ExtResource("9_50268")
+nivel = 10
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_ec8fi"]
+script = ExtResource("9_50268")
+nivel = 13
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_xolrn"]
+script = ExtResource("9_50268")
+nivel = 16
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_i13ow"]
+script = ExtResource("9_50268")
+nivel = 19
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_2g6as"]
+script = ExtResource("9_50268")
+nivel = 22
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_wytjp"]
+script = ExtResource("9_50268")
+nivel = 25
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_l0xii"]
+script = ExtResource("9_50268")
+nivel = 28
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_tbae1"]
+script = ExtResource("9_50268")
+nivel = 31
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_dvtg2"]
+script = ExtResource("9_50268")
+nivel = 34
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_qg6uk"]
+script = ExtResource("9_50268")
+nivel = 37
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_68dll"]
+script = ExtResource("9_50268")
+nivel = 40
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_foeg1"]
+script = ExtResource("9_50268")
+nivel = 43
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_idokr"]
+script = ExtResource("9_50268")
+nivel = 46
+moveID = 484
+
+[resource]
+script = ExtResource("10_jicou")
+id = 296
+baseHP = 72
+baseAttack = 60
+baseDefense = 30
+baseSpeed = 25
+baseSpAttack = 20
+baseSpDefense = 30
+types = Array[int]([2, 2])
+catchRate = 180
+evYieldHP = 1
+itemRare = 431
+genderRatio = 63
+eggCycles = 20
+growthRate = 2
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([47, 62, 125])
+categoryName = "Guts"
+speciesName = "Makuhita"
+cryID = ExtResource("3_4yqof")
+natDexNum = 296
+height = 1.0
+weight = 86.4
+description = "It loves to toughen up its body above all
+else. If you hear quaking rumbles in a cave,
+it is the sound of Makuhita undertaking
+strenuous training."
+bodyColor = 2
+frontNormal = ExtResource("6_7dndn")
+frontShiny = ExtResource("7_4e27s")
+backNormal = ExtResource("1_ovru1")
+backShiny = ExtResource("2_32ia5")
+icon = ExtResource("8_j4kbg")
+levelUpLearnset = Array[ExtResource("9_50268")]([SubResource("Resource_2ktty"), SubResource("Resource_ck8f2"), SubResource("Resource_xmb0f"), SubResource("Resource_d8iqm"), SubResource("Resource_bem1m"), SubResource("Resource_ec8fi"), SubResource("Resource_xolrn"), SubResource("Resource_i13ow"), SubResource("Resource_2g6as"), SubResource("Resource_wytjp"), SubResource("Resource_l0xii"), SubResource("Resource_tbae1"), SubResource("Resource_dvtg2"), SubResource("Resource_qg6uk"), SubResource("Resource_68dll"), SubResource("Resource_foeg1"), SubResource("Resource_idokr")])
+evolutions = Array[ExtResource("4_egdtv")]([SubResource("Resource_of26s")])

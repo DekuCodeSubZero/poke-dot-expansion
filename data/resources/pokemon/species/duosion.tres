@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dahgvlxdd38rk"]
+
+[ext_resource type="Texture2D" uid="uid://d1bel04fpmbqc" path="res://graphics/pokemon/duosion/back.png" id="1_ecr16"]
+[ext_resource type="Texture2D" uid="uid://delrunkds53e7" path="res://graphics/pokemon/duosion/back_shiny.png" id="2_om4ne"]
+[ext_resource type="AudioStream" uid="uid://cxn282d73go2s" path="res://sfx/se/cries/duosion.wav" id="3_7xmox"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o2vv5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ovsxo"]
+[ext_resource type="Texture2D" uid="uid://d14dhbgjjha8d" path="res://graphics/pokemon/duosion/front.png" id="6_gkeof"]
+[ext_resource type="Texture2D" uid="uid://c6ngvvutv5ewv" path="res://graphics/pokemon/duosion/front_shiny.png" id="7_okwo1"]
+[ext_resource type="Texture2D" uid="uid://wtrrpykno5uy" path="res://graphics/pokemon/duosion/icon.png" id="8_nb5yw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_72dyh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_64mb2"]
+
+[sub_resource type="Resource" id="Resource_ldfjl"]
+script = ExtResource("4_o2vv5")
+metodo = 1
+param = 41
+especieDestino = 579
+
+[sub_resource type="Resource" id="Resource_w3nxp"]
+script = ExtResource("9_72dyh")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_anwur"]
+script = ExtResource("9_72dyh")
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_cvpa1"]
+script = ExtResource("9_72dyh")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_6awr7"]
+script = ExtResource("9_72dyh")
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_pjtkg"]
+script = ExtResource("9_72dyh")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_qeg6k"]
+script = ExtResource("9_72dyh")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_e6vmk"]
+script = ExtResource("9_72dyh")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_7h7ug"]
+script = ExtResource("9_72dyh")
+nivel = 24
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_suoqs"]
+script = ExtResource("9_72dyh")
+nivel = 24
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_8n02t"]
+script = ExtResource("9_72dyh")
+nivel = 28
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_g8bfo"]
+script = ExtResource("9_72dyh")
+nivel = 35
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_gp5r8"]
+script = ExtResource("9_72dyh")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_g7m7s"]
+script = ExtResource("9_72dyh")
+nivel = 46
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_7ktvg"]
+script = ExtResource("9_72dyh")
+nivel = 52
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_iqbmo"]
+script = ExtResource("9_72dyh")
+nivel = 58
+moveID = 472
+
+[resource]
+script = ExtResource("10_64mb2")
+id = 578
+baseHP = 65
+baseAttack = 40
+baseDefense = 50
+baseSpeed = 30
+baseSpAttack = 125
+baseSpDefense = 60
+types = Array[int]([15, 15])
+catchRate = 100
+expYield = 130
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([142, 98, 144])
+categoryName = "Mitosis"
+speciesName = "Duosion"
+cryID = ExtResource("3_7xmox")
+natDexNum = 578
+height = 0.6
+weight = 8.0
+description = "When their brains, now divided in two,
+are thinking the same thoughts,
+these Pokémon exhibit their maximized
+psychic power."
+bodyColor = 3
+frontNormal = ExtResource("6_gkeof")
+frontShiny = ExtResource("7_okwo1")
+backNormal = ExtResource("1_ecr16")
+backShiny = ExtResource("2_om4ne")
+icon = ExtResource("8_nb5yw")
+frontPicYOffset = 12
+backPicYOffset = 13
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_72dyh")]([SubResource("Resource_w3nxp"), SubResource("Resource_anwur"), SubResource("Resource_cvpa1"), SubResource("Resource_6awr7"), SubResource("Resource_pjtkg"), SubResource("Resource_qeg6k"), SubResource("Resource_e6vmk"), SubResource("Resource_7h7ug"), SubResource("Resource_suoqs"), SubResource("Resource_8n02t"), SubResource("Resource_g8bfo"), SubResource("Resource_gp5r8"), SubResource("Resource_g7m7s"), SubResource("Resource_7ktvg"), SubResource("Resource_iqbmo")])
+evolutions = Array[ExtResource("4_o2vv5")]([SubResource("Resource_ldfjl")])

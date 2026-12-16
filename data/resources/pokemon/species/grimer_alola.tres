@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://r6vxx7ev118w"]
+
+[ext_resource type="Texture2D" uid="uid://cv3hkchnfgvw5" path="res://graphics/pokemon/grimer/alola/back.png" id="1_alt52"]
+[ext_resource type="Texture2D" uid="uid://d0txgh2nnaif7" path="res://graphics/pokemon/grimer/alola/back_shiny.png" id="2_yvmr6"]
+[ext_resource type="AudioStream" uid="uid://chw7505h2bquw" path="res://sfx/se/cries/grimer.wav" id="3_uw840"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k1rgn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nor0q"]
+[ext_resource type="Texture2D" uid="uid://8qsmu8qief0s" path="res://graphics/pokemon/grimer/alola/front.png" id="6_v07re"]
+[ext_resource type="Texture2D" uid="uid://c50r0sh2wjohh" path="res://graphics/pokemon/grimer/alola/front_shiny.png" id="7_c575g"]
+[ext_resource type="Texture2D" uid="uid://bvpej0ljq051n" path="res://graphics/pokemon/grimer/alola/icon.png" id="8_lfkdv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wpolq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4hyh2"]
+
+[sub_resource type="Resource" id="Resource_iijcm"]
+script = ExtResource("4_k1rgn")
+metodo = 1
+param = 38
+especieDestino = 971
+
+[sub_resource type="Resource" id="Resource_37q2k"]
+script = ExtResource("9_wpolq")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_lj44f"]
+script = ExtResource("9_wpolq")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_sthmo"]
+script = ExtResource("9_wpolq")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_us47u"]
+script = ExtResource("9_wpolq")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sf0i2"]
+script = ExtResource("9_wpolq")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_4xv7n"]
+script = ExtResource("9_wpolq")
+nivel = 15
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_2irue"]
+script = ExtResource("9_wpolq")
+nivel = 18
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_tvhuc"]
+script = ExtResource("9_wpolq")
+nivel = 21
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_s7hy5"]
+script = ExtResource("9_wpolq")
+nivel = 26
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_ro5hu"]
+script = ExtResource("9_wpolq")
+nivel = 29
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_qklas"]
+script = ExtResource("9_wpolq")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_yq8bg"]
+script = ExtResource("9_wpolq")
+nivel = 37
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_shdl8"]
+script = ExtResource("9_wpolq")
+nivel = 40
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_dg7gi"]
+script = ExtResource("9_wpolq")
+nivel = 43
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_u5ou0"]
+script = ExtResource("9_wpolq")
+nivel = 46
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_02pnj"]
+script = ExtResource("9_wpolq")
+nivel = 48
+moveID = 262
+
+[resource]
+script = ExtResource("10_4hyh2")
+id = 970
+baseHP = 80
+baseAttack = 80
+baseDefense = 50
+baseSpeed = 25
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([4, 18])
+catchRate = 190
+expYield = 65
+evYieldHP = 1
+itemRare = 487
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([143, 82, 223])
+categoryName = "Sludge"
+speciesName = "Grimer"
+cryID = ExtResource("3_uw840")
+natDexNum = 88
+height = 0.7
+weight = 42.0
+description = "There are a hundred or so of them living
+in Alola's waste-disposal site. They're all
+hard workers who eat a lot of trash. Grimer
+seems to relish any and all kinds of trash."
+bodyColor = 3
+frontNormal = ExtResource("6_v07re")
+frontShiny = ExtResource("7_c575g")
+backNormal = ExtResource("1_alt52")
+backShiny = ExtResource("2_yvmr6")
+icon = ExtResource("8_lfkdv")
+frontPicYOffset = 11
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_wpolq")]([SubResource("Resource_37q2k"), SubResource("Resource_lj44f"), SubResource("Resource_sthmo"), SubResource("Resource_us47u"), SubResource("Resource_sf0i2"), SubResource("Resource_4xv7n"), SubResource("Resource_2irue"), SubResource("Resource_tvhuc"), SubResource("Resource_s7hy5"), SubResource("Resource_ro5hu"), SubResource("Resource_qklas"), SubResource("Resource_yq8bg"), SubResource("Resource_shdl8"), SubResource("Resource_dg7gi"), SubResource("Resource_u5ou0"), SubResource("Resource_02pnj")])
+evolutions = Array[ExtResource("4_k1rgn")]([SubResource("Resource_iijcm")])
+formSpeciesIDTable = Array[int]([88, 970])
+isAlolanForm = true

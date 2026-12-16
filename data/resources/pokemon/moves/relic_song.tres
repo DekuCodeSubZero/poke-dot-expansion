@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://17l1str5vqw8"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0vtxn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jov52"]
+
+[sub_resource type="Resource" id="Resource_23nmw"]
+script = ExtResource("1_0vtxn")
+moveEffect = 1
+chance = 10
+
+[resource]
+script = ExtResource("2_jov52")
+id = 547
+moveName = "Relic Song"
+description = "Attacks with an ancient
+song. May induce sleep."
+type = 1
+category = 2
+power = 75
+target = 4
+pp = 10
+soundMove = true
+ignoresSubstitute = true
+metronomeBanned = true
+argStatus = 1
+additionalEffects = Array[ExtResource("1_0vtxn")]([SubResource("Resource_23nmw")])

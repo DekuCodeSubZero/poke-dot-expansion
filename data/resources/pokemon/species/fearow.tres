@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dh0uu8n2vtphn"]
+
+[ext_resource type="Texture2D" uid="uid://b506girjdqk0h" path="res://graphics/pokemon/fearow/back.png" id="1_lyils"]
+[ext_resource type="Texture2D" uid="uid://d2mg3ikmublw5" path="res://graphics/pokemon/fearow/back_shiny.png" id="2_nmvfe"]
+[ext_resource type="AudioStream" uid="uid://cwtdq10xhkvjr" path="res://sfx/se/cries/fearow.wav" id="3_exkwv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xykdq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t8370"]
+[ext_resource type="Texture2D" uid="uid://bxj04gtsuqhvw" path="res://graphics/pokemon/fearow/front.png" id="6_mujct"]
+[ext_resource type="Texture2D" uid="uid://dj7qqhewl7p7o" path="res://graphics/pokemon/fearow/front_shiny.png" id="7_6l4vj"]
+[ext_resource type="Texture2D" uid="uid://m8trv0hnxa78" path="res://graphics/pokemon/fearow/icon.png" id="8_5g2j6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2d5e7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8qcju"]
+
+[sub_resource type="Resource" id="Resource_xn262"]
+script = ExtResource("9_2d5e7")
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_novmc"]
+script = ExtResource("9_2d5e7")
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_gst72"]
+script = ExtResource("9_2d5e7")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_sqx0d"]
+script = ExtResource("9_2d5e7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_hcqct"]
+script = ExtResource("9_2d5e7")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hipw5"]
+script = ExtResource("9_2d5e7")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_0ioxk"]
+script = ExtResource("9_2d5e7")
+nivel = 8
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_b0xfl"]
+script = ExtResource("9_2d5e7")
+nivel = 11
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_a7wc0"]
+script = ExtResource("9_2d5e7")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_ps11p"]
+script = ExtResource("9_2d5e7")
+nivel = 18
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_j5bfl"]
+script = ExtResource("9_2d5e7")
+nivel = 23
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_1mug2"]
+script = ExtResource("9_2d5e7")
+nivel = 27
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ig3fv"]
+script = ExtResource("9_2d5e7")
+nivel = 32
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_2tix1"]
+script = ExtResource("9_2d5e7")
+nivel = 36
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_82gy1"]
+script = ExtResource("9_2d5e7")
+nivel = 41
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_4drpb"]
+script = ExtResource("9_2d5e7")
+nivel = 45
+moveID = 529
+
+[resource]
+script = ExtResource("10_8qcju")
+id = 22
+baseHP = 65
+baseAttack = 90
+baseDefense = 65
+baseSpeed = 100
+baseSpAttack = 61
+baseSpDefense = 61
+types = Array[int]([1, 3])
+catchRate = 90
+evYieldSpeed = 2
+itemRare = 434
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 0, 97])
+categoryName = "Beak"
+speciesName = "Fearow"
+cryID = ExtResource("3_exkwv")
+natDexNum = 22
+height = 1.2
+weight = 38.0
+description = "Its long neck and elongated beak are
+ideal for catching prey in soil or water.
+It deftly moves this extended and skinny
+beak to pluck prey."
+bodyColor = 5
+frontNormal = ExtResource("6_mujct")
+frontShiny = ExtResource("7_6l4vj")
+backNormal = ExtResource("1_lyils")
+backShiny = ExtResource("2_nmvfe")
+icon = ExtResource("8_5g2j6")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_2d5e7")]([SubResource("Resource_xn262"), SubResource("Resource_novmc"), SubResource("Resource_gst72"), SubResource("Resource_sqx0d"), SubResource("Resource_hcqct"), SubResource("Resource_hipw5"), SubResource("Resource_0ioxk"), SubResource("Resource_b0xfl"), SubResource("Resource_a7wc0"), SubResource("Resource_ps11p"), SubResource("Resource_j5bfl"), SubResource("Resource_1mug2"), SubResource("Resource_ig3fv"), SubResource("Resource_2tix1"), SubResource("Resource_82gy1"), SubResource("Resource_4drpb")])

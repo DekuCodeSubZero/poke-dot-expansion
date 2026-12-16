@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4q0rp8ik6c88"]
+
+[ext_resource type="Texture2D" uid="uid://ca4fkk1l8ljob" path="res://graphics/pokemon/dewgong/back.png" id="1_7c4o7"]
+[ext_resource type="Texture2D" uid="uid://b6flgsji8nfu8" path="res://graphics/pokemon/dewgong/back_shiny.png" id="2_jeb1u"]
+[ext_resource type="AudioStream" uid="uid://d4c70bm2lthkl" path="res://sfx/se/cries/dewgong.wav" id="3_5yvgv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nc7ho"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_igsht"]
+[ext_resource type="Texture2D" uid="uid://c5q3i2xlpjx1w" path="res://graphics/pokemon/dewgong/front.png" id="6_8monl"]
+[ext_resource type="Texture2D" uid="uid://dhnwm2wkjb8jh" path="res://graphics/pokemon/dewgong/front_shiny.png" id="7_chowg"]
+[ext_resource type="Texture2D" uid="uid://cn3deiffodud1" path="res://graphics/pokemon/dewgong/icon.png" id="8_8ajn6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0bqji"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nbr5s"]
+
+[sub_resource type="Resource" id="Resource_5vfn8"]
+script = ExtResource("9_0bqji")
+nivel = 0
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_unk0i"]
+script = ExtResource("9_0bqji")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_8vri6"]
+script = ExtResource("9_0bqji")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_d7cq7"]
+script = ExtResource("9_0bqji")
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_i68dg"]
+script = ExtResource("9_0bqji")
+nivel = 13
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_gj4n2"]
+script = ExtResource("9_0bqji")
+nivel = 17
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_v1c2s"]
+script = ExtResource("9_0bqji")
+nivel = 21
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_q80bg"]
+script = ExtResource("9_0bqji")
+nivel = 23
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_4kvcs"]
+script = ExtResource("9_0bqji")
+nivel = 27
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_c816b"]
+script = ExtResource("9_0bqji")
+nivel = 31
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_b4lea"]
+script = ExtResource("9_0bqji")
+nivel = 33
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_brvh6"]
+script = ExtResource("9_0bqji")
+nivel = 39
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ku68x"]
+script = ExtResource("9_0bqji")
+nivel = 45
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_1756n"]
+script = ExtResource("9_0bqji")
+nivel = 49
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_ibed3"]
+script = ExtResource("9_0bqji")
+nivel = 55
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_d5rg7"]
+script = ExtResource("9_0bqji")
+nivel = 61
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_qbm25"]
+script = ExtResource("9_0bqji")
+nivel = 65
+moveID = 809
+
+[resource]
+script = ExtResource("10_nbr5s")
+id = 87
+baseHP = 90
+baseAttack = 70
+baseDefense = 80
+baseSpeed = 70
+baseSpDefense = 95
+types = Array[int]([12, 16])
+catchRate = 75
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([47, 93, 115])
+categoryName = "Sea Lion"
+speciesName = "Dewgong"
+cryID = ExtResource("3_5yvgv")
+natDexNum = 87
+height = 1.7
+weight = 120.0
+description = "It loves to snooze on bitterly cold ice.
+The sight of this Pokémon sleeping on
+a glacier was mistakenly thought to be
+a mermaid by a mariner long ago."
+bodyColor = 8
+frontNormal = ExtResource("6_8monl")
+frontShiny = ExtResource("7_chowg")
+backNormal = ExtResource("1_7c4o7")
+backShiny = ExtResource("2_jeb1u")
+icon = ExtResource("8_8ajn6")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_0bqji")]([SubResource("Resource_5vfn8"), SubResource("Resource_unk0i"), SubResource("Resource_8vri6"), SubResource("Resource_d7cq7"), SubResource("Resource_i68dg"), SubResource("Resource_gj4n2"), SubResource("Resource_v1c2s"), SubResource("Resource_q80bg"), SubResource("Resource_4kvcs"), SubResource("Resource_c816b"), SubResource("Resource_b4lea"), SubResource("Resource_brvh6"), SubResource("Resource_ku68x"), SubResource("Resource_1756n"), SubResource("Resource_ibed3"), SubResource("Resource_d5rg7"), SubResource("Resource_qbm25")])

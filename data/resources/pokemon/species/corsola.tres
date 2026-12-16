@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bl0k1pfrop4na"]
+
+[ext_resource type="Texture2D" uid="uid://dte8fx48wbbpy" path="res://graphics/pokemon/corsola/back.png" id="1_dsg1e"]
+[ext_resource type="Texture2D" uid="uid://wsqcwdx5g1sm" path="res://graphics/pokemon/corsola/back_shiny.png" id="2_w6stq"]
+[ext_resource type="AudioStream" uid="uid://53i5av0ffkr2" path="res://sfx/se/cries/corsola.wav" id="3_tl6y2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mk4pu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rm1uh"]
+[ext_resource type="Texture2D" uid="uid://brtw4a1msicq2" path="res://graphics/pokemon/corsola/front.png" id="6_x56wx"]
+[ext_resource type="Texture2D" uid="uid://bgcc5yvtbg4qy" path="res://graphics/pokemon/corsola/front_shiny.png" id="7_6gf3w"]
+[ext_resource type="Texture2D" uid="uid://dq4ylgwvo55ub" path="res://graphics/pokemon/corsola/icon.png" id="8_oqvps"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_udqvh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_14qon"]
+
+[sub_resource type="Resource" id="Resource_5yp8r"]
+script = ExtResource("9_udqvh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kqids"]
+script = ExtResource("9_udqvh")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ngyom"]
+script = ExtResource("9_udqvh")
+nivel = 5
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_tw2mq"]
+script = ExtResource("9_udqvh")
+nivel = 10
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_ohepe"]
+script = ExtResource("9_udqvh")
+nivel = 15
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_7gp7i"]
+script = ExtResource("9_udqvh")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ek7bb"]
+script = ExtResource("9_udqvh")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_674ox"]
+script = ExtResource("9_udqvh")
+nivel = 30
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_bw2l4"]
+script = ExtResource("9_udqvh")
+nivel = 35
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_4w3sn"]
+script = ExtResource("9_udqvh")
+nivel = 40
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_0qmpt"]
+script = ExtResource("9_udqvh")
+nivel = 45
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_7eqns"]
+script = ExtResource("9_udqvh")
+nivel = 50
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_1mn4t"]
+script = ExtResource("9_udqvh")
+nivel = 55
+moveID = 243
+
+[resource]
+script = ExtResource("10_14qon")
+id = 222
+baseAttack = 55
+baseSpeed = 35
+baseSpAttack = 65
+types = Array[int]([12, 6])
+catchRate = 60
+expYield = 144
+evYieldDefense = 1
+evYieldSpDefense = 1
+itemRare = 457
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([55, 30, 144])
+categoryName = "Coral"
+speciesName = "Corsola"
+cryID = ExtResource("3_tl6y2")
+natDexNum = 222
+height = 0.6
+weight = 5.0
+description = "Corsola live in warm southern seas.
+If the sea becomes polluted, the beautiful
+coral stalks become discolored and crumble
+away in tatters."
+bodyColor = 9
+frontNormal = ExtResource("6_x56wx")
+frontShiny = ExtResource("7_6gf3w")
+backNormal = ExtResource("1_dsg1e")
+backShiny = ExtResource("2_w6stq")
+icon = ExtResource("8_oqvps")
+frontPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_udqvh")]([SubResource("Resource_5yp8r"), SubResource("Resource_kqids"), SubResource("Resource_ngyom"), SubResource("Resource_tw2mq"), SubResource("Resource_ohepe"), SubResource("Resource_7gp7i"), SubResource("Resource_ek7bb"), SubResource("Resource_674ox"), SubResource("Resource_bw2l4"), SubResource("Resource_4w3sn"), SubResource("Resource_0qmpt"), SubResource("Resource_7eqns"), SubResource("Resource_1mn4t")])
+formSpeciesIDTable = Array[int]([222, 986])

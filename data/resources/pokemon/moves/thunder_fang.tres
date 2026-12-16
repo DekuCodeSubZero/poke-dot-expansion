@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bknajy5nc6r0u"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_pwkxm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0rtrm"]
+
+[sub_resource type="Resource" id="Resource_idwpk"]
+script = ExtResource("1_pwkxm")
+moveEffect = 5
+chance = 10
+
+[sub_resource type="Resource" id="Resource_u32m0"]
+script = ExtResource("1_pwkxm")
+moveEffect = 9
+chance = 10
+
+[resource]
+script = ExtResource("2_0rtrm")
+id = 422
+moveName = "Thunder Fang"
+description = "May cause flinching or
+leave the foe paralyzed."
+type = 14
+power = 65
+accuracy = 95
+pp = 15
+makesContact = true
+bitingMove = true
+additionalEffects = Array[ExtResource("1_pwkxm")]([SubResource("Resource_idwpk"), SubResource("Resource_u32m0")])

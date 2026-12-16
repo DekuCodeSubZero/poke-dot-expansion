@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dhldc5yeopssv"]
+
+[ext_resource type="Texture2D" uid="uid://dnva51v3gjvrw" path="res://graphics/pokemon/crabominable/back.png" id="1_87geq"]
+[ext_resource type="Texture2D" uid="uid://dtxj2sl0ypy4x" path="res://graphics/pokemon/crabominable/back_shiny.png" id="2_rbcf6"]
+[ext_resource type="AudioStream" uid="uid://cgech6de556u3" path="res://sfx/se/cries/crabominable.wav" id="3_u4htg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n1ja3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dw6a3"]
+[ext_resource type="Texture2D" uid="uid://bqagb7h8gvrwr" path="res://graphics/pokemon/crabominable/front.png" id="6_j7n2f"]
+[ext_resource type="Texture2D" uid="uid://jk2v8wu56wuh" path="res://graphics/pokemon/crabominable/front_shiny.png" id="7_b8cjj"]
+[ext_resource type="Texture2D" uid="uid://djswldgve18xo" path="res://graphics/pokemon/crabominable/icon.png" id="8_n3vhp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gh5a4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sd7q3"]
+
+[sub_resource type="Resource" id="Resource_txugv"]
+script = ExtResource("5_dw6a3")
+metodo = 14
+especieDestino = 1563
+item = 867
+
+[sub_resource type="Resource" id="Resource_au28g"]
+script = ExtResource("5_dw6a3")
+metodo = 5
+especieDestino = 740
+
+[sub_resource type="Resource" id="Resource_82mtr"]
+script = ExtResource("5_dw6a3")
+metodo = 7
+especieDestino = 740
+
+[sub_resource type="Resource" id="Resource_4reiw"]
+script = ExtResource("9_gh5a4")
+nivel = 0
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_7uoqw"]
+script = ExtResource("9_gh5a4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4fq0k"]
+script = ExtResource("9_gh5a4")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_1v1f0"]
+script = ExtResource("9_gh5a4")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_ll5kx"]
+script = ExtResource("9_gh5a4")
+nivel = 17
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_pvqx7"]
+script = ExtResource("9_gh5a4")
+nivel = 22
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_21772"]
+script = ExtResource("9_gh5a4")
+nivel = 25
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_hnw76"]
+script = ExtResource("9_gh5a4")
+nivel = 29
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_pepbq"]
+script = ExtResource("9_gh5a4")
+nivel = 33
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_gmdsy"]
+script = ExtResource("9_gh5a4")
+nivel = 37
+moveID = 628
+
+[sub_resource type="Resource" id="Resource_6bpr1"]
+script = ExtResource("9_gh5a4")
+nivel = 42
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_xyjni"]
+script = ExtResource("9_gh5a4")
+nivel = 45
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_gdqay"]
+script = ExtResource("9_gh5a4")
+nivel = 49
+moveID = 370
+
+[resource]
+script = ExtResource("10_sd7q3")
+id = 740
+baseHP = 97
+baseAttack = 132
+baseDefense = 77
+baseSpeed = 43
+baseSpAttack = 62
+baseSpDefense = 67
+types = Array[int]([2, 16])
+catchRate = 60
+expYield = 167
+evYieldAttack = 2
+itemRare = 514
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([52, 89, 83])
+categoryName = "Woolly Crab"
+speciesName = "Crabominable"
+cryID = ExtResource("3_u4htg")
+natDexNum = 740
+height = 1.7
+weight = 180.0
+description = "It aimed for the top but got lost and
+ended up on a snowy mountain. Being forced
+to endure the cold, this Pokémon evolved
+and grew thick fur."
+bodyColor = 8
+frontNormal = ExtResource("6_j7n2f")
+frontShiny = ExtResource("7_b8cjj")
+backNormal = ExtResource("1_87geq")
+backShiny = ExtResource("2_rbcf6")
+icon = ExtResource("8_n3vhp")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_gh5a4")]([SubResource("Resource_4reiw"), SubResource("Resource_7uoqw"), SubResource("Resource_4fq0k"), SubResource("Resource_1v1f0"), SubResource("Resource_ll5kx"), SubResource("Resource_pvqx7"), SubResource("Resource_21772"), SubResource("Resource_hnw76"), SubResource("Resource_pepbq"), SubResource("Resource_gmdsy"), SubResource("Resource_6bpr1"), SubResource("Resource_xyjni"), SubResource("Resource_gdqay")])
+formSpeciesIDTable = Array[int]([740, 1563])
+formChangeTable = Array[ExtResource("5_dw6a3")]([SubResource("Resource_txugv"), SubResource("Resource_au28g"), SubResource("Resource_82mtr")])

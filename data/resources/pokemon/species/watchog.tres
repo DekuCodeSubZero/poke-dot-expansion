@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2eo2gmrjsslf"]
+
+[ext_resource type="Texture2D" uid="uid://djs02456ubmj2" path="res://graphics/pokemon/watchog/back.png" id="1_d85wq"]
+[ext_resource type="Texture2D" uid="uid://drjnnskkuj84o" path="res://graphics/pokemon/watchog/back_shiny.png" id="2_mkq7b"]
+[ext_resource type="AudioStream" uid="uid://cbhvo1bj47a6p" path="res://sfx/se/cries/watchog.wav" id="3_hrqjq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wtvpq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1yq2c"]
+[ext_resource type="Texture2D" uid="uid://dphmdhqscyw0p" path="res://graphics/pokemon/watchog/front.png" id="6_d7ocu"]
+[ext_resource type="Texture2D" uid="uid://cytws1i5f3dn1" path="res://graphics/pokemon/watchog/front_shiny.png" id="7_kn4ay"]
+[ext_resource type="Texture2D" uid="uid://bi4uc0klrfs60" path="res://graphics/pokemon/watchog/icon.png" id="8_xguoj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_202uv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7ge05"]
+
+[sub_resource type="Resource" id="Resource_fspmn"]
+script = ExtResource("9_202uv")
+nivel = 0
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_33i61"]
+script = ExtResource("9_202uv")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_iucgh"]
+script = ExtResource("9_202uv")
+moveID = 563
+
+[sub_resource type="Resource" id="Resource_lqdnv"]
+script = ExtResource("9_202uv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_srke4"]
+script = ExtResource("9_202uv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_6mloi"]
+script = ExtResource("9_202uv")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_cx65g"]
+script = ExtResource("9_202uv")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_sihpy"]
+script = ExtResource("9_202uv")
+nivel = 3
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_nhves"]
+script = ExtResource("9_202uv")
+nivel = 6
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_51emo"]
+script = ExtResource("9_202uv")
+nivel = 8
+moveID = 117
+
+[sub_resource type="Resource" id="Resource_qc271"]
+script = ExtResource("9_202uv")
+nivel = 11
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_uk47e"]
+script = ExtResource("9_202uv")
+nivel = 13
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_pbdlg"]
+script = ExtResource("9_202uv")
+nivel = 16
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_3u3n1"]
+script = ExtResource("9_202uv")
+nivel = 18
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_0lfge"]
+script = ExtResource("9_202uv")
+nivel = 22
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_gye0a"]
+script = ExtResource("9_202uv")
+nivel = 25
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_pr8fe"]
+script = ExtResource("9_202uv")
+nivel = 29
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ujgbn"]
+script = ExtResource("9_202uv")
+nivel = 32
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_garo2"]
+script = ExtResource("9_202uv")
+nivel = 36
+moveID = 158
+
+[sub_resource type="Resource" id="Resource_ktrbx"]
+script = ExtResource("9_202uv")
+nivel = 39
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_f824l"]
+script = ExtResource("9_202uv")
+nivel = 43
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_qk44d"]
+script = ExtResource("9_202uv")
+nivel = 46
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_fs7m8"]
+script = ExtResource("9_202uv")
+nivel = 50
+moveID = 21
+
+[resource]
+script = ExtResource("10_7ge05")
+id = 505
+baseHP = 60
+baseAttack = 85
+baseDefense = 69
+baseSpeed = 77
+baseSpAttack = 60
+baseSpDefense = 69
+types = Array[int]([1, 1])
+expYield = 147
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([35, 51, 148])
+categoryName = "Lookout"
+speciesName = "Watchog"
+cryID = ExtResource("3_hrqjq")
+natDexNum = 505
+height = 1.1
+weight = 27.0
+description = "Using luminescent matter, it makes its
+eyes and body glow and stuns attacking
+opponents. Keen eyesight lets them see
+in the dark."
+bodyColor = 5
+frontNormal = ExtResource("6_d7ocu")
+frontShiny = ExtResource("7_kn4ay")
+backNormal = ExtResource("1_d85wq")
+backShiny = ExtResource("2_mkq7b")
+icon = ExtResource("8_xguoj")
+frontPicYOffset = 2
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_202uv")]([SubResource("Resource_fspmn"), SubResource("Resource_33i61"), SubResource("Resource_iucgh"), SubResource("Resource_lqdnv"), SubResource("Resource_srke4"), SubResource("Resource_6mloi"), SubResource("Resource_cx65g"), SubResource("Resource_sihpy"), SubResource("Resource_nhves"), SubResource("Resource_51emo"), SubResource("Resource_qc271"), SubResource("Resource_uk47e"), SubResource("Resource_pbdlg"), SubResource("Resource_3u3n1"), SubResource("Resource_0lfge"), SubResource("Resource_gye0a"), SubResource("Resource_pr8fe"), SubResource("Resource_ujgbn"), SubResource("Resource_garo2"), SubResource("Resource_ktrbx"), SubResource("Resource_f824l"), SubResource("Resource_qk44d"), SubResource("Resource_fs7m8")])

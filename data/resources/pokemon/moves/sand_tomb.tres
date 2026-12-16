@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cy3go18v7q4jb"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_xltvd"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bq7fx"]
+
+[sub_resource type="Resource" id="Resource_tolx5"]
+script = ExtResource("1_xltvd")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_bq7fx")
+id = 328
+moveName = "Sand Tomb"
+description = "Traps and hurts the foe in
+quicksand for 4 or 5 turns."
+type = 5
+power = 35
+accuracy = 85
+pp = 15
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_xltvd")]([SubResource("Resource_tolx5")])

@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ce8cb74acku2i"]
+
+[ext_resource type="Texture2D" uid="uid://byj5nkp326jmd" path="res://graphics/pokemon/baxcalibur/mega/back.png" id="1_ek4xs"]
+[ext_resource type="Texture2D" uid="uid://cgxf78ritve3n" path="res://graphics/pokemon/baxcalibur/mega/back_shiny.png" id="2_rh82w"]
+[ext_resource type="AudioStream" uid="uid://dk1x26f16r78y" path="res://sfx/se/cries/baxcalibur_mega.wav" id="3_i7jnp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_igatj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_th2yb"]
+[ext_resource type="Texture2D" uid="uid://cashv5as7njbh" path="res://graphics/pokemon/baxcalibur/mega/front.png" id="6_sg1f8"]
+[ext_resource type="Texture2D" uid="uid://u6u8tvk71qic" path="res://graphics/pokemon/baxcalibur/mega/front_shiny.png" id="7_ny3m0"]
+[ext_resource type="Texture2D" uid="uid://co037rcn415c6" path="res://graphics/pokemon/baxcalibur/mega/icon.png" id="8_inubh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wuwnb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mny6i"]
+
+[sub_resource type="Resource" id="Resource_6hu04"]
+script = ExtResource("5_th2yb")
+metodo = 14
+especieDestino = 1568
+item = 871
+
+[sub_resource type="Resource" id="Resource_cpp7n"]
+script = ExtResource("5_th2yb")
+metodo = 5
+especieDestino = 1390
+
+[sub_resource type="Resource" id="Resource_7ov5s"]
+script = ExtResource("5_th2yb")
+metodo = 7
+especieDestino = 1390
+
+[sub_resource type="Resource" id="Resource_bf1yu"]
+script = ExtResource("9_wuwnb")
+nivel = 0
+moveID = 790
+
+[sub_resource type="Resource" id="Resource_0o6ba"]
+script = ExtResource("9_wuwnb")
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_86bra"]
+script = ExtResource("9_wuwnb")
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_5uxyy"]
+script = ExtResource("9_wuwnb")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_rl1si"]
+script = ExtResource("9_wuwnb")
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_2rodn"]
+script = ExtResource("9_wuwnb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_unqgu"]
+script = ExtResource("9_wuwnb")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cc7c2"]
+script = ExtResource("9_wuwnb")
+nivel = 6
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_kv7ds"]
+script = ExtResource("9_wuwnb")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_3ue13"]
+script = ExtResource("9_wuwnb")
+nivel = 18
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_55jax"]
+script = ExtResource("9_wuwnb")
+nivel = 24
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_731jn"]
+script = ExtResource("9_wuwnb")
+nivel = 29
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_u4232"]
+script = ExtResource("9_wuwnb")
+nivel = 35
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_idk8r"]
+script = ExtResource("9_wuwnb")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3o3fc"]
+script = ExtResource("9_wuwnb")
+nivel = 48
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_1xc5x"]
+script = ExtResource("9_wuwnb")
+nivel = 55
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_qx62w"]
+script = ExtResource("9_wuwnb")
+nivel = 62
+moveID = 556
+
+[resource]
+script = ExtResource("10_mny6i")
+id = 1568
+baseHP = 115
+baseAttack = 175
+baseDefense = 117
+baseSpeed = 87
+baseSpAttack = 105
+baseSpDefense = 101
+types = Array[int]([17, 16])
+catchRate = 10
+expYield = 300
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 10])
+abilities = Array[int]([270, 270, 270])
+categoryName = "Ice Dragon"
+speciesName = "Baxcalibur"
+cryID = ExtResource("3_i7jnp")
+natDexNum = 1390
+height = 2.1
+weight = 315.0
+description = "Baxcalibur's dorsal blade has grown even
+more massive thanks to Mega Evolution.
+This Pokémon fires beams from the hilt
+at its solar plexus."
+bodyColor = 1
+frontNormal = ExtResource("6_sg1f8")
+frontShiny = ExtResource("7_ny3m0")
+backNormal = ExtResource("1_ek4xs")
+backShiny = ExtResource("2_rh82w")
+icon = ExtResource("8_inubh")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_wuwnb")]([SubResource("Resource_bf1yu"), SubResource("Resource_0o6ba"), SubResource("Resource_86bra"), SubResource("Resource_5uxyy"), SubResource("Resource_rl1si"), SubResource("Resource_2rodn"), SubResource("Resource_unqgu"), SubResource("Resource_cc7c2"), SubResource("Resource_kv7ds"), SubResource("Resource_3ue13"), SubResource("Resource_55jax"), SubResource("Resource_731jn"), SubResource("Resource_u4232"), SubResource("Resource_idk8r"), SubResource("Resource_3o3fc"), SubResource("Resource_1xc5x"), SubResource("Resource_qx62w")])
+formSpeciesIDTable = Array[int]([1390, 1568])
+formChangeTable = Array[ExtResource("5_th2yb")]([SubResource("Resource_6hu04"), SubResource("Resource_cpp7n"), SubResource("Resource_7ov5s")])
+isMegaEvolution = true

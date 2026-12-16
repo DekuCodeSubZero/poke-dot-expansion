@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://iipy651pekj8"]
+
+[ext_resource type="Texture2D" uid="uid://c3iks5rr6mnha" path="res://graphics/pokemon/sandygast/back.png" id="1_pq4tf"]
+[ext_resource type="Texture2D" uid="uid://dxvm8s8pxadah" path="res://graphics/pokemon/sandygast/back_shiny.png" id="2_k1p0b"]
+[ext_resource type="AudioStream" uid="uid://dh2x5t8sd2rwu" path="res://sfx/se/cries/sandygast.wav" id="3_f5xlj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nrol4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ihe03"]
+[ext_resource type="Texture2D" uid="uid://buh3537kqp2c1" path="res://graphics/pokemon/sandygast/front.png" id="6_najd3"]
+[ext_resource type="Texture2D" uid="uid://c6st8tdsv8qlx" path="res://graphics/pokemon/sandygast/front_shiny.png" id="7_0yyt7"]
+[ext_resource type="Texture2D" uid="uid://duryc8nf3vkyb" path="res://graphics/pokemon/sandygast/icon.png" id="8_jwsim"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_542ra"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8vso1"]
+
+[sub_resource type="Resource" id="Resource_j0vtn"]
+script = ExtResource("4_nrol4")
+metodo = 1
+param = 42
+especieDestino = 770
+
+[sub_resource type="Resource" id="Resource_iyra7"]
+script = ExtResource("9_542ra")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_2iqmp"]
+script = ExtResource("9_542ra")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_pawck"]
+script = ExtResource("9_542ra")
+nivel = 5
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_cj40d"]
+script = ExtResource("9_542ra")
+nivel = 10
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_b6k85"]
+script = ExtResource("9_542ra")
+nivel = 15
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_rs7af"]
+script = ExtResource("9_542ra")
+nivel = 20
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_gf3tv"]
+script = ExtResource("9_542ra")
+nivel = 25
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_7gwvi"]
+script = ExtResource("9_542ra")
+nivel = 30
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_5bb6i"]
+script = ExtResource("9_542ra")
+nivel = 35
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_wj1t2"]
+script = ExtResource("9_542ra")
+nivel = 40
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_7f35c"]
+script = ExtResource("9_542ra")
+nivel = 45
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_7bg2o"]
+script = ExtResource("9_542ra")
+nivel = 50
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_et068"]
+script = ExtResource("9_542ra")
+nivel = 55
+moveID = 622
+
+[sub_resource type="Resource" id="Resource_e30a7"]
+script = ExtResource("9_542ra")
+nivel = 60
+moveID = 201
+
+[resource]
+script = ExtResource("10_8vso1")
+id = 769
+baseHP = 55
+baseAttack = 55
+baseDefense = 80
+baseSpeed = 15
+baseSpAttack = 70
+baseSpDefense = 45
+types = Array[int]([8, 5])
+catchRate = 140
+expYield = 64
+evYieldDefense = 1
+itemRare = 438
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([195, 0, 8])
+categoryName = "Sand Heap"
+speciesName = "Sandygast"
+cryID = ExtResource("3_f5xlj")
+natDexNum = 769
+height = 0.5
+weight = 70.0
+description = "It takes control of anyone who puts a
+hand in its mouth, to add to the pile
+of its sand-mound body. This Pokémon
+embodies the grudges of the departed."
+bodyColor = 5
+frontNormal = ExtResource("6_najd3")
+frontShiny = ExtResource("7_0yyt7")
+backNormal = ExtResource("1_pq4tf")
+backShiny = ExtResource("2_k1p0b")
+icon = ExtResource("8_jwsim")
+frontPicYOffset = 11
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_542ra")]([SubResource("Resource_iyra7"), SubResource("Resource_2iqmp"), SubResource("Resource_pawck"), SubResource("Resource_cj40d"), SubResource("Resource_b6k85"), SubResource("Resource_rs7af"), SubResource("Resource_gf3tv"), SubResource("Resource_7gwvi"), SubResource("Resource_5bb6i"), SubResource("Resource_wj1t2"), SubResource("Resource_7f35c"), SubResource("Resource_7bg2o"), SubResource("Resource_et068"), SubResource("Resource_e30a7")])
+evolutions = Array[ExtResource("4_nrol4")]([SubResource("Resource_j0vtn")])
+isTelekinesisBanned = true

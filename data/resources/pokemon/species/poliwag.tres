@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y6ar73ral5ru"]
+
+[ext_resource type="Texture2D" uid="uid://nkrko6vgc8ge" path="res://graphics/pokemon/poliwag/back.png" id="1_7hdac"]
+[ext_resource type="Texture2D" uid="uid://btmydpqaip7vc" path="res://graphics/pokemon/poliwag/back_shiny.png" id="2_4cqbk"]
+[ext_resource type="AudioStream" uid="uid://4vam6ftcgwp6" path="res://sfx/se/cries/poliwag.wav" id="3_3hx36"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yqpbk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vc5rd"]
+[ext_resource type="Texture2D" uid="uid://4trvgfyxydob" path="res://graphics/pokemon/poliwag/front.png" id="6_0mdys"]
+[ext_resource type="Texture2D" uid="uid://cd1v5fkeqm0ad" path="res://graphics/pokemon/poliwag/front_shiny.png" id="7_5ge5q"]
+[ext_resource type="Texture2D" uid="uid://c80lf72j4f4aa" path="res://graphics/pokemon/poliwag/icon.png" id="8_88g42"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0n6jm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tamm0"]
+
+[sub_resource type="Resource" id="Resource_n7vb8"]
+script = ExtResource("4_yqpbk")
+metodo = 1
+param = 25
+especieDestino = 61
+
+[sub_resource type="Resource" id="Resource_6h4d1"]
+script = ExtResource("9_0n6jm")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_5jlqi"]
+script = ExtResource("9_0n6jm")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_7fp2n"]
+script = ExtResource("9_0n6jm")
+nivel = 6
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_otiuu"]
+script = ExtResource("9_0n6jm")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_06vos"]
+script = ExtResource("9_0n6jm")
+nivel = 18
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_6akad"]
+script = ExtResource("9_0n6jm")
+nivel = 24
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_7nslp"]
+script = ExtResource("9_0n6jm")
+nivel = 30
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_nxa24"]
+script = ExtResource("9_0n6jm")
+nivel = 36
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_1udve"]
+script = ExtResource("9_0n6jm")
+nivel = 42
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_lwlcg"]
+script = ExtResource("9_0n6jm")
+nivel = 48
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_3dcgg"]
+script = ExtResource("9_0n6jm")
+nivel = 54
+moveID = 38
+
+[resource]
+script = ExtResource("10_tamm0")
+id = 60
+baseHP = 40
+baseAttack = 50
+baseDefense = 40
+baseSpeed = 90
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([12, 12])
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([11, 6, 33])
+categoryName = "Tadpole"
+speciesName = "Poliwag"
+cryID = ExtResource("3_3hx36")
+natDexNum = 60
+height = 0.6
+weight = 12.4
+description = "It is possible to see this Pokémon's spiral
+innards right through its thin skin.
+However, the skin is also very flexible.
+Even sharp fangs bounce right off it."
+bodyColor = 1
+frontNormal = ExtResource("6_0mdys")
+frontShiny = ExtResource("7_5ge5q")
+backNormal = ExtResource("1_7hdac")
+backShiny = ExtResource("2_4cqbk")
+icon = ExtResource("8_88g42")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_0n6jm")]([SubResource("Resource_6h4d1"), SubResource("Resource_5jlqi"), SubResource("Resource_7fp2n"), SubResource("Resource_otiuu"), SubResource("Resource_06vos"), SubResource("Resource_6akad"), SubResource("Resource_7nslp"), SubResource("Resource_nxa24"), SubResource("Resource_1udve"), SubResource("Resource_lwlcg"), SubResource("Resource_3dcgg")])
+evolutions = Array[ExtResource("4_yqpbk")]([SubResource("Resource_n7vb8")])

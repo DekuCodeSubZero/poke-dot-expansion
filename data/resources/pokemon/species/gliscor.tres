@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bydda1xe3mj7j"]
+
+[ext_resource type="Texture2D" uid="uid://dfyymaa6prp4" path="res://graphics/pokemon/gliscor/back.png" id="1_3amfx"]
+[ext_resource type="Texture2D" uid="uid://bqln4s73rlrf8" path="res://graphics/pokemon/gliscor/back_shiny.png" id="2_lh6ul"]
+[ext_resource type="AudioStream" uid="uid://pg0ysyhpnvhf" path="res://sfx/se/cries/gliscor.wav" id="3_grosa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mwwsr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_trp61"]
+[ext_resource type="Texture2D" uid="uid://b370hdmclwsfv" path="res://graphics/pokemon/gliscor/front.png" id="6_ttvey"]
+[ext_resource type="Texture2D" uid="uid://ddmkvp7naobuc" path="res://graphics/pokemon/gliscor/front_shiny.png" id="7_r1a5u"]
+[ext_resource type="Texture2D" uid="uid://dlvh2juhu3wnw" path="res://graphics/pokemon/gliscor/icon.png" id="8_c5mii"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_liibl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0dfl5"]
+
+[sub_resource type="Resource" id="Resource_lh2f1"]
+script = ExtResource("9_liibl")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_rjn30"]
+script = ExtResource("9_liibl")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_u1cqo"]
+script = ExtResource("9_liibl")
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_bw28k"]
+script = ExtResource("9_liibl")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_ngd14"]
+script = ExtResource("9_liibl")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_4hu2k"]
+script = ExtResource("9_liibl")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_4k5mg"]
+script = ExtResource("9_liibl")
+nivel = 13
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_y1dma"]
+script = ExtResource("9_liibl")
+nivel = 16
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_35sh0"]
+script = ExtResource("9_liibl")
+nivel = 19
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_3cs4b"]
+script = ExtResource("9_liibl")
+nivel = 22
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_n4w0r"]
+script = ExtResource("9_liibl")
+nivel = 27
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_puw5y"]
+script = ExtResource("9_liibl")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_3pwqy"]
+script = ExtResource("9_liibl")
+nivel = 35
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_t8dsi"]
+script = ExtResource("9_liibl")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_1s14y"]
+script = ExtResource("9_liibl")
+nivel = 45
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_qfag2"]
+script = ExtResource("9_liibl")
+nivel = 50
+moveID = 14
+
+[resource]
+script = ExtResource("10_0dfl5")
+id = 472
+baseHP = 75
+baseAttack = 95
+baseDefense = 125
+baseSpeed = 95
+baseSpAttack = 45
+baseSpDefense = 75
+types = Array[int]([5, 3])
+catchRate = 30
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([52, 8, 90])
+categoryName = "Fang Scorp"
+speciesName = "Gliscor"
+cryID = ExtResource("3_grosa")
+natDexNum = 472
+height = 2.0
+weight = 42.5
+description = "Gliscor observes prey while hanging
+upside down from branches. Its flight is
+soundless. When the chance presents
+itself, it swoops!"
+bodyColor = 6
+frontNormal = ExtResource("6_ttvey")
+frontShiny = ExtResource("7_r1a5u")
+backNormal = ExtResource("1_3amfx")
+backShiny = ExtResource("2_lh6ul")
+icon = ExtResource("8_c5mii")
+frontPicYOffset = 7
+backPicYOffset = 11
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_liibl")]([SubResource("Resource_lh2f1"), SubResource("Resource_rjn30"), SubResource("Resource_u1cqo"), SubResource("Resource_bw28k"), SubResource("Resource_ngd14"), SubResource("Resource_4hu2k"), SubResource("Resource_4k5mg"), SubResource("Resource_y1dma"), SubResource("Resource_35sh0"), SubResource("Resource_3cs4b"), SubResource("Resource_n4w0r"), SubResource("Resource_puw5y"), SubResource("Resource_3pwqy"), SubResource("Resource_t8dsi"), SubResource("Resource_1s14y"), SubResource("Resource_qfag2")])

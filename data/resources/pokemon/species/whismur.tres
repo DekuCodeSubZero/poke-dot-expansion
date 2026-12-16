@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsv1cyaxsqsh6"]
+
+[ext_resource type="Texture2D" uid="uid://7q7ylbr8axni" path="res://graphics/pokemon/whismur/back.png" id="1_ftmwc"]
+[ext_resource type="Texture2D" uid="uid://dhbe0ty0x68bm" path="res://graphics/pokemon/whismur/back_shiny.png" id="2_kfmrb"]
+[ext_resource type="AudioStream" uid="uid://ckgaju0i0v54" path="res://sfx/se/cries/whismur.wav" id="3_uq7ot"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8fnu0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hskxq"]
+[ext_resource type="Texture2D" uid="uid://cvw03lp4wkmbn" path="res://graphics/pokemon/whismur/front.png" id="6_lo4p7"]
+[ext_resource type="Texture2D" uid="uid://b2dnsaeirvvur" path="res://graphics/pokemon/whismur/front_shiny.png" id="7_vwyc6"]
+[ext_resource type="Texture2D" uid="uid://c2wo18joal6r2" path="res://graphics/pokemon/whismur/icon.png" id="8_qji2f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nccml"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7t4qs"]
+
+[sub_resource type="Resource" id="Resource_4ly4r"]
+script = ExtResource("4_8fnu0")
+metodo = 1
+param = 20
+especieDestino = 294
+
+[sub_resource type="Resource" id="Resource_xstym"]
+script = ExtResource("9_nccml")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_rgxbs"]
+script = ExtResource("9_nccml")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_ckdhv"]
+script = ExtResource("9_nccml")
+nivel = 5
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_dg3al"]
+script = ExtResource("9_nccml")
+nivel = 10
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_q23n8"]
+script = ExtResource("9_nccml")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_yp6r8"]
+script = ExtResource("9_nccml")
+nivel = 15
+moveID = 214
+
+[sub_resource type="Resource" id="Resource_o4pni"]
+script = ExtResource("9_nccml")
+nivel = 21
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_s73qh"]
+script = ExtResource("9_nccml")
+nivel = 25
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_2cw2m"]
+script = ExtResource("9_nccml")
+nivel = 30
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_8tk3o"]
+script = ExtResource("9_nccml")
+nivel = 35
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_opm6n"]
+script = ExtResource("9_nccml")
+nivel = 40
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_4p14p"]
+script = ExtResource("9_nccml")
+nivel = 45
+moveID = 304
+
+[resource]
+script = ExtResource("10_7t4qs")
+id = 293
+baseHP = 64
+baseAttack = 51
+baseDefense = 23
+baseSpeed = 28
+baseSpAttack = 51
+baseSpDefense = 23
+types = Array[int]([1, 1])
+catchRate = 190
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([43, 0, 155])
+categoryName = "Whisper"
+speciesName = "Whismur"
+cryID = ExtResource("3_uq7ot")
+natDexNum = 293
+height = 0.6
+weight = 16.3
+description = "Its cries equal a jet plane in volume.
+It inhales through its ear canals. Because
+of this system, it can cry continually
+without having to catch its breath."
+bodyColor = 9
+frontNormal = ExtResource("6_lo4p7")
+frontShiny = ExtResource("7_vwyc6")
+backNormal = ExtResource("1_ftmwc")
+backShiny = ExtResource("2_kfmrb")
+icon = ExtResource("8_qji2f")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_nccml")]([SubResource("Resource_xstym"), SubResource("Resource_rgxbs"), SubResource("Resource_ckdhv"), SubResource("Resource_dg3al"), SubResource("Resource_q23n8"), SubResource("Resource_yp6r8"), SubResource("Resource_o4pni"), SubResource("Resource_s73qh"), SubResource("Resource_2cw2m"), SubResource("Resource_8tk3o"), SubResource("Resource_opm6n"), SubResource("Resource_4p14p")])
+evolutions = Array[ExtResource("4_8fnu0")]([SubResource("Resource_4ly4r")])

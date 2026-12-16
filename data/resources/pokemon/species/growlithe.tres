@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ckeuere72pprr"]
+
+[ext_resource type="Texture2D" uid="uid://dg8wr81etbjqh" path="res://graphics/pokemon/growlithe/back.png" id="1_h80ec"]
+[ext_resource type="Texture2D" uid="uid://csqgs4bn6asvx" path="res://graphics/pokemon/growlithe/back_shiny.png" id="2_kn8h0"]
+[ext_resource type="AudioStream" uid="uid://bglvck3cry567" path="res://sfx/se/cries/growlithe.wav" id="3_movcw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1eyji"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5vflb"]
+[ext_resource type="Texture2D" uid="uid://ci33cm3m0csgv" path="res://graphics/pokemon/growlithe/front.png" id="6_57pxo"]
+[ext_resource type="Texture2D" uid="uid://d3p8k3cgreuxy" path="res://graphics/pokemon/growlithe/front_shiny.png" id="7_pgel0"]
+[ext_resource type="Texture2D" uid="uid://qs1t1ro5ic5w" path="res://graphics/pokemon/growlithe/icon.png" id="8_lp7mt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kdkhl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_r08ak"]
+
+[sub_resource type="Resource" id="Resource_fpv3s"]
+script = ExtResource("4_1eyji")
+metodo = 3
+param = 211
+especieDestino = 59
+
+[sub_resource type="Resource" id="Resource_y64bs"]
+script = ExtResource("9_kdkhl")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_o0om3"]
+script = ExtResource("9_kdkhl")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_goit6"]
+script = ExtResource("9_kdkhl")
+nivel = 4
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_y78hb"]
+script = ExtResource("9_kdkhl")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_v8i76"]
+script = ExtResource("9_kdkhl")
+nivel = 12
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_s4sq3"]
+script = ExtResource("9_kdkhl")
+nivel = 16
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_miw68"]
+script = ExtResource("9_kdkhl")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_kfc12"]
+script = ExtResource("9_kdkhl")
+nivel = 24
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_cuabw"]
+script = ExtResource("9_kdkhl")
+nivel = 28
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_cw3ug"]
+script = ExtResource("9_kdkhl")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_n6802"]
+script = ExtResource("9_kdkhl")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_oilwn"]
+script = ExtResource("9_kdkhl")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_35exo"]
+script = ExtResource("9_kdkhl")
+nivel = 44
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_76y0c"]
+script = ExtResource("9_kdkhl")
+nivel = 48
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_mfr1y"]
+script = ExtResource("9_kdkhl")
+nivel = 52
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_00frf"]
+script = ExtResource("9_kdkhl")
+nivel = 56
+moveID = 394
+
+[resource]
+script = ExtResource("10_r08ak")
+id = 58
+baseHP = 55
+baseAttack = 70
+baseDefense = 45
+baseSpeed = 60
+baseSpDefense = 50
+types = Array[int]([11, 11])
+catchRate = 190
+evYieldAttack = 1
+genderRatio = 63
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 18, 154])
+categoryName = "Puppy"
+speciesName = "Growlithe"
+cryID = ExtResource("3_movcw")
+natDexNum = 58
+height = 0.7
+weight = 19.0
+description = "Its superb sense of smell ensures that
+this Pokémon won't forget any scent,
+no matter what. It uses its sense of smell
+to detect the emotions of others."
+bodyColor = 5
+frontNormal = ExtResource("6_57pxo")
+frontShiny = ExtResource("7_pgel0")
+backNormal = ExtResource("1_h80ec")
+backShiny = ExtResource("2_kn8h0")
+icon = ExtResource("8_lp7mt")
+backPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_kdkhl")]([SubResource("Resource_y64bs"), SubResource("Resource_o0om3"), SubResource("Resource_goit6"), SubResource("Resource_y78hb"), SubResource("Resource_v8i76"), SubResource("Resource_s4sq3"), SubResource("Resource_miw68"), SubResource("Resource_kfc12"), SubResource("Resource_cuabw"), SubResource("Resource_cw3ug"), SubResource("Resource_n6802"), SubResource("Resource_oilwn"), SubResource("Resource_35exo"), SubResource("Resource_76y0c"), SubResource("Resource_mfr1y"), SubResource("Resource_00frf")])
+evolutions = Array[ExtResource("4_1eyji")]([SubResource("Resource_fpv3s")])
+formSpeciesIDTable = Array[int]([58, 993])

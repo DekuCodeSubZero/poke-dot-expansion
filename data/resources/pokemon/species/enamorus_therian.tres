@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbf8nesw7ekbt"]
+
+[ext_resource type="Texture2D" uid="uid://bi5eptaluo7s5" path="res://graphics/pokemon/enamorus/therian/back.png" id="1_6oggb"]
+[ext_resource type="Texture2D" uid="uid://dkewuid1bmryo" path="res://graphics/pokemon/enamorus/therian/back_shiny.png" id="2_057wt"]
+[ext_resource type="AudioStream" uid="uid://b8wqu0c8xc6rn" path="res://sfx/se/cries/enamorus_therian.wav" id="3_72rhe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p4oc2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4eam0"]
+[ext_resource type="Texture2D" uid="uid://dbgdpdxiofaou" path="res://graphics/pokemon/enamorus/therian/front.png" id="6_8wruy"]
+[ext_resource type="Texture2D" uid="uid://ir3apy0c63j4" path="res://graphics/pokemon/enamorus/therian/front_shiny.png" id="7_ad66q"]
+[ext_resource type="Texture2D" uid="uid://to26x1jitl45" path="res://graphics/pokemon/enamorus/therian/icon.png" id="8_1iisb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6eiaq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4m6wf"]
+
+[sub_resource type="Resource" id="Resource_p6i57"]
+script = ExtResource("5_4eam0")
+metodo = 2
+especieDestino = 905
+item = 696
+
+[sub_resource type="Resource" id="Resource_q2d0y"]
+script = ExtResource("5_4eam0")
+metodo = 2
+especieDestino = 1103
+item = 696
+
+[sub_resource type="Resource" id="Resource_4rf3d"]
+script = ExtResource("9_6eiaq")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_sj1g3"]
+script = ExtResource("9_6eiaq")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_66un0"]
+script = ExtResource("9_6eiaq")
+nivel = 5
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_sspey"]
+script = ExtResource("9_6eiaq")
+nivel = 10
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_vctuq"]
+script = ExtResource("9_6eiaq")
+nivel = 15
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_kuvjf"]
+script = ExtResource("9_6eiaq")
+nivel = 20
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_0ogxd"]
+script = ExtResource("9_6eiaq")
+nivel = 25
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_bjyjm"]
+script = ExtResource("9_6eiaq")
+nivel = 30
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_gw83m"]
+script = ExtResource("9_6eiaq")
+nivel = 35
+moveID = 595
+
+[sub_resource type="Resource" id="Resource_ba0yu"]
+script = ExtResource("9_6eiaq")
+nivel = 40
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_lby2o"]
+script = ExtResource("9_6eiaq")
+nivel = 45
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_j13wk"]
+script = ExtResource("9_6eiaq")
+nivel = 50
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_224ke"]
+script = ExtResource("9_6eiaq")
+nivel = 55
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_7axut"]
+script = ExtResource("9_6eiaq")
+nivel = 60
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_mawts"]
+script = ExtResource("9_6eiaq")
+nivel = 65
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_2c0ui"]
+script = ExtResource("9_6eiaq")
+nivel = 70
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_a5blw"]
+script = ExtResource("9_6eiaq")
+nivel = 75
+moveID = 759
+
+[resource]
+script = ExtResource("10_4m6wf")
+id = 1103
+baseHP = 74
+baseAttack = 115
+baseDefense = 110
+baseSpeed = 46
+baseSpAttack = 135
+baseSpDefense = 100
+types = Array[int]([19, 3])
+catchRate = 3
+expYield = 116
+evYieldSpAttack = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([142, 0, 0])
+categoryName = "Love-Hate"
+speciesName = "Enamorus"
+cryID = ExtResource("3_72rhe")
+natDexNum = 905
+height = 1.6
+weight = 48.0
+description = "From the clouds, it descends upon
+those who treat any form of life
+with disrespect and metes out
+wrathful, ruthless punishment."
+bodyColor = 9
+frontNormal = ExtResource("6_8wruy")
+frontShiny = ExtResource("7_ad66q")
+backNormal = ExtResource("1_6oggb")
+backShiny = ExtResource("2_057wt")
+icon = ExtResource("8_1iisb")
+frontPicYOffset = 2
+backPicYOffset = 6
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_6eiaq")]([SubResource("Resource_4rf3d"), SubResource("Resource_sj1g3"), SubResource("Resource_66un0"), SubResource("Resource_sspey"), SubResource("Resource_vctuq"), SubResource("Resource_kuvjf"), SubResource("Resource_0ogxd"), SubResource("Resource_bjyjm"), SubResource("Resource_gw83m"), SubResource("Resource_ba0yu"), SubResource("Resource_lby2o"), SubResource("Resource_j13wk"), SubResource("Resource_224ke"), SubResource("Resource_7axut"), SubResource("Resource_mawts"), SubResource("Resource_2c0ui"), SubResource("Resource_a5blw")])
+formSpeciesIDTable = Array[int]([905, 1103])
+formChangeTable = Array[ExtResource("5_4eam0")]([SubResource("Resource_p6i57"), SubResource("Resource_q2d0y")])
+isSubLegendary = true

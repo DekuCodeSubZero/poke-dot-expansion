@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3kxnrqhsytht"]
+
+[ext_resource type="Texture2D" uid="uid://g3m0phon3dkr" path="res://graphics/pokemon/clodsire/back.png" id="1_vpsb6"]
+[ext_resource type="Texture2D" uid="uid://e1h3osr567ve" path="res://graphics/pokemon/clodsire/back_shiny.png" id="2_aiath"]
+[ext_resource type="AudioStream" uid="uid://d0h4r432j4dsc" path="res://sfx/se/cries/clodsire.wav" id="3_sfxli"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qel5x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5w6g3"]
+[ext_resource type="Texture2D" uid="uid://v8ueyruu37v5" path="res://graphics/pokemon/clodsire/front.png" id="6_n60sc"]
+[ext_resource type="Texture2D" uid="uid://clvfufu6j5obo" path="res://graphics/pokemon/clodsire/front_shiny.png" id="7_21evb"]
+[ext_resource type="Texture2D" uid="uid://cvoqu7lgx4f7n" path="res://graphics/pokemon/clodsire/icon.png" id="8_hv6uf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nxea7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b85ax"]
+
+[sub_resource type="Resource" id="Resource_nfiu1"]
+script = ExtResource("9_nxea7")
+nivel = 0
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_ljxkp"]
+script = ExtResource("9_nxea7")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_pslps"]
+script = ExtResource("9_nxea7")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_tqj1f"]
+script = ExtResource("9_nxea7")
+nivel = 4
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_rd85f"]
+script = ExtResource("9_nxea7")
+nivel = 8
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_yewn7"]
+script = ExtResource("9_nxea7")
+nivel = 12
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_m3ymu"]
+script = ExtResource("9_nxea7")
+nivel = 16
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_hewul"]
+script = ExtResource("9_nxea7")
+nivel = 21
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_cefee"]
+script = ExtResource("9_nxea7")
+nivel = 24
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_434ap"]
+script = ExtResource("9_nxea7")
+nivel = 30
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_bnvqv"]
+script = ExtResource("9_nxea7")
+nivel = 36
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_mgi67"]
+script = ExtResource("9_nxea7")
+nivel = 40
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_fof5v"]
+script = ExtResource("9_nxea7")
+nivel = 48
+moveID = 89
+
+[resource]
+script = ExtResource("10_b85ax")
+id = 1371
+baseHP = 130
+baseAttack = 75
+baseDefense = 60
+baseSpeed = 20
+baseSpAttack = 45
+baseSpDefense = 100
+types = Array[int]([4, 5])
+catchRate = 90
+expYield = 151
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([38, 11, 109])
+categoryName = "Spiny Fish"
+speciesName = "Clodsire"
+cryID = ExtResource("3_sfxli")
+natDexNum = 1371
+height = 1.8
+weight = 223.0
+description = "When attacked, this Pokémon will
+retaliate by sticking thick spines out
+from its body. It's a risky move
+that puts everything on the line."
+bodyColor = 5
+frontNormal = ExtResource("6_n60sc")
+frontShiny = ExtResource("7_21evb")
+backNormal = ExtResource("1_vpsb6")
+backShiny = ExtResource("2_aiath")
+icon = ExtResource("8_hv6uf")
+frontPicYOffset = 8
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_nxea7")]([SubResource("Resource_nfiu1"), SubResource("Resource_ljxkp"), SubResource("Resource_pslps"), SubResource("Resource_tqj1f"), SubResource("Resource_rd85f"), SubResource("Resource_yewn7"), SubResource("Resource_m3ymu"), SubResource("Resource_hewul"), SubResource("Resource_cefee"), SubResource("Resource_434ap"), SubResource("Resource_bnvqv"), SubResource("Resource_mgi67"), SubResource("Resource_fof5v")])

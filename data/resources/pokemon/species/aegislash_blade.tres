@@ -1,0 +1,153 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://yqjdisjrjtnu"]
+
+[ext_resource type="Texture2D" uid="uid://xacyepqodf2q" path="res://graphics/pokemon/aegislash/blade/back.png" id="1_kcn0f"]
+[ext_resource type="Texture2D" uid="uid://cfsd5bsihxu2g" path="res://graphics/pokemon/aegislash/blade/back_shiny.png" id="2_fkir3"]
+[ext_resource type="AudioStream" uid="uid://bl6envm680hu7" path="res://sfx/se/cries/aegislash.wav" id="3_8tfke"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bn42l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_54yo5"]
+[ext_resource type="Texture2D" uid="uid://bgh3ua57aao8a" path="res://graphics/pokemon/aegislash/blade/front.png" id="6_vfnjr"]
+[ext_resource type="Texture2D" uid="uid://b2uh2rhc2kw6b" path="res://graphics/pokemon/aegislash/blade/front_shiny.png" id="7_qwugd"]
+[ext_resource type="Texture2D" uid="uid://bxgjpo00rxuv3" path="res://graphics/pokemon/aegislash/blade/icon.png" id="8_g1usr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jbblv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nns13"]
+
+[sub_resource type="Resource" id="Resource_k0gqf"]
+script = ExtResource("5_54yo5")
+metodo = 31
+especieDestino = 1156
+ability = 176
+
+[sub_resource type="Resource" id="Resource_3rcic"]
+script = ExtResource("5_54yo5")
+metodo = 31
+especieDestino = 1156
+ability = 176
+
+[sub_resource type="Resource" id="Resource_rr06o"]
+script = ExtResource("5_54yo5")
+metodo = 28
+especieDestino = 681
+move = 588
+ability = 176
+
+[sub_resource type="Resource" id="Resource_d0t68"]
+script = ExtResource("5_54yo5")
+metodo = 9
+especieDestino = 681
+
+[sub_resource type="Resource" id="Resource_dn5or"]
+script = ExtResource("5_54yo5")
+metodo = 5
+especieDestino = 681
+
+[sub_resource type="Resource" id="Resource_3yhgk"]
+script = ExtResource("5_54yo5")
+metodo = 7
+especieDestino = 681
+
+[sub_resource type="Resource" id="Resource_cpb63"]
+script = ExtResource("9_jbblv")
+nivel = 0
+moveID = 588
+
+[sub_resource type="Resource" id="Resource_bo5vv"]
+script = ExtResource("9_jbblv")
+moveID = 588
+
+[sub_resource type="Resource" id="Resource_cfxcr"]
+script = ExtResource("9_jbblv")
+moveID = 457
+
+[sub_resource type="Resource" id="Resource_8pirm"]
+script = ExtResource("9_jbblv")
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_delhh"]
+script = ExtResource("9_jbblv")
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_l2m4a"]
+script = ExtResource("9_jbblv")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_i6n2i"]
+script = ExtResource("9_jbblv")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_mrrmx"]
+script = ExtResource("9_jbblv")
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_0b0q4"]
+script = ExtResource("9_jbblv")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_0134e"]
+script = ExtResource("9_jbblv")
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_1jll2"]
+script = ExtResource("9_jbblv")
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_fml6t"]
+script = ExtResource("9_jbblv")
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_s86vp"]
+script = ExtResource("9_jbblv")
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_13fop"]
+script = ExtResource("9_jbblv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tpwcd"]
+script = ExtResource("9_jbblv")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_8b6xd"]
+script = ExtResource("9_jbblv")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_qc8k3"]
+script = ExtResource("9_jbblv")
+moveID = 475
+
+[resource]
+script = ExtResource("10_nns13")
+id = 1156
+baseHP = 60
+baseDefense = 50
+baseSpeed = 60
+baseSpDefense = 50
+types = Array[int]([9, 8])
+catchRate = 45
+evYieldAttack = 2
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([176, 0, 0])
+categoryName = "Royal Sword"
+speciesName = "Aegislash"
+cryID = ExtResource("3_8tfke")
+natDexNum = 681
+height = 1.7
+weight = 53.0
+description = "Once upon a time, a king with an
+Aegislash reigned over the land. His
+Pokémon eventually drained him of
+life, and his kingdom fell with him."
+bodyColor = 5
+frontNormal = ExtResource("6_vfnjr")
+frontShiny = ExtResource("7_qwugd")
+backNormal = ExtResource("1_kcn0f")
+backShiny = ExtResource("2_fkir3")
+icon = ExtResource("8_g1usr")
+backPicYOffset = 9
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_jbblv")]([SubResource("Resource_cpb63"), SubResource("Resource_bo5vv"), SubResource("Resource_cfxcr"), SubResource("Resource_8pirm"), SubResource("Resource_delhh"), SubResource("Resource_l2m4a"), SubResource("Resource_i6n2i"), SubResource("Resource_mrrmx"), SubResource("Resource_0b0q4"), SubResource("Resource_0134e"), SubResource("Resource_1jll2"), SubResource("Resource_fml6t"), SubResource("Resource_s86vp"), SubResource("Resource_13fop"), SubResource("Resource_tpwcd"), SubResource("Resource_8b6xd"), SubResource("Resource_qc8k3")])
+formSpeciesIDTable = Array[int]([681, 1156])
+formChangeTable = Array[ExtResource("5_54yo5")]([SubResource("Resource_k0gqf"), SubResource("Resource_3rcic"), SubResource("Resource_rr06o"), SubResource("Resource_d0t68"), SubResource("Resource_dn5or"), SubResource("Resource_3yhgk")])

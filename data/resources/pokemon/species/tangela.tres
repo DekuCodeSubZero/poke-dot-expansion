@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://blkdokyuigj6r"]
+
+[ext_resource type="Texture2D" uid="uid://bx0167gkdtfu7" path="res://graphics/pokemon/tangela/back.png" id="1_k0xvv"]
+[ext_resource type="Texture2D" uid="uid://ltxyinek8xrl" path="res://graphics/pokemon/tangela/back_shiny.png" id="2_l4jq8"]
+[ext_resource type="AudioStream" uid="uid://didr0vfdwiph4" path="res://sfx/se/cries/tangela.wav" id="3_j1n6n"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vltkb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qvpfh"]
+[ext_resource type="Texture2D" uid="uid://c0w0vdvv67w46" path="res://graphics/pokemon/tangela/front.png" id="6_tuqmg"]
+[ext_resource type="Texture2D" uid="uid://bnpog0ulvrkc8" path="res://graphics/pokemon/tangela/front_shiny.png" id="7_atagl"]
+[ext_resource type="Texture2D" uid="uid://cx4s0aqr0708u" path="res://graphics/pokemon/tangela/icon.png" id="8_1evlj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_snca3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3hbwx"]
+
+[sub_resource type="Resource" id="Resource_32wyq"]
+script = ExtResource("4_vltkb")
+metodo = 1
+especieDestino = 465
+
+[sub_resource type="Resource" id="Resource_mtexe"]
+script = ExtResource("9_snca3")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_42dhq"]
+script = ExtResource("9_snca3")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_45v8p"]
+script = ExtResource("9_snca3")
+nivel = 4
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_fe057"]
+script = ExtResource("9_snca3")
+nivel = 8
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_ppc57"]
+script = ExtResource("9_snca3")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_pasm4"]
+script = ExtResource("9_snca3")
+nivel = 16
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_3pkvc"]
+script = ExtResource("9_snca3")
+nivel = 20
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_1ubmd"]
+script = ExtResource("9_snca3")
+nivel = 24
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_77swj"]
+script = ExtResource("9_snca3")
+nivel = 28
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_nanj5"]
+script = ExtResource("9_snca3")
+nivel = 32
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_s8u6x"]
+script = ExtResource("9_snca3")
+nivel = 36
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_cafhx"]
+script = ExtResource("9_snca3")
+nivel = 40
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_f67gi"]
+script = ExtResource("9_snca3")
+nivel = 44
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_x7rjh"]
+script = ExtResource("9_snca3")
+nivel = 48
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_sv42m"]
+script = ExtResource("9_snca3")
+nivel = 52
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_qt76y"]
+script = ExtResource("9_snca3")
+nivel = 56
+moveID = 580
+
+[resource]
+script = ExtResource("10_3hbwx")
+id = 114
+baseHP = 65
+baseAttack = 55
+baseDefense = 115
+baseSpeed = 60
+baseSpAttack = 100
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 102, 144])
+categoryName = "Vine"
+speciesName = "Tangela"
+cryID = ExtResource("3_j1n6n")
+natDexNum = 114
+height = 1.0
+weight = 35.0
+description = "Its vines snap off easily and painlessly
+if they are grabbed, allowing it to make a
+quick getaway. The lost vines are replaced
+by new growth the very next day."
+bodyColor = 1
+frontNormal = ExtResource("6_tuqmg")
+frontShiny = ExtResource("7_atagl")
+backNormal = ExtResource("1_k0xvv")
+backShiny = ExtResource("2_l4jq8")
+icon = ExtResource("8_1evlj")
+levelUpLearnset = Array[ExtResource("9_snca3")]([SubResource("Resource_mtexe"), SubResource("Resource_42dhq"), SubResource("Resource_45v8p"), SubResource("Resource_fe057"), SubResource("Resource_ppc57"), SubResource("Resource_pasm4"), SubResource("Resource_3pkvc"), SubResource("Resource_1ubmd"), SubResource("Resource_77swj"), SubResource("Resource_nanj5"), SubResource("Resource_s8u6x"), SubResource("Resource_cafhx"), SubResource("Resource_f67gi"), SubResource("Resource_x7rjh"), SubResource("Resource_sv42m"), SubResource("Resource_qt76y")])
+evolutions = Array[ExtResource("4_vltkb")]([SubResource("Resource_32wyq")])

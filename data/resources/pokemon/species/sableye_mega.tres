@@ -1,0 +1,153 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cd6a1es5sa0fo"]
+
+[ext_resource type="Texture2D" uid="uid://dp3ixlqq5hgl" path="res://graphics/pokemon/sableye/mega/back.png" id="1_x37sj"]
+[ext_resource type="Texture2D" uid="uid://do5ohip8yw4hy" path="res://graphics/pokemon/sableye/mega/back_shiny.png" id="2_hs5gp"]
+[ext_resource type="AudioStream" uid="uid://cpu6x8j0hjart" path="res://sfx/se/cries/sableye_mega.wav" id="3_3o22u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mbeax"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_aln0m"]
+[ext_resource type="Texture2D" uid="uid://v4mfd7t8f5nm" path="res://graphics/pokemon/sableye/mega/front.png" id="6_gdjfk"]
+[ext_resource type="Texture2D" uid="uid://bmphm23jucngq" path="res://graphics/pokemon/sableye/mega/front_shiny.png" id="7_xtafo"]
+[ext_resource type="Texture2D" uid="uid://d1yl73wooo4ll" path="res://graphics/pokemon/sableye/mega/icon.png" id="8_t3j7d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cjr40"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0sqfk"]
+
+[sub_resource type="Resource" id="Resource_n5yke"]
+script = ExtResource("5_aln0m")
+metodo = 14
+especieDestino = 931
+item = 317
+
+[sub_resource type="Resource" id="Resource_rrrlg"]
+script = ExtResource("5_aln0m")
+metodo = 5
+especieDestino = 302
+
+[sub_resource type="Resource" id="Resource_jvq2f"]
+script = ExtResource("5_aln0m")
+metodo = 7
+especieDestino = 302
+
+[sub_resource type="Resource" id="Resource_ble7f"]
+script = ExtResource("9_cjr40")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_5j06g"]
+script = ExtResource("9_cjr40")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_0k8uh"]
+script = ExtResource("9_cjr40")
+nivel = 3
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_nbx6j"]
+script = ExtResource("9_cjr40")
+nivel = 9
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_2o86t"]
+script = ExtResource("9_cjr40")
+nivel = 12
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_m4vyw"]
+script = ExtResource("9_cjr40")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_cwb2p"]
+script = ExtResource("9_cjr40")
+nivel = 18
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_03hx0"]
+script = ExtResource("9_cjr40")
+nivel = 21
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_2ucn2"]
+script = ExtResource("9_cjr40")
+nivel = 24
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_oar7b"]
+script = ExtResource("9_cjr40")
+nivel = 27
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_r08sc"]
+script = ExtResource("9_cjr40")
+nivel = 30
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_0sdn8"]
+script = ExtResource("9_cjr40")
+nivel = 33
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_p6kmy"]
+script = ExtResource("9_cjr40")
+nivel = 36
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_n2gky"]
+script = ExtResource("9_cjr40")
+nivel = 39
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_4is0i"]
+script = ExtResource("9_cjr40")
+nivel = 42
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_r80ck"]
+script = ExtResource("9_cjr40")
+nivel = 45
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_og70g"]
+script = ExtResource("9_cjr40")
+nivel = 48
+moveID = 492
+
+[resource]
+script = ExtResource("10_0sqfk")
+id = 931
+baseHP = 50
+baseAttack = 85
+baseDefense = 125
+baseSpeed = 20
+baseSpAttack = 85
+baseSpDefense = 115
+types = Array[int]([18, 8])
+catchRate = 45
+expYield = 168
+evYieldAttack = 1
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([156, 156, 156])
+categoryName = "Darkness"
+speciesName = "Sableye"
+cryID = ExtResource("3_3o22u")
+natDexNum = 302
+height = 0.5
+weight = 161.0
+description = "Bathed in the energy of Mega Evolution,
+the gemstone on its chest expands, rips
+through its skin, and falls out."
+bodyColor = 6
+frontNormal = ExtResource("6_gdjfk")
+frontShiny = ExtResource("7_xtafo")
+backNormal = ExtResource("1_x37sj")
+backShiny = ExtResource("2_hs5gp")
+icon = ExtResource("8_t3j7d")
+frontPicYOffset = 5
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_cjr40")]([SubResource("Resource_ble7f"), SubResource("Resource_5j06g"), SubResource("Resource_0k8uh"), SubResource("Resource_nbx6j"), SubResource("Resource_2o86t"), SubResource("Resource_m4vyw"), SubResource("Resource_cwb2p"), SubResource("Resource_03hx0"), SubResource("Resource_2ucn2"), SubResource("Resource_oar7b"), SubResource("Resource_r08sc"), SubResource("Resource_0sdn8"), SubResource("Resource_p6kmy"), SubResource("Resource_n2gky"), SubResource("Resource_4is0i"), SubResource("Resource_r80ck"), SubResource("Resource_og70g")])
+formSpeciesIDTable = Array[int]([302, 931])
+formChangeTable = Array[ExtResource("5_aln0m")]([SubResource("Resource_n5yke"), SubResource("Resource_rrrlg"), SubResource("Resource_jvq2f")])
+isMegaEvolution = true

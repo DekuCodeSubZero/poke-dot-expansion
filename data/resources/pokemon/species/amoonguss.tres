@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgcsm0p5sosaa"]
+
+[ext_resource type="Texture2D" uid="uid://8woh0xihj1lt" path="res://graphics/pokemon/amoonguss/back.png" id="1_oyhgm"]
+[ext_resource type="Texture2D" uid="uid://4q1dhcovqqt7" path="res://graphics/pokemon/amoonguss/back_shiny.png" id="2_lp1xa"]
+[ext_resource type="AudioStream" uid="uid://cjd62wa4c6qo" path="res://sfx/se/cries/amoonguss.wav" id="3_glm82"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nhnju"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v7dhu"]
+[ext_resource type="Texture2D" uid="uid://dqj0gx6402tiu" path="res://graphics/pokemon/amoonguss/front.png" id="6_1gm1p"]
+[ext_resource type="Texture2D" uid="uid://b8brvksogt0iq" path="res://graphics/pokemon/amoonguss/front_shiny.png" id="7_exifx"]
+[ext_resource type="Texture2D" uid="uid://csw0w72kp8jbo" path="res://graphics/pokemon/amoonguss/icon.png" id="8_41ph6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ipimu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oajrn"]
+
+[sub_resource type="Resource" id="Resource_jlwre"]
+script = ExtResource("9_ipimu")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_1re7e"]
+script = ExtResource("9_ipimu")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_y66gn"]
+script = ExtResource("9_ipimu")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_xvnog"]
+script = ExtResource("9_ipimu")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fdc00"]
+script = ExtResource("9_ipimu")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_vfaqy"]
+script = ExtResource("9_ipimu")
+nivel = 16
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_krriu"]
+script = ExtResource("9_ipimu")
+nivel = 20
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_te2xk"]
+script = ExtResource("9_ipimu")
+nivel = 24
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_7xq7t"]
+script = ExtResource("9_ipimu")
+nivel = 28
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_nthnw"]
+script = ExtResource("9_ipimu")
+nivel = 32
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_ewpbq"]
+script = ExtResource("9_ipimu")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_7uior"]
+script = ExtResource("9_ipimu")
+nivel = 42
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_dus7r"]
+script = ExtResource("9_ipimu")
+nivel = 48
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_w47oa"]
+script = ExtResource("9_ipimu")
+nivel = 54
+moveID = 147
+
+[resource]
+script = ExtResource("10_oajrn")
+id = 591
+baseHP = 114
+baseAttack = 85
+baseDefense = 70
+baseSpeed = 30
+baseSpAttack = 85
+baseSpDefense = 80
+types = Array[int]([13, 4])
+catchRate = 75
+expYield = 162
+evYieldHP = 2
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([27, 0, 144])
+categoryName = "Mushroom"
+speciesName = "Amoonguss"
+cryID = ExtResource("3_glm82")
+natDexNum = 591
+height = 0.6
+weight = 10.5
+description = "It lures prey close by dancing and waving
+its arm caps, which resemble Poké Balls,
+in a swaying motion, but very few Pokémon
+are fooled by this."
+bodyColor = 8
+frontNormal = ExtResource("6_1gm1p")
+frontShiny = ExtResource("7_exifx")
+backNormal = ExtResource("1_oyhgm")
+backShiny = ExtResource("2_lp1xa")
+icon = ExtResource("8_41ph6")
+frontPicYOffset = 8
+backPicYOffset = 12
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ipimu")]([SubResource("Resource_jlwre"), SubResource("Resource_1re7e"), SubResource("Resource_y66gn"), SubResource("Resource_xvnog"), SubResource("Resource_fdc00"), SubResource("Resource_vfaqy"), SubResource("Resource_krriu"), SubResource("Resource_te2xk"), SubResource("Resource_7xq7t"), SubResource("Resource_nthnw"), SubResource("Resource_ewpbq"), SubResource("Resource_7uior"), SubResource("Resource_dus7r"), SubResource("Resource_w47oa")])

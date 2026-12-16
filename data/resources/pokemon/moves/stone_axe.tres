@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dkt070834i6bj"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_pchxf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jsfcf"]
+
+[sub_resource type="Resource" id="Resource_6dsmu"]
+script = ExtResource("1_pchxf")
+sheerForceOverride = true
+
+[resource]
+script = ExtResource("2_jsfcf")
+id = 758
+moveName = "Stone Axe"
+description = "Leaves stones under the foe."
+effect = 275
+type = 6
+power = 65
+accuracy = 90
+pp = 15
+makesContact = true
+slicingMove = true
+additionalEffects = Array[ExtResource("1_pchxf")]([SubResource("Resource_6dsmu")])

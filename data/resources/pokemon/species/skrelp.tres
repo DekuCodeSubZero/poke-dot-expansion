@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://co076c4vt2cku"]
+
+[ext_resource type="Texture2D" uid="uid://l3ixdwlln6kp" path="res://graphics/pokemon/skrelp/back.png" id="1_u06xi"]
+[ext_resource type="Texture2D" uid="uid://de7ccwt3snpm4" path="res://graphics/pokemon/skrelp/back_shiny.png" id="2_i78m0"]
+[ext_resource type="AudioStream" uid="uid://f4x7uswoosgg" path="res://sfx/se/cries/skrelp.wav" id="3_egbl4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_51cmr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t542f"]
+[ext_resource type="Texture2D" uid="uid://cb6bbrcktb0f6" path="res://graphics/pokemon/skrelp/front.png" id="6_usnef"]
+[ext_resource type="Texture2D" uid="uid://xsjytp3e1hdb" path="res://graphics/pokemon/skrelp/front_shiny.png" id="7_p458i"]
+[ext_resource type="Texture2D" uid="uid://b3fkcwocpxr23" path="res://graphics/pokemon/skrelp/icon.png" id="8_s6nx7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q57i4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l12j6"]
+
+[sub_resource type="Resource" id="Resource_dq3f2"]
+script = ExtResource("4_51cmr")
+metodo = 1
+param = 48
+especieDestino = 691
+
+[sub_resource type="Resource" id="Resource_07mdh"]
+script = ExtResource("9_q57i4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_3fqt1"]
+script = ExtResource("9_q57i4")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_sbvtx"]
+script = ExtResource("9_q57i4")
+nivel = 5
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_236at"]
+script = ExtResource("9_q57i4")
+nivel = 10
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xxqyh"]
+script = ExtResource("9_q57i4")
+nivel = 15
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ewvex"]
+script = ExtResource("9_q57i4")
+nivel = 20
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_lcmb6"]
+script = ExtResource("9_q57i4")
+nivel = 25
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_lr435"]
+script = ExtResource("9_q57i4")
+nivel = 30
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_v7x6w"]
+script = ExtResource("9_q57i4")
+nivel = 35
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_xv84i"]
+script = ExtResource("9_q57i4")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_qxt3f"]
+script = ExtResource("9_q57i4")
+nivel = 45
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_acb2y"]
+script = ExtResource("9_q57i4")
+nivel = 50
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_ccoc5"]
+script = ExtResource("9_q57i4")
+nivel = 55
+moveID = 56
+
+[resource]
+script = ExtResource("10_l12j6")
+id = 690
+baseHP = 50
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 30
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([4, 12])
+catchRate = 225
+expYield = 64
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([38, 143, 91])
+categoryName = "Mock Kelp"
+speciesName = "Skrelp"
+cryID = ExtResource("3_egbl4")
+natDexNum = 690
+height = 0.5
+weight = 7.3
+description = "Camouflaged as rotten kelp, it hides
+from foes while storing up power for its
+evolution. They spray liquid poison on
+prey that approach unawares."
+bodyColor = 5
+frontNormal = ExtResource("6_usnef")
+frontShiny = ExtResource("7_p458i")
+backNormal = ExtResource("1_u06xi")
+backShiny = ExtResource("2_i78m0")
+icon = ExtResource("8_s6nx7")
+frontPicYOffset = 8
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_q57i4")]([SubResource("Resource_07mdh"), SubResource("Resource_3fqt1"), SubResource("Resource_sbvtx"), SubResource("Resource_236at"), SubResource("Resource_xxqyh"), SubResource("Resource_ewvex"), SubResource("Resource_lcmb6"), SubResource("Resource_lr435"), SubResource("Resource_v7x6w"), SubResource("Resource_xv84i"), SubResource("Resource_qxt3f"), SubResource("Resource_acb2y"), SubResource("Resource_ccoc5")])
+evolutions = Array[ExtResource("4_51cmr")]([SubResource("Resource_dq3f2")])

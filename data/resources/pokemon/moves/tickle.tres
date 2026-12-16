@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b0ygcju7jjc8u"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jlsfx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_uwndn"]
+
+[sub_resource type="Resource" id="Resource_ua5e2"]
+script = ExtResource("1_jlsfx")
+moveEffect = 16
+stageAtk = 1
+stageDef = 1
+
+[resource]
+script = ExtResource("2_uwndn")
+id = 321
+moveName = "Tickle"
+description = "Makes the foe laugh to
+lower Attack and Defense."
+effect = 2
+type = 1
+category = 3
+pp = 20
+zMoveValue = 11
+magicCoatAffected = true
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_jlsfx")]([SubResource("Resource_ua5e2")])

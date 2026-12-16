@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsexhabl6qv7t"]
+
+[ext_resource type="Texture2D" uid="uid://srq76ejlpc8v" path="res://graphics/pokemon/houndoom/mega/back.png" id="1_m650g"]
+[ext_resource type="Texture2D" uid="uid://dj2tru467thv1" path="res://graphics/pokemon/houndoom/mega/back_shiny.png" id="2_useau"]
+[ext_resource type="AudioStream" uid="uid://g6xfe7mujsho" path="res://sfx/se/cries/houndoom_mega.wav" id="3_co3fc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0n5ek"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_po5t5"]
+[ext_resource type="Texture2D" uid="uid://b62eurisjpcsr" path="res://graphics/pokemon/houndoom/mega/front.png" id="6_b13lw"]
+[ext_resource type="Texture2D" uid="uid://cw3nnvbxnaipg" path="res://graphics/pokemon/houndoom/mega/front_shiny.png" id="7_kxt6r"]
+[ext_resource type="Texture2D" uid="uid://bmwd1ogs5ior" path="res://graphics/pokemon/houndoom/mega/icon.png" id="8_tu54b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_21wjb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kb8su"]
+
+[sub_resource type="Resource" id="Resource_biwm0"]
+script = ExtResource("5_po5t5")
+metodo = 14
+especieDestino = 925
+item = 311
+
+[sub_resource type="Resource" id="Resource_pgtdx"]
+script = ExtResource("5_po5t5")
+metodo = 5
+especieDestino = 229
+
+[sub_resource type="Resource" id="Resource_nfq7s"]
+script = ExtResource("5_po5t5")
+metodo = 7
+especieDestino = 229
+
+[sub_resource type="Resource" id="Resource_6b81y"]
+script = ExtResource("9_21wjb")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_086n0"]
+script = ExtResource("9_21wjb")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_qwiyq"]
+script = ExtResource("9_21wjb")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_oj08a"]
+script = ExtResource("9_21wjb")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_a8rjj"]
+script = ExtResource("9_21wjb")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_hc488"]
+script = ExtResource("9_21wjb")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_80hnt"]
+script = ExtResource("9_21wjb")
+nivel = 13
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_pglch"]
+script = ExtResource("9_21wjb")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1png3"]
+script = ExtResource("9_21wjb")
+nivel = 20
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_4albh"]
+script = ExtResource("9_21wjb")
+nivel = 26
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_unm27"]
+script = ExtResource("9_21wjb")
+nivel = 30
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_sirre"]
+script = ExtResource("9_21wjb")
+nivel = 35
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_s4sgf"]
+script = ExtResource("9_21wjb")
+nivel = 41
+moveID = 820
+
+[sub_resource type="Resource" id="Resource_sy38w"]
+script = ExtResource("9_21wjb")
+nivel = 45
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_ggevl"]
+script = ExtResource("9_21wjb")
+nivel = 50
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_l3gkf"]
+script = ExtResource("9_21wjb")
+nivel = 56
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_qjl8b"]
+script = ExtResource("9_21wjb")
+nivel = 62
+moveID = 517
+
+[resource]
+script = ExtResource("10_kb8su")
+id = 925
+baseHP = 75
+baseAttack = 90
+baseDefense = 90
+baseSpeed = 115
+baseSpAttack = 140
+baseSpDefense = 90
+types = Array[int]([18, 11])
+catchRate = 45
+expYield = 210
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([94, 94, 94])
+categoryName = "Dark"
+speciesName = "Houndoom"
+cryID = ExtResource("3_co3fc")
+natDexNum = 229
+height = 1.9
+weight = 49.5
+description = "Its red claws and the tips of its tail are
+melting from high internal temperatures
+that are painful to Houndoom itself.
+"
+bodyColor = 4
+frontNormal = ExtResource("6_b13lw")
+frontShiny = ExtResource("7_kxt6r")
+backNormal = ExtResource("1_m650g")
+backShiny = ExtResource("2_useau")
+icon = ExtResource("8_tu54b")
+levelUpLearnset = Array[ExtResource("9_21wjb")]([SubResource("Resource_6b81y"), SubResource("Resource_086n0"), SubResource("Resource_qwiyq"), SubResource("Resource_oj08a"), SubResource("Resource_a8rjj"), SubResource("Resource_hc488"), SubResource("Resource_80hnt"), SubResource("Resource_pglch"), SubResource("Resource_1png3"), SubResource("Resource_4albh"), SubResource("Resource_unm27"), SubResource("Resource_sirre"), SubResource("Resource_s4sgf"), SubResource("Resource_sy38w"), SubResource("Resource_ggevl"), SubResource("Resource_l3gkf"), SubResource("Resource_qjl8b")])
+formSpeciesIDTable = Array[int]([229, 925])
+formChangeTable = Array[ExtResource("5_po5t5")]([SubResource("Resource_biwm0"), SubResource("Resource_pgtdx"), SubResource("Resource_nfq7s")])
+isMegaEvolution = true

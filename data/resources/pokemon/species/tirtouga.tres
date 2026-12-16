@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dafjdutgfltxd"]
+
+[ext_resource type="Texture2D" uid="uid://bpsa1hxok6sl6" path="res://graphics/pokemon/tirtouga/back.png" id="1_adv4e"]
+[ext_resource type="Texture2D" uid="uid://bwvrr31shhgbk" path="res://graphics/pokemon/tirtouga/back_shiny.png" id="2_ovq1v"]
+[ext_resource type="AudioStream" uid="uid://dyhpcv5mcrj48" path="res://sfx/se/cries/tirtouga.wav" id="3_q7xgj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gagbc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cl2qs"]
+[ext_resource type="Texture2D" uid="uid://dfr08cyah7l07" path="res://graphics/pokemon/tirtouga/front.png" id="6_knc5v"]
+[ext_resource type="Texture2D" uid="uid://c27m347dv63dv" path="res://graphics/pokemon/tirtouga/front_shiny.png" id="7_5mjx3"]
+[ext_resource type="Texture2D" uid="uid://bif1pmvhebgat" path="res://graphics/pokemon/tirtouga/icon.png" id="8_ubjak"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jqca1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y3iab"]
+
+[sub_resource type="Resource" id="Resource_5mcyk"]
+script = ExtResource("4_gagbc")
+metodo = 1
+param = 37
+especieDestino = 565
+
+[sub_resource type="Resource" id="Resource_rg03a"]
+script = ExtResource("9_jqca1")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_qxjb8"]
+script = ExtResource("9_jqca1")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_c2nlj"]
+script = ExtResource("9_jqca1")
+nivel = 3
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_1im0j"]
+script = ExtResource("9_jqca1")
+nivel = 6
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_26fci"]
+script = ExtResource("9_jqca1")
+nivel = 9
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_18r72"]
+script = ExtResource("9_jqca1")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_yxe6x"]
+script = ExtResource("9_jqca1")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_y0shy"]
+script = ExtResource("9_jqca1")
+nivel = 18
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_gle3p"]
+script = ExtResource("9_jqca1")
+nivel = 21
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_a46u3"]
+script = ExtResource("9_jqca1")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_1uywk"]
+script = ExtResource("9_jqca1")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_2u01h"]
+script = ExtResource("9_jqca1")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_q8w6f"]
+script = ExtResource("9_jqca1")
+nivel = 33
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vitq4"]
+script = ExtResource("9_jqca1")
+nivel = 36
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_bpc2o"]
+script = ExtResource("9_jqca1")
+nivel = 39
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_mwyhr"]
+script = ExtResource("9_jqca1")
+nivel = 42
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_gkrfq"]
+script = ExtResource("9_jqca1")
+nivel = 45
+moveID = 504
+
+[resource]
+script = ExtResource("10_y3iab")
+id = 564
+baseHP = 54
+baseAttack = 78
+baseDefense = 103
+baseSpeed = 22
+baseSpAttack = 53
+baseSpDefense = 45
+types = Array[int]([12, 6])
+catchRate = 45
+expYield = 71
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([116, 5, 33])
+categoryName = "Prototurtle"
+speciesName = "Tirtouga"
+cryID = ExtResource("3_q7xgj")
+natDexNum = 564
+height = 0.7
+weight = 16.5
+description = "Reputed to be the ancestor of most
+turtle Pokémon, it lived in warm seas
+about a hundred million years ago.
+It was restored from a fossil."
+bodyColor = 1
+frontNormal = ExtResource("6_knc5v")
+frontShiny = ExtResource("7_5mjx3")
+backNormal = ExtResource("1_adv4e")
+backShiny = ExtResource("2_ovq1v")
+icon = ExtResource("8_ubjak")
+frontPicYOffset = 16
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_jqca1")]([SubResource("Resource_rg03a"), SubResource("Resource_qxjb8"), SubResource("Resource_c2nlj"), SubResource("Resource_1im0j"), SubResource("Resource_26fci"), SubResource("Resource_18r72"), SubResource("Resource_yxe6x"), SubResource("Resource_y0shy"), SubResource("Resource_gle3p"), SubResource("Resource_a46u3"), SubResource("Resource_1uywk"), SubResource("Resource_2u01h"), SubResource("Resource_q8w6f"), SubResource("Resource_vitq4"), SubResource("Resource_bpc2o"), SubResource("Resource_mwyhr"), SubResource("Resource_gkrfq")])
+evolutions = Array[ExtResource("4_gagbc")]([SubResource("Resource_5mcyk")])

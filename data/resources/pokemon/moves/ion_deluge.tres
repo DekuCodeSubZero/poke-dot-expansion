@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b4l0voxsug61p"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_n5ki5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_241xu"]
+
+[sub_resource type="Resource" id="Resource_wfvhq"]
+script = ExtResource("1_n5ki5")
+moveEffect = 44
+
+[resource]
+script = ExtResource("2_241xu")
+id = 569
+moveName = "Ion Deluge"
+description = "Electrifies Normal-type
+moves with charged atoms."
+effect = 174
+type = 14
+category = 3
+accuracy = 0
+target = 9
+pp = 25
+zMoveValue = 17
+priority = 1
+ignoresProtect = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_n5ki5")]([SubResource("Resource_wfvhq")])

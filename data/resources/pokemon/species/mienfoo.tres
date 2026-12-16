@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rdofu1r53l3s"]
+
+[ext_resource type="Texture2D" uid="uid://bs1ia55orgnkp" path="res://graphics/pokemon/mienfoo/back.png" id="1_o7p3w"]
+[ext_resource type="Texture2D" uid="uid://uh0sgewxpatp" path="res://graphics/pokemon/mienfoo/back_shiny.png" id="2_rpn0l"]
+[ext_resource type="AudioStream" uid="uid://bnt2v5arcpp5i" path="res://sfx/se/cries/mienfoo.wav" id="3_0ysfa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rakdp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ol8og"]
+[ext_resource type="Texture2D" uid="uid://cjbaf83651j5q" path="res://graphics/pokemon/mienfoo/front.png" id="6_d1fr6"]
+[ext_resource type="Texture2D" uid="uid://chi2wm8fqmnkv" path="res://graphics/pokemon/mienfoo/front_shiny.png" id="7_c3h0m"]
+[ext_resource type="Texture2D" uid="uid://bmfgsmmxkj2b" path="res://graphics/pokemon/mienfoo/icon.png" id="8_qo5vl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ma8nu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eednn"]
+
+[sub_resource type="Resource" id="Resource_xmmng"]
+script = ExtResource("4_rakdp")
+metodo = 1
+param = 50
+especieDestino = 620
+
+[sub_resource type="Resource" id="Resource_xnyfu"]
+script = ExtResource("9_ma8nu")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_33xqp"]
+script = ExtResource("9_ma8nu")
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_yyktb"]
+script = ExtResource("9_ma8nu")
+nivel = 5
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_lla24"]
+script = ExtResource("9_ma8nu")
+nivel = 10
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_g252y"]
+script = ExtResource("9_ma8nu")
+nivel = 15
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_h0ugs"]
+script = ExtResource("9_ma8nu")
+nivel = 20
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_3h4n6"]
+script = ExtResource("9_ma8nu")
+nivel = 25
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_ibxti"]
+script = ExtResource("9_ma8nu")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_rtp11"]
+script = ExtResource("9_ma8nu")
+nivel = 35
+moveID = 409
+
+[sub_resource type="Resource" id="Resource_mgu3e"]
+script = ExtResource("9_ma8nu")
+nivel = 40
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_l4i5b"]
+script = ExtResource("9_ma8nu")
+nivel = 45
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_dvfj6"]
+script = ExtResource("9_ma8nu")
+nivel = 51
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_b6x0t"]
+script = ExtResource("9_ma8nu")
+nivel = 55
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_md0oh"]
+script = ExtResource("9_ma8nu")
+nivel = 60
+moveID = 136
+
+[resource]
+script = ExtResource("10_eednn")
+id = 619
+baseHP = 45
+baseAttack = 85
+baseDefense = 50
+baseSpeed = 65
+baseSpAttack = 55
+baseSpDefense = 50
+types = Array[int]([2, 2])
+catchRate = 180
+expYield = 70
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([39, 144, 120])
+categoryName = "Martial Arts"
+speciesName = "Mienfoo"
+cryID = ExtResource("3_0ysfa")
+natDexNum = 619
+height = 0.9
+weight = 20.0
+description = "They have mastered elegant combos.
+As they concentrate, their battle moves
+become swifter and more precise. What it
+lacks in power, it makes up for in quantity."
+bodyColor = 2
+frontNormal = ExtResource("6_d1fr6")
+frontShiny = ExtResource("7_c3h0m")
+backNormal = ExtResource("1_o7p3w")
+backShiny = ExtResource("2_rpn0l")
+icon = ExtResource("8_qo5vl")
+frontPicYOffset = 11
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_ma8nu")]([SubResource("Resource_xnyfu"), SubResource("Resource_33xqp"), SubResource("Resource_yyktb"), SubResource("Resource_lla24"), SubResource("Resource_g252y"), SubResource("Resource_h0ugs"), SubResource("Resource_3h4n6"), SubResource("Resource_ibxti"), SubResource("Resource_rtp11"), SubResource("Resource_mgu3e"), SubResource("Resource_l4i5b"), SubResource("Resource_dvfj6"), SubResource("Resource_b6x0t"), SubResource("Resource_md0oh")])
+evolutions = Array[ExtResource("4_rakdp")]([SubResource("Resource_xmmng")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dafc4lqjb2xrn"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_sdekg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_mx6it"]
+
+[sub_resource type="Resource" id="Resource_mqdj3"]
+script = ExtResource("1_sdekg")
+moveEffect = 9
+chance = 10
+
+[resource]
+script = ExtResource("2_mx6it")
+id = 158
+moveName = "Hyper Fang"
+description = "Attacks with sharp fangs.
+May cause flinching."
+type = 1
+power = 80
+accuracy = 90
+pp = 15
+makesContact = true
+bitingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_sdekg")]([SubResource("Resource_mqdj3")])

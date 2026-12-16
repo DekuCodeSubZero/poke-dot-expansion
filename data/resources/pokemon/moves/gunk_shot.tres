@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://76kcc4tgbc5j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vsdw3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xyurx"]
+
+[sub_resource type="Resource" id="Resource_tgupd"]
+script = ExtResource("1_vsdw3")
+moveEffect = 2
+chance = 30
+
+[resource]
+script = ExtResource("2_xyurx")
+id = 441
+moveName = "Gunk Shot"
+description = "Shoots filthy garbage at
+the foe. May also poison."
+type = 4
+power = 120
+accuracy = 80
+additionalEffects = Array[ExtResource("1_vsdw3")]([SubResource("Resource_tgupd")])

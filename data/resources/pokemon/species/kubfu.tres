@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fr0qbieur5iq"]
+
+[ext_resource type="Texture2D" uid="uid://cugmxjvlo6krj" path="res://graphics/pokemon/kubfu/back.png" id="1_moa6m"]
+[ext_resource type="Texture2D" uid="uid://111fjgdvh10s" path="res://graphics/pokemon/kubfu/back_shiny.png" id="2_xi1jb"]
+[ext_resource type="AudioStream" uid="uid://bwa73wab36h38" path="res://sfx/se/cries/kubfu.wav" id="3_0qrjw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fyqw8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sgx6m"]
+[ext_resource type="Texture2D" uid="uid://nynin66ebgaq" path="res://graphics/pokemon/kubfu/front.png" id="6_8ptfs"]
+[ext_resource type="Texture2D" uid="uid://dkl2rw2hsqp7p" path="res://graphics/pokemon/kubfu/front_shiny.png" id="7_mwnep"]
+[ext_resource type="Texture2D" uid="uid://bg2ocd7fyhqwy" path="res://graphics/pokemon/kubfu/icon.png" id="8_ekqgu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nlnns"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_edqpe"]
+
+[sub_resource type="Resource" id="Resource_88ha4"]
+script = ExtResource("4_fyqw8")
+metodo = 5
+especieDestino = 892
+
+[sub_resource type="Resource" id="Resource_0mher"]
+script = ExtResource("4_fyqw8")
+metodo = 5
+especieDestino = 1230
+
+[sub_resource type="Resource" id="Resource_e7ciw"]
+script = ExtResource("4_fyqw8")
+metodo = 3
+param = 770
+especieDestino = 892
+
+[sub_resource type="Resource" id="Resource_r8di2"]
+script = ExtResource("4_fyqw8")
+metodo = 3
+param = 771
+especieDestino = 1230
+
+[sub_resource type="Resource" id="Resource_m5lg8"]
+script = ExtResource("9_nlnns")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cfbxe"]
+script = ExtResource("9_nlnns")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_vc01w"]
+script = ExtResource("9_nlnns")
+nivel = 4
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_4vetr"]
+script = ExtResource("9_nlnns")
+nivel = 8
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_glc24"]
+script = ExtResource("9_nlnns")
+nivel = 12
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_72km0"]
+script = ExtResource("9_nlnns")
+nivel = 16
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_cqb1d"]
+script = ExtResource("9_nlnns")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_x2mpx"]
+script = ExtResource("9_nlnns")
+nivel = 24
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_nbr06"]
+script = ExtResource("9_nlnns")
+nivel = 28
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_jly66"]
+script = ExtResource("9_nlnns")
+nivel = 32
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_oh4jf"]
+script = ExtResource("9_nlnns")
+nivel = 36
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_jri4f"]
+script = ExtResource("9_nlnns")
+nivel = 40
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_8kmv5"]
+script = ExtResource("9_nlnns")
+nivel = 44
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_7glmt"]
+script = ExtResource("9_nlnns")
+nivel = 48
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_0f21h"]
+script = ExtResource("9_nlnns")
+nivel = 52
+moveID = 264
+
+[resource]
+script = ExtResource("10_edqpe")
+id = 891
+baseHP = 60
+baseAttack = 90
+baseDefense = 60
+baseSpeed = 72
+baseSpAttack = 53
+baseSpDefense = 50
+types = Array[int]([2, 2])
+catchRate = 3
+expYield = 77
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 120
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([39, 0, 0])
+categoryName = "Wushu"
+speciesName = "Kubfu"
+cryID = ExtResource("3_0qrjw")
+natDexNum = 891
+height = 0.6
+weight = 12.0
+description = "Kubfu trains hard to perfect its moves.
+The moves it masters will determine which
+form it takes when it evolves."
+bodyColor = 7
+frontNormal = ExtResource("6_8ptfs")
+frontShiny = ExtResource("7_mwnep")
+backNormal = ExtResource("1_moa6m")
+backShiny = ExtResource("2_xi1jb")
+icon = ExtResource("8_ekqgu")
+frontPicYOffset = 8
+backPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_nlnns")]([SubResource("Resource_m5lg8"), SubResource("Resource_cfbxe"), SubResource("Resource_vc01w"), SubResource("Resource_4vetr"), SubResource("Resource_glc24"), SubResource("Resource_72km0"), SubResource("Resource_cqb1d"), SubResource("Resource_x2mpx"), SubResource("Resource_nbr06"), SubResource("Resource_jly66"), SubResource("Resource_oh4jf"), SubResource("Resource_jri4f"), SubResource("Resource_8kmv5"), SubResource("Resource_7glmt"), SubResource("Resource_0f21h")])
+evolutions = Array[ExtResource("4_fyqw8")]([SubResource("Resource_88ha4"), SubResource("Resource_0mher"), SubResource("Resource_e7ciw"), SubResource("Resource_r8di2")])
+isSubLegendary = true

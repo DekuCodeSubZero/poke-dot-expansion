@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://p33rqoms3uih"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_h7vex"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ufxi7"]
+
+[sub_resource type="Resource" id="Resource_tc61q"]
+script = ExtResource("1_h7vex")
+moveEffect = 16
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_ufxi7")
+id = 608
+moveName = "Baby-Doll Eyes"
+description = "Lowers the foe's Attack
+before it can move."
+effect = 2
+type = 19
+category = 3
+pp = 30
+zMoveValue = 11
+priority = 1
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_h7vex")]([SubResource("Resource_tc61q")])

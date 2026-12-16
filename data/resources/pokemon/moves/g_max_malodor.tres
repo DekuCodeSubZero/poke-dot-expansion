@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://4bqsi0ltkc7k"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bc4kx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0kxoh"]
+
+[sub_resource type="Resource" id="Resource_kn76g"]
+script = ExtResource("1_bc4kx")
+moveEffect = 2
+onSide = true
+
+[resource]
+script = ExtResource("2_0kxoh")
+id = 914
+moveName = "G-Max Malodor"
+description = "G-Max Garbodor attack.
+Poisons opponents."
+effect = 255
+type = 4
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_bc4kx")]([SubResource("Resource_kn76g")])

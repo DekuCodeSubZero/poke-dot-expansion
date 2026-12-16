@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://doqa66hp5ka5p"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_8xv3k"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_muh0p"]
+
+[sub_resource type="Resource" id="Resource_8qig3"]
+script = ExtResource("1_8xv3k")
+moveEffect = 15
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_muh0p")
+id = 563
+moveName = "Rototiller"
+description = "Ups the Attack and Sp. Atk
+of Grass-type Pokémon."
+effect = 198
+type = 5
+category = 3
+accuracy = 0
+target = 9
+pp = 10
+zMoveValue = 8
+ignoresProtect = true
+mirrorMoveBanned = true
+skyBattleBanned = true
+argType = 13
+additionalEffects = Array[ExtResource("1_8xv3k")]([SubResource("Resource_8qig3")])

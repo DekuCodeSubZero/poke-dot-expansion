@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sand0vo0tl5g"]
+
+[ext_resource type="Texture2D" uid="uid://dpugdilqqyfoy" path="res://graphics/pokemon/dratini/back.png" id="1_ujss0"]
+[ext_resource type="Texture2D" uid="uid://byxtuhjl1cfk0" path="res://graphics/pokemon/dratini/back_shiny.png" id="2_obq4t"]
+[ext_resource type="AudioStream" uid="uid://dymm0swu4h0ks" path="res://sfx/se/cries/dratini.wav" id="3_lgh73"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_st1lu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fquys"]
+[ext_resource type="Texture2D" uid="uid://8e88ttkp16m1" path="res://graphics/pokemon/dratini/front.png" id="6_jawqh"]
+[ext_resource type="Texture2D" uid="uid://bujjiqayfhrid" path="res://graphics/pokemon/dratini/front_shiny.png" id="7_350y8"]
+[ext_resource type="Texture2D" uid="uid://dwpx5gqmvnhbx" path="res://graphics/pokemon/dratini/icon.png" id="8_tuhev"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oxqgv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t2ros"]
+
+[sub_resource type="Resource" id="Resource_kgy5q"]
+script = ExtResource("4_st1lu")
+metodo = 1
+param = 30
+especieDestino = 148
+
+[sub_resource type="Resource" id="Resource_xw66v"]
+script = ExtResource("9_oxqgv")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_4ixdh"]
+script = ExtResource("9_oxqgv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_xom34"]
+script = ExtResource("9_oxqgv")
+nivel = 5
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_6wc3q"]
+script = ExtResource("9_oxqgv")
+nivel = 10
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_81evp"]
+script = ExtResource("9_oxqgv")
+nivel = 15
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_lvrj5"]
+script = ExtResource("9_oxqgv")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_jkuo4"]
+script = ExtResource("9_oxqgv")
+nivel = 25
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_d88dy"]
+script = ExtResource("9_oxqgv")
+nivel = 31
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_86gei"]
+script = ExtResource("9_oxqgv")
+nivel = 35
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_fwjml"]
+script = ExtResource("9_oxqgv")
+nivel = 40
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_qhn7s"]
+script = ExtResource("9_oxqgv")
+nivel = 45
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_f23e1"]
+script = ExtResource("9_oxqgv")
+nivel = 50
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_insl6"]
+script = ExtResource("9_oxqgv")
+nivel = 55
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_lh2gm"]
+script = ExtResource("9_oxqgv")
+nivel = 60
+moveID = 63
+
+[resource]
+script = ExtResource("10_t2ros")
+id = 147
+baseHP = 41
+baseAttack = 64
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([17, 17])
+catchRate = 45
+evYieldAttack = 1
+itemRare = 227
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([61, 0, 63])
+categoryName = "Dragon"
+speciesName = "Dratini"
+cryID = ExtResource("3_lgh73")
+natDexNum = 147
+height = 1.8
+weight = 3.3
+description = "A Dratini continually molts and sloughs
+off its old skin. It does so because the
+life energy within its body steadily builds
+to reach uncontrollable levels."
+bodyColor = 1
+frontNormal = ExtResource("6_jawqh")
+frontShiny = ExtResource("7_350y8")
+backNormal = ExtResource("1_ujss0")
+backShiny = ExtResource("2_obq4t")
+icon = ExtResource("8_tuhev")
+levelUpLearnset = Array[ExtResource("9_oxqgv")]([SubResource("Resource_xw66v"), SubResource("Resource_4ixdh"), SubResource("Resource_xom34"), SubResource("Resource_6wc3q"), SubResource("Resource_81evp"), SubResource("Resource_lvrj5"), SubResource("Resource_jkuo4"), SubResource("Resource_d88dy"), SubResource("Resource_86gei"), SubResource("Resource_fwjml"), SubResource("Resource_qhn7s"), SubResource("Resource_f23e1"), SubResource("Resource_insl6"), SubResource("Resource_lh2gm")])
+evolutions = Array[ExtResource("4_st1lu")]([SubResource("Resource_kgy5q")])

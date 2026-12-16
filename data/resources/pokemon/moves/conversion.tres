@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bgabnf0q72fbf"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3fwbd"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xgvae"]
+
+[sub_resource type="Resource" id="Resource_wihww"]
+script = ExtResource("1_3fwbd")
+moveEffect = 129
+
+[resource]
+script = ExtResource("2_xgvae")
+id = 160
+moveName = "Conversion"
+description = "Changes the user's type into
+the first known move's type."
+effect = 13
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 30
+zMoveValue = 2
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_3fwbd")]([SubResource("Resource_wihww")])

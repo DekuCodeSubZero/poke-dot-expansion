@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c77bmj2ex0gpo"]
+
+[ext_resource type="Texture2D" uid="uid://bmfqbh1robicr" path="res://graphics/pokemon/qwilfish/back.png" id="1_4lgsw"]
+[ext_resource type="Texture2D" uid="uid://ys5glbxj0hmi" path="res://graphics/pokemon/qwilfish/back_shiny.png" id="2_t7m3a"]
+[ext_resource type="AudioStream" uid="uid://xh1a02lag50k" path="res://sfx/se/cries/qwilfish.wav" id="3_8em3q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cdilh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jxpiy"]
+[ext_resource type="Texture2D" uid="uid://havljfmiv0h6" path="res://graphics/pokemon/qwilfish/front.png" id="6_telm6"]
+[ext_resource type="Texture2D" uid="uid://bhrhp2c7o00gk" path="res://graphics/pokemon/qwilfish/front_shiny.png" id="7_jq82i"]
+[ext_resource type="Texture2D" uid="uid://bam2fd8tgvna5" path="res://graphics/pokemon/qwilfish/icon.png" id="8_jy3ip"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xe615"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h7nei"]
+
+[sub_resource type="Resource" id="Resource_8ihb0"]
+script = ExtResource("9_xe615")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1xbox"]
+script = ExtResource("9_xe615")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_2fe1t"]
+script = ExtResource("9_xe615")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_gajgy"]
+script = ExtResource("9_xe615")
+nivel = 8
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xfkpc"]
+script = ExtResource("9_xe615")
+nivel = 12
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_4ichf"]
+script = ExtResource("9_xe615")
+nivel = 16
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_oodnf"]
+script = ExtResource("9_xe615")
+nivel = 20
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_p01qj"]
+script = ExtResource("9_xe615")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_tafc4"]
+script = ExtResource("9_xe615")
+nivel = 28
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_tb7ae"]
+script = ExtResource("9_xe615")
+nivel = 32
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_3sany"]
+script = ExtResource("9_xe615")
+nivel = 36
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_hus8d"]
+script = ExtResource("9_xe615")
+nivel = 40
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_kyld6"]
+script = ExtResource("9_xe615")
+nivel = 40
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_acyci"]
+script = ExtResource("9_xe615")
+nivel = 44
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_wxc3q"]
+script = ExtResource("9_xe615")
+nivel = 48
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_xog2m"]
+script = ExtResource("9_xe615")
+nivel = 52
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_77wkb"]
+script = ExtResource("9_xe615")
+nivel = 56
+moveID = 194
+
+[resource]
+script = ExtResource("10_h7nei")
+id = 211
+baseHP = 65
+baseAttack = 95
+baseSpeed = 85
+baseSpAttack = 55
+baseSpDefense = 55
+types = Array[int]([12, 4])
+catchRate = 45
+expYield = 88
+evYieldAttack = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([38, 33, 22])
+categoryName = "Balloon"
+speciesName = "Qwilfish"
+cryID = ExtResource("3_8em3q")
+natDexNum = 211
+height = 0.5
+weight = 3.9
+description = "A Qwilfish uses the pressure of water
+it swallows to shoot toxic quills all at
+once from all over its body. It finds
+swimming to be somewhat challenging."
+bodyColor = 7
+frontNormal = ExtResource("6_telm6")
+frontShiny = ExtResource("7_jq82i")
+backNormal = ExtResource("1_4lgsw")
+backShiny = ExtResource("2_t7m3a")
+icon = ExtResource("8_jy3ip")
+levelUpLearnset = Array[ExtResource("9_xe615")]([SubResource("Resource_8ihb0"), SubResource("Resource_1xbox"), SubResource("Resource_2fe1t"), SubResource("Resource_gajgy"), SubResource("Resource_xfkpc"), SubResource("Resource_4ichf"), SubResource("Resource_oodnf"), SubResource("Resource_p01qj"), SubResource("Resource_tafc4"), SubResource("Resource_tb7ae"), SubResource("Resource_3sany"), SubResource("Resource_hus8d"), SubResource("Resource_kyld6"), SubResource("Resource_acyci"), SubResource("Resource_wxc3q"), SubResource("Resource_xog2m"), SubResource("Resource_77wkb")])
+formSpeciesIDTable = Array[int]([211, 998])

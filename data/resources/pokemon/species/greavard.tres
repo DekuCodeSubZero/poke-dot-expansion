@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bay6efhgnh46r"]
+
+[ext_resource type="Texture2D" uid="uid://dl3dmxy3qukyd" path="res://graphics/pokemon/greavard/back.png" id="1_nev4o"]
+[ext_resource type="Texture2D" uid="uid://cnjujicf71c8s" path="res://graphics/pokemon/greavard/back_shiny.png" id="2_61yo0"]
+[ext_resource type="AudioStream" uid="uid://d6a4xq1cdqqd" path="res://sfx/se/cries/greavard.wav" id="3_fvg3m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0y00v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8pvpb"]
+[ext_resource type="Texture2D" uid="uid://otbo5qfv0xd7" path="res://graphics/pokemon/greavard/front.png" id="6_36rs8"]
+[ext_resource type="Texture2D" uid="uid://brj1erb246y5t" path="res://graphics/pokemon/greavard/front_shiny.png" id="7_m6kit"]
+[ext_resource type="Texture2D" uid="uid://dgcl88o5yp6kp" path="res://graphics/pokemon/greavard/icon.png" id="8_y21rr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n3tsa"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_800iv"]
+
+[sub_resource type="Resource" id="Resource_6l7uo"]
+script = ExtResource("4_0y00v")
+metodo = 1
+param = 30
+especieDestino = 1361
+
+[sub_resource type="Resource" id="Resource_7l52p"]
+script = ExtResource("9_n3tsa")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_poccc"]
+script = ExtResource("9_n3tsa")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_vij1r"]
+script = ExtResource("9_n3tsa")
+nivel = 3
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_ra8gp"]
+script = ExtResource("9_n3tsa")
+nivel = 6
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_n6ys7"]
+script = ExtResource("9_n3tsa")
+nivel = 6
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_nopex"]
+script = ExtResource("9_n3tsa")
+nivel = 9
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_jq7xc"]
+script = ExtResource("9_n3tsa")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_loo3u"]
+script = ExtResource("9_n3tsa")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_ea74o"]
+script = ExtResource("9_n3tsa")
+nivel = 24
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_wgrix"]
+script = ExtResource("9_n3tsa")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_s6vvm"]
+script = ExtResource("9_n3tsa")
+nivel = 32
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_y8j58"]
+script = ExtResource("9_n3tsa")
+nivel = 37
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_gdkfq"]
+script = ExtResource("9_n3tsa")
+nivel = 41
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_ixgtp"]
+script = ExtResource("9_n3tsa")
+nivel = 46
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_1ewgt"]
+script = ExtResource("9_n3tsa")
+nivel = 52
+moveID = 38
+
+[resource]
+script = ExtResource("10_800iv")
+id = 1360
+baseHP = 50
+baseAttack = 61
+baseDefense = 60
+baseSpeed = 34
+baseSpAttack = 30
+baseSpDefense = 55
+types = Array[int]([8, 8])
+catchRate = 120
+expYield = 58
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 0, 218])
+categoryName = "Ghost Dog"
+speciesName = "Greavard"
+cryID = ExtResource("3_fvg3m")
+natDexNum = 1360
+height = 0.6
+weight = 35.0
+description = "This friendly Pokémon doesn't like
+being alone. Pay it even the
+slightest bit of attention, and it will
+follow you forever."
+bodyColor = 8
+frontNormal = ExtResource("6_36rs8")
+frontShiny = ExtResource("7_m6kit")
+backNormal = ExtResource("1_nev4o")
+backShiny = ExtResource("2_61yo0")
+icon = ExtResource("8_y21rr")
+frontPicYOffset = 11
+backPicYOffset = 4
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_n3tsa")]([SubResource("Resource_7l52p"), SubResource("Resource_poccc"), SubResource("Resource_vij1r"), SubResource("Resource_ra8gp"), SubResource("Resource_n6ys7"), SubResource("Resource_nopex"), SubResource("Resource_jq7xc"), SubResource("Resource_loo3u"), SubResource("Resource_ea74o"), SubResource("Resource_wgrix"), SubResource("Resource_s6vvm"), SubResource("Resource_y8j58"), SubResource("Resource_gdkfq"), SubResource("Resource_ixgtp"), SubResource("Resource_1ewgt")])
+evolutions = Array[ExtResource("4_0y00v")]([SubResource("Resource_6l7uo")])

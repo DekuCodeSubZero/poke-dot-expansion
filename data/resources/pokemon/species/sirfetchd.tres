@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfnuku6quebr2"]
+
+[ext_resource type="Texture2D" uid="uid://dxwq7xn2cdk5o" path="res://graphics/pokemon/sirfetchd/back.png" id="1_accj8"]
+[ext_resource type="Texture2D" uid="uid://drkroay83y8ad" path="res://graphics/pokemon/sirfetchd/back_shiny.png" id="2_vp2mj"]
+[ext_resource type="AudioStream" uid="uid://delk344f0wi2l" path="res://sfx/se/cries/sirfetchd.wav" id="3_dg7sq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4kptt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qmbpd"]
+[ext_resource type="Texture2D" uid="uid://wwodry2y61wc" path="res://graphics/pokemon/sirfetchd/front.png" id="6_02bx4"]
+[ext_resource type="Texture2D" uid="uid://qg2lrbnytpva" path="res://graphics/pokemon/sirfetchd/front_shiny.png" id="7_i3vx7"]
+[ext_resource type="Texture2D" uid="uid://c4x535qe3613c" path="res://graphics/pokemon/sirfetchd/icon.png" id="8_1gcxx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_570im"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6o3vy"]
+
+[sub_resource type="Resource" id="Resource_svpat"]
+script = ExtResource("9_570im")
+nivel = 0
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_76ba0"]
+script = ExtResource("9_570im")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_2bwno"]
+script = ExtResource("9_570im")
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_3bvak"]
+script = ExtResource("9_570im")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_bgfhp"]
+script = ExtResource("9_570im")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_ctmet"]
+script = ExtResource("9_570im")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_51s6g"]
+script = ExtResource("9_570im")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_pbghj"]
+script = ExtResource("9_570im")
+nivel = 15
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_tjkqt"]
+script = ExtResource("9_570im")
+nivel = 20
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_82udf"]
+script = ExtResource("9_570im")
+nivel = 25
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_fcxv4"]
+script = ExtResource("9_570im")
+nivel = 30
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_j3gku"]
+script = ExtResource("9_570im")
+nivel = 35
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_3pen7"]
+script = ExtResource("9_570im")
+nivel = 40
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_1sxr6"]
+script = ExtResource("9_570im")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_oy6bo"]
+script = ExtResource("9_570im")
+nivel = 50
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_g0h14"]
+script = ExtResource("9_570im")
+nivel = 55
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_08wfm"]
+script = ExtResource("9_570im")
+nivel = 60
+moveID = 515
+
+[sub_resource type="Resource" id="Resource_abt3k"]
+script = ExtResource("9_570im")
+nivel = 65
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_pcvby"]
+script = ExtResource("9_570im")
+nivel = 70
+moveID = 722
+
+[resource]
+script = ExtResource("10_6o3vy")
+id = 865
+baseHP = 62
+baseAttack = 135
+baseDefense = 95
+baseSpeed = 65
+baseSpAttack = 68
+baseSpDefense = 82
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 177
+evYieldAttack = 2
+itemRare = 393
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 5])
+abilities = Array[int]([80, 0, 113])
+categoryName = "Wild Duck"
+speciesName = "Sirfetch'd"
+cryID = ExtResource("3_dg7sq")
+natDexNum = 865
+height = 0.8
+weight = 117.0
+description = "Only Farfetch'd that have survived many
+battles can attain this evolution. When
+this Pokémon's leek withers, it will
+retire from combat."
+bodyColor = 8
+frontNormal = ExtResource("6_02bx4")
+frontShiny = ExtResource("7_i3vx7")
+backNormal = ExtResource("1_accj8")
+backShiny = ExtResource("2_vp2mj")
+icon = ExtResource("8_1gcxx")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_570im")]([SubResource("Resource_svpat"), SubResource("Resource_76ba0"), SubResource("Resource_2bwno"), SubResource("Resource_3bvak"), SubResource("Resource_bgfhp"), SubResource("Resource_ctmet"), SubResource("Resource_51s6g"), SubResource("Resource_pbghj"), SubResource("Resource_tjkqt"), SubResource("Resource_82udf"), SubResource("Resource_fcxv4"), SubResource("Resource_j3gku"), SubResource("Resource_3pen7"), SubResource("Resource_1sxr6"), SubResource("Resource_oy6bo"), SubResource("Resource_g0h14"), SubResource("Resource_08wfm"), SubResource("Resource_abt3k"), SubResource("Resource_pcvby")])

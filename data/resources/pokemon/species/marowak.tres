@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ces1l3mqfcwa2"]
+
+[ext_resource type="Texture2D" uid="uid://curj1r2vccfhh" path="res://graphics/pokemon/marowak/back.png" id="1_fr53m"]
+[ext_resource type="Texture2D" uid="uid://b7h1c0bes3hb7" path="res://graphics/pokemon/marowak/back_shiny.png" id="2_xagdr"]
+[ext_resource type="AudioStream" uid="uid://3jfxv5p7k06b" path="res://sfx/se/cries/marowak.wav" id="3_lw2pl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4d7fi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mhran"]
+[ext_resource type="Texture2D" uid="uid://dkjennu72sh8h" path="res://graphics/pokemon/marowak/front.png" id="6_met8a"]
+[ext_resource type="Texture2D" uid="uid://cdhrr6xyt1cy0" path="res://graphics/pokemon/marowak/front_shiny.png" id="7_lpuo3"]
+[ext_resource type="Texture2D" uid="uid://c76ptgh7bnotm" path="res://graphics/pokemon/marowak/icon.png" id="8_hslsm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8iq8w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pe775"]
+
+[sub_resource type="Resource" id="Resource_1u6h7"]
+script = ExtResource("9_8iq8w")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_rcoj4"]
+script = ExtResource("9_8iq8w")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_giuc4"]
+script = ExtResource("9_8iq8w")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_h3xx6"]
+script = ExtResource("9_8iq8w")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_xa0bl"]
+script = ExtResource("9_8iq8w")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_h7htl"]
+script = ExtResource("9_8iq8w")
+nivel = 16
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_lvtg7"]
+script = ExtResource("9_8iq8w")
+nivel = 20
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_7vssc"]
+script = ExtResource("9_8iq8w")
+nivel = 24
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_fukn3"]
+script = ExtResource("9_8iq8w")
+nivel = 31
+moveID = 198
+
+[sub_resource type="Resource" id="Resource_gruny"]
+script = ExtResource("9_8iq8w")
+nivel = 36
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_8bmbb"]
+script = ExtResource("9_8iq8w")
+nivel = 42
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_krc03"]
+script = ExtResource("9_8iq8w")
+nivel = 48
+moveID = 155
+
+[sub_resource type="Resource" id="Resource_exwmq"]
+script = ExtResource("9_8iq8w")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_mqipi"]
+script = ExtResource("9_8iq8w")
+nivel = 60
+moveID = 38
+
+[resource]
+script = ExtResource("10_pe775")
+id = 105
+baseHP = 60
+baseAttack = 80
+baseDefense = 110
+baseSpeed = 45
+baseSpAttack = 50
+types = Array[int]([5, 5])
+catchRate = 75
+evYieldDefense = 2
+itemRare = 394
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([69, 31, 4])
+categoryName = "Bone Keeper"
+speciesName = "Marowak"
+cryID = ExtResource("3_lw2pl")
+natDexNum = 105
+height = 1.0
+weight = 45.0
+description = "A Marowak is the evolved form of a Cubone
+that has grown tough by overcoming the
+grief of losing its mother. Its tempered
+and hardened spirit is not easily broken."
+bodyColor = 5
+frontNormal = ExtResource("6_met8a")
+frontShiny = ExtResource("7_lpuo3")
+backNormal = ExtResource("1_fr53m")
+backShiny = ExtResource("2_xagdr")
+icon = ExtResource("8_hslsm")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_8iq8w")]([SubResource("Resource_1u6h7"), SubResource("Resource_rcoj4"), SubResource("Resource_giuc4"), SubResource("Resource_h3xx6"), SubResource("Resource_xa0bl"), SubResource("Resource_h7htl"), SubResource("Resource_lvtg7"), SubResource("Resource_7vssc"), SubResource("Resource_fukn3"), SubResource("Resource_gruny"), SubResource("Resource_8bmbb"), SubResource("Resource_krc03"), SubResource("Resource_exwmq"), SubResource("Resource_mqipi")])
+formSpeciesIDTable = Array[int]([105, 973, 1483])

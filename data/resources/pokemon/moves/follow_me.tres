@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://2hafqensmvn4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rpcub"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_v7832"]
+
+[sub_resource type="Resource" id="Resource_06x6i"]
+script = ExtResource("1_rpcub")
+moveEffect = 124
+
+[resource]
+script = ExtResource("2_v7832")
+id = 266
+moveName = "Follow Me"
+description = "Draws attention to make
+foes attack only the user."
+effect = 101
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+priority = 2
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_rpcub")]([SubResource("Resource_06x6i")])

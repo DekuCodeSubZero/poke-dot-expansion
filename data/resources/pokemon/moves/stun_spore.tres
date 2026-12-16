@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d25baf58jwy0a"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4265m"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_8ohvh"]
+
+[sub_resource type="Resource" id="Resource_krtjl"]
+script = ExtResource("1_4265m")
+moveEffect = 5
+
+[resource]
+script = ExtResource("2_8ohvh")
+id = 78
+moveName = "Stun Spore"
+description = "Scatters a powder that
+paralyzes the foe."
+effect = 6
+type = 13
+category = 3
+accuracy = 75
+pp = 30
+zMoveValue = 20
+magicCoatAffected = true
+powderMove = true
+validApprenticeMove = true
+nonVolatileStatus = 5
+additionalEffects = Array[ExtResource("1_4265m")]([SubResource("Resource_krtjl")])

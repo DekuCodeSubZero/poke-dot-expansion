@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xlan7aeqbfaq"]
+
+[ext_resource type="Texture2D" uid="uid://bew5s3btnwhhc" path="res://graphics/pokemon/xurkitree/back.png" id="1_c87rs"]
+[ext_resource type="Texture2D" uid="uid://3vmjqd57yypq" path="res://graphics/pokemon/xurkitree/back_shiny.png" id="2_ttgri"]
+[ext_resource type="AudioStream" uid="uid://86c64h8r40dw" path="res://sfx/se/cries/xurkitree.wav" id="3_f554q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ar5se"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_blxjx"]
+[ext_resource type="Texture2D" uid="uid://mj61sctkgar7" path="res://graphics/pokemon/xurkitree/front.png" id="6_oe4mu"]
+[ext_resource type="Texture2D" uid="uid://dcg00kgwyxs3x" path="res://graphics/pokemon/xurkitree/front_shiny.png" id="7_y28yu"]
+[ext_resource type="Texture2D" uid="uid://kcme0wej6caj" path="res://graphics/pokemon/xurkitree/icon.png" id="8_5upa8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wfkoq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c04m1"]
+
+[sub_resource type="Resource" id="Resource_u2y5o"]
+script = ExtResource("9_wfkoq")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_3kaqb"]
+script = ExtResource("9_wfkoq")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_7hxqm"]
+script = ExtResource("9_wfkoq")
+nivel = 5
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_lesul"]
+script = ExtResource("9_wfkoq")
+nivel = 10
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_hy7i4"]
+script = ExtResource("9_wfkoq")
+nivel = 15
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_d5wdv"]
+script = ExtResource("9_wfkoq")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_s85j7"]
+script = ExtResource("9_wfkoq")
+nivel = 25
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_2gasr"]
+script = ExtResource("9_wfkoq")
+nivel = 30
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_uvcox"]
+script = ExtResource("9_wfkoq")
+nivel = 35
+moveID = 598
+
+[sub_resource type="Resource" id="Resource_t6al4"]
+script = ExtResource("9_wfkoq")
+nivel = 40
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_ih4by"]
+script = ExtResource("9_wfkoq")
+nivel = 45
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_dosuk"]
+script = ExtResource("9_wfkoq")
+nivel = 50
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_fijkc"]
+script = ExtResource("9_wfkoq")
+nivel = 55
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_685up"]
+script = ExtResource("9_wfkoq")
+nivel = 60
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_i6wpt"]
+script = ExtResource("9_wfkoq")
+nivel = 65
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_rvmcc"]
+script = ExtResource("9_wfkoq")
+nivel = 70
+moveID = 192
+
+[resource]
+script = ExtResource("10_c04m1")
+id = 796
+baseHP = 83
+baseAttack = 89
+baseDefense = 71
+baseSpeed = 83
+baseSpAttack = 173
+baseSpDefense = 71
+types = Array[int]([14, 14])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Glowing"
+speciesName = "Xurkitree"
+cryID = ExtResource("3_f554q")
+natDexNum = 796
+height = 3.8
+weight = 100.0
+description = "One of the mysterious life-forms known
+as Ultra Beasts. Astonishing electric
+shocks emanate from its entire body,
+according to witnesses."
+bodyColor = 4
+frontNormal = ExtResource("6_oe4mu")
+frontShiny = ExtResource("7_y28yu")
+backNormal = ExtResource("1_c87rs")
+backShiny = ExtResource("2_ttgri")
+icon = ExtResource("8_5upa8")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_wfkoq")]([SubResource("Resource_u2y5o"), SubResource("Resource_3kaqb"), SubResource("Resource_7hxqm"), SubResource("Resource_lesul"), SubResource("Resource_hy7i4"), SubResource("Resource_d5wdv"), SubResource("Resource_s85j7"), SubResource("Resource_2gasr"), SubResource("Resource_uvcox"), SubResource("Resource_t6al4"), SubResource("Resource_ih4by"), SubResource("Resource_dosuk"), SubResource("Resource_fijkc"), SubResource("Resource_685up"), SubResource("Resource_i6wpt"), SubResource("Resource_rvmcc")])
+isUltraBeast = true

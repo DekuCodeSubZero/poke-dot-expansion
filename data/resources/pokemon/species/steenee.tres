@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4h07hku3gl60"]
+
+[ext_resource type="Texture2D" uid="uid://t5hcw0q4a7vn" path="res://graphics/pokemon/steenee/back.png" id="1_w6mih"]
+[ext_resource type="Texture2D" uid="uid://su1tmvw0ax7q" path="res://graphics/pokemon/steenee/back_shiny.png" id="2_5udrb"]
+[ext_resource type="AudioStream" uid="uid://denlj7vngafuv" path="res://sfx/se/cries/steenee.wav" id="3_81yg5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wtahp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2mjdy"]
+[ext_resource type="Texture2D" uid="uid://cflrgfq8ibhfv" path="res://graphics/pokemon/steenee/front.png" id="6_e36hr"]
+[ext_resource type="Texture2D" uid="uid://b8wxvykxifvvh" path="res://graphics/pokemon/steenee/front_shiny.png" id="7_hd5pf"]
+[ext_resource type="Texture2D" uid="uid://b4122s62msk1o" path="res://graphics/pokemon/steenee/icon.png" id="8_btmy5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i0e68"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q50k4"]
+
+[sub_resource type="Resource" id="Resource_2tdex"]
+script = ExtResource("4_wtahp")
+metodo = 1
+especieDestino = 763
+
+[sub_resource type="Resource" id="Resource_r3imw"]
+script = ExtResource("9_i0e68")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_fmr83"]
+script = ExtResource("9_i0e68")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_l13us"]
+script = ExtResource("9_i0e68")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_vpbl0"]
+script = ExtResource("9_i0e68")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_repdk"]
+script = ExtResource("9_i0e68")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_8c5fl"]
+script = ExtResource("9_i0e68")
+nivel = 16
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_38ce2"]
+script = ExtResource("9_i0e68")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_ybyuu"]
+script = ExtResource("9_i0e68")
+nivel = 28
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_5yvwb"]
+script = ExtResource("9_i0e68")
+nivel = 34
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_ewdh5"]
+script = ExtResource("9_i0e68")
+nivel = 40
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_cqrf3"]
+script = ExtResource("9_i0e68")
+nivel = 46
+moveID = 437
+
+[resource]
+script = ExtResource("10_q50k4")
+id = 762
+baseHP = 52
+baseAttack = 40
+baseDefense = 48
+baseSpeed = 62
+baseSpAttack = 40
+baseSpDefense = 48
+types = Array[int]([13, 13])
+catchRate = 120
+expYield = 102
+evYieldSpeed = 2
+itemRare = 454
+genderRatio = 254
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([102, 12, 175])
+categoryName = "Fruit"
+speciesName = "Steenee"
+cryID = ExtResource("3_81yg5")
+natDexNum = 762
+height = 0.7
+weight = 8.2
+description = "The sepals on its head developed to
+protect its body. These are quite hard, so
+even if pecked by bird Pokémon, this
+Pokémon is totally fine."
+bodyColor = 6
+frontNormal = ExtResource("6_e36hr")
+frontShiny = ExtResource("7_hd5pf")
+backNormal = ExtResource("1_w6mih")
+backShiny = ExtResource("2_5udrb")
+icon = ExtResource("8_btmy5")
+frontPicYOffset = 7
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_i0e68")]([SubResource("Resource_r3imw"), SubResource("Resource_fmr83"), SubResource("Resource_l13us"), SubResource("Resource_vpbl0"), SubResource("Resource_repdk"), SubResource("Resource_8c5fl"), SubResource("Resource_38ce2"), SubResource("Resource_ybyuu"), SubResource("Resource_5yvwb"), SubResource("Resource_ewdh5"), SubResource("Resource_cqrf3")])
+evolutions = Array[ExtResource("4_wtahp")]([SubResource("Resource_2tdex")])

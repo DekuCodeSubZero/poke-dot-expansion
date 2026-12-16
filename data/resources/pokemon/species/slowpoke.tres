@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7s1aod2wk332"]
+
+[ext_resource type="Texture2D" uid="uid://bb1a08wc1v1gf" path="res://graphics/pokemon/slowpoke/back.png" id="1_7snby"]
+[ext_resource type="Texture2D" uid="uid://ce2w1yf058omp" path="res://graphics/pokemon/slowpoke/back_shiny.png" id="2_il2od"]
+[ext_resource type="AudioStream" uid="uid://ctdqv44s5hcml" path="res://sfx/se/cries/slowpoke.wav" id="3_lehra"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_efvrh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cipho"]
+[ext_resource type="Texture2D" uid="uid://dyqjwxohb0nbd" path="res://graphics/pokemon/slowpoke/front.png" id="6_vv0pb"]
+[ext_resource type="Texture2D" uid="uid://deua5nkm7khrk" path="res://graphics/pokemon/slowpoke/front_shiny.png" id="7_3cuuu"]
+[ext_resource type="Texture2D" uid="uid://dco2q2rc0j5mh" path="res://graphics/pokemon/slowpoke/icon.png" id="8_udwlq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_511hq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_knvl8"]
+
+[sub_resource type="Resource" id="Resource_aqpck"]
+script = ExtResource("4_efvrh")
+metodo = 1
+param = 37
+especieDestino = 80
+
+[sub_resource type="Resource" id="Resource_fuvgs"]
+script = ExtResource("4_efvrh")
+metodo = 2
+especieDestino = 199
+
+[sub_resource type="Resource" id="Resource_rkgne"]
+script = ExtResource("4_efvrh")
+metodo = 3
+param = 465
+especieDestino = 199
+
+[sub_resource type="Resource" id="Resource_0o7fk"]
+script = ExtResource("9_511hq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_p8cs4"]
+script = ExtResource("9_511hq")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_eevlm"]
+script = ExtResource("9_511hq")
+nivel = 3
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_p7hka"]
+script = ExtResource("9_511hq")
+nivel = 6
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ibclq"]
+script = ExtResource("9_511hq")
+nivel = 9
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_wnu2c"]
+script = ExtResource("9_511hq")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_ltrg6"]
+script = ExtResource("9_511hq")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_4qhwh"]
+script = ExtResource("9_511hq")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_f1d20"]
+script = ExtResource("9_511hq")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_6gto7"]
+script = ExtResource("9_511hq")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_1abp7"]
+script = ExtResource("9_511hq")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_pdigw"]
+script = ExtResource("9_511hq")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_si3xj"]
+script = ExtResource("9_511hq")
+nivel = 33
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_dmine"]
+script = ExtResource("9_511hq")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_lb8eq"]
+script = ExtResource("9_511hq")
+nivel = 39
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_1drh6"]
+script = ExtResource("9_511hq")
+nivel = 42
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_oimvo"]
+script = ExtResource("9_511hq")
+nivel = 45
+moveID = 505
+
+[resource]
+script = ExtResource("10_knvl8")
+id = 79
+baseHP = 90
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 15
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([12, 15])
+catchRate = 190
+evYieldHP = 1
+itemRare = 485
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([12, 20, 144])
+categoryName = "Dopey"
+speciesName = "Slowpoke"
+cryID = ExtResource("3_lehra")
+natDexNum = 79
+height = 1.2
+weight = 36.0
+description = "It catches prey by dipping its tail in
+water at the side of a river. But it often
+forgets what it is doing and spends entire
+days just loafing at water's edge."
+bodyColor = 9
+frontNormal = ExtResource("6_vv0pb")
+frontShiny = ExtResource("7_3cuuu")
+backNormal = ExtResource("1_7snby")
+backShiny = ExtResource("2_il2od")
+icon = ExtResource("8_udwlq")
+levelUpLearnset = Array[ExtResource("9_511hq")]([SubResource("Resource_0o7fk"), SubResource("Resource_p8cs4"), SubResource("Resource_eevlm"), SubResource("Resource_p7hka"), SubResource("Resource_ibclq"), SubResource("Resource_wnu2c"), SubResource("Resource_ltrg6"), SubResource("Resource_4qhwh"), SubResource("Resource_f1d20"), SubResource("Resource_6gto7"), SubResource("Resource_1abp7"), SubResource("Resource_pdigw"), SubResource("Resource_si3xj"), SubResource("Resource_dmine"), SubResource("Resource_lb8eq"), SubResource("Resource_1drh6"), SubResource("Resource_oimvo")])
+evolutions = Array[ExtResource("4_efvrh")]([SubResource("Resource_aqpck"), SubResource("Resource_fuvgs"), SubResource("Resource_rkgne")])
+formSpeciesIDTable = Array[int]([79, 977])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://de6i6lg30gixg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s4ks0"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_asip4"]
+
+[sub_resource type="Resource" id="Resource_u5o5r"]
+script = ExtResource("1_s4ks0")
+moveEffect = 16
+stageAtk = 2
+
+[resource]
+script = ExtResource("2_asip4")
+id = 297
+moveName = "Feather Dance"
+description = "Envelops the foe with down
+to harshly lower Attack."
+effect = 2
+type = 3
+category = 3
+pp = 15
+zMoveValue = 11
+magicCoatAffected = true
+danceMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_s4ks0")]([SubResource("Resource_u5o5r")])

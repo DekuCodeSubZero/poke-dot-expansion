@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ct08wheyyucpx"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jnwux"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_snj4k"]
+
+[sub_resource type="Resource" id="Resource_m0ktn"]
+script = ExtResource("1_jnwux")
+moveEffect = 25
+selfTarget = true
+
+[resource]
+script = ExtResource("2_snj4k")
+id = 761
+moveName = "Raging Fury"
+description = "A rampage of 2 to 3 turns
+that confuses the user."
+type = 11
+power = 120
+target = 3
+pp = 10
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_jnwux")]([SubResource("Resource_m0ktn")])

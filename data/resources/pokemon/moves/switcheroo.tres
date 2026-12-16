@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bqj25xsogkstw"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_c6lkl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_wtqgu"]
+
+[sub_resource type="Resource" id="Resource_0itgl"]
+script = ExtResource("1_c6lkl")
+moveEffect = 95
+
+[resource]
+script = ExtResource("2_wtqgu")
+id = 415
+moveName = "Switcheroo"
+description = "Swaps items with the foe
+faster than the eye can see."
+effect = 106
+type = 18
+category = 3
+pp = 10
+zMoveValue = 15
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+additionalEffects = Array[ExtResource("1_c6lkl")]([SubResource("Resource_0itgl")])

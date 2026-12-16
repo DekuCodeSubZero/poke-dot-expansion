@@ -1,0 +1,83 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsc3jfe05ff25"]
+
+[ext_resource type="Texture2D" uid="uid://bytyhu88y2l3a" path="res://graphics/pokemon/tyrogue/back.png" id="1_yup8l"]
+[ext_resource type="Texture2D" uid="uid://d1g5sy1hs2hhx" path="res://graphics/pokemon/tyrogue/back_shiny.png" id="2_b2vs4"]
+[ext_resource type="AudioStream" uid="uid://cbswg8vc6vxxx" path="res://sfx/se/cries/tyrogue.wav" id="3_faq2f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ppa0q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q020i"]
+[ext_resource type="Texture2D" uid="uid://d4g5ku1b6fdxp" path="res://graphics/pokemon/tyrogue/front.png" id="6_w8c0x"]
+[ext_resource type="Texture2D" uid="uid://d2ibf22ec3m61" path="res://graphics/pokemon/tyrogue/front_shiny.png" id="7_511oi"]
+[ext_resource type="Texture2D" uid="uid://dvqbx7dg0vrwn" path="res://graphics/pokemon/tyrogue/icon.png" id="8_u5qhb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cc2uv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8rhrx"]
+
+[sub_resource type="Resource" id="Resource_tp34d"]
+script = ExtResource("4_ppa0q")
+metodo = 1
+param = 20
+especieDestino = 107
+
+[sub_resource type="Resource" id="Resource_xa0t4"]
+script = ExtResource("4_ppa0q")
+metodo = 1
+param = 20
+especieDestino = 106
+
+[sub_resource type="Resource" id="Resource_6xmm6"]
+script = ExtResource("4_ppa0q")
+metodo = 1
+param = 20
+especieDestino = 237
+
+[sub_resource type="Resource" id="Resource_5mvj3"]
+script = ExtResource("9_cc2uv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_w58ip"]
+script = ExtResource("9_cc2uv")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_u0hfa"]
+script = ExtResource("9_cc2uv")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_s05ga"]
+script = ExtResource("9_cc2uv")
+moveID = 270
+
+[resource]
+script = ExtResource("10_8rhrx")
+id = 236
+baseHP = 35
+baseAttack = 35
+baseDefense = 35
+baseSpeed = 35
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([2, 2])
+catchRate = 75
+evYieldAttack = 1
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([62, 80, 72])
+categoryName = "Scuffle"
+speciesName = "Tyrogue"
+cryID = ExtResource("3_faq2f")
+natDexNum = 236
+height = 0.7
+weight = 21.0
+description = "Tyrogue become stressed out if they do
+not get to train every day. When raising
+this Pokémon, the Trainer must establish
+a regular training schedule."
+bodyColor = 6
+frontNormal = ExtResource("6_w8c0x")
+frontShiny = ExtResource("7_511oi")
+backNormal = ExtResource("1_yup8l")
+backShiny = ExtResource("2_b2vs4")
+icon = ExtResource("8_u5qhb")
+frontPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_cc2uv")]([SubResource("Resource_5mvj3"), SubResource("Resource_w58ip"), SubResource("Resource_u0hfa"), SubResource("Resource_s05ga")])
+evolutions = Array[ExtResource("4_ppa0q")]([SubResource("Resource_tp34d"), SubResource("Resource_xa0t4"), SubResource("Resource_6xmm6")])

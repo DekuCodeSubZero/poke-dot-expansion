@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ce3bt7fgnqpyq"]
+
+[ext_resource type="Texture2D" uid="uid://nuv1ksek2by3" path="res://graphics/pokemon/porygon_z/back.png" id="1_tig4g"]
+[ext_resource type="Texture2D" uid="uid://d0cq0i5vu0ic0" path="res://graphics/pokemon/porygon_z/back_shiny.png" id="2_yecrb"]
+[ext_resource type="AudioStream" uid="uid://c32f8aiw5jrhb" path="res://sfx/se/cries/porygon_z.wav" id="3_y0y05"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sepr1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_46tjm"]
+[ext_resource type="Texture2D" uid="uid://pk6g7y2gjfd8" path="res://graphics/pokemon/porygon_z/front.png" id="6_oyw0f"]
+[ext_resource type="Texture2D" uid="uid://jb77bwh6allf" path="res://graphics/pokemon/porygon_z/front_shiny.png" id="7_ewuj2"]
+[ext_resource type="Texture2D" uid="uid://dh6ea505l24c2" path="res://graphics/pokemon/porygon_z/icon.png" id="8_4vlwm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mo0kj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vgfvs"]
+
+[sub_resource type="Resource" id="Resource_wksrq"]
+script = ExtResource("9_mo0kj")
+moveID = 160
+
+[sub_resource type="Resource" id="Resource_f1it7"]
+script = ExtResource("9_mo0kj")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_bk1k8"]
+script = ExtResource("9_mo0kj")
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_tpq6h"]
+script = ExtResource("9_mo0kj")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_rfmo0"]
+script = ExtResource("9_mo0kj")
+moveID = 433
+
+[sub_resource type="Resource" id="Resource_prr86"]
+script = ExtResource("9_mo0kj")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_jdhui"]
+script = ExtResource("9_mo0kj")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bo664"]
+script = ExtResource("9_mo0kj")
+nivel = 15
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_t808n"]
+script = ExtResource("9_mo0kj")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_pwt5a"]
+script = ExtResource("9_mo0kj")
+nivel = 25
+moveID = 176
+
+[sub_resource type="Resource" id="Resource_fde37"]
+script = ExtResource("9_mo0kj")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_huyhe"]
+script = ExtResource("9_mo0kj")
+nivel = 35
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_tlo16"]
+script = ExtResource("9_mo0kj")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_lpwal"]
+script = ExtResource("9_mo0kj")
+nivel = 45
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_2kgwg"]
+script = ExtResource("9_mo0kj")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_d1fvc"]
+script = ExtResource("9_mo0kj")
+nivel = 55
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_p0atn"]
+script = ExtResource("9_mo0kj")
+nivel = 60
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_p3c5o"]
+script = ExtResource("9_mo0kj")
+nivel = 65
+moveID = 63
+
+[resource]
+script = ExtResource("10_vgfvs")
+id = 474
+baseHP = 85
+baseAttack = 80
+baseDefense = 70
+baseSpeed = 90
+baseSpAttack = 135
+baseSpDefense = 75
+types = Array[int]([1, 1])
+catchRate = 30
+expYield = 268
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([91, 88, 148])
+categoryName = "Virtual"
+speciesName = "Porygon-Z"
+cryID = ExtResource("3_y0y05")
+natDexNum = 474
+height = 0.9
+weight = 34.0
+description = "In order to create a more advanced
+Pokémon, an additional program was
+installed, but apparently it contained a
+defect that made it move oddly."
+frontNormal = ExtResource("6_oyw0f")
+frontShiny = ExtResource("7_ewuj2")
+backNormal = ExtResource("1_tig4g")
+backShiny = ExtResource("2_yecrb")
+icon = ExtResource("8_4vlwm")
+frontPicYOffset = 6
+backPicYOffset = 6
+enemyMonElevation = 12
+levelUpLearnset = Array[ExtResource("9_mo0kj")]([SubResource("Resource_wksrq"), SubResource("Resource_f1it7"), SubResource("Resource_bk1k8"), SubResource("Resource_tpq6h"), SubResource("Resource_rfmo0"), SubResource("Resource_prr86"), SubResource("Resource_jdhui"), SubResource("Resource_bo664"), SubResource("Resource_t808n"), SubResource("Resource_pwt5a"), SubResource("Resource_fde37"), SubResource("Resource_huyhe"), SubResource("Resource_tlo16"), SubResource("Resource_lpwal"), SubResource("Resource_2kgwg"), SubResource("Resource_d1fvc"), SubResource("Resource_p0atn"), SubResource("Resource_p3c5o")])

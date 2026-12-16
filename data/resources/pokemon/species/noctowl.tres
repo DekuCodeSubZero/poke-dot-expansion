@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cr47b0yjdg50x"]
+
+[ext_resource type="Texture2D" uid="uid://idnowthvgvv5" path="res://graphics/pokemon/noctowl/back.png" id="1_m46nh"]
+[ext_resource type="Texture2D" uid="uid://d05kmrwg2njbr" path="res://graphics/pokemon/noctowl/back_shiny.png" id="2_slmcq"]
+[ext_resource type="AudioStream" uid="uid://by4slst7ff7m7" path="res://sfx/se/cries/noctowl.wav" id="3_wmb8h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wnmmt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qw7y7"]
+[ext_resource type="Texture2D" uid="uid://cs66lxs3rred6" path="res://graphics/pokemon/noctowl/front.png" id="6_fggmm"]
+[ext_resource type="Texture2D" uid="uid://gudiqd6nyv0s" path="res://graphics/pokemon/noctowl/front_shiny.png" id="7_guue0"]
+[ext_resource type="Texture2D" uid="uid://cjd2qdc0lgsum" path="res://graphics/pokemon/noctowl/icon.png" id="8_eu6v8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_83hxe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pusdk"]
+
+[sub_resource type="Resource" id="Resource_uwlvr"]
+script = ExtResource("9_83hxe")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_fbmgm"]
+script = ExtResource("9_83hxe")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_nndum"]
+script = ExtResource("9_83hxe")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_8y6gf"]
+script = ExtResource("9_83hxe")
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_5k7yp"]
+script = ExtResource("9_83hxe")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_3jy05"]
+script = ExtResource("9_83hxe")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_d66qd"]
+script = ExtResource("9_83hxe")
+nivel = 12
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_qpoka"]
+script = ExtResource("9_83hxe")
+nivel = 15
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_rne37"]
+script = ExtResource("9_83hxe")
+nivel = 18
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_tw3bv"]
+script = ExtResource("9_83hxe")
+nivel = 23
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_u1bdn"]
+script = ExtResource("9_83hxe")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_04nj1"]
+script = ExtResource("9_83hxe")
+nivel = 33
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_qa6os"]
+script = ExtResource("9_83hxe")
+nivel = 38
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_xf66x"]
+script = ExtResource("9_83hxe")
+nivel = 43
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_lomjy"]
+script = ExtResource("9_83hxe")
+nivel = 48
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_0finv"]
+script = ExtResource("9_83hxe")
+nivel = 53
+moveID = 138
+
+[resource]
+script = ExtResource("10_pusdk")
+id = 164
+baseHP = 100
+baseAttack = 50
+baseDefense = 50
+baseSpeed = 70
+baseSpDefense = 96
+types = Array[int]([1, 3])
+catchRate = 90
+expYield = 158
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([15, 51, 110])
+categoryName = "Owl"
+speciesName = "Noctowl"
+cryID = ExtResource("3_wmb8h")
+natDexNum = 164
+height = 1.6
+weight = 40.8
+description = "It unfailingly catches prey in darkness.
+Noctowl owe their success to superior
+vision that allows them to see in minimal
+light, and to their supple and silent wings."
+bodyColor = 5
+frontNormal = ExtResource("6_fggmm")
+frontShiny = ExtResource("7_guue0")
+backNormal = ExtResource("1_m46nh")
+backShiny = ExtResource("2_slmcq")
+icon = ExtResource("8_eu6v8")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_83hxe")]([SubResource("Resource_uwlvr"), SubResource("Resource_fbmgm"), SubResource("Resource_nndum"), SubResource("Resource_8y6gf"), SubResource("Resource_5k7yp"), SubResource("Resource_3jy05"), SubResource("Resource_d66qd"), SubResource("Resource_qpoka"), SubResource("Resource_rne37"), SubResource("Resource_tw3bv"), SubResource("Resource_u1bdn"), SubResource("Resource_04nj1"), SubResource("Resource_qa6os"), SubResource("Resource_xf66x"), SubResource("Resource_lomjy"), SubResource("Resource_0finv")])

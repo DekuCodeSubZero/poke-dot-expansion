@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://u8hq0ucwdvsf"]
+
+[ext_resource type="Texture2D" uid="uid://d3olwyxpf8s2s" path="res://graphics/pokemon/slakoth/back.png" id="1_swr0v"]
+[ext_resource type="Texture2D" uid="uid://druo1o7o3cnou" path="res://graphics/pokemon/slakoth/back_shiny.png" id="2_q2dv2"]
+[ext_resource type="AudioStream" uid="uid://dp5xc7jqv8esi" path="res://sfx/se/cries/slakoth.wav" id="3_tmkfo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q1udf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s2bm0"]
+[ext_resource type="Texture2D" uid="uid://cnjj4dx67v10t" path="res://graphics/pokemon/slakoth/front.png" id="6_b8d70"]
+[ext_resource type="Texture2D" uid="uid://bw4tk1tym1ec4" path="res://graphics/pokemon/slakoth/front_shiny.png" id="7_ibsxa"]
+[ext_resource type="Texture2D" uid="uid://bgl6kfi7fw2cp" path="res://graphics/pokemon/slakoth/icon.png" id="8_5235i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wvpof"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wxtrj"]
+
+[sub_resource type="Resource" id="Resource_kspmg"]
+script = ExtResource("4_q1udf")
+metodo = 1
+param = 18
+especieDestino = 288
+
+[sub_resource type="Resource" id="Resource_vjyio"]
+script = ExtResource("9_wvpof")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_xabca"]
+script = ExtResource("9_wvpof")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_wwxxv"]
+script = ExtResource("9_wvpof")
+nivel = 6
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_nmyui"]
+script = ExtResource("9_wvpof")
+nivel = 9
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_81p0s"]
+script = ExtResource("9_wvpof")
+nivel = 14
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_0padu"]
+script = ExtResource("9_wvpof")
+nivel = 17
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_lt0dp"]
+script = ExtResource("9_wvpof")
+nivel = 22
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_tscq5"]
+script = ExtResource("9_wvpof")
+nivel = 25
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_lxfus"]
+script = ExtResource("9_wvpof")
+nivel = 30
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_xq1ty"]
+script = ExtResource("9_wvpof")
+nivel = 33
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_gnrcc"]
+script = ExtResource("9_wvpof")
+nivel = 38
+moveID = 583
+
+[resource]
+script = ExtResource("10_wxtrj")
+id = 287
+baseHP = 60
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 30
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([1, 1])
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([54, 0, 0])
+categoryName = "Slacker"
+speciesName = "Slakoth"
+cryID = ExtResource("3_tmkfo")
+natDexNum = 287
+height = 0.8
+weight = 24.0
+description = "It sleeps virtually all day and night long.
+It doesn't change its nest its entire life,
+but it sometimes travels great distances
+by swimming in rivers."
+bodyColor = 5
+frontNormal = ExtResource("6_b8d70")
+frontShiny = ExtResource("7_ibsxa")
+backNormal = ExtResource("1_swr0v")
+backShiny = ExtResource("2_q2dv2")
+icon = ExtResource("8_5235i")
+levelUpLearnset = Array[ExtResource("9_wvpof")]([SubResource("Resource_vjyio"), SubResource("Resource_xabca"), SubResource("Resource_wwxxv"), SubResource("Resource_nmyui"), SubResource("Resource_81p0s"), SubResource("Resource_0padu"), SubResource("Resource_lt0dp"), SubResource("Resource_tscq5"), SubResource("Resource_lxfus"), SubResource("Resource_xq1ty"), SubResource("Resource_gnrcc")])
+evolutions = Array[ExtResource("4_q1udf")]([SubResource("Resource_kspmg")])

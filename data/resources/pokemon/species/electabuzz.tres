@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwuvr3gjaxam1"]
+
+[ext_resource type="Texture2D" uid="uid://c32v0tpfki2ut" path="res://graphics/pokemon/electabuzz/back.png" id="1_mg3dg"]
+[ext_resource type="Texture2D" uid="uid://dmictgxcoebn2" path="res://graphics/pokemon/electabuzz/back_shiny.png" id="2_lua2w"]
+[ext_resource type="AudioStream" uid="uid://clyibimnw4m1b" path="res://sfx/se/cries/electabuzz.wav" id="3_3kmm0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wgavl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dj3k3"]
+[ext_resource type="Texture2D" uid="uid://cv67mrm5q4lxd" path="res://graphics/pokemon/electabuzz/front.png" id="6_sltdl"]
+[ext_resource type="Texture2D" uid="uid://jlwvaq7krfi6" path="res://graphics/pokemon/electabuzz/front_shiny.png" id="7_8k5fq"]
+[ext_resource type="Texture2D" uid="uid://2ythrdqkgnsd" path="res://graphics/pokemon/electabuzz/icon.png" id="8_7h7df"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_omjlg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7uk7k"]
+
+[sub_resource type="Resource" id="Resource_7gg4h"]
+script = ExtResource("4_wgavl")
+metodo = 2
+especieDestino = 466
+
+[sub_resource type="Resource" id="Resource_r8f0i"]
+script = ExtResource("4_wgavl")
+metodo = 3
+param = 230
+especieDestino = 466
+
+[sub_resource type="Resource" id="Resource_v1cjy"]
+script = ExtResource("9_omjlg")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_tx88t"]
+script = ExtResource("9_omjlg")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_xllc3"]
+script = ExtResource("9_omjlg")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_et4hi"]
+script = ExtResource("9_omjlg")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_7u1vx"]
+script = ExtResource("9_omjlg")
+nivel = 12
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_ubpuw"]
+script = ExtResource("9_omjlg")
+nivel = 16
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_si5ft"]
+script = ExtResource("9_omjlg")
+nivel = 20
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_tfnnx"]
+script = ExtResource("9_omjlg")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_02qku"]
+script = ExtResource("9_omjlg")
+nivel = 28
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_rf3m1"]
+script = ExtResource("9_omjlg")
+nivel = 34
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_pu30s"]
+script = ExtResource("9_omjlg")
+nivel = 40
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_lxf1v"]
+script = ExtResource("9_omjlg")
+nivel = 46
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_143t4"]
+script = ExtResource("9_omjlg")
+nivel = 52
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_r5hqk"]
+script = ExtResource("9_omjlg")
+nivel = 58
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_w7dax"]
+script = ExtResource("9_omjlg")
+nivel = 64
+moveID = 416
+
+[resource]
+script = ExtResource("10_7uk7k")
+id = 125
+baseHP = 65
+baseAttack = 83
+baseDefense = 57
+baseSpeed = 105
+baseSpDefense = 85
+types = Array[int]([14, 14])
+catchRate = 45
+evYieldSpeed = 2
+itemRare = 230
+genderRatio = 63
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([9, 0, 72])
+categoryName = "Electric"
+speciesName = "Electabuzz"
+cryID = ExtResource("3_3kmm0")
+natDexNum = 125
+height = 1.1
+weight = 30.0
+description = "When a storm approaches, it competes with
+others to scale heights that are likely to
+be stricken by lightning. Some towns use
+Electabuzz in place of lightning rods."
+bodyColor = 2
+frontNormal = ExtResource("6_sltdl")
+frontShiny = ExtResource("7_8k5fq")
+backNormal = ExtResource("1_mg3dg")
+backShiny = ExtResource("2_lua2w")
+icon = ExtResource("8_7h7df")
+levelUpLearnset = Array[ExtResource("9_omjlg")]([SubResource("Resource_v1cjy"), SubResource("Resource_tx88t"), SubResource("Resource_xllc3"), SubResource("Resource_et4hi"), SubResource("Resource_7u1vx"), SubResource("Resource_ubpuw"), SubResource("Resource_si5ft"), SubResource("Resource_tfnnx"), SubResource("Resource_02qku"), SubResource("Resource_rf3m1"), SubResource("Resource_pu30s"), SubResource("Resource_lxf1v"), SubResource("Resource_143t4"), SubResource("Resource_r5hqk"), SubResource("Resource_w7dax")])
+evolutions = Array[ExtResource("4_wgavl")]([SubResource("Resource_7gg4h"), SubResource("Resource_r8f0i")])

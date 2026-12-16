@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxuldnhxeoqe2"]
+
+[ext_resource type="Texture2D" uid="uid://dwtjh4bqve3r1" path="res://graphics/pokemon/venusaur/back.png" id="1_kag5n"]
+[ext_resource type="Texture2D" uid="uid://boursqsiewma5" path="res://graphics/pokemon/venusaur/back_shiny.png" id="2_xrojj"]
+[ext_resource type="AudioStream" uid="uid://bkyp3hl1im3hi" path="res://sfx/se/cries/venusaur.wav" id="3_775vb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xoodv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wrqer"]
+[ext_resource type="Texture2D" uid="uid://ch3cv4tbl71u1" path="res://graphics/pokemon/venusaur/front.png" id="6_fyodw"]
+[ext_resource type="Texture2D" uid="uid://cw2ohqwqkgynl" path="res://graphics/pokemon/venusaur/front_shiny.png" id="7_8kbuh"]
+[ext_resource type="Texture2D" uid="uid://bgp5mgbd0otj8" path="res://graphics/pokemon/venusaur/icon.png" id="8_kgd8u"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_imchw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b5q32"]
+
+[sub_resource type="Resource" id="Resource_tnip5"]
+script = ExtResource("5_wrqer")
+metodo = 14
+especieDestino = 906
+item = 292
+
+[sub_resource type="Resource" id="Resource_7g448"]
+script = ExtResource("5_wrqer")
+metodo = 20
+especieDestino = 1489
+
+[sub_resource type="Resource" id="Resource_fctes"]
+script = ExtResource("5_wrqer")
+metodo = 5
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3sh00"]
+script = ExtResource("5_wrqer")
+metodo = 7
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3hcew"]
+script = ExtResource("9_imchw")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_ybnfq"]
+script = ExtResource("9_imchw")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_3jv32"]
+script = ExtResource("9_imchw")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_5i6x2"]
+script = ExtResource("9_imchw")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_tueuv"]
+script = ExtResource("9_imchw")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hoa4o"]
+script = ExtResource("9_imchw")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_u45es"]
+script = ExtResource("9_imchw")
+nivel = 9
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_is0t8"]
+script = ExtResource("9_imchw")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_3fwxt"]
+script = ExtResource("9_imchw")
+nivel = 15
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_h86tv"]
+script = ExtResource("9_imchw")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_v5tfa"]
+script = ExtResource("9_imchw")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_cuta0"]
+script = ExtResource("9_imchw")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6ahpc"]
+script = ExtResource("9_imchw")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_sf0vu"]
+script = ExtResource("9_imchw")
+nivel = 37
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_kucl5"]
+script = ExtResource("9_imchw")
+nivel = 44
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_w1071"]
+script = ExtResource("9_imchw")
+nivel = 51
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_blnpp"]
+script = ExtResource("9_imchw")
+nivel = 58
+moveID = 76
+
+[resource]
+script = ExtResource("10_b5q32")
+id = 3
+baseHP = 80
+baseAttack = 82
+baseDefense = 83
+baseSpeed = 80
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([13, 4])
+catchRate = 45
+evYieldSpAttack = 2
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 34])
+categoryName = "Seed"
+speciesName = "Venusaur"
+cryID = ExtResource("3_775vb")
+natDexNum = 3
+height = 2.0
+weight = 100.0
+description = "Venusaur's flower is said to take on vivid
+colors if it gets plenty of nutrition and
+sunlight. The flower's aroma soothes the
+emotions of people."
+bodyColor = 3
+frontNormal = ExtResource("6_fyodw")
+frontShiny = ExtResource("7_8kbuh")
+backNormal = ExtResource("1_kag5n")
+backShiny = ExtResource("2_xrojj")
+icon = ExtResource("8_kgd8u")
+frontPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_imchw")]([SubResource("Resource_3hcew"), SubResource("Resource_ybnfq"), SubResource("Resource_3jv32"), SubResource("Resource_5i6x2"), SubResource("Resource_tueuv"), SubResource("Resource_hoa4o"), SubResource("Resource_u45es"), SubResource("Resource_is0t8"), SubResource("Resource_3fwxt"), SubResource("Resource_h86tv"), SubResource("Resource_v5tfa"), SubResource("Resource_cuta0"), SubResource("Resource_6ahpc"), SubResource("Resource_sf0vu"), SubResource("Resource_kucl5"), SubResource("Resource_w1071"), SubResource("Resource_blnpp")])
+formSpeciesIDTable = Array[int]([3, 906, 1489])
+formChangeTable = Array[ExtResource("5_wrqer")]([SubResource("Resource_tnip5"), SubResource("Resource_7g448"), SubResource("Resource_fctes"), SubResource("Resource_3sh00")])

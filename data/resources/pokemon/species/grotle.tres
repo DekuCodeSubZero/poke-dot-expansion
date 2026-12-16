@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dha1niq33d7yn"]
+
+[ext_resource type="Texture2D" uid="uid://bdbq13sc5awyc" path="res://graphics/pokemon/grotle/back.png" id="1_lcg7w"]
+[ext_resource type="Texture2D" uid="uid://iefnjwd47r78" path="res://graphics/pokemon/grotle/back_shiny.png" id="2_meeur"]
+[ext_resource type="AudioStream" uid="uid://b7jfy1ymg3tq0" path="res://sfx/se/cries/grotle.wav" id="3_fau4k"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ny6cv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_g8vom"]
+[ext_resource type="Texture2D" uid="uid://bd53xqwu78mdx" path="res://graphics/pokemon/grotle/front.png" id="6_nya2s"]
+[ext_resource type="Texture2D" uid="uid://dx0b3203ru7bh" path="res://graphics/pokemon/grotle/front_shiny.png" id="7_n61lh"]
+[ext_resource type="Texture2D" uid="uid://cotqjf1vmsn5p" path="res://graphics/pokemon/grotle/icon.png" id="8_jbrsw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pcvsk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xrdps"]
+
+[sub_resource type="Resource" id="Resource_umq3n"]
+script = ExtResource("4_ny6cv")
+metodo = 1
+param = 32
+especieDestino = 389
+
+[sub_resource type="Resource" id="Resource_17bkx"]
+script = ExtResource("9_pcvsk")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_p11wh"]
+script = ExtResource("9_pcvsk")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_w0m5c"]
+script = ExtResource("9_pcvsk")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_5th7a"]
+script = ExtResource("9_pcvsk")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_eym8i"]
+script = ExtResource("9_pcvsk")
+nivel = 17
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_33rnh"]
+script = ExtResource("9_pcvsk")
+nivel = 22
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_77sep"]
+script = ExtResource("9_pcvsk")
+nivel = 27
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_lg4ga"]
+script = ExtResource("9_pcvsk")
+nivel = 32
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_day12"]
+script = ExtResource("9_pcvsk")
+nivel = 37
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_tqtvn"]
+script = ExtResource("9_pcvsk")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_6clg4"]
+script = ExtResource("9_pcvsk")
+nivel = 47
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_t6gx0"]
+script = ExtResource("9_pcvsk")
+nivel = 52
+moveID = 437
+
+[resource]
+script = ExtResource("10_xrdps")
+id = 388
+baseHP = 75
+baseAttack = 89
+baseDefense = 85
+baseSpeed = 36
+baseSpAttack = 55
+baseSpDefense = 65
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 75])
+categoryName = "Grove"
+speciesName = "Grotle"
+cryID = ExtResource("3_fau4k")
+natDexNum = 388
+height = 1.1
+weight = 97.0
+description = "A Grotle that lives in the forest is said
+to have its own secret springwater well. 
+It carries fellow Pokémon there on 
+its back."
+bodyColor = 3
+frontNormal = ExtResource("6_nya2s")
+frontShiny = ExtResource("7_n61lh")
+backNormal = ExtResource("1_lcg7w")
+backShiny = ExtResource("2_meeur")
+icon = ExtResource("8_jbrsw")
+frontPicYOffset = 7
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_pcvsk")]([SubResource("Resource_17bkx"), SubResource("Resource_p11wh"), SubResource("Resource_w0m5c"), SubResource("Resource_5th7a"), SubResource("Resource_eym8i"), SubResource("Resource_33rnh"), SubResource("Resource_77sep"), SubResource("Resource_lg4ga"), SubResource("Resource_day12"), SubResource("Resource_tqtvn"), SubResource("Resource_6clg4"), SubResource("Resource_t6gx0")])
+evolutions = Array[ExtResource("4_ny6cv")]([SubResource("Resource_umq3n")])

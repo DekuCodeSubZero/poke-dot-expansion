@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bjyjlrn54f1i"]
+
+[ext_resource type="Texture2D" uid="uid://dyy6ix0hg7hr6" path="res://graphics/pokemon/geodude/back.png" id="1_x62jp"]
+[ext_resource type="Texture2D" uid="uid://roh4lkm0koni" path="res://graphics/pokemon/geodude/back_shiny.png" id="2_11nl1"]
+[ext_resource type="AudioStream" uid="uid://byewuxfjgqqyp" path="res://sfx/se/cries/geodude.wav" id="3_1xhcc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_848mm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2qyfk"]
+[ext_resource type="Texture2D" uid="uid://yij4w28fbij0" path="res://graphics/pokemon/geodude/front.png" id="6_xklgd"]
+[ext_resource type="Texture2D" uid="uid://baex3nftbqjex" path="res://graphics/pokemon/geodude/front_shiny.png" id="7_3s35c"]
+[ext_resource type="Texture2D" uid="uid://0s5i167ox472" path="res://graphics/pokemon/geodude/icon.png" id="8_lb7eu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_04rce"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lwqhm"]
+
+[sub_resource type="Resource" id="Resource_7jvh5"]
+script = ExtResource("4_848mm")
+metodo = 1
+param = 25
+especieDestino = 75
+
+[sub_resource type="Resource" id="Resource_ehtpc"]
+script = ExtResource("9_04rce")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qik6g"]
+script = ExtResource("9_04rce")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_q76uw"]
+script = ExtResource("9_04rce")
+nivel = 6
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_8pjc1"]
+script = ExtResource("9_04rce")
+nivel = 10
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_vslqo"]
+script = ExtResource("9_04rce")
+nivel = 12
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_3ouri"]
+script = ExtResource("9_04rce")
+nivel = 16
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_i2qw7"]
+script = ExtResource("9_04rce")
+nivel = 18
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_sc5cy"]
+script = ExtResource("9_04rce")
+nivel = 24
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_h54ra"]
+script = ExtResource("9_04rce")
+nivel = 28
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_2cg7m"]
+script = ExtResource("9_04rce")
+nivel = 30
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_klfgg"]
+script = ExtResource("9_04rce")
+nivel = 34
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_hdkwv"]
+script = ExtResource("9_04rce")
+nivel = 36
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_0xscn"]
+script = ExtResource("9_04rce")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_jfq8y"]
+script = ExtResource("9_04rce")
+nivel = 42
+moveID = 444
+
+[resource]
+script = ExtResource("10_lwqhm")
+id = 74
+baseHP = 40
+baseAttack = 80
+baseDefense = 100
+baseSpeed = 20
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([6, 5])
+expYield = 60
+evYieldDefense = 1
+itemRare = 245
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([69, 5, 8])
+categoryName = "Rock"
+speciesName = "Geodude"
+cryID = ExtResource("3_1xhcc")
+natDexNum = 74
+height = 0.4
+weight = 20.0
+description = "It climbs mountain paths using only the
+power of its arms. Because they look just
+like boulders lining paths, hikers may step
+on them without noticing."
+bodyColor = 5
+frontNormal = ExtResource("6_xklgd")
+frontShiny = ExtResource("7_3s35c")
+backNormal = ExtResource("1_x62jp")
+backShiny = ExtResource("2_11nl1")
+icon = ExtResource("8_lb7eu")
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_04rce")]([SubResource("Resource_ehtpc"), SubResource("Resource_qik6g"), SubResource("Resource_q76uw"), SubResource("Resource_8pjc1"), SubResource("Resource_vslqo"), SubResource("Resource_3ouri"), SubResource("Resource_i2qw7"), SubResource("Resource_sc5cy"), SubResource("Resource_h54ra"), SubResource("Resource_2cg7m"), SubResource("Resource_klfgg"), SubResource("Resource_hdkwv"), SubResource("Resource_0xscn"), SubResource("Resource_jfq8y")])
+evolutions = Array[ExtResource("4_848mm")]([SubResource("Resource_7jvh5")])
+formSpeciesIDTable = Array[int]([74, 967])

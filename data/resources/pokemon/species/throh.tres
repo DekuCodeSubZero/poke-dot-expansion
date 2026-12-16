@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyl36a75pk0vo"]
+
+[ext_resource type="Texture2D" uid="uid://b1kxj3cpqkh74" path="res://graphics/pokemon/throh/back.png" id="1_hrebo"]
+[ext_resource type="Texture2D" uid="uid://cqk6bwh8o4mh7" path="res://graphics/pokemon/throh/back_shiny.png" id="2_yfkfa"]
+[ext_resource type="AudioStream" uid="uid://cncyjcjnsn0oc" path="res://sfx/se/cries/throh.wav" id="3_2m1d8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rkdio"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7nwxi"]
+[ext_resource type="Texture2D" uid="uid://d1vgyph8bgkys" path="res://graphics/pokemon/throh/front.png" id="6_ocnd8"]
+[ext_resource type="Texture2D" uid="uid://bxhbqa3sbukb4" path="res://graphics/pokemon/throh/front_shiny.png" id="7_cowxc"]
+[ext_resource type="Texture2D" uid="uid://dj6ipgl8viu81" path="res://graphics/pokemon/throh/icon.png" id="8_aubej"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e2ve8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8a81g"]
+
+[sub_resource type="Resource" id="Resource_ppgmu"]
+script = ExtResource("9_e2ve8")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_qxj73"]
+script = ExtResource("9_e2ve8")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4m42y"]
+script = ExtResource("9_e2ve8")
+nivel = 5
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_pgmv1"]
+script = ExtResource("9_e2ve8")
+nivel = 10
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_mxamq"]
+script = ExtResource("9_e2ve8")
+nivel = 15
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_h4rds"]
+script = ExtResource("9_e2ve8")
+nivel = 20
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_hkkla"]
+script = ExtResource("9_e2ve8")
+nivel = 25
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_lhkb5"]
+script = ExtResource("9_e2ve8")
+nivel = 30
+moveID = 480
+
+[sub_resource type="Resource" id="Resource_v1pad"]
+script = ExtResource("9_e2ve8")
+nivel = 35
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_gjjkf"]
+script = ExtResource("9_e2ve8")
+nivel = 40
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_77hw2"]
+script = ExtResource("9_e2ve8")
+nivel = 45
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_3xts2"]
+script = ExtResource("9_e2ve8")
+nivel = 50
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_xxa7u"]
+script = ExtResource("9_e2ve8")
+nivel = 55
+moveID = 276
+
+[resource]
+script = ExtResource("10_8a81g")
+id = 538
+baseHP = 120
+baseAttack = 100
+baseDefense = 85
+baseSpeed = 45
+baseSpAttack = 30
+baseSpDefense = 85
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 163
+evYieldHP = 2
+itemRare = 431
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 39, 104])
+categoryName = "Judo"
+speciesName = "Throh"
+cryID = ExtResource("3_2m1d8")
+natDexNum = 538
+height = 1.3
+weight = 55.5
+description = "When it tightens its belt, it becomes
+stronger. Wild Throh use vines to weave
+their own belts. It changes belts as it
+gets more powerful."
+frontNormal = ExtResource("6_ocnd8")
+frontShiny = ExtResource("7_cowxc")
+backNormal = ExtResource("1_hrebo")
+backShiny = ExtResource("2_yfkfa")
+icon = ExtResource("8_aubej")
+frontPicYOffset = 10
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_e2ve8")]([SubResource("Resource_ppgmu"), SubResource("Resource_qxj73"), SubResource("Resource_4m42y"), SubResource("Resource_pgmv1"), SubResource("Resource_mxamq"), SubResource("Resource_h4rds"), SubResource("Resource_hkkla"), SubResource("Resource_lhkb5"), SubResource("Resource_v1pad"), SubResource("Resource_gjjkf"), SubResource("Resource_77hw2"), SubResource("Resource_3xts2"), SubResource("Resource_xxa7u")])

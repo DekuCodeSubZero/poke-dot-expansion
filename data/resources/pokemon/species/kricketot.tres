@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bm7weeassm1hv"]
+
+[ext_resource type="Texture2D" uid="uid://cek31iooaj4mn" path="res://graphics/pokemon/kricketot/back.png" id="1_v161s"]
+[ext_resource type="Texture2D" uid="uid://cavluktln2vn" path="res://graphics/pokemon/kricketot/back_shiny.png" id="2_4f1lo"]
+[ext_resource type="AudioStream" uid="uid://njgqcrscks5j" path="res://sfx/se/cries/kricketot.wav" id="3_dsta5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v1ig8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3tfeh"]
+[ext_resource type="Texture2D" uid="uid://x2ug6vaef8pa" path="res://graphics/pokemon/kricketot/front.png" id="6_l73ac"]
+[ext_resource type="Texture2D" uid="uid://dk4fg3wcy7bls" path="res://graphics/pokemon/kricketot/front_shiny.png" id="7_kn1qg"]
+[ext_resource type="Texture2D" uid="uid://m36j3p1ytn3y" path="res://graphics/pokemon/kricketot/icon.png" id="8_yn8mh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_if0jn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xay11"]
+
+[sub_resource type="Resource" id="Resource_p1fv7"]
+script = ExtResource("4_v1ig8")
+metodo = 1
+param = 10
+especieDestino = 402
+
+[sub_resource type="Resource" id="Resource_vmr55"]
+script = ExtResource("9_if0jn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_i6lx8"]
+script = ExtResource("9_if0jn")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_01syu"]
+script = ExtResource("9_if0jn")
+nivel = 6
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_75t6r"]
+script = ExtResource("9_if0jn")
+nivel = 16
+moveID = 450
+
+[resource]
+script = ExtResource("10_xay11")
+id = 401
+baseHP = 37
+baseAttack = 25
+baseDefense = 41
+baseSpeed = 25
+baseSpAttack = 25
+baseSpDefense = 41
+types = Array[int]([7, 7])
+evYieldDefense = 1
+itemRare = 483
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([61, 0, 50])
+categoryName = "Cricket"
+speciesName = "Kricketot"
+cryID = ExtResource("3_dsta5")
+natDexNum = 401
+height = 0.3
+weight = 2.2
+description = "It shakes its head back to front,
+causing its antennae to hit each other
+and sound like a xylophone.
+These sounds are fall hallmarks."
+frontNormal = ExtResource("6_l73ac")
+frontShiny = ExtResource("7_kn1qg")
+backNormal = ExtResource("1_v161s")
+backShiny = ExtResource("2_4f1lo")
+icon = ExtResource("8_yn8mh")
+frontPicYOffset = 11
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_if0jn")]([SubResource("Resource_vmr55"), SubResource("Resource_i6lx8"), SubResource("Resource_01syu"), SubResource("Resource_75t6r")])
+evolutions = Array[ExtResource("4_v1ig8")]([SubResource("Resource_p1fv7")])

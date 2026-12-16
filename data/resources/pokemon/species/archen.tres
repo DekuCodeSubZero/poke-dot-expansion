@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3of4l3ni31cu"]
+
+[ext_resource type="Texture2D" uid="uid://c7fst20kjar47" path="res://graphics/pokemon/archen/back.png" id="1_6spnr"]
+[ext_resource type="Texture2D" uid="uid://e6mrmc4nh28s" path="res://graphics/pokemon/archen/back_shiny.png" id="2_mp3oy"]
+[ext_resource type="AudioStream" uid="uid://buncsqfg5e1a4" path="res://sfx/se/cries/archen.wav" id="3_hc5sk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pegbw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_su3uq"]
+[ext_resource type="Texture2D" uid="uid://djqb64krpedox" path="res://graphics/pokemon/archen/front.png" id="6_v7yub"]
+[ext_resource type="Texture2D" uid="uid://b250ntlhv410w" path="res://graphics/pokemon/archen/front_shiny.png" id="7_tc2ln"]
+[ext_resource type="Texture2D" uid="uid://tu85ax6yytwe" path="res://graphics/pokemon/archen/icon.png" id="8_gu41v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nn5mw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6sqfh"]
+
+[sub_resource type="Resource" id="Resource_0r0jx"]
+script = ExtResource("4_pegbw")
+metodo = 1
+param = 37
+especieDestino = 567
+
+[sub_resource type="Resource" id="Resource_3lygi"]
+script = ExtResource("9_nn5mw")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_iurjp"]
+script = ExtResource("9_nn5mw")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_34lki"]
+script = ExtResource("9_nn5mw")
+nivel = 3
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_srr3f"]
+script = ExtResource("9_nn5mw")
+nivel = 6
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_01tcs"]
+script = ExtResource("9_nn5mw")
+nivel = 9
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_spuy1"]
+script = ExtResource("9_nn5mw")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_38ooh"]
+script = ExtResource("9_nn5mw")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_0f5vd"]
+script = ExtResource("9_nn5mw")
+nivel = 18
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_8lnv6"]
+script = ExtResource("9_nn5mw")
+nivel = 21
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_cen11"]
+script = ExtResource("9_nn5mw")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_fpekl"]
+script = ExtResource("9_nn5mw")
+nivel = 27
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_gfa6p"]
+script = ExtResource("9_nn5mw")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_h6jtl"]
+script = ExtResource("9_nn5mw")
+nivel = 33
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_e8a6a"]
+script = ExtResource("9_nn5mw")
+nivel = 36
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_xmwk4"]
+script = ExtResource("9_nn5mw")
+nivel = 39
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_avswj"]
+script = ExtResource("9_nn5mw")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_yu2qf"]
+script = ExtResource("9_nn5mw")
+nivel = 45
+moveID = 283
+
+[resource]
+script = ExtResource("10_6sqfh")
+id = 566
+baseHP = 55
+baseAttack = 112
+baseDefense = 45
+baseSpeed = 70
+baseSpAttack = 74
+baseSpDefense = 45
+types = Array[int]([6, 3])
+catchRate = 45
+expYield = 71
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([4, 9])
+abilities = Array[int]([129, 0, 0])
+categoryName = "First Bird"
+speciesName = "Archen"
+cryID = ExtResource("3_hc5sk")
+natDexNum = 566
+height = 0.5
+weight = 9.5
+description = "Said to be the ancestor of all bird
+Pokémon, Archen itself could not actually
+fly but moved by hopping from treetop
+to treetop."
+bodyColor = 2
+frontNormal = ExtResource("6_v7yub")
+frontShiny = ExtResource("7_tc2ln")
+backNormal = ExtResource("1_6spnr")
+backShiny = ExtResource("2_mp3oy")
+icon = ExtResource("8_gu41v")
+frontPicYOffset = 14
+backPicYOffset = 16
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_nn5mw")]([SubResource("Resource_3lygi"), SubResource("Resource_iurjp"), SubResource("Resource_34lki"), SubResource("Resource_srr3f"), SubResource("Resource_01tcs"), SubResource("Resource_spuy1"), SubResource("Resource_38ooh"), SubResource("Resource_0f5vd"), SubResource("Resource_8lnv6"), SubResource("Resource_cen11"), SubResource("Resource_fpekl"), SubResource("Resource_gfa6p"), SubResource("Resource_h6jtl"), SubResource("Resource_e8a6a"), SubResource("Resource_xmwk4"), SubResource("Resource_avswj"), SubResource("Resource_yu2qf")])
+evolutions = Array[ExtResource("4_pegbw")]([SubResource("Resource_0r0jx")])

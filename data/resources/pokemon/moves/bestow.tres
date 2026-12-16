@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://byq25uy3p03ju"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lad0r"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1qh7t"]
+
+[sub_resource type="Resource" id="Resource_6uvrd"]
+script = ExtResource("1_lad0r")
+moveEffect = 133
+
+[resource]
+script = ExtResource("2_1qh7t")
+id = 516
+moveName = "Bestow"
+description = "The user gives its held
+item to the foe."
+effect = 197
+type = 1
+category = 3
+accuracy = 0
+pp = 15
+zMoveValue = 15
+ignoresProtect = true
+ignoresSubstitute = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+additionalEffects = Array[ExtResource("1_lad0r")]([SubResource("Resource_6uvrd")])

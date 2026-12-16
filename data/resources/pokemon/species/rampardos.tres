@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://btgor46hwcuyc"]
+
+[ext_resource type="Texture2D" uid="uid://dyhbowkolp4fa" path="res://graphics/pokemon/rampardos/back.png" id="1_o7v68"]
+[ext_resource type="Texture2D" uid="uid://d8jact63l0qm" path="res://graphics/pokemon/rampardos/back_shiny.png" id="2_72gnv"]
+[ext_resource type="AudioStream" uid="uid://c45xg1ccwnbfn" path="res://sfx/se/cries/rampardos.wav" id="3_lkhyy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dxtuu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_txcya"]
+[ext_resource type="Texture2D" uid="uid://d0irw0krgurg" path="res://graphics/pokemon/rampardos/front.png" id="6_eylp1"]
+[ext_resource type="Texture2D" uid="uid://caow20h50vcd" path="res://graphics/pokemon/rampardos/front_shiny.png" id="7_t3dn0"]
+[ext_resource type="Texture2D" uid="uid://cm76vrwpt2jy3" path="res://graphics/pokemon/rampardos/icon.png" id="8_m0bjy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_la0gy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ffk8c"]
+
+[sub_resource type="Resource" id="Resource_yfa8k"]
+script = ExtResource("9_la0gy")
+nivel = 0
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_macy3"]
+script = ExtResource("9_la0gy")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_um613"]
+script = ExtResource("9_la0gy")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5ye1m"]
+script = ExtResource("9_la0gy")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_2o7n2"]
+script = ExtResource("9_la0gy")
+nivel = 10
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_15h20"]
+script = ExtResource("9_la0gy")
+nivel = 15
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_xfk4o"]
+script = ExtResource("9_la0gy")
+nivel = 19
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_14ihq"]
+script = ExtResource("9_la0gy")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ak5si"]
+script = ExtResource("9_la0gy")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_ue118"]
+script = ExtResource("9_la0gy")
+nivel = 36
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_8gnix"]
+script = ExtResource("9_la0gy")
+nivel = 43
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_27ewf"]
+script = ExtResource("9_la0gy")
+nivel = 51
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_mhlor"]
+script = ExtResource("9_la0gy")
+nivel = 58
+moveID = 457
+
+[resource]
+script = ExtResource("10_ffk8c")
+id = 409
+baseHP = 97
+baseAttack = 165
+baseDefense = 60
+baseSpeed = 58
+baseSpAttack = 65
+baseSpDefense = 50
+types = Array[int]([6, 6])
+catchRate = 45
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([104, 0, 125])
+categoryName = "Head Butt"
+speciesName = "Rampardos"
+cryID = ExtResource("3_lkhyy")
+natDexNum = 409
+height = 1.6
+weight = 102.5
+description = "The result of repeated headbutts
+is a skull grown thick and hard.
+However, its brain has shrunk in size
+compared with Cranidos's."
+bodyColor = 1
+frontNormal = ExtResource("6_eylp1")
+frontShiny = ExtResource("7_t3dn0")
+backNormal = ExtResource("1_o7v68")
+backShiny = ExtResource("2_72gnv")
+icon = ExtResource("8_m0bjy")
+frontPicYOffset = 3
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_la0gy")]([SubResource("Resource_yfa8k"), SubResource("Resource_macy3"), SubResource("Resource_um613"), SubResource("Resource_5ye1m"), SubResource("Resource_2o7n2"), SubResource("Resource_15h20"), SubResource("Resource_xfk4o"), SubResource("Resource_14ihq"), SubResource("Resource_ak5si"), SubResource("Resource_ue118"), SubResource("Resource_8gnix"), SubResource("Resource_27ewf"), SubResource("Resource_mhlor")])

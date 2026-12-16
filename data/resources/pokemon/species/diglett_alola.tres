@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dq4g20mm3hy8g"]
+
+[ext_resource type="Texture2D" uid="uid://bwqgvdei886pj" path="res://graphics/pokemon/diglett/alola/back.png" id="1_7e0em"]
+[ext_resource type="Texture2D" uid="uid://c1f83xux7vb35" path="res://graphics/pokemon/diglett/alola/back_shiny.png" id="2_icm2b"]
+[ext_resource type="AudioStream" uid="uid://bts0l0uhyig0g" path="res://sfx/se/cries/diglett.wav" id="3_pa0br"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aja3m"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8ehdw"]
+[ext_resource type="Texture2D" uid="uid://b8gadfkghf2os" path="res://graphics/pokemon/diglett/alola/front.png" id="6_8cy5v"]
+[ext_resource type="Texture2D" uid="uid://b6s3ah06k5yuh" path="res://graphics/pokemon/diglett/alola/front_shiny.png" id="7_01kdd"]
+[ext_resource type="Texture2D" uid="uid://dd50mjxmp3jyx" path="res://graphics/pokemon/diglett/alola/icon.png" id="8_rsmch"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ibuu7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fehp6"]
+
+[sub_resource type="Resource" id="Resource_ei50n"]
+script = ExtResource("4_aja3m")
+metodo = 1
+param = 26
+especieDestino = 964
+
+[sub_resource type="Resource" id="Resource_ejy5v"]
+script = ExtResource("9_ibuu7")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_nsmmj"]
+script = ExtResource("9_ibuu7")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_xcu0v"]
+script = ExtResource("9_ibuu7")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_rak6a"]
+script = ExtResource("9_ibuu7")
+nivel = 8
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_0qql5"]
+script = ExtResource("9_ibuu7")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_i6qne"]
+script = ExtResource("9_ibuu7")
+nivel = 16
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_7vve1"]
+script = ExtResource("9_ibuu7")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_3xdfi"]
+script = ExtResource("9_ibuu7")
+nivel = 24
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_fvped"]
+script = ExtResource("9_ibuu7")
+nivel = 28
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_75vsi"]
+script = ExtResource("9_ibuu7")
+nivel = 32
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_rq231"]
+script = ExtResource("9_ibuu7")
+nivel = 36
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_l02sy"]
+script = ExtResource("9_ibuu7")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_t4t0d"]
+script = ExtResource("9_ibuu7")
+nivel = 44
+moveID = 90
+
+[resource]
+script = ExtResource("10_fehp6")
+id = 963
+baseHP = 10
+baseAttack = 55
+baseDefense = 30
+baseSpeed = 90
+baseSpAttack = 35
+baseSpDefense = 45
+types = Array[int]([5, 9])
+expYield = 53
+evYieldSpeed = 1
+itemRare = 433
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 221, 159])
+categoryName = "Mole"
+speciesName = "Diglett"
+cryID = ExtResource("3_pa0br")
+natDexNum = 50
+height = 0.2
+weight = 1.0
+description = "The metal-rich geology of its habitat
+caused it to develop steel whiskers on its
+head that change shape depending on its
+mood and when communicating with others."
+bodyColor = 5
+frontNormal = ExtResource("6_8cy5v")
+frontShiny = ExtResource("7_01kdd")
+backNormal = ExtResource("1_7e0em")
+backShiny = ExtResource("2_icm2b")
+icon = ExtResource("8_rsmch")
+frontPicYOffset = 19
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_ibuu7")]([SubResource("Resource_ejy5v"), SubResource("Resource_nsmmj"), SubResource("Resource_xcu0v"), SubResource("Resource_rak6a"), SubResource("Resource_0qql5"), SubResource("Resource_i6qne"), SubResource("Resource_7vve1"), SubResource("Resource_3xdfi"), SubResource("Resource_fvped"), SubResource("Resource_75vsi"), SubResource("Resource_rq231"), SubResource("Resource_l02sy"), SubResource("Resource_t4t0d")])
+evolutions = Array[ExtResource("4_aja3m")]([SubResource("Resource_ei50n")])
+formSpeciesIDTable = Array[int]([50, 963])
+isAlolanForm = true
+isTelekinesisBanned = true

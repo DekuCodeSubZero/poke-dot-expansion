@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bppw00xuu310y"]
+
+[ext_resource type="Texture2D" uid="uid://brh7okmkommr3" path="res://graphics/pokemon/piloswine/back.png" id="1_upi7u"]
+[ext_resource type="Texture2D" uid="uid://drd4t444pvohv" path="res://graphics/pokemon/piloswine/back_shiny.png" id="2_0n3t3"]
+[ext_resource type="AudioStream" uid="uid://oktc7owbhnu" path="res://sfx/se/cries/piloswine.wav" id="3_en5jx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x2jt7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rr8o2"]
+[ext_resource type="Texture2D" uid="uid://bhtom783vf28d" path="res://graphics/pokemon/piloswine/front.png" id="6_4jgs6"]
+[ext_resource type="Texture2D" uid="uid://d3y8xmfn1we4w" path="res://graphics/pokemon/piloswine/front_shiny.png" id="7_ai2ua"]
+[ext_resource type="Texture2D" uid="uid://bnvsi4mbr5me1" path="res://graphics/pokemon/piloswine/icon.png" id="8_rm0e4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8dhtp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8jlf8"]
+
+[sub_resource type="Resource" id="Resource_k2ryc"]
+script = ExtResource("4_x2jt7")
+metodo = 1
+especieDestino = 473
+
+[sub_resource type="Resource" id="Resource_jhra0"]
+script = ExtResource("9_8dhtp")
+nivel = 0
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_dpyju"]
+script = ExtResource("9_8dhtp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_pipy2"]
+script = ExtResource("9_8dhtp")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_c18e3"]
+script = ExtResource("9_8dhtp")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_q2dom"]
+script = ExtResource("9_8dhtp")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_tuu55"]
+script = ExtResource("9_8dhtp")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_k4fnp"]
+script = ExtResource("9_8dhtp")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_lkbw8"]
+script = ExtResource("9_8dhtp")
+nivel = 20
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_7p6fm"]
+script = ExtResource("9_8dhtp")
+nivel = 25
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_wn4pv"]
+script = ExtResource("9_8dhtp")
+nivel = 30
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_5xnud"]
+script = ExtResource("9_8dhtp")
+nivel = 37
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_oflb2"]
+script = ExtResource("9_8dhtp")
+nivel = 44
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_wqo8u"]
+script = ExtResource("9_8dhtp")
+nivel = 51
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_ryxeu"]
+script = ExtResource("9_8dhtp")
+nivel = 58
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_vwfxj"]
+script = ExtResource("9_8dhtp")
+nivel = 65
+moveID = 37
+
+[resource]
+script = ExtResource("10_8jlf8")
+id = 221
+baseHP = 100
+baseAttack = 100
+baseDefense = 80
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([16, 5])
+catchRate = 75
+evYieldHP = 1
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([12, 81, 47])
+categoryName = "Swine"
+speciesName = "Piloswine"
+cryID = ExtResource("3_en5jx")
+natDexNum = 221
+height = 1.1
+weight = 55.8
+description = "A Piloswine is covered by a thick coat
+of long hair for enduring freezing cold.
+It uses its tusks to dig up food that has
+been buried under ice."
+bodyColor = 5
+frontNormal = ExtResource("6_4jgs6")
+frontShiny = ExtResource("7_ai2ua")
+backNormal = ExtResource("1_upi7u")
+backShiny = ExtResource("2_0n3t3")
+icon = ExtResource("8_rm0e4")
+frontPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_8dhtp")]([SubResource("Resource_jhra0"), SubResource("Resource_dpyju"), SubResource("Resource_pipy2"), SubResource("Resource_c18e3"), SubResource("Resource_q2dom"), SubResource("Resource_tuu55"), SubResource("Resource_k4fnp"), SubResource("Resource_lkbw8"), SubResource("Resource_7p6fm"), SubResource("Resource_wn4pv"), SubResource("Resource_5xnud"), SubResource("Resource_oflb2"), SubResource("Resource_wqo8u"), SubResource("Resource_ryxeu"), SubResource("Resource_vwfxj")])
+evolutions = Array[ExtResource("4_x2jt7")]([SubResource("Resource_k2ryc")])

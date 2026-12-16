@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bqtffyjsvviin"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_y0syu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_dm3uj"]
+
+[sub_resource type="Resource" id="Resource_1dvhn"]
+script = ExtResource("1_y0syu")
+moveEffect = 16
+selfTarget = true
+stageAtk = -1
+stageDef = -1
+
+[resource]
+script = ExtResource("2_dm3uj")
+id = 276
+moveName = "Superpower"
+description = "Powerful, but it lowers the
+user's Attack and Defense."
+type = 2
+power = 120
+makesContact = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_y0syu")]([SubResource("Resource_1dvhn")])

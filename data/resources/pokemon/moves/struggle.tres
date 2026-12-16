@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://byx127jun04as"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6myrv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_yi35q"]
+
+[sub_resource type="Resource" id="Resource_1thaa"]
+script = ExtResource("1_6myrv")
+moveEffect = 35
+selfTarget = true
+
+[resource]
+script = ExtResource("2_yi35q")
+id = 165
+moveName = "Struggle"
+description = "Used only if all PP are gone.
+Also hurts the user a little."
+effect = 226
+type = 10
+power = 50
+accuracy = 0
+pp = 1
+makesContact = true
+mirrorMoveBanned = true
+meFirstBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+encoreBanned = true
+sketchBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_6myrv")]([SubResource("Resource_1thaa")])

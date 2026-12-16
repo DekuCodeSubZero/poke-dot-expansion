@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7cvdysd7a8ma"]
+
+[ext_resource type="Texture2D" uid="uid://cr7n3cop6thhr" path="res://graphics/pokemon/archeops/back.png" id="1_pngys"]
+[ext_resource type="Texture2D" uid="uid://d0mikp4raqa3x" path="res://graphics/pokemon/archeops/back_shiny.png" id="2_cms3h"]
+[ext_resource type="AudioStream" uid="uid://cc1vedosp2mbk" path="res://sfx/se/cries/archeops.wav" id="3_yqior"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h3qcp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a7trr"]
+[ext_resource type="Texture2D" uid="uid://ylruhao5d7vb" path="res://graphics/pokemon/archeops/front.png" id="6_pwhgx"]
+[ext_resource type="Texture2D" uid="uid://hkpj3a14n43u" path="res://graphics/pokemon/archeops/front_shiny.png" id="7_fkg6r"]
+[ext_resource type="Texture2D" uid="uid://0w5a06stecvo" path="res://graphics/pokemon/archeops/icon.png" id="8_867kp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a8kjs"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2ir08"]
+
+[sub_resource type="Resource" id="Resource_c6y81"]
+script = ExtResource("9_a8kjs")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_svaoy"]
+script = ExtResource("9_a8kjs")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5bpq0"]
+script = ExtResource("9_a8kjs")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_srgyh"]
+script = ExtResource("9_a8kjs")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_4b4fp"]
+script = ExtResource("9_a8kjs")
+nivel = 9
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_e4spy"]
+script = ExtResource("9_a8kjs")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_csxau"]
+script = ExtResource("9_a8kjs")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_cx6wk"]
+script = ExtResource("9_a8kjs")
+nivel = 18
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_0vkaw"]
+script = ExtResource("9_a8kjs")
+nivel = 21
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_q8ixh"]
+script = ExtResource("9_a8kjs")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_hxljs"]
+script = ExtResource("9_a8kjs")
+nivel = 27
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_88cy6"]
+script = ExtResource("9_a8kjs")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0406k"]
+script = ExtResource("9_a8kjs")
+nivel = 33
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_3hha5"]
+script = ExtResource("9_a8kjs")
+nivel = 36
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_60qny"]
+script = ExtResource("9_a8kjs")
+nivel = 41
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_77hdj"]
+script = ExtResource("9_a8kjs")
+nivel = 46
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_404l0"]
+script = ExtResource("9_a8kjs")
+nivel = 51
+moveID = 283
+
+[resource]
+script = ExtResource("10_2ir08")
+id = 567
+baseHP = 75
+baseAttack = 140
+baseDefense = 65
+baseSpeed = 110
+baseSpAttack = 112
+baseSpDefense = 65
+types = Array[int]([6, 3])
+catchRate = 45
+expYield = 177
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([4, 9])
+abilities = Array[int]([129, 0, 0])
+categoryName = "First Bird"
+speciesName = "Archeops"
+cryID = ExtResource("3_yqior")
+natDexNum = 567
+height = 1.4
+weight = 32.0
+description = "They are intelligent and will cooperate
+to catch prey. When one Archeops
+had the prey cornered, another would
+swoop on it."
+bodyColor = 2
+frontNormal = ExtResource("6_pwhgx")
+frontShiny = ExtResource("7_fkg6r")
+backNormal = ExtResource("1_pngys")
+backShiny = ExtResource("2_cms3h")
+icon = ExtResource("8_867kp")
+frontPicYOffset = 4
+backPicYOffset = 12
+enemyMonElevation = 11
+levelUpLearnset = Array[ExtResource("9_a8kjs")]([SubResource("Resource_c6y81"), SubResource("Resource_svaoy"), SubResource("Resource_5bpq0"), SubResource("Resource_srgyh"), SubResource("Resource_4b4fp"), SubResource("Resource_e4spy"), SubResource("Resource_csxau"), SubResource("Resource_cx6wk"), SubResource("Resource_0vkaw"), SubResource("Resource_q8ixh"), SubResource("Resource_hxljs"), SubResource("Resource_88cy6"), SubResource("Resource_0406k"), SubResource("Resource_3hha5"), SubResource("Resource_60qny"), SubResource("Resource_77hdj"), SubResource("Resource_404l0")])

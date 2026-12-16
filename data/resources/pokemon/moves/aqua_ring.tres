@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cd7dg7q5n6joc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_68h1c"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_mlbgl"]
+
+[sub_resource type="Resource" id="Resource_jcw7n"]
+script = ExtResource("1_68h1c")
+moveEffect = 60
+
+[resource]
+script = ExtResource("2_mlbgl")
+id = 392
+moveName = "Aqua Ring"
+description = "Forms a veil of water
+that restores HP."
+effect = 154
+type = 12
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 11
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_68h1c")]([SubResource("Resource_jcw7n")])

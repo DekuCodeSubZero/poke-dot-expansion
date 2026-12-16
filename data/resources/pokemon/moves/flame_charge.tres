@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dbhukc3hx4duk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_umep5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vsh3m"]
+
+[sub_resource type="Resource" id="Resource_xrx8r"]
+script = ExtResource("1_umep5")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_vsh3m")
+id = 488
+moveName = "Flame Charge"
+description = "Attacks in a cloak of
+flames. Raises Speed."
+type = 11
+power = 50
+pp = 20
+makesContact = true
+additionalEffects = Array[ExtResource("1_umep5")]([SubResource("Resource_xrx8r")])

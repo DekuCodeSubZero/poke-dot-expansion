@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cftox480h6iln"]
+
+[ext_resource type="Texture2D" uid="uid://chfmoqegcfglf" path="res://graphics/pokemon/mantine/back.png" id="1_t5aks"]
+[ext_resource type="Texture2D" uid="uid://dkj0jff0v43p1" path="res://graphics/pokemon/mantine/back_shiny.png" id="2_gmkr3"]
+[ext_resource type="AudioStream" uid="uid://dw6v6w8q56kep" path="res://sfx/se/cries/mantine.wav" id="3_7jifo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o861b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p7lsv"]
+[ext_resource type="Texture2D" uid="uid://cr8co5fm46awq" path="res://graphics/pokemon/mantine/front.png" id="6_5ryk6"]
+[ext_resource type="Texture2D" uid="uid://doo6lbik26mg2" path="res://graphics/pokemon/mantine/front_shiny.png" id="7_ery82"]
+[ext_resource type="Texture2D" uid="uid://dwjw07pdkphgc" path="res://graphics/pokemon/mantine/icon.png" id="8_cjvhe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nlrxg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_d33v3"]
+
+[sub_resource type="Resource" id="Resource_ajt3b"]
+script = ExtResource("9_nlrxg")
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_e6l5q"]
+script = ExtResource("9_nlrxg")
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_ytaji"]
+script = ExtResource("9_nlrxg")
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_gw2k2"]
+script = ExtResource("9_nlrxg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_50872"]
+script = ExtResource("9_nlrxg")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_fpvdd"]
+script = ExtResource("9_nlrxg")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_6ybwg"]
+script = ExtResource("9_nlrxg")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_ebr8c"]
+script = ExtResource("9_nlrxg")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_0ea6v"]
+script = ExtResource("9_nlrxg")
+nivel = 16
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_0u71b"]
+script = ExtResource("9_nlrxg")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_5tuit"]
+script = ExtResource("9_nlrxg")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_yok3r"]
+script = ExtResource("9_nlrxg")
+nivel = 28
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_c87hj"]
+script = ExtResource("9_nlrxg")
+nivel = 32
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_nqnc0"]
+script = ExtResource("9_nlrxg")
+nivel = 36
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_75mxp"]
+script = ExtResource("9_nlrxg")
+nivel = 40
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_h3yax"]
+script = ExtResource("9_nlrxg")
+nivel = 44
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_m2c8s"]
+script = ExtResource("9_nlrxg")
+nivel = 48
+moveID = 56
+
+[resource]
+script = ExtResource("10_d33v3")
+id = 226
+baseAttack = 40
+baseDefense = 70
+baseSpeed = 70
+baseSpAttack = 80
+baseSpDefense = 140
+types = Array[int]([12, 3])
+catchRate = 25
+expYield = 170
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([33, 11, 41])
+categoryName = "Kite"
+speciesName = "Mantine"
+cryID = ExtResource("3_7jifo")
+natDexNum = 226
+height = 2.1
+weight = 220.0
+description = "On sunny days, schools of Mantine can be
+seen elegantly leaping over the waves.
+It is not bothered by the Remoraid that
+hitches rides."
+bodyColor = 6
+frontNormal = ExtResource("6_5ryk6")
+frontShiny = ExtResource("7_ery82")
+backNormal = ExtResource("1_t5aks")
+backShiny = ExtResource("2_gmkr3")
+icon = ExtResource("8_cjvhe")
+levelUpLearnset = Array[ExtResource("9_nlrxg")]([SubResource("Resource_ajt3b"), SubResource("Resource_e6l5q"), SubResource("Resource_ytaji"), SubResource("Resource_gw2k2"), SubResource("Resource_50872"), SubResource("Resource_fpvdd"), SubResource("Resource_6ybwg"), SubResource("Resource_ebr8c"), SubResource("Resource_0ea6v"), SubResource("Resource_0u71b"), SubResource("Resource_5tuit"), SubResource("Resource_yok3r"), SubResource("Resource_c87hj"), SubResource("Resource_nqnc0"), SubResource("Resource_75mxp"), SubResource("Resource_h3yax"), SubResource("Resource_m2c8s")])

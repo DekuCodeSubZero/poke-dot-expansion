@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://lllp4xdi1674"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ihm27"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lnaoc"]
+
+[sub_resource type="Resource" id="Resource_7kacf"]
+script = ExtResource("1_ihm27")
+moveEffect = 15
+selfTarget = true
+onChargeTurnOnly = true
+sheerForceOverride = true
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_lnaoc")
+id = 833
+moveName = "Electro Shot"
+description = "Gathers electricity, then
+fires a high-voltage shot."
+effect = 28
+type = 14
+category = 2
+power = 130
+pp = 10
+sleepTalkBanned = true
+instructBanned = true
+twoTurnWeather = 1
+additionalEffects = Array[ExtResource("1_ihm27")]([SubResource("Resource_7kacf")])

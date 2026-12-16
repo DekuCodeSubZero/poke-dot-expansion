@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c8kq26u3q4a3v"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_k1nio"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_mp523"]
+
+[sub_resource type="Resource" id="Resource_qk5ur"]
+script = ExtResource("1_k1nio")
+moveEffect = 111
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_mp523")
+id = 639
+moveName = "Pollen Puff"
+description = "Explodes on a foe, but
+restores ally's HP."
+effect = 192
+type = 7
+category = 2
+power = 90
+pp = 15
+ballisticMove = true
+additionalEffects = Array[ExtResource("1_k1nio")]([SubResource("Resource_qk5ur")])

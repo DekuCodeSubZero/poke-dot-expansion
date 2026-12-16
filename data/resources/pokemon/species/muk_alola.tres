@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://mxepxhgj7g8g"]
+
+[ext_resource type="Texture2D" uid="uid://buawe8w08toxn" path="res://graphics/pokemon/muk/alola/back.png" id="1_ybvbq"]
+[ext_resource type="Texture2D" uid="uid://c6gung42uv3vp" path="res://graphics/pokemon/muk/alola/back_shiny.png" id="2_vue7i"]
+[ext_resource type="AudioStream" uid="uid://f1tud6kkmmqk" path="res://sfx/se/cries/muk.wav" id="3_7wnp5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k06cm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ompfs"]
+[ext_resource type="Texture2D" uid="uid://nbugyvjokblt" path="res://graphics/pokemon/muk/alola/front.png" id="6_7tqli"]
+[ext_resource type="Texture2D" uid="uid://5f4bvmmdyc7t" path="res://graphics/pokemon/muk/alola/front_shiny.png" id="7_ebjvx"]
+[ext_resource type="Texture2D" uid="uid://cccxymsbtuhcx" path="res://graphics/pokemon/muk/alola/icon.png" id="8_j6feg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pk7ii"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5v3rr"]
+
+[sub_resource type="Resource" id="Resource_6monp"]
+script = ExtResource("9_pk7ii")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_w3f5c"]
+script = ExtResource("9_pk7ii")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_roes6"]
+script = ExtResource("9_pk7ii")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_54vnl"]
+script = ExtResource("9_pk7ii")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_0ptqv"]
+script = ExtResource("9_pk7ii")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_1khqc"]
+script = ExtResource("9_pk7ii")
+nivel = 15
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_kml87"]
+script = ExtResource("9_pk7ii")
+nivel = 18
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_gsbrk"]
+script = ExtResource("9_pk7ii")
+nivel = 21
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_2petj"]
+script = ExtResource("9_pk7ii")
+nivel = 26
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_ebs0y"]
+script = ExtResource("9_pk7ii")
+nivel = 29
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_pssct"]
+script = ExtResource("9_pk7ii")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_pvhky"]
+script = ExtResource("9_pk7ii")
+nivel = 37
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_6yb54"]
+script = ExtResource("9_pk7ii")
+nivel = 40
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_w52cy"]
+script = ExtResource("9_pk7ii")
+nivel = 46
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_rhp6j"]
+script = ExtResource("9_pk7ii")
+nivel = 52
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_p6ccm"]
+script = ExtResource("9_pk7ii")
+nivel = 57
+moveID = 262
+
+[resource]
+script = ExtResource("10_5v3rr")
+id = 971
+baseHP = 105
+baseAttack = 105
+baseDefense = 75
+baseSpeed = 50
+baseSpAttack = 65
+baseSpDefense = 100
+types = Array[int]([4, 18])
+catchRate = 75
+expYield = 175
+evYieldHP = 1
+evYieldAttack = 1
+itemRare = 487
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([143, 82, 223])
+categoryName = "Sludge"
+speciesName = "Muk"
+cryID = ExtResource("3_7wnp5")
+natDexNum = 89
+height = 1.0
+weight = 52.0
+description = "While it's unexpectedly quiet and friendly,
+if it's not fed any trash for a while,,
+it will smash its Trainer's furnishings,
+and eat up the fragments."
+bodyColor = 3
+frontNormal = ExtResource("6_7tqli")
+frontShiny = ExtResource("7_ebjvx")
+backNormal = ExtResource("1_ybvbq")
+backShiny = ExtResource("2_vue7i")
+icon = ExtResource("8_j6feg")
+frontPicYOffset = 3
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_pk7ii")]([SubResource("Resource_6monp"), SubResource("Resource_w3f5c"), SubResource("Resource_roes6"), SubResource("Resource_54vnl"), SubResource("Resource_0ptqv"), SubResource("Resource_1khqc"), SubResource("Resource_kml87"), SubResource("Resource_gsbrk"), SubResource("Resource_2petj"), SubResource("Resource_ebs0y"), SubResource("Resource_pssct"), SubResource("Resource_pvhky"), SubResource("Resource_6yb54"), SubResource("Resource_w52cy"), SubResource("Resource_rhp6j"), SubResource("Resource_p6ccm")])
+formSpeciesIDTable = Array[int]([89, 971])
+isAlolanForm = true

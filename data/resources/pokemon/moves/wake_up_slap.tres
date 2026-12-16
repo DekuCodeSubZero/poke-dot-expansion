@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://k0blckj0sqrm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_37ng6"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_uuc6s"]
+
+[sub_resource type="Resource" id="Resource_vtsmj"]
+script = ExtResource("1_37ng6")
+moveEffect = 24
+
+[resource]
+script = ExtResource("2_uuc6s")
+id = 358
+moveName = "Wake-Up Slap"
+description = "Powerful against a sleeping
+foe, but also wakes it."
+effect = 100
+type = 2
+power = 70
+pp = 10
+makesContact = true
+argStatus = 1
+additionalEffects = Array[ExtResource("1_37ng6")]([SubResource("Resource_vtsmj")])

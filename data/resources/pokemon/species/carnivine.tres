@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d215r3d063srn"]
+
+[ext_resource type="Texture2D" uid="uid://dd03ps6fkxltt" path="res://graphics/pokemon/carnivine/back.png" id="1_50psf"]
+[ext_resource type="Texture2D" uid="uid://drkk146lsu1s" path="res://graphics/pokemon/carnivine/back_shiny.png" id="2_0vjck"]
+[ext_resource type="AudioStream" uid="uid://dcfdud8smabw" path="res://sfx/se/cries/carnivine.wav" id="3_km07l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mm05d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4e6mr"]
+[ext_resource type="Texture2D" uid="uid://dvgtl28sso3ht" path="res://graphics/pokemon/carnivine/front.png" id="6_nk17u"]
+[ext_resource type="Texture2D" uid="uid://dcj47lw7boonr" path="res://graphics/pokemon/carnivine/front_shiny.png" id="7_rd4gp"]
+[ext_resource type="Texture2D" uid="uid://dks8b8labycna" path="res://graphics/pokemon/carnivine/icon.png" id="8_y0hjy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_o82x3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8v64s"]
+
+[sub_resource type="Resource" id="Resource_scry3"]
+script = ExtResource("9_o82x3")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_tu4vx"]
+script = ExtResource("9_o82x3")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_kak0f"]
+script = ExtResource("9_o82x3")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_kki5a"]
+script = ExtResource("9_o82x3")
+nivel = 11
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_0jytp"]
+script = ExtResource("9_o82x3")
+nivel = 17
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_xlnv5"]
+script = ExtResource("9_o82x3")
+nivel = 21
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_tpii1"]
+script = ExtResource("9_o82x3")
+nivel = 27
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_g0d6m"]
+script = ExtResource("9_o82x3")
+nivel = 31
+moveID = 536
+
+[sub_resource type="Resource" id="Resource_ghx8c"]
+script = ExtResource("9_o82x3")
+nivel = 37
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_ytgk8"]
+script = ExtResource("9_o82x3")
+nivel = 37
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_11o5y"]
+script = ExtResource("9_o82x3")
+nivel = 37
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_2gfhm"]
+script = ExtResource("9_o82x3")
+nivel = 41
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_k7cob"]
+script = ExtResource("9_o82x3")
+nivel = 47
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_ddmlr"]
+script = ExtResource("9_o82x3")
+nivel = 50
+moveID = 438
+
+[resource]
+script = ExtResource("10_8v64s")
+id = 455
+baseHP = 74
+baseAttack = 100
+baseDefense = 72
+baseSpeed = 46
+baseSpAttack = 90
+baseSpDefense = 72
+types = Array[int]([13, 13])
+catchRate = 200
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Bug Catcher"
+speciesName = "Carnivine"
+cryID = ExtResource("3_km07l")
+natDexNum = 455
+height = 1.4
+weight = 27.0
+description = "Hanging from branches using its
+tentacles, it looks like a plant.
+It attracts prey with its sweet-smelling
+saliva, then chomps down."
+bodyColor = 3
+frontNormal = ExtResource("6_nk17u")
+frontShiny = ExtResource("7_rd4gp")
+backNormal = ExtResource("1_50psf")
+backShiny = ExtResource("2_0vjck")
+icon = ExtResource("8_y0hjy")
+frontPicYOffset = 10
+backPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_o82x3")]([SubResource("Resource_scry3"), SubResource("Resource_tu4vx"), SubResource("Resource_kak0f"), SubResource("Resource_kki5a"), SubResource("Resource_0jytp"), SubResource("Resource_xlnv5"), SubResource("Resource_tpii1"), SubResource("Resource_g0d6m"), SubResource("Resource_ghx8c"), SubResource("Resource_ytgk8"), SubResource("Resource_11o5y"), SubResource("Resource_2gfhm"), SubResource("Resource_k7cob"), SubResource("Resource_ddmlr")])

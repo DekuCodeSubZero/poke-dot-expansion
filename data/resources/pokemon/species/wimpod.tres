@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjevrduhhv20w"]
+
+[ext_resource type="Texture2D" uid="uid://csag56hfsk3d5" path="res://graphics/pokemon/wimpod/back.png" id="1_qhnxi"]
+[ext_resource type="Texture2D" uid="uid://ddl55cark6vkl" path="res://graphics/pokemon/wimpod/back_shiny.png" id="2_4w0wb"]
+[ext_resource type="AudioStream" uid="uid://bq0x1i8o1rerv" path="res://sfx/se/cries/wimpod.wav" id="3_al7wr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fwhgj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hx28t"]
+[ext_resource type="Texture2D" uid="uid://dmhr3brjyq51r" path="res://graphics/pokemon/wimpod/front.png" id="6_hbrwf"]
+[ext_resource type="Texture2D" uid="uid://lfcy5enhvox3" path="res://graphics/pokemon/wimpod/front_shiny.png" id="7_g3qxj"]
+[ext_resource type="Texture2D" uid="uid://cqsp4dtm5ybgo" path="res://graphics/pokemon/wimpod/icon.png" id="8_s0g73"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fo7me"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tf52q"]
+
+[sub_resource type="Resource" id="Resource_wkrcs"]
+script = ExtResource("4_fwhgj")
+metodo = 1
+param = 30
+especieDestino = 768
+
+[sub_resource type="Resource" id="Resource_loorv"]
+script = ExtResource("9_fo7me")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_13erq"]
+script = ExtResource("9_fo7me")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_1kp33"]
+script = ExtResource("9_fo7me")
+moveID = 111
+
+[resource]
+script = ExtResource("10_tf52q")
+id = 767
+baseHP = 25
+baseAttack = 35
+baseDefense = 40
+baseSpeed = 80
+baseSpAttack = 20
+baseSpDefense = 30
+types = Array[int]([7, 12])
+catchRate = 90
+expYield = 46
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 9])
+abilities = Array[int]([193, 0, 0])
+categoryName = "Turn Tail"
+speciesName = "Wimpod"
+cryID = ExtResource("3_al7wr")
+natDexNum = 767
+height = 0.5
+weight = 12.0
+description = "This Pokémon is a coward. As it desperately
+dashes off, the flailing of its many legs
+leaves a sparkling clean path in its wake.
+It lives on beaches and seabeds."
+bodyColor = 7
+frontNormal = ExtResource("6_hbrwf")
+frontShiny = ExtResource("7_g3qxj")
+backNormal = ExtResource("1_qhnxi")
+backShiny = ExtResource("2_4w0wb")
+icon = ExtResource("8_s0g73")
+frontPicYOffset = 14
+backPicYOffset = 10
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_fo7me")]([SubResource("Resource_loorv"), SubResource("Resource_13erq"), SubResource("Resource_1kp33")])
+evolutions = Array[ExtResource("4_fwhgj")]([SubResource("Resource_wkrcs")])

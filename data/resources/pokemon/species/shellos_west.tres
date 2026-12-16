@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cxe0ve2rgqdm0"]
+
+[ext_resource type="Texture2D" uid="uid://b2k44ifix2og0" path="res://graphics/pokemon/shellos/back.png" id="1_er34p"]
+[ext_resource type="Texture2D" uid="uid://oaxpq2x4e132" path="res://graphics/pokemon/shellos/back_shiny.png" id="2_jlxej"]
+[ext_resource type="AudioStream" uid="uid://cj4xe8qnywd81" path="res://sfx/se/cries/shellos.wav" id="3_4g42i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m62ao"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fr1ok"]
+[ext_resource type="Texture2D" uid="uid://0nvm1lh5jrw4" path="res://graphics/pokemon/shellos/front.png" id="6_2udba"]
+[ext_resource type="Texture2D" uid="uid://c635ra3qducog" path="res://graphics/pokemon/shellos/front_shiny.png" id="7_fqkpw"]
+[ext_resource type="Texture2D" uid="uid://b7w5lotaoe8yo" path="res://graphics/pokemon/shellos/icon.png" id="8_86sdb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cwald"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_liycj"]
+
+[sub_resource type="Resource" id="Resource_or6f5"]
+script = ExtResource("4_m62ao")
+metodo = 1
+param = 30
+especieDestino = 423
+
+[sub_resource type="Resource" id="Resource_ovi20"]
+script = ExtResource("9_cwald")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_o43u4"]
+script = ExtResource("9_cwald")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_qxg4f"]
+script = ExtResource("9_cwald")
+nivel = 5
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_gx4ob"]
+script = ExtResource("9_cwald")
+nivel = 10
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_6v4ol"]
+script = ExtResource("9_cwald")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_qb23i"]
+script = ExtResource("9_cwald")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_0h7o2"]
+script = ExtResource("9_cwald")
+nivel = 25
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_i1ya2"]
+script = ExtResource("9_cwald")
+nivel = 31
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_2h6yp"]
+script = ExtResource("9_cwald")
+nivel = 35
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_3tmmh"]
+script = ExtResource("9_cwald")
+nivel = 40
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_kxx06"]
+script = ExtResource("9_cwald")
+nivel = 45
+moveID = 262
+
+[resource]
+script = ExtResource("10_liycj")
+id = 422
+baseHP = 76
+baseAttack = 48
+baseDefense = 48
+baseSpeed = 34
+baseSpAttack = 57
+baseSpDefense = 62
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 11])
+abilities = Array[int]([60, 114, 159])
+categoryName = "Sea Slug"
+speciesName = "Shellos"
+cryID = ExtResource("3_4g42i")
+natDexNum = 422
+height = 0.3
+weight = 6.3
+description = "It oozes a purple fluid to deter enemies.
+While harmless, the fluid is awfully sticky.
+Apparently, there are more West Sea
+Shellos now than there were in the past."
+bodyColor = 6
+frontNormal = ExtResource("6_2udba")
+frontShiny = ExtResource("7_fqkpw")
+backNormal = ExtResource("1_er34p")
+backShiny = ExtResource("2_jlxej")
+icon = ExtResource("8_86sdb")
+frontPicYOffset = 13
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_cwald")]([SubResource("Resource_ovi20"), SubResource("Resource_o43u4"), SubResource("Resource_qxg4f"), SubResource("Resource_gx4ob"), SubResource("Resource_6v4ol"), SubResource("Resource_qb23i"), SubResource("Resource_0h7o2"), SubResource("Resource_i1ya2"), SubResource("Resource_2h6yp"), SubResource("Resource_3tmmh"), SubResource("Resource_kxx06")])
+evolutions = Array[ExtResource("4_m62ao")]([SubResource("Resource_or6f5")])
+formSpeciesIDTable = Array[int]([422, 1062])

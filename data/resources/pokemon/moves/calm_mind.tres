@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cosbtu10c2wr6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hrwhf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jipe4"]
+
+[sub_resource type="Resource" id="Resource_1pbhg"]
+script = ExtResource("1_hrwhf")
+moveEffect = 15
+stageSpAtk = 1
+stageSpDef = 1
+
+[resource]
+script = ExtResource("2_jipe4")
+id = 347
+moveName = "Calm Mind"
+description = "Raises Sp. Atk and Sp. Def
+by focusing the mind."
+effect = 2
+type = 15
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_hrwhf")]([SubResource("Resource_1pbhg")])

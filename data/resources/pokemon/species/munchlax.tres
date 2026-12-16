@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlf4tn48pu84o"]
+
+[ext_resource type="Texture2D" uid="uid://cuykj5qansu86" path="res://graphics/pokemon/munchlax/back.png" id="1_grbrx"]
+[ext_resource type="Texture2D" uid="uid://bghrx0u7aoyed" path="res://graphics/pokemon/munchlax/back_shiny.png" id="2_v5luy"]
+[ext_resource type="AudioStream" uid="uid://bqkg67od618s7" path="res://sfx/se/cries/munchlax.wav" id="3_l4i2x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ded7n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0lho4"]
+[ext_resource type="Texture2D" uid="uid://60fyh82x1e0v" path="res://graphics/pokemon/munchlax/front.png" id="6_bwttc"]
+[ext_resource type="Texture2D" uid="uid://ctgyp05trqi1s" path="res://graphics/pokemon/munchlax/front_shiny.png" id="7_tsubn"]
+[ext_resource type="Texture2D" uid="uid://usiq7jjkk8nr" path="res://graphics/pokemon/munchlax/icon.png" id="8_x7xb0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5jnqg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5rhj5"]
+
+[sub_resource type="Resource" id="Resource_gcppc"]
+script = ExtResource("4_ded7n")
+metodo = 1
+especieDestino = 143
+
+[sub_resource type="Resource" id="Resource_u5ikm"]
+script = ExtResource("9_5jnqg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4ipp5"]
+script = ExtResource("9_5jnqg")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_dtwkc"]
+script = ExtResource("9_5jnqg")
+nivel = 4
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_astql"]
+script = ExtResource("9_5jnqg")
+nivel = 8
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_ilb85"]
+script = ExtResource("9_5jnqg")
+nivel = 12
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_eijyn"]
+script = ExtResource("9_5jnqg")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_vvmqu"]
+script = ExtResource("9_5jnqg")
+nivel = 20
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_liafg"]
+script = ExtResource("9_5jnqg")
+nivel = 20
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_6dex7"]
+script = ExtResource("9_5jnqg")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_nf4he"]
+script = ExtResource("9_5jnqg")
+nivel = 28
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_t0m7a"]
+script = ExtResource("9_5jnqg")
+nivel = 32
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_ye4lp"]
+script = ExtResource("9_5jnqg")
+nivel = 36
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_1naxd"]
+script = ExtResource("9_5jnqg")
+nivel = 40
+moveID = 118
+
+[sub_resource type="Resource" id="Resource_alba0"]
+script = ExtResource("9_5jnqg")
+nivel = 44
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_aq6y4"]
+script = ExtResource("9_5jnqg")
+nivel = 48
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_fbenj"]
+script = ExtResource("9_5jnqg")
+nivel = 52
+moveID = 387
+
+[resource]
+script = ExtResource("10_5rhj5")
+id = 446
+baseHP = 135
+baseAttack = 85
+baseDefense = 40
+baseSpeed = 5
+baseSpAttack = 40
+baseSpDefense = 85
+types = Array[int]([1, 1])
+catchRate = 50
+evYieldHP = 1
+itemCommon = 472
+itemRare = 472
+genderRatio = 31
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([53, 47, 82])
+categoryName = "Big Eater"
+speciesName = "Munchlax"
+cryID = ExtResource("3_l4i2x")
+natDexNum = 446
+height = 0.6
+weight = 105.0
+description = "When it finds something that looks like
+it might be edible, it goes right ahead
+and swallows it whole. That's why it gets
+fatter day by day."
+bodyColor = 4
+frontNormal = ExtResource("6_bwttc")
+frontShiny = ExtResource("7_tsubn")
+backNormal = ExtResource("1_grbrx")
+backShiny = ExtResource("2_v5luy")
+icon = ExtResource("8_x7xb0")
+frontPicYOffset = 10
+backPicYOffset = 7
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_5jnqg")]([SubResource("Resource_u5ikm"), SubResource("Resource_4ipp5"), SubResource("Resource_dtwkc"), SubResource("Resource_astql"), SubResource("Resource_ilb85"), SubResource("Resource_eijyn"), SubResource("Resource_vvmqu"), SubResource("Resource_liafg"), SubResource("Resource_6dex7"), SubResource("Resource_nf4he"), SubResource("Resource_t0m7a"), SubResource("Resource_ye4lp"), SubResource("Resource_1naxd"), SubResource("Resource_alba0"), SubResource("Resource_aq6y4"), SubResource("Resource_fbenj")])
+evolutions = Array[ExtResource("4_ded7n")]([SubResource("Resource_gcppc")])

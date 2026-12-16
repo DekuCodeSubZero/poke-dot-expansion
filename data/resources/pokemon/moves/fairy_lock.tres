@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://iiged4hc15n6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bn272"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1u2pc"]
+
+[sub_resource type="Resource" id="Resource_c14k0"]
+script = ExtResource("1_bn272")
+moveEffect = 136
+
+[resource]
+script = ExtResource("2_1u2pc")
+id = 587
+moveName = "Fairy Lock"
+description = "Locks down the battlefield
+preventing escape next turn."
+effect = 218
+type = 19
+category = 3
+accuracy = 0
+target = 9
+pp = 10
+zMoveValue = 11
+ignoresProtect = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_bn272")]([SubResource("Resource_c14k0")])

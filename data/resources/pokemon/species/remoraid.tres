@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fk0my38jhpvf"]
+
+[ext_resource type="Texture2D" uid="uid://bvjubxo3ng5f4" path="res://graphics/pokemon/remoraid/back.png" id="1_yjvy1"]
+[ext_resource type="Texture2D" uid="uid://bul8q6nm2gnd1" path="res://graphics/pokemon/remoraid/back_shiny.png" id="2_pcieb"]
+[ext_resource type="AudioStream" uid="uid://lq7a6e1b8enn" path="res://sfx/se/cries/remoraid.wav" id="3_srjlf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6yc60"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fk4xx"]
+[ext_resource type="Texture2D" uid="uid://b320ubgpt4k6s" path="res://graphics/pokemon/remoraid/front.png" id="6_u6fa2"]
+[ext_resource type="Texture2D" uid="uid://cp3qcgtwefx17" path="res://graphics/pokemon/remoraid/front_shiny.png" id="7_m3tv0"]
+[ext_resource type="Texture2D" uid="uid://bricoir3ipu88" path="res://graphics/pokemon/remoraid/icon.png" id="8_l7oak"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m8vb7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vjf48"]
+
+[sub_resource type="Resource" id="Resource_5e3fr"]
+script = ExtResource("4_6yc60")
+metodo = 1
+param = 25
+especieDestino = 224
+
+[sub_resource type="Resource" id="Resource_17d83"]
+script = ExtResource("9_m8vb7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_jj0hs"]
+script = ExtResource("9_m8vb7")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_o8g3m"]
+script = ExtResource("9_m8vb7")
+nivel = 4
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_uei85"]
+script = ExtResource("9_m8vb7")
+nivel = 8
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_mnmlp"]
+script = ExtResource("9_m8vb7")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_86e03"]
+script = ExtResource("9_m8vb7")
+nivel = 16
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_4dc2k"]
+script = ExtResource("9_m8vb7")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_ihr3c"]
+script = ExtResource("9_m8vb7")
+nivel = 24
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_hlvjw"]
+script = ExtResource("9_m8vb7")
+nivel = 28
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_ux5vu"]
+script = ExtResource("9_m8vb7")
+nivel = 32
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_hmfkj"]
+script = ExtResource("9_m8vb7")
+nivel = 36
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_jlvde"]
+script = ExtResource("9_m8vb7")
+nivel = 40
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_q6p0q"]
+script = ExtResource("9_m8vb7")
+nivel = 44
+moveID = 63
+
+[resource]
+script = ExtResource("10_vjf48")
+id = 223
+baseHP = 35
+baseAttack = 65
+baseDefense = 35
+baseSpeed = 65
+baseSpAttack = 65
+baseSpDefense = 35
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 12])
+abilities = Array[int]([55, 97, 141])
+categoryName = "Jet"
+speciesName = "Remoraid"
+cryID = ExtResource("3_srjlf")
+natDexNum = 223
+height = 0.6
+weight = 12.0
+description = "A Remoraid uses its abdominal muscles
+to forcefully expel swallowed water, then
+shoot down flying prey. When evolution
+approaches, it travels down rivers."
+bodyColor = 7
+frontNormal = ExtResource("6_u6fa2")
+frontShiny = ExtResource("7_m3tv0")
+backNormal = ExtResource("1_yjvy1")
+backShiny = ExtResource("2_pcieb")
+icon = ExtResource("8_l7oak")
+levelUpLearnset = Array[ExtResource("9_m8vb7")]([SubResource("Resource_17d83"), SubResource("Resource_jj0hs"), SubResource("Resource_o8g3m"), SubResource("Resource_uei85"), SubResource("Resource_mnmlp"), SubResource("Resource_86e03"), SubResource("Resource_4dc2k"), SubResource("Resource_ihr3c"), SubResource("Resource_hlvjw"), SubResource("Resource_ux5vu"), SubResource("Resource_hmfkj"), SubResource("Resource_jlvde"), SubResource("Resource_q6p0q")])
+evolutions = Array[ExtResource("4_6yc60")]([SubResource("Resource_5e3fr")])

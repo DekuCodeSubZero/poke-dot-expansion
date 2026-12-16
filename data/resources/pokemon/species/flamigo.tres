@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://krmyyol2gu8w"]
+
+[ext_resource type="Texture2D" uid="uid://cqo6jclb7068y" path="res://graphics/pokemon/flamigo/back.png" id="1_xxcwc"]
+[ext_resource type="Texture2D" uid="uid://bpxm6t3mqtirc" path="res://graphics/pokemon/flamigo/back_shiny.png" id="2_g6ylp"]
+[ext_resource type="AudioStream" uid="uid://c3oyrgs3r0jql" path="res://sfx/se/cries/flamigo.wav" id="3_u32uy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4xyy6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1xtab"]
+[ext_resource type="Texture2D" uid="uid://hbu844wq2wfs" path="res://graphics/pokemon/flamigo/front.png" id="6_du5db"]
+[ext_resource type="Texture2D" uid="uid://cklf4bm6qjpia" path="res://graphics/pokemon/flamigo/front_shiny.png" id="7_47et6"]
+[ext_resource type="Texture2D" uid="uid://cuv6xkxxj4qxn" path="res://graphics/pokemon/flamigo/icon.png" id="8_x5tao"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_potis"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m0d6e"]
+
+[sub_resource type="Resource" id="Resource_k2dfy"]
+script = ExtResource("9_potis")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_cbyq7"]
+script = ExtResource("9_potis")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_lgilp"]
+script = ExtResource("9_potis")
+nivel = 5
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_gdp8h"]
+script = ExtResource("9_potis")
+nivel = 9
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_2xtac"]
+script = ExtResource("9_potis")
+nivel = 12
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_kdx38"]
+script = ExtResource("9_potis")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_pkpyt"]
+script = ExtResource("9_potis")
+nivel = 18
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_v1jo5"]
+script = ExtResource("9_potis")
+nivel = 21
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_0u7na"]
+script = ExtResource("9_potis")
+nivel = 27
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_faklt"]
+script = ExtResource("9_potis")
+nivel = 31
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_hc202"]
+script = ExtResource("9_potis")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_ltnbp"]
+script = ExtResource("9_potis")
+nivel = 39
+moveID = 25
+
+[sub_resource type="Resource" id="Resource_8k2j3"]
+script = ExtResource("9_potis")
+nivel = 44
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_wn4m0"]
+script = ExtResource("9_potis")
+nivel = 48
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_acp4w"]
+script = ExtResource("9_potis")
+nivel = 54
+moveID = 413
+
+[resource]
+script = ExtResource("10_m0d6e")
+id = 1362
+baseHP = 82
+baseAttack = 115
+baseDefense = 74
+baseSpeed = 90
+baseSpAttack = 75
+baseSpDefense = 64
+types = Array[int]([3, 2])
+catchRate = 100
+expYield = 175
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([113, 77, 294])
+categoryName = "Synchronize"
+speciesName = "Flamigo"
+cryID = ExtResource("3_u32uy")
+natDexNum = 1362
+height = 1.6
+weight = 37.0
+description = "Thanks to a behavior of theirs
+known as “synchronizing,” an entire
+flock of these Pokémon can attack
+simultaneously in perfect harmony."
+bodyColor = 9
+frontNormal = ExtResource("6_du5db")
+frontShiny = ExtResource("7_47et6")
+backNormal = ExtResource("1_xxcwc")
+backShiny = ExtResource("2_g6ylp")
+icon = ExtResource("8_x5tao")
+frontPicYOffset = 2
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_potis")]([SubResource("Resource_k2dfy"), SubResource("Resource_cbyq7"), SubResource("Resource_lgilp"), SubResource("Resource_gdp8h"), SubResource("Resource_2xtac"), SubResource("Resource_kdx38"), SubResource("Resource_pkpyt"), SubResource("Resource_v1jo5"), SubResource("Resource_0u7na"), SubResource("Resource_faklt"), SubResource("Resource_hc202"), SubResource("Resource_ltnbp"), SubResource("Resource_8k2j3"), SubResource("Resource_wn4m0"), SubResource("Resource_acp4w")])

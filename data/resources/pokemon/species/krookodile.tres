@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bgtfpycojqqpl"]
+
+[ext_resource type="Texture2D" uid="uid://c5h3n1gy8m2xv" path="res://graphics/pokemon/krookodile/back.png" id="1_c6dst"]
+[ext_resource type="Texture2D" uid="uid://c6c5736ws5xyo" path="res://graphics/pokemon/krookodile/back_shiny.png" id="2_jjod2"]
+[ext_resource type="AudioStream" uid="uid://ctelctpftv7fl" path="res://sfx/se/cries/krookodile.wav" id="3_qxg2j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wa26x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mgs6f"]
+[ext_resource type="Texture2D" uid="uid://ique1bfkneru" path="res://graphics/pokemon/krookodile/front.png" id="6_vy0xn"]
+[ext_resource type="Texture2D" uid="uid://m57wrtwmhpp5" path="res://graphics/pokemon/krookodile/front_shiny.png" id="7_p3sfh"]
+[ext_resource type="Texture2D" uid="uid://b37uybuw7dbul" path="res://graphics/pokemon/krookodile/icon.png" id="8_pualq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kosjd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dymos"]
+
+[sub_resource type="Resource" id="Resource_goww7"]
+script = ExtResource("9_kosjd")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_mv4e5"]
+script = ExtResource("9_kosjd")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_dsenn"]
+script = ExtResource("9_kosjd")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_4hi8r"]
+script = ExtResource("9_kosjd")
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_wd6x7"]
+script = ExtResource("9_kosjd")
+nivel = 9
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_1sgf2"]
+script = ExtResource("9_kosjd")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_yok58"]
+script = ExtResource("9_kosjd")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_cl6bu"]
+script = ExtResource("9_kosjd")
+nivel = 18
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_afvwv"]
+script = ExtResource("9_kosjd")
+nivel = 21
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_5any4"]
+script = ExtResource("9_kosjd")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_m3nbr"]
+script = ExtResource("9_kosjd")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_gi5op"]
+script = ExtResource("9_kosjd")
+nivel = 32
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_6frqx"]
+script = ExtResource("9_kosjd")
+nivel = 35
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_r5r34"]
+script = ExtResource("9_kosjd")
+nivel = 44
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_fxp6x"]
+script = ExtResource("9_kosjd")
+nivel = 51
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_tygnq"]
+script = ExtResource("9_kosjd")
+nivel = 58
+moveID = 200
+
+[resource]
+script = ExtResource("10_dymos")
+id = 553
+baseHP = 95
+baseAttack = 117
+baseSpeed = 92
+baseSpAttack = 65
+baseSpDefense = 70
+types = Array[int]([5, 18])
+catchRate = 45
+expYield = 260
+evYieldAttack = 3
+itemCommon = 440
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 153, 83])
+categoryName = "Intimidate"
+speciesName = "Krookodile"
+cryID = ExtResource("3_qxg2j")
+natDexNum = 553
+height = 1.5
+weight = 96.3
+description = "Very violent Pokémon, they never allow
+their prey to escape. Their jaws are so
+powerful, they can crush the body of
+an automobile."
+frontNormal = ExtResource("6_vy0xn")
+frontShiny = ExtResource("7_p3sfh")
+backNormal = ExtResource("1_c6dst")
+backShiny = ExtResource("2_jjod2")
+icon = ExtResource("8_pualq")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_kosjd")]([SubResource("Resource_goww7"), SubResource("Resource_mv4e5"), SubResource("Resource_dsenn"), SubResource("Resource_4hi8r"), SubResource("Resource_wd6x7"), SubResource("Resource_1sgf2"), SubResource("Resource_yok58"), SubResource("Resource_cl6bu"), SubResource("Resource_afvwv"), SubResource("Resource_5any4"), SubResource("Resource_m3nbr"), SubResource("Resource_gi5op"), SubResource("Resource_6frqx"), SubResource("Resource_r5r34"), SubResource("Resource_fxp6x"), SubResource("Resource_tygnq")])

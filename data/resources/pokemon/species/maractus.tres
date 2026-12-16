@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxgqh74m70fc4"]
+
+[ext_resource type="Texture2D" uid="uid://bu0eo8uaero5m" path="res://graphics/pokemon/maractus/back.png" id="1_vtau3"]
+[ext_resource type="Texture2D" uid="uid://b584sk7q8wah2" path="res://graphics/pokemon/maractus/back_shiny.png" id="2_3i1xn"]
+[ext_resource type="AudioStream" uid="uid://dikx3l14lttdd" path="res://sfx/se/cries/maractus.wav" id="3_22q4a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pt2p8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_08dh7"]
+[ext_resource type="Texture2D" uid="uid://ca3ix07ovwdb2" path="res://graphics/pokemon/maractus/front.png" id="6_r1h23"]
+[ext_resource type="Texture2D" uid="uid://c443ake3urk6q" path="res://graphics/pokemon/maractus/front_shiny.png" id="7_wrpey"]
+[ext_resource type="Texture2D" uid="uid://bh1ye1elbwwpa" path="res://graphics/pokemon/maractus/icon.png" id="8_8kg1y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xocry"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_htecy"]
+
+[sub_resource type="Resource" id="Resource_xe0cc"]
+script = ExtResource("9_xocry")
+moveID = 596
+
+[sub_resource type="Resource" id="Resource_4wetv"]
+script = ExtResource("9_xocry")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_wagxf"]
+script = ExtResource("9_xocry")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_c5rlu"]
+script = ExtResource("9_xocry")
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_7f0yh"]
+script = ExtResource("9_xocry")
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_s8yfr"]
+script = ExtResource("9_xocry")
+nivel = 4
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_kgy60"]
+script = ExtResource("9_xocry")
+nivel = 8
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_fga45"]
+script = ExtResource("9_xocry")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_18gng"]
+script = ExtResource("9_xocry")
+nivel = 16
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_qayvo"]
+script = ExtResource("9_xocry")
+nivel = 20
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_s87t0"]
+script = ExtResource("9_xocry")
+nivel = 24
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_3p8g6"]
+script = ExtResource("9_xocry")
+nivel = 28
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_li3h3"]
+script = ExtResource("9_xocry")
+nivel = 32
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_6qanj"]
+script = ExtResource("9_xocry")
+nivel = 36
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_63ocx"]
+script = ExtResource("9_xocry")
+nivel = 40
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_mslcs"]
+script = ExtResource("9_xocry")
+nivel = 44
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_10bvf"]
+script = ExtResource("9_xocry")
+nivel = 48
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_q2hbc"]
+script = ExtResource("9_xocry")
+nivel = 52
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_iv725"]
+script = ExtResource("9_xocry")
+nivel = 56
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_l103w"]
+script = ExtResource("9_xocry")
+nivel = 60
+moveID = 538
+
+[resource]
+script = ExtResource("10_htecy")
+id = 556
+baseHP = 75
+baseAttack = 86
+baseDefense = 67
+baseSpeed = 60
+baseSpAttack = 106
+baseSpDefense = 67
+types = Array[int]([13, 13])
+expYield = 161
+evYieldSpAttack = 2
+itemRare = 429
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([11, 34, 114])
+categoryName = "Cactus"
+speciesName = "Maractus"
+cryID = ExtResource("3_22q4a")
+natDexNum = 556
+height = 1.0
+weight = 28.0
+description = "Arid regions are their habitat.
+When it moves rhythmically, it makes a
+sound similar to maracas, making the
+surprised Pokémon flee."
+bodyColor = 3
+frontNormal = ExtResource("6_r1h23")
+frontShiny = ExtResource("7_wrpey")
+backNormal = ExtResource("1_vtau3")
+backShiny = ExtResource("2_3i1xn")
+icon = ExtResource("8_8kg1y")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_xocry")]([SubResource("Resource_xe0cc"), SubResource("Resource_4wetv"), SubResource("Resource_wagxf"), SubResource("Resource_c5rlu"), SubResource("Resource_7f0yh"), SubResource("Resource_s8yfr"), SubResource("Resource_kgy60"), SubResource("Resource_fga45"), SubResource("Resource_18gng"), SubResource("Resource_qayvo"), SubResource("Resource_s87t0"), SubResource("Resource_3p8g6"), SubResource("Resource_li3h3"), SubResource("Resource_6qanj"), SubResource("Resource_63ocx"), SubResource("Resource_mslcs"), SubResource("Resource_10bvf"), SubResource("Resource_q2hbc"), SubResource("Resource_iv725"), SubResource("Resource_l103w")])

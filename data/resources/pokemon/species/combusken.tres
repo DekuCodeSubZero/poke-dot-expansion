@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpyoaj6dbnca"]
+
+[ext_resource type="Texture2D" uid="uid://dhqnvifdpswe" path="res://graphics/pokemon/combusken/back.png" id="1_dpd45"]
+[ext_resource type="Texture2D" uid="uid://dbv8m56ubal2f" path="res://graphics/pokemon/combusken/back_shiny.png" id="2_pasgd"]
+[ext_resource type="AudioStream" uid="uid://b8qngi00do1c5" path="res://sfx/se/cries/combusken.wav" id="3_feqat"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_63db7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7hlq4"]
+[ext_resource type="Texture2D" uid="uid://s3ir1vaw2qcg" path="res://graphics/pokemon/combusken/front.png" id="6_c5cwl"]
+[ext_resource type="Texture2D" uid="uid://f6bnocctk8d4" path="res://graphics/pokemon/combusken/front_shiny.png" id="7_l7n3i"]
+[ext_resource type="Texture2D" uid="uid://qu4ppshemx86" path="res://graphics/pokemon/combusken/icon.png" id="8_u6mtj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4qauy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cajhj"]
+
+[sub_resource type="Resource" id="Resource_g6s24"]
+script = ExtResource("4_63db7")
+metodo = 1
+param = 36
+especieDestino = 257
+
+[sub_resource type="Resource" id="Resource_gx3a8"]
+script = ExtResource("9_4qauy")
+nivel = 0
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_h8ovp"]
+script = ExtResource("9_4qauy")
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_pkqfw"]
+script = ExtResource("9_4qauy")
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_gr5he"]
+script = ExtResource("9_4qauy")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_b27uj"]
+script = ExtResource("9_4qauy")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4kstk"]
+script = ExtResource("9_4qauy")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_dsh0s"]
+script = ExtResource("9_4qauy")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_cwv0w"]
+script = ExtResource("9_4qauy")
+nivel = 9
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_wkd77"]
+script = ExtResource("9_4qauy")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_u4t86"]
+script = ExtResource("9_4qauy")
+nivel = 15
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_lqhua"]
+script = ExtResource("9_4qauy")
+nivel = 20
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_q2grj"]
+script = ExtResource("9_4qauy")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_88f3a"]
+script = ExtResource("9_4qauy")
+nivel = 30
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_fs1nr"]
+script = ExtResource("9_4qauy")
+nivel = 35
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_j5a0l"]
+script = ExtResource("9_4qauy")
+nivel = 40
+moveID = 299
+
+[sub_resource type="Resource" id="Resource_gppba"]
+script = ExtResource("9_4qauy")
+nivel = 45
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_kmqbu"]
+script = ExtResource("9_4qauy")
+nivel = 50
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_07jst"]
+script = ExtResource("9_4qauy")
+nivel = 55
+moveID = 394
+
+[resource]
+script = ExtResource("10_cajhj")
+id = 256
+baseHP = 60
+baseAttack = 85
+baseDefense = 60
+baseSpeed = 55
+baseSpAttack = 85
+baseSpDefense = 60
+types = Array[int]([11, 2])
+catchRate = 45
+expYield = 142
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 3])
+categoryName = "Young Fowl"
+speciesName = "Combusken"
+cryID = ExtResource("3_feqat")
+natDexNum = 256
+height = 0.9
+weight = 19.5
+description = "It lashes out with 10 kicks per second.
+Its strong fighting instinct compels it
+to keep up its offensive until the
+opponent gives up."
+frontNormal = ExtResource("6_c5cwl")
+frontShiny = ExtResource("7_l7n3i")
+backNormal = ExtResource("1_dpd45")
+backShiny = ExtResource("2_pasgd")
+icon = ExtResource("8_u6mtj")
+levelUpLearnset = Array[ExtResource("9_4qauy")]([SubResource("Resource_gx3a8"), SubResource("Resource_h8ovp"), SubResource("Resource_pkqfw"), SubResource("Resource_gr5he"), SubResource("Resource_b27uj"), SubResource("Resource_4kstk"), SubResource("Resource_dsh0s"), SubResource("Resource_cwv0w"), SubResource("Resource_wkd77"), SubResource("Resource_u4t86"), SubResource("Resource_lqhua"), SubResource("Resource_q2grj"), SubResource("Resource_88f3a"), SubResource("Resource_fs1nr"), SubResource("Resource_j5a0l"), SubResource("Resource_gppba"), SubResource("Resource_kmqbu"), SubResource("Resource_07jst")])
+evolutions = Array[ExtResource("4_63db7")]([SubResource("Resource_g6s24")])

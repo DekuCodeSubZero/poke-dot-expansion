@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ds6pthrft1yd"]
+
+[ext_resource type="Texture2D" uid="uid://dtf3ar2ikjmd1" path="res://graphics/pokemon/iron_hands/back.png" id="1_v58qt"]
+[ext_resource type="Texture2D" uid="uid://dx78syt6jhxyx" path="res://graphics/pokemon/iron_hands/back_shiny.png" id="2_thhrq"]
+[ext_resource type="AudioStream" uid="uid://ddkb2de2urqh2" path="res://sfx/se/cries/iron_hands.wav" id="3_ow56e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qujud"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vc6xn"]
+[ext_resource type="Texture2D" uid="uid://b81t22vesj8rn" path="res://graphics/pokemon/iron_hands/front.png" id="6_yiowu"]
+[ext_resource type="Texture2D" uid="uid://bmevsnlk5srok" path="res://graphics/pokemon/iron_hands/front_shiny.png" id="7_oxrem"]
+[ext_resource type="Texture2D" uid="uid://c784tb4r3upsq" path="res://graphics/pokemon/iron_hands/icon.png" id="8_40kbx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_esor5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j85mf"]
+
+[sub_resource type="Resource" id="Resource_bgjct"]
+script = ExtResource("9_esor5")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_s84se"]
+script = ExtResource("9_esor5")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_cu4j4"]
+script = ExtResource("9_esor5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2d2xd"]
+script = ExtResource("9_esor5")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_k5tw0"]
+script = ExtResource("9_esor5")
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_gwneq"]
+script = ExtResource("9_esor5")
+nivel = 7
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_vqlww"]
+script = ExtResource("9_esor5")
+nivel = 14
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_wmyhc"]
+script = ExtResource("9_esor5")
+nivel = 21
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_v7fi2"]
+script = ExtResource("9_esor5")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_07xjm"]
+script = ExtResource("9_esor5")
+nivel = 35
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_kklvh"]
+script = ExtResource("9_esor5")
+nivel = 42
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_7hyyo"]
+script = ExtResource("9_esor5")
+nivel = 49
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_00jfo"]
+script = ExtResource("9_esor5")
+nivel = 56
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_80tek"]
+script = ExtResource("9_esor5")
+nivel = 63
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_ckwtx"]
+script = ExtResource("9_esor5")
+nivel = 70
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_b8hj3"]
+script = ExtResource("9_esor5")
+nivel = 77
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_ngwu8"]
+script = ExtResource("9_esor5")
+nivel = 84
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_f54q8"]
+script = ExtResource("9_esor5")
+nivel = 91
+moveID = 264
+
+[resource]
+script = ExtResource("10_j85mf")
+id = 1384
+baseHP = 154
+baseAttack = 140
+baseDefense = 108
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 68
+types = Array[int]([2, 14])
+catchRate = 50
+expYield = 285
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Hands"
+cryID = ExtResource("3_ow56e")
+natDexNum = 1384
+height = 1.8
+weight = 380.7
+description = "It is very similar to a cyborg
+covered exclusively by a paranormal
+magazine. The cyborg was said to be the
+modified form of a certain athlete."
+bodyColor = 7
+frontNormal = ExtResource("6_yiowu")
+frontShiny = ExtResource("7_oxrem")
+backNormal = ExtResource("1_v58qt")
+backShiny = ExtResource("2_thhrq")
+icon = ExtResource("8_40kbx")
+frontPicYOffset = 3
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_esor5")]([SubResource("Resource_bgjct"), SubResource("Resource_s84se"), SubResource("Resource_cu4j4"), SubResource("Resource_2d2xd"), SubResource("Resource_k5tw0"), SubResource("Resource_gwneq"), SubResource("Resource_vqlww"), SubResource("Resource_wmyhc"), SubResource("Resource_v7fi2"), SubResource("Resource_07xjm"), SubResource("Resource_kklvh"), SubResource("Resource_7hyyo"), SubResource("Resource_00jfo"), SubResource("Resource_80tek"), SubResource("Resource_ckwtx"), SubResource("Resource_b8hj3"), SubResource("Resource_ngwu8"), SubResource("Resource_f54q8")])
+isParadox = true

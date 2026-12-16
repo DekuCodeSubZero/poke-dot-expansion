@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjk00t1d00ml1"]
+
+[ext_resource type="Texture2D" uid="uid://dqbcaq4ooqril" path="res://graphics/pokemon/heliolisk/back.png" id="1_s8i3n"]
+[ext_resource type="Texture2D" uid="uid://cbskl6of0ryye" path="res://graphics/pokemon/heliolisk/back_shiny.png" id="2_3lsd2"]
+[ext_resource type="AudioStream" uid="uid://b7vj6ixsh35du" path="res://sfx/se/cries/heliolisk.wav" id="3_k7u51"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3nmtl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mkye6"]
+[ext_resource type="Texture2D" uid="uid://dpjmic78655tg" path="res://graphics/pokemon/heliolisk/front.png" id="6_l148y"]
+[ext_resource type="Texture2D" uid="uid://vdshvygfclud" path="res://graphics/pokemon/heliolisk/front_shiny.png" id="7_bf8ls"]
+[ext_resource type="Texture2D" uid="uid://ddqyxiul5r0s2" path="res://graphics/pokemon/heliolisk/icon.png" id="8_l0rpc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1jkfg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mtjwq"]
+
+[sub_resource type="Resource" id="Resource_kvvb5"]
+script = ExtResource("9_1jkfg")
+moveID = 598
+
+[sub_resource type="Resource" id="Resource_ism8q"]
+script = ExtResource("9_1jkfg")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_g8qju"]
+script = ExtResource("9_1jkfg")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_fujr2"]
+script = ExtResource("9_1jkfg")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_uvdan"]
+script = ExtResource("9_1jkfg")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_eshab"]
+script = ExtResource("9_1jkfg")
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_oamgb"]
+script = ExtResource("9_1jkfg")
+moveID = 570
+
+[sub_resource type="Resource" id="Resource_cg6m1"]
+script = ExtResource("9_1jkfg")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_v45xy"]
+script = ExtResource("9_1jkfg")
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_ua4yg"]
+script = ExtResource("9_1jkfg")
+moveID = 582
+
+[sub_resource type="Resource" id="Resource_8ru73"]
+script = ExtResource("9_1jkfg")
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_jcixc"]
+script = ExtResource("9_1jkfg")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_s63yw"]
+script = ExtResource("9_1jkfg")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_n5mp3"]
+script = ExtResource("9_1jkfg")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_bhqkc"]
+script = ExtResource("9_1jkfg")
+moveID = 84
+
+[resource]
+script = ExtResource("10_mtjwq")
+id = 695
+baseHP = 62
+baseAttack = 55
+baseDefense = 52
+baseSpeed = 109
+baseSpAttack = 109
+baseSpDefense = 94
+types = Array[int]([14, 1])
+catchRate = 75
+expYield = 168
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([87, 8, 94])
+categoryName = "Generator"
+speciesName = "Heliolisk"
+cryID = ExtResource("3_k7u51")
+natDexNum = 695
+height = 1.0
+weight = 21.0
+description = "A single Heliolisk can generate sufficient
+electricity to power a skyscraper. It can
+stimulate its muscles with electricity,
+boosting the strength in its legs."
+bodyColor = 2
+frontNormal = ExtResource("6_l148y")
+frontShiny = ExtResource("7_bf8ls")
+backNormal = ExtResource("1_s8i3n")
+backShiny = ExtResource("2_3lsd2")
+icon = ExtResource("8_l0rpc")
+frontPicYOffset = 4
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_1jkfg")]([SubResource("Resource_kvvb5"), SubResource("Resource_ism8q"), SubResource("Resource_g8qju"), SubResource("Resource_fujr2"), SubResource("Resource_uvdan"), SubResource("Resource_eshab"), SubResource("Resource_oamgb"), SubResource("Resource_cg6m1"), SubResource("Resource_v45xy"), SubResource("Resource_ua4yg"), SubResource("Resource_8ru73"), SubResource("Resource_jcixc"), SubResource("Resource_s63yw"), SubResource("Resource_n5mp3"), SubResource("Resource_bhqkc")])

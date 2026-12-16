@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fxq3tqapto3"]
+
+[ext_resource type="Texture2D" uid="uid://oxjcc11fk1n4" path="res://graphics/pokemon/skiddo/back.png" id="1_t8dg3"]
+[ext_resource type="Texture2D" uid="uid://bqma3llqvpt2b" path="res://graphics/pokemon/skiddo/back_shiny.png" id="2_gy7xv"]
+[ext_resource type="AudioStream" uid="uid://mu43d1dwp13n" path="res://sfx/se/cries/skiddo.wav" id="3_b85x0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wa5op"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oqdth"]
+[ext_resource type="Texture2D" uid="uid://s1ixcrck7yqd" path="res://graphics/pokemon/skiddo/front.png" id="6_ue2e0"]
+[ext_resource type="Texture2D" uid="uid://bo7xr47p8g5d1" path="res://graphics/pokemon/skiddo/front_shiny.png" id="7_aloat"]
+[ext_resource type="Texture2D" uid="uid://cybhkbukeolb5" path="res://graphics/pokemon/skiddo/icon.png" id="8_8m5yu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_o744x"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u1bn3"]
+
+[sub_resource type="Resource" id="Resource_2ta3i"]
+script = ExtResource("4_wa5op")
+metodo = 1
+param = 32
+especieDestino = 673
+
+[sub_resource type="Resource" id="Resource_tg5n4"]
+script = ExtResource("9_o744x")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_nqq01"]
+script = ExtResource("9_o744x")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_twl7t"]
+script = ExtResource("9_o744x")
+nivel = 7
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_yqh8a"]
+script = ExtResource("9_o744x")
+nivel = 9
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_kadtl"]
+script = ExtResource("9_o744x")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_b40tk"]
+script = ExtResource("9_o744x")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_i74c4"]
+script = ExtResource("9_o744x")
+nivel = 16
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_ofc5y"]
+script = ExtResource("9_o744x")
+nivel = 20
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_708ds"]
+script = ExtResource("9_o744x")
+nivel = 22
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_fch7n"]
+script = ExtResource("9_o744x")
+nivel = 26
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_ap1q6"]
+script = ExtResource("9_o744x")
+nivel = 30
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_a8ruq"]
+script = ExtResource("9_o744x")
+nivel = 34
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_admp0"]
+script = ExtResource("9_o744x")
+nivel = 38
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_dfr4x"]
+script = ExtResource("9_o744x")
+nivel = 42
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_m5wvy"]
+script = ExtResource("9_o744x")
+nivel = 45
+moveID = 348
+
+[resource]
+script = ExtResource("10_u1bn3")
+id = 672
+baseHP = 66
+baseAttack = 65
+baseDefense = 48
+baseSpeed = 52
+baseSpAttack = 62
+baseSpDefense = 57
+types = Array[int]([13, 13])
+catchRate = 200
+expYield = 70
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([157, 0, 179])
+categoryName = "Mount"
+speciesName = "Skiddo"
+cryID = ExtResource("3_b85x0")
+natDexNum = 672
+height = 0.9
+weight = 31.0
+description = "If it has sunshine and water, it doesn't
+need to eat, because it can generate
+energy from the leaves on its back.
+It has a placid disposition."
+bodyColor = 5
+frontNormal = ExtResource("6_ue2e0")
+frontShiny = ExtResource("7_aloat")
+backNormal = ExtResource("1_t8dg3")
+backShiny = ExtResource("2_gy7xv")
+icon = ExtResource("8_8m5yu")
+frontPicYOffset = 7
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_o744x")]([SubResource("Resource_tg5n4"), SubResource("Resource_nqq01"), SubResource("Resource_twl7t"), SubResource("Resource_yqh8a"), SubResource("Resource_kadtl"), SubResource("Resource_b40tk"), SubResource("Resource_i74c4"), SubResource("Resource_ofc5y"), SubResource("Resource_708ds"), SubResource("Resource_fch7n"), SubResource("Resource_ap1q6"), SubResource("Resource_a8ruq"), SubResource("Resource_admp0"), SubResource("Resource_dfr4x"), SubResource("Resource_m5wvy")])
+evolutions = Array[ExtResource("4_wa5op")]([SubResource("Resource_2ta3i")])

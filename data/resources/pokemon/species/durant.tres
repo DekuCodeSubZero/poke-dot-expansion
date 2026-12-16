@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://kyowctvrfhsj"]
+
+[ext_resource type="Texture2D" uid="uid://cv3as511bytq5" path="res://graphics/pokemon/durant/back.png" id="1_gcnqb"]
+[ext_resource type="Texture2D" uid="uid://dd53fmsiy3u15" path="res://graphics/pokemon/durant/back_shiny.png" id="2_yj62x"]
+[ext_resource type="AudioStream" uid="uid://cbynaj7fkkct0" path="res://sfx/se/cries/durant.wav" id="3_cda7h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ic2kn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ck0lp"]
+[ext_resource type="Texture2D" uid="uid://by0sefbfw6b57" path="res://graphics/pokemon/durant/front.png" id="6_rhsmn"]
+[ext_resource type="Texture2D" uid="uid://qqetrvynn6hf" path="res://graphics/pokemon/durant/front_shiny.png" id="7_lsh8h"]
+[ext_resource type="Texture2D" uid="uid://uv3kheirlm7g" path="res://graphics/pokemon/durant/icon.png" id="8_iuy0j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5osm8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4rt6i"]
+
+[sub_resource type="Resource" id="Resource_bimb6"]
+script = ExtResource("9_5osm8")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_hvlkx"]
+script = ExtResource("9_5osm8")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_yi2ot"]
+script = ExtResource("9_5osm8")
+nivel = 4
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_u30lj"]
+script = ExtResource("9_5osm8")
+nivel = 8
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_11cym"]
+script = ExtResource("9_5osm8")
+nivel = 12
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_fc4u0"]
+script = ExtResource("9_5osm8")
+nivel = 16
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_mkscc"]
+script = ExtResource("9_5osm8")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_y1xv2"]
+script = ExtResource("9_5osm8")
+nivel = 24
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_dx2vf"]
+script = ExtResource("9_5osm8")
+nivel = 28
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_cml3l"]
+script = ExtResource("9_5osm8")
+nivel = 32
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_xv5u8"]
+script = ExtResource("9_5osm8")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_tdxhw"]
+script = ExtResource("9_5osm8")
+nivel = 40
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_xxmsl"]
+script = ExtResource("9_5osm8")
+nivel = 44
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_3gqwm"]
+script = ExtResource("9_5osm8")
+nivel = 48
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_yd3xd"]
+script = ExtResource("9_5osm8")
+nivel = 52
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_dxflx"]
+script = ExtResource("9_5osm8")
+nivel = 56
+moveID = 12
+
+[resource]
+script = ExtResource("10_4rt6i")
+id = 632
+baseHP = 58
+baseAttack = 109
+baseDefense = 112
+baseSpeed = 109
+baseSpAttack = 48
+baseSpDefense = 48
+types = Array[int]([7, 9])
+catchRate = 90
+expYield = 169
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 55, 54])
+categoryName = "Iron Ant"
+speciesName = "Durant"
+cryID = ExtResource("3_cda7h")
+natDexNum = 632
+height = 0.3
+weight = 33.0
+description = "Durant dig nests in mountains.
+Individuals each play different roles in
+driving Heatmor, their natural predator,
+away from their colony."
+bodyColor = 7
+frontNormal = ExtResource("6_rhsmn")
+frontShiny = ExtResource("7_lsh8h")
+backNormal = ExtResource("1_gcnqb")
+backShiny = ExtResource("2_yj62x")
+icon = ExtResource("8_iuy0j")
+frontPicYOffset = 17
+backPicYOffset = 17
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_5osm8")]([SubResource("Resource_bimb6"), SubResource("Resource_hvlkx"), SubResource("Resource_yi2ot"), SubResource("Resource_u30lj"), SubResource("Resource_11cym"), SubResource("Resource_fc4u0"), SubResource("Resource_mkscc"), SubResource("Resource_y1xv2"), SubResource("Resource_dx2vf"), SubResource("Resource_cml3l"), SubResource("Resource_xv5u8"), SubResource("Resource_tdxhw"), SubResource("Resource_xxmsl"), SubResource("Resource_3gqwm"), SubResource("Resource_yd3xd"), SubResource("Resource_dxflx")])

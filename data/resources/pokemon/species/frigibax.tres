@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ctk4hiark8gui"]
+
+[ext_resource type="Texture2D" uid="uid://d00t5sa2xsoew" path="res://graphics/pokemon/frigibax/back.png" id="1_n0scg"]
+[ext_resource type="Texture2D" uid="uid://durp2tolb3fqa" path="res://graphics/pokemon/frigibax/back_shiny.png" id="2_iaf5q"]
+[ext_resource type="AudioStream" uid="uid://det3vcibshi2n" path="res://sfx/se/cries/frigibax.wav" id="3_mfuqb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_onxwt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sxkb0"]
+[ext_resource type="Texture2D" uid="uid://b6i12dlkbbsms" path="res://graphics/pokemon/frigibax/front.png" id="6_66pyc"]
+[ext_resource type="Texture2D" uid="uid://cdlldohc50u7k" path="res://graphics/pokemon/frigibax/front_shiny.png" id="7_g3wu3"]
+[ext_resource type="Texture2D" uid="uid://bp84dq1lxebky" path="res://graphics/pokemon/frigibax/icon.png" id="8_6ke3d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kf7kf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6or1k"]
+
+[sub_resource type="Resource" id="Resource_vks3u"]
+script = ExtResource("4_onxwt")
+metodo = 1
+param = 35
+especieDestino = 1389
+
+[sub_resource type="Resource" id="Resource_c7kkw"]
+script = ExtResource("9_kf7kf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4xspd"]
+script = ExtResource("9_kf7kf")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_1126x"]
+script = ExtResource("9_kf7kf")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_p0830"]
+script = ExtResource("9_kf7kf")
+nivel = 6
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_8ab5q"]
+script = ExtResource("9_kf7kf")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_r6yts"]
+script = ExtResource("9_kf7kf")
+nivel = 18
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_a5xhw"]
+script = ExtResource("9_kf7kf")
+nivel = 24
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_us0d6"]
+script = ExtResource("9_kf7kf")
+nivel = 29
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_w7txo"]
+script = ExtResource("9_kf7kf")
+nivel = 32
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_kic83"]
+script = ExtResource("9_kf7kf")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_1u704"]
+script = ExtResource("9_kf7kf")
+nivel = 40
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_jp55x"]
+script = ExtResource("9_kf7kf")
+nivel = 44
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_3n3np"]
+script = ExtResource("9_kf7kf")
+nivel = 48
+moveID = 556
+
+[resource]
+script = ExtResource("10_6or1k")
+id = 1388
+baseHP = 65
+baseAttack = 75
+baseDefense = 45
+baseSpeed = 55
+baseSpAttack = 35
+baseSpDefense = 45
+types = Array[int]([17, 16])
+catchRate = 45
+expYield = 64
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 10])
+abilities = Array[int]([270, 0, 115])
+categoryName = "Ice Fin"
+speciesName = "Frigibax"
+cryID = ExtResource("3_mfuqb")
+natDexNum = 1388
+height = 0.5
+weight = 17.0
+description = "This Pokémon lives in forests and
+craggy areas. Using the power of its
+dorsal fin, it cools the inside of its
+nest like a refrigerator."
+bodyColor = 7
+frontNormal = ExtResource("6_66pyc")
+frontShiny = ExtResource("7_g3wu3")
+backNormal = ExtResource("1_n0scg")
+backShiny = ExtResource("2_iaf5q")
+icon = ExtResource("8_6ke3d")
+frontPicYOffset = 13
+backPicYOffset = 13
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_kf7kf")]([SubResource("Resource_c7kkw"), SubResource("Resource_4xspd"), SubResource("Resource_1126x"), SubResource("Resource_p0830"), SubResource("Resource_8ab5q"), SubResource("Resource_r6yts"), SubResource("Resource_a5xhw"), SubResource("Resource_us0d6"), SubResource("Resource_w7txo"), SubResource("Resource_kic83"), SubResource("Resource_1u704"), SubResource("Resource_jp55x"), SubResource("Resource_3n3np")])
+evolutions = Array[ExtResource("4_onxwt")]([SubResource("Resource_vks3u")])

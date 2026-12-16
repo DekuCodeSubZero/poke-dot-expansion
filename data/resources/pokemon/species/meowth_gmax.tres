@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnrsk7akg074u"]
+
+[ext_resource type="Texture2D" uid="uid://by8o7x82ki2ee" path="res://graphics/pokemon/meowth/gmax/back.png" id="1_3h1oc"]
+[ext_resource type="Texture2D" uid="uid://d2ffj2ttqj0n0" path="res://graphics/pokemon/meowth/gmax/back_shiny.png" id="2_4b0bt"]
+[ext_resource type="AudioStream" uid="uid://dys18iog67hix" path="res://sfx/se/cries/meowth.wav" id="3_hg20c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8xsao"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bxtf5"]
+[ext_resource type="Texture2D" uid="uid://by4ellgyogq7b" path="res://graphics/pokemon/meowth/gmax/front.png" id="6_g6r22"]
+[ext_resource type="Texture2D" uid="uid://bktegfk50crv5" path="res://graphics/pokemon/meowth/gmax/front_shiny.png" id="7_wf3dk"]
+[ext_resource type="Texture2D" uid="uid://cgdxatosbhwkw" path="res://graphics/pokemon/meowth/gmax/icon.png" id="8_a51p5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rc6c0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4xnmu"]
+
+[sub_resource type="Resource" id="Resource_tte4c"]
+script = ExtResource("5_bxtf5")
+metodo = 20
+especieDestino = 1494
+
+[sub_resource type="Resource" id="Resource_fey2k"]
+script = ExtResource("5_bxtf5")
+metodo = 5
+especieDestino = 52
+
+[sub_resource type="Resource" id="Resource_so3b2"]
+script = ExtResource("5_bxtf5")
+metodo = 7
+especieDestino = 52
+
+[sub_resource type="Resource" id="Resource_gao0x"]
+script = ExtResource("9_rc6c0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_iymd8"]
+script = ExtResource("9_rc6c0")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_wqaw2"]
+script = ExtResource("9_rc6c0")
+nivel = 4
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_cemu2"]
+script = ExtResource("9_rc6c0")
+nivel = 8
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_8v1fs"]
+script = ExtResource("9_rc6c0")
+nivel = 12
+moveID = 6
+
+[sub_resource type="Resource" id="Resource_8t6rf"]
+script = ExtResource("9_rc6c0")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_6fln0"]
+script = ExtResource("9_rc6c0")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_omaxg"]
+script = ExtResource("9_rc6c0")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_mwyla"]
+script = ExtResource("9_rc6c0")
+nivel = 29
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_d7yux"]
+script = ExtResource("9_rc6c0")
+nivel = 32
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_2m8x3"]
+script = ExtResource("9_rc6c0")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_di4xc"]
+script = ExtResource("9_rc6c0")
+nivel = 40
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_oqkuq"]
+script = ExtResource("9_rc6c0")
+nivel = 44
+moveID = 583
+
+[resource]
+script = ExtResource("10_4xnmu")
+id = 1494
+baseHP = 40
+baseAttack = 45
+baseDefense = 35
+baseSpeed = 90
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([1, 1])
+evYieldSpeed = 1
+itemRare = 462
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([0, 0, 0])
+categoryName = "Scratch Cat"
+speciesName = "Meowth"
+cryID = ExtResource("3_hg20c")
+natDexNum = 52
+height = 33.0
+description = "The pattern that has appeared on
+its giant coin is thought to be the
+key to unlocking the secrets of the
+Dynamax phenomenon."
+bodyColor = 2
+frontNormal = ExtResource("6_g6r22")
+frontShiny = ExtResource("7_wf3dk")
+backNormal = ExtResource("1_3h1oc")
+backShiny = ExtResource("2_4b0bt")
+icon = ExtResource("8_a51p5")
+frontPicYOffset = 3
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_rc6c0")]([SubResource("Resource_gao0x"), SubResource("Resource_iymd8"), SubResource("Resource_wqaw2"), SubResource("Resource_cemu2"), SubResource("Resource_8v1fs"), SubResource("Resource_8t6rf"), SubResource("Resource_6fln0"), SubResource("Resource_omaxg"), SubResource("Resource_mwyla"), SubResource("Resource_d7yux"), SubResource("Resource_2m8x3"), SubResource("Resource_di4xc"), SubResource("Resource_oqkuq")])
+formSpeciesIDTable = Array[int]([52, 965, 974, 1494])
+formChangeTable = Array[ExtResource("5_bxtf5")]([SubResource("Resource_tte4c"), SubResource("Resource_fey2k"), SubResource("Resource_so3b2")])
+isGigantamax = true

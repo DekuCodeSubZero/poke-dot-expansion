@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dtj8ot5rlrkqe"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_e0wbl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ostmx"]
+
+[sub_resource type="Resource" id="Resource_odqj7"]
+script = ExtResource("1_e0wbl")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_ostmx")
+id = 531
+moveName = "Heart Stamp"
+description = "A sudden blow after a cute
+act. May cause flinching."
+type = 15
+power = 60
+pp = 25
+makesContact = true
+additionalEffects = Array[ExtResource("1_e0wbl")]([SubResource("Resource_odqj7")])

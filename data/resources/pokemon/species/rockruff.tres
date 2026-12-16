@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bbsx8rpxcbe4u"]
+
+[ext_resource type="Texture2D" uid="uid://dvw6nyl0yrohe" path="res://graphics/pokemon/rockruff/back.png" id="1_dno0h"]
+[ext_resource type="Texture2D" uid="uid://dqttqc06ckbfe" path="res://graphics/pokemon/rockruff/back_shiny.png" id="2_dj3ho"]
+[ext_resource type="AudioStream" uid="uid://fj5asoxadx3b" path="res://sfx/se/cries/rockruff.wav" id="3_ma57m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fmkrt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yaneu"]
+[ext_resource type="Texture2D" uid="uid://bje2exwb1pkif" path="res://graphics/pokemon/rockruff/front.png" id="6_lvvqv"]
+[ext_resource type="Texture2D" uid="uid://dors8vupputri" path="res://graphics/pokemon/rockruff/front_shiny.png" id="7_aaa8b"]
+[ext_resource type="Texture2D" uid="uid://tjpk1rakxbj7" path="res://graphics/pokemon/rockruff/icon.png" id="8_ctdj0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v7l6o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hvo72"]
+
+[sub_resource type="Resource" id="Resource_uwcje"]
+script = ExtResource("4_fmkrt")
+metodo = 1
+param = 25
+especieDestino = 745
+
+[sub_resource type="Resource" id="Resource_d11ww"]
+script = ExtResource("4_fmkrt")
+metodo = 1
+param = 25
+especieDestino = 1173
+
+[sub_resource type="Resource" id="Resource_lnhot"]
+script = ExtResource("9_v7l6o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ui6qb"]
+script = ExtResource("9_v7l6o")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_xqbfr"]
+script = ExtResource("9_v7l6o")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_381vc"]
+script = ExtResource("9_v7l6o")
+nivel = 8
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_1pobi"]
+script = ExtResource("9_v7l6o")
+nivel = 12
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_fjdto"]
+script = ExtResource("9_v7l6o")
+nivel = 16
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_eflmj"]
+script = ExtResource("9_v7l6o")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_38dn2"]
+script = ExtResource("9_v7l6o")
+nivel = 24
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_el1f0"]
+script = ExtResource("9_v7l6o")
+nivel = 28
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_l3a78"]
+script = ExtResource("9_v7l6o")
+nivel = 32
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_w3m6i"]
+script = ExtResource("9_v7l6o")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_8mipm"]
+script = ExtResource("9_v7l6o")
+nivel = 40
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_d8f5r"]
+script = ExtResource("9_v7l6o")
+nivel = 44
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_ra8gl"]
+script = ExtResource("9_v7l6o")
+nivel = 48
+moveID = 444
+
+[resource]
+script = ExtResource("10_hvo72")
+id = 744
+baseHP = 45
+baseAttack = 65
+baseDefense = 40
+baseSpeed = 60
+baseSpAttack = 30
+baseSpDefense = 40
+types = Array[int]([6, 6])
+catchRate = 190
+expYield = 56
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([51, 72, 80])
+categoryName = "Puppy"
+speciesName = "Rockruff"
+cryID = ExtResource("3_ma57m")
+natDexNum = 744
+height = 0.5
+weight = 9.2
+description = "This Pokémon has lived with people since
+times long ago. It can sense when its
+Trainer is in the dumps and will stick
+close by its Trainer's side."
+bodyColor = 5
+frontNormal = ExtResource("6_lvvqv")
+frontShiny = ExtResource("7_aaa8b")
+backNormal = ExtResource("1_dno0h")
+backShiny = ExtResource("2_dj3ho")
+icon = ExtResource("8_ctdj0")
+frontPicYOffset = 11
+backPicYOffset = 7
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_v7l6o")]([SubResource("Resource_lnhot"), SubResource("Resource_ui6qb"), SubResource("Resource_xqbfr"), SubResource("Resource_381vc"), SubResource("Resource_1pobi"), SubResource("Resource_fjdto"), SubResource("Resource_eflmj"), SubResource("Resource_38dn2"), SubResource("Resource_el1f0"), SubResource("Resource_l3a78"), SubResource("Resource_w3m6i"), SubResource("Resource_8mipm"), SubResource("Resource_d8f5r"), SubResource("Resource_ra8gl")])
+evolutions = Array[ExtResource("4_fmkrt")]([SubResource("Resource_uwcje"), SubResource("Resource_d11ww")])
+formSpeciesIDTable = Array[int]([744, 1172])

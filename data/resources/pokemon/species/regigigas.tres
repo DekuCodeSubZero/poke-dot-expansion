@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://en810utf3et1"]
+
+[ext_resource type="Texture2D" uid="uid://b33l1qtxr66qu" path="res://graphics/pokemon/regigigas/back.png" id="1_feqp0"]
+[ext_resource type="Texture2D" uid="uid://baf1ksup4fix" path="res://graphics/pokemon/regigigas/back_shiny.png" id="2_wq826"]
+[ext_resource type="AudioStream" uid="uid://clg6qbaa8y1hn" path="res://sfx/se/cries/regigigas.wav" id="3_gbe8y"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yqqb5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wm36o"]
+[ext_resource type="Texture2D" uid="uid://57g5onsi2me3" path="res://graphics/pokemon/regigigas/front.png" id="6_f7o1e"]
+[ext_resource type="Texture2D" uid="uid://cn5nyr2qrnao2" path="res://graphics/pokemon/regigigas/front_shiny.png" id="7_xw7bv"]
+[ext_resource type="Texture2D" uid="uid://c2wiau0qo04fs" path="res://graphics/pokemon/regigigas/icon.png" id="8_3qw5s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_p35jh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2slnx"]
+
+[sub_resource type="Resource" id="Resource_26gf6"]
+script = ExtResource("9_p35jh")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_glc2e"]
+script = ExtResource("9_p35jh")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ydjbe"]
+script = ExtResource("9_p35jh")
+nivel = 6
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_tsnnm"]
+script = ExtResource("9_p35jh")
+nivel = 12
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_yykba"]
+script = ExtResource("9_p35jh")
+nivel = 18
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_uxu8s"]
+script = ExtResource("9_p35jh")
+nivel = 24
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_afu3t"]
+script = ExtResource("9_p35jh")
+nivel = 30
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_61fjt"]
+script = ExtResource("9_p35jh")
+nivel = 36
+moveID = 5
+
+[sub_resource type="Resource" id="Resource_0t0mu"]
+script = ExtResource("9_p35jh")
+nivel = 42
+moveID = 704
+
+[sub_resource type="Resource" id="Resource_myhw3"]
+script = ExtResource("9_p35jh")
+nivel = 48
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_8ud1x"]
+script = ExtResource("9_p35jh")
+nivel = 54
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_cvtjk"]
+script = ExtResource("9_p35jh")
+nivel = 60
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_j7q3v"]
+script = ExtResource("9_p35jh")
+nivel = 66
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_4e3tu"]
+script = ExtResource("9_p35jh")
+nivel = 72
+moveID = 416
+
+[sub_resource type="Resource" id="Resource_g16er"]
+script = ExtResource("9_p35jh")
+nivel = 78
+moveID = 462
+
+[resource]
+script = ExtResource("10_2slnx")
+id = 486
+baseHP = 110
+baseAttack = 160
+baseDefense = 110
+baseSpeed = 100
+baseSpAttack = 80
+baseSpDefense = 110
+types = Array[int]([1, 1])
+catchRate = 3
+expYield = 335
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([112, 0, 0])
+categoryName = "Colossal"
+speciesName = "Regigigas"
+cryID = ExtResource("3_gbe8y")
+natDexNum = 486
+height = 3.7
+weight = 420.0
+description = "There is an enduring legend that
+states this Pokémon shaped Regirock,
+Regice, and Registeel out of clay, ice,
+and magma."
+bodyColor = 8
+frontNormal = ExtResource("6_f7o1e")
+frontShiny = ExtResource("7_xw7bv")
+backNormal = ExtResource("1_feqp0")
+backShiny = ExtResource("2_wq826")
+icon = ExtResource("8_3qw5s")
+frontPicYOffset = 4
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_p35jh")]([SubResource("Resource_26gf6"), SubResource("Resource_glc2e"), SubResource("Resource_ydjbe"), SubResource("Resource_tsnnm"), SubResource("Resource_yykba"), SubResource("Resource_uxu8s"), SubResource("Resource_afu3t"), SubResource("Resource_61fjt"), SubResource("Resource_0t0mu"), SubResource("Resource_myhw3"), SubResource("Resource_8ud1x"), SubResource("Resource_cvtjk"), SubResource("Resource_j7q3v"), SubResource("Resource_4e3tu"), SubResource("Resource_g16er")])
+isSubLegendary = true

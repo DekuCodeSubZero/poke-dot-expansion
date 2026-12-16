@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cimtxpip1cff6"]
+
+[ext_resource type="Texture2D" uid="uid://xn1121v48n8c" path="res://graphics/pokemon/bombirdier/back.png" id="1_wf8l0"]
+[ext_resource type="Texture2D" uid="uid://b8hbtb62guk7j" path="res://graphics/pokemon/bombirdier/back_shiny.png" id="2_1bddy"]
+[ext_resource type="AudioStream" uid="uid://b77ccnr2pqk0y" path="res://sfx/se/cries/bombirdier.wav" id="3_hebw6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pg5od"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qsi6i"]
+[ext_resource type="Texture2D" uid="uid://mxu4mv4egtv4" path="res://graphics/pokemon/bombirdier/front.png" id="6_tgql6"]
+[ext_resource type="Texture2D" uid="uid://ckdln0lc1kx3f" path="res://graphics/pokemon/bombirdier/front_shiny.png" id="7_4heyj"]
+[ext_resource type="Texture2D" uid="uid://dgcb2y8v5ydrp" path="res://graphics/pokemon/bombirdier/icon.png" id="8_cqkdb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rqemp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eqmu8"]
+
+[sub_resource type="Resource" id="Resource_slkeh"]
+script = ExtResource("9_rqemp")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_16tt4"]
+script = ExtResource("9_rqemp")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_6oco0"]
+script = ExtResource("9_rqemp")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_xpdvt"]
+script = ExtResource("9_rqemp")
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_c6fn7"]
+script = ExtResource("9_rqemp")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_h7f0c"]
+script = ExtResource("9_rqemp")
+nivel = 7
+moveID = 168
+
+[sub_resource type="Resource" id="Resource_qs52u"]
+script = ExtResource("9_rqemp")
+nivel = 11
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_pppyu"]
+script = ExtResource("9_rqemp")
+nivel = 16
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_ssu5e"]
+script = ExtResource("9_rqemp")
+nivel = 20
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_kyseo"]
+script = ExtResource("9_rqemp")
+nivel = 24
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_harnf"]
+script = ExtResource("9_rqemp")
+nivel = 29
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_hfp2l"]
+script = ExtResource("9_rqemp")
+nivel = 36
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_v3np8"]
+script = ExtResource("9_rqemp")
+nivel = 42
+moveID = 742
+
+[sub_resource type="Resource" id="Resource_b824e"]
+script = ExtResource("9_rqemp")
+nivel = 47
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_8eke0"]
+script = ExtResource("9_rqemp")
+nivel = 53
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_wudu1"]
+script = ExtResource("9_rqemp")
+nivel = 60
+moveID = 575
+
+[resource]
+script = ExtResource("10_eqmu8")
+id = 1350
+baseHP = 70
+baseAttack = 103
+baseDefense = 85
+baseSpeed = 82
+baseSpAttack = 60
+baseSpDefense = 85
+types = Array[int]([3, 18])
+catchRate = 25
+expYield = 243
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 51, 276])
+categoryName = "Item Drop"
+speciesName = "Bombirdier"
+cryID = ExtResource("3_hebw6")
+natDexNum = 1350
+height = 1.5
+weight = 42.9
+description = "Bombirdier uses the apron on its
+chest to bundle up food, which it
+carries back to its nest. It enjoys
+dropping things that make loud noises."
+bodyColor = 8
+frontNormal = ExtResource("6_tgql6")
+frontShiny = ExtResource("7_4heyj")
+backNormal = ExtResource("1_wf8l0")
+backShiny = ExtResource("2_1bddy")
+icon = ExtResource("8_cqkdb")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_rqemp")]([SubResource("Resource_slkeh"), SubResource("Resource_16tt4"), SubResource("Resource_6oco0"), SubResource("Resource_xpdvt"), SubResource("Resource_c6fn7"), SubResource("Resource_h7f0c"), SubResource("Resource_qs52u"), SubResource("Resource_pppyu"), SubResource("Resource_ssu5e"), SubResource("Resource_kyseo"), SubResource("Resource_harnf"), SubResource("Resource_hfp2l"), SubResource("Resource_v3np8"), SubResource("Resource_b824e"), SubResource("Resource_8eke0"), SubResource("Resource_wudu1")])

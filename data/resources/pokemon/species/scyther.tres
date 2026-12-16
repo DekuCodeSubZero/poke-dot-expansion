@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8uk4i585p63a"]
+
+[ext_resource type="Texture2D" uid="uid://c667018yp20ti" path="res://graphics/pokemon/scyther/back.png" id="1_fal17"]
+[ext_resource type="Texture2D" uid="uid://ce4q5othbbxyl" path="res://graphics/pokemon/scyther/back_shiny.png" id="2_v6kx1"]
+[ext_resource type="AudioStream" uid="uid://b34fph0xqfuoq" path="res://sfx/se/cries/scyther.wav" id="3_v3uax"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_j2vrn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y1h5d"]
+[ext_resource type="Texture2D" uid="uid://dgqdavwnpk568" path="res://graphics/pokemon/scyther/front.png" id="6_rbfwp"]
+[ext_resource type="Texture2D" uid="uid://dgurtev5xm862" path="res://graphics/pokemon/scyther/front_shiny.png" id="7_tbv41"]
+[ext_resource type="Texture2D" uid="uid://ct55l3jrauj1o" path="res://graphics/pokemon/scyther/icon.png" id="8_fjkc3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_72qt2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7vs55"]
+
+[sub_resource type="Resource" id="Resource_xd3y6"]
+script = ExtResource("4_j2vrn")
+metodo = 2
+especieDestino = 212
+
+[sub_resource type="Resource" id="Resource_62lq5"]
+script = ExtResource("4_j2vrn")
+metodo = 3
+param = 441
+especieDestino = 212
+
+[sub_resource type="Resource" id="Resource_mjlm6"]
+script = ExtResource("4_j2vrn")
+metodo = 3
+param = 795
+especieDestino = 900
+
+[sub_resource type="Resource" id="Resource_nfori"]
+script = ExtResource("9_72qt2")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_8co2q"]
+script = ExtResource("9_72qt2")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_ufai6"]
+script = ExtResource("9_72qt2")
+nivel = 4
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_4m3h2"]
+script = ExtResource("9_72qt2")
+nivel = 8
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_tw0ln"]
+script = ExtResource("9_72qt2")
+nivel = 12
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_3r3bd"]
+script = ExtResource("9_72qt2")
+nivel = 16
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_liyf2"]
+script = ExtResource("9_72qt2")
+nivel = 20
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_e1myv"]
+script = ExtResource("9_72qt2")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_5a5sa"]
+script = ExtResource("9_72qt2")
+nivel = 28
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_nntd1"]
+script = ExtResource("9_72qt2")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_31oe7"]
+script = ExtResource("9_72qt2")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_ixb0u"]
+script = ExtResource("9_72qt2")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_4ag2u"]
+script = ExtResource("9_72qt2")
+nivel = 44
+moveID = 14
+
+[resource]
+script = ExtResource("10_7vs55")
+id = 123
+baseHP = 70
+baseAttack = 110
+baseDefense = 80
+baseSpeed = 105
+baseSpAttack = 55
+types = Array[int]([7, 3])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 101, 80])
+categoryName = "Mantis"
+speciesName = "Scyther"
+cryID = ExtResource("3_v3uax")
+natDexNum = 123
+height = 1.5
+weight = 56.0
+description = "Its blindingly fast speed adds to the
+sharpness of its twin forearm scythes.
+The scythes can slice through thick logs
+in one wicked stroke."
+bodyColor = 3
+frontNormal = ExtResource("6_rbfwp")
+frontShiny = ExtResource("7_tbv41")
+backNormal = ExtResource("1_fal17")
+backShiny = ExtResource("2_v6kx1")
+icon = ExtResource("8_fjkc3")
+levelUpLearnset = Array[ExtResource("9_72qt2")]([SubResource("Resource_nfori"), SubResource("Resource_8co2q"), SubResource("Resource_ufai6"), SubResource("Resource_4m3h2"), SubResource("Resource_tw0ln"), SubResource("Resource_3r3bd"), SubResource("Resource_liyf2"), SubResource("Resource_e1myv"), SubResource("Resource_5a5sa"), SubResource("Resource_nntd1"), SubResource("Resource_31oe7"), SubResource("Resource_ixb0u"), SubResource("Resource_4ag2u")])
+evolutions = Array[ExtResource("4_j2vrn")]([SubResource("Resource_xd3y6"), SubResource("Resource_62lq5"), SubResource("Resource_mjlm6")])

@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://5ggqqagdrcml"]
+
+[ext_resource type="Texture2D" uid="uid://btt3bnwtprfnh" path="res://graphics/pokemon/kommo_o/back.png" id="1_4buoj"]
+[ext_resource type="Texture2D" uid="uid://d4ggodkgwljmr" path="res://graphics/pokemon/kommo_o/back_shiny.png" id="2_ktg7b"]
+[ext_resource type="AudioStream" uid="uid://cr0rmjrp6s6t1" path="res://sfx/se/cries/kommo_o.wav" id="3_t0i74"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ul4be"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bd2w1"]
+[ext_resource type="Texture2D" uid="uid://3mu5tjwa7jtu" path="res://graphics/pokemon/kommo_o/front.png" id="6_7hiop"]
+[ext_resource type="Texture2D" uid="uid://ddo7dy4f0n6st" path="res://graphics/pokemon/kommo_o/front_shiny.png" id="7_y1oug"]
+[ext_resource type="Texture2D" uid="uid://x8fllmdk7aol" path="res://graphics/pokemon/kommo_o/icon.png" id="8_vgmdi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gtkxr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5ml0b"]
+
+[sub_resource type="Resource" id="Resource_4klq4"]
+script = ExtResource("9_gtkxr")
+nivel = 0
+moveID = 654
+
+[sub_resource type="Resource" id="Resource_kbu5b"]
+script = ExtResource("9_gtkxr")
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_jlv72"]
+script = ExtResource("9_gtkxr")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4j1ma"]
+script = ExtResource("9_gtkxr")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ipggt"]
+script = ExtResource("9_gtkxr")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_qmq76"]
+script = ExtResource("9_gtkxr")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_qqba6"]
+script = ExtResource("9_gtkxr")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_5u2t0"]
+script = ExtResource("9_gtkxr")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_00yer"]
+script = ExtResource("9_gtkxr")
+nivel = 20
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_jn5fl"]
+script = ExtResource("9_gtkxr")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_oipmj"]
+script = ExtResource("9_gtkxr")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_5n6nk"]
+script = ExtResource("9_gtkxr")
+nivel = 32
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_y146s"]
+script = ExtResource("9_gtkxr")
+nivel = 38
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_kvda4"]
+script = ExtResource("9_gtkxr")
+nivel = 44
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_b6s70"]
+script = ExtResource("9_gtkxr")
+nivel = 52
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_bhs5s"]
+script = ExtResource("9_gtkxr")
+nivel = 60
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_3fjoj"]
+script = ExtResource("9_gtkxr")
+nivel = 68
+moveID = 703
+
+[sub_resource type="Resource" id="Resource_2xty0"]
+script = ExtResource("9_gtkxr")
+nivel = 76
+moveID = 586
+
+[resource]
+script = ExtResource("10_5ml0b")
+id = 784
+baseHP = 75
+baseAttack = 110
+baseDefense = 125
+baseSpeed = 85
+baseSpAttack = 100
+baseSpDefense = 105
+types = Array[int]([17, 2])
+catchRate = 45
+evYieldDefense = 3
+itemCommon = 492
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([171, 43, 142])
+categoryName = "Scaly"
+speciesName = "Kommo-o"
+cryID = ExtResource("3_t0i74")
+natDexNum = 784
+height = 1.6
+weight = 78.2
+description = "Its rigid scales function as offense and
+defense. In the past, its scales were
+processed and used to make weapons
+and other valuable commodities."
+bodyColor = 7
+frontNormal = ExtResource("6_7hiop")
+frontShiny = ExtResource("7_y1oug")
+backNormal = ExtResource("1_4buoj")
+backShiny = ExtResource("2_ktg7b")
+icon = ExtResource("8_vgmdi")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_gtkxr")]([SubResource("Resource_4klq4"), SubResource("Resource_kbu5b"), SubResource("Resource_jlv72"), SubResource("Resource_4j1ma"), SubResource("Resource_ipggt"), SubResource("Resource_qmq76"), SubResource("Resource_qqba6"), SubResource("Resource_5u2t0"), SubResource("Resource_00yer"), SubResource("Resource_jn5fl"), SubResource("Resource_oipmj"), SubResource("Resource_5n6nk"), SubResource("Resource_y146s"), SubResource("Resource_kvda4"), SubResource("Resource_b6s70"), SubResource("Resource_bhs5s"), SubResource("Resource_3fjoj"), SubResource("Resource_2xty0")])
+formSpeciesIDTable = Array[int]([784, 1482])

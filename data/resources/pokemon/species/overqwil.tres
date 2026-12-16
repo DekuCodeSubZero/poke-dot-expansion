@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpvnlp18jh05"]
+
+[ext_resource type="Texture2D" uid="uid://cticrsrfoh0gv" path="res://graphics/pokemon/overqwil/back.png" id="1_2a16w"]
+[ext_resource type="Texture2D" uid="uid://euvqsl1btt0w" path="res://graphics/pokemon/overqwil/back_shiny.png" id="2_eupj1"]
+[ext_resource type="AudioStream" uid="uid://d3t3qt4w6fnau" path="res://sfx/se/cries/overqwil.wav" id="3_p8p3e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1le5o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k16bj"]
+[ext_resource type="Texture2D" uid="uid://c3baj8oap0mxo" path="res://graphics/pokemon/overqwil/front.png" id="6_ys0sa"]
+[ext_resource type="Texture2D" uid="uid://b4yrdqb3lnt53" path="res://graphics/pokemon/overqwil/front_shiny.png" id="7_th1mh"]
+[ext_resource type="Texture2D" uid="uid://bg074dfyea1kd" path="res://graphics/pokemon/overqwil/icon.png" id="8_7hi3g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ef2hf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_81i5s"]
+
+[sub_resource type="Resource" id="Resource_vlj0j"]
+script = ExtResource("9_ef2hf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_uwsk4"]
+script = ExtResource("9_ef2hf")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_6wrnd"]
+script = ExtResource("9_ef2hf")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_r83ky"]
+script = ExtResource("9_ef2hf")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_rxrx4"]
+script = ExtResource("9_ef2hf")
+nivel = 12
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_ejkcd"]
+script = ExtResource("9_ef2hf")
+nivel = 16
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_pem0f"]
+script = ExtResource("9_ef2hf")
+nivel = 20
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_6usfa"]
+script = ExtResource("9_ef2hf")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_tj670"]
+script = ExtResource("9_ef2hf")
+nivel = 28
+moveID = 767
+
+[sub_resource type="Resource" id="Resource_lfccr"]
+script = ExtResource("9_ef2hf")
+nivel = 32
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_n2eyl"]
+script = ExtResource("9_ef2hf")
+nivel = 36
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_y18ms"]
+script = ExtResource("9_ef2hf")
+nivel = 40
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_v8pgh"]
+script = ExtResource("9_ef2hf")
+nivel = 40
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_nthxl"]
+script = ExtResource("9_ef2hf")
+nivel = 44
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_qg7al"]
+script = ExtResource("9_ef2hf")
+nivel = 48
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_084n5"]
+script = ExtResource("9_ef2hf")
+nivel = 52
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_yfc56"]
+script = ExtResource("9_ef2hf")
+nivel = 56
+moveID = 194
+
+[resource]
+script = ExtResource("10_81i5s")
+id = 904
+baseHP = 85
+baseAttack = 115
+baseDefense = 95
+baseSpeed = 85
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([18, 4])
+catchRate = 45
+expYield = 179
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([38, 33, 22])
+categoryName = "Pin Cluster"
+speciesName = "Overqwil"
+cryID = ExtResource("3_p8p3e")
+natDexNum = 904
+height = 2.5
+weight = 60.5
+description = "Its lancelike spikes and savage
+temperament have earned it the
+nickname “Sea Fiend”.
+It slurps up poison to nourish itself."
+bodyColor = 4
+frontNormal = ExtResource("6_ys0sa")
+frontShiny = ExtResource("7_th1mh")
+backNormal = ExtResource("1_2a16w")
+backShiny = ExtResource("2_eupj1")
+icon = ExtResource("8_7hi3g")
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_ef2hf")]([SubResource("Resource_vlj0j"), SubResource("Resource_uwsk4"), SubResource("Resource_6wrnd"), SubResource("Resource_r83ky"), SubResource("Resource_rxrx4"), SubResource("Resource_ejkcd"), SubResource("Resource_pem0f"), SubResource("Resource_6usfa"), SubResource("Resource_tj670"), SubResource("Resource_lfccr"), SubResource("Resource_n2eyl"), SubResource("Resource_y18ms"), SubResource("Resource_v8pgh"), SubResource("Resource_nthxl"), SubResource("Resource_qg7al"), SubResource("Resource_084n5"), SubResource("Resource_yfc56")])

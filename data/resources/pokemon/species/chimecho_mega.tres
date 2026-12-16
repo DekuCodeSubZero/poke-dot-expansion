@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdk3jrj8s2mht"]
+
+[ext_resource type="Texture2D" uid="uid://1ir7u5cx7jdo" path="res://graphics/pokemon/chimecho/mega/back.png" id="1_qisg7"]
+[ext_resource type="Texture2D" uid="uid://bb85urc8u6h3r" path="res://graphics/pokemon/chimecho/mega/back_shiny.png" id="2_66dni"]
+[ext_resource type="AudioStream" uid="uid://m5bmcauid5wf" path="res://sfx/se/cries/chimecho_mega.wav" id="3_5f0lq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d0on3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vsrxl"]
+[ext_resource type="Texture2D" uid="uid://di1spsnqb2f70" path="res://graphics/pokemon/chimecho/mega/front.png" id="6_oybvt"]
+[ext_resource type="Texture2D" uid="uid://fmm7xcwsvrx4" path="res://graphics/pokemon/chimecho/mega/front_shiny.png" id="7_ue3x5"]
+[ext_resource type="Texture2D" uid="uid://doqfbt64y12wg" path="res://graphics/pokemon/chimecho/mega/icon.png" id="8_58nt0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y2dl3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lb5oc"]
+
+[sub_resource type="Resource" id="Resource_vpq45"]
+script = ExtResource("5_vsrxl")
+metodo = 14
+especieDestino = 1555
+item = 860
+
+[sub_resource type="Resource" id="Resource_ayf3g"]
+script = ExtResource("5_vsrxl")
+metodo = 5
+especieDestino = 358
+
+[sub_resource type="Resource" id="Resource_lo0vk"]
+script = ExtResource("5_vsrxl")
+metodo = 7
+especieDestino = 358
+
+[sub_resource type="Resource" id="Resource_nhlv4"]
+script = ExtResource("9_y2dl3")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_tg5ai"]
+script = ExtResource("9_y2dl3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pks8c"]
+script = ExtResource("9_y2dl3")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_fotvk"]
+script = ExtResource("9_y2dl3")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_4qj64"]
+script = ExtResource("9_y2dl3")
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_td8dd"]
+script = ExtResource("9_y2dl3")
+nivel = 13
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_v0uub"]
+script = ExtResource("9_y2dl3")
+nivel = 16
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_2casn"]
+script = ExtResource("9_y2dl3")
+nivel = 19
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_q8lke"]
+script = ExtResource("9_y2dl3")
+nivel = 22
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_r8o13"]
+script = ExtResource("9_y2dl3")
+nivel = 27
+moveID = 215
+
+[sub_resource type="Resource" id="Resource_rqdxo"]
+script = ExtResource("9_y2dl3")
+nivel = 32
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_2d2h0"]
+script = ExtResource("9_y2dl3")
+nivel = 37
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_o1hhw"]
+script = ExtResource("9_y2dl3")
+nivel = 42
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_20jvw"]
+script = ExtResource("9_y2dl3")
+nivel = 47
+moveID = 505
+
+[resource]
+script = ExtResource("10_lb5oc")
+id = 1555
+baseHP = 75
+baseAttack = 50
+baseDefense = 110
+baseSpeed = 65
+baseSpAttack = 135
+baseSpDefense = 120
+types = Array[int]([15, 9])
+catchRate = 45
+expYield = 159
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+itemRare = 467
+genderRatio = 127
+eggCycles = 25
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 26, 26])
+categoryName = "Wind Chime"
+speciesName = "Chimecho"
+cryID = ExtResource("3_5f0lq")
+natDexNum = 358
+height = 1.2
+weight = 8.0
+description = "It vibrates its entire body to attack in
+all directions using sound waves. Any who
+hear the vibrations get so confused, they
+forget who they are."
+bodyColor = 1
+frontNormal = ExtResource("6_oybvt")
+frontShiny = ExtResource("7_ue3x5")
+backNormal = ExtResource("1_qisg7")
+backShiny = ExtResource("2_66dni")
+icon = ExtResource("8_58nt0")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_y2dl3")]([SubResource("Resource_nhlv4"), SubResource("Resource_tg5ai"), SubResource("Resource_pks8c"), SubResource("Resource_fotvk"), SubResource("Resource_4qj64"), SubResource("Resource_td8dd"), SubResource("Resource_v0uub"), SubResource("Resource_2casn"), SubResource("Resource_q8lke"), SubResource("Resource_r8o13"), SubResource("Resource_rqdxo"), SubResource("Resource_2d2h0"), SubResource("Resource_o1hhw"), SubResource("Resource_20jvw")])
+formSpeciesIDTable = Array[int]([358, 1555])
+formChangeTable = Array[ExtResource("5_vsrxl")]([SubResource("Resource_vpq45"), SubResource("Resource_ayf3g"), SubResource("Resource_lo0vk")])
+isMegaEvolution = true

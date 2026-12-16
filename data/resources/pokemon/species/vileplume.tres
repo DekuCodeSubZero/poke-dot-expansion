@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwwjwp0a8oey4"]
+
+[ext_resource type="Texture2D" uid="uid://c1v8i3pqwyfe3" path="res://graphics/pokemon/vileplume/back.png" id="1_bttny"]
+[ext_resource type="Texture2D" uid="uid://bsbbfbhai7uqn" path="res://graphics/pokemon/vileplume/back_shiny.png" id="2_ls5bx"]
+[ext_resource type="AudioStream" uid="uid://dx83aoc0nvmdi" path="res://sfx/se/cries/vileplume.wav" id="3_nwefd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ugowg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0784w"]
+[ext_resource type="Texture2D" uid="uid://bbftqfnp1lnoa" path="res://graphics/pokemon/vileplume/front.png" id="6_n0joe"]
+[ext_resource type="Texture2D" uid="uid://ca3aqd6nrf5yc" path="res://graphics/pokemon/vileplume/front_shiny.png" id="7_ugh7u"]
+[ext_resource type="Texture2D" uid="uid://cna3djo8n5q52" path="res://graphics/pokemon/vileplume/icon.png" id="8_sfe8m"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0sjb4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s0xyn"]
+
+[sub_resource type="Resource" id="Resource_v8eqy"]
+script = ExtResource("9_0sjb4")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_4r5tb"]
+script = ExtResource("9_0sjb4")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_b4llu"]
+script = ExtResource("9_0sjb4")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_vfqeh"]
+script = ExtResource("9_0sjb4")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_2jf1u"]
+script = ExtResource("9_0sjb4")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_uek6k"]
+script = ExtResource("9_0sjb4")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_o3gbe"]
+script = ExtResource("9_0sjb4")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_kbrdu"]
+script = ExtResource("9_0sjb4")
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_labwr"]
+script = ExtResource("9_0sjb4")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_q2he4"]
+script = ExtResource("9_0sjb4")
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_w06kb"]
+script = ExtResource("9_0sjb4")
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_5rf08"]
+script = ExtResource("9_0sjb4")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_t34w0"]
+script = ExtResource("9_0sjb4")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_k47ie"]
+script = ExtResource("9_0sjb4")
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_1msyj"]
+script = ExtResource("9_0sjb4")
+moveID = 585
+
+[resource]
+script = ExtResource("10_s0xyn")
+id = 45
+baseHP = 75
+baseAttack = 80
+baseDefense = 85
+baseSpeed = 50
+types = Array[int]([13, 4])
+catchRate = 45
+expYield = 245
+evYieldSpAttack = 3
+itemRare = 455
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 27])
+categoryName = "Flower"
+speciesName = "Vileplume"
+cryID = ExtResource("3_nwefd")
+natDexNum = 45
+height = 1.2
+weight = 18.6
+description = "In seasons when it produces more pollen,
+the air around a Vileplume turns yellow
+with the powder as it walks. The pollen is
+highly toxic and causes paralysis."
+frontNormal = ExtResource("6_n0joe")
+frontShiny = ExtResource("7_ugh7u")
+backNormal = ExtResource("1_bttny")
+backShiny = ExtResource("2_ls5bx")
+icon = ExtResource("8_sfe8m")
+levelUpLearnset = Array[ExtResource("9_0sjb4")]([SubResource("Resource_v8eqy"), SubResource("Resource_4r5tb"), SubResource("Resource_b4llu"), SubResource("Resource_vfqeh"), SubResource("Resource_2jf1u"), SubResource("Resource_uek6k"), SubResource("Resource_o3gbe"), SubResource("Resource_kbrdu"), SubResource("Resource_labwr"), SubResource("Resource_q2he4"), SubResource("Resource_w06kb"), SubResource("Resource_5rf08"), SubResource("Resource_t34w0"), SubResource("Resource_k47ie"), SubResource("Resource_1msyj")])

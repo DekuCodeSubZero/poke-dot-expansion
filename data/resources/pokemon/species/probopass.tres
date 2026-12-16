@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://deqeycmtnugpg"]
+
+[ext_resource type="Texture2D" uid="uid://2n841tqn430h" path="res://graphics/pokemon/probopass/back.png" id="1_76tgc"]
+[ext_resource type="Texture2D" uid="uid://bqi1kspb5or5n" path="res://graphics/pokemon/probopass/back_shiny.png" id="2_pcia5"]
+[ext_resource type="AudioStream" uid="uid://wp1gbqgqr5xx" path="res://sfx/se/cries/probopass.wav" id="3_37f48"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4m0mo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2hj2f"]
+[ext_resource type="Texture2D" uid="uid://cgd8knxi2e2oo" path="res://graphics/pokemon/probopass/front.png" id="6_d3nw1"]
+[ext_resource type="Texture2D" uid="uid://lhex16kpncwk" path="res://graphics/pokemon/probopass/front_shiny.png" id="7_vm1lk"]
+[ext_resource type="Texture2D" uid="uid://drmjawgubimpt" path="res://graphics/pokemon/probopass/icon.png" id="8_6eils"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_th0h7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ixcak"]
+
+[sub_resource type="Resource" id="Resource_nuck4"]
+script = ExtResource("9_th0h7")
+nivel = 0
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_fugry"]
+script = ExtResource("9_th0h7")
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_4mid6"]
+script = ExtResource("9_th0h7")
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_vvdoi"]
+script = ExtResource("9_th0h7")
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_1gc4f"]
+script = ExtResource("9_th0h7")
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_6sgsh"]
+script = ExtResource("9_th0h7")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_ogknu"]
+script = ExtResource("9_th0h7")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ua1bb"]
+script = ExtResource("9_th0h7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_f0th2"]
+script = ExtResource("9_th0h7")
+nivel = 13
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_8we2b"]
+script = ExtResource("9_th0h7")
+nivel = 16
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_wtpd1"]
+script = ExtResource("9_th0h7")
+nivel = 19
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_o1xnw"]
+script = ExtResource("9_th0h7")
+nivel = 22
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_kfgsm"]
+script = ExtResource("9_th0h7")
+nivel = 25
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_w2ha2"]
+script = ExtResource("9_th0h7")
+nivel = 28
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_kcxog"]
+script = ExtResource("9_th0h7")
+nivel = 31
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_appjo"]
+script = ExtResource("9_th0h7")
+nivel = 34
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_71pe6"]
+script = ExtResource("9_th0h7")
+nivel = 37
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_keg5u"]
+script = ExtResource("9_th0h7")
+nivel = 40
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_sflxs"]
+script = ExtResource("9_th0h7")
+nivel = 43
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_hki4u"]
+script = ExtResource("9_th0h7")
+nivel = 43
+moveID = 199
+
+[resource]
+script = ExtResource("10_ixcak")
+id = 476
+baseHP = 60
+baseAttack = 55
+baseDefense = 145
+baseSpeed = 40
+baseSpAttack = 75
+baseSpDefense = 150
+types = Array[int]([6, 9])
+catchRate = 60
+evYieldDefense = 1
+evYieldSpDefense = 2
+itemRare = 428
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 42, 159])
+categoryName = "Compass"
+speciesName = "Probopass"
+cryID = ExtResource("3_37f48")
+natDexNum = 476
+height = 1.4
+weight = 340.0
+description = "It freely controls three units called
+Mini-Noses using magnetic force.
+With them, it can attack its foes from
+three directions."
+bodyColor = 7
+frontNormal = ExtResource("6_d3nw1")
+frontShiny = ExtResource("7_vm1lk")
+backNormal = ExtResource("1_76tgc")
+backShiny = ExtResource("2_pcia5")
+icon = ExtResource("8_6eils")
+frontPicYOffset = 4
+backPicYOffset = 4
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_th0h7")]([SubResource("Resource_nuck4"), SubResource("Resource_fugry"), SubResource("Resource_4mid6"), SubResource("Resource_vvdoi"), SubResource("Resource_1gc4f"), SubResource("Resource_6sgsh"), SubResource("Resource_ogknu"), SubResource("Resource_ua1bb"), SubResource("Resource_f0th2"), SubResource("Resource_8we2b"), SubResource("Resource_wtpd1"), SubResource("Resource_o1xnw"), SubResource("Resource_kfgsm"), SubResource("Resource_w2ha2"), SubResource("Resource_kcxog"), SubResource("Resource_appjo"), SubResource("Resource_71pe6"), SubResource("Resource_keg5u"), SubResource("Resource_sflxs"), SubResource("Resource_hki4u")])

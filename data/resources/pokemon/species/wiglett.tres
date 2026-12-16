@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3btdx7xiqlyp"]
+
+[ext_resource type="Texture2D" uid="uid://dbdo7435r7y2g" path="res://graphics/pokemon/wiglett/back.png" id="1_guqkg"]
+[ext_resource type="Texture2D" uid="uid://c1u1a644u8mto" path="res://graphics/pokemon/wiglett/back_shiny.png" id="2_hh3ba"]
+[ext_resource type="AudioStream" uid="uid://b5kdn5fmm8d4w" path="res://sfx/se/cries/wiglett.wav" id="3_h6d58"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qxe18"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dc4ir"]
+[ext_resource type="Texture2D" uid="uid://ck44b4cots5q4" path="res://graphics/pokemon/wiglett/front.png" id="6_ryytk"]
+[ext_resource type="Texture2D" uid="uid://yxv0drn65lvk" path="res://graphics/pokemon/wiglett/front_shiny.png" id="7_pofdr"]
+[ext_resource type="Texture2D" uid="uid://b3yv7n8wja8ba" path="res://graphics/pokemon/wiglett/icon.png" id="8_yjlo3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1mhlm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7k4oo"]
+
+[sub_resource type="Resource" id="Resource_cogyn"]
+script = ExtResource("4_qxe18")
+metodo = 1
+param = 26
+especieDestino = 1349
+
+[sub_resource type="Resource" id="Resource_mfidp"]
+script = ExtResource("9_1mhlm")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_t5866"]
+script = ExtResource("9_1mhlm")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_hcko5"]
+script = ExtResource("9_1mhlm")
+nivel = 4
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_5axcx"]
+script = ExtResource("9_1mhlm")
+nivel = 8
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_h5gsf"]
+script = ExtResource("9_1mhlm")
+nivel = 12
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_n4m4q"]
+script = ExtResource("9_1mhlm")
+nivel = 20
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_6e1qc"]
+script = ExtResource("9_1mhlm")
+nivel = 20
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_eohl4"]
+script = ExtResource("9_1mhlm")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_q4lb5"]
+script = ExtResource("9_1mhlm")
+nivel = 28
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_m6heg"]
+script = ExtResource("9_1mhlm")
+nivel = 32
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_w5c5c"]
+script = ExtResource("9_1mhlm")
+nivel = 36
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_1xrwm"]
+script = ExtResource("9_1mhlm")
+nivel = 40
+moveID = 664
+
+[resource]
+script = ExtResource("10_7k4oo")
+id = 1348
+baseHP = 10
+baseAttack = 55
+baseDefense = 25
+baseSpeed = 95
+baseSpAttack = 35
+baseSpDefense = 25
+types = Array[int]([12, 12])
+expYield = 49
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([183, 155, 8])
+categoryName = "Garden Eel"
+speciesName = "Wiglett"
+cryID = ExtResource("3_h6d58")
+natDexNum = 1348
+height = 1.2
+weight = 1.8
+description = "This Pokémon can pick up the scent
+of a Veluza just over 65 feet away
+and will hide itself in the sand."
+bodyColor = 8
+frontNormal = ExtResource("6_ryytk")
+frontShiny = ExtResource("7_pofdr")
+backNormal = ExtResource("1_guqkg")
+backShiny = ExtResource("2_hh3ba")
+icon = ExtResource("8_yjlo3")
+frontPicYOffset = 10
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_1mhlm")]([SubResource("Resource_mfidp"), SubResource("Resource_t5866"), SubResource("Resource_hcko5"), SubResource("Resource_5axcx"), SubResource("Resource_h5gsf"), SubResource("Resource_n4m4q"), SubResource("Resource_6e1qc"), SubResource("Resource_eohl4"), SubResource("Resource_q4lb5"), SubResource("Resource_m6heg"), SubResource("Resource_w5c5c"), SubResource("Resource_1xrwm")])
+evolutions = Array[ExtResource("4_qxe18")]([SubResource("Resource_cogyn")])

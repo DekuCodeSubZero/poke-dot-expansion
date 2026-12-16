@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbkampg1kwick"]
+
+[ext_resource type="Texture2D" uid="uid://dfa36nnag8qkr" path="res://graphics/pokemon/cobalion/back.png" id="1_j26xg"]
+[ext_resource type="Texture2D" uid="uid://ckyr6xkoq8bqq" path="res://graphics/pokemon/cobalion/back_shiny.png" id="2_qmgxt"]
+[ext_resource type="AudioStream" uid="uid://igf8cvutbdvj" path="res://sfx/se/cries/cobalion.wav" id="3_nccgn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4tv7w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mcx38"]
+[ext_resource type="Texture2D" uid="uid://b883811llgd36" path="res://graphics/pokemon/cobalion/front.png" id="6_bjda5"]
+[ext_resource type="Texture2D" uid="uid://d4ld8slj2hjuj" path="res://graphics/pokemon/cobalion/front_shiny.png" id="7_kpf7s"]
+[ext_resource type="Texture2D" uid="uid://c54dg3327mldc" path="res://graphics/pokemon/cobalion/icon.png" id="8_gfokw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m578g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mw50c"]
+
+[sub_resource type="Resource" id="Resource_fslna"]
+script = ExtResource("9_m578g")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t6npj"]
+script = ExtResource("9_m578g")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_yov1p"]
+script = ExtResource("9_m578g")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_7m44j"]
+script = ExtResource("9_m578g")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_qc2u7"]
+script = ExtResource("9_m578g")
+nivel = 7
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_vfo05"]
+script = ExtResource("9_m578g")
+nivel = 14
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_v8ef8"]
+script = ExtResource("9_m578g")
+nivel = 21
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_pplnq"]
+script = ExtResource("9_m578g")
+nivel = 28
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_gn62s"]
+script = ExtResource("9_m578g")
+nivel = 35
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_c4ytf"]
+script = ExtResource("9_m578g")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_lb3rn"]
+script = ExtResource("9_m578g")
+nivel = 49
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_qtgq1"]
+script = ExtResource("9_m578g")
+nivel = 56
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_5v01v"]
+script = ExtResource("9_m578g")
+nivel = 63
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_j1lmw"]
+script = ExtResource("9_m578g")
+nivel = 70
+moveID = 370
+
+[resource]
+script = ExtResource("10_mw50c")
+id = 638
+baseHP = 91
+baseAttack = 90
+baseDefense = 129
+baseSpeed = 108
+baseSpAttack = 90
+baseSpDefense = 72
+types = Array[int]([9, 2])
+catchRate = 3
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([154, 0, 0])
+categoryName = "Iron Will"
+speciesName = "Cobalion"
+cryID = ExtResource("3_nccgn")
+natDexNum = 638
+height = 2.1
+weight = 250.0
+description = "It has a body and heart of steel. This
+legendary Pokémon battled against humans
+to protect Pokémon. Its personality
+is calm and composed."
+bodyColor = 1
+frontNormal = ExtResource("6_bjda5")
+frontShiny = ExtResource("7_kpf7s")
+backNormal = ExtResource("1_j26xg")
+backShiny = ExtResource("2_qmgxt")
+icon = ExtResource("8_gfokw")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_m578g")]([SubResource("Resource_fslna"), SubResource("Resource_t6npj"), SubResource("Resource_yov1p"), SubResource("Resource_7m44j"), SubResource("Resource_qc2u7"), SubResource("Resource_vfo05"), SubResource("Resource_v8ef8"), SubResource("Resource_pplnq"), SubResource("Resource_gn62s"), SubResource("Resource_c4ytf"), SubResource("Resource_lb3rn"), SubResource("Resource_qtgq1"), SubResource("Resource_5v01v"), SubResource("Resource_j1lmw")])
+isSubLegendary = true

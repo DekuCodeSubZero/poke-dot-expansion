@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgixiwqmp75s7"]
+
+[ext_resource type="Texture2D" uid="uid://8d3l668qwlhv" path="res://graphics/pokemon/shinx/back.png" id="1_umlb0"]
+[ext_resource type="Texture2D" uid="uid://ctw6l5svijyyp" path="res://graphics/pokemon/shinx/back_shiny.png" id="2_q66w6"]
+[ext_resource type="AudioStream" uid="uid://dhmqanp37tgw6" path="res://sfx/se/cries/shinx.wav" id="3_xaowg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uftoc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m7hlm"]
+[ext_resource type="Texture2D" uid="uid://cj76p5gfh35fy" path="res://graphics/pokemon/shinx/front.png" id="6_qwl3s"]
+[ext_resource type="Texture2D" uid="uid://detd2ta2lsq01" path="res://graphics/pokemon/shinx/front_shiny.png" id="7_vc8vq"]
+[ext_resource type="Texture2D" uid="uid://b2rod5i6li08y" path="res://graphics/pokemon/shinx/icon.png" id="8_o71nb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qq8sh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l80uc"]
+
+[sub_resource type="Resource" id="Resource_awtsi"]
+script = ExtResource("4_uftoc")
+metodo = 1
+param = 15
+especieDestino = 404
+
+[sub_resource type="Resource" id="Resource_tvnj7"]
+script = ExtResource("9_qq8sh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_uy4gv"]
+script = ExtResource("9_qq8sh")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_lrb6v"]
+script = ExtResource("9_qq8sh")
+nivel = 4
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_rxqru"]
+script = ExtResource("9_qq8sh")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_xxdul"]
+script = ExtResource("9_qq8sh")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_cpm83"]
+script = ExtResource("9_qq8sh")
+nivel = 16
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_8tj0b"]
+script = ExtResource("9_qq8sh")
+nivel = 20
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_cq3w3"]
+script = ExtResource("9_qq8sh")
+nivel = 24
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_edmgf"]
+script = ExtResource("9_qq8sh")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_rc1t8"]
+script = ExtResource("9_qq8sh")
+nivel = 32
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_q3v66"]
+script = ExtResource("9_qq8sh")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_jxp8m"]
+script = ExtResource("9_qq8sh")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_2u52w"]
+script = ExtResource("9_qq8sh")
+nivel = 44
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_paj3l"]
+script = ExtResource("9_qq8sh")
+nivel = 48
+moveID = 528
+
+[resource]
+script = ExtResource("10_l80uc")
+id = 403
+baseHP = 45
+baseAttack = 65
+baseDefense = 34
+baseSpeed = 45
+baseSpAttack = 40
+baseSpDefense = 34
+types = Array[int]([14, 14])
+catchRate = 235
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([79, 22, 62])
+categoryName = "Flash"
+speciesName = "Shinx"
+cryID = ExtResource("3_xaowg")
+natDexNum = 403
+height = 0.5
+weight = 9.5
+description = "It rapidly contracts and relaxes its
+muscles to generate electricity. Its
+body shines if endangered. It flees
+while the foe is momentarily blinded."
+bodyColor = 1
+frontNormal = ExtResource("6_qwl3s")
+frontShiny = ExtResource("7_vc8vq")
+backNormal = ExtResource("1_umlb0")
+backShiny = ExtResource("2_q66w6")
+icon = ExtResource("8_o71nb")
+frontPicYOffset = 13
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_qq8sh")]([SubResource("Resource_tvnj7"), SubResource("Resource_uy4gv"), SubResource("Resource_lrb6v"), SubResource("Resource_rxqru"), SubResource("Resource_xxdul"), SubResource("Resource_cpm83"), SubResource("Resource_8tj0b"), SubResource("Resource_cq3w3"), SubResource("Resource_edmgf"), SubResource("Resource_rc1t8"), SubResource("Resource_q3v66"), SubResource("Resource_jxp8m"), SubResource("Resource_2u52w"), SubResource("Resource_paj3l")])
+evolutions = Array[ExtResource("4_uftoc")]([SubResource("Resource_awtsi")])

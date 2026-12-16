@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dief8tep0luk7"]
+
+[ext_resource type="Texture2D" uid="uid://bvxq2xg2hgfqt" path="res://graphics/pokemon/hattrem/back.png" id="1_6ehr3"]
+[ext_resource type="Texture2D" uid="uid://bv2reuq7oiobb" path="res://graphics/pokemon/hattrem/back_shiny.png" id="2_jnvgq"]
+[ext_resource type="AudioStream" uid="uid://di81u42fwrel2" path="res://sfx/se/cries/hattrem.wav" id="3_rsm4g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kxsv8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ttvyj"]
+[ext_resource type="Texture2D" uid="uid://1p0e1gjlydnh" path="res://graphics/pokemon/hattrem/front.png" id="6_o0v2p"]
+[ext_resource type="Texture2D" uid="uid://ba66iqpfx2dip" path="res://graphics/pokemon/hattrem/front_shiny.png" id="7_oxokb"]
+[ext_resource type="Texture2D" uid="uid://dwrvy6cqo5kwu" path="res://graphics/pokemon/hattrem/icon.png" id="8_n11yt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xnsp4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k04ca"]
+
+[sub_resource type="Resource" id="Resource_rk5ye"]
+script = ExtResource("4_kxsv8")
+metodo = 1
+param = 42
+especieDestino = 858
+
+[sub_resource type="Resource" id="Resource_q66c6"]
+script = ExtResource("9_xnsp4")
+nivel = 0
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_hifaw"]
+script = ExtResource("9_xnsp4")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_2idty"]
+script = ExtResource("9_xnsp4")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_tsmug"]
+script = ExtResource("9_xnsp4")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_8jqgd"]
+script = ExtResource("9_xnsp4")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_b3sf7"]
+script = ExtResource("9_xnsp4")
+nivel = 15
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_v20ij"]
+script = ExtResource("9_xnsp4")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_vavgp"]
+script = ExtResource("9_xnsp4")
+nivel = 25
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_n6h72"]
+script = ExtResource("9_xnsp4")
+nivel = 30
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_3tnoq"]
+script = ExtResource("9_xnsp4")
+nivel = 37
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_s53nw"]
+script = ExtResource("9_xnsp4")
+nivel = 44
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_d1odr"]
+script = ExtResource("9_xnsp4")
+nivel = 51
+moveID = 361
+
+[resource]
+script = ExtResource("10_k04ca")
+id = 857
+baseHP = 57
+baseAttack = 40
+baseDefense = 65
+baseSpeed = 49
+baseSpAttack = 86
+baseSpDefense = 73
+types = Array[int]([15, 15])
+catchRate = 120
+expYield = 130
+evYieldSpAttack = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 107, 156])
+categoryName = "Serene"
+speciesName = "Hattrem"
+cryID = ExtResource("3_rsm4g")
+natDexNum = 857
+height = 0.6
+weight = 4.8
+description = "No matter who you are, if you bring strong
+emotions near this Pokémon, it will silence
+you violently."
+bodyColor = 9
+frontNormal = ExtResource("6_o0v2p")
+frontShiny = ExtResource("7_oxokb")
+backNormal = ExtResource("1_6ehr3")
+backShiny = ExtResource("2_jnvgq")
+icon = ExtResource("8_n11yt")
+frontPicYOffset = 8
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_xnsp4")]([SubResource("Resource_q66c6"), SubResource("Resource_hifaw"), SubResource("Resource_2idty"), SubResource("Resource_tsmug"), SubResource("Resource_8jqgd"), SubResource("Resource_b3sf7"), SubResource("Resource_v20ij"), SubResource("Resource_vavgp"), SubResource("Resource_n6h72"), SubResource("Resource_3tnoq"), SubResource("Resource_s53nw"), SubResource("Resource_d1odr")])
+evolutions = Array[ExtResource("4_kxsv8")]([SubResource("Resource_rk5ye")])

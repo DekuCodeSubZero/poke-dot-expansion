@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnhbujjqqrxtl"]
+
+[ext_resource type="Texture2D" uid="uid://di0te53dwsxwi" path="res://graphics/pokemon/furret/back.png" id="1_muwhv"]
+[ext_resource type="Texture2D" uid="uid://c08y0a83auc4t" path="res://graphics/pokemon/furret/back_shiny.png" id="2_sotxu"]
+[ext_resource type="AudioStream" uid="uid://cbj14pxgtxg2d" path="res://sfx/se/cries/furret.wav" id="3_xl0ol"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_taa3u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qog31"]
+[ext_resource type="Texture2D" uid="uid://d0iuhgqjsusqc" path="res://graphics/pokemon/furret/front.png" id="6_pg40m"]
+[ext_resource type="Texture2D" uid="uid://4d2vxaxn0t3n" path="res://graphics/pokemon/furret/front_shiny.png" id="7_pmn8x"]
+[ext_resource type="Texture2D" uid="uid://dw1xemr68kxnv" path="res://graphics/pokemon/furret/icon.png" id="8_8hubk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2x752"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dwere"]
+
+[sub_resource type="Resource" id="Resource_e4wc4"]
+script = ExtResource("9_2x752")
+nivel = 0
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_xy41m"]
+script = ExtResource("9_2x752")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_1luw2"]
+script = ExtResource("9_2x752")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_d5v8g"]
+script = ExtResource("9_2x752")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_tiu6o"]
+script = ExtResource("9_2x752")
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_ivl16"]
+script = ExtResource("9_2x752")
+nivel = 13
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_sdqhf"]
+script = ExtResource("9_2x752")
+nivel = 17
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_mrmal"]
+script = ExtResource("9_2x752")
+nivel = 21
+moveID = 266
+
+[sub_resource type="Resource" id="Resource_irm1u"]
+script = ExtResource("9_2x752")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_rsc0p"]
+script = ExtResource("9_2x752")
+nivel = 32
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_5vsly"]
+script = ExtResource("9_2x752")
+nivel = 36
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_ps6fe"]
+script = ExtResource("9_2x752")
+nivel = 42
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_hoynk"]
+script = ExtResource("9_2x752")
+nivel = 46
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_qrkkm"]
+script = ExtResource("9_2x752")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_j3lnx"]
+script = ExtResource("9_2x752")
+nivel = 56
+moveID = 304
+
+[resource]
+script = ExtResource("10_dwere")
+id = 162
+baseHP = 85
+baseAttack = 76
+baseDefense = 64
+baseSpeed = 90
+baseSpAttack = 45
+baseSpDefense = 55
+types = Array[int]([1, 1])
+catchRate = 90
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 51, 119])
+categoryName = "Long Body"
+speciesName = "Furret"
+cryID = ExtResource("3_xl0ol")
+natDexNum = 162
+height = 1.8
+weight = 32.5
+description = "A Furret has a very slim build. When under
+attack, it can squirm through narrow
+spaces and get away. In spite of its short
+limbs, it is very nimble and fleet."
+bodyColor = 5
+frontNormal = ExtResource("6_pg40m")
+frontShiny = ExtResource("7_pmn8x")
+backNormal = ExtResource("1_muwhv")
+backShiny = ExtResource("2_sotxu")
+icon = ExtResource("8_8hubk")
+levelUpLearnset = Array[ExtResource("9_2x752")]([SubResource("Resource_e4wc4"), SubResource("Resource_xy41m"), SubResource("Resource_1luw2"), SubResource("Resource_d5v8g"), SubResource("Resource_tiu6o"), SubResource("Resource_ivl16"), SubResource("Resource_sdqhf"), SubResource("Resource_mrmal"), SubResource("Resource_irm1u"), SubResource("Resource_rsc0p"), SubResource("Resource_5vsly"), SubResource("Resource_ps6fe"), SubResource("Resource_hoynk"), SubResource("Resource_qrkkm"), SubResource("Resource_j3lnx")])

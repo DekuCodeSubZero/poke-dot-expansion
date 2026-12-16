@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://q2jf7txsulu8"]
+
+[ext_resource type="Texture2D" uid="uid://chd3rooib0ajn" path="res://graphics/pokemon/illumise/back.png" id="1_ti81p"]
+[ext_resource type="Texture2D" uid="uid://tnyiam2lhgca" path="res://graphics/pokemon/illumise/back_shiny.png" id="2_h4614"]
+[ext_resource type="AudioStream" uid="uid://b0uy5qg2sfs4k" path="res://sfx/se/cries/illumise.wav" id="3_cd240"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ckx0h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_762st"]
+[ext_resource type="Texture2D" uid="uid://dml283yyiikx4" path="res://graphics/pokemon/illumise/front.png" id="6_2v3b2"]
+[ext_resource type="Texture2D" uid="uid://cb7fvfgykt0kp" path="res://graphics/pokemon/illumise/front_shiny.png" id="7_wd56y"]
+[ext_resource type="Texture2D" uid="uid://8y2d6idhcrdf" path="res://graphics/pokemon/illumise/icon.png" id="8_gl41q"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tqptv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rww20"]
+
+[sub_resource type="Resource" id="Resource_ou50x"]
+script = ExtResource("9_tqptv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_7c81h"]
+script = ExtResource("9_tqptv")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_63ohb"]
+script = ExtResource("9_tqptv")
+nivel = 5
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_ihxp3"]
+script = ExtResource("9_tqptv")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_joqtl"]
+script = ExtResource("9_tqptv")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_mvawo"]
+script = ExtResource("9_tqptv")
+nivel = 15
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_4xvau"]
+script = ExtResource("9_tqptv")
+nivel = 19
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_g46cm"]
+script = ExtResource("9_tqptv")
+nivel = 22
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_nttxt"]
+script = ExtResource("9_tqptv")
+nivel = 26
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_et5vv"]
+script = ExtResource("9_tqptv")
+nivel = 29
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_v235b"]
+script = ExtResource("9_tqptv")
+nivel = 33
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_h0503"]
+script = ExtResource("9_tqptv")
+nivel = 36
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_70qcr"]
+script = ExtResource("9_tqptv")
+nivel = 40
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_8en3o"]
+script = ExtResource("9_tqptv")
+nivel = 43
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_urnga"]
+script = ExtResource("9_tqptv")
+nivel = 47
+moveID = 611
+
+[resource]
+script = ExtResource("10_rww20")
+id = 314
+baseHP = 65
+baseAttack = 47
+baseSpeed = 85
+baseSpAttack = 73
+types = Array[int]([7, 7])
+catchRate = 150
+expYield = 151
+evYieldSpeed = 1
+itemRare = 459
+genderRatio = 254
+eggCycles = 15
+growthRate = 2
+eggGroups = Array[int]([3, 8])
+abilities = Array[int]([12, 110, 158])
+categoryName = "Firefly"
+speciesName = "Illumise"
+cryID = ExtResource("3_cd240")
+natDexNum = 314
+height = 0.6
+weight = 17.7
+description = "A nocturnal Pokémon that becomes active
+upon nightfall. It leads a Volbeat swarm
+to draw patterns in the night sky. Over 200
+different patterns have been confirmed."
+bodyColor = 6
+frontNormal = ExtResource("6_2v3b2")
+frontShiny = ExtResource("7_wd56y")
+backNormal = ExtResource("1_ti81p")
+backShiny = ExtResource("2_h4614")
+icon = ExtResource("8_gl41q")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_tqptv")]([SubResource("Resource_ou50x"), SubResource("Resource_7c81h"), SubResource("Resource_63ohb"), SubResource("Resource_ihxp3"), SubResource("Resource_joqtl"), SubResource("Resource_mvawo"), SubResource("Resource_4xvau"), SubResource("Resource_g46cm"), SubResource("Resource_nttxt"), SubResource("Resource_et5vv"), SubResource("Resource_v235b"), SubResource("Resource_h0503"), SubResource("Resource_70qcr"), SubResource("Resource_8en3o"), SubResource("Resource_urnga")])

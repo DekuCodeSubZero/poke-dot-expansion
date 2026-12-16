@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2hmbabmeq7mo"]
+
+[ext_resource type="Texture2D" uid="uid://fpyhp0v3eh5t" path="res://graphics/pokemon/salandit/back.png" id="1_jnekm"]
+[ext_resource type="Texture2D" uid="uid://c46we8qvcsfjw" path="res://graphics/pokemon/salandit/back_shiny.png" id="2_a1wqo"]
+[ext_resource type="AudioStream" uid="uid://hfi0f6cs6wea" path="res://sfx/se/cries/salandit.wav" id="3_f0ia6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a47ye"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_by2x6"]
+[ext_resource type="Texture2D" uid="uid://cornhgt1gw27i" path="res://graphics/pokemon/salandit/front.png" id="6_jg2lx"]
+[ext_resource type="Texture2D" uid="uid://dt8it70qji18b" path="res://graphics/pokemon/salandit/front_shiny.png" id="7_eqrnl"]
+[ext_resource type="Texture2D" uid="uid://cw770ncaiy241" path="res://graphics/pokemon/salandit/icon.png" id="8_27kpo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_o3kev"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jo2lr"]
+
+[sub_resource type="Resource" id="Resource_imk3a"]
+script = ExtResource("4_a47ye")
+metodo = 1
+param = 33
+especieDestino = 758
+
+[sub_resource type="Resource" id="Resource_gtjew"]
+script = ExtResource("4_a47ye")
+especieDestino = 1480
+
+[sub_resource type="Resource" id="Resource_ms8v6"]
+script = ExtResource("9_o3kev")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_p3wue"]
+script = ExtResource("9_o3kev")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_86nx8"]
+script = ExtResource("9_o3kev")
+nivel = 5
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_ob5ha"]
+script = ExtResource("9_o3kev")
+nivel = 10
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_v6eiy"]
+script = ExtResource("9_o3kev")
+nivel = 15
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_yrq3k"]
+script = ExtResource("9_o3kev")
+nivel = 20
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_mi7m8"]
+script = ExtResource("9_o3kev")
+nivel = 25
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_jyun6"]
+script = ExtResource("9_o3kev")
+nivel = 30
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_1c2xf"]
+script = ExtResource("9_o3kev")
+nivel = 35
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_6gvkb"]
+script = ExtResource("9_o3kev")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_1x3em"]
+script = ExtResource("9_o3kev")
+nivel = 45
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_h2btp"]
+script = ExtResource("9_o3kev")
+nivel = 50
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_bppsh"]
+script = ExtResource("9_o3kev")
+nivel = 55
+moveID = 283
+
+[resource]
+script = ExtResource("10_jo2lr")
+id = 757
+baseHP = 48
+baseAttack = 44
+baseDefense = 40
+baseSpeed = 77
+baseSpAttack = 71
+baseSpDefense = 40
+types = Array[int]([4, 11])
+catchRate = 120
+expYield = 64
+evYieldSpeed = 1
+itemRare = 468
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([212, 0, 12])
+categoryName = "Toxic Lizard"
+speciesName = "Salandit"
+cryID = ExtResource("3_f0ia6")
+natDexNum = 757
+height = 0.6
+weight = 4.8
+description = "It burns its bodily fluids to create a
+sweet-smelling poisonous gas. When its
+enemies become disoriented from inhaling
+the gas, it attacks them."
+bodyColor = 4
+frontNormal = ExtResource("6_jg2lx")
+frontShiny = ExtResource("7_eqrnl")
+backNormal = ExtResource("1_jnekm")
+backShiny = ExtResource("2_a1wqo")
+icon = ExtResource("8_27kpo")
+frontPicYOffset = 12
+backPicYOffset = 12
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_o3kev")]([SubResource("Resource_ms8v6"), SubResource("Resource_p3wue"), SubResource("Resource_86nx8"), SubResource("Resource_ob5ha"), SubResource("Resource_v6eiy"), SubResource("Resource_yrq3k"), SubResource("Resource_mi7m8"), SubResource("Resource_jyun6"), SubResource("Resource_1c2xf"), SubResource("Resource_6gvkb"), SubResource("Resource_1x3em"), SubResource("Resource_h2btp"), SubResource("Resource_bppsh")])
+evolutions = Array[ExtResource("4_a47ye")]([SubResource("Resource_imk3a"), SubResource("Resource_gtjew")])

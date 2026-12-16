@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d1nemfmc3riud"]
+
+[ext_resource type="Texture2D" uid="uid://d1lnla3ce8qpo" path="res://graphics/pokemon/aron/back.png" id="1_25f4j"]
+[ext_resource type="Texture2D" uid="uid://cjnp6luo65p4i" path="res://graphics/pokemon/aron/back_shiny.png" id="2_a30q0"]
+[ext_resource type="AudioStream" uid="uid://jnb4p7lnn8mn" path="res://sfx/se/cries/aron.wav" id="3_mosm1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2xt48"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pryut"]
+[ext_resource type="Texture2D" uid="uid://b3dkglrr7fsg1" path="res://graphics/pokemon/aron/front.png" id="6_x5oqd"]
+[ext_resource type="Texture2D" uid="uid://cb5jw7q63ksq3" path="res://graphics/pokemon/aron/front_shiny.png" id="7_0gj1s"]
+[ext_resource type="Texture2D" uid="uid://bicaa08ak76nl" path="res://graphics/pokemon/aron/icon.png" id="8_gdy1y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_libw5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bvh3p"]
+
+[sub_resource type="Resource" id="Resource_3g0gq"]
+script = ExtResource("4_2xt48")
+metodo = 1
+param = 32
+especieDestino = 305
+
+[sub_resource type="Resource" id="Resource_ggvih"]
+script = ExtResource("9_libw5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cm1tc"]
+script = ExtResource("9_libw5")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_6xo5y"]
+script = ExtResource("9_libw5")
+nivel = 4
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_7ub2s"]
+script = ExtResource("9_libw5")
+nivel = 8
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_ysbfk"]
+script = ExtResource("9_libw5")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_cmb8v"]
+script = ExtResource("9_libw5")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_k6a2o"]
+script = ExtResource("9_libw5")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_o24nj"]
+script = ExtResource("9_libw5")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_kfwpd"]
+script = ExtResource("9_libw5")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_xt640"]
+script = ExtResource("9_libw5")
+nivel = 33
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_n6rr6"]
+script = ExtResource("9_libw5")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_fwqs4"]
+script = ExtResource("9_libw5")
+nivel = 40
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_ul8la"]
+script = ExtResource("9_libw5")
+nivel = 44
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_g3w4e"]
+script = ExtResource("9_libw5")
+nivel = 48
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ta6lb"]
+script = ExtResource("9_libw5")
+nivel = 52
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_68xp8"]
+script = ExtResource("9_libw5")
+nivel = 56
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_0kj72"]
+script = ExtResource("9_libw5")
+nivel = 60
+moveID = 368
+
+[resource]
+script = ExtResource("10_bvh3p")
+id = 304
+baseHP = 50
+baseAttack = 70
+baseDefense = 100
+baseSpeed = 30
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([9, 6])
+catchRate = 180
+evYieldDefense = 1
+itemRare = 437
+genderRatio = 127
+eggCycles = 35
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([5, 69, 134])
+categoryName = "Iron Armor"
+speciesName = "Aron"
+cryID = ExtResource("3_mosm1")
+natDexNum = 304
+height = 0.4
+weight = 60.0
+description = "A Pokémon that is clad in steel armor.
+A new suit of armor is made when it evolves.
+The old, discarded armor is salvaged as
+metal for making iron products."
+bodyColor = 7
+frontNormal = ExtResource("6_x5oqd")
+frontShiny = ExtResource("7_0gj1s")
+backNormal = ExtResource("1_25f4j")
+backShiny = ExtResource("2_a30q0")
+icon = ExtResource("8_gdy1y")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_libw5")]([SubResource("Resource_ggvih"), SubResource("Resource_cm1tc"), SubResource("Resource_6xo5y"), SubResource("Resource_7ub2s"), SubResource("Resource_ysbfk"), SubResource("Resource_cmb8v"), SubResource("Resource_k6a2o"), SubResource("Resource_o24nj"), SubResource("Resource_kfwpd"), SubResource("Resource_xt640"), SubResource("Resource_n6rr6"), SubResource("Resource_fwqs4"), SubResource("Resource_ul8la"), SubResource("Resource_g3w4e"), SubResource("Resource_ta6lb"), SubResource("Resource_68xp8"), SubResource("Resource_0kj72")])
+evolutions = Array[ExtResource("4_2xt48")]([SubResource("Resource_3g0gq")])

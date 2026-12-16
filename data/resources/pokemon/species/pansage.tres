@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqhxu18e5oh8q"]
+
+[ext_resource type="Texture2D" uid="uid://baee51wybwvr" path="res://graphics/pokemon/pansage/back.png" id="1_p6dt1"]
+[ext_resource type="Texture2D" uid="uid://ydc1omqxeipn" path="res://graphics/pokemon/pansage/back_shiny.png" id="2_tmtrw"]
+[ext_resource type="AudioStream" uid="uid://bkcistn1bbrl0" path="res://sfx/se/cries/pansage.wav" id="3_wpclv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8w6ft"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lakhj"]
+[ext_resource type="Texture2D" uid="uid://brh7ultgggb0t" path="res://graphics/pokemon/pansage/front.png" id="6_uj7fu"]
+[ext_resource type="Texture2D" uid="uid://dw7qowcpvf2ru" path="res://graphics/pokemon/pansage/front_shiny.png" id="7_kemfm"]
+[ext_resource type="Texture2D" uid="uid://ds4twfwu5palf" path="res://graphics/pokemon/pansage/icon.png" id="8_soeg7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_napmn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t314t"]
+
+[sub_resource type="Resource" id="Resource_c60dn"]
+script = ExtResource("4_8w6ft")
+metodo = 3
+param = 214
+especieDestino = 512
+
+[sub_resource type="Resource" id="Resource_irbwh"]
+script = ExtResource("9_napmn")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_jqe7e"]
+script = ExtResource("9_napmn")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_8p77u"]
+script = ExtResource("9_napmn")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_o1ltn"]
+script = ExtResource("9_napmn")
+nivel = 7
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_4a0h5"]
+script = ExtResource("9_napmn")
+nivel = 10
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_lr3hy"]
+script = ExtResource("9_napmn")
+nivel = 13
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ugi2l"]
+script = ExtResource("9_napmn")
+nivel = 16
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_7lvj6"]
+script = ExtResource("9_napmn")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_v47rb"]
+script = ExtResource("9_napmn")
+nivel = 22
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_rmcu4"]
+script = ExtResource("9_napmn")
+nivel = 25
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_2l8ot"]
+script = ExtResource("9_napmn")
+nivel = 28
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_q2cye"]
+script = ExtResource("9_napmn")
+nivel = 31
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_5bvdo"]
+script = ExtResource("9_napmn")
+nivel = 34
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_qixsy"]
+script = ExtResource("9_napmn")
+nivel = 37
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_lkd0p"]
+script = ExtResource("9_napmn")
+nivel = 40
+moveID = 363
+
+[sub_resource type="Resource" id="Resource_6887b"]
+script = ExtResource("9_napmn")
+nivel = 43
+moveID = 242
+
+[resource]
+script = ExtResource("10_t314t")
+id = 511
+baseHP = 50
+baseAttack = 53
+baseDefense = 48
+baseSpeed = 64
+baseSpAttack = 53
+baseSpDefense = 48
+types = Array[int]([13, 13])
+catchRate = 190
+expYield = 63
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 0, 65])
+categoryName = "Grass Monkey"
+speciesName = "Pansage"
+cryID = ExtResource("3_wpclv")
+natDexNum = 511
+height = 0.6
+weight = 10.5
+description = "This Pokémon dwells deep in the forest.
+It's good at finding berries and gathers
+them from all over. It's kind enough to
+share them with friends."
+bodyColor = 3
+frontNormal = ExtResource("6_uj7fu")
+frontShiny = ExtResource("7_kemfm")
+backNormal = ExtResource("1_p6dt1")
+backShiny = ExtResource("2_tmtrw")
+icon = ExtResource("8_soeg7")
+frontPicYOffset = 11
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_napmn")]([SubResource("Resource_irbwh"), SubResource("Resource_jqe7e"), SubResource("Resource_8p77u"), SubResource("Resource_o1ltn"), SubResource("Resource_4a0h5"), SubResource("Resource_lr3hy"), SubResource("Resource_ugi2l"), SubResource("Resource_7lvj6"), SubResource("Resource_v47rb"), SubResource("Resource_rmcu4"), SubResource("Resource_2l8ot"), SubResource("Resource_q2cye"), SubResource("Resource_5bvdo"), SubResource("Resource_qixsy"), SubResource("Resource_lkd0p"), SubResource("Resource_6887b")])
+evolutions = Array[ExtResource("4_8w6ft")]([SubResource("Resource_c60dn")])

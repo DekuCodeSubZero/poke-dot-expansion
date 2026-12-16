@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dh6e1ii7jo5j5"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nlr2j"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_n067i"]
+
+[sub_resource type="Resource" id="Resource_jg71m"]
+script = ExtResource("1_nlr2j")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_n067i")
+id = 747
+moveName = "Thunder Cage"
+description = "Traps the foe in a cage of
+electricity for 4 or 5 turns."
+type = 14
+category = 2
+power = 80
+accuracy = 90
+pp = 15
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_nlr2j")]([SubResource("Resource_jg71m")])

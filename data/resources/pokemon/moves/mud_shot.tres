@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://coewuaa8eympr"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_mbvdg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qkgxa"]
+
+[sub_resource type="Resource" id="Resource_u4mkn"]
+script = ExtResource("1_mbvdg")
+moveEffect = 16
+chance = 100
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_qkgxa")
+id = 341
+moveName = "Mud Shot"
+description = "Hurls mud at the foe and
+lowers Speed."
+type = 5
+category = 2
+power = 55
+accuracy = 95
+pp = 15
+additionalEffects = Array[ExtResource("1_mbvdg")]([SubResource("Resource_u4mkn")])

@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lbdoo2ss8qoy"]
+
+[ext_resource type="Texture2D" uid="uid://052rxmg1lie6" path="res://graphics/pokemon/flapple/back.png" id="1_pct2r"]
+[ext_resource type="Texture2D" uid="uid://dcpqwmmyj5ygn" path="res://graphics/pokemon/flapple/back_shiny.png" id="2_jdyf0"]
+[ext_resource type="AudioStream" uid="uid://b6rb5pgaw4jj4" path="res://sfx/se/cries/flapple.wav" id="3_7422i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4gr4h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ky676"]
+[ext_resource type="Texture2D" uid="uid://dwksq6os6vacg" path="res://graphics/pokemon/flapple/front.png" id="6_87y80"]
+[ext_resource type="Texture2D" uid="uid://dyo7uevcvijcf" path="res://graphics/pokemon/flapple/front_shiny.png" id="7_ile2k"]
+[ext_resource type="Texture2D" uid="uid://cc46c7qatucko" path="res://graphics/pokemon/flapple/icon.png" id="8_2601l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3jko8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eqovj"]
+
+[sub_resource type="Resource" id="Resource_8kmnk"]
+script = ExtResource("5_ky676")
+metodo = 20
+especieDestino = 1510
+
+[sub_resource type="Resource" id="Resource_s3hul"]
+script = ExtResource("5_ky676")
+metodo = 5
+especieDestino = 841
+
+[sub_resource type="Resource" id="Resource_yo5ra"]
+script = ExtResource("5_ky676")
+metodo = 7
+especieDestino = 841
+
+[sub_resource type="Resource" id="Resource_1x81i"]
+script = ExtResource("9_3jko8")
+nivel = 0
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_l430c"]
+script = ExtResource("9_3jko8")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_mtvu4"]
+script = ExtResource("9_3jko8")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_cdqjc"]
+script = ExtResource("9_3jko8")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_s5ede"]
+script = ExtResource("9_3jko8")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_e2ofe"]
+script = ExtResource("9_3jko8")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_w5sf2"]
+script = ExtResource("9_3jko8")
+nivel = 4
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_chxlj"]
+script = ExtResource("9_3jko8")
+nivel = 8
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_4fsq7"]
+script = ExtResource("9_3jko8")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_ye07n"]
+script = ExtResource("9_3jko8")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_joxab"]
+script = ExtResource("9_3jko8")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_iptux"]
+script = ExtResource("9_3jko8")
+nivel = 24
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_tuc77"]
+script = ExtResource("9_3jko8")
+nivel = 28
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_c0hxu"]
+script = ExtResource("9_3jko8")
+nivel = 32
+moveID = 716
+
+[sub_resource type="Resource" id="Resource_4y76a"]
+script = ExtResource("9_3jko8")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_62tx6"]
+script = ExtResource("9_3jko8")
+nivel = 40
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_h85yk"]
+script = ExtResource("9_3jko8")
+nivel = 44
+moveID = 407
+
+[resource]
+script = ExtResource("10_eqovj")
+id = 841
+baseHP = 70
+baseAttack = 110
+baseDefense = 80
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 60
+types = Array[int]([13, 17])
+catchRate = 45
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([247, 82, 55])
+categoryName = "Apple Wing"
+speciesName = "Flapple"
+cryID = ExtResource("3_7422i")
+natDexNum = 841
+height = 0.3
+weight = 1.0
+description = "It ate a sour apple, and that induced its
+evolution. In its cheeks, it stores an acid
+capable of causing chemical burns."
+bodyColor = 3
+frontNormal = ExtResource("6_87y80")
+frontShiny = ExtResource("7_ile2k")
+backNormal = ExtResource("1_pct2r")
+backShiny = ExtResource("2_jdyf0")
+icon = ExtResource("8_2601l")
+frontPicYOffset = 9
+backPicYOffset = 8
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_3jko8")]([SubResource("Resource_1x81i"), SubResource("Resource_l430c"), SubResource("Resource_mtvu4"), SubResource("Resource_cdqjc"), SubResource("Resource_s5ede"), SubResource("Resource_e2ofe"), SubResource("Resource_w5sf2"), SubResource("Resource_chxlj"), SubResource("Resource_4fsq7"), SubResource("Resource_ye07n"), SubResource("Resource_joxab"), SubResource("Resource_iptux"), SubResource("Resource_tuc77"), SubResource("Resource_c0hxu"), SubResource("Resource_4y76a"), SubResource("Resource_62tx6"), SubResource("Resource_h85yk")])
+formSpeciesIDTable = Array[int]([841, 1510])
+formChangeTable = Array[ExtResource("5_ky676")]([SubResource("Resource_8kmnk"), SubResource("Resource_s3hul"), SubResource("Resource_yo5ra")])

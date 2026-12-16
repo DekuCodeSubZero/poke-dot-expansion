@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://be2x7xd5ekqqr"]
+
+[ext_resource type="Texture2D" uid="uid://uov0ahkflwc3" path="res://graphics/pokemon/poliwhirl/back.png" id="1_831wf"]
+[ext_resource type="Texture2D" uid="uid://bndwbnwlw6813" path="res://graphics/pokemon/poliwhirl/back_shiny.png" id="2_3fn6o"]
+[ext_resource type="AudioStream" uid="uid://bimuvds0brxpu" path="res://sfx/se/cries/poliwhirl.wav" id="3_7ysj2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7dieb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_saybf"]
+[ext_resource type="Texture2D" uid="uid://b2uyvc0uxw6nm" path="res://graphics/pokemon/poliwhirl/front.png" id="6_3qpqj"]
+[ext_resource type="Texture2D" uid="uid://d1tmbpigg3k41" path="res://graphics/pokemon/poliwhirl/front_shiny.png" id="7_j2e1m"]
+[ext_resource type="Texture2D" uid="uid://cs8br0x7nooer" path="res://graphics/pokemon/poliwhirl/icon.png" id="8_x5hmy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mltm0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mwctw"]
+
+[sub_resource type="Resource" id="Resource_jjyy6"]
+script = ExtResource("4_7dieb")
+metodo = 3
+param = 212
+especieDestino = 62
+
+[sub_resource type="Resource" id="Resource_km837"]
+script = ExtResource("4_7dieb")
+metodo = 2
+especieDestino = 186
+
+[sub_resource type="Resource" id="Resource_lcgvd"]
+script = ExtResource("4_7dieb")
+metodo = 3
+param = 465
+especieDestino = 186
+
+[sub_resource type="Resource" id="Resource_cm4nj"]
+script = ExtResource("9_mltm0")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_q1hkn"]
+script = ExtResource("9_mltm0")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ve83k"]
+script = ExtResource("9_mltm0")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_ik51f"]
+script = ExtResource("9_mltm0")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_4mrjn"]
+script = ExtResource("9_mltm0")
+nivel = 18
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_2cuio"]
+script = ExtResource("9_mltm0")
+nivel = 24
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_eu7cw"]
+script = ExtResource("9_mltm0")
+nivel = 32
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_rv104"]
+script = ExtResource("9_mltm0")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_fa58m"]
+script = ExtResource("9_mltm0")
+nivel = 48
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_5ot4q"]
+script = ExtResource("9_mltm0")
+nivel = 56
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_ehve3"]
+script = ExtResource("9_mltm0")
+nivel = 66
+moveID = 38
+
+[resource]
+script = ExtResource("10_mwctw")
+id = 61
+baseHP = 65
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 90
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 120
+evYieldSpeed = 2
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([11, 6, 33])
+categoryName = "Tadpole"
+speciesName = "Poliwhirl"
+cryID = ExtResource("3_7ysj2")
+natDexNum = 61
+height = 1.0
+weight = 20.0
+description = "Its body surface is always wet and slick
+with an oily fluid. Because of this greasy
+covering, it can easily slip and slide out
+of the clutches of any enemy in battle."
+bodyColor = 1
+frontNormal = ExtResource("6_3qpqj")
+frontShiny = ExtResource("7_j2e1m")
+backNormal = ExtResource("1_831wf")
+backShiny = ExtResource("2_3fn6o")
+icon = ExtResource("8_x5hmy")
+levelUpLearnset = Array[ExtResource("9_mltm0")]([SubResource("Resource_cm4nj"), SubResource("Resource_q1hkn"), SubResource("Resource_ve83k"), SubResource("Resource_ik51f"), SubResource("Resource_4mrjn"), SubResource("Resource_2cuio"), SubResource("Resource_eu7cw"), SubResource("Resource_rv104"), SubResource("Resource_fa58m"), SubResource("Resource_5ot4q"), SubResource("Resource_ehve3")])
+evolutions = Array[ExtResource("4_7dieb")]([SubResource("Resource_jjyy6"), SubResource("Resource_km837"), SubResource("Resource_lcgvd")])

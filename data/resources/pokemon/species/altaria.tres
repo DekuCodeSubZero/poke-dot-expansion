@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://djadekxkwj0g2"]
+
+[ext_resource type="Texture2D" uid="uid://bohjcjy3icv6f" path="res://graphics/pokemon/altaria/back.png" id="1_ufk15"]
+[ext_resource type="Texture2D" uid="uid://c8ix3cqwaynh3" path="res://graphics/pokemon/altaria/back_shiny.png" id="2_1h8vo"]
+[ext_resource type="AudioStream" uid="uid://v2b4ehm00qbv" path="res://sfx/se/cries/altaria.wav" id="3_j6rnk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lh7ms"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1n1cl"]
+[ext_resource type="Texture2D" uid="uid://ds3ljyt3mihim" path="res://graphics/pokemon/altaria/front.png" id="6_yrmyh"]
+[ext_resource type="Texture2D" uid="uid://by8eu8abw3se2" path="res://graphics/pokemon/altaria/front_shiny.png" id="7_f1hv7"]
+[ext_resource type="Texture2D" uid="uid://ch24gdiwceyx4" path="res://graphics/pokemon/altaria/icon.png" id="8_eqbmg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fwkex"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yxonf"]
+
+[sub_resource type="Resource" id="Resource_m44mu"]
+script = ExtResource("5_1n1cl")
+metodo = 14
+especieDestino = 938
+item = 324
+
+[sub_resource type="Resource" id="Resource_hjhi1"]
+script = ExtResource("5_1n1cl")
+metodo = 5
+especieDestino = 334
+
+[sub_resource type="Resource" id="Resource_8e6d7"]
+script = ExtResource("5_1n1cl")
+metodo = 7
+especieDestino = 334
+
+[sub_resource type="Resource" id="Resource_hthob"]
+script = ExtResource("9_fwkex")
+nivel = 0
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_xpkfv"]
+script = ExtResource("9_fwkex")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_76j3r"]
+script = ExtResource("9_fwkex")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_krymq"]
+script = ExtResource("9_fwkex")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_w8ql4"]
+script = ExtResource("9_fwkex")
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_hp7es"]
+script = ExtResource("9_fwkex")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_75gu8"]
+script = ExtResource("9_fwkex")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_wf5xw"]
+script = ExtResource("9_fwkex")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_3lctp"]
+script = ExtResource("9_fwkex")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_2165n"]
+script = ExtResource("9_fwkex")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_sd4t8"]
+script = ExtResource("9_fwkex")
+nivel = 28
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_u6owr"]
+script = ExtResource("9_fwkex")
+nivel = 32
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_lwqpr"]
+script = ExtResource("9_fwkex")
+nivel = 38
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_uesmh"]
+script = ExtResource("9_fwkex")
+nivel = 44
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_35evn"]
+script = ExtResource("9_fwkex")
+nivel = 50
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_dofqf"]
+script = ExtResource("9_fwkex")
+nivel = 56
+moveID = 143
+
+[resource]
+script = ExtResource("10_yxonf")
+id = 334
+baseHP = 75
+baseAttack = 70
+baseDefense = 90
+baseSpeed = 80
+baseSpAttack = 70
+baseSpDefense = 105
+types = Array[int]([17, 3])
+catchRate = 45
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([4, 14])
+abilities = Array[int]([30, 0, 13])
+categoryName = "Humming"
+speciesName = "Altaria"
+cryID = ExtResource("3_j6rnk")
+natDexNum = 334
+height = 1.1
+weight = 20.6
+description = "It hums in a beautiful soprano voice.
+It flies among white clouds in the blue
+sky. It launches intensely hot fireballs
+from its mouth."
+bodyColor = 1
+frontNormal = ExtResource("6_yrmyh")
+frontShiny = ExtResource("7_f1hv7")
+backNormal = ExtResource("1_ufk15")
+backShiny = ExtResource("2_1h8vo")
+icon = ExtResource("8_eqbmg")
+levelUpLearnset = Array[ExtResource("9_fwkex")]([SubResource("Resource_hthob"), SubResource("Resource_xpkfv"), SubResource("Resource_76j3r"), SubResource("Resource_krymq"), SubResource("Resource_w8ql4"), SubResource("Resource_hp7es"), SubResource("Resource_75gu8"), SubResource("Resource_wf5xw"), SubResource("Resource_3lctp"), SubResource("Resource_2165n"), SubResource("Resource_sd4t8"), SubResource("Resource_u6owr"), SubResource("Resource_lwqpr"), SubResource("Resource_uesmh"), SubResource("Resource_35evn"), SubResource("Resource_dofqf")])
+formSpeciesIDTable = Array[int]([334, 938])
+formChangeTable = Array[ExtResource("5_1n1cl")]([SubResource("Resource_m44mu"), SubResource("Resource_hjhi1"), SubResource("Resource_8e6d7")])

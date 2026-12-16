@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ciiqwb18blw6o"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jsa2x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_nec0c"]
+
+[sub_resource type="Resource" id="Resource_krsdf"]
+script = ExtResource("1_jsa2x")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageDef = 1
+
+[resource]
+script = ExtResource("2_nec0c")
+id = 756
+moveName = "Psyshield Bash"
+description = "Hits a foe with psychic
+energy. May raise Defense."
+type = 15
+power = 90
+accuracy = 90
+pp = 10
+makesContact = true
+additionalEffects = Array[ExtResource("1_jsa2x")]([SubResource("Resource_krsdf")])

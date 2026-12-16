@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://040rrl1860sm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ay7nf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6gu67"]
+
+[sub_resource type="Resource" id="Resource_soddt"]
+script = ExtResource("1_ay7nf")
+moveEffect = 3
+chance = 10
+
+[resource]
+script = ExtResource("2_6gu67")
+id = 53
+moveName = "Flamethrower"
+description = "A powerful fire attack that
+may inflict a burn."
+type = 11
+category = 2
+power = 90
+pp = 15
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ay7nf")]([SubResource("Resource_soddt")])

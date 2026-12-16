@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdahdqq00wqta"]
+
+[ext_resource type="Texture2D" uid="uid://bbsvte54oa1ip" path="res://graphics/pokemon/stunfisk/galar/back.png" id="1_h0f7m"]
+[ext_resource type="Texture2D" uid="uid://ucr3e2qgrp8p" path="res://graphics/pokemon/stunfisk/galar/back_shiny.png" id="2_s3rbb"]
+[ext_resource type="AudioStream" uid="uid://dbu8mer7jmmnj" path="res://sfx/se/cries/stunfisk.wav" id="3_7do13"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xwlxo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lt4tw"]
+[ext_resource type="Texture2D" uid="uid://c30agq6652q75" path="res://graphics/pokemon/stunfisk/galar/front.png" id="6_60h0e"]
+[ext_resource type="Texture2D" uid="uid://crjil4ghs2kw1" path="res://graphics/pokemon/stunfisk/galar/front_shiny.png" id="7_8lwe2"]
+[ext_resource type="Texture2D" uid="uid://yuar7vdob8ve" path="res://graphics/pokemon/stunfisk/galar/icon.png" id="8_creks"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2snir"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u2lpi"]
+
+[sub_resource type="Resource" id="Resource_wx2uo"]
+script = ExtResource("9_2snir")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_a846u"]
+script = ExtResource("9_2snir")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v8k7g"]
+script = ExtResource("9_2snir")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_8clhv"]
+script = ExtResource("9_2snir")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_3twsf"]
+script = ExtResource("9_2snir")
+nivel = 5
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_io3pc"]
+script = ExtResource("9_2snir")
+nivel = 10
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_h3mbe"]
+script = ExtResource("9_2snir")
+nivel = 15
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_qv1ri"]
+script = ExtResource("9_2snir")
+nivel = 20
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_q4gl3"]
+script = ExtResource("9_2snir")
+nivel = 25
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_dloqr"]
+script = ExtResource("9_2snir")
+nivel = 30
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_k436m"]
+script = ExtResource("9_2snir")
+nivel = 35
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_2btmu"]
+script = ExtResource("9_2snir")
+nivel = 40
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_vu8v2"]
+script = ExtResource("9_2snir")
+nivel = 45
+moveID = 707
+
+[sub_resource type="Resource" id="Resource_bm3qb"]
+script = ExtResource("9_2snir")
+nivel = 50
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_wpd8k"]
+script = ExtResource("9_2snir")
+nivel = 55
+moveID = 90
+
+[resource]
+script = ExtResource("10_u2lpi")
+id = 992
+baseHP = 109
+baseAttack = 81
+baseDefense = 99
+baseSpeed = 32
+baseSpAttack = 66
+baseSpDefense = 84
+types = Array[int]([5, 9])
+catchRate = 75
+expYield = 165
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 11])
+abilities = Array[int]([250, 0, 0])
+categoryName = "Trap"
+speciesName = "Stunfisk"
+cryID = ExtResource("3_7do13")
+natDexNum = 618
+height = 0.7
+weight = 20.5
+description = "Its conspicuous lips lure prey in
+as it lies in wait in the mud. When
+prey gets close, Stunfisk clamps its
+jagged steel fins down on them."
+bodyColor = 3
+frontNormal = ExtResource("6_60h0e")
+frontShiny = ExtResource("7_8lwe2")
+backNormal = ExtResource("1_h0f7m")
+backShiny = ExtResource("2_s3rbb")
+icon = ExtResource("8_creks")
+frontPicYOffset = 14
+backPicYOffset = 23
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_2snir")]([SubResource("Resource_wx2uo"), SubResource("Resource_a846u"), SubResource("Resource_v8k7g"), SubResource("Resource_8clhv"), SubResource("Resource_3twsf"), SubResource("Resource_io3pc"), SubResource("Resource_h3mbe"), SubResource("Resource_qv1ri"), SubResource("Resource_q4gl3"), SubResource("Resource_dloqr"), SubResource("Resource_k436m"), SubResource("Resource_2btmu"), SubResource("Resource_vu8v2"), SubResource("Resource_bm3qb"), SubResource("Resource_wpd8k")])
+formSpeciesIDTable = Array[int]([618, 992])
+isGalarianForm = true

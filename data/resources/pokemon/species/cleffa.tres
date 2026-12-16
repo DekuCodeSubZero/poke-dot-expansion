@@ -1,0 +1,93 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c785k244oyypg"]
+
+[ext_resource type="Texture2D" uid="uid://cckuowrjd5txo" path="res://graphics/pokemon/cleffa/back.png" id="1_5mflk"]
+[ext_resource type="Texture2D" uid="uid://ct7nlmhfxeno7" path="res://graphics/pokemon/cleffa/back_shiny.png" id="2_1pef8"]
+[ext_resource type="AudioStream" uid="uid://b76v58x3dfjhg" path="res://sfx/se/cries/cleffa.wav" id="3_ksqys"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0i0qs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wh2gl"]
+[ext_resource type="Texture2D" uid="uid://cs54pdtqasgsn" path="res://graphics/pokemon/cleffa/front.png" id="6_l16la"]
+[ext_resource type="Texture2D" uid="uid://do8f2pnk5mavc" path="res://graphics/pokemon/cleffa/front_shiny.png" id="7_3q07h"]
+[ext_resource type="Texture2D" uid="uid://c6hby4jl3g74t" path="res://graphics/pokemon/cleffa/icon.png" id="8_popor"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fxjya"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gqt2p"]
+
+[sub_resource type="Resource" id="Resource_0lodg"]
+script = ExtResource("4_0i0qs")
+metodo = 1
+especieDestino = 35
+
+[sub_resource type="Resource" id="Resource_6yfqs"]
+script = ExtResource("9_fxjya")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_7qn7p"]
+script = ExtResource("9_fxjya")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_gwrji"]
+script = ExtResource("9_fxjya")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_ky350"]
+script = ExtResource("9_fxjya")
+nivel = 4
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_q1tyc"]
+script = ExtResource("9_fxjya")
+nivel = 8
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_5e700"]
+script = ExtResource("9_fxjya")
+nivel = 12
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_50ka3"]
+script = ExtResource("9_fxjya")
+nivel = 16
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_jx2y6"]
+script = ExtResource("9_fxjya")
+nivel = 20
+moveID = 204
+
+[resource]
+script = ExtResource("10_gqt2p")
+id = 173
+baseHP = 50
+baseAttack = 25
+baseDefense = 28
+baseSpeed = 15
+baseSpAttack = 45
+baseSpDefense = 55
+types = Array[int]([0, 0])
+catchRate = 150
+evYieldSpDefense = 1
+itemRare = 217
+genderRatio = 191
+eggCycles = 10
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([56, 98, 132])
+categoryName = "Star Shape"
+speciesName = "Cleffa"
+cryID = ExtResource("3_ksqys")
+natDexNum = 173
+height = 0.3
+weight = 3.0
+description = "On nights with many shooting stars,
+Cleffa can be seen dancing in a ring.
+They dance until daybreak, when they
+quench their thirst with the morning dew."
+bodyColor = 9
+frontNormal = ExtResource("6_l16la")
+frontShiny = ExtResource("7_3q07h")
+backNormal = ExtResource("1_5mflk")
+backShiny = ExtResource("2_1pef8")
+icon = ExtResource("8_popor")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_fxjya")]([SubResource("Resource_6yfqs"), SubResource("Resource_7qn7p"), SubResource("Resource_gwrji"), SubResource("Resource_ky350"), SubResource("Resource_q1tyc"), SubResource("Resource_5e700"), SubResource("Resource_50ka3"), SubResource("Resource_jx2y6")])
+evolutions = Array[ExtResource("4_0i0qs")]([SubResource("Resource_0lodg")])

@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://btxmboytsx0ex"]
+
+[ext_resource type="Texture2D" uid="uid://bh5o8kq58jkc2" path="res://graphics/pokemon/wingull/back.png" id="1_5sd1d"]
+[ext_resource type="Texture2D" uid="uid://tf2j75hgjn7p" path="res://graphics/pokemon/wingull/back_shiny.png" id="2_gmloo"]
+[ext_resource type="AudioStream" uid="uid://bjk1wxky6ymtp" path="res://sfx/se/cries/wingull.wav" id="3_idgs6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h27qk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sgox0"]
+[ext_resource type="Texture2D" uid="uid://ckgaopfp5u4bt" path="res://graphics/pokemon/wingull/front.png" id="6_xsrcd"]
+[ext_resource type="Texture2D" uid="uid://b527hdlctg00j" path="res://graphics/pokemon/wingull/front_shiny.png" id="7_p2jm6"]
+[ext_resource type="Texture2D" uid="uid://i3ohc0j0gnxa" path="res://graphics/pokemon/wingull/icon.png" id="8_saeqs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bx2gw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_alpcg"]
+
+[sub_resource type="Resource" id="Resource_b3lmj"]
+script = ExtResource("4_h27qk")
+metodo = 1
+param = 25
+especieDestino = 279
+
+[sub_resource type="Resource" id="Resource_17pd8"]
+script = ExtResource("9_bx2gw")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_mqndl"]
+script = ExtResource("9_bx2gw")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_2esmx"]
+script = ExtResource("9_bx2gw")
+nivel = 5
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_rhicn"]
+script = ExtResource("9_bx2gw")
+nivel = 10
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_p7aeb"]
+script = ExtResource("9_bx2gw")
+nivel = 15
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_7kdqf"]
+script = ExtResource("9_bx2gw")
+nivel = 20
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_o5s31"]
+script = ExtResource("9_bx2gw")
+nivel = 26
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_mdm2h"]
+script = ExtResource("9_bx2gw")
+nivel = 30
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_oga7l"]
+script = ExtResource("9_bx2gw")
+nivel = 35
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_jm5xo"]
+script = ExtResource("9_bx2gw")
+nivel = 40
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_ayshi"]
+script = ExtResource("9_bx2gw")
+nivel = 45
+moveID = 542
+
+[resource]
+script = ExtResource("10_alpcg")
+id = 278
+baseHP = 40
+baseAttack = 30
+baseDefense = 30
+baseSpeed = 85
+baseSpAttack = 55
+baseSpDefense = 30
+types = Array[int]([12, 3])
+catchRate = 190
+evYieldSpeed = 1
+itemCommon = 156
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([51, 93, 44])
+categoryName = "Seagull"
+speciesName = "Wingull"
+cryID = ExtResource("3_idgs6")
+natDexNum = 278
+height = 0.6
+weight = 9.5
+description = "It makes its nest on a sheer cliff at the
+edge of the sea. It has trouble keeping
+its wings flapping in flight. Instead, it
+soars on updrafts."
+bodyColor = 8
+frontNormal = ExtResource("6_xsrcd")
+frontShiny = ExtResource("7_p2jm6")
+backNormal = ExtResource("1_5sd1d")
+backShiny = ExtResource("2_gmloo")
+icon = ExtResource("8_saeqs")
+levelUpLearnset = Array[ExtResource("9_bx2gw")]([SubResource("Resource_17pd8"), SubResource("Resource_mqndl"), SubResource("Resource_2esmx"), SubResource("Resource_rhicn"), SubResource("Resource_p7aeb"), SubResource("Resource_7kdqf"), SubResource("Resource_o5s31"), SubResource("Resource_mdm2h"), SubResource("Resource_oga7l"), SubResource("Resource_jm5xo"), SubResource("Resource_ayshi")])
+evolutions = Array[ExtResource("4_h27qk")]([SubResource("Resource_b3lmj")])

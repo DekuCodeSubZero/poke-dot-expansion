@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d2t1nuc8j5bpu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5krkb"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_i7eh5"]
+
+[sub_resource type="Resource" id="Resource_xfe44"]
+script = ExtResource("1_5krkb")
+moveEffect = 15
+selfTarget = true
+onSide = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_i7eh5")
+id = 886
+moveName = "Max Airstream"
+description = "Flying Dynamax attack.
+Raises allies' Speed."
+effect = 255
+type = 3
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_5krkb")]([SubResource("Resource_xfe44")])

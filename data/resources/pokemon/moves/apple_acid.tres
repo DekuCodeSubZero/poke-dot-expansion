@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://vc22lhnxim3q"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4xdaj"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6ybim"]
+
+[sub_resource type="Resource" id="Resource_he1ns"]
+script = ExtResource("1_4xdaj")
+moveEffect = 16
+chance = 100
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_6ybim")
+id = 715
+moveName = "Apple Acid"
+description = "Attacks with tart apple acid
+to lower the foe's Sp. Def."
+type = 13
+category = 2
+power = 90
+pp = 10
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_4xdaj")]([SubResource("Resource_he1ns")])

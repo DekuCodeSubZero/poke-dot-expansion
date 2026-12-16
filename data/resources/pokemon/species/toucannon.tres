@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://t518m5isya2y"]
+
+[ext_resource type="Texture2D" uid="uid://bx5vnpacqocxm" path="res://graphics/pokemon/toucannon/back.png" id="1_i0rko"]
+[ext_resource type="Texture2D" uid="uid://canxs0lkqm5yx" path="res://graphics/pokemon/toucannon/back_shiny.png" id="2_adr1p"]
+[ext_resource type="AudioStream" uid="uid://cwiotino7ss4h" path="res://sfx/se/cries/toucannon.wav" id="3_bkm0e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pan8r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hx0ho"]
+[ext_resource type="Texture2D" uid="uid://dga7b7jgut0w2" path="res://graphics/pokemon/toucannon/front.png" id="6_ln6pc"]
+[ext_resource type="Texture2D" uid="uid://doc8n38r3e31o" path="res://graphics/pokemon/toucannon/front_shiny.png" id="7_u825k"]
+[ext_resource type="Texture2D" uid="uid://ciw58sdwsxdto" path="res://graphics/pokemon/toucannon/icon.png" id="8_nby8i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0ahxh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kjxkc"]
+
+[sub_resource type="Resource" id="Resource_wgg2r"]
+script = ExtResource("9_0ahxh")
+nivel = 0
+moveID = 653
+
+[sub_resource type="Resource" id="Resource_u1lbl"]
+script = ExtResource("9_0ahxh")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_xt4w0"]
+script = ExtResource("9_0ahxh")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_n45yx"]
+script = ExtResource("9_0ahxh")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_dn5hi"]
+script = ExtResource("9_0ahxh")
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_oivis"]
+script = ExtResource("9_0ahxh")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_vgn0v"]
+script = ExtResource("9_0ahxh")
+nivel = 13
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_jqadh"]
+script = ExtResource("9_0ahxh")
+nivel = 16
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_tgpf8"]
+script = ExtResource("9_0ahxh")
+nivel = 21
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_lgiko"]
+script = ExtResource("9_0ahxh")
+nivel = 24
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_vt52h"]
+script = ExtResource("9_0ahxh")
+nivel = 30
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_lb8xj"]
+script = ExtResource("9_0ahxh")
+nivel = 34
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_8eq8o"]
+script = ExtResource("9_0ahxh")
+nivel = 40
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_0clvr"]
+script = ExtResource("9_0ahxh")
+nivel = 44
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_p7as0"]
+script = ExtResource("9_0ahxh")
+nivel = 50
+moveID = 304
+
+[resource]
+script = ExtResource("10_kjxkc")
+id = 733
+baseHP = 80
+baseAttack = 120
+baseDefense = 75
+baseSpeed = 60
+baseSpAttack = 75
+baseSpDefense = 75
+types = Array[int]([1, 3])
+catchRate = 45
+evYieldAttack = 3
+itemCommon = 523
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 92, 125])
+categoryName = "Cannon"
+speciesName = "Toucannon"
+cryID = ExtResource("3_bkm0e")
+natDexNum = 733
+height = 1.1
+weight = 26.0
+description = "When it battles, within its beak, its
+internal gases ignite, explosively
+launching seeds with enough power to
+pulverize boulders."
+bodyColor = 4
+frontNormal = ExtResource("6_ln6pc")
+frontShiny = ExtResource("7_u825k")
+backNormal = ExtResource("1_i0rko")
+backShiny = ExtResource("2_adr1p")
+icon = ExtResource("8_nby8i")
+frontPicYOffset = 2
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_0ahxh")]([SubResource("Resource_wgg2r"), SubResource("Resource_u1lbl"), SubResource("Resource_xt4w0"), SubResource("Resource_n45yx"), SubResource("Resource_dn5hi"), SubResource("Resource_oivis"), SubResource("Resource_vgn0v"), SubResource("Resource_jqadh"), SubResource("Resource_tgpf8"), SubResource("Resource_lgiko"), SubResource("Resource_vt52h"), SubResource("Resource_lb8xj"), SubResource("Resource_8eq8o"), SubResource("Resource_0clvr"), SubResource("Resource_p7as0")])

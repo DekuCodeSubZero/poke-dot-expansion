@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c13jvuhokkpiw"]
+
+[ext_resource type="Texture2D" uid="uid://c31ryfog13imk" path="res://graphics/pokemon/wattrel/back.png" id="1_mx7st"]
+[ext_resource type="Texture2D" uid="uid://b1pjdkvfpi6yk" path="res://graphics/pokemon/wattrel/back_shiny.png" id="2_f7wol"]
+[ext_resource type="AudioStream" uid="uid://y2bccjlkv00t" path="res://sfx/se/cries/wattrel.wav" id="3_113xy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b76m3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h1hhy"]
+[ext_resource type="Texture2D" uid="uid://ryhapk3s1o13" path="res://graphics/pokemon/wattrel/front.png" id="6_5675q"]
+[ext_resource type="Texture2D" uid="uid://4x881hgyjmxp" path="res://graphics/pokemon/wattrel/front_shiny.png" id="7_3oq8l"]
+[ext_resource type="Texture2D" uid="uid://ddcxgul33mo06" path="res://graphics/pokemon/wattrel/icon.png" id="8_hy6lo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g3rh3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5rq2q"]
+
+[sub_resource type="Resource" id="Resource_ye1la"]
+script = ExtResource("4_b76m3")
+metodo = 1
+param = 25
+especieDestino = 1329
+
+[sub_resource type="Resource" id="Resource_lequn"]
+script = ExtResource("9_g3rh3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_v5dkl"]
+script = ExtResource("9_g3rh3")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_tdco3"]
+script = ExtResource("9_g3rh3")
+nivel = 4
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_o64u2"]
+script = ExtResource("9_g3rh3")
+nivel = 7
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_bfh0b"]
+script = ExtResource("9_g3rh3")
+nivel = 11
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_rcxmi"]
+script = ExtResource("9_g3rh3")
+nivel = 15
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_anpq5"]
+script = ExtResource("9_g3rh3")
+nivel = 19
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_lwjva"]
+script = ExtResource("9_g3rh3")
+nivel = 23
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_tf4ex"]
+script = ExtResource("9_g3rh3")
+nivel = 27
+moveID = 742
+
+[sub_resource type="Resource" id="Resource_m76v3"]
+script = ExtResource("9_g3rh3")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_y2kbq"]
+script = ExtResource("9_g3rh3")
+nivel = 37
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_8s7ml"]
+script = ExtResource("9_g3rh3")
+nivel = 43
+moveID = 435
+
+[resource]
+script = ExtResource("10_5rq2q")
+id = 1328
+baseHP = 40
+baseAttack = 40
+baseDefense = 35
+baseSpeed = 70
+baseSpAttack = 55
+baseSpDefense = 40
+types = Array[int]([14, 3])
+catchRate = 180
+expYield = 56
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([277, 10, 172])
+categoryName = "Storm Petrel"
+speciesName = "Wattrel"
+cryID = ExtResource("3_113xy")
+natDexNum = 1328
+height = 0.4
+weight = 3.6
+description = "When its wings catch the wind, the
+bones within produce electricity.
+This Pokémon dives into the ocean,
+catching prey by electrocuting them."
+bodyColor = 4
+frontNormal = ExtResource("6_5675q")
+frontShiny = ExtResource("7_3oq8l")
+backNormal = ExtResource("1_mx7st")
+backShiny = ExtResource("2_f7wol")
+icon = ExtResource("8_hy6lo")
+frontPicYOffset = 13
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_g3rh3")]([SubResource("Resource_lequn"), SubResource("Resource_v5dkl"), SubResource("Resource_tdco3"), SubResource("Resource_o64u2"), SubResource("Resource_bfh0b"), SubResource("Resource_rcxmi"), SubResource("Resource_anpq5"), SubResource("Resource_lwjva"), SubResource("Resource_tf4ex"), SubResource("Resource_m76v3"), SubResource("Resource_y2kbq"), SubResource("Resource_8s7ml")])
+evolutions = Array[ExtResource("4_b76m3")]([SubResource("Resource_ye1la")])

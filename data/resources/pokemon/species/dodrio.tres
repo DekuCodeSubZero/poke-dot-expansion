@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wx4y33q2i7u2"]
+
+[ext_resource type="Texture2D" uid="uid://b5xx1dxedu611" path="res://graphics/pokemon/dodrio/back.png" id="1_k2fv1"]
+[ext_resource type="Texture2D" uid="uid://beiunlmcmf4fc" path="res://graphics/pokemon/dodrio/back_shiny.png" id="2_p5hmm"]
+[ext_resource type="AudioStream" uid="uid://di3rfpwdlgqw6" path="res://sfx/se/cries/dodrio.wav" id="3_7gn2x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d2gci"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ptoxm"]
+[ext_resource type="Texture2D" uid="uid://b8o7swtjmwx55" path="res://graphics/pokemon/dodrio/front.png" id="6_jxesa"]
+[ext_resource type="Texture2D" uid="uid://biby607v0fbb3" path="res://graphics/pokemon/dodrio/front_shiny.png" id="7_eapyo"]
+[ext_resource type="Texture2D" uid="uid://c2vy2ye6xcytv" path="res://graphics/pokemon/dodrio/icon.png" id="8_h56di"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m3b7j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v7gxn"]
+
+[sub_resource type="Resource" id="Resource_ffjis"]
+script = ExtResource("9_m3b7j")
+nivel = 0
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_ajwx2"]
+script = ExtResource("9_m3b7j")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ivxiy"]
+script = ExtResource("9_m3b7j")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_oe722"]
+script = ExtResource("9_m3b7j")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_0w0ib"]
+script = ExtResource("9_m3b7j")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_ahbiu"]
+script = ExtResource("9_m3b7j")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_wmcdr"]
+script = ExtResource("9_m3b7j")
+nivel = 19
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_a7vv2"]
+script = ExtResource("9_m3b7j")
+nivel = 23
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_qchfh"]
+script = ExtResource("9_m3b7j")
+nivel = 26
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_13eml"]
+script = ExtResource("9_m3b7j")
+nivel = 30
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_5r8vv"]
+script = ExtResource("9_m3b7j")
+nivel = 34
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_uf6l6"]
+script = ExtResource("9_m3b7j")
+nivel = 38
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_u5n0t"]
+script = ExtResource("9_m3b7j")
+nivel = 43
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_g1sep"]
+script = ExtResource("9_m3b7j")
+nivel = 50
+moveID = 37
+
+[resource]
+script = ExtResource("10_v7gxn")
+id = 85
+baseHP = 60
+baseAttack = 110
+baseDefense = 70
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([1, 3])
+catchRate = 45
+expYield = 165
+evYieldAttack = 2
+itemRare = 434
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([50, 48, 77])
+categoryName = "Triple Bird"
+speciesName = "Dodrio"
+cryID = ExtResource("3_7gn2x")
+natDexNum = 85
+height = 1.8
+weight = 85.2
+description = "A peculiar Pokémon species with three
+heads. It vigorously races across grassy
+plains even in arid seasons with little
+rainfall."
+bodyColor = 5
+frontNormal = ExtResource("6_jxesa")
+frontShiny = ExtResource("7_eapyo")
+backNormal = ExtResource("1_k2fv1")
+backShiny = ExtResource("2_p5hmm")
+icon = ExtResource("8_h56di")
+levelUpLearnset = Array[ExtResource("9_m3b7j")]([SubResource("Resource_ffjis"), SubResource("Resource_ajwx2"), SubResource("Resource_ivxiy"), SubResource("Resource_oe722"), SubResource("Resource_0w0ib"), SubResource("Resource_ahbiu"), SubResource("Resource_wmcdr"), SubResource("Resource_a7vv2"), SubResource("Resource_qchfh"), SubResource("Resource_13eml"), SubResource("Resource_5r8vv"), SubResource("Resource_uf6l6"), SubResource("Resource_u5n0t"), SubResource("Resource_g1sep")])

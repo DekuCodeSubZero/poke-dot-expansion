@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ceoq3d7xnm183"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qrblc"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ak444"]
+
+[sub_resource type="Resource" id="Resource_cbn7b"]
+script = ExtResource("1_qrblc")
+moveEffect = 138
+
+[resource]
+script = ExtResource("2_ak444")
+id = 699
+moveName = "Octolock"
+description = "Prevents the foe's escape.
+Lowers defenses every turn."
+effect = 236
+type = 2
+category = 3
+pp = 15
+additionalEffects = Array[ExtResource("1_qrblc")]([SubResource("Resource_cbn7b")])

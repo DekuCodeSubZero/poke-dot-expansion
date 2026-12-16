@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c60ab2kx4xyf1"]
+
+[ext_resource type="Texture2D" uid="uid://dc2m5k6djd16i" path="res://graphics/pokemon/pinsir/mega/back.png" id="1_ninik"]
+[ext_resource type="Texture2D" uid="uid://uq3wu0imxwh2" path="res://graphics/pokemon/pinsir/mega/back_shiny.png" id="2_n0d8c"]
+[ext_resource type="AudioStream" uid="uid://jccaj8wr12ph" path="res://sfx/se/cries/pinsir_mega.wav" id="3_boo7s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gd0ot"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lwfsk"]
+[ext_resource type="Texture2D" uid="uid://bmkmosdw71uip" path="res://graphics/pokemon/pinsir/mega/front.png" id="6_7oi8m"]
+[ext_resource type="Texture2D" uid="uid://c66jfwi0st5f3" path="res://graphics/pokemon/pinsir/mega/front_shiny.png" id="7_d47a0"]
+[ext_resource type="Texture2D" uid="uid://d0ujsy5els77l" path="res://graphics/pokemon/pinsir/mega/icon.png" id="8_6s7sw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vh8a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xqypg"]
+
+[sub_resource type="Resource" id="Resource_a8hhm"]
+script = ExtResource("5_lwfsk")
+metodo = 14
+especieDestino = 916
+item = 302
+
+[sub_resource type="Resource" id="Resource_aavjy"]
+script = ExtResource("5_lwfsk")
+metodo = 5
+especieDestino = 127
+
+[sub_resource type="Resource" id="Resource_aeepk"]
+script = ExtResource("5_lwfsk")
+metodo = 7
+especieDestino = 127
+
+[sub_resource type="Resource" id="Resource_i6y4q"]
+script = ExtResource("9_8vh8a")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_kwki5"]
+script = ExtResource("9_8vh8a")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_aog33"]
+script = ExtResource("9_8vh8a")
+nivel = 4
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ya8te"]
+script = ExtResource("9_8vh8a")
+nivel = 8
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_ry4fk"]
+script = ExtResource("9_8vh8a")
+nivel = 12
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_nl7l1"]
+script = ExtResource("9_8vh8a")
+nivel = 16
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_j7vh5"]
+script = ExtResource("9_8vh8a")
+nivel = 20
+moveID = 480
+
+[sub_resource type="Resource" id="Resource_wttj8"]
+script = ExtResource("9_8vh8a")
+nivel = 24
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_n14cb"]
+script = ExtResource("9_8vh8a")
+nivel = 28
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_tl5kq"]
+script = ExtResource("9_8vh8a")
+nivel = 32
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_w2ukr"]
+script = ExtResource("9_8vh8a")
+nivel = 36
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_0g858"]
+script = ExtResource("9_8vh8a")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_2mjyo"]
+script = ExtResource("9_8vh8a")
+nivel = 44
+moveID = 66
+
+[sub_resource type="Resource" id="Resource_f1bey"]
+script = ExtResource("9_8vh8a")
+nivel = 48
+moveID = 12
+
+[sub_resource type="Resource" id="Resource_hi4oe"]
+script = ExtResource("9_8vh8a")
+nivel = 52
+moveID = 276
+
+[resource]
+script = ExtResource("10_xqypg")
+id = 916
+baseHP = 65
+baseAttack = 155
+baseDefense = 120
+baseSpeed = 105
+baseSpAttack = 65
+baseSpDefense = 90
+types = Array[int]([7, 3])
+catchRate = 45
+expYield = 210
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([184, 184, 184])
+categoryName = "Stag Beetle"
+speciesName = "Pinsir"
+cryID = ExtResource("3_boo7s")
+natDexNum = 127
+height = 1.7
+weight = 59.0
+description = "The influence of Mega Evolution leaves it
+in a state of constant excitement.
+It pierces enemies with its two large
+horns before shredding them."
+bodyColor = 5
+frontNormal = ExtResource("6_7oi8m")
+frontShiny = ExtResource("7_d47a0")
+backNormal = ExtResource("1_ninik")
+backShiny = ExtResource("2_n0d8c")
+icon = ExtResource("8_6s7sw")
+frontPicYOffset = 3
+backPicYOffset = 7
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_8vh8a")]([SubResource("Resource_i6y4q"), SubResource("Resource_kwki5"), SubResource("Resource_aog33"), SubResource("Resource_ya8te"), SubResource("Resource_ry4fk"), SubResource("Resource_nl7l1"), SubResource("Resource_j7vh5"), SubResource("Resource_wttj8"), SubResource("Resource_n14cb"), SubResource("Resource_tl5kq"), SubResource("Resource_w2ukr"), SubResource("Resource_0g858"), SubResource("Resource_2mjyo"), SubResource("Resource_f1bey"), SubResource("Resource_hi4oe")])
+formSpeciesIDTable = Array[int]([127, 916])
+formChangeTable = Array[ExtResource("5_lwfsk")]([SubResource("Resource_a8hhm"), SubResource("Resource_aavjy"), SubResource("Resource_aeepk")])
+isMegaEvolution = true

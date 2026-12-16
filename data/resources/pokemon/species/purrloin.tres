@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0ms317nuovh"]
+
+[ext_resource type="Texture2D" uid="uid://biugt4vc3lbol" path="res://graphics/pokemon/purrloin/back.png" id="1_ri2yx"]
+[ext_resource type="Texture2D" uid="uid://bww1mde68adbp" path="res://graphics/pokemon/purrloin/back_shiny.png" id="2_rq7ne"]
+[ext_resource type="AudioStream" uid="uid://rhxfjo52fv81" path="res://sfx/se/cries/purrloin.wav" id="3_w0n8m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgjlt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bmg33"]
+[ext_resource type="Texture2D" uid="uid://di8r7vnxuh5u6" path="res://graphics/pokemon/purrloin/front.png" id="6_5kuft"]
+[ext_resource type="Texture2D" uid="uid://ctm5h5sv00n5w" path="res://graphics/pokemon/purrloin/front_shiny.png" id="7_7rt3d"]
+[ext_resource type="Texture2D" uid="uid://dk6qwbmvuldse" path="res://graphics/pokemon/purrloin/icon.png" id="8_vkd4y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pv05m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_syh4o"]
+
+[sub_resource type="Resource" id="Resource_r2br7"]
+script = ExtResource("4_pgjlt")
+metodo = 1
+param = 20
+especieDestino = 510
+
+[sub_resource type="Resource" id="Resource_1l3f1"]
+script = ExtResource("9_pv05m")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_1nuef"]
+script = ExtResource("9_pv05m")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_0ym8n"]
+script = ExtResource("9_pv05m")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_l6xw8"]
+script = ExtResource("9_pv05m")
+nivel = 5
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_d1308"]
+script = ExtResource("9_pv05m")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_j80hq"]
+script = ExtResource("9_pv05m")
+nivel = 16
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_wpcer"]
+script = ExtResource("9_pv05m")
+nivel = 21
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_t76xu"]
+script = ExtResource("9_pv05m")
+nivel = 24
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_tdr2g"]
+script = ExtResource("9_pv05m")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_jpmkf"]
+script = ExtResource("9_pv05m")
+nivel = 32
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_a404r"]
+script = ExtResource("9_pv05m")
+nivel = 36
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_xa3l0"]
+script = ExtResource("9_pv05m")
+nivel = 40
+moveID = 583
+
+[resource]
+script = ExtResource("10_syh4o")
+id = 509
+baseHP = 41
+baseAttack = 50
+baseDefense = 37
+baseSpeed = 66
+baseSpAttack = 50
+baseSpDefense = 37
+types = Array[int]([18, 18])
+expYield = 56
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([7, 84, 158])
+categoryName = "Devious"
+speciesName = "Purrloin"
+cryID = ExtResource("3_w0n8m")
+natDexNum = 509
+height = 0.4
+weight = 10.1
+description = "Their deceptively cute act is the
+perfect ruse. They steal from people for
+fun, but their victims can't help but
+forgive them."
+bodyColor = 6
+frontNormal = ExtResource("6_5kuft")
+frontShiny = ExtResource("7_7rt3d")
+backNormal = ExtResource("1_ri2yx")
+backShiny = ExtResource("2_rq7ne")
+icon = ExtResource("8_vkd4y")
+frontPicYOffset = 11
+backPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_pv05m")]([SubResource("Resource_1l3f1"), SubResource("Resource_1nuef"), SubResource("Resource_0ym8n"), SubResource("Resource_l6xw8"), SubResource("Resource_d1308"), SubResource("Resource_j80hq"), SubResource("Resource_wpcer"), SubResource("Resource_t76xu"), SubResource("Resource_tdr2g"), SubResource("Resource_jpmkf"), SubResource("Resource_a404r"), SubResource("Resource_xa3l0")])
+evolutions = Array[ExtResource("4_pgjlt")]([SubResource("Resource_r2br7")])

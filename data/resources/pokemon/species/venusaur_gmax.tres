@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlldlkn5oufxl"]
+
+[ext_resource type="Texture2D" uid="uid://ipabt708mc0v" path="res://graphics/pokemon/venusaur/gmax/back.png" id="1_kv6hj"]
+[ext_resource type="Texture2D" uid="uid://28me2vsgilrl" path="res://graphics/pokemon/venusaur/gmax/back_shiny.png" id="2_o3cyu"]
+[ext_resource type="AudioStream" uid="uid://bkyp3hl1im3hi" path="res://sfx/se/cries/venusaur.wav" id="3_woxn8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2quv0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lcn4g"]
+[ext_resource type="Texture2D" uid="uid://bbxkxsudk3m88" path="res://graphics/pokemon/venusaur/gmax/front.png" id="6_q1s5r"]
+[ext_resource type="Texture2D" uid="uid://c84wrkqeav4ay" path="res://graphics/pokemon/venusaur/gmax/front_shiny.png" id="7_xtrsg"]
+[ext_resource type="Texture2D" uid="uid://b3svmg1l2dlis" path="res://graphics/pokemon/venusaur/gmax/icon.png" id="8_23jmb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b4uaa"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ym5jr"]
+
+[sub_resource type="Resource" id="Resource_tnip5"]
+script = ExtResource("5_lcn4g")
+metodo = 14
+especieDestino = 906
+item = 292
+
+[sub_resource type="Resource" id="Resource_7g448"]
+script = ExtResource("5_lcn4g")
+metodo = 20
+especieDestino = 1489
+
+[sub_resource type="Resource" id="Resource_fctes"]
+script = ExtResource("5_lcn4g")
+metodo = 5
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3sh00"]
+script = ExtResource("5_lcn4g")
+metodo = 7
+especieDestino = 3
+
+[sub_resource type="Resource" id="Resource_3hcew"]
+script = ExtResource("9_b4uaa")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_ybnfq"]
+script = ExtResource("9_b4uaa")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_3jv32"]
+script = ExtResource("9_b4uaa")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_5i6x2"]
+script = ExtResource("9_b4uaa")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_tueuv"]
+script = ExtResource("9_b4uaa")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hoa4o"]
+script = ExtResource("9_b4uaa")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_u45es"]
+script = ExtResource("9_b4uaa")
+nivel = 9
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_is0t8"]
+script = ExtResource("9_b4uaa")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_3fwxt"]
+script = ExtResource("9_b4uaa")
+nivel = 15
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_h86tv"]
+script = ExtResource("9_b4uaa")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_v5tfa"]
+script = ExtResource("9_b4uaa")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_cuta0"]
+script = ExtResource("9_b4uaa")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6ahpc"]
+script = ExtResource("9_b4uaa")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_sf0vu"]
+script = ExtResource("9_b4uaa")
+nivel = 37
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_kucl5"]
+script = ExtResource("9_b4uaa")
+nivel = 44
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_w1071"]
+script = ExtResource("9_b4uaa")
+nivel = 51
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_blnpp"]
+script = ExtResource("9_b4uaa")
+nivel = 58
+moveID = 76
+
+[resource]
+script = ExtResource("10_ym5jr")
+id = 1489
+baseHP = 80
+baseAttack = 82
+baseDefense = 83
+baseSpeed = 80
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([13, 4])
+catchRate = 45
+evYieldSpAttack = 2
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 34])
+categoryName = "Seed"
+speciesName = "Venusaur"
+cryID = ExtResource("3_woxn8")
+natDexNum = 3
+height = 24.0
+description = "Spits big amounts of pollen like a volcano.
+Breathing too much of it causes fainting.
+In battle, it swings around two thick vines
+that can easily topple 10-story buildings."
+bodyColor = 3
+frontNormal = ExtResource("6_q1s5r")
+frontShiny = ExtResource("7_xtrsg")
+backNormal = ExtResource("1_kv6hj")
+backShiny = ExtResource("2_o3cyu")
+icon = ExtResource("8_23jmb")
+frontPicYOffset = 5
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_b4uaa")]([SubResource("Resource_3hcew"), SubResource("Resource_ybnfq"), SubResource("Resource_3jv32"), SubResource("Resource_5i6x2"), SubResource("Resource_tueuv"), SubResource("Resource_hoa4o"), SubResource("Resource_u45es"), SubResource("Resource_is0t8"), SubResource("Resource_3fwxt"), SubResource("Resource_h86tv"), SubResource("Resource_v5tfa"), SubResource("Resource_cuta0"), SubResource("Resource_6ahpc"), SubResource("Resource_sf0vu"), SubResource("Resource_kucl5"), SubResource("Resource_w1071"), SubResource("Resource_blnpp")])
+formSpeciesIDTable = Array[int]([3, 906, 1489])
+formChangeTable = Array[ExtResource("5_lcn4g")]([SubResource("Resource_tnip5"), SubResource("Resource_7g448"), SubResource("Resource_fctes"), SubResource("Resource_3sh00")])
+isGigantamax = true

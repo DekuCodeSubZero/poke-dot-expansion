@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dafiqll3k6hx"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3jegb"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_2gmkq"]
+
+[sub_resource type="Resource" id="Resource_tu218"]
+script = ExtResource("1_3jegb")
+moveEffect = 15
+stageAtk = 1
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_2gmkq")
+id = 808
+moveName = "Tidy Up"
+description = "User tidies up hazards and
+raises its Attack and Speed."
+effect = 265
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_3jegb")]([SubResource("Resource_tu218")])

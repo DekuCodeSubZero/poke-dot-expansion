@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cg2ktswv4lmxx"]
+
+[ext_resource type="Texture2D" uid="uid://b7pflhrch7c6x" path="res://graphics/pokemon/shieldon/back.png" id="1_gjcdu"]
+[ext_resource type="Texture2D" uid="uid://cf7jlvahv2iee" path="res://graphics/pokemon/shieldon/back_shiny.png" id="2_txnpj"]
+[ext_resource type="AudioStream" uid="uid://bih4ebrgy61wr" path="res://sfx/se/cries/shieldon.wav" id="3_ochyw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1g1as"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oloaj"]
+[ext_resource type="Texture2D" uid="uid://cs5i3vtwbr1kl" path="res://graphics/pokemon/shieldon/front.png" id="6_xgtsx"]
+[ext_resource type="Texture2D" uid="uid://c7bom0ycyetqw" path="res://graphics/pokemon/shieldon/front_shiny.png" id="7_f1ubl"]
+[ext_resource type="Texture2D" uid="uid://jvau01c5j50c" path="res://graphics/pokemon/shieldon/icon.png" id="8_xkk57"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_750w2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rwcmy"]
+
+[sub_resource type="Resource" id="Resource_eksaq"]
+script = ExtResource("4_1g1as")
+metodo = 1
+param = 30
+especieDestino = 411
+
+[sub_resource type="Resource" id="Resource_kwols"]
+script = ExtResource("9_750w2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4xbvh"]
+script = ExtResource("9_750w2")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_rqvm8"]
+script = ExtResource("9_750w2")
+nivel = 6
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_1v00s"]
+script = ExtResource("9_750w2")
+nivel = 10
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_d83d3"]
+script = ExtResource("9_750w2")
+nivel = 15
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_7iup5"]
+script = ExtResource("9_750w2")
+nivel = 19
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vm706"]
+script = ExtResource("9_750w2")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_gra0v"]
+script = ExtResource("9_750w2")
+nivel = 28
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_jxrk6"]
+script = ExtResource("9_750w2")
+nivel = 33
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_soaui"]
+script = ExtResource("9_750w2")
+nivel = 37
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_vrmos"]
+script = ExtResource("9_750w2")
+nivel = 42
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_qgqq7"]
+script = ExtResource("9_750w2")
+nivel = 46
+moveID = 484
+
+[resource]
+script = ExtResource("10_rwcmy")
+id = 410
+baseHP = 30
+baseAttack = 42
+baseDefense = 118
+baseSpeed = 30
+baseSpAttack = 42
+baseSpDefense = 88
+types = Array[int]([6, 9])
+catchRate = 45
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([5, 0, 43])
+categoryName = "Shield"
+speciesName = "Shieldon"
+cryID = ExtResource("3_ochyw")
+natDexNum = 410
+height = 0.5
+weight = 57.0
+description = "This Pokémon lived in primeval jungles.
+Few enemies would have been willing to
+square off against its heavily armored
+face, so it's thought."
+bodyColor = 7
+frontNormal = ExtResource("6_xgtsx")
+frontShiny = ExtResource("7_f1ubl")
+backNormal = ExtResource("1_gjcdu")
+backShiny = ExtResource("2_txnpj")
+icon = ExtResource("8_xkk57")
+frontPicYOffset = 15
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_750w2")]([SubResource("Resource_kwols"), SubResource("Resource_4xbvh"), SubResource("Resource_rqvm8"), SubResource("Resource_1v00s"), SubResource("Resource_d83d3"), SubResource("Resource_7iup5"), SubResource("Resource_vm706"), SubResource("Resource_gra0v"), SubResource("Resource_jxrk6"), SubResource("Resource_soaui"), SubResource("Resource_vrmos"), SubResource("Resource_qgqq7")])
+evolutions = Array[ExtResource("4_1g1as")]([SubResource("Resource_eksaq")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://blu7o0lf0obo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gsudf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_yr7sq"]
+
+[sub_resource type="Resource" id="Resource_58lhp"]
+script = ExtResource("1_gsudf")
+moveEffect = 16
+stageAccuracy = 1
+
+[resource]
+script = ExtResource("2_yr7sq")
+id = 134
+moveName = "Kinesis"
+description = "Distracts the foe.
+Lowers accuracy."
+effect = 2
+type = 15
+category = 3
+accuracy = 80
+pp = 15
+zMoveValue = 26
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_gsudf")]([SubResource("Resource_58lhp")])

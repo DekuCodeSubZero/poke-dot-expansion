@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b11nj5e3i72ch"]
+
+[ext_resource type="Texture2D" uid="uid://ckd0f3lkf812e" path="res://graphics/pokemon/aurorus/back.png" id="1_jv313"]
+[ext_resource type="Texture2D" uid="uid://cd5qn3q18j3mk" path="res://graphics/pokemon/aurorus/back_shiny.png" id="2_or2tk"]
+[ext_resource type="AudioStream" uid="uid://c1e6eln6bareu" path="res://sfx/se/cries/aurorus.wav" id="3_0bptf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8qbf0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l4ojw"]
+[ext_resource type="Texture2D" uid="uid://buphiar3wk8of" path="res://graphics/pokemon/aurorus/front.png" id="6_fvmdw"]
+[ext_resource type="Texture2D" uid="uid://8qsfxrjyi2ae" path="res://graphics/pokemon/aurorus/front_shiny.png" id="7_nmg5n"]
+[ext_resource type="Texture2D" uid="uid://cq5t2d1pmvv7e" path="res://graphics/pokemon/aurorus/icon.png" id="8_ook5e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8d4c8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jj28k"]
+
+[sub_resource type="Resource" id="Resource_4i26j"]
+script = ExtResource("9_8d4c8")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_1tcey"]
+script = ExtResource("9_8d4c8")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_onii8"]
+script = ExtResource("9_8d4c8")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_n5bky"]
+script = ExtResource("9_8d4c8")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_e5c5j"]
+script = ExtResource("9_8d4c8")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_wlcn5"]
+script = ExtResource("9_8d4c8")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_185cj"]
+script = ExtResource("9_8d4c8")
+nivel = 20
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_drlqm"]
+script = ExtResource("9_8d4c8")
+nivel = 24
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_shtak"]
+script = ExtResource("9_8d4c8")
+nivel = 28
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_jcmub"]
+script = ExtResource("9_8d4c8")
+nivel = 32
+moveID = 267
+
+[sub_resource type="Resource" id="Resource_o70df"]
+script = ExtResource("9_8d4c8")
+nivel = 36
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_5ff4s"]
+script = ExtResource("9_8d4c8")
+nivel = 42
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_3y1sl"]
+script = ExtResource("9_8d4c8")
+nivel = 48
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_l7k4j"]
+script = ExtResource("9_8d4c8")
+nivel = 54
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_sl1we"]
+script = ExtResource("9_8d4c8")
+nivel = 60
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_dxo51"]
+script = ExtResource("9_8d4c8")
+nivel = 66
+moveID = 63
+
+[resource]
+script = ExtResource("10_jj28k")
+id = 699
+baseHP = 123
+baseAttack = 77
+baseDefense = 72
+baseSpeed = 58
+baseSpAttack = 99
+baseSpDefense = 92
+types = Array[int]([6, 16])
+catchRate = 45
+expYield = 104
+evYieldHP = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([174, 0, 117])
+categoryName = "Tundra"
+speciesName = "Aurorus"
+cryID = ExtResource("3_0bptf")
+natDexNum = 699
+height = 2.7
+weight = 225.0
+description = "Using the diamond-shaped crystals on its
+body it can instantly create a wall of ice
+to block an opponent's attack, or encase
+them in ice."
+bodyColor = 1
+frontNormal = ExtResource("6_fvmdw")
+frontShiny = ExtResource("7_nmg5n")
+backNormal = ExtResource("1_jv313")
+backShiny = ExtResource("2_or2tk")
+icon = ExtResource("8_ook5e")
+levelUpLearnset = Array[ExtResource("9_8d4c8")]([SubResource("Resource_4i26j"), SubResource("Resource_1tcey"), SubResource("Resource_onii8"), SubResource("Resource_n5bky"), SubResource("Resource_e5c5j"), SubResource("Resource_wlcn5"), SubResource("Resource_185cj"), SubResource("Resource_drlqm"), SubResource("Resource_shtak"), SubResource("Resource_jcmub"), SubResource("Resource_o70df"), SubResource("Resource_5ff4s"), SubResource("Resource_3y1sl"), SubResource("Resource_l7k4j"), SubResource("Resource_sl1we"), SubResource("Resource_dxo51")])

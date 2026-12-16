@@ -1,0 +1,85 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://blay24kem441k"]
+
+[ext_resource type="Texture2D" uid="uid://5yfvok1mmbvm" path="res://graphics/pokemon/meltan/back.png" id="1_4h4ki"]
+[ext_resource type="Texture2D" uid="uid://w2l8gk6bu303" path="res://graphics/pokemon/meltan/back_shiny.png" id="2_totn8"]
+[ext_resource type="AudioStream" uid="uid://m1geh4x2m45f" path="res://sfx/se/cries/meltan.wav" id="3_j8oxo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m8laj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v0nui"]
+[ext_resource type="Texture2D" uid="uid://cbaqpkhyq30eh" path="res://graphics/pokemon/meltan/front.png" id="6_008ou"]
+[ext_resource type="Texture2D" uid="uid://tbebp6hq5wg2" path="res://graphics/pokemon/meltan/front_shiny.png" id="7_iphid"]
+[ext_resource type="Texture2D" uid="uid://d2mhljfkwfihv" path="res://graphics/pokemon/meltan/icon.png" id="8_k5mj5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4g8ja"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7hdlg"]
+
+[sub_resource type="Resource" id="Resource_f4kix"]
+script = ExtResource("9_4g8ja")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_rjl8x"]
+script = ExtResource("9_4g8ja")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_6187f"]
+script = ExtResource("9_4g8ja")
+nivel = 8
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_nsl1l"]
+script = ExtResource("9_4g8ja")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_frxew"]
+script = ExtResource("9_4g8ja")
+nivel = 24
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_g5my1"]
+script = ExtResource("9_4g8ja")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_c7oxr"]
+script = ExtResource("9_4g8ja")
+nivel = 40
+moveID = 430
+
+[resource]
+script = ExtResource("10_7hdlg")
+id = 808
+baseHP = 46
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 34
+baseSpAttack = 55
+baseSpDefense = 35
+types = Array[int]([9, 9])
+catchRate = 3
+evYieldAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([42, 0, 0])
+categoryName = "Hex Nut"
+speciesName = "Meltan"
+cryID = ExtResource("3_j8oxo")
+natDexNum = 808
+height = 0.2
+weight = 8.0
+description = "It melts particles of iron and other metals
+found in the subsoil, so it can absorb them
+into its body of molten steel."
+bodyColor = 7
+frontNormal = ExtResource("6_008ou")
+frontShiny = ExtResource("7_iphid")
+backNormal = ExtResource("1_4h4ki")
+backShiny = ExtResource("2_totn8")
+icon = ExtResource("8_k5mj5")
+frontPicYOffset = 11
+backPicYOffset = 12
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_4g8ja")]([SubResource("Resource_f4kix"), SubResource("Resource_rjl8x"), SubResource("Resource_6187f"), SubResource("Resource_nsl1l"), SubResource("Resource_frxew"), SubResource("Resource_g5my1"), SubResource("Resource_c7oxr")])
+isMythical = true
+isFrontierBanned = true

@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxowpcoagwpeg"]
+
+[ext_resource type="Texture2D" uid="uid://c8ks6k6qoncwa" path="res://graphics/pokemon/cinccino/back.png" id="1_63e45"]
+[ext_resource type="Texture2D" uid="uid://fn1nslcdjxqs" path="res://graphics/pokemon/cinccino/back_shiny.png" id="2_lsynd"]
+[ext_resource type="AudioStream" uid="uid://db4t0t3a2q6wo" path="res://sfx/se/cries/cinccino.wav" id="3_tlehl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vr4lj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rase7"]
+[ext_resource type="Texture2D" uid="uid://qua484r8k6ns" path="res://graphics/pokemon/cinccino/front.png" id="6_hd3tp"]
+[ext_resource type="Texture2D" uid="uid://ce81i01q48qcl" path="res://graphics/pokemon/cinccino/front_shiny.png" id="7_qoxer"]
+[ext_resource type="Texture2D" uid="uid://cer76lmhoycy2" path="res://graphics/pokemon/cinccino/icon.png" id="8_x5jbw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4qn71"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_81h7m"]
+
+[sub_resource type="Resource" id="Resource_xkwxi"]
+script = ExtResource("9_4qn71")
+nivel = 0
+moveID = 541
+
+[sub_resource type="Resource" id="Resource_27rid"]
+script = ExtResource("9_4qn71")
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_d7c6d"]
+script = ExtResource("9_4qn71")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_64c6x"]
+script = ExtResource("9_4qn71")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_y3pjc"]
+script = ExtResource("9_4qn71")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_nssnd"]
+script = ExtResource("9_4qn71")
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_db423"]
+script = ExtResource("9_4qn71")
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_1dkts"]
+script = ExtResource("9_4qn71")
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_nfv6d"]
+script = ExtResource("9_4qn71")
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_otv7b"]
+script = ExtResource("9_4qn71")
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_anwtb"]
+script = ExtResource("9_4qn71")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_wx34i"]
+script = ExtResource("9_4qn71")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_8y8op"]
+script = ExtResource("9_4qn71")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_buo2o"]
+script = ExtResource("9_4qn71")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_siq47"]
+script = ExtResource("9_4qn71")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_hm0n7"]
+script = ExtResource("9_4qn71")
+moveID = 331
+
+[resource]
+script = ExtResource("10_81h7m")
+id = 573
+baseHP = 75
+baseAttack = 95
+baseDefense = 60
+baseSpeed = 115
+baseSpAttack = 65
+baseSpDefense = 60
+types = Array[int]([1, 1])
+catchRate = 60
+expYield = 165
+evYieldSpeed = 2
+genderRatio = 191
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([56, 101, 92])
+categoryName = "Scarf"
+speciesName = "Cinccino"
+cryID = ExtResource("3_tlehl")
+natDexNum = 573
+height = 0.5
+weight = 7.5
+description = "Their white fur feels amazing to touch.
+Cinccino's body is coated in a special
+oil that repels dust and helps it deflect
+attacks, such as punches."
+bodyColor = 7
+frontNormal = ExtResource("6_hd3tp")
+frontShiny = ExtResource("7_qoxer")
+backNormal = ExtResource("1_63e45")
+backShiny = ExtResource("2_lsynd")
+icon = ExtResource("8_x5jbw")
+frontPicYOffset = 7
+backPicYOffset = 7
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_4qn71")]([SubResource("Resource_xkwxi"), SubResource("Resource_27rid"), SubResource("Resource_d7c6d"), SubResource("Resource_64c6x"), SubResource("Resource_y3pjc"), SubResource("Resource_nssnd"), SubResource("Resource_db423"), SubResource("Resource_1dkts"), SubResource("Resource_nfv6d"), SubResource("Resource_otv7b"), SubResource("Resource_anwtb"), SubResource("Resource_wx34i"), SubResource("Resource_8y8op"), SubResource("Resource_buo2o"), SubResource("Resource_siq47"), SubResource("Resource_hm0n7")])

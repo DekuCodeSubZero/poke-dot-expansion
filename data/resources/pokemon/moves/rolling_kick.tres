@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://q6syq5iu86oj"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ul51n"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_crfxv"]
+
+[sub_resource type="Resource" id="Resource_8kv6d"]
+script = ExtResource("1_ul51n")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_crfxv")
+id = 27
+moveName = "Rolling Kick"
+description = "A fast kick delivered from
+a rapid spin. May flinch."
+type = 2
+power = 60
+accuracy = 85
+pp = 15
+makesContact = true
+ignoresKingsRock = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ul51n")]([SubResource("Resource_8kv6d")])

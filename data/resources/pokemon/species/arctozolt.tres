@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6elhsnafc6gu"]
+
+[ext_resource type="Texture2D" uid="uid://cfesk3kptv558" path="res://graphics/pokemon/arctozolt/back.png" id="1_8urot"]
+[ext_resource type="Texture2D" uid="uid://byrlmyrxp5ueb" path="res://graphics/pokemon/arctozolt/back_shiny.png" id="2_pvgll"]
+[ext_resource type="AudioStream" uid="uid://28epdc1ndhcw" path="res://sfx/se/cries/arctozolt.wav" id="3_gau5p"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vhgl4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q53ra"]
+[ext_resource type="Texture2D" uid="uid://dabohsrc6nktc" path="res://graphics/pokemon/arctozolt/front.png" id="6_a5prh"]
+[ext_resource type="Texture2D" uid="uid://cq8wpa6p7p3bu" path="res://graphics/pokemon/arctozolt/front_shiny.png" id="7_f22ag"]
+[ext_resource type="Texture2D" uid="uid://cbgxg74dh4u3i" path="res://graphics/pokemon/arctozolt/icon.png" id="8_5d4xt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uv1ld"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dvwxg"]
+
+[sub_resource type="Resource" id="Resource_net5q"]
+script = ExtResource("9_uv1ld")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_g5d47"]
+script = ExtResource("9_uv1ld")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_38sxp"]
+script = ExtResource("9_uv1ld")
+nivel = 7
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_lx6wb"]
+script = ExtResource("9_uv1ld")
+nivel = 14
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_rqb3j"]
+script = ExtResource("9_uv1ld")
+nivel = 21
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_c7e8r"]
+script = ExtResource("9_uv1ld")
+nivel = 28
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_regwx"]
+script = ExtResource("9_uv1ld")
+nivel = 35
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_af2dc"]
+script = ExtResource("9_uv1ld")
+nivel = 42
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_ap8a2"]
+script = ExtResource("9_uv1ld")
+nivel = 49
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_d8oi7"]
+script = ExtResource("9_uv1ld")
+nivel = 56
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_v4tac"]
+script = ExtResource("9_uv1ld")
+nivel = 63
+moveID = 700
+
+[sub_resource type="Resource" id="Resource_p71o3"]
+script = ExtResource("9_uv1ld")
+nivel = 70
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_wk4c4"]
+script = ExtResource("9_uv1ld")
+nivel = 77
+moveID = 59
+
+[resource]
+script = ExtResource("10_dvwxg")
+id = 881
+baseHP = 90
+baseAttack = 100
+baseDefense = 90
+baseSpeed = 55
+baseSpAttack = 90
+baseSpDefense = 80
+types = Array[int]([14, 16])
+catchRate = 45
+expYield = 177
+evYieldAttack = 2
+genderRatio = 255
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([10, 9, 202])
+categoryName = "Fossil"
+speciesName = "Arctozolt"
+cryID = ExtResource("3_gau5p")
+natDexNum = 881
+height = 2.3
+weight = 150.0
+description = "The shaking of its freezing upper half is
+what generates its electricity. It has a
+hard time walking around."
+bodyColor = 1
+frontNormal = ExtResource("6_a5prh")
+frontShiny = ExtResource("7_f22ag")
+backNormal = ExtResource("1_8urot")
+backShiny = ExtResource("2_pvgll")
+icon = ExtResource("8_5d4xt")
+frontPicYOffset = 1
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_uv1ld")]([SubResource("Resource_net5q"), SubResource("Resource_g5d47"), SubResource("Resource_38sxp"), SubResource("Resource_lx6wb"), SubResource("Resource_rqb3j"), SubResource("Resource_c7e8r"), SubResource("Resource_regwx"), SubResource("Resource_af2dc"), SubResource("Resource_ap8a2"), SubResource("Resource_d8oi7"), SubResource("Resource_v4tac"), SubResource("Resource_p71o3"), SubResource("Resource_wk4c4")])

@@ -1,0 +1,91 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwocdmkmirrlk"]
+
+[ext_resource type="Texture2D" uid="uid://bkfm2rf5n8sik" path="res://graphics/pokemon/igglybuff/back.png" id="1_648k1"]
+[ext_resource type="Texture2D" uid="uid://db8pe1j3l3qih" path="res://graphics/pokemon/igglybuff/back_shiny.png" id="2_dwv2v"]
+[ext_resource type="AudioStream" uid="uid://cy8v3xet6pcbd" path="res://sfx/se/cries/igglybuff.wav" id="3_tlw2m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_y0eag"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hqfhu"]
+[ext_resource type="Texture2D" uid="uid://bd28627qj24gi" path="res://graphics/pokemon/igglybuff/front.png" id="6_jfi88"]
+[ext_resource type="Texture2D" uid="uid://bndwh16vay8wh" path="res://graphics/pokemon/igglybuff/front_shiny.png" id="7_tq38p"]
+[ext_resource type="Texture2D" uid="uid://cwgurooi3at0p" path="res://graphics/pokemon/igglybuff/icon.png" id="8_x8unj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ib38q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ky1ih"]
+
+[sub_resource type="Resource" id="Resource_1k2wm"]
+script = ExtResource("4_y0eag")
+metodo = 1
+especieDestino = 39
+
+[sub_resource type="Resource" id="Resource_q45yx"]
+script = ExtResource("9_ib38q")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_8dt1v"]
+script = ExtResource("9_ib38q")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_qnj02"]
+script = ExtResource("9_ib38q")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_puw6p"]
+script = ExtResource("9_ib38q")
+nivel = 4
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_1q0po"]
+script = ExtResource("9_ib38q")
+nivel = 8
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_5h4rs"]
+script = ExtResource("9_ib38q")
+nivel = 12
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_k4x4v"]
+script = ExtResource("9_ib38q")
+nivel = 16
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_24c0v"]
+script = ExtResource("9_ib38q")
+nivel = 20
+moveID = 204
+
+[resource]
+script = ExtResource("10_ky1ih")
+id = 174
+baseHP = 90
+baseAttack = 30
+baseDefense = 15
+baseSpeed = 15
+baseSpAttack = 40
+baseSpDefense = 20
+types = Array[int]([0, 0])
+catchRate = 170
+evYieldHP = 1
+genderRatio = 191
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([56, 172, 132])
+categoryName = "Balloon"
+speciesName = "Igglybuff"
+cryID = ExtResource("3_tlw2m")
+natDexNum = 174
+height = 0.3
+weight = 1.0
+description = "Its soft and pliable body is very bouncy.
+When it sings continuously with all its
+might, its body steadily turns a deepening
+pink color."
+bodyColor = 9
+frontNormal = ExtResource("6_jfi88")
+frontShiny = ExtResource("7_tq38p")
+backNormal = ExtResource("1_648k1")
+backShiny = ExtResource("2_dwv2v")
+icon = ExtResource("8_x8unj")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ib38q")]([SubResource("Resource_q45yx"), SubResource("Resource_8dt1v"), SubResource("Resource_qnj02"), SubResource("Resource_puw6p"), SubResource("Resource_1q0po"), SubResource("Resource_5h4rs"), SubResource("Resource_k4x4v"), SubResource("Resource_24c0v")])
+evolutions = Array[ExtResource("4_y0eag")]([SubResource("Resource_1k2wm")])

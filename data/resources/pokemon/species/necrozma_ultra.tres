@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0arxxygpy7it"]
+
+[ext_resource type="Texture2D" uid="uid://bmsybjl401wo1" path="res://graphics/pokemon/necrozma/ultra/back.png" id="1_qybwl"]
+[ext_resource type="Texture2D" uid="uid://dobcub27isxhu" path="res://graphics/pokemon/necrozma/ultra/back_shiny.png" id="2_yle5d"]
+[ext_resource type="AudioStream" uid="uid://dpixbbfq4g11x" path="res://sfx/se/cries/necrozma_ultra.wav" id="3_wisbx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f3b8v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d88gm"]
+[ext_resource type="Texture2D" uid="uid://b2m62uabyr6xu" path="res://graphics/pokemon/necrozma/ultra/front.png" id="6_lc4jx"]
+[ext_resource type="Texture2D" uid="uid://c54v01cc5urmh" path="res://graphics/pokemon/necrozma/ultra/front_shiny.png" id="7_hnaa6"]
+[ext_resource type="Texture2D" uid="uid://lvn337uidlfy" path="res://graphics/pokemon/necrozma/ultra/icon.png" id="8_8ubo3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8q0j8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3cbgp"]
+
+[sub_resource type="Resource" id="Resource_alg72"]
+script = ExtResource("9_8q0j8")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_iweug"]
+script = ExtResource("9_8q0j8")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_tellb"]
+script = ExtResource("9_8q0j8")
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_ccqc7"]
+script = ExtResource("9_8q0j8")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_v05u8"]
+script = ExtResource("9_8q0j8")
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_scwxa"]
+script = ExtResource("9_8q0j8")
+nivel = 8
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_i4xkk"]
+script = ExtResource("9_8q0j8")
+nivel = 16
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_seng5"]
+script = ExtResource("9_8q0j8")
+nivel = 24
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_6mw73"]
+script = ExtResource("9_8q0j8")
+nivel = 32
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_exph1"]
+script = ExtResource("9_8q0j8")
+nivel = 40
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_7es3j"]
+script = ExtResource("9_8q0j8")
+nivel = 48
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_cbt3j"]
+script = ExtResource("9_8q0j8")
+nivel = 56
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_85olg"]
+script = ExtResource("9_8q0j8")
+nivel = 64
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_35u66"]
+script = ExtResource("9_8q0j8")
+nivel = 72
+moveID = 675
+
+[sub_resource type="Resource" id="Resource_2bmpi"]
+script = ExtResource("9_8q0j8")
+nivel = 80
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_y3gu0"]
+script = ExtResource("9_8q0j8")
+nivel = 88
+moveID = 665
+
+[resource]
+script = ExtResource("10_3cbgp")
+id = 1209
+baseHP = 97
+baseAttack = 167
+baseDefense = 97
+baseSpeed = 129
+baseSpAttack = 167
+baseSpDefense = 97
+types = Array[int]([15, 17])
+catchRate = 3
+evYieldAttack = 1
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([233, 0, 0])
+categoryName = "Prism"
+speciesName = "Necrozma"
+cryID = ExtResource("3_wisbx")
+natDexNum = 800
+height = 7.5
+weight = 230.0
+description = "The light pouring out from all over
+its body affects living things and
+nature, impacting them in various
+ways."
+bodyColor = 2
+frontNormal = ExtResource("6_lc4jx")
+frontShiny = ExtResource("7_hnaa6")
+backNormal = ExtResource("1_qybwl")
+backShiny = ExtResource("2_yle5d")
+icon = ExtResource("8_8ubo3")
+backPicYOffset = 3
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_8q0j8")]([SubResource("Resource_alg72"), SubResource("Resource_iweug"), SubResource("Resource_tellb"), SubResource("Resource_ccqc7"), SubResource("Resource_v05u8"), SubResource("Resource_scwxa"), SubResource("Resource_i4xkk"), SubResource("Resource_seng5"), SubResource("Resource_6mw73"), SubResource("Resource_exph1"), SubResource("Resource_7es3j"), SubResource("Resource_cbt3j"), SubResource("Resource_85olg"), SubResource("Resource_35u66"), SubResource("Resource_2bmpi"), SubResource("Resource_y3gu0")])
+formSpeciesIDTable = Array[int]([800, 1207, 1208, 1209])
+isRestrictedLegendary = true
+isUltraBurst = true
+cannotBeTraded = true
+isFrontierBanned = true

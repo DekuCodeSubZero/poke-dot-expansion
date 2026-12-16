@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8updnqnlclq0"]
+
+[ext_resource type="Texture2D" uid="uid://ex4im6jckdb6" path="res://graphics/pokemon/gourgeist/back.png" id="1_h5ejh"]
+[ext_resource type="Texture2D" uid="uid://c66ug0q508c2m" path="res://graphics/pokemon/gourgeist/back_shiny.png" id="2_m82of"]
+[ext_resource type="AudioStream" uid="uid://0pq17dd1ou00" path="res://sfx/se/cries/gourgeist.wav" id="3_qa4q6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jjjte"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wq8sk"]
+[ext_resource type="Texture2D" uid="uid://ddg71ioy13u0s" path="res://graphics/pokemon/gourgeist/front.png" id="6_vy501"]
+[ext_resource type="Texture2D" uid="uid://dodx2tbpv5dvg" path="res://graphics/pokemon/gourgeist/front_shiny.png" id="7_s5ccv"]
+[ext_resource type="Texture2D" uid="uid://bbr46cjuvy0g6" path="res://graphics/pokemon/gourgeist/icon.png" id="8_5rnfh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_u0nwa"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lxc1n"]
+
+[sub_resource type="Resource" id="Resource_5p71w"]
+script = ExtResource("9_u0nwa")
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_yquk6"]
+script = ExtResource("9_u0nwa")
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_qvc2k"]
+script = ExtResource("9_u0nwa")
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_jk1xh"]
+script = ExtResource("9_u0nwa")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_iydg6"]
+script = ExtResource("9_u0nwa")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_chbae"]
+script = ExtResource("9_u0nwa")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_s8504"]
+script = ExtResource("9_u0nwa")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_1d7cg"]
+script = ExtResource("9_u0nwa")
+nivel = 16
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_sdux6"]
+script = ExtResource("9_u0nwa")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_h2r2n"]
+script = ExtResource("9_u0nwa")
+nivel = 24
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_ptxke"]
+script = ExtResource("9_u0nwa")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_6isdo"]
+script = ExtResource("9_u0nwa")
+nivel = 28
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_y2jhx"]
+script = ExtResource("9_u0nwa")
+nivel = 32
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_1sw4q"]
+script = ExtResource("9_u0nwa")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ndcss"]
+script = ExtResource("9_u0nwa")
+nivel = 40
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_e2tmp"]
+script = ExtResource("9_u0nwa")
+nivel = 44
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_l07tr"]
+script = ExtResource("9_u0nwa")
+nivel = 48
+moveID = 566
+
+[resource]
+script = ExtResource("10_lxc1n")
+id = 711
+baseHP = 65
+baseAttack = 90
+baseDefense = 122
+baseSpeed = 84
+baseSpAttack = 58
+baseSpDefense = 75
+types = Array[int]([8, 13])
+catchRate = 60
+expYield = 173
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([53, 119, 15])
+categoryName = "Pumpkin"
+speciesName = "Gourgeist"
+cryID = ExtResource("3_qa4q6")
+natDexNum = 711
+height = 0.9
+weight = 12.5
+description = "Eerie cries emanate from its body
+in the dead of night. The sounds are
+said to be the wails of spirits who
+are suffering in the afterlife."
+bodyColor = 5
+frontNormal = ExtResource("6_vy501")
+frontShiny = ExtResource("7_s5ccv")
+backNormal = ExtResource("1_h5ejh")
+backShiny = ExtResource("2_m82of")
+icon = ExtResource("8_5rnfh")
+frontPicYOffset = 4
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_u0nwa")]([SubResource("Resource_5p71w"), SubResource("Resource_yquk6"), SubResource("Resource_qvc2k"), SubResource("Resource_jk1xh"), SubResource("Resource_iydg6"), SubResource("Resource_chbae"), SubResource("Resource_s8504"), SubResource("Resource_1d7cg"), SubResource("Resource_sdux6"), SubResource("Resource_h2r2n"), SubResource("Resource_ptxke"), SubResource("Resource_6isdo"), SubResource("Resource_y2jhx"), SubResource("Resource_1sw4q"), SubResource("Resource_ndcss"), SubResource("Resource_e2tmp"), SubResource("Resource_l07tr")])
+formSpeciesIDTable = Array[int]([711, 1160, 1161, 1162])

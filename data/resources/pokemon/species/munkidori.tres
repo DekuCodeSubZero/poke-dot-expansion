@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5i48c8p0pste"]
+
+[ext_resource type="Texture2D" uid="uid://3uaf3gttdy5t" path="res://graphics/pokemon/munkidori/back.png" id="1_5xjey"]
+[ext_resource type="Texture2D" uid="uid://dku3oy0h8bkfs" path="res://graphics/pokemon/munkidori/back_shiny.png" id="2_8y5un"]
+[ext_resource type="AudioStream" uid="uid://cm754xl13ccfm" path="res://sfx/se/cries/munkidori.wav" id="3_qm3pv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xpkll"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pkw3u"]
+[ext_resource type="Texture2D" uid="uid://vlq5ipg5d8dt" path="res://graphics/pokemon/munkidori/front.png" id="6_apnjx"]
+[ext_resource type="Texture2D" uid="uid://baxnk0b83uwph" path="res://graphics/pokemon/munkidori/front_shiny.png" id="7_n65k0"]
+[ext_resource type="Texture2D" uid="uid://bqtap2hx2nhak" path="res://graphics/pokemon/munkidori/icon.png" id="8_oxaog"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bchy7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vdkpg"]
+
+[sub_resource type="Resource" id="Resource_yooql"]
+script = ExtResource("9_bchy7")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_1j6uy"]
+script = ExtResource("9_bchy7")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_vrndd"]
+script = ExtResource("9_bchy7")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_ih0ff"]
+script = ExtResource("9_bchy7")
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_mfvum"]
+script = ExtResource("9_bchy7")
+nivel = 8
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_tyou5"]
+script = ExtResource("9_bchy7")
+nivel = 16
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ear1w"]
+script = ExtResource("9_bchy7")
+nivel = 24
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_yun0p"]
+script = ExtResource("9_bchy7")
+nivel = 32
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_dh7mr"]
+script = ExtResource("9_bchy7")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_rudod"]
+script = ExtResource("9_bchy7")
+nivel = 48
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_7k4u0"]
+script = ExtResource("9_bchy7")
+nivel = 56
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_jb2cd"]
+script = ExtResource("9_bchy7")
+nivel = 64
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_c4sk8"]
+script = ExtResource("9_bchy7")
+nivel = 72
+moveID = 575
+
+[resource]
+script = ExtResource("10_vdkpg")
+id = 1414
+baseHP = 88
+baseAttack = 75
+baseDefense = 66
+baseSpeed = 106
+baseSpAttack = 130
+baseSpDefense = 90
+types = Array[int]([4, 15])
+catchRate = 3
+expYield = 278
+evYieldSpAttack = 3
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([305, 0, 119])
+categoryName = "Retainer"
+speciesName = "Munkidori"
+cryID = ExtResource("3_qm3pv")
+natDexNum = 1414
+height = 1.0
+weight = 12.2
+description = "The chain is made from toxins that
+enhance capabilities. It stimulated
+Munkidori's brain and caused the
+Pokémon's psychic powers to bloom."
+bodyColor = 4
+frontNormal = ExtResource("6_apnjx")
+frontShiny = ExtResource("7_n65k0")
+backNormal = ExtResource("1_5xjey")
+backShiny = ExtResource("2_8y5un")
+icon = ExtResource("8_oxaog")
+frontPicYOffset = 5
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_bchy7")]([SubResource("Resource_yooql"), SubResource("Resource_1j6uy"), SubResource("Resource_vrndd"), SubResource("Resource_ih0ff"), SubResource("Resource_mfvum"), SubResource("Resource_tyou5"), SubResource("Resource_ear1w"), SubResource("Resource_yun0p"), SubResource("Resource_dh7mr"), SubResource("Resource_rudod"), SubResource("Resource_7k4u0"), SubResource("Resource_jb2cd"), SubResource("Resource_c4sk8")])
+isSubLegendary = true

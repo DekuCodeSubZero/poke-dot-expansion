@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlos8bl1co5qm"]
+
+[ext_resource type="Texture2D" uid="uid://d4ftwr2wjytk1" path="res://graphics/pokemon/dartrix/back.png" id="1_cuavh"]
+[ext_resource type="Texture2D" uid="uid://c7i5nslrjm3lt" path="res://graphics/pokemon/dartrix/back_shiny.png" id="2_lg6al"]
+[ext_resource type="AudioStream" uid="uid://28ya3ll7j0pi" path="res://sfx/se/cries/dartrix.wav" id="3_kc4yu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cd8ws"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t6vm8"]
+[ext_resource type="Texture2D" uid="uid://beqy22cfw0ncw" path="res://graphics/pokemon/dartrix/front.png" id="6_ivpie"]
+[ext_resource type="Texture2D" uid="uid://y87e4xpr6k6" path="res://graphics/pokemon/dartrix/front_shiny.png" id="7_pj3cf"]
+[ext_resource type="Texture2D" uid="uid://biiy7bx6lhoex" path="res://graphics/pokemon/dartrix/icon.png" id="8_22dg1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ifigs"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mtdkv"]
+
+[sub_resource type="Resource" id="Resource_6f3vx"]
+script = ExtResource("4_cd8ws")
+metodo = 1
+param = 34
+especieDestino = 724
+
+[sub_resource type="Resource" id="Resource_djn3r"]
+script = ExtResource("4_cd8ws")
+metodo = 1
+param = 36
+especieDestino = 1008
+
+[sub_resource type="Resource" id="Resource_qa4ji"]
+script = ExtResource("9_ifigs")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_mebum"]
+script = ExtResource("9_ifigs")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_rniit"]
+script = ExtResource("9_ifigs")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_c65l0"]
+script = ExtResource("9_ifigs")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_21vuv"]
+script = ExtResource("9_ifigs")
+nivel = 9
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_dd0pw"]
+script = ExtResource("9_ifigs")
+nivel = 12
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_kogtt"]
+script = ExtResource("9_ifigs")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_1t8ch"]
+script = ExtResource("9_ifigs")
+nivel = 20
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_17h1k"]
+script = ExtResource("9_ifigs")
+nivel = 25
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_kn5wk"]
+script = ExtResource("9_ifigs")
+nivel = 30
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_kj12m"]
+script = ExtResource("9_ifigs")
+nivel = 35
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_pmia8"]
+script = ExtResource("9_ifigs")
+nivel = 40
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_n8w4g"]
+script = ExtResource("9_ifigs")
+nivel = 45
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_6kpbp"]
+script = ExtResource("9_ifigs")
+nivel = 50
+moveID = 413
+
+[resource]
+script = ExtResource("10_mtdkv")
+id = 723
+baseHP = 78
+baseAttack = 75
+baseDefense = 75
+baseSpeed = 52
+baseSpAttack = 70
+baseSpDefense = 70
+types = Array[int]([13, 3])
+catchRate = 45
+expYield = 147
+evYieldHP = 2
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([65, 0, 203])
+categoryName = "Blade Quill"
+speciesName = "Dartrix"
+cryID = ExtResource("3_kc4yu")
+natDexNum = 723
+height = 0.7
+weight = 16.0
+description = "A bit of a dandy, it spends its free time
+preening its wings. Its preoccupation
+with any dirt on its plumage can leave
+it unable to battle."
+bodyColor = 5
+frontNormal = ExtResource("6_ivpie")
+frontShiny = ExtResource("7_pj3cf")
+backNormal = ExtResource("1_cuavh")
+backShiny = ExtResource("2_lg6al")
+icon = ExtResource("8_22dg1")
+frontPicYOffset = 8
+backPicYOffset = 4
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_ifigs")]([SubResource("Resource_qa4ji"), SubResource("Resource_mebum"), SubResource("Resource_rniit"), SubResource("Resource_c65l0"), SubResource("Resource_21vuv"), SubResource("Resource_dd0pw"), SubResource("Resource_kogtt"), SubResource("Resource_1t8ch"), SubResource("Resource_17h1k"), SubResource("Resource_kn5wk"), SubResource("Resource_kj12m"), SubResource("Resource_pmia8"), SubResource("Resource_n8w4g"), SubResource("Resource_6kpbp")])
+evolutions = Array[ExtResource("4_cd8ws")]([SubResource("Resource_6f3vx"), SubResource("Resource_djn3r")])

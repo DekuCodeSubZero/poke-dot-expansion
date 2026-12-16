@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fskgx1qikk4f"]
+
+[ext_resource type="Texture2D" uid="uid://btmj7y6x4lcpj" path="res://graphics/pokemon/pawniard/back.png" id="1_kedbt"]
+[ext_resource type="Texture2D" uid="uid://bn3sqqmuspd8h" path="res://graphics/pokemon/pawniard/back_shiny.png" id="2_nlyu8"]
+[ext_resource type="AudioStream" uid="uid://d3d54hw576te3" path="res://sfx/se/cries/pawniard.wav" id="3_10nqc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ri78g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k62bb"]
+[ext_resource type="Texture2D" uid="uid://dohqlojiw8jhq" path="res://graphics/pokemon/pawniard/front.png" id="6_4mhkk"]
+[ext_resource type="Texture2D" uid="uid://d1mgn2j83mxy1" path="res://graphics/pokemon/pawniard/front_shiny.png" id="7_ae3l6"]
+[ext_resource type="Texture2D" uid="uid://cvlvndk3j7gfa" path="res://graphics/pokemon/pawniard/icon.png" id="8_2yqmv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fonjw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5nqbd"]
+
+[sub_resource type="Resource" id="Resource_nd6f3"]
+script = ExtResource("4_ri78g")
+metodo = 1
+param = 52
+especieDestino = 625
+
+[sub_resource type="Resource" id="Resource_s6328"]
+script = ExtResource("9_fonjw")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_4kmxt"]
+script = ExtResource("9_fonjw")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_doij0"]
+script = ExtResource("9_fonjw")
+nivel = 5
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_tdiyw"]
+script = ExtResource("9_fonjw")
+nivel = 10
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_nu1wk"]
+script = ExtResource("9_fonjw")
+nivel = 15
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_0n6eg"]
+script = ExtResource("9_fonjw")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_y4f04"]
+script = ExtResource("9_fonjw")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_s0mgx"]
+script = ExtResource("9_fonjw")
+nivel = 30
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_rpqg5"]
+script = ExtResource("9_fonjw")
+nivel = 35
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_pycac"]
+script = ExtResource("9_fonjw")
+nivel = 40
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_qe17h"]
+script = ExtResource("9_fonjw")
+nivel = 45
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ebysu"]
+script = ExtResource("9_fonjw")
+nivel = 50
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_403p1"]
+script = ExtResource("9_fonjw")
+nivel = 55
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_fvob8"]
+script = ExtResource("9_fonjw")
+nivel = 60
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_f1s4q"]
+script = ExtResource("9_fonjw")
+nivel = 65
+moveID = 12
+
+[resource]
+script = ExtResource("10_5nqbd")
+id = 624
+baseHP = 45
+baseAttack = 85
+baseDefense = 70
+baseSpeed = 60
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([18, 9])
+catchRate = 120
+expYield = 68
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([128, 39, 46])
+categoryName = "Sharp Blade"
+speciesName = "Pawniard"
+cryID = ExtResource("3_10nqc")
+natDexNum = 624
+height = 0.5
+weight = 10.2
+description = "Ignoring their injuries, groups attack by
+sinking the blades that cover their bodies
+into their prey. If battling dulls them, it
+sharpens them on stones by the river."
+frontNormal = ExtResource("6_4mhkk")
+frontShiny = ExtResource("7_ae3l6")
+backNormal = ExtResource("1_kedbt")
+backShiny = ExtResource("2_nlyu8")
+icon = ExtResource("8_2yqmv")
+frontPicYOffset = 10
+backPicYOffset = 10
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_fonjw")]([SubResource("Resource_s6328"), SubResource("Resource_4kmxt"), SubResource("Resource_doij0"), SubResource("Resource_tdiyw"), SubResource("Resource_nu1wk"), SubResource("Resource_0n6eg"), SubResource("Resource_y4f04"), SubResource("Resource_s0mgx"), SubResource("Resource_rpqg5"), SubResource("Resource_pycac"), SubResource("Resource_qe17h"), SubResource("Resource_ebysu"), SubResource("Resource_403p1"), SubResource("Resource_fvob8"), SubResource("Resource_f1s4q")])
+evolutions = Array[ExtResource("4_ri78g")]([SubResource("Resource_nd6f3")])

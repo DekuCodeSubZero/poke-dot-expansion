@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6gq4lhpbnn0w"]
+
+[ext_resource type="Texture2D" uid="uid://dkppr30dvbxvm" path="res://graphics/pokemon/zoroark/hisui/back.png" id="1_ax6gx"]
+[ext_resource type="Texture2D" uid="uid://k0dl1k8imuu" path="res://graphics/pokemon/zoroark/hisui/back_shiny.png" id="2_ftqnd"]
+[ext_resource type="AudioStream" uid="uid://ctjp6wf0rvg1r" path="res://sfx/se/cries/zoroark.wav" id="3_t7puv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ktjhv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s0vfo"]
+[ext_resource type="Texture2D" uid="uid://4imdsy4belna" path="res://graphics/pokemon/zoroark/hisui/front.png" id="6_eqfde"]
+[ext_resource type="Texture2D" uid="uid://cohk0hgxoeuwg" path="res://graphics/pokemon/zoroark/hisui/front_shiny.png" id="7_tmvsa"]
+[ext_resource type="Texture2D" uid="uid://cwpsyylycwg7q" path="res://graphics/pokemon/zoroark/hisui/icon.png" id="8_845ks"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8tl2h"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ma7tt"]
+
+[sub_resource type="Resource" id="Resource_oiuag"]
+script = ExtResource("9_8tl2h")
+nivel = 0
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_he0ld"]
+script = ExtResource("9_8tl2h")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_ga140"]
+script = ExtResource("9_8tl2h")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_p0i75"]
+script = ExtResource("9_8tl2h")
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_eed8h"]
+script = ExtResource("9_8tl2h")
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_8j11b"]
+script = ExtResource("9_8tl2h")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_0lcsq"]
+script = ExtResource("9_8tl2h")
+nivel = 12
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_7lae7"]
+script = ExtResource("9_8tl2h")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_2b4pe"]
+script = ExtResource("9_8tl2h")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_18tlk"]
+script = ExtResource("9_8tl2h")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_i5csx"]
+script = ExtResource("9_8tl2h")
+nivel = 28
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_tixxr"]
+script = ExtResource("9_8tl2h")
+nivel = 34
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ybamn"]
+script = ExtResource("9_8tl2h")
+nivel = 40
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_l4lca"]
+script = ExtResource("9_8tl2h")
+nivel = 46
+moveID = 769
+
+[sub_resource type="Resource" id="Resource_ya7y5"]
+script = ExtResource("9_8tl2h")
+nivel = 52
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_rmtba"]
+script = ExtResource("9_8tl2h")
+nivel = 58
+moveID = 492
+
+[resource]
+script = ExtResource("10_ma7tt")
+id = 1003
+baseHP = 55
+baseAttack = 100
+baseDefense = 60
+baseSpeed = 110
+baseSpAttack = 125
+baseSpDefense = 60
+types = Array[int]([1, 8])
+catchRate = 45
+expYield = 179
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([149, 0, 0])
+categoryName = "Baneful Fox"
+speciesName = "Zoroark"
+cryID = ExtResource("3_t7puv")
+natDexNum = 571
+height = 1.6
+weight = 73.0
+description = "Heedless of its own safety,
+Zoroark attacks its nemeses with a bitter
+energy so intense, it lacerates
+Zoroark's own body."
+bodyColor = 7
+frontNormal = ExtResource("6_eqfde")
+frontShiny = ExtResource("7_tmvsa")
+backNormal = ExtResource("1_ax6gx")
+backShiny = ExtResource("2_ftqnd")
+icon = ExtResource("8_845ks")
+frontPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_8tl2h")]([SubResource("Resource_oiuag"), SubResource("Resource_he0ld"), SubResource("Resource_ga140"), SubResource("Resource_p0i75"), SubResource("Resource_eed8h"), SubResource("Resource_8j11b"), SubResource("Resource_0lcsq"), SubResource("Resource_7lae7"), SubResource("Resource_2b4pe"), SubResource("Resource_18tlk"), SubResource("Resource_i5csx"), SubResource("Resource_tixxr"), SubResource("Resource_ybamn"), SubResource("Resource_l4lca"), SubResource("Resource_ya7y5"), SubResource("Resource_rmtba")])
+formSpeciesIDTable = Array[int]([571, 1003])
+isHisuianForm = true

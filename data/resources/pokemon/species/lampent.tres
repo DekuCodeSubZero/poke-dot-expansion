@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfrtrtobvs66f"]
+
+[ext_resource type="Texture2D" uid="uid://bomxl174s4j04" path="res://graphics/pokemon/lampent/back.png" id="1_sbc5u"]
+[ext_resource type="Texture2D" uid="uid://cdv6yu21u86wi" path="res://graphics/pokemon/lampent/back_shiny.png" id="2_0bqtg"]
+[ext_resource type="AudioStream" uid="uid://cff7esok7kod2" path="res://sfx/se/cries/lampent.wav" id="3_vq2jr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sm06h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ovnpw"]
+[ext_resource type="Texture2D" uid="uid://bptgjrqp2c6tt" path="res://graphics/pokemon/lampent/front.png" id="6_v4qk8"]
+[ext_resource type="Texture2D" uid="uid://c2re815e1g3w" path="res://graphics/pokemon/lampent/front_shiny.png" id="7_axin0"]
+[ext_resource type="Texture2D" uid="uid://bb1l08kx7jwij" path="res://graphics/pokemon/lampent/icon.png" id="8_2cr6i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m2vp3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_uyfsu"]
+
+[sub_resource type="Resource" id="Resource_e2a43"]
+script = ExtResource("4_sm06h")
+metodo = 3
+param = 219
+especieDestino = 609
+
+[sub_resource type="Resource" id="Resource_ntrye"]
+script = ExtResource("9_m2vp3")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_dsrbg"]
+script = ExtResource("9_m2vp3")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_bqs4u"]
+script = ExtResource("9_m2vp3")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_5h3tq"]
+script = ExtResource("9_m2vp3")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_q6tal"]
+script = ExtResource("9_m2vp3")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_qjgtp"]
+script = ExtResource("9_m2vp3")
+nivel = 16
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_4vlx4"]
+script = ExtResource("9_m2vp3")
+nivel = 20
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_oaymg"]
+script = ExtResource("9_m2vp3")
+nivel = 24
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_wt3nm"]
+script = ExtResource("9_m2vp3")
+nivel = 28
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_xpt4f"]
+script = ExtResource("9_m2vp3")
+nivel = 32
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_4egvg"]
+script = ExtResource("9_m2vp3")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_bk00y"]
+script = ExtResource("9_m2vp3")
+nivel = 40
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_cjvb3"]
+script = ExtResource("9_m2vp3")
+nivel = 46
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_otp5j"]
+script = ExtResource("9_m2vp3")
+nivel = 52
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_h3dya"]
+script = ExtResource("9_m2vp3")
+nivel = 58
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_m2o7v"]
+script = ExtResource("9_m2vp3")
+nivel = 64
+moveID = 262
+
+[resource]
+script = ExtResource("10_uyfsu")
+id = 608
+baseHP = 60
+baseAttack = 40
+baseDefense = 60
+baseSpeed = 55
+baseSpAttack = 95
+baseSpDefense = 60
+types = Array[int]([8, 11])
+catchRate = 90
+expYield = 130
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([18, 49, 151])
+categoryName = "Lamp"
+speciesName = "Lampent"
+cryID = ExtResource("3_vq2jr")
+natDexNum = 608
+height = 0.6
+weight = 13.0
+description = "This ominous Pokémon is feared.
+Through cities it wanders, searching
+for the spirits of the fallen. The spirits
+it absorbs fuel its baleful fire."
+bodyColor = 4
+frontNormal = ExtResource("6_v4qk8")
+frontShiny = ExtResource("7_axin0")
+backNormal = ExtResource("1_sbc5u")
+backShiny = ExtResource("2_0bqtg")
+icon = ExtResource("8_2cr6i")
+frontPicYOffset = 8
+backPicYOffset = 12
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_m2vp3")]([SubResource("Resource_ntrye"), SubResource("Resource_dsrbg"), SubResource("Resource_bqs4u"), SubResource("Resource_5h3tq"), SubResource("Resource_q6tal"), SubResource("Resource_qjgtp"), SubResource("Resource_4vlx4"), SubResource("Resource_oaymg"), SubResource("Resource_wt3nm"), SubResource("Resource_xpt4f"), SubResource("Resource_4egvg"), SubResource("Resource_bk00y"), SubResource("Resource_cjvb3"), SubResource("Resource_otp5j"), SubResource("Resource_h3dya"), SubResource("Resource_m2o7v")])
+evolutions = Array[ExtResource("4_sm06h")]([SubResource("Resource_e2a43")])

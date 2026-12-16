@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b7cl7u5ywis4f"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_eurku"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_8syc5"]
+
+[sub_resource type="Resource" id="Resource_goa1u"]
+script = ExtResource("1_eurku")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_8syc5")
+id = 182
+moveName = "Protect"
+description = "Evades attack, but may fail
+if used in succession."
+effect = 59
+type = 1
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+priority = 4
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+validApprenticeMove = true
+protectMethod = 1
+additionalEffects = Array[ExtResource("1_eurku")]([SubResource("Resource_goa1u")])

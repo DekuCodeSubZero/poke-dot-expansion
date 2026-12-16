@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bijxs7kpqsts6"]
+
+[ext_resource type="Texture2D" uid="uid://dptf6tds32kxl" path="res://graphics/pokemon/axew/back.png" id="1_q6x78"]
+[ext_resource type="Texture2D" uid="uid://de0hk7fjj40r3" path="res://graphics/pokemon/axew/back_shiny.png" id="2_pe3xg"]
+[ext_resource type="AudioStream" uid="uid://kskqnsjddo5f" path="res://sfx/se/cries/axew.wav" id="3_fod11"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ok8wp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sjole"]
+[ext_resource type="Texture2D" uid="uid://bv0t5v2d5xdcj" path="res://graphics/pokemon/axew/front.png" id="6_jgkif"]
+[ext_resource type="Texture2D" uid="uid://dg4pmrixk3025" path="res://graphics/pokemon/axew/front_shiny.png" id="7_v1svv"]
+[ext_resource type="Texture2D" uid="uid://bxlyv1two6547" path="res://graphics/pokemon/axew/icon.png" id="8_sl47d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s363d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t5njj"]
+
+[sub_resource type="Resource" id="Resource_aj6jp"]
+script = ExtResource("4_ok8wp")
+metodo = 1
+param = 38
+especieDestino = 611
+
+[sub_resource type="Resource" id="Resource_e74cc"]
+script = ExtResource("9_s363d")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_o30n1"]
+script = ExtResource("9_s363d")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_c7cjn"]
+script = ExtResource("9_s363d")
+nivel = 3
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_f6pgs"]
+script = ExtResource("9_s363d")
+nivel = 6
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_i3bx5"]
+script = ExtResource("9_s363d")
+nivel = 9
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ohyq5"]
+script = ExtResource("9_s363d")
+nivel = 12
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_d2cpn"]
+script = ExtResource("9_s363d")
+nivel = 15
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_gd3hc"]
+script = ExtResource("9_s363d")
+nivel = 18
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_f1l3w"]
+script = ExtResource("9_s363d")
+nivel = 21
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_uy367"]
+script = ExtResource("9_s363d")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_kx4q7"]
+script = ExtResource("9_s363d")
+nivel = 27
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_5thev"]
+script = ExtResource("9_s363d")
+nivel = 30
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_pxxh6"]
+script = ExtResource("9_s363d")
+nivel = 33
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_227pl"]
+script = ExtResource("9_s363d")
+nivel = 36
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_bwna3"]
+script = ExtResource("9_s363d")
+nivel = 39
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_0jdg8"]
+script = ExtResource("9_s363d")
+nivel = 42
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_ga4wa"]
+script = ExtResource("9_s363d")
+nivel = 45
+moveID = 12
+
+[sub_resource type="Resource" id="Resource_yqawq"]
+script = ExtResource("9_s363d")
+nivel = 48
+moveID = 416
+
+[resource]
+script = ExtResource("10_t5njj")
+id = 610
+baseHP = 46
+baseAttack = 87
+baseDefense = 60
+baseSpeed = 57
+baseSpAttack = 30
+baseSpDefense = 40
+types = Array[int]([17, 17])
+catchRate = 75
+expYield = 64
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([79, 104, 127])
+categoryName = "Tusk"
+speciesName = "Axew"
+cryID = ExtResource("3_fod11")
+natDexNum = 610
+height = 0.6
+weight = 18.0
+description = "They mark their territory by leaving
+gashes in trees with their tusks. If a
+tusk breaks, a new one grows in quickly,
+harder and sturdier than the last."
+bodyColor = 3
+frontNormal = ExtResource("6_jgkif")
+frontShiny = ExtResource("7_v1svv")
+backNormal = ExtResource("1_q6x78")
+backShiny = ExtResource("2_pe3xg")
+icon = ExtResource("8_sl47d")
+frontPicYOffset = 12
+backPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_s363d")]([SubResource("Resource_e74cc"), SubResource("Resource_o30n1"), SubResource("Resource_c7cjn"), SubResource("Resource_f6pgs"), SubResource("Resource_i3bx5"), SubResource("Resource_ohyq5"), SubResource("Resource_d2cpn"), SubResource("Resource_gd3hc"), SubResource("Resource_f1l3w"), SubResource("Resource_uy367"), SubResource("Resource_kx4q7"), SubResource("Resource_5thev"), SubResource("Resource_pxxh6"), SubResource("Resource_227pl"), SubResource("Resource_bwna3"), SubResource("Resource_0jdg8"), SubResource("Resource_ga4wa"), SubResource("Resource_yqawq")])
+evolutions = Array[ExtResource("4_ok8wp")]([SubResource("Resource_aj6jp")])

@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://knwri4ebmo3g"]
+
+[ext_resource type="Texture2D" uid="uid://urtmbwdg7344" path="res://graphics/pokemon/phantump/back.png" id="1_jtmpq"]
+[ext_resource type="Texture2D" uid="uid://b5hgfliemnd8t" path="res://graphics/pokemon/phantump/back_shiny.png" id="2_330k6"]
+[ext_resource type="AudioStream" uid="uid://bduhtrvpv0xe3" path="res://sfx/se/cries/phantump.wav" id="3_22n68"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2hauc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d87lv"]
+[ext_resource type="Texture2D" uid="uid://wvw3cyryo6ae" path="res://graphics/pokemon/phantump/front.png" id="6_utx57"]
+[ext_resource type="Texture2D" uid="uid://celi578j7h8yq" path="res://graphics/pokemon/phantump/front_shiny.png" id="7_xbx3s"]
+[ext_resource type="Texture2D" uid="uid://bvnd8m3y006vx" path="res://graphics/pokemon/phantump/icon.png" id="8_ihgvv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vdhh1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_a5htl"]
+
+[sub_resource type="Resource" id="Resource_2wvq8"]
+script = ExtResource("4_2hauc")
+metodo = 2
+especieDestino = 709
+
+[sub_resource type="Resource" id="Resource_4yy55"]
+script = ExtResource("4_2hauc")
+metodo = 3
+param = 796
+especieDestino = 709
+
+[sub_resource type="Resource" id="Resource_8vcap"]
+script = ExtResource("9_vdhh1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bbuln"]
+script = ExtResource("9_vdhh1")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_hyo3q"]
+script = ExtResource("9_vdhh1")
+nivel = 4
+moveID = 713
+
+[sub_resource type="Resource" id="Resource_lwuv6"]
+script = ExtResource("9_vdhh1")
+nivel = 8
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_45nuc"]
+script = ExtResource("9_vdhh1")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_3rrtl"]
+script = ExtResource("9_vdhh1")
+nivel = 16
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_mqyfc"]
+script = ExtResource("9_vdhh1")
+nivel = 20
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_myh3k"]
+script = ExtResource("9_vdhh1")
+nivel = 24
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_jyttr"]
+script = ExtResource("9_vdhh1")
+nivel = 28
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_7fm46"]
+script = ExtResource("9_vdhh1")
+nivel = 32
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_1raky"]
+script = ExtResource("9_vdhh1")
+nivel = 36
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_m6y13"]
+script = ExtResource("9_vdhh1")
+nivel = 40
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_qbtqj"]
+script = ExtResource("9_vdhh1")
+nivel = 44
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_jpwtb"]
+script = ExtResource("9_vdhh1")
+nivel = 48
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_66ihh"]
+script = ExtResource("9_vdhh1")
+nivel = 52
+moveID = 571
+
+[resource]
+script = ExtResource("10_a5htl")
+id = 708
+baseHP = 43
+baseAttack = 70
+baseDefense = 48
+baseSpeed = 38
+baseSpAttack = 50
+baseSpDefense = 60
+types = Array[int]([8, 13])
+catchRate = 120
+expYield = 62
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 11])
+abilities = Array[int]([30, 119, 139])
+categoryName = "Stump"
+speciesName = "Phantump"
+cryID = ExtResource("3_22n68")
+natDexNum = 708
+height = 0.4
+weight = 7.0
+description = "According to legend, medicine to cure
+any illness can be made by plucking the
+green leaves on its head, brewing them,
+and boiling down the liquid."
+bodyColor = 5
+frontNormal = ExtResource("6_utx57")
+frontShiny = ExtResource("7_xbx3s")
+backNormal = ExtResource("1_jtmpq")
+backShiny = ExtResource("2_330k6")
+icon = ExtResource("8_ihgvv")
+frontPicYOffset = 11
+backPicYOffset = 9
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_vdhh1")]([SubResource("Resource_8vcap"), SubResource("Resource_bbuln"), SubResource("Resource_hyo3q"), SubResource("Resource_lwuv6"), SubResource("Resource_45nuc"), SubResource("Resource_3rrtl"), SubResource("Resource_mqyfc"), SubResource("Resource_myh3k"), SubResource("Resource_jyttr"), SubResource("Resource_7fm46"), SubResource("Resource_1raky"), SubResource("Resource_m6y13"), SubResource("Resource_qbtqj"), SubResource("Resource_jpwtb"), SubResource("Resource_66ihh")])
+evolutions = Array[ExtResource("4_2hauc")]([SubResource("Resource_2wvq8"), SubResource("Resource_4yy55")])

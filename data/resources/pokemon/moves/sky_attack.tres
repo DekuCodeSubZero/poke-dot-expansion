@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cr0was3fful88"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_pla83"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_prrot"]
+
+[sub_resource type="Resource" id="Resource_imq8j"]
+script = ExtResource("1_pla83")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_prrot")
+id = 143
+moveName = "Sky Attack"
+description = "2-turn move. May flinch and
+has a high critical-hit rate."
+effect = 28
+type = 3
+power = 140
+accuracy = 90
+criticalHitStage = 9
+sleepTalkBanned = true
+instructBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_pla83")]([SubResource("Resource_imq8j")])

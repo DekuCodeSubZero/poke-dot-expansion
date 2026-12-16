@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://1ay73kayntp2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2j52r"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_sqcfd"]
+
+[sub_resource type="Resource" id="Resource_pfuqd"]
+script = ExtResource("1_2j52r")
+moveEffect = 15
+stageAtk = 2
+stageSpAtk = 2
+
+[resource]
+script = ExtResource("2_sqcfd")
+id = 705
+moveName = "Decorate"
+description = "The user sharply raises the
+target's Attack and Sp. Atk."
+effect = 2
+type = 19
+category = 3
+accuracy = 0
+pp = 15
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_2j52r")]([SubResource("Resource_pfuqd")])

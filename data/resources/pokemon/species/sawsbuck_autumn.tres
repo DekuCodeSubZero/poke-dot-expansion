@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dtm2mur1ew7th"]
+
+[ext_resource type="Texture2D" uid="uid://dkof2axas7l70" path="res://graphics/pokemon/sawsbuck/autumn/back.png" id="1_8hd4a"]
+[ext_resource type="Texture2D" uid="uid://vtoffps53o6r" path="res://graphics/pokemon/sawsbuck/autumn/back_shiny.png" id="2_usuf7"]
+[ext_resource type="AudioStream" uid="uid://jf4v4ae6mr1w" path="res://sfx/se/cries/sawsbuck.wav" id="3_mt6p8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tugil"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m1pia"]
+[ext_resource type="Texture2D" uid="uid://cuapamp1piqfm" path="res://graphics/pokemon/sawsbuck/autumn/front.png" id="6_7edyf"]
+[ext_resource type="Texture2D" uid="uid://bcc7xokgegxoo" path="res://graphics/pokemon/sawsbuck/autumn/front_shiny.png" id="7_8yrcd"]
+[ext_resource type="Texture2D" uid="uid://dl1y7uu521eki" path="res://graphics/pokemon/sawsbuck/autumn/icon.png" id="8_fbseu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5rdvr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_uqehc"]
+
+[sub_resource type="Resource" id="Resource_c0s2v"]
+script = ExtResource("9_5rdvr")
+nivel = 0
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_wyyis"]
+script = ExtResource("9_5rdvr")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_cjjpu"]
+script = ExtResource("9_5rdvr")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_nw1k1"]
+script = ExtResource("9_5rdvr")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_yilsb"]
+script = ExtResource("9_5rdvr")
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_3xq8r"]
+script = ExtResource("9_5rdvr")
+nivel = 10
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_x2bm1"]
+script = ExtResource("9_5rdvr")
+nivel = 13
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_is3pl"]
+script = ExtResource("9_5rdvr")
+nivel = 16
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_rdoph"]
+script = ExtResource("9_5rdvr")
+nivel = 20
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_1ac0e"]
+script = ExtResource("9_5rdvr")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_jn7dd"]
+script = ExtResource("9_5rdvr")
+nivel = 28
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_nm6aw"]
+script = ExtResource("9_5rdvr")
+nivel = 36
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_xeh2u"]
+script = ExtResource("9_5rdvr")
+nivel = 44
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_2ml2d"]
+script = ExtResource("9_5rdvr")
+nivel = 52
+moveID = 76
+
+[resource]
+script = ExtResource("10_uqehc")
+id = 1098
+baseHP = 80
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 95
+baseSpAttack = 60
+baseSpDefense = 70
+types = Array[int]([1, 13])
+catchRate = 75
+expYield = 166
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([34, 157, 32])
+categoryName = "Season"
+speciesName = "Sawsbuck"
+cryID = ExtResource("3_mt6p8")
+natDexNum = 586
+height = 1.9
+weight = 92.5
+description = "Sawsbuck in their Autumn Form are
+known for having very short
+tempers. The males fight each other
+incessantly."
+bodyColor = 5
+frontNormal = ExtResource("6_7edyf")
+frontShiny = ExtResource("7_8yrcd")
+backNormal = ExtResource("1_8hd4a")
+backShiny = ExtResource("2_usuf7")
+icon = ExtResource("8_fbseu")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_5rdvr")]([SubResource("Resource_c0s2v"), SubResource("Resource_wyyis"), SubResource("Resource_cjjpu"), SubResource("Resource_nw1k1"), SubResource("Resource_yilsb"), SubResource("Resource_3xq8r"), SubResource("Resource_x2bm1"), SubResource("Resource_is3pl"), SubResource("Resource_rdoph"), SubResource("Resource_1ac0e"), SubResource("Resource_jn7dd"), SubResource("Resource_nm6aw"), SubResource("Resource_xeh2u"), SubResource("Resource_2ml2d")])
+formSpeciesIDTable = Array[int]([586, 1097, 1098, 1099])

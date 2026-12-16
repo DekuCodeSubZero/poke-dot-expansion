@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c06n727jpii14"]
+
+[ext_resource type="Texture2D" uid="uid://c05svxwm5uo7w" path="res://graphics/pokemon/pecharunt/back.png" id="1_h0w01"]
+[ext_resource type="Texture2D" uid="uid://d4i76bqrj4dr2" path="res://graphics/pokemon/pecharunt/back_shiny.png" id="2_2sxqm"]
+[ext_resource type="AudioStream" uid="uid://b8yrt6vvln7uy" path="res://sfx/se/cries/pecharunt.wav" id="3_iwlfy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qcth7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bbusw"]
+[ext_resource type="Texture2D" uid="uid://cdw1oidmx5vvo" path="res://graphics/pokemon/pecharunt/front.png" id="6_1rwp5"]
+[ext_resource type="Texture2D" uid="uid://cltha65ga3bos" path="res://graphics/pokemon/pecharunt/front_shiny.png" id="7_0olj1"]
+[ext_resource type="Texture2D" uid="uid://bsv62o1vlvgee" path="res://graphics/pokemon/pecharunt/icon.png" id="8_ymw6l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c8t1j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bjhhw"]
+
+[sub_resource type="Resource" id="Resource_mvpoh"]
+script = ExtResource("9_c8t1j")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_mfr8k"]
+script = ExtResource("9_c8t1j")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_1rrrd"]
+script = ExtResource("9_c8t1j")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_b2ral"]
+script = ExtResource("9_c8t1j")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_r4iwh"]
+script = ExtResource("9_c8t1j")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_5cxg6"]
+script = ExtResource("9_c8t1j")
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_31gon"]
+script = ExtResource("9_c8t1j")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_3eh0w"]
+script = ExtResource("9_c8t1j")
+nivel = 8
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_7u1wk"]
+script = ExtResource("9_c8t1j")
+nivel = 16
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_pijtf"]
+script = ExtResource("9_c8t1j")
+nivel = 24
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_sp1i6"]
+script = ExtResource("9_c8t1j")
+nivel = 32
+moveID = 575
+
+[sub_resource type="Resource" id="Resource_r6ywl"]
+script = ExtResource("9_c8t1j")
+nivel = 40
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ghbb0"]
+script = ExtResource("9_c8t1j")
+nivel = 48
+moveID = 847
+
+[sub_resource type="Resource" id="Resource_wvg41"]
+script = ExtResource("9_c8t1j")
+nivel = 56
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_ot1b2"]
+script = ExtResource("9_c8t1j")
+nivel = 64
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_h7htm"]
+script = ExtResource("9_c8t1j")
+nivel = 72
+moveID = 105
+
+[resource]
+script = ExtResource("10_bjhhw")
+id = 1434
+baseHP = 88
+baseAttack = 88
+baseDefense = 160
+baseSpeed = 88
+baseSpAttack = 88
+baseSpDefense = 88
+types = Array[int]([4, 8])
+catchRate = 3
+expYield = 300
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 20
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([310, 0, 0])
+categoryName = "Subjugation"
+speciesName = "Pecharunt"
+cryID = ExtResource("3_iwlfy")
+natDexNum = 1434
+height = 0.3
+weight = 0.3
+description = "It feeds others toxic mochi that
+draw out desires and capabilities.
+Those who eat the mochi fall under
+Pecharunt's control, chained to its will."
+bodyColor = 6
+frontNormal = ExtResource("6_1rwp5")
+frontShiny = ExtResource("7_0olj1")
+backNormal = ExtResource("1_h0w01")
+backShiny = ExtResource("2_2sxqm")
+icon = ExtResource("8_ymw6l")
+frontPicYOffset = 13
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_c8t1j")]([SubResource("Resource_mvpoh"), SubResource("Resource_mfr8k"), SubResource("Resource_1rrrd"), SubResource("Resource_b2ral"), SubResource("Resource_r4iwh"), SubResource("Resource_5cxg6"), SubResource("Resource_31gon"), SubResource("Resource_3eh0w"), SubResource("Resource_7u1wk"), SubResource("Resource_pijtf"), SubResource("Resource_sp1i6"), SubResource("Resource_r6ywl"), SubResource("Resource_ghbb0"), SubResource("Resource_wvg41"), SubResource("Resource_ot1b2"), SubResource("Resource_h7htm")])
+isMythical = true
+isFrontierBanned = true

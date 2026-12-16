@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2p3y6hij3ovs"]
+
+[ext_resource type="Texture2D" uid="uid://cpqsegrje3pds" path="res://graphics/pokemon/florges/back.png" id="1_812rh"]
+[ext_resource type="Texture2D" uid="uid://cto3f4um6ile6" path="res://graphics/pokemon/florges/back_shiny.png" id="2_vhkey"]
+[ext_resource type="AudioStream" uid="uid://7xmeiipr77f3" path="res://sfx/se/cries/florges.wav" id="3_evtap"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dixtt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rne83"]
+[ext_resource type="Texture2D" uid="uid://crb8bvj28i60r" path="res://graphics/pokemon/florges/front.png" id="6_dgo0l"]
+[ext_resource type="Texture2D" uid="uid://ssm1g4sm4ypu" path="res://graphics/pokemon/florges/front_shiny.png" id="7_brorf"]
+[ext_resource type="Texture2D" uid="uid://ce5iijsj1iort" path="res://graphics/pokemon/florges/icon.png" id="8_x3b4r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5s76c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8kldd"]
+
+[sub_resource type="Resource" id="Resource_k4xk7"]
+script = ExtResource("9_5s76c")
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_2qj4e"]
+script = ExtResource("9_5s76c")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_fkx2i"]
+script = ExtResource("9_5s76c")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_wqbcp"]
+script = ExtResource("9_5s76c")
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_yc5lt"]
+script = ExtResource("9_5s76c")
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_r26tk"]
+script = ExtResource("9_5s76c")
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_r2udb"]
+script = ExtResource("9_5s76c")
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_iat7f"]
+script = ExtResource("9_5s76c")
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_bkyc7"]
+script = ExtResource("9_5s76c")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_jc03e"]
+script = ExtResource("9_5s76c")
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_6rbw2"]
+script = ExtResource("9_5s76c")
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_tfj33"]
+script = ExtResource("9_5s76c")
+nivel = 5
+moveID = 585
+
+[resource]
+script = ExtResource("10_8kldd")
+id = 1142
+baseHP = 78
+baseAttack = 65
+baseDefense = 68
+baseSpeed = 75
+baseSpAttack = 112
+baseSpDefense = 154
+types = Array[int]([19, 19])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([166, 0, 180])
+categoryName = "Garden"
+speciesName = "Florges"
+cryID = ExtResource("3_evtap")
+natDexNum = 671
+height = 1.1
+weight = 10.0
+description = "This Pokémon battles by drawing
+forth the power of yellow flowers. It
+ruthlessly punishes anyone who
+tramples on flowering plants."
+bodyColor = 8
+frontNormal = ExtResource("6_dgo0l")
+frontShiny = ExtResource("7_brorf")
+backNormal = ExtResource("1_812rh")
+backShiny = ExtResource("2_vhkey")
+icon = ExtResource("8_x3b4r")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_5s76c")]([SubResource("Resource_k4xk7"), SubResource("Resource_2qj4e"), SubResource("Resource_fkx2i"), SubResource("Resource_wqbcp"), SubResource("Resource_yc5lt"), SubResource("Resource_r26tk"), SubResource("Resource_r2udb"), SubResource("Resource_iat7f"), SubResource("Resource_bkyc7"), SubResource("Resource_jc03e"), SubResource("Resource_6rbw2"), SubResource("Resource_tfj33")])
+formSpeciesIDTable = Array[int]([671, 1142, 1143, 1144, 1145])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bglw34g02b7qu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2sw4t"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_o604n"]
+
+[sub_resource type="Resource" id="Resource_sqmsu"]
+script = ExtResource("1_2sw4t")
+moveEffect = 37
+
+[resource]
+script = ExtResource("2_o604n")
+id = 496
+moveName = "Round"
+description = "A song that inflicts damage.
+Others can join in too."
+effect = 144
+type = 1
+category = 2
+power = 60
+pp = 15
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_2sw4t")]([SubResource("Resource_sqmsu")])

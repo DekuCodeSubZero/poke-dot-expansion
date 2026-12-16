@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cprdf5upwia2j"]
+
+[ext_resource type="Texture2D" uid="uid://dx761pkxfhw40" path="res://graphics/pokemon/finizen/back.png" id="1_clrn6"]
+[ext_resource type="Texture2D" uid="uid://dhxvgjv6xw03d" path="res://graphics/pokemon/finizen/back_shiny.png" id="2_txven"]
+[ext_resource type="AudioStream" uid="uid://dbnpva87m4f5v" path="res://sfx/se/cries/finizen.wav" id="3_5rx8s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cyyu0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t5msd"]
+[ext_resource type="Texture2D" uid="uid://bgid5rk6rwjq" path="res://graphics/pokemon/finizen/front.png" id="6_sitfy"]
+[ext_resource type="Texture2D" uid="uid://ddbipd2gl1pn5" path="res://graphics/pokemon/finizen/front_shiny.png" id="7_luom5"]
+[ext_resource type="Texture2D" uid="uid://c33vb47d2mbpa" path="res://graphics/pokemon/finizen/icon.png" id="8_ulx1w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qjmps"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2o7d5"]
+
+[sub_resource type="Resource" id="Resource_el3at"]
+script = ExtResource("4_cyyu0")
+metodo = 1
+param = 38
+especieDestino = 1352
+
+[sub_resource type="Resource" id="Resource_bjrpk"]
+script = ExtResource("9_qjmps")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_ymui0"]
+script = ExtResource("9_qjmps")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_37nte"]
+script = ExtResource("9_qjmps")
+nivel = 7
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_l4d7a"]
+script = ExtResource("9_qjmps")
+nivel = 10
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_x3mfi"]
+script = ExtResource("9_qjmps")
+nivel = 13
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_j6e7n"]
+script = ExtResource("9_qjmps")
+nivel = 17
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_83nld"]
+script = ExtResource("9_qjmps")
+nivel = 21
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_thovb"]
+script = ExtResource("9_qjmps")
+nivel = 25
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_4rx0j"]
+script = ExtResource("9_qjmps")
+nivel = 29
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_tqxa5"]
+script = ExtResource("9_qjmps")
+nivel = 34
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_58j5j"]
+script = ExtResource("9_qjmps")
+nivel = 39
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_fptvk"]
+script = ExtResource("9_qjmps")
+nivel = 44
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_xc5vi"]
+script = ExtResource("9_qjmps")
+nivel = 50
+moveID = 56
+
+[resource]
+script = ExtResource("10_2o7d5")
+id = 1351
+baseHP = 70
+baseAttack = 45
+baseDefense = 40
+baseSpeed = 75
+baseSpAttack = 45
+baseSpDefense = 40
+types = Array[int]([12, 12])
+catchRate = 200
+expYield = 63
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([5, 12])
+abilities = Array[int]([41, 0, 0])
+categoryName = "Dolphin"
+speciesName = "Finizen"
+cryID = ExtResource("3_5rx8s")
+natDexNum = 1351
+height = 1.3
+weight = 60.2
+description = "Its water ring is made from
+seawater mixed with a sticky fluid that
+Finizen secretes from its blowhole."
+bodyColor = 1
+frontNormal = ExtResource("6_sitfy")
+frontShiny = ExtResource("7_luom5")
+backNormal = ExtResource("1_clrn6")
+backShiny = ExtResource("2_txven")
+icon = ExtResource("8_ulx1w")
+frontPicYOffset = 7
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_qjmps")]([SubResource("Resource_bjrpk"), SubResource("Resource_ymui0"), SubResource("Resource_37nte"), SubResource("Resource_l4d7a"), SubResource("Resource_x3mfi"), SubResource("Resource_j6e7n"), SubResource("Resource_83nld"), SubResource("Resource_thovb"), SubResource("Resource_4rx0j"), SubResource("Resource_tqxa5"), SubResource("Resource_58j5j"), SubResource("Resource_fptvk"), SubResource("Resource_xc5vi")])
+evolutions = Array[ExtResource("4_cyyu0")]([SubResource("Resource_el3at")])

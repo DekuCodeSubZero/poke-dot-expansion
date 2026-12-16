@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ct8w0mywbl062"]
+
+[ext_resource type="Texture2D" uid="uid://c40tjtnak80fu" path="res://graphics/pokemon/vulpix/alola/back.png" id="1_b8lfc"]
+[ext_resource type="Texture2D" uid="uid://b2jjgcpbsv5um" path="res://graphics/pokemon/vulpix/alola/back_shiny.png" id="2_611wa"]
+[ext_resource type="AudioStream" uid="uid://g4pawmrm0dwb" path="res://sfx/se/cries/vulpix.wav" id="3_kuhg2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_okm37"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_405ds"]
+[ext_resource type="Texture2D" uid="uid://cmf60wot8btcg" path="res://graphics/pokemon/vulpix/alola/front.png" id="6_xhd22"]
+[ext_resource type="Texture2D" uid="uid://dduojtrevb0" path="res://graphics/pokemon/vulpix/alola/front_shiny.png" id="7_57n0s"]
+[ext_resource type="Texture2D" uid="uid://closvf5gfn78q" path="res://graphics/pokemon/vulpix/alola/icon.png" id="8_nj4qv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ohhvx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t3jim"]
+
+[sub_resource type="Resource" id="Resource_ctcgo"]
+script = ExtResource("4_okm37")
+metodo = 3
+param = 215
+especieDestino = 962
+
+[sub_resource type="Resource" id="Resource_adcnt"]
+script = ExtResource("9_ohhvx")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_3fnfy"]
+script = ExtResource("9_ohhvx")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_sxdyh"]
+script = ExtResource("9_ohhvx")
+nivel = 4
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_cmnmj"]
+script = ExtResource("9_ohhvx")
+nivel = 8
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_pewsq"]
+script = ExtResource("9_ohhvx")
+nivel = 12
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_wiior"]
+script = ExtResource("9_ohhvx")
+nivel = 16
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_bhaum"]
+script = ExtResource("9_ohhvx")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_uv8mt"]
+script = ExtResource("9_ohhvx")
+nivel = 24
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_bm4mn"]
+script = ExtResource("9_ohhvx")
+nivel = 28
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_wdutp"]
+script = ExtResource("9_ohhvx")
+nivel = 32
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_dlyh2"]
+script = ExtResource("9_ohhvx")
+nivel = 36
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_ywqvs"]
+script = ExtResource("9_ohhvx")
+nivel = 40
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_2oshp"]
+script = ExtResource("9_ohhvx")
+nivel = 44
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_da26e"]
+script = ExtResource("9_ohhvx")
+nivel = 48
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_uqkhw"]
+script = ExtResource("9_ohhvx")
+nivel = 52
+moveID = 59
+
+[resource]
+script = ExtResource("10_t3jim")
+id = 961
+baseHP = 38
+baseAttack = 41
+baseDefense = 40
+baseSpeed = 65
+baseSpAttack = 50
+baseSpDefense = 65
+types = Array[int]([16, 16])
+catchRate = 190
+expYield = 60
+evYieldSpeed = 1
+itemRare = 458
+genderRatio = 191
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([81, 0, 117])
+categoryName = "Fox"
+speciesName = "Vulpix"
+cryID = ExtResource("3_kuhg2")
+natDexNum = 37
+height = 0.6
+weight = 9.9
+description = "They live together in a skulk, helping
+one another. In hot weather, this Pokémon
+makes ice shards with its six tails and
+sprays them around to cool itself off."
+bodyColor = 1
+frontNormal = ExtResource("6_xhd22")
+frontShiny = ExtResource("7_57n0s")
+backNormal = ExtResource("1_b8lfc")
+backShiny = ExtResource("2_611wa")
+icon = ExtResource("8_nj4qv")
+frontPicYOffset = 10
+backPicYOffset = 5
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_ohhvx")]([SubResource("Resource_adcnt"), SubResource("Resource_3fnfy"), SubResource("Resource_sxdyh"), SubResource("Resource_cmnmj"), SubResource("Resource_pewsq"), SubResource("Resource_wiior"), SubResource("Resource_bhaum"), SubResource("Resource_uv8mt"), SubResource("Resource_bm4mn"), SubResource("Resource_wdutp"), SubResource("Resource_dlyh2"), SubResource("Resource_ywqvs"), SubResource("Resource_2oshp"), SubResource("Resource_da26e"), SubResource("Resource_uqkhw")])
+evolutions = Array[ExtResource("4_okm37")]([SubResource("Resource_ctcgo")])
+formSpeciesIDTable = Array[int]([37, 961])
+isAlolanForm = true

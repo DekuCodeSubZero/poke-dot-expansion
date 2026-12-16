@@ -1,0 +1,157 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0scdnocl86v3"]
+
+[ext_resource type="Texture2D" uid="uid://d23hua4ffuhad" path="res://graphics/pokemon/sceptile/mega/back.png" id="1_k64xv"]
+[ext_resource type="Texture2D" uid="uid://crssb0sssccds" path="res://graphics/pokemon/sceptile/mega/back_shiny.png" id="2_a8dtt"]
+[ext_resource type="AudioStream" uid="uid://hd67ct7u3pkf" path="res://sfx/se/cries/sceptile_mega.wav" id="3_ylo5q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5pwo1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oso07"]
+[ext_resource type="Texture2D" uid="uid://cxft01g7flndh" path="res://graphics/pokemon/sceptile/mega/front.png" id="6_o602p"]
+[ext_resource type="Texture2D" uid="uid://bbra38ox13th2" path="res://graphics/pokemon/sceptile/mega/front_shiny.png" id="7_307qo"]
+[ext_resource type="Texture2D" uid="uid://dww1vnofwm6l2" path="res://graphics/pokemon/sceptile/mega/icon.png" id="8_4hb0j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wt557"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t04p1"]
+
+[sub_resource type="Resource" id="Resource_754e8"]
+script = ExtResource("5_oso07")
+metodo = 14
+especieDestino = 927
+item = 313
+
+[sub_resource type="Resource" id="Resource_xedyc"]
+script = ExtResource("5_oso07")
+metodo = 5
+especieDestino = 254
+
+[sub_resource type="Resource" id="Resource_e1ajv"]
+script = ExtResource("5_oso07")
+metodo = 7
+especieDestino = 254
+
+[sub_resource type="Resource" id="Resource_yllbn"]
+script = ExtResource("9_wt557")
+nivel = 0
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_i18pf"]
+script = ExtResource("9_wt557")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_foiop"]
+script = ExtResource("9_wt557")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_oi7yb"]
+script = ExtResource("9_wt557")
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_7njhf"]
+script = ExtResource("9_wt557")
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_pg3bm"]
+script = ExtResource("9_wt557")
+moveID = 806
+
+[sub_resource type="Resource" id="Resource_d3nu8"]
+script = ExtResource("9_wt557")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_l5liu"]
+script = ExtResource("9_wt557")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5h3bw"]
+script = ExtResource("9_wt557")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_oj5rh"]
+script = ExtResource("9_wt557")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_wslhq"]
+script = ExtResource("9_wt557")
+nivel = 5
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_pp6e1"]
+script = ExtResource("9_wt557")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_5six1"]
+script = ExtResource("9_wt557")
+nivel = 15
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_w703a"]
+script = ExtResource("9_wt557")
+nivel = 20
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_q65q0"]
+script = ExtResource("9_wt557")
+nivel = 25
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_lbrne"]
+script = ExtResource("9_wt557")
+nivel = 30
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_rlxjv"]
+script = ExtResource("9_wt557")
+nivel = 35
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_tf1qs"]
+script = ExtResource("9_wt557")
+nivel = 42
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_hlyut"]
+script = ExtResource("9_wt557")
+nivel = 49
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_5s204"]
+script = ExtResource("9_wt557")
+nivel = 56
+moveID = 437
+
+[resource]
+script = ExtResource("10_t04p1")
+id = 927
+baseHP = 70
+baseAttack = 110
+baseDefense = 75
+baseSpeed = 145
+baseSpAttack = 145
+baseSpDefense = 85
+types = Array[int]([13, 17])
+catchRate = 45
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([31, 31, 31])
+categoryName = "Forest"
+speciesName = "Sceptile"
+cryID = ExtResource("3_ylo5q")
+natDexNum = 254
+height = 1.9
+weight = 55.2
+description = "Thanks to the power in its quick legs,
+Mega Sceptile can be on its opponent in a
+flash. It can cut off a portion of its tail
+to fire it like a missile at an opponent."
+bodyColor = 3
+frontNormal = ExtResource("6_o602p")
+frontShiny = ExtResource("7_307qo")
+backNormal = ExtResource("1_k64xv")
+backShiny = ExtResource("2_a8dtt")
+icon = ExtResource("8_4hb0j")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_wt557")]([SubResource("Resource_yllbn"), SubResource("Resource_i18pf"), SubResource("Resource_foiop"), SubResource("Resource_oi7yb"), SubResource("Resource_7njhf"), SubResource("Resource_pg3bm"), SubResource("Resource_d3nu8"), SubResource("Resource_l5liu"), SubResource("Resource_5h3bw"), SubResource("Resource_oj5rh"), SubResource("Resource_wslhq"), SubResource("Resource_pp6e1"), SubResource("Resource_5six1"), SubResource("Resource_w703a"), SubResource("Resource_q65q0"), SubResource("Resource_lbrne"), SubResource("Resource_rlxjv"), SubResource("Resource_tf1qs"), SubResource("Resource_hlyut"), SubResource("Resource_5s204")])
+formSpeciesIDTable = Array[int]([254, 927])
+formChangeTable = Array[ExtResource("5_oso07")]([SubResource("Resource_754e8"), SubResource("Resource_xedyc"), SubResource("Resource_e1ajv")])
+isMegaEvolution = true

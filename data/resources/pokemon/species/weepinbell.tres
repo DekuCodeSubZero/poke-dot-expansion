@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bfbqoeu6ydfx4"]
+
+[ext_resource type="Texture2D" uid="uid://vn2bxcmxeh13" path="res://graphics/pokemon/weepinbell/back.png" id="1_t0ce5"]
+[ext_resource type="Texture2D" uid="uid://2wb65diiqapn" path="res://graphics/pokemon/weepinbell/back_shiny.png" id="2_hinlu"]
+[ext_resource type="AudioStream" uid="uid://cvbxukqtl1vi3" path="res://sfx/se/cries/weepinbell.wav" id="3_hk1xe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b2ki8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2tyr1"]
+[ext_resource type="Texture2D" uid="uid://ch5bnubb2uuax" path="res://graphics/pokemon/weepinbell/front.png" id="6_clwqb"]
+[ext_resource type="Texture2D" uid="uid://dtk5fyqxttetx" path="res://graphics/pokemon/weepinbell/front_shiny.png" id="7_g2fjw"]
+[ext_resource type="Texture2D" uid="uid://cu1erq3wp8y0v" path="res://graphics/pokemon/weepinbell/icon.png" id="8_g872x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4s7co"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ieqm1"]
+
+[sub_resource type="Resource" id="Resource_s18fy"]
+script = ExtResource("4_b2ki8")
+metodo = 3
+param = 214
+especieDestino = 71
+
+[sub_resource type="Resource" id="Resource_pyi2q"]
+script = ExtResource("9_4s7co")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_ybyx0"]
+script = ExtResource("9_4s7co")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_ugexy"]
+script = ExtResource("9_4s7co")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_a5quc"]
+script = ExtResource("9_4s7co")
+nivel = 13
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_rc4nl"]
+script = ExtResource("9_4s7co")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_1ic84"]
+script = ExtResource("9_4s7co")
+nivel = 17
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_ik77v"]
+script = ExtResource("9_4s7co")
+nivel = 24
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_76334"]
+script = ExtResource("9_4s7co")
+nivel = 29
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_tkjtq"]
+script = ExtResource("9_4s7co")
+nivel = 32
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_8n0a4"]
+script = ExtResource("9_4s7co")
+nivel = 39
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_4yib7"]
+script = ExtResource("9_4s7co")
+nivel = 44
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_cftof"]
+script = ExtResource("9_4s7co")
+nivel = 47
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_cogmr"]
+script = ExtResource("9_4s7co")
+nivel = 54
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_nup2n"]
+script = ExtResource("9_4s7co")
+nivel = 58
+moveID = 438
+
+[resource]
+script = ExtResource("10_ieqm1")
+id = 70
+baseHP = 65
+baseAttack = 90
+baseDefense = 50
+baseSpeed = 55
+baseSpAttack = 85
+types = Array[int]([13, 4])
+catchRate = 120
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 82])
+categoryName = "Flycatcher"
+speciesName = "Weepinbell"
+cryID = ExtResource("3_hk1xe")
+natDexNum = 70
+height = 1.0
+weight = 6.4
+description = "At night, a Weepinbell hangs on to a tree
+branch with its hooked rear and sleeps.
+If it moves around in its sleep, it may
+wake up to find itself on the ground."
+bodyColor = 3
+frontNormal = ExtResource("6_clwqb")
+frontShiny = ExtResource("7_g2fjw")
+backNormal = ExtResource("1_t0ce5")
+backShiny = ExtResource("2_hinlu")
+icon = ExtResource("8_g872x")
+frontPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_4s7co")]([SubResource("Resource_pyi2q"), SubResource("Resource_ybyx0"), SubResource("Resource_ugexy"), SubResource("Resource_a5quc"), SubResource("Resource_rc4nl"), SubResource("Resource_1ic84"), SubResource("Resource_ik77v"), SubResource("Resource_76334"), SubResource("Resource_tkjtq"), SubResource("Resource_8n0a4"), SubResource("Resource_4yib7"), SubResource("Resource_cftof"), SubResource("Resource_cogmr"), SubResource("Resource_nup2n")])
+evolutions = Array[ExtResource("4_b2ki8")]([SubResource("Resource_s18fy")])

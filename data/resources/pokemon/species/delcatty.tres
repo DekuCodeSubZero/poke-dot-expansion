@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://f7hle6vmaxd3"]
+
+[ext_resource type="Texture2D" uid="uid://cl2irnhy50jap" path="res://graphics/pokemon/delcatty/back.png" id="1_ckx46"]
+[ext_resource type="Texture2D" uid="uid://x6ywwjbkhq08" path="res://graphics/pokemon/delcatty/back_shiny.png" id="2_ondfy"]
+[ext_resource type="AudioStream" uid="uid://chaw655xa678w" path="res://sfx/se/cries/delcatty.wav" id="3_1j7no"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_odlc1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gqj7t"]
+[ext_resource type="Texture2D" uid="uid://obxa483htqd8" path="res://graphics/pokemon/delcatty/front.png" id="6_2as2q"]
+[ext_resource type="Texture2D" uid="uid://crddc42qsdsht" path="res://graphics/pokemon/delcatty/front_shiny.png" id="7_hxy62"]
+[ext_resource type="Texture2D" uid="uid://c8ue7fy8dnml" path="res://graphics/pokemon/delcatty/icon.png" id="8_bk3ag"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y0qc3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ke8aj"]
+
+[sub_resource type="Resource" id="Resource_wpgtm"]
+script = ExtResource("9_y0qc3")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_hhr55"]
+script = ExtResource("9_y0qc3")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_wmmmv"]
+script = ExtResource("9_y0qc3")
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_8lv0i"]
+script = ExtResource("9_y0qc3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pmn3a"]
+script = ExtResource("9_y0qc3")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_74306"]
+script = ExtResource("9_y0qc3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_5syqr"]
+script = ExtResource("9_y0qc3")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_s6w15"]
+script = ExtResource("9_y0qc3")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_dksfi"]
+script = ExtResource("9_y0qc3")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_y2rpe"]
+script = ExtResource("9_y0qc3")
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_55uoo"]
+script = ExtResource("9_y0qc3")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_uykbg"]
+script = ExtResource("9_y0qc3")
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_gh3oo"]
+script = ExtResource("9_y0qc3")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_2d4b2"]
+script = ExtResource("9_y0qc3")
+moveID = 215
+
+[sub_resource type="Resource" id="Resource_ptnkw"]
+script = ExtResource("9_y0qc3")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_s34lj"]
+script = ExtResource("9_y0qc3")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_io67l"]
+script = ExtResource("9_y0qc3")
+moveID = 583
+
+[resource]
+script = ExtResource("10_ke8aj")
+id = 301
+baseHP = 70
+baseAttack = 65
+baseDefense = 65
+baseSpAttack = 55
+baseSpDefense = 55
+types = Array[int]([1, 1])
+catchRate = 60
+expYield = 140
+evYieldHP = 1
+evYieldSpeed = 1
+genderRatio = 191
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([56, 96, 147])
+categoryName = "Prim"
+speciesName = "Delcatty"
+cryID = ExtResource("3_1j7no")
+natDexNum = 301
+height = 1.1
+weight = 32.6
+description = "Rather than keeping a permanent lair,
+it habitually seeks comfortable spots and
+sleeps there. It is nocturnal and becomes
+active at dusk."
+bodyColor = 6
+frontNormal = ExtResource("6_2as2q")
+frontShiny = ExtResource("7_hxy62")
+backNormal = ExtResource("1_ckx46")
+backShiny = ExtResource("2_ondfy")
+icon = ExtResource("8_bk3ag")
+levelUpLearnset = Array[ExtResource("9_y0qc3")]([SubResource("Resource_wpgtm"), SubResource("Resource_hhr55"), SubResource("Resource_wmmmv"), SubResource("Resource_8lv0i"), SubResource("Resource_pmn3a"), SubResource("Resource_74306"), SubResource("Resource_5syqr"), SubResource("Resource_s6w15"), SubResource("Resource_dksfi"), SubResource("Resource_y2rpe"), SubResource("Resource_55uoo"), SubResource("Resource_uykbg"), SubResource("Resource_gh3oo"), SubResource("Resource_2d4b2"), SubResource("Resource_ptnkw"), SubResource("Resource_s34lj"), SubResource("Resource_io67l")])

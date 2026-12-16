@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cuxaeylgdivu3"]
+
+[ext_resource type="Texture2D" uid="uid://c07451066pl4x" path="res://graphics/pokemon/quagsire/back.png" id="1_p8hmb"]
+[ext_resource type="Texture2D" uid="uid://b1hg56pno54jt" path="res://graphics/pokemon/quagsire/back_shiny.png" id="2_qacsv"]
+[ext_resource type="AudioStream" uid="uid://gf3lrbfdcj3v" path="res://sfx/se/cries/quagsire.wav" id="3_uf32i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n3o57"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8qyb7"]
+[ext_resource type="Texture2D" uid="uid://b20j6gd7dp8sr" path="res://graphics/pokemon/quagsire/front.png" id="6_maaod"]
+[ext_resource type="Texture2D" uid="uid://4x8lbah5sd46" path="res://graphics/pokemon/quagsire/front_shiny.png" id="7_jxx3q"]
+[ext_resource type="Texture2D" uid="uid://dv0cxtovaeijq" path="res://graphics/pokemon/quagsire/icon.png" id="8_7266y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8d3tl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kqcfr"]
+
+[sub_resource type="Resource" id="Resource_1g2xn"]
+script = ExtResource("9_8d3tl")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_c2i1r"]
+script = ExtResource("9_8d3tl")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_p6nrd"]
+script = ExtResource("9_8d3tl")
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_gcsmb"]
+script = ExtResource("9_8d3tl")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_0exxf"]
+script = ExtResource("9_8d3tl")
+nivel = 12
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_wohfb"]
+script = ExtResource("9_8d3tl")
+nivel = 12
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_vx1us"]
+script = ExtResource("9_8d3tl")
+nivel = 16
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_5sc5x"]
+script = ExtResource("9_8d3tl")
+nivel = 23
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_x0ecc"]
+script = ExtResource("9_8d3tl")
+nivel = 28
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_vm6ba"]
+script = ExtResource("9_8d3tl")
+nivel = 34
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_16ess"]
+script = ExtResource("9_8d3tl")
+nivel = 40
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_iheoa"]
+script = ExtResource("9_8d3tl")
+nivel = 46
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_jc6w5"]
+script = ExtResource("9_8d3tl")
+nivel = 52
+moveID = 89
+
+[resource]
+script = ExtResource("10_kqcfr")
+id = 195
+baseHP = 95
+baseAttack = 85
+baseDefense = 85
+baseSpeed = 35
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([12, 5])
+catchRate = 90
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([6, 11, 109])
+categoryName = "Water Fish"
+speciesName = "Quagsire"
+cryID = ExtResource("3_uf32i")
+natDexNum = 195
+height = 1.4
+weight = 75.0
+description = "A Quagsire hunts by leaving its mouth wide
+open in water and waiting for its prey to
+blunder in. Because it doesn't move, it
+does not get very hungry."
+bodyColor = 1
+frontNormal = ExtResource("6_maaod")
+frontShiny = ExtResource("7_jxx3q")
+backNormal = ExtResource("1_p8hmb")
+backShiny = ExtResource("2_qacsv")
+icon = ExtResource("8_7266y")
+levelUpLearnset = Array[ExtResource("9_8d3tl")]([SubResource("Resource_1g2xn"), SubResource("Resource_c2i1r"), SubResource("Resource_p6nrd"), SubResource("Resource_gcsmb"), SubResource("Resource_0exxf"), SubResource("Resource_wohfb"), SubResource("Resource_vx1us"), SubResource("Resource_5sc5x"), SubResource("Resource_x0ecc"), SubResource("Resource_vm6ba"), SubResource("Resource_16ess"), SubResource("Resource_iheoa"), SubResource("Resource_jc6w5")])

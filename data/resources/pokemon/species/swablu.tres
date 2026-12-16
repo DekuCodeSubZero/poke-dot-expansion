@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://scq1dm21jw36"]
+
+[ext_resource type="Texture2D" uid="uid://bytgavt80ob3y" path="res://graphics/pokemon/swablu/back.png" id="1_y3rs6"]
+[ext_resource type="Texture2D" uid="uid://bt5mbd5ig8un0" path="res://graphics/pokemon/swablu/back_shiny.png" id="2_lbcvp"]
+[ext_resource type="AudioStream" uid="uid://cp8sh6npdlyhi" path="res://sfx/se/cries/swablu.wav" id="3_oaqek"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ern2m"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_86kti"]
+[ext_resource type="Texture2D" uid="uid://ckou0ds2jxd5a" path="res://graphics/pokemon/swablu/front.png" id="6_hoox7"]
+[ext_resource type="Texture2D" uid="uid://b4oii2v7cspbf" path="res://graphics/pokemon/swablu/front_shiny.png" id="7_dagr0"]
+[ext_resource type="Texture2D" uid="uid://bq7ei7l2d12r0" path="res://graphics/pokemon/swablu/icon.png" id="8_fe70u"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tbv17"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7yv8b"]
+
+[sub_resource type="Resource" id="Resource_1u62t"]
+script = ExtResource("4_ern2m")
+metodo = 1
+param = 35
+especieDestino = 334
+
+[sub_resource type="Resource" id="Resource_ky1uc"]
+script = ExtResource("9_tbv17")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_c4vty"]
+script = ExtResource("9_tbv17")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_2lmww"]
+script = ExtResource("9_tbv17")
+nivel = 4
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_rcbpj"]
+script = ExtResource("9_tbv17")
+nivel = 8
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_vukn7"]
+script = ExtResource("9_tbv17")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_23m8h"]
+script = ExtResource("9_tbv17")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_khwxh"]
+script = ExtResource("9_tbv17")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_h84qd"]
+script = ExtResource("9_tbv17")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_xn4yj"]
+script = ExtResource("9_tbv17")
+nivel = 28
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_fjste"]
+script = ExtResource("9_tbv17")
+nivel = 32
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_biefe"]
+script = ExtResource("9_tbv17")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_lggng"]
+script = ExtResource("9_tbv17")
+nivel = 40
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_n467d"]
+script = ExtResource("9_tbv17")
+nivel = 44
+moveID = 195
+
+[resource]
+script = ExtResource("10_7yv8b")
+id = 333
+baseHP = 45
+baseAttack = 40
+baseDefense = 60
+baseSpeed = 50
+baseSpAttack = 40
+baseSpDefense = 75
+types = Array[int]([1, 3])
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([4, 14])
+abilities = Array[int]([30, 0, 13])
+categoryName = "Cotton Bird"
+speciesName = "Swablu"
+cryID = ExtResource("3_oaqek")
+natDexNum = 333
+height = 0.4
+weight = 1.2
+description = "A Pokémon that has wings like cottony
+clouds. After enduring winter, in which
+little food is available, Swablu flocks
+move closer to towns in the spring."
+bodyColor = 1
+frontNormal = ExtResource("6_hoox7")
+frontShiny = ExtResource("7_dagr0")
+backNormal = ExtResource("1_y3rs6")
+backShiny = ExtResource("2_lbcvp")
+icon = ExtResource("8_fe70u")
+levelUpLearnset = Array[ExtResource("9_tbv17")]([SubResource("Resource_ky1uc"), SubResource("Resource_c4vty"), SubResource("Resource_2lmww"), SubResource("Resource_rcbpj"), SubResource("Resource_vukn7"), SubResource("Resource_23m8h"), SubResource("Resource_khwxh"), SubResource("Resource_h84qd"), SubResource("Resource_xn4yj"), SubResource("Resource_fjste"), SubResource("Resource_biefe"), SubResource("Resource_lggng"), SubResource("Resource_n467d")])
+evolutions = Array[ExtResource("4_ern2m")]([SubResource("Resource_1u62t")])

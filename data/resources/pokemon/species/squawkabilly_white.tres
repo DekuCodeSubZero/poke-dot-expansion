@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ojd7lto2wx2l"]
+
+[ext_resource type="Texture2D" uid="uid://cpenngbolp0au" path="res://graphics/pokemon/squawkabilly/back.png" id="1_4cog2"]
+[ext_resource type="Texture2D" uid="uid://cfjnp78rfa4ru" path="res://graphics/pokemon/squawkabilly/back_shiny.png" id="2_juhba"]
+[ext_resource type="AudioStream" uid="uid://by56hnhdw8mec" path="res://sfx/se/cries/squawkabilly.wav" id="3_cbik2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_15f45"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b71ph"]
+[ext_resource type="Texture2D" uid="uid://clqpbvy0w46e7" path="res://graphics/pokemon/squawkabilly/front.png" id="6_ejjhf"]
+[ext_resource type="Texture2D" uid="uid://bnecjitha6ees" path="res://graphics/pokemon/squawkabilly/front_shiny.png" id="7_l4by3"]
+[ext_resource type="Texture2D" uid="uid://bd1m53dnemsff" path="res://graphics/pokemon/squawkabilly/icon.png" id="8_b3tc4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fx8tt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vei3x"]
+
+[sub_resource type="Resource" id="Resource_st13o"]
+script = ExtResource("9_fx8tt")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4y7bm"]
+script = ExtResource("9_fx8tt")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_xveyv"]
+script = ExtResource("9_fx8tt")
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_guw1e"]
+script = ExtResource("9_fx8tt")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_f3ggo"]
+script = ExtResource("9_fx8tt")
+nivel = 10
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_vpr3q"]
+script = ExtResource("9_fx8tt")
+nivel = 13
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_a7jjs"]
+script = ExtResource("9_fx8tt")
+nivel = 17
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_kdrwa"]
+script = ExtResource("9_fx8tt")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_8eeng"]
+script = ExtResource("9_fx8tt")
+nivel = 24
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_7t6st"]
+script = ExtResource("9_fx8tt")
+nivel = 27
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_wagtb"]
+script = ExtResource("9_fx8tt")
+nivel = 30
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_6gh8m"]
+script = ExtResource("9_fx8tt")
+nivel = 34
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_e3tyw"]
+script = ExtResource("9_fx8tt")
+nivel = 38
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_hic6h"]
+script = ExtResource("9_fx8tt")
+nivel = 42
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_v02bn"]
+script = ExtResource("9_fx8tt")
+nivel = 47
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_ei3xm"]
+script = ExtResource("9_fx8tt")
+nivel = 52
+moveID = 179
+
+[resource]
+script = ExtResource("10_vei3x")
+id = 1319
+baseHP = 82
+baseAttack = 96
+baseDefense = 51
+baseSpeed = 92
+baseSpAttack = 45
+baseSpDefense = 51
+types = Array[int]([1, 3])
+catchRate = 190
+expYield = 146
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([22, 55, 125])
+categoryName = "Parrot"
+speciesName = "Squawkabilly"
+cryID = ExtResource("3_cbik2")
+natDexNum = 1316
+height = 0.6
+weight = 2.4
+description = "Though these Squawkabilly are the
+fewest in number, they have no
+trouble living in towns since they blend
+in with the white buildings."
+bodyColor = 8
+frontNormal = ExtResource("6_ejjhf")
+frontShiny = ExtResource("7_l4by3")
+backNormal = ExtResource("1_4cog2")
+backShiny = ExtResource("2_juhba")
+icon = ExtResource("8_b3tc4")
+frontPicYOffset = 4
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_fx8tt")]([SubResource("Resource_st13o"), SubResource("Resource_4y7bm"), SubResource("Resource_xveyv"), SubResource("Resource_guw1e"), SubResource("Resource_f3ggo"), SubResource("Resource_vpr3q"), SubResource("Resource_a7jjs"), SubResource("Resource_kdrwa"), SubResource("Resource_8eeng"), SubResource("Resource_7t6st"), SubResource("Resource_wagtb"), SubResource("Resource_6gh8m"), SubResource("Resource_e3tyw"), SubResource("Resource_hic6h"), SubResource("Resource_v02bn"), SubResource("Resource_ei3xm")])
+formSpeciesIDTable = Array[int]([1316, 1317, 1318, 1319])

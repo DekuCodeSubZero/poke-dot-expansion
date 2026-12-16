@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bs8vpx5mxxc3t"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qmqg6"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5r4j1"]
+
+[sub_resource type="Resource" id="Resource_tcn2u"]
+script = ExtResource("1_qmqg6")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_5r4j1")
+id = 437
+moveName = "Leaf Storm"
+description = "Whips up a storm of leaves,
+but harshly lowers Sp. Atk."
+type = 13
+category = 2
+power = 130
+accuracy = 90
+additionalEffects = Array[ExtResource("1_qmqg6")]([SubResource("Resource_tcn2u")])

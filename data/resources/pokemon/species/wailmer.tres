@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdcd1cwibvf4b"]
+
+[ext_resource type="Texture2D" uid="uid://dfcrvroysdtxy" path="res://graphics/pokemon/wailmer/back.png" id="1_pxsca"]
+[ext_resource type="Texture2D" uid="uid://dp77yjwh7k5dp" path="res://graphics/pokemon/wailmer/back_shiny.png" id="2_w2p4i"]
+[ext_resource type="AudioStream" uid="uid://bwivg3hy52gyg" path="res://sfx/se/cries/wailmer.wav" id="3_qnliu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uwaj8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_aha8k"]
+[ext_resource type="Texture2D" uid="uid://burbrl70kqjrj" path="res://graphics/pokemon/wailmer/front.png" id="6_dxbvk"]
+[ext_resource type="Texture2D" uid="uid://dxfs1162e5lhu" path="res://graphics/pokemon/wailmer/front_shiny.png" id="7_4nssc"]
+[ext_resource type="Texture2D" uid="uid://csi1wlgnus8w0" path="res://graphics/pokemon/wailmer/icon.png" id="8_28sxo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_103rc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g5uh3"]
+
+[sub_resource type="Resource" id="Resource_aayqx"]
+script = ExtResource("4_uwaj8")
+metodo = 1
+param = 40
+especieDestino = 321
+
+[sub_resource type="Resource" id="Resource_awbx1"]
+script = ExtResource("9_103rc")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_wqe7k"]
+script = ExtResource("9_103rc")
+nivel = 3
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_kuutj"]
+script = ExtResource("9_103rc")
+nivel = 6
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_76cvb"]
+script = ExtResource("9_103rc")
+nivel = 12
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_2pk83"]
+script = ExtResource("9_103rc")
+nivel = 15
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_hs7kk"]
+script = ExtResource("9_103rc")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_el3tx"]
+script = ExtResource("9_103rc")
+nivel = 21
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_31ipw"]
+script = ExtResource("9_103rc")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_e4mev"]
+script = ExtResource("9_103rc")
+nivel = 27
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_syt2q"]
+script = ExtResource("9_103rc")
+nivel = 30
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_smhfs"]
+script = ExtResource("9_103rc")
+nivel = 33
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_aplqr"]
+script = ExtResource("9_103rc")
+nivel = 36
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_say8y"]
+script = ExtResource("9_103rc")
+nivel = 39
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_3a3nu"]
+script = ExtResource("9_103rc")
+nivel = 42
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_03a45"]
+script = ExtResource("9_103rc")
+nivel = 45
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_3n5r6"]
+script = ExtResource("9_103rc")
+nivel = 48
+moveID = 323
+
+[resource]
+script = ExtResource("10_g5uh3")
+id = 320
+baseHP = 130
+baseAttack = 70
+baseDefense = 35
+baseSpeed = 60
+baseSpAttack = 70
+baseSpDefense = 35
+types = Array[int]([12, 12])
+catchRate = 125
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 40
+growthRate = 2
+eggGroups = Array[int]([5, 12])
+abilities = Array[int]([41, 12, 46])
+categoryName = "Ball Whale"
+speciesName = "Wailmer"
+cryID = ExtResource("3_qnliu")
+natDexNum = 320
+height = 2.0
+weight = 130.0
+description = "While this Pokémon usually lives in the sea,
+it can survive on land, although not too
+long. It loses vitality if its body becomes
+dried out."
+bodyColor = 1
+frontNormal = ExtResource("6_dxbvk")
+frontShiny = ExtResource("7_4nssc")
+backNormal = ExtResource("1_pxsca")
+backShiny = ExtResource("2_w2p4i")
+icon = ExtResource("8_28sxo")
+levelUpLearnset = Array[ExtResource("9_103rc")]([SubResource("Resource_awbx1"), SubResource("Resource_wqe7k"), SubResource("Resource_kuutj"), SubResource("Resource_76cvb"), SubResource("Resource_2pk83"), SubResource("Resource_hs7kk"), SubResource("Resource_el3tx"), SubResource("Resource_31ipw"), SubResource("Resource_e4mev"), SubResource("Resource_syt2q"), SubResource("Resource_smhfs"), SubResource("Resource_aplqr"), SubResource("Resource_say8y"), SubResource("Resource_3a3nu"), SubResource("Resource_03a45"), SubResource("Resource_3n5r6")])
+evolutions = Array[ExtResource("4_uwaj8")]([SubResource("Resource_aayqx")])

@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rgy54aue66r4"]
+
+[ext_resource type="Texture2D" uid="uid://d2ig2yyska6qg" path="res://graphics/pokemon/incineroar/back.png" id="1_gywxl"]
+[ext_resource type="Texture2D" uid="uid://cub7g317t2338" path="res://graphics/pokemon/incineroar/back_shiny.png" id="2_xf8sf"]
+[ext_resource type="AudioStream" uid="uid://7v4uxqgc58t6" path="res://sfx/se/cries/incineroar.wav" id="3_32v10"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2nrhm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_64wxb"]
+[ext_resource type="Texture2D" uid="uid://du4jwueoudvo8" path="res://graphics/pokemon/incineroar/front.png" id="6_4plyj"]
+[ext_resource type="Texture2D" uid="uid://bddnd116ltnmu" path="res://graphics/pokemon/incineroar/front_shiny.png" id="7_gvcqc"]
+[ext_resource type="Texture2D" uid="uid://cm85hcb7ydoq3" path="res://graphics/pokemon/incineroar/icon.png" id="8_547rj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_msu1c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_knkbh"]
+
+[sub_resource type="Resource" id="Resource_k47eb"]
+script = ExtResource("9_msu1c")
+nivel = 0
+moveID = 626
+
+[sub_resource type="Resource" id="Resource_twao3"]
+script = ExtResource("9_msu1c")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_fw0lv"]
+script = ExtResource("9_msu1c")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_j585s"]
+script = ExtResource("9_msu1c")
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_rbph3"]
+script = ExtResource("9_msu1c")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_71o6w"]
+script = ExtResource("9_msu1c")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_f642w"]
+script = ExtResource("9_msu1c")
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_dxta5"]
+script = ExtResource("9_msu1c")
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_otgff"]
+script = ExtResource("9_msu1c")
+nivel = 9
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_bu6pl"]
+script = ExtResource("9_msu1c")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_4fibu"]
+script = ExtResource("9_msu1c")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_66lsr"]
+script = ExtResource("9_msu1c")
+nivel = 20
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_tqnbm"]
+script = ExtResource("9_msu1c")
+nivel = 25
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_adu53"]
+script = ExtResource("9_msu1c")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_aagfq"]
+script = ExtResource("9_msu1c")
+nivel = 32
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_6rst1"]
+script = ExtResource("9_msu1c")
+nivel = 44
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_vimhu"]
+script = ExtResource("9_msu1c")
+nivel = 51
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_x1p4c"]
+script = ExtResource("9_msu1c")
+nivel = 58
+moveID = 394
+
+[resource]
+script = ExtResource("10_knkbh")
+id = 727
+baseHP = 95
+baseAttack = 115
+baseDefense = 90
+baseSpeed = 60
+baseSpAttack = 80
+baseSpDefense = 90
+types = Array[int]([11, 18])
+catchRate = 45
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 22])
+categoryName = "Heel"
+speciesName = "Incineroar"
+cryID = ExtResource("3_32v10")
+natDexNum = 727
+height = 1.8
+weight = 83.0
+description = "This Pokémon has a violent, selfish
+disposition. If it's not in the mood to
+listen, it will ignore its Trainer's orders
+with complete nonchalance."
+frontNormal = ExtResource("6_4plyj")
+frontShiny = ExtResource("7_gvcqc")
+backNormal = ExtResource("1_gywxl")
+backShiny = ExtResource("2_xf8sf")
+icon = ExtResource("8_547rj")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_msu1c")]([SubResource("Resource_k47eb"), SubResource("Resource_twao3"), SubResource("Resource_fw0lv"), SubResource("Resource_j585s"), SubResource("Resource_rbph3"), SubResource("Resource_71o6w"), SubResource("Resource_f642w"), SubResource("Resource_dxta5"), SubResource("Resource_otgff"), SubResource("Resource_bu6pl"), SubResource("Resource_4fibu"), SubResource("Resource_66lsr"), SubResource("Resource_tqnbm"), SubResource("Resource_adu53"), SubResource("Resource_aagfq"), SubResource("Resource_6rst1"), SubResource("Resource_vimhu"), SubResource("Resource_x1p4c")])

@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cewt4mhvcqk80"]
+
+[ext_resource type="Texture2D" uid="uid://bje7mlty6wh2x" path="res://graphics/pokemon/druddigon/back.png" id="1_4dhwj"]
+[ext_resource type="Texture2D" uid="uid://d3k3kpwssr62g" path="res://graphics/pokemon/druddigon/back_shiny.png" id="2_qu6el"]
+[ext_resource type="AudioStream" uid="uid://3u68dgtub3xp" path="res://sfx/se/cries/druddigon.wav" id="3_lvoye"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tjqxn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jx7qo"]
+[ext_resource type="Texture2D" uid="uid://d3wmsa5ewsms3" path="res://graphics/pokemon/druddigon/front.png" id="6_a17gi"]
+[ext_resource type="Texture2D" uid="uid://dbqel2c7qdqqw" path="res://graphics/pokemon/druddigon/front_shiny.png" id="7_hnwc4"]
+[ext_resource type="Texture2D" uid="uid://bojwih66ndli4" path="res://graphics/pokemon/druddigon/icon.png" id="8_cnjhk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yck4g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qk2j0"]
+
+[sub_resource type="Resource" id="Resource_i3fpx"]
+script = ExtResource("9_yck4g")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_7gy37"]
+script = ExtResource("9_yck4g")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_psvep"]
+script = ExtResource("9_yck4g")
+nivel = 5
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ceoto"]
+script = ExtResource("9_yck4g")
+nivel = 10
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_5kncc"]
+script = ExtResource("9_yck4g")
+nivel = 15
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_nv402"]
+script = ExtResource("9_yck4g")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_uv4e6"]
+script = ExtResource("9_yck4g")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_vxnc1"]
+script = ExtResource("9_yck4g")
+nivel = 30
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_dvnhs"]
+script = ExtResource("9_yck4g")
+nivel = 35
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_f7frq"]
+script = ExtResource("9_yck4g")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_j5cnr"]
+script = ExtResource("9_yck4g")
+nivel = 45
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_vldqi"]
+script = ExtResource("9_yck4g")
+nivel = 50
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_40iw0"]
+script = ExtResource("9_yck4g")
+nivel = 55
+moveID = 276
+
+[resource]
+script = ExtResource("10_qk2j0")
+id = 621
+baseHP = 77
+baseAttack = 120
+baseDefense = 90
+baseSpeed = 48
+baseSpAttack = 60
+baseSpDefense = 90
+types = Array[int]([17, 17])
+catchRate = 45
+expYield = 170
+evYieldAttack = 2
+itemRare = 439
+genderRatio = 127
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([14, 1])
+abilities = Array[int]([24, 125, 104])
+categoryName = "Cave"
+speciesName = "Druddigon"
+cryID = ExtResource("3_lvoye")
+natDexNum = 621
+height = 1.6
+weight = 139.0
+description = "It warms its body by absorbing sunlight
+with its wings. When its body temperature
+falls, it can no longer move. It uses its
+sharp claws to catch prey."
+frontNormal = ExtResource("6_a17gi")
+frontShiny = ExtResource("7_hnwc4")
+backNormal = ExtResource("1_4dhwj")
+backShiny = ExtResource("2_qu6el")
+icon = ExtResource("8_cnjhk")
+frontPicYOffset = 4
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_yck4g")]([SubResource("Resource_i3fpx"), SubResource("Resource_7gy37"), SubResource("Resource_psvep"), SubResource("Resource_ceoto"), SubResource("Resource_5kncc"), SubResource("Resource_nv402"), SubResource("Resource_uv4e6"), SubResource("Resource_vxnc1"), SubResource("Resource_dvnhs"), SubResource("Resource_f7frq"), SubResource("Resource_j5cnr"), SubResource("Resource_vldqi"), SubResource("Resource_40iw0")])

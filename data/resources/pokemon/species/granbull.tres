@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cs4p7p1svivkd"]
+
+[ext_resource type="Texture2D" uid="uid://nwy7145vjcyb" path="res://graphics/pokemon/granbull/back.png" id="1_82sn4"]
+[ext_resource type="Texture2D" uid="uid://bvo3ryt2ufqsy" path="res://graphics/pokemon/granbull/back_shiny.png" id="2_pilfs"]
+[ext_resource type="AudioStream" uid="uid://cmyjs0mtcrgon" path="res://sfx/se/cries/granbull.wav" id="3_kvaus"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3kfeg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a2pxn"]
+[ext_resource type="Texture2D" uid="uid://bvma217thkdk6" path="res://graphics/pokemon/granbull/front.png" id="6_66cub"]
+[ext_resource type="Texture2D" uid="uid://craaqbosi0sm2" path="res://graphics/pokemon/granbull/front_shiny.png" id="7_kby01"]
+[ext_resource type="Texture2D" uid="uid://d2deshseklqk4" path="res://graphics/pokemon/granbull/icon.png" id="8_cbajc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0bhlq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ksvr4"]
+
+[sub_resource type="Resource" id="Resource_dnwcx"]
+script = ExtResource("9_0bhlq")
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_um3ap"]
+script = ExtResource("9_0bhlq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tuio7"]
+script = ExtResource("9_0bhlq")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_84p71"]
+script = ExtResource("9_0bhlq")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6pv73"]
+script = ExtResource("9_0bhlq")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_eqmfm"]
+script = ExtResource("9_0bhlq")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_nad7s"]
+script = ExtResource("9_0bhlq")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_2fi5a"]
+script = ExtResource("9_0bhlq")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_icr8x"]
+script = ExtResource("9_0bhlq")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_mqu5q"]
+script = ExtResource("9_0bhlq")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_isae5"]
+script = ExtResource("9_0bhlq")
+nivel = 13
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_422pv"]
+script = ExtResource("9_0bhlq")
+nivel = 19
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_hfngh"]
+script = ExtResource("9_0bhlq")
+nivel = 27
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_252nh"]
+script = ExtResource("9_0bhlq")
+nivel = 35
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_678q0"]
+script = ExtResource("9_0bhlq")
+nivel = 43
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_5rgao"]
+script = ExtResource("9_0bhlq")
+nivel = 51
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_2nyh5"]
+script = ExtResource("9_0bhlq")
+nivel = 59
+moveID = 242
+
+[resource]
+script = ExtResource("10_ksvr4")
+id = 210
+baseHP = 90
+baseAttack = 120
+baseDefense = 75
+baseSpeed = 45
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([19, 19])
+catchRate = 75
+evYieldAttack = 2
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([22, 95, 155])
+categoryName = "Fairy"
+speciesName = "Granbull"
+cryID = ExtResource("3_kvaus")
+natDexNum = 210
+height = 1.4
+weight = 48.7
+description = "It has a particularly well-developed lower
+jaw. The huge fangs are heavy, causing
+it to tilt its head. Unless it is startled,
+it will not try to bite."
+bodyColor = 6
+frontNormal = ExtResource("6_66cub")
+frontShiny = ExtResource("7_kby01")
+backNormal = ExtResource("1_82sn4")
+backShiny = ExtResource("2_pilfs")
+icon = ExtResource("8_cbajc")
+levelUpLearnset = Array[ExtResource("9_0bhlq")]([SubResource("Resource_dnwcx"), SubResource("Resource_um3ap"), SubResource("Resource_tuio7"), SubResource("Resource_84p71"), SubResource("Resource_6pv73"), SubResource("Resource_eqmfm"), SubResource("Resource_nad7s"), SubResource("Resource_2fi5a"), SubResource("Resource_icr8x"), SubResource("Resource_mqu5q"), SubResource("Resource_isae5"), SubResource("Resource_422pv"), SubResource("Resource_hfngh"), SubResource("Resource_252nh"), SubResource("Resource_678q0"), SubResource("Resource_5rgao"), SubResource("Resource_2nyh5")])

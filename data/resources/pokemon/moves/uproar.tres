@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dxkwqx6fq6kt4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0bphs"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_65kuj"]
+
+[sub_resource type="Resource" id="Resource_yctnn"]
+script = ExtResource("1_0bphs")
+moveEffect = 12
+selfTarget = true
+
+[resource]
+script = ExtResource("2_65kuj")
+id = 253
+moveName = "Uproar"
+description = "Causes an uproar for 3
+turns and prevents sleep."
+type = 1
+category = 2
+power = 90
+target = 3
+pp = 10
+soundMove = true
+ignoresSubstitute = true
+sleepTalkBanned = true
+instructBanned = true
+parentalBondBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_0bphs")]([SubResource("Resource_yctnn")])

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://jtyhil3tel4q"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lrudp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_eg6ne"]
+
+[sub_resource type="Resource" id="Resource_rfih6"]
+script = ExtResource("1_lrudp")
+moveEffect = 10
+porcentaje = 50
+
+[sub_resource type="Resource" id="Resource_73ohr"]
+script = ExtResource("1_lrudp")
+moveEffect = 3
+chance = 20
+
+[resource]
+script = ExtResource("2_eg6ne")
+id = 830
+moveName = "Matcha Gotcha"
+description = "Absorbs half the damage
+inflicted. May cause a burn."
+type = 13
+category = 2
+power = 80
+accuracy = 90
+target = 4
+pp = 15
+healingMove = true
+thawsUser = true
+additionalEffects = Array[ExtResource("1_lrudp")]([SubResource("Resource_rfih6"), SubResource("Resource_73ohr")])

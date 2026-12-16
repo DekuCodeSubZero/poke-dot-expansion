@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cppe6awjhqle"]
+
+[ext_resource type="Texture2D" uid="uid://7fjwlkg1eu4t" path="res://graphics/pokemon/cramorant/back.png" id="1_oamri"]
+[ext_resource type="Texture2D" uid="uid://c85g5tmedod6o" path="res://graphics/pokemon/cramorant/back_shiny.png" id="2_8be75"]
+[ext_resource type="AudioStream" uid="uid://blq64hw4pd2ts" path="res://sfx/se/cries/cramorant.wav" id="3_wjrhr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x0dww"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rlsfj"]
+[ext_resource type="Texture2D" uid="uid://erucdmf08ofb" path="res://graphics/pokemon/cramorant/front.png" id="6_k320a"]
+[ext_resource type="Texture2D" uid="uid://bbsukg2dmuyoy" path="res://graphics/pokemon/cramorant/front_shiny.png" id="7_nr0j2"]
+[ext_resource type="Texture2D" uid="uid://b3tt8x7af3ij6" path="res://graphics/pokemon/cramorant/icon.png" id="8_w0qr1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rg7n2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xn0pg"]
+
+[sub_resource type="Resource" id="Resource_bfuki"]
+script = ExtResource("5_rlsfj")
+metodo = 13
+especieDestino = 1211
+move = 57
+ability = 241
+
+[sub_resource type="Resource" id="Resource_4hvgj"]
+script = ExtResource("5_rlsfj")
+metodo = 13
+especieDestino = 1212
+move = 57
+ability = 241
+
+[sub_resource type="Resource" id="Resource_b1eja"]
+script = ExtResource("5_rlsfj")
+metodo = 13
+especieDestino = 1211
+move = 291
+ability = 241
+
+[sub_resource type="Resource" id="Resource_6di2g"]
+script = ExtResource("5_rlsfj")
+metodo = 13
+especieDestino = 1212
+move = 291
+ability = 241
+
+[sub_resource type="Resource" id="Resource_1j3ak"]
+script = ExtResource("9_rg7n2")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_m6x7u"]
+script = ExtResource("9_rg7n2")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_63paa"]
+script = ExtResource("9_rg7n2")
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_3kceq"]
+script = ExtResource("9_rg7n2")
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_arauk"]
+script = ExtResource("9_rg7n2")
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_2k5yg"]
+script = ExtResource("9_rg7n2")
+nivel = 7
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_yxly6"]
+script = ExtResource("9_rg7n2")
+nivel = 14
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_grpm2"]
+script = ExtResource("9_rg7n2")
+nivel = 21
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_kpomt"]
+script = ExtResource("9_rg7n2")
+nivel = 28
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_qyovu"]
+script = ExtResource("9_rg7n2")
+nivel = 35
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_apjv5"]
+script = ExtResource("9_rg7n2")
+nivel = 42
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_3xcdx"]
+script = ExtResource("9_rg7n2")
+nivel = 49
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_moyqc"]
+script = ExtResource("9_rg7n2")
+nivel = 56
+moveID = 56
+
+[resource]
+script = ExtResource("10_xn0pg")
+id = 845
+baseHP = 70
+baseAttack = 85
+baseDefense = 55
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 95
+types = Array[int]([3, 12])
+catchRate = 45
+expYield = 166
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([241, 0, 0])
+categoryName = "Gulp"
+speciesName = "Cramorant"
+cryID = ExtResource("3_wjrhr")
+natDexNum = 845
+height = 0.8
+weight = 18.0
+description = "It's so strong that it can knock out some
+opponents in a single hit, but it also may
+forget what it's battling midfight."
+bodyColor = 1
+frontNormal = ExtResource("6_k320a")
+frontShiny = ExtResource("7_nr0j2")
+backNormal = ExtResource("1_oamri")
+backShiny = ExtResource("2_8be75")
+icon = ExtResource("8_w0qr1")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_rg7n2")]([SubResource("Resource_1j3ak"), SubResource("Resource_m6x7u"), SubResource("Resource_63paa"), SubResource("Resource_3kceq"), SubResource("Resource_arauk"), SubResource("Resource_2k5yg"), SubResource("Resource_yxly6"), SubResource("Resource_grpm2"), SubResource("Resource_kpomt"), SubResource("Resource_qyovu"), SubResource("Resource_apjv5"), SubResource("Resource_3xcdx"), SubResource("Resource_moyqc")])
+formSpeciesIDTable = Array[int]([845, 1211, 1212])
+formChangeTable = Array[ExtResource("5_rlsfj")]([SubResource("Resource_bfuki"), SubResource("Resource_4hvgj"), SubResource("Resource_b1eja"), SubResource("Resource_6di2g")])

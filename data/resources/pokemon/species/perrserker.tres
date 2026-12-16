@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwvd2eotp70jk"]
+
+[ext_resource type="Texture2D" uid="uid://cx1mkyhl57s0y" path="res://graphics/pokemon/perrserker/back.png" id="1_x2bdo"]
+[ext_resource type="Texture2D" uid="uid://c08jqb4f2mfqy" path="res://graphics/pokemon/perrserker/back_shiny.png" id="2_jrtnk"]
+[ext_resource type="AudioStream" uid="uid://5ixavcknw6sb" path="res://sfx/se/cries/perrserker.wav" id="3_c4evh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cj4ic"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l5ikw"]
+[ext_resource type="Texture2D" uid="uid://bliirs0pid6mm" path="res://graphics/pokemon/perrserker/front.png" id="6_rwtpg"]
+[ext_resource type="Texture2D" uid="uid://chc1kducgv0mv" path="res://graphics/pokemon/perrserker/front_shiny.png" id="7_yw5ag"]
+[ext_resource type="Texture2D" uid="uid://cwnoihy7s3o2" path="res://graphics/pokemon/perrserker/icon.png" id="8_xj62w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_irx5t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_igqki"]
+
+[sub_resource type="Resource" id="Resource_87j1r"]
+script = ExtResource("9_irx5t")
+nivel = 0
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_7eok1"]
+script = ExtResource("9_irx5t")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_tys3d"]
+script = ExtResource("9_irx5t")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_v1nlt"]
+script = ExtResource("9_irx5t")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_0b5sf"]
+script = ExtResource("9_irx5t")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_5n0rt"]
+script = ExtResource("9_irx5t")
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_kfkcp"]
+script = ExtResource("9_irx5t")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_pwlqf"]
+script = ExtResource("9_irx5t")
+nivel = 12
+moveID = 6
+
+[sub_resource type="Resource" id="Resource_nuddw"]
+script = ExtResource("9_irx5t")
+nivel = 16
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_pogkv"]
+script = ExtResource("9_irx5t")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_rlkgw"]
+script = ExtResource("9_irx5t")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_totbs"]
+script = ExtResource("9_irx5t")
+nivel = 31
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_n5d3k"]
+script = ExtResource("9_irx5t")
+nivel = 36
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_mjtbi"]
+script = ExtResource("9_irx5t")
+nivel = 42
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_if302"]
+script = ExtResource("9_irx5t")
+nivel = 48
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_4sd31"]
+script = ExtResource("9_irx5t")
+nivel = 54
+moveID = 37
+
+[resource]
+script = ExtResource("10_igqki")
+id = 863
+baseHP = 70
+baseAttack = 110
+baseDefense = 100
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 60
+types = Array[int]([9, 9])
+catchRate = 90
+expYield = 154
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([4, 181, 252])
+categoryName = "Viking"
+speciesName = "Perrserker"
+cryID = ExtResource("3_c4evh")
+natDexNum = 863
+height = 0.8
+weight = 28.0
+description = "What appears to be an iron helmet is
+actually hardened hair. This Pokémon
+lives for the thrill of battle."
+bodyColor = 5
+frontNormal = ExtResource("6_rwtpg")
+frontShiny = ExtResource("7_yw5ag")
+backNormal = ExtResource("1_x2bdo")
+backShiny = ExtResource("2_jrtnk")
+icon = ExtResource("8_xj62w")
+frontPicYOffset = 2
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_irx5t")]([SubResource("Resource_87j1r"), SubResource("Resource_7eok1"), SubResource("Resource_tys3d"), SubResource("Resource_v1nlt"), SubResource("Resource_0b5sf"), SubResource("Resource_5n0rt"), SubResource("Resource_kfkcp"), SubResource("Resource_pwlqf"), SubResource("Resource_nuddw"), SubResource("Resource_pogkv"), SubResource("Resource_rlkgw"), SubResource("Resource_totbs"), SubResource("Resource_n5d3k"), SubResource("Resource_mjtbi"), SubResource("Resource_if302"), SubResource("Resource_4sd31")])

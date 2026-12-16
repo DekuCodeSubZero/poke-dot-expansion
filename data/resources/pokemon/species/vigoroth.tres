@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0pmmhxj275hf"]
+
+[ext_resource type="Texture2D" uid="uid://dyhgsdgx6i4wt" path="res://graphics/pokemon/vigoroth/back.png" id="1_u2elm"]
+[ext_resource type="Texture2D" uid="uid://besp1svop7add" path="res://graphics/pokemon/vigoroth/back_shiny.png" id="2_j5p6e"]
+[ext_resource type="AudioStream" uid="uid://ba2eovi62okwr" path="res://sfx/se/cries/vigoroth.wav" id="3_qg87o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q3r26"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ht82t"]
+[ext_resource type="Texture2D" uid="uid://fis5l3l0kfqo" path="res://graphics/pokemon/vigoroth/front.png" id="6_o0sov"]
+[ext_resource type="Texture2D" uid="uid://cwci4ek0qexmt" path="res://graphics/pokemon/vigoroth/front_shiny.png" id="7_18s6x"]
+[ext_resource type="Texture2D" uid="uid://cr3k1bqey6cbk" path="res://graphics/pokemon/vigoroth/icon.png" id="8_87640"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y84rh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fmygr"]
+
+[sub_resource type="Resource" id="Resource_o0pqj"]
+script = ExtResource("4_q3r26")
+metodo = 1
+param = 36
+especieDestino = 289
+
+[sub_resource type="Resource" id="Resource_m08py"]
+script = ExtResource("9_y84rh")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_a2rkg"]
+script = ExtResource("9_y84rh")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_hnmvu"]
+script = ExtResource("9_y84rh")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_sjy4q"]
+script = ExtResource("9_y84rh")
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_crg61"]
+script = ExtResource("9_y84rh")
+nivel = 14
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_785d7"]
+script = ExtResource("9_y84rh")
+nivel = 17
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_apayj"]
+script = ExtResource("9_y84rh")
+nivel = 23
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_c2pey"]
+script = ExtResource("9_y84rh")
+nivel = 27
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_5ns7t"]
+script = ExtResource("9_y84rh")
+nivel = 33
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_au4bj"]
+script = ExtResource("9_y84rh")
+nivel = 37
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_gk1dp"]
+script = ExtResource("9_y84rh")
+nivel = 43
+moveID = 179
+
+[resource]
+script = ExtResource("10_fmygr")
+id = 288
+baseHP = 80
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 90
+baseSpAttack = 55
+baseSpDefense = 55
+types = Array[int]([1, 1])
+catchRate = 120
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([72, 0, 0])
+categoryName = "Wild Monkey"
+speciesName = "Vigoroth"
+cryID = ExtResource("3_qg87o")
+natDexNum = 288
+height = 1.4
+weight = 46.5
+description = "It can't keep still because its blood boils
+with energy. It runs through the fields
+and mountains all day to calm itself. If it
+doesn't, it can't sleep at night."
+bodyColor = 8
+frontNormal = ExtResource("6_o0sov")
+frontShiny = ExtResource("7_18s6x")
+backNormal = ExtResource("1_u2elm")
+backShiny = ExtResource("2_j5p6e")
+icon = ExtResource("8_87640")
+levelUpLearnset = Array[ExtResource("9_y84rh")]([SubResource("Resource_m08py"), SubResource("Resource_a2rkg"), SubResource("Resource_hnmvu"), SubResource("Resource_sjy4q"), SubResource("Resource_crg61"), SubResource("Resource_785d7"), SubResource("Resource_apayj"), SubResource("Resource_c2pey"), SubResource("Resource_5ns7t"), SubResource("Resource_au4bj"), SubResource("Resource_gk1dp")])
+evolutions = Array[ExtResource("4_q3r26")]([SubResource("Resource_o0pqj")])

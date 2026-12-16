@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://no78ikrd313v"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_is5ep"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_eci3k"]
+
+[sub_resource type="Resource" id="Resource_j6njp"]
+script = ExtResource("1_is5ep")
+moveEffect = 15
+stageAtk = 2
+
+[sub_resource type="Resource" id="Resource_nk7jw"]
+script = ExtResource("1_is5ep")
+moveEffect = 16
+stageDef = 2
+
+[resource]
+script = ExtResource("2_eci3k")
+id = 786
+moveName = "Spicy Extract"
+description = "Sharply ups target's Attack,
+harshly lowers its Defense."
+effect = 2
+type = 13
+category = 3
+accuracy = 0
+pp = 15
+magicCoatAffected = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_is5ep")]([SubResource("Resource_j6njp"), SubResource("Resource_nk7jw")])

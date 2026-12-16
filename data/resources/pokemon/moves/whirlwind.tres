@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://wtaye2txlnqs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_58jte"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kuw6c"]
+
+[sub_resource type="Resource" id="Resource_pmum2"]
+script = ExtResource("1_58jte")
+moveEffect = 102
+
+[resource]
+script = ExtResource("2_kuw6c")
+id = 18
+moveName = "Whirlwind"
+description = "Blows away the foe to switch
+it out or end wild battles."
+effect = 12
+type = 1
+category = 3
+accuracy = 0
+pp = 20
+zMoveValue = 20
+priority = -6
+ignoresProtect = true
+magicCoatAffected = true
+windMove = true
+ignoresSubstitute = true
+copycatBanned = true
+assistBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_58jte")]([SubResource("Resource_pmum2")])

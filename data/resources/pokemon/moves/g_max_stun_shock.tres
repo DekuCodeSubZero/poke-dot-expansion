@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cfh76lgtuxmqc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_sgggr"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kc4w0"]
+
+[sub_resource type="Resource" id="Resource_gtcpv"]
+script = ExtResource("1_sgggr")
+moveEffect = 11
+onSide = true
+efectosAleatorios = Array[int]([5, 2, 0])
+
+[resource]
+script = ExtResource("2_kc4w0")
+id = 926
+moveName = "G-Max Stun Shock"
+description = "G-Max Toxtricity attack.
+Poisons or paralyzes foes."
+effect = 255
+type = 14
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_sgggr")]([SubResource("Resource_gtcpv")])

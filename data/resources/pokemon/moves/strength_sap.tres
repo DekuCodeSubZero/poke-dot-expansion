@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b5u564u1pch63"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5xycs"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ypaao"]
+
+[sub_resource type="Resource" id="Resource_11bjq"]
+script = ExtResource("1_5xycs")
+moveEffect = 16
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_ypaao")
+id = 631
+moveName = "Strength Sap"
+description = "Restores HP equal to the
+foe's Attack and lowers it."
+effect = 213
+type = 13
+category = 3
+zMoveValue = 11
+magicCoatAffected = true
+healingMove = true
+additionalEffects = Array[ExtResource("1_5xycs")]([SubResource("Resource_11bjq")])

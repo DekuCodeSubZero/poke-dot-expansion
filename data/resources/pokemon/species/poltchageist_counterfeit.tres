@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsvb83f5ts3p8"]
+
+[ext_resource type="Texture2D" uid="uid://d075nndmmsku6" path="res://graphics/pokemon/poltchageist/back.png" id="1_x6wlt"]
+[ext_resource type="Texture2D" uid="uid://cfdhoc5vr82tt" path="res://graphics/pokemon/poltchageist/back_shiny.png" id="2_j1faw"]
+[ext_resource type="AudioStream" uid="uid://d2m1egdko5nvi" path="res://sfx/se/cries/poltchageist.wav" id="3_5br3p"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g0oas"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_13ytc"]
+[ext_resource type="Texture2D" uid="uid://bw06l818n5t30" path="res://graphics/pokemon/poltchageist/front.png" id="6_vnwmx"]
+[ext_resource type="Texture2D" uid="uid://bsjdcoi1tigji" path="res://graphics/pokemon/poltchageist/front_shiny.png" id="7_26xun"]
+[ext_resource type="Texture2D" uid="uid://cy01sla0wxcq8" path="res://graphics/pokemon/poltchageist/icon.png" id="8_nv655"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q7wi5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3vhho"]
+
+[sub_resource type="Resource" id="Resource_8qh3k"]
+script = ExtResource("4_g0oas")
+metodo = 3
+param = 801
+especieDestino = 1411
+
+[sub_resource type="Resource" id="Resource_vutos"]
+script = ExtResource("9_q7wi5")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_30vsj"]
+script = ExtResource("9_q7wi5")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_nuwti"]
+script = ExtResource("9_q7wi5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_mviqt"]
+script = ExtResource("9_q7wi5")
+nivel = 6
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_0d4ec"]
+script = ExtResource("9_q7wi5")
+nivel = 12
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_eb3pj"]
+script = ExtResource("9_q7wi5")
+nivel = 18
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_bwlum"]
+script = ExtResource("9_q7wi5")
+nivel = 24
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_b6ana"]
+script = ExtResource("9_q7wi5")
+nivel = 30
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_jtv6l"]
+script = ExtResource("9_q7wi5")
+nivel = 36
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_exxom"]
+script = ExtResource("9_q7wi5")
+nivel = 42
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_5kqf1"]
+script = ExtResource("9_q7wi5")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_dhg37"]
+script = ExtResource("9_q7wi5")
+nivel = 54
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_dhbht"]
+script = ExtResource("9_q7wi5")
+nivel = 60
+moveID = 437
+
+[resource]
+script = ExtResource("10_3vhho")
+id = 1409
+baseHP = 40
+baseAttack = 45
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 74
+baseSpDefense = 54
+types = Array[int]([13, 8])
+catchRate = 120
+expYield = 62
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([299, 0, 85])
+categoryName = "Matcha"
+speciesName = "Poltchageist"
+cryID = ExtResource("3_5br3p")
+natDexNum = 1409
+height = 0.1
+weight = 1.1
+description = "Supposedly, the regrets of a tea
+ceremony master who died before
+perfecting his craft lingered in some
+matcha and became a Pokémon."
+bodyColor = 3
+frontNormal = ExtResource("6_vnwmx")
+frontShiny = ExtResource("7_26xun")
+backNormal = ExtResource("1_x6wlt")
+backShiny = ExtResource("2_j1faw")
+icon = ExtResource("8_nv655")
+frontPicYOffset = 9
+backPicYOffset = 2
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_q7wi5")]([SubResource("Resource_vutos"), SubResource("Resource_30vsj"), SubResource("Resource_nuwti"), SubResource("Resource_mviqt"), SubResource("Resource_0d4ec"), SubResource("Resource_eb3pj"), SubResource("Resource_bwlum"), SubResource("Resource_b6ana"), SubResource("Resource_jtv6l"), SubResource("Resource_exxom"), SubResource("Resource_5kqf1"), SubResource("Resource_dhg37"), SubResource("Resource_dhbht")])
+evolutions = Array[ExtResource("4_g0oas")]([SubResource("Resource_8qh3k")])
+formSpeciesIDTable = Array[int]([1409, 1410])

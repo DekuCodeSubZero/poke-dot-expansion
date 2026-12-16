@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://yngrysgwo5c6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_x8ywm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vracf"]
+
+[sub_resource type="Resource" id="Resource_hu6v4"]
+script = ExtResource("1_x8ywm")
+moveEffect = 40
+
+[resource]
+script = ExtResource("2_vracf")
+id = 377
+moveName = "Heal Block"
+description = "Prevents the foes from
+recovering HP for 5 turns."
+effect = 21
+type = 15
+category = 3
+target = 4
+pp = 15
+zMoveValue = 18
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_x8ywm")]([SubResource("Resource_hu6v4")])

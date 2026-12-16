@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://81ixpdrxkxud"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ncrd7"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lulel"]
+
+[sub_resource type="Resource" id="Resource_5gfyi"]
+script = ExtResource("1_ncrd7")
+moveEffect = 2
+chance = 10
+
+[resource]
+script = ExtResource("2_lulel")
+id = 440
+moveName = "Cross Poison"
+description = "A slash that may poison a
+foe and do critical damage."
+type = 4
+power = 70
+pp = 20
+criticalHitStage = 1
+makesContact = true
+slicingMove = true
+additionalEffects = Array[ExtResource("1_ncrd7")]([SubResource("Resource_5gfyi")])

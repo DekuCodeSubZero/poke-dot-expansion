@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://gcxss7w7prji"]
+
+[ext_resource type="Texture2D" uid="uid://bwcgk8j610qvj" path="res://graphics/pokemon/gulpin/back.png" id="1_8qid5"]
+[ext_resource type="Texture2D" uid="uid://d0a5r18q73rw6" path="res://graphics/pokemon/gulpin/back_shiny.png" id="2_ewwxj"]
+[ext_resource type="AudioStream" uid="uid://hxdorld88elu" path="res://sfx/se/cries/gulpin.wav" id="3_jf7px"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u33dy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s3tf4"]
+[ext_resource type="Texture2D" uid="uid://bhtf6tfi7bjlj" path="res://graphics/pokemon/gulpin/front.png" id="6_eejpl"]
+[ext_resource type="Texture2D" uid="uid://5h35w7x825xy" path="res://graphics/pokemon/gulpin/front_shiny.png" id="7_l3gr4"]
+[ext_resource type="Texture2D" uid="uid://bjwea0425i4mc" path="res://graphics/pokemon/gulpin/icon.png" id="8_tq87g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_txkgx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u7771"]
+
+[sub_resource type="Resource" id="Resource_sj35t"]
+script = ExtResource("4_u33dy")
+metodo = 1
+param = 26
+especieDestino = 317
+
+[sub_resource type="Resource" id="Resource_yn5k3"]
+script = ExtResource("9_txkgx")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_sl2xs"]
+script = ExtResource("9_txkgx")
+nivel = 5
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_goexh"]
+script = ExtResource("9_txkgx")
+nivel = 8
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_4nk07"]
+script = ExtResource("9_txkgx")
+nivel = 10
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_a7q1i"]
+script = ExtResource("9_txkgx")
+nivel = 12
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_4fxha"]
+script = ExtResource("9_txkgx")
+nivel = 17
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_03wlt"]
+script = ExtResource("9_txkgx")
+nivel = 20
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_237k2"]
+script = ExtResource("9_txkgx")
+nivel = 25
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_4d5r8"]
+script = ExtResource("9_txkgx")
+nivel = 28
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_usrd8"]
+script = ExtResource("9_txkgx")
+nivel = 28
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_xj82e"]
+script = ExtResource("9_txkgx")
+nivel = 28
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_lk6du"]
+script = ExtResource("9_txkgx")
+nivel = 33
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_yusly"]
+script = ExtResource("9_txkgx")
+nivel = 36
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_txpqm"]
+script = ExtResource("9_txkgx")
+nivel = 41
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_jmnsk"]
+script = ExtResource("9_txkgx")
+nivel = 44
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_ukswg"]
+script = ExtResource("9_txkgx")
+nivel = 49
+moveID = 441
+
+[resource]
+script = ExtResource("10_u7771")
+id = 316
+baseHP = 70
+baseAttack = 43
+baseDefense = 53
+baseSpeed = 40
+baseSpAttack = 43
+baseSpDefense = 53
+types = Array[int]([4, 4])
+catchRate = 225
+evYieldHP = 1
+itemCommon = 520
+itemRare = 523
+genderRatio = 127
+eggCycles = 20
+growthRate = 2
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([64, 60, 82])
+categoryName = "Stomach"
+speciesName = "Gulpin"
+cryID = ExtResource("3_jf7px")
+natDexNum = 316
+height = 0.4
+weight = 10.3
+description = "This Pokémon's stomach fluid can even
+digest scrap iron. In one gulp, it can
+swallow something that is as large as
+itself."
+bodyColor = 3
+frontNormal = ExtResource("6_eejpl")
+frontShiny = ExtResource("7_l3gr4")
+backNormal = ExtResource("1_8qid5")
+backShiny = ExtResource("2_ewwxj")
+icon = ExtResource("8_tq87g")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_txkgx")]([SubResource("Resource_yn5k3"), SubResource("Resource_sl2xs"), SubResource("Resource_goexh"), SubResource("Resource_4nk07"), SubResource("Resource_a7q1i"), SubResource("Resource_4fxha"), SubResource("Resource_03wlt"), SubResource("Resource_237k2"), SubResource("Resource_4d5r8"), SubResource("Resource_usrd8"), SubResource("Resource_xj82e"), SubResource("Resource_lk6du"), SubResource("Resource_yusly"), SubResource("Resource_txpqm"), SubResource("Resource_jmnsk"), SubResource("Resource_ukswg")])
+evolutions = Array[ExtResource("4_u33dy")]([SubResource("Resource_sj35t")])

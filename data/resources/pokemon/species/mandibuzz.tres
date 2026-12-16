@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xehwcb5fri6n"]
+
+[ext_resource type="Texture2D" uid="uid://b8kejdlng8y5o" path="res://graphics/pokemon/mandibuzz/back.png" id="1_nm7qx"]
+[ext_resource type="Texture2D" uid="uid://cic501mc7pxs4" path="res://graphics/pokemon/mandibuzz/back_shiny.png" id="2_23q1m"]
+[ext_resource type="AudioStream" uid="uid://cm6xmwkwixnuw" path="res://sfx/se/cries/mandibuzz.wav" id="3_51p73"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qor3k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x8wy3"]
+[ext_resource type="Texture2D" uid="uid://h7vpl5st6yq3" path="res://graphics/pokemon/mandibuzz/front.png" id="6_0d1f4"]
+[ext_resource type="Texture2D" uid="uid://b50kq8l1y3iun" path="res://graphics/pokemon/mandibuzz/front_shiny.png" id="7_h1mo2"]
+[ext_resource type="Texture2D" uid="uid://cxpn26b3bluct" path="res://graphics/pokemon/mandibuzz/icon.png" id="8_u2mdc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kt07g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eo1kq"]
+
+[sub_resource type="Resource" id="Resource_oysfy"]
+script = ExtResource("9_kt07g")
+nivel = 0
+moveID = 198
+
+[sub_resource type="Resource" id="Resource_b302d"]
+script = ExtResource("9_kt07g")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_2hsfe"]
+script = ExtResource("9_kt07g")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_74vjx"]
+script = ExtResource("9_kt07g")
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_1dklm"]
+script = ExtResource("9_kt07g")
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_5sc4f"]
+script = ExtResource("9_kt07g")
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_gyvua"]
+script = ExtResource("9_kt07g")
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_bbbxl"]
+script = ExtResource("9_kt07g")
+nivel = 18
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_hvybk"]
+script = ExtResource("9_kt07g")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_e4kia"]
+script = ExtResource("9_kt07g")
+nivel = 30
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_mj1kj"]
+script = ExtResource("9_kt07g")
+nivel = 36
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_gvg2p"]
+script = ExtResource("9_kt07g")
+nivel = 42
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_5cyt2"]
+script = ExtResource("9_kt07g")
+nivel = 48
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_vo8e0"]
+script = ExtResource("9_kt07g")
+nivel = 57
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_6ii3t"]
+script = ExtResource("9_kt07g")
+nivel = 64
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_usrvc"]
+script = ExtResource("9_kt07g")
+nivel = 72
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_kt2sf"]
+script = ExtResource("9_kt07g")
+nivel = 80
+moveID = 413
+
+[resource]
+script = ExtResource("10_eo1kq")
+id = 630
+baseHP = 110
+baseAttack = 65
+baseDefense = 105
+baseSpeed = 80
+baseSpAttack = 55
+baseSpDefense = 95
+types = Array[int]([18, 3])
+catchRate = 60
+expYield = 179
+evYieldSpAttack = 2
+genderRatio = 254
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 142, 133])
+categoryName = "Bone Vulture"
+speciesName = "Mandibuzz"
+cryID = ExtResource("3_51p73")
+natDexNum = 630
+height = 1.2
+weight = 39.5
+description = "They adorn themselves beautifully with
+bones. This is supposedly an effort to
+attract males, but no male Mandibuzz
+have ever been found."
+bodyColor = 5
+frontNormal = ExtResource("6_0d1f4")
+frontShiny = ExtResource("7_h1mo2")
+backNormal = ExtResource("1_nm7qx")
+backShiny = ExtResource("2_23q1m")
+icon = ExtResource("8_u2mdc")
+frontPicYOffset = 1
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_kt07g")]([SubResource("Resource_oysfy"), SubResource("Resource_b302d"), SubResource("Resource_2hsfe"), SubResource("Resource_74vjx"), SubResource("Resource_1dklm"), SubResource("Resource_5sc4f"), SubResource("Resource_gyvua"), SubResource("Resource_bbbxl"), SubResource("Resource_hvybk"), SubResource("Resource_e4kia"), SubResource("Resource_mj1kj"), SubResource("Resource_gvg2p"), SubResource("Resource_5cyt2"), SubResource("Resource_vo8e0"), SubResource("Resource_6ii3t"), SubResource("Resource_usrvc"), SubResource("Resource_kt2sf")])

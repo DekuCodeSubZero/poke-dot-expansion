@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hve8g6x0rt0e"]
+
+[ext_resource type="Texture2D" uid="uid://il82lkix6hhb" path="res://graphics/pokemon/silicobra/back.png" id="1_do5yx"]
+[ext_resource type="Texture2D" uid="uid://b1u0hm2mo7tpj" path="res://graphics/pokemon/silicobra/back_shiny.png" id="2_vv1ko"]
+[ext_resource type="AudioStream" uid="uid://cmsn5am6bbxn5" path="res://sfx/se/cries/silicobra.wav" id="3_rogws"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_y5vm8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uv4hf"]
+[ext_resource type="Texture2D" uid="uid://kqao0t4dk7qq" path="res://graphics/pokemon/silicobra/front.png" id="6_bul7c"]
+[ext_resource type="Texture2D" uid="uid://cve1wlrsjpnjl" path="res://graphics/pokemon/silicobra/front_shiny.png" id="7_1vgc8"]
+[ext_resource type="Texture2D" uid="uid://b5ghxdgeee5fi" path="res://graphics/pokemon/silicobra/icon.png" id="8_mowsk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7dbx2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gkbru"]
+
+[sub_resource type="Resource" id="Resource_gbuts"]
+script = ExtResource("4_y5vm8")
+metodo = 1
+param = 36
+especieDestino = 844
+
+[sub_resource type="Resource" id="Resource_0cv2d"]
+script = ExtResource("9_7dbx2")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_mugb2"]
+script = ExtResource("9_7dbx2")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_fwk2j"]
+script = ExtResource("9_7dbx2")
+nivel = 5
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_14g3i"]
+script = ExtResource("9_7dbx2")
+nivel = 10
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_qe333"]
+script = ExtResource("9_7dbx2")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_3pjya"]
+script = ExtResource("9_7dbx2")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_1usjt"]
+script = ExtResource("9_7dbx2")
+nivel = 25
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_hvx1j"]
+script = ExtResource("9_7dbx2")
+nivel = 30
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_2s04i"]
+script = ExtResource("9_7dbx2")
+nivel = 35
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_fwnp5"]
+script = ExtResource("9_7dbx2")
+nivel = 40
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_tr1e0"]
+script = ExtResource("9_7dbx2")
+nivel = 45
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_nt7l6"]
+script = ExtResource("9_7dbx2")
+nivel = 50
+moveID = 328
+
+[resource]
+script = ExtResource("10_gkbru")
+id = 843
+baseHP = 52
+baseAttack = 57
+baseDefense = 75
+baseSpeed = 46
+baseSpAttack = 35
+baseSpDefense = 50
+types = Array[int]([5, 5])
+expYield = 63
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([245, 61, 8])
+categoryName = "Sand Snake"
+speciesName = "Silicobra"
+cryID = ExtResource("3_rogws")
+natDexNum = 843
+height = 2.2
+weight = 7.6
+description = "As it digs, it swallows sand and stores
+it in its neck pouch. The pouch can hold
+more than 17 pounds of sand."
+bodyColor = 3
+frontNormal = ExtResource("6_bul7c")
+frontShiny = ExtResource("7_1vgc8")
+backNormal = ExtResource("1_do5yx")
+backShiny = ExtResource("2_vv1ko")
+icon = ExtResource("8_mowsk")
+frontPicYOffset = 12
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_7dbx2")]([SubResource("Resource_0cv2d"), SubResource("Resource_mugb2"), SubResource("Resource_fwk2j"), SubResource("Resource_14g3i"), SubResource("Resource_qe333"), SubResource("Resource_3pjya"), SubResource("Resource_1usjt"), SubResource("Resource_hvx1j"), SubResource("Resource_2s04i"), SubResource("Resource_fwnp5"), SubResource("Resource_tr1e0"), SubResource("Resource_nt7l6")])
+evolutions = Array[ExtResource("4_y5vm8")]([SubResource("Resource_gbuts")])

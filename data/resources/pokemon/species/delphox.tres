@@ -1,0 +1,156 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ti8o6t1ucjqg"]
+
+[ext_resource type="Texture2D" uid="uid://7amk80t8jtur" path="res://graphics/pokemon/delphox/back.png" id="1_tgki4"]
+[ext_resource type="Texture2D" uid="uid://bmgbijgtvb6p7" path="res://graphics/pokemon/delphox/back_shiny.png" id="2_53e5b"]
+[ext_resource type="AudioStream" uid="uid://br1046a7eoib5" path="res://sfx/se/cries/delphox.wav" id="3_twsle"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b6tdh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sssu0"]
+[ext_resource type="Texture2D" uid="uid://delq78jm37qt" path="res://graphics/pokemon/delphox/front.png" id="6_a885n"]
+[ext_resource type="Texture2D" uid="uid://bwl355kgnt1c" path="res://graphics/pokemon/delphox/front_shiny.png" id="7_ag76m"]
+[ext_resource type="Texture2D" uid="uid://k1a8nvqm6v51" path="res://graphics/pokemon/delphox/icon.png" id="8_vn108"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vx8or"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y2752"]
+
+[sub_resource type="Resource" id="Resource_4wsyj"]
+script = ExtResource("5_sssu0")
+metodo = 14
+especieDestino = 1539
+item = 844
+
+[sub_resource type="Resource" id="Resource_ut573"]
+script = ExtResource("5_sssu0")
+metodo = 5
+especieDestino = 655
+
+[sub_resource type="Resource" id="Resource_r5u8w"]
+script = ExtResource("5_sssu0")
+metodo = 7
+especieDestino = 655
+
+[sub_resource type="Resource" id="Resource_ilggn"]
+script = ExtResource("9_vx8or")
+nivel = 0
+moveID = 595
+
+[sub_resource type="Resource" id="Resource_1uyc2"]
+script = ExtResource("9_vx8or")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_uly1o"]
+script = ExtResource("9_vx8or")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_sqsu3"]
+script = ExtResource("9_vx8or")
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_a7jgp"]
+script = ExtResource("9_vx8or")
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_v4xyb"]
+script = ExtResource("9_vx8or")
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_o3im0"]
+script = ExtResource("9_vx8or")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_qa8ry"]
+script = ExtResource("9_vx8or")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_hmja7"]
+script = ExtResource("9_vx8or")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_4vql8"]
+script = ExtResource("9_vx8or")
+nivel = 14
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_i61qk"]
+script = ExtResource("9_vx8or")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_1t4ia"]
+script = ExtResource("9_vx8or")
+nivel = 22
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_slltl"]
+script = ExtResource("9_vx8or")
+nivel = 28
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_87jua"]
+script = ExtResource("9_vx8or")
+nivel = 38
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_gamvh"]
+script = ExtResource("9_vx8or")
+nivel = 45
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_d1wyk"]
+script = ExtResource("9_vx8or")
+nivel = 51
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_fk0ek"]
+script = ExtResource("9_vx8or")
+nivel = 57
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_aadbg"]
+script = ExtResource("9_vx8or")
+nivel = 62
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_cipiw"]
+script = ExtResource("9_vx8or")
+nivel = 68
+moveID = 478
+
+[sub_resource type="Resource" id="Resource_5ksj6"]
+script = ExtResource("9_vx8or")
+nivel = 74
+moveID = 126
+
+[resource]
+script = ExtResource("10_y2752")
+id = 655
+baseHP = 75
+baseAttack = 69
+baseDefense = 72
+baseSpeed = 104
+baseSpAttack = 114
+baseSpDefense = 100
+types = Array[int]([11, 15])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 170])
+categoryName = "Fox"
+speciesName = "Delphox"
+cryID = ExtResource("3_twsle")
+natDexNum = 655
+height = 1.5
+weight = 39.0
+description = "It gazes into the flame at the tip of its
+branch to achieve a focused state, which
+allows it to see into the future. It uses
+psychic power to incinerate its foes."
+frontNormal = ExtResource("6_a885n")
+frontShiny = ExtResource("7_ag76m")
+backNormal = ExtResource("1_tgki4")
+backShiny = ExtResource("2_53e5b")
+icon = ExtResource("8_vn108")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_vx8or")]([SubResource("Resource_ilggn"), SubResource("Resource_1uyc2"), SubResource("Resource_uly1o"), SubResource("Resource_sqsu3"), SubResource("Resource_a7jgp"), SubResource("Resource_v4xyb"), SubResource("Resource_o3im0"), SubResource("Resource_qa8ry"), SubResource("Resource_hmja7"), SubResource("Resource_4vql8"), SubResource("Resource_i61qk"), SubResource("Resource_1t4ia"), SubResource("Resource_slltl"), SubResource("Resource_87jua"), SubResource("Resource_gamvh"), SubResource("Resource_d1wyk"), SubResource("Resource_fk0ek"), SubResource("Resource_aadbg"), SubResource("Resource_cipiw"), SubResource("Resource_5ksj6")])
+formSpeciesIDTable = Array[int]([655, 1539])
+formChangeTable = Array[ExtResource("5_sssu0")]([SubResource("Resource_4wsyj"), SubResource("Resource_ut573"), SubResource("Resource_r5u8w")])

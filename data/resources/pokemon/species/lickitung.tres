@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lxxbt1gqm0tp"]
+
+[ext_resource type="Texture2D" uid="uid://bm0jvkcxcgw56" path="res://graphics/pokemon/lickitung/back.png" id="1_jldyk"]
+[ext_resource type="Texture2D" uid="uid://bwqe6jhtsouo3" path="res://graphics/pokemon/lickitung/back_shiny.png" id="2_8kbc0"]
+[ext_resource type="AudioStream" uid="uid://dvwio0mak3xkw" path="res://sfx/se/cries/lickitung.wav" id="3_ydc1s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f74to"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vlxo8"]
+[ext_resource type="Texture2D" uid="uid://bhxd77rsjrjx2" path="res://graphics/pokemon/lickitung/front.png" id="6_ljwsl"]
+[ext_resource type="Texture2D" uid="uid://shhm8ca5csbe" path="res://graphics/pokemon/lickitung/front_shiny.png" id="7_t5g2w"]
+[ext_resource type="Texture2D" uid="uid://j5brr17wa30m" path="res://graphics/pokemon/lickitung/icon.png" id="8_27k2q"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qgrss"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2vvsg"]
+
+[sub_resource type="Resource" id="Resource_ug0xp"]
+script = ExtResource("4_f74to")
+metodo = 1
+especieDestino = 463
+
+[sub_resource type="Resource" id="Resource_1nw3t"]
+script = ExtResource("9_qgrss")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_s2aj4"]
+script = ExtResource("9_qgrss")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_vvsxv"]
+script = ExtResource("9_qgrss")
+nivel = 6
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_ir4be"]
+script = ExtResource("9_qgrss")
+nivel = 12
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_6st1b"]
+script = ExtResource("9_qgrss")
+nivel = 18
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_bpn7e"]
+script = ExtResource("9_qgrss")
+nivel = 24
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_pseti"]
+script = ExtResource("9_qgrss")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_3x72f"]
+script = ExtResource("9_qgrss")
+nivel = 36
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_cvnss"]
+script = ExtResource("9_qgrss")
+nivel = 42
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_qqbhi"]
+script = ExtResource("9_qgrss")
+nivel = 48
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_5xvuj"]
+script = ExtResource("9_qgrss")
+nivel = 54
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_lsury"]
+script = ExtResource("9_qgrss")
+nivel = 60
+moveID = 187
+
+[resource]
+script = ExtResource("10_2vvsg")
+id = 108
+baseHP = 90
+baseAttack = 55
+baseDefense = 75
+baseSpeed = 30
+baseSpAttack = 60
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldHP = 2
+itemRare = 485
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([20, 12, 13])
+categoryName = "Licking"
+speciesName = "Lickitung"
+cryID = ExtResource("3_ydc1s")
+natDexNum = 108
+height = 1.2
+weight = 65.5
+description = "Whenever it sees something unfamiliar,
+it always licks the object because it
+memorizes things by texture and taste.
+It is somewhat put off by sour things."
+bodyColor = 9
+frontNormal = ExtResource("6_ljwsl")
+frontShiny = ExtResource("7_t5g2w")
+backNormal = ExtResource("1_jldyk")
+backShiny = ExtResource("2_8kbc0")
+icon = ExtResource("8_27k2q")
+levelUpLearnset = Array[ExtResource("9_qgrss")]([SubResource("Resource_1nw3t"), SubResource("Resource_s2aj4"), SubResource("Resource_vvsxv"), SubResource("Resource_ir4be"), SubResource("Resource_6st1b"), SubResource("Resource_bpn7e"), SubResource("Resource_pseti"), SubResource("Resource_3x72f"), SubResource("Resource_cvnss"), SubResource("Resource_qqbhi"), SubResource("Resource_5xvuj"), SubResource("Resource_lsury")])
+evolutions = Array[ExtResource("4_f74to")]([SubResource("Resource_ug0xp")])

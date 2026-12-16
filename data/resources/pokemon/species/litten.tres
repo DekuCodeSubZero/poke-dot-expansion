@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bkwpqxgb1urq"]
+
+[ext_resource type="Texture2D" uid="uid://cvsy117n52s7n" path="res://graphics/pokemon/litten/back.png" id="1_dqr6l"]
+[ext_resource type="Texture2D" uid="uid://dtqhpol55snq3" path="res://graphics/pokemon/litten/back_shiny.png" id="2_wbrf5"]
+[ext_resource type="AudioStream" uid="uid://dadyrte0vvctj" path="res://sfx/se/cries/litten.wav" id="3_x5h0m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_igosg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ijrys"]
+[ext_resource type="Texture2D" uid="uid://dnfq6wlacyxw6" path="res://graphics/pokemon/litten/front.png" id="6_ggt17"]
+[ext_resource type="Texture2D" uid="uid://cl88bk0k10ak8" path="res://graphics/pokemon/litten/front_shiny.png" id="7_2y2do"]
+[ext_resource type="Texture2D" uid="uid://bilo4dbfs55sx" path="res://graphics/pokemon/litten/icon.png" id="8_5310y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xg1bu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0u1ci"]
+
+[sub_resource type="Resource" id="Resource_1i7pe"]
+script = ExtResource("4_igosg")
+metodo = 1
+param = 17
+especieDestino = 726
+
+[sub_resource type="Resource" id="Resource_csp0p"]
+script = ExtResource("9_xg1bu")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_455da"]
+script = ExtResource("9_xg1bu")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_j6364"]
+script = ExtResource("9_xg1bu")
+nivel = 3
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_cel0t"]
+script = ExtResource("9_xg1bu")
+nivel = 6
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_fkq02"]
+script = ExtResource("9_xg1bu")
+nivel = 9
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_wwjgq"]
+script = ExtResource("9_xg1bu")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_onqqc"]
+script = ExtResource("9_xg1bu")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_u34x7"]
+script = ExtResource("9_xg1bu")
+nivel = 18
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_oodev"]
+script = ExtResource("9_xg1bu")
+nivel = 21
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_7pg61"]
+script = ExtResource("9_xg1bu")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_kw1o0"]
+script = ExtResource("9_xg1bu")
+nivel = 27
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_4k28f"]
+script = ExtResource("9_xg1bu")
+nivel = 30
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_vmlu3"]
+script = ExtResource("9_xg1bu")
+nivel = 33
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_4yjqd"]
+script = ExtResource("9_xg1bu")
+nivel = 36
+moveID = 394
+
+[resource]
+script = ExtResource("10_0u1ci")
+id = 725
+baseHP = 45
+baseAttack = 65
+baseDefense = 40
+baseSpeed = 70
+baseSpAttack = 60
+baseSpDefense = 40
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 64
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 22])
+categoryName = "Fire Cat"
+speciesName = "Litten"
+cryID = ExtResource("3_x5h0m")
+natDexNum = 725
+height = 0.4
+weight = 4.3
+description = "While grooming itself, it builds up fur
+inside its stomach. It sets the fur alight
+and spews fiery attacks, which change
+based on how it coughs."
+frontNormal = ExtResource("6_ggt17")
+frontShiny = ExtResource("7_2y2do")
+backNormal = ExtResource("1_dqr6l")
+backShiny = ExtResource("2_wbrf5")
+icon = ExtResource("8_5310y")
+frontPicYOffset = 12
+backPicYOffset = 11
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_xg1bu")]([SubResource("Resource_csp0p"), SubResource("Resource_455da"), SubResource("Resource_j6364"), SubResource("Resource_cel0t"), SubResource("Resource_fkq02"), SubResource("Resource_wwjgq"), SubResource("Resource_onqqc"), SubResource("Resource_u34x7"), SubResource("Resource_oodev"), SubResource("Resource_7pg61"), SubResource("Resource_kw1o0"), SubResource("Resource_4k28f"), SubResource("Resource_vmlu3"), SubResource("Resource_4yjqd")])
+evolutions = Array[ExtResource("4_igosg")]([SubResource("Resource_1i7pe")])

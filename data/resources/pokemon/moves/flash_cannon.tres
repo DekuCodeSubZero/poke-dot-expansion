@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://btq37laupvko0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jumnq"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_58ax7"]
+
+[sub_resource type="Resource" id="Resource_1sxqe"]
+script = ExtResource("1_jumnq")
+moveEffect = 16
+chance = 10
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_58ax7")
+id = 430
+moveName = "Flash Cannon"
+description = "Releases a blast of light
+that may lower Sp. Def."
+type = 9
+category = 2
+power = 80
+pp = 10
+additionalEffects = Array[ExtResource("1_jumnq")]([SubResource("Resource_1sxqe")])

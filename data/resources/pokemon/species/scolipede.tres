@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dn2uqrcetbd80"]
+
+[ext_resource type="Texture2D" uid="uid://ciyii1rqw8fst" path="res://graphics/pokemon/scolipede/back.png" id="1_kujlc"]
+[ext_resource type="Texture2D" uid="uid://cocwd2rsed7cf" path="res://graphics/pokemon/scolipede/back_shiny.png" id="2_pa07p"]
+[ext_resource type="AudioStream" uid="uid://b1ihv44hcnoao" path="res://sfx/se/cries/scolipede.wav" id="3_1hbji"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_opypg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qfv26"]
+[ext_resource type="Texture2D" uid="uid://d1uhu8mxmpjai" path="res://graphics/pokemon/scolipede/front.png" id="6_mrrdc"]
+[ext_resource type="Texture2D" uid="uid://62xggvbdhrdw" path="res://graphics/pokemon/scolipede/front_shiny.png" id="7_crfrx"]
+[ext_resource type="Texture2D" uid="uid://c1d6hwba0r0cr" path="res://graphics/pokemon/scolipede/icon.png" id="8_fhmaw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ar2r5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nv5l4"]
+
+[sub_resource type="Resource" id="Resource_pvxc8"]
+script = ExtResource("5_qfv26")
+metodo = 14
+especieDestino = 1534
+item = 839
+
+[sub_resource type="Resource" id="Resource_ectfo"]
+script = ExtResource("5_qfv26")
+metodo = 5
+especieDestino = 545
+
+[sub_resource type="Resource" id="Resource_gmmh8"]
+script = ExtResource("5_qfv26")
+metodo = 7
+especieDestino = 545
+
+[sub_resource type="Resource" id="Resource_ua38l"]
+script = ExtResource("9_ar2r5")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_gjlt7"]
+script = ExtResource("9_ar2r5")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_q27ta"]
+script = ExtResource("9_ar2r5")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_5tjlm"]
+script = ExtResource("9_ar2r5")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_ess5b"]
+script = ExtResource("9_ar2r5")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_an4nx"]
+script = ExtResource("9_ar2r5")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_vqx7p"]
+script = ExtResource("9_ar2r5")
+nivel = 12
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_je8db"]
+script = ExtResource("9_ar2r5")
+nivel = 16
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_jhim2"]
+script = ExtResource("9_ar2r5")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_mvt7t"]
+script = ExtResource("9_ar2r5")
+nivel = 26
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_eg6a8"]
+script = ExtResource("9_ar2r5")
+nivel = 34
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_sdjql"]
+script = ExtResource("9_ar2r5")
+nivel = 42
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_rlsou"]
+script = ExtResource("9_ar2r5")
+nivel = 50
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_0h7vc"]
+script = ExtResource("9_ar2r5")
+nivel = 58
+moveID = 599
+
+[sub_resource type="Resource" id="Resource_2xls4"]
+script = ExtResource("9_ar2r5")
+nivel = 66
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_2p1js"]
+script = ExtResource("9_ar2r5")
+nivel = 74
+moveID = 224
+
+[resource]
+script = ExtResource("10_nv5l4")
+id = 545
+baseHP = 60
+baseDefense = 89
+baseSpeed = 112
+baseSpAttack = 55
+baseSpDefense = 69
+types = Array[int]([7, 4])
+catchRate = 45
+expYield = 243
+evYieldSpeed = 3
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([38, 68, 3])
+categoryName = "Megapede"
+speciesName = "Scolipede"
+cryID = ExtResource("3_1hbji")
+natDexNum = 545
+height = 2.5
+weight = 200.5
+description = "With quick movements, it chases down
+its foes, attacking relentlessly with its
+horns until it prevails. Then it finishes
+them off with deadly poison."
+frontNormal = ExtResource("6_mrrdc")
+frontShiny = ExtResource("7_crfrx")
+backNormal = ExtResource("1_kujlc")
+backShiny = ExtResource("2_pa07p")
+icon = ExtResource("8_fhmaw")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_ar2r5")]([SubResource("Resource_ua38l"), SubResource("Resource_gjlt7"), SubResource("Resource_q27ta"), SubResource("Resource_5tjlm"), SubResource("Resource_ess5b"), SubResource("Resource_an4nx"), SubResource("Resource_vqx7p"), SubResource("Resource_je8db"), SubResource("Resource_jhim2"), SubResource("Resource_mvt7t"), SubResource("Resource_eg6a8"), SubResource("Resource_sdjql"), SubResource("Resource_rlsou"), SubResource("Resource_0h7vc"), SubResource("Resource_2xls4"), SubResource("Resource_2p1js")])
+formSpeciesIDTable = Array[int]([545, 1534])
+formChangeTable = Array[ExtResource("5_qfv26")]([SubResource("Resource_pvxc8"), SubResource("Resource_ectfo"), SubResource("Resource_gmmh8")])

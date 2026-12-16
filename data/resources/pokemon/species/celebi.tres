@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://belpaijjbcq7o"]
+
+[ext_resource type="Texture2D" uid="uid://b64ym5g65720t" path="res://graphics/pokemon/celebi/back.png" id="1_i02lf"]
+[ext_resource type="Texture2D" uid="uid://dmupfplxw5mwe" path="res://graphics/pokemon/celebi/back_shiny.png" id="2_hbk82"]
+[ext_resource type="AudioStream" uid="uid://cofgt42iqwtes" path="res://sfx/se/cries/celebi.wav" id="3_e1k47"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6jw6a"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_brcff"]
+[ext_resource type="Texture2D" uid="uid://1w50e167axid" path="res://graphics/pokemon/celebi/front.png" id="6_80lud"]
+[ext_resource type="Texture2D" uid="uid://cf47cn8t0q71g" path="res://graphics/pokemon/celebi/front_shiny.png" id="7_xjuak"]
+[ext_resource type="Texture2D" uid="uid://woilpd0h821w" path="res://graphics/pokemon/celebi/icon.png" id="8_wtivb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n2m68"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5ijdo"]
+
+[sub_resource type="Resource" id="Resource_gye8s"]
+script = ExtResource("9_n2m68")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_lpsa4"]
+script = ExtResource("9_n2m68")
+moveID = 215
+
+[sub_resource type="Resource" id="Resource_hwgd5"]
+script = ExtResource("9_n2m68")
+nivel = 10
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_ug1ef"]
+script = ExtResource("9_n2m68")
+nivel = 20
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_b24lw"]
+script = ExtResource("9_n2m68")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_kmldm"]
+script = ExtResource("9_n2m68")
+nivel = 40
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_10h7m"]
+script = ExtResource("9_n2m68")
+nivel = 50
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_42dwg"]
+script = ExtResource("9_n2m68")
+nivel = 60
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_xibp2"]
+script = ExtResource("9_n2m68")
+nivel = 70
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_fub5e"]
+script = ExtResource("9_n2m68")
+nivel = 80
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_xvga3"]
+script = ExtResource("9_n2m68")
+nivel = 90
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_fno4f"]
+script = ExtResource("9_n2m68")
+nivel = 100
+moveID = 195
+
+[resource]
+script = ExtResource("10_5ijdo")
+id = 251
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([15, 13])
+catchRate = 45
+expYield = 300
+evYieldHP = 3
+itemCommon = 522
+itemRare = 522
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([30, 0, 0])
+categoryName = "Time Travel"
+speciesName = "Celebi"
+cryID = ExtResource("3_e1k47")
+natDexNum = 251
+height = 0.6
+weight = 5.0
+description = "This Pokémon came from the future by
+crossing over time. It is thought that so
+long as Celebi appears, a bright and
+shining future awaits us."
+bodyColor = 3
+frontNormal = ExtResource("6_80lud")
+frontShiny = ExtResource("7_xjuak")
+backNormal = ExtResource("1_i02lf")
+backShiny = ExtResource("2_hbk82")
+icon = ExtResource("8_wtivb")
+enemyMonElevation = 15
+levelUpLearnset = Array[ExtResource("9_n2m68")]([SubResource("Resource_gye8s"), SubResource("Resource_lpsa4"), SubResource("Resource_hwgd5"), SubResource("Resource_ug1ef"), SubResource("Resource_b24lw"), SubResource("Resource_kmldm"), SubResource("Resource_10h7m"), SubResource("Resource_42dwg"), SubResource("Resource_xibp2"), SubResource("Resource_fub5e"), SubResource("Resource_xvga3"), SubResource("Resource_fno4f")])
+isMythical = true
+isFrontierBanned = true

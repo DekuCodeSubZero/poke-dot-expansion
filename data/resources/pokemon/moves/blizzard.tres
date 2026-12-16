@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ypwrma7oeb2g"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ihcq1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_chudx"]
+
+[sub_resource type="Resource" id="Resource_e8ynn"]
+script = ExtResource("1_ihcq1")
+moveEffect = 7
+chance = 10
+
+[resource]
+script = ExtResource("2_chudx")
+id = 59
+moveName = "Blizzard"
+description = "Hits the foes with an icy
+storm. May cause frostbite."
+type = 16
+category = 2
+power = 110
+accuracy = 70
+target = 4
+windMove = true
+alwaysHitsInHailSnow = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ihcq1")]([SubResource("Resource_e8ynn")])

@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ciog44leitk4d"]
+
+[ext_resource type="Texture2D" uid="uid://bcf5o8nnrdmmq" path="res://graphics/pokemon/turtwig/back.png" id="1_qev2f"]
+[ext_resource type="Texture2D" uid="uid://b662eyj0v7qwx" path="res://graphics/pokemon/turtwig/back_shiny.png" id="2_rm8tm"]
+[ext_resource type="AudioStream" uid="uid://c0e7cogsm6kkh" path="res://sfx/se/cries/turtwig.wav" id="3_kupqd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kolm2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sh1t7"]
+[ext_resource type="Texture2D" uid="uid://dyj58w4wxscfe" path="res://graphics/pokemon/turtwig/front.png" id="6_py53v"]
+[ext_resource type="Texture2D" uid="uid://nlcimtaof564" path="res://graphics/pokemon/turtwig/front_shiny.png" id="7_r77p0"]
+[ext_resource type="Texture2D" uid="uid://dmno0shng6nv0" path="res://graphics/pokemon/turtwig/icon.png" id="8_7dnww"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_evhxu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_at0le"]
+
+[sub_resource type="Resource" id="Resource_kfrrb"]
+script = ExtResource("4_kolm2")
+metodo = 1
+param = 18
+especieDestino = 388
+
+[sub_resource type="Resource" id="Resource_v2ksx"]
+script = ExtResource("9_evhxu")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_78k3i"]
+script = ExtResource("9_evhxu")
+nivel = 5
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_45wkf"]
+script = ExtResource("9_evhxu")
+nivel = 9
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_vw2ai"]
+script = ExtResource("9_evhxu")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_yao3c"]
+script = ExtResource("9_evhxu")
+nivel = 17
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_w3t8h"]
+script = ExtResource("9_evhxu")
+nivel = 21
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ds6y6"]
+script = ExtResource("9_evhxu")
+nivel = 25
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_mw3da"]
+script = ExtResource("9_evhxu")
+nivel = 29
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_vltwc"]
+script = ExtResource("9_evhxu")
+nivel = 33
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_np8wi"]
+script = ExtResource("9_evhxu")
+nivel = 37
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_hdtf0"]
+script = ExtResource("9_evhxu")
+nivel = 41
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_aud3a"]
+script = ExtResource("9_evhxu")
+nivel = 45
+moveID = 437
+
+[resource]
+script = ExtResource("10_at0le")
+id = 387
+baseHP = 55
+baseAttack = 68
+baseDefense = 64
+baseSpeed = 31
+baseSpAttack = 45
+baseSpDefense = 55
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 64
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 75])
+categoryName = "Tiny Leaf"
+speciesName = "Turtwig"
+cryID = ExtResource("3_kupqd")
+natDexNum = 387
+height = 0.4
+weight = 10.2
+description = "The shell on its back is made of soil. 
+On a very healthy Turtwig, the shell 
+should feel moist. The leaf on its head
+wilts if it is thirsty."
+bodyColor = 3
+frontNormal = ExtResource("6_py53v")
+frontShiny = ExtResource("7_r77p0")
+backNormal = ExtResource("1_qev2f")
+backShiny = ExtResource("2_rm8tm")
+icon = ExtResource("8_7dnww")
+frontPicYOffset = 11
+backPicYOffset = 6
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_evhxu")]([SubResource("Resource_v2ksx"), SubResource("Resource_78k3i"), SubResource("Resource_45wkf"), SubResource("Resource_vw2ai"), SubResource("Resource_yao3c"), SubResource("Resource_w3t8h"), SubResource("Resource_ds6y6"), SubResource("Resource_mw3da"), SubResource("Resource_vltwc"), SubResource("Resource_np8wi"), SubResource("Resource_hdtf0"), SubResource("Resource_aud3a")])
+evolutions = Array[ExtResource("4_kolm2")]([SubResource("Resource_kfrrb")])

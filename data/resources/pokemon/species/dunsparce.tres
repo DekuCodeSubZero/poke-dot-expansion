@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bedrv3topt0s3"]
+
+[ext_resource type="Texture2D" uid="uid://djxn8p3vhhu57" path="res://graphics/pokemon/dunsparce/back.png" id="1_2577j"]
+[ext_resource type="Texture2D" uid="uid://dpicadv6jhro4" path="res://graphics/pokemon/dunsparce/back_shiny.png" id="2_3ei3w"]
+[ext_resource type="AudioStream" uid="uid://e272mf2werin" path="res://sfx/se/cries/dunsparce.wav" id="3_aiekc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_erb8k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xyljr"]
+[ext_resource type="Texture2D" uid="uid://4w3urivi0ip4" path="res://graphics/pokemon/dunsparce/front.png" id="6_4qjyw"]
+[ext_resource type="Texture2D" uid="uid://ctrs68umt82jo" path="res://graphics/pokemon/dunsparce/front_shiny.png" id="7_0i6ip"]
+[ext_resource type="Texture2D" uid="uid://cqpdu2ehv0sga" path="res://graphics/pokemon/dunsparce/icon.png" id="8_6xn3o"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ipssb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_embgs"]
+
+[sub_resource type="Resource" id="Resource_5np4h"]
+script = ExtResource("4_erb8k")
+metodo = 1
+especieDestino = 1373
+
+[sub_resource type="Resource" id="Resource_spmik"]
+script = ExtResource("4_erb8k")
+metodo = 1
+especieDestino = 1374
+
+[sub_resource type="Resource" id="Resource_jq1di"]
+script = ExtResource("9_ipssb")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_cwrek"]
+script = ExtResource("9_ipssb")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_n4jfo"]
+script = ExtResource("9_ipssb")
+nivel = 4
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_sgjix"]
+script = ExtResource("9_ipssb")
+nivel = 8
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_g57x6"]
+script = ExtResource("9_ipssb")
+nivel = 12
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_ec2wv"]
+script = ExtResource("9_ipssb")
+nivel = 16
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_g78we"]
+script = ExtResource("9_ipssb")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_r350y"]
+script = ExtResource("9_ipssb")
+nivel = 24
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_6xc5f"]
+script = ExtResource("9_ipssb")
+nivel = 28
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_n2l6v"]
+script = ExtResource("9_ipssb")
+nivel = 32
+moveID = 813
+
+[sub_resource type="Resource" id="Resource_sn5fl"]
+script = ExtResource("9_ipssb")
+nivel = 36
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_dqnyq"]
+script = ExtResource("9_ipssb")
+nivel = 40
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_s3h5b"]
+script = ExtResource("9_ipssb")
+nivel = 44
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_vh25w"]
+script = ExtResource("9_ipssb")
+nivel = 48
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_vnn13"]
+script = ExtResource("9_ipssb")
+nivel = 52
+moveID = 283
+
+[resource]
+script = ExtResource("10_embgs")
+id = 206
+baseHP = 100
+baseAttack = 70
+baseDefense = 70
+baseSpeed = 45
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([1, 1])
+catchRate = 190
+expYield = 145
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([32, 50, 155])
+categoryName = "Land Snake"
+speciesName = "Dunsparce"
+cryID = ExtResource("3_aiekc")
+natDexNum = 206
+height = 1.5
+weight = 14.0
+description = "Its drill-tipped tail is used to burrow into
+the ground backwards. This Pokémon is
+known to make its nest in complex shapes
+deep under the ground."
+bodyColor = 2
+frontNormal = ExtResource("6_4qjyw")
+frontShiny = ExtResource("7_0i6ip")
+backNormal = ExtResource("1_2577j")
+backShiny = ExtResource("2_3ei3w")
+icon = ExtResource("8_6xn3o")
+levelUpLearnset = Array[ExtResource("9_ipssb")]([SubResource("Resource_jq1di"), SubResource("Resource_cwrek"), SubResource("Resource_n4jfo"), SubResource("Resource_sgjix"), SubResource("Resource_g57x6"), SubResource("Resource_ec2wv"), SubResource("Resource_g78we"), SubResource("Resource_r350y"), SubResource("Resource_6xc5f"), SubResource("Resource_n2l6v"), SubResource("Resource_sn5fl"), SubResource("Resource_dqnyq"), SubResource("Resource_s3h5b"), SubResource("Resource_vh25w"), SubResource("Resource_vnn13")])
+evolutions = Array[ExtResource("4_erb8k")]([SubResource("Resource_5np4h"), SubResource("Resource_spmik")])

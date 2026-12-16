@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://clnjyreopafol"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_e4ych"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_atw67"]
+
+[sub_resource type="Resource" id="Resource_fpyo4"]
+script = ExtResource("1_e4ych")
+moveEffect = 113
+
+[resource]
+script = ExtResource("2_atw67")
+id = 571
+moveName = "Forest's Curse"
+description = "Puts a curse on the foe,
+adding the Grass type."
+effect = 203
+type = 13
+category = 3
+pp = 20
+zMoveValue = 2
+magicCoatAffected = true
+argType = 13
+additionalEffects = Array[ExtResource("1_e4ych")]([SubResource("Resource_fpyo4")])

@@ -1,0 +1,76 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://crd6h6b2vjab5"]
+
+[ext_resource type="Texture2D" uid="uid://k42mmahbxojn" path="res://graphics/pokemon/scatterbug/back.png" id="1_jrqdn"]
+[ext_resource type="Texture2D" uid="uid://bsvfstlid7l53" path="res://graphics/pokemon/scatterbug/back_shiny.png" id="2_f8o0a"]
+[ext_resource type="AudioStream" uid="uid://33f3tt07kwqw" path="res://sfx/se/cries/scatterbug.wav" id="3_361op"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yiow7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jk2tk"]
+[ext_resource type="Texture2D" uid="uid://d2u3c64jmww6l" path="res://graphics/pokemon/scatterbug/front.png" id="6_uums4"]
+[ext_resource type="Texture2D" uid="uid://cnt4mmcbcwbmr" path="res://graphics/pokemon/scatterbug/front_shiny.png" id="7_12u4m"]
+[ext_resource type="Texture2D" uid="uid://dga2v01hllx6w" path="res://graphics/pokemon/scatterbug/icon.png" id="8_ajkox"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7solg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_d0squ"]
+
+[sub_resource type="Resource" id="Resource_8k2yh"]
+script = ExtResource("4_yiow7")
+metodo = 1
+param = 9
+especieDestino = 1474
+
+[sub_resource type="Resource" id="Resource_ma721"]
+script = ExtResource("9_7solg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_xvfgo"]
+script = ExtResource("9_7solg")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_bl60s"]
+script = ExtResource("9_7solg")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_klsge"]
+script = ExtResource("9_7solg")
+nivel = 15
+moveID = 450
+
+[resource]
+script = ExtResource("10_d0squ")
+id = 1455
+baseHP = 38
+baseAttack = 35
+baseDefense = 40
+baseSpeed = 35
+baseSpAttack = 27
+baseSpDefense = 25
+types = Array[int]([7, 7])
+expYield = 40
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 14, 132])
+categoryName = "Scatterdust"
+speciesName = "Scatterbug"
+cryID = ExtResource("3_361op")
+natDexNum = 664
+height = 0.3
+weight = 2.5
+description = "When under attack from bird Pokémon,
+it spews a poisonous black powder that
+causes paralysis on contact. Scatterbug
+can live in any region or climate."
+bodyColor = 4
+frontNormal = ExtResource("6_uums4")
+frontShiny = ExtResource("7_12u4m")
+backNormal = ExtResource("1_jrqdn")
+backShiny = ExtResource("2_f8o0a")
+icon = ExtResource("8_ajkox")
+frontPicYOffset = 13
+backPicYOffset = 12
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_7solg")]([SubResource("Resource_ma721"), SubResource("Resource_xvfgo"), SubResource("Resource_bl60s"), SubResource("Resource_klsge")])
+evolutions = Array[ExtResource("4_yiow7")]([SubResource("Resource_8k2yh")])
+formSpeciesIDTable = Array[int]([664, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 1446, 1447, 1448, 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456])

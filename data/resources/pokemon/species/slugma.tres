@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://uonp36vjs1ls"]
+
+[ext_resource type="Texture2D" uid="uid://cgjanr413te5y" path="res://graphics/pokemon/slugma/back.png" id="1_87w85"]
+[ext_resource type="Texture2D" uid="uid://b6a65r2g1un07" path="res://graphics/pokemon/slugma/back_shiny.png" id="2_eog0a"]
+[ext_resource type="AudioStream" uid="uid://bbmgd723wrkaw" path="res://sfx/se/cries/slugma.wav" id="3_wbpas"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xq4an"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jvwfm"]
+[ext_resource type="Texture2D" uid="uid://b60p2dp5g8uqy" path="res://graphics/pokemon/slugma/front.png" id="6_wp7lr"]
+[ext_resource type="Texture2D" uid="uid://t8ripp2wrql5" path="res://graphics/pokemon/slugma/front_shiny.png" id="7_484kc"]
+[ext_resource type="Texture2D" uid="uid://cdd13eobipbjg" path="res://graphics/pokemon/slugma/icon.png" id="8_lavnl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_p04tm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lpabw"]
+
+[sub_resource type="Resource" id="Resource_8ktyl"]
+script = ExtResource("4_xq4an")
+metodo = 1
+param = 38
+especieDestino = 219
+
+[sub_resource type="Resource" id="Resource_mojyi"]
+script = ExtResource("9_p04tm")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_ewp03"]
+script = ExtResource("9_p04tm")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_ekd12"]
+script = ExtResource("9_p04tm")
+nivel = 6
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_y8g4n"]
+script = ExtResource("9_p04tm")
+nivel = 8
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_4damy"]
+script = ExtResource("9_p04tm")
+nivel = 13
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_nhr67"]
+script = ExtResource("9_p04tm")
+nivel = 20
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_7vt86"]
+script = ExtResource("9_p04tm")
+nivel = 22
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_d2frp"]
+script = ExtResource("9_p04tm")
+nivel = 27
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_727yp"]
+script = ExtResource("9_p04tm")
+nivel = 29
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_qfcic"]
+script = ExtResource("9_p04tm")
+nivel = 34
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_vkivs"]
+script = ExtResource("9_p04tm")
+nivel = 36
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_jotun"]
+script = ExtResource("9_p04tm")
+nivel = 41
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_3aawv"]
+script = ExtResource("9_p04tm")
+nivel = 43
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_joi3e"]
+script = ExtResource("9_p04tm")
+nivel = 48
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_ofl41"]
+script = ExtResource("9_p04tm")
+nivel = 50
+moveID = 414
+
+[resource]
+script = ExtResource("10_lpabw")
+id = 218
+baseHP = 40
+baseAttack = 40
+baseDefense = 40
+baseSpeed = 20
+baseSpAttack = 70
+baseSpDefense = 40
+types = Array[int]([11, 11])
+catchRate = 190
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([40, 49, 133])
+categoryName = "Lava"
+speciesName = "Slugma"
+cryID = ExtResource("3_wbpas")
+natDexNum = 218
+height = 0.7
+weight = 35.0
+description = "It is a species of Pokémon that lives in
+volcanic areas. If its body cools, its skin
+hardens and immobilizes it. To avoid that,
+it sleeps near magma."
+frontNormal = ExtResource("6_wp7lr")
+frontShiny = ExtResource("7_484kc")
+backNormal = ExtResource("1_87w85")
+backShiny = ExtResource("2_eog0a")
+icon = ExtResource("8_lavnl")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_p04tm")]([SubResource("Resource_mojyi"), SubResource("Resource_ewp03"), SubResource("Resource_ekd12"), SubResource("Resource_y8g4n"), SubResource("Resource_4damy"), SubResource("Resource_nhr67"), SubResource("Resource_7vt86"), SubResource("Resource_d2frp"), SubResource("Resource_727yp"), SubResource("Resource_qfcic"), SubResource("Resource_vkivs"), SubResource("Resource_jotun"), SubResource("Resource_3aawv"), SubResource("Resource_joi3e"), SubResource("Resource_ofl41")])
+evolutions = Array[ExtResource("4_xq4an")]([SubResource("Resource_8ktyl")])

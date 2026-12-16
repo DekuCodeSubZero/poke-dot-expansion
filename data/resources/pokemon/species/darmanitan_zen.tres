@@ -1,0 +1,153 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://f30l54qa0k1m"]
+
+[ext_resource type="Texture2D" uid="uid://c0r0xkwcrlkhe" path="res://graphics/pokemon/darmanitan/zen/back.png" id="1_ks48t"]
+[ext_resource type="Texture2D" uid="uid://oexupuo6do5i" path="res://graphics/pokemon/darmanitan/zen/back_shiny.png" id="2_m56ny"]
+[ext_resource type="AudioStream" uid="uid://dcj7l2jg37uq4" path="res://sfx/se/cries/darmanitan.wav" id="3_q33xu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tpxlj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l57gh"]
+[ext_resource type="Texture2D" uid="uid://2xqacwgsn4bs" path="res://graphics/pokemon/darmanitan/zen/front.png" id="6_1t2r5"]
+[ext_resource type="Texture2D" uid="uid://dwsmgk6xilh74" path="res://graphics/pokemon/darmanitan/zen/front_shiny.png" id="7_35d6w"]
+[ext_resource type="Texture2D" uid="uid://d1k83bjm05g8e" path="res://graphics/pokemon/darmanitan/zen/icon.png" id="8_iu5dp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pqpbr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mr0gy"]
+
+[sub_resource type="Resource" id="Resource_gxadh"]
+script = ExtResource("5_l57gh")
+metodo = 11
+especieDestino = 555
+ability = 161
+
+[sub_resource type="Resource" id="Resource_rmqfq"]
+script = ExtResource("5_l57gh")
+metodo = 11
+especieDestino = 1092
+ability = 161
+
+[sub_resource type="Resource" id="Resource_luout"]
+script = ExtResource("5_l57gh")
+metodo = 9
+especieDestino = 555
+ability = 161
+
+[sub_resource type="Resource" id="Resource_yo3ln"]
+script = ExtResource("5_l57gh")
+metodo = 5
+especieDestino = 555
+
+[sub_resource type="Resource" id="Resource_5e7fb"]
+script = ExtResource("5_l57gh")
+metodo = 7
+especieDestino = 555
+
+[sub_resource type="Resource" id="Resource_ejmrk"]
+script = ExtResource("9_pqpbr")
+nivel = 0
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_otlnb"]
+script = ExtResource("9_pqpbr")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_6805y"]
+script = ExtResource("9_pqpbr")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_wad2r"]
+script = ExtResource("9_pqpbr")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ibj35"]
+script = ExtResource("9_pqpbr")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_hjeh4"]
+script = ExtResource("9_pqpbr")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_3gnej"]
+script = ExtResource("9_pqpbr")
+nivel = 12
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_gvpex"]
+script = ExtResource("9_pqpbr")
+nivel = 16
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_60ojr"]
+script = ExtResource("9_pqpbr")
+nivel = 20
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_hennh"]
+script = ExtResource("9_pqpbr")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_c7n5n"]
+script = ExtResource("9_pqpbr")
+nivel = 28
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_5hlv7"]
+script = ExtResource("9_pqpbr")
+nivel = 32
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_p587f"]
+script = ExtResource("9_pqpbr")
+nivel = 38
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_60hbp"]
+script = ExtResource("9_pqpbr")
+nivel = 44
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_laqec"]
+script = ExtResource("9_pqpbr")
+nivel = 50
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_d1al8"]
+script = ExtResource("9_pqpbr")
+nivel = 56
+moveID = 276
+
+[resource]
+script = ExtResource("10_mr0gy")
+id = 1092
+baseHP = 105
+baseAttack = 30
+baseDefense = 105
+baseSpeed = 55
+baseSpAttack = 140
+baseSpDefense = 105
+types = Array[int]([11, 15])
+catchRate = 60
+expYield = 189
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([125, 0, 161])
+categoryName = "Blazing"
+speciesName = "Darmanitan"
+cryID = ExtResource("3_q33xu")
+natDexNum = 555
+height = 1.3
+weight = 92.9
+description = "When wounded, it stops moving. It
+goes as still as stone to meditate,
+sharpening its mind and spirit."
+bodyColor = 1
+frontNormal = ExtResource("6_1t2r5")
+frontShiny = ExtResource("7_35d6w")
+backNormal = ExtResource("1_ks48t")
+backShiny = ExtResource("2_m56ny")
+icon = ExtResource("8_iu5dp")
+frontPicYOffset = 14
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_pqpbr")]([SubResource("Resource_ejmrk"), SubResource("Resource_otlnb"), SubResource("Resource_6805y"), SubResource("Resource_wad2r"), SubResource("Resource_ibj35"), SubResource("Resource_hjeh4"), SubResource("Resource_3gnej"), SubResource("Resource_gvpex"), SubResource("Resource_60ojr"), SubResource("Resource_hennh"), SubResource("Resource_c7n5n"), SubResource("Resource_5hlv7"), SubResource("Resource_p587f"), SubResource("Resource_60hbp"), SubResource("Resource_laqec"), SubResource("Resource_d1al8")])
+formSpeciesIDTable = Array[int]([555, 1092, 990, 1093])
+formChangeTable = Array[ExtResource("5_l57gh")]([SubResource("Resource_gxadh"), SubResource("Resource_rmqfq"), SubResource("Resource_luout"), SubResource("Resource_yo3ln"), SubResource("Resource_5e7fb")])

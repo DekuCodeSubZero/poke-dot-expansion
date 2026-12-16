@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cr53vyra82pmc"]
+
+[ext_resource type="Texture2D" uid="uid://c46x6vj4pmfak" path="res://graphics/pokemon/sigilyph/back.png" id="1_78n4n"]
+[ext_resource type="Texture2D" uid="uid://copw6dm2n2qaf" path="res://graphics/pokemon/sigilyph/back_shiny.png" id="2_us1nw"]
+[ext_resource type="AudioStream" uid="uid://dh7tvk317j2al" path="res://sfx/se/cries/sigilyph.wav" id="3_c51p3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u3pyr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2dkdw"]
+[ext_resource type="Texture2D" uid="uid://b2whhij6qkk80" path="res://graphics/pokemon/sigilyph/front.png" id="6_hs0o6"]
+[ext_resource type="Texture2D" uid="uid://8kskbq3yrluy" path="res://graphics/pokemon/sigilyph/front_shiny.png" id="7_8ioiv"]
+[ext_resource type="Texture2D" uid="uid://bdy4xgosluci3" path="res://graphics/pokemon/sigilyph/icon.png" id="8_recmt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v3aff"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nk1qs"]
+
+[sub_resource type="Resource" id="Resource_08q2j"]
+script = ExtResource("9_v3aff")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_168tq"]
+script = ExtResource("9_v3aff")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_aelip"]
+script = ExtResource("9_v3aff")
+nivel = 5
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_nw2qy"]
+script = ExtResource("9_v3aff")
+nivel = 10
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_30wns"]
+script = ExtResource("9_v3aff")
+nivel = 15
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_mly4p"]
+script = ExtResource("9_v3aff")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_31r54"]
+script = ExtResource("9_v3aff")
+nivel = 25
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_tn36l"]
+script = ExtResource("9_v3aff")
+nivel = 30
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_yb4lg"]
+script = ExtResource("9_v3aff")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_lloml"]
+script = ExtResource("9_v3aff")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_q4fvs"]
+script = ExtResource("9_v3aff")
+nivel = 45
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_yakls"]
+script = ExtResource("9_v3aff")
+nivel = 50
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_5vitp"]
+script = ExtResource("9_v3aff")
+nivel = 50
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_8cnla"]
+script = ExtResource("9_v3aff")
+nivel = 55
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_pogtm"]
+script = ExtResource("9_v3aff")
+nivel = 60
+moveID = 285
+
+[resource]
+script = ExtResource("10_nk1qs")
+id = 561
+baseHP = 72
+baseAttack = 58
+baseDefense = 80
+baseSpeed = 97
+baseSpAttack = 103
+baseSpDefense = 80
+types = Array[int]([15, 3])
+catchRate = 45
+expYield = 172
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([147, 98, 110])
+categoryName = "Avianoid"
+speciesName = "Sigilyph"
+cryID = ExtResource("3_c51p3")
+natDexNum = 561
+height = 1.4
+weight = 14.0
+description = "The guardians of an ancient city, they
+always fly the same route while keeping
+watch for invaders. They use their
+psychic power to attack enemies."
+bodyColor = 4
+frontNormal = ExtResource("6_hs0o6")
+frontShiny = ExtResource("7_8ioiv")
+backNormal = ExtResource("1_78n4n")
+backShiny = ExtResource("2_us1nw")
+icon = ExtResource("8_recmt")
+backPicYOffset = 7
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_v3aff")]([SubResource("Resource_08q2j"), SubResource("Resource_168tq"), SubResource("Resource_aelip"), SubResource("Resource_nw2qy"), SubResource("Resource_30wns"), SubResource("Resource_mly4p"), SubResource("Resource_31r54"), SubResource("Resource_tn36l"), SubResource("Resource_yb4lg"), SubResource("Resource_lloml"), SubResource("Resource_q4fvs"), SubResource("Resource_yakls"), SubResource("Resource_5vitp"), SubResource("Resource_8cnla"), SubResource("Resource_pogtm")])

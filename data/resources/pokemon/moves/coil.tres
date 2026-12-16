@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://txkg7b0j383k"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1icjt"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_oyn16"]
+
+[sub_resource type="Resource" id="Resource_dc5sv"]
+script = ExtResource("1_1icjt")
+moveEffect = 15
+stageAtk = 1
+stageDef = 1
+stageAccuracy = 1
+
+[resource]
+script = ExtResource("2_oyn16")
+id = 489
+moveName = "Coil"
+description = "Coils up to raise Attack,
+Defense and Accuracy."
+effect = 2
+type = 4
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_1icjt")]([SubResource("Resource_dc5sv")])

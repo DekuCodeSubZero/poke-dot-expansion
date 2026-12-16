@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b3dcemyoa52w2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_p5oms"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_eq14u"]
+
+[sub_resource type="Resource" id="Resource_uy0d1"]
+script = ExtResource("1_p5oms")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_eq14u")
+id = 308
+moveName = "Hydro Cannon"
+description = "Powerful, but leaves the
+user immobile the next turn."
+type = 12
+category = 2
+power = 150
+accuracy = 90
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_p5oms")]([SubResource("Resource_uy0d1")])

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bh46ht2xtp11w"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_kf37e"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7m58q"]
+
+[sub_resource type="Resource" id="Resource_jpaxi"]
+script = ExtResource("1_kf37e")
+moveEffect = 124
+
+[resource]
+script = ExtResource("2_7m58q")
+id = 476
+moveName = "Rage Powder"
+description = "Scatters powder to make
+foes attack only the user."
+effect = 101
+type = 7
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+priority = 2
+ignoresProtect = true
+powderMove = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+additionalEffects = Array[ExtResource("1_kf37e")]([SubResource("Resource_jpaxi")])

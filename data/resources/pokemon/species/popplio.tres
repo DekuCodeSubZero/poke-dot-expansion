@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://shl7r2vrfbbf"]
+
+[ext_resource type="Texture2D" uid="uid://vbuj0tpd38of" path="res://graphics/pokemon/popplio/back.png" id="1_qm6h7"]
+[ext_resource type="Texture2D" uid="uid://bjbiowh5df2bf" path="res://graphics/pokemon/popplio/back_shiny.png" id="2_8jpib"]
+[ext_resource type="AudioStream" uid="uid://8neeuyctjxvy" path="res://sfx/se/cries/popplio.wav" id="3_7vwmu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g7b2r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_02ihc"]
+[ext_resource type="Texture2D" uid="uid://b778lc3hcl4ck" path="res://graphics/pokemon/popplio/front.png" id="6_cdcy0"]
+[ext_resource type="Texture2D" uid="uid://cn607ufe4gr2g" path="res://graphics/pokemon/popplio/front_shiny.png" id="7_gl2d1"]
+[ext_resource type="Texture2D" uid="uid://c8wbjlkw5cqh4" path="res://graphics/pokemon/popplio/icon.png" id="8_1fonh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a2ddx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_50shs"]
+
+[sub_resource type="Resource" id="Resource_ictk3"]
+script = ExtResource("4_g7b2r")
+metodo = 1
+param = 17
+especieDestino = 729
+
+[sub_resource type="Resource" id="Resource_uoxmp"]
+script = ExtResource("9_a2ddx")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_a6lxx"]
+script = ExtResource("9_a2ddx")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_dum55"]
+script = ExtResource("9_a2ddx")
+nivel = 3
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_kce5j"]
+script = ExtResource("9_a2ddx")
+nivel = 6
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_ot3sw"]
+script = ExtResource("9_a2ddx")
+nivel = 9
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_1xj64"]
+script = ExtResource("9_a2ddx")
+nivel = 12
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_ah5xl"]
+script = ExtResource("9_a2ddx")
+nivel = 15
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_e7ryt"]
+script = ExtResource("9_a2ddx")
+nivel = 18
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_tcxgh"]
+script = ExtResource("9_a2ddx")
+nivel = 21
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_cj5t5"]
+script = ExtResource("9_a2ddx")
+nivel = 24
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_c05n3"]
+script = ExtResource("9_a2ddx")
+nivel = 27
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_m7te4"]
+script = ExtResource("9_a2ddx")
+nivel = 30
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_uulvq"]
+script = ExtResource("9_a2ddx")
+nivel = 33
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_8awmx"]
+script = ExtResource("9_a2ddx")
+nivel = 36
+moveID = 56
+
+[resource]
+script = ExtResource("10_50shs")
+id = 728
+baseHP = 50
+baseAttack = 54
+baseDefense = 54
+baseSpeed = 40
+baseSpAttack = 66
+baseSpDefense = 56
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 64
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 204])
+categoryName = "Sea Lion"
+speciesName = "Popplio"
+cryID = ExtResource("3_7vwmu")
+natDexNum = 728
+height = 0.4
+weight = 7.5
+description = "This Pokémon snorts body fluids from
+its nose, blowing balloons to smash into
+its foes. It practices diligently so it can
+learn to make big bubbles."
+bodyColor = 1
+frontNormal = ExtResource("6_cdcy0")
+frontShiny = ExtResource("7_gl2d1")
+backNormal = ExtResource("1_qm6h7")
+backShiny = ExtResource("2_8jpib")
+icon = ExtResource("8_1fonh")
+frontPicYOffset = 11
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_a2ddx")]([SubResource("Resource_uoxmp"), SubResource("Resource_a6lxx"), SubResource("Resource_dum55"), SubResource("Resource_kce5j"), SubResource("Resource_ot3sw"), SubResource("Resource_1xj64"), SubResource("Resource_ah5xl"), SubResource("Resource_e7ryt"), SubResource("Resource_tcxgh"), SubResource("Resource_cj5t5"), SubResource("Resource_c05n3"), SubResource("Resource_m7te4"), SubResource("Resource_uulvq"), SubResource("Resource_8awmx")])
+evolutions = Array[ExtResource("4_g7b2r")]([SubResource("Resource_ictk3")])

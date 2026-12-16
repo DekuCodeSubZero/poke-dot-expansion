@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjutbwmn2nhgk"]
+
+[ext_resource type="Texture2D" uid="uid://boebgv6034v4e" path="res://graphics/pokemon/marowak/alola/back.png" id="1_4hqmd"]
+[ext_resource type="Texture2D" uid="uid://cew6qukn55ara" path="res://graphics/pokemon/marowak/alola/back_shiny.png" id="2_f0djd"]
+[ext_resource type="AudioStream" uid="uid://3jfxv5p7k06b" path="res://sfx/se/cries/marowak.wav" id="3_m4emi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q6j5y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jmp2d"]
+[ext_resource type="Texture2D" uid="uid://cwo1fnje0myjr" path="res://graphics/pokemon/marowak/alola/front.png" id="6_oxn5h"]
+[ext_resource type="Texture2D" uid="uid://rxiaxps3a8su" path="res://graphics/pokemon/marowak/alola/front_shiny.png" id="7_rj71m"]
+[ext_resource type="Texture2D" uid="uid://d3ayyexivfjc3" path="res://graphics/pokemon/marowak/alola/icon.png" id="8_4euqn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_06ep1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l0hbp"]
+
+[sub_resource type="Resource" id="Resource_o4a73"]
+script = ExtResource("9_06ep1")
+nivel = 0
+moveID = 662
+
+[sub_resource type="Resource" id="Resource_x0ml7"]
+script = ExtResource("9_06ep1")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_gd8he"]
+script = ExtResource("9_06ep1")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_orq31"]
+script = ExtResource("9_06ep1")
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_cdh7q"]
+script = ExtResource("9_06ep1")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_3s47a"]
+script = ExtResource("9_06ep1")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_f38ji"]
+script = ExtResource("9_06ep1")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_sb8ju"]
+script = ExtResource("9_06ep1")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ly5yj"]
+script = ExtResource("9_06ep1")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_vt7c5"]
+script = ExtResource("9_06ep1")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_wko6b"]
+script = ExtResource("9_06ep1")
+nivel = 12
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_gj56o"]
+script = ExtResource("9_06ep1")
+nivel = 16
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_bj00u"]
+script = ExtResource("9_06ep1")
+nivel = 20
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_0nlsg"]
+script = ExtResource("9_06ep1")
+nivel = 24
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_m8bkq"]
+script = ExtResource("9_06ep1")
+nivel = 31
+moveID = 198
+
+[sub_resource type="Resource" id="Resource_cmebc"]
+script = ExtResource("9_06ep1")
+nivel = 36
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_y1lwd"]
+script = ExtResource("9_06ep1")
+nivel = 42
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_6w2u1"]
+script = ExtResource("9_06ep1")
+nivel = 48
+moveID = 155
+
+[sub_resource type="Resource" id="Resource_hm8u7"]
+script = ExtResource("9_06ep1")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_jbxll"]
+script = ExtResource("9_06ep1")
+nivel = 60
+moveID = 394
+
+[resource]
+script = ExtResource("10_l0hbp")
+id = 973
+baseHP = 60
+baseAttack = 80
+baseDefense = 110
+baseSpeed = 45
+baseSpAttack = 50
+baseSpDefense = 80
+types = Array[int]([11, 8])
+catchRate = 75
+expYield = 149
+evYieldDefense = 2
+itemRare = 394
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([130, 31, 69])
+categoryName = "Bone Keeper"
+speciesName = "Marowak"
+cryID = ExtResource("3_m4emi")
+natDexNum = 105
+height = 1.0
+weight = 34.0
+description = "The cursed flames that light up the bone
+carried by this Pokémon are said
+to cause both mental and physical
+pain that will never fade."
+bodyColor = 6
+frontNormal = ExtResource("6_oxn5h")
+frontShiny = ExtResource("7_rj71m")
+backNormal = ExtResource("1_4hqmd")
+backShiny = ExtResource("2_f0djd")
+icon = ExtResource("8_4euqn")
+frontPicYOffset = 2
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_06ep1")]([SubResource("Resource_o4a73"), SubResource("Resource_x0ml7"), SubResource("Resource_gd8he"), SubResource("Resource_orq31"), SubResource("Resource_cdh7q"), SubResource("Resource_3s47a"), SubResource("Resource_f38ji"), SubResource("Resource_sb8ju"), SubResource("Resource_ly5yj"), SubResource("Resource_vt7c5"), SubResource("Resource_wko6b"), SubResource("Resource_gj56o"), SubResource("Resource_bj00u"), SubResource("Resource_0nlsg"), SubResource("Resource_m8bkq"), SubResource("Resource_cmebc"), SubResource("Resource_y1lwd"), SubResource("Resource_6w2u1"), SubResource("Resource_hm8u7"), SubResource("Resource_jbxll")])
+formSpeciesIDTable = Array[int]([105, 973, 1483])
+isAlolanForm = true

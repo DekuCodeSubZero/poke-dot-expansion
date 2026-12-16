@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://l7nrnwo1nwlf"]
+
+[ext_resource type="Texture2D" uid="uid://ifjdtsfa54dh" path="res://graphics/pokemon/latios/mega/back.png" id="1_jefts"]
+[ext_resource type="Texture2D" uid="uid://y0doelew05ig" path="res://graphics/pokemon/latios/mega/back_shiny.png" id="2_4yj2f"]
+[ext_resource type="AudioStream" uid="uid://bytvywnt8hksu" path="res://sfx/se/cries/latios_mega.wav" id="3_7aesy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xhdo2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s2wge"]
+[ext_resource type="Texture2D" uid="uid://cx5lg4prdific" path="res://graphics/pokemon/latios/mega/front.png" id="6_l8ap8"]
+[ext_resource type="Texture2D" uid="uid://b6gdltvaar60u" path="res://graphics/pokemon/latios/mega/front_shiny.png" id="7_wamjg"]
+[ext_resource type="Texture2D" uid="uid://dga7rqrc7tpxm" path="res://graphics/pokemon/latios/mega/icon.png" id="8_37pw4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lgxap"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1aj8g"]
+
+[sub_resource type="Resource" id="Resource_u2e41"]
+script = ExtResource("5_s2wge")
+metodo = 14
+especieDestino = 945
+item = 331
+
+[sub_resource type="Resource" id="Resource_llucr"]
+script = ExtResource("5_s2wge")
+metodo = 5
+especieDestino = 381
+
+[sub_resource type="Resource" id="Resource_4dc02"]
+script = ExtResource("5_s2wge")
+metodo = 7
+especieDestino = 381
+
+[sub_resource type="Resource" id="Resource_okjoh"]
+script = ExtResource("9_lgxap")
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_w4wjb"]
+script = ExtResource("9_lgxap")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_2bqkc"]
+script = ExtResource("9_lgxap")
+nivel = 5
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_dhlrh"]
+script = ExtResource("9_lgxap")
+nivel = 10
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_pijfu"]
+script = ExtResource("9_lgxap")
+nivel = 15
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_grnjk"]
+script = ExtResource("9_lgxap")
+nivel = 20
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_t27kv"]
+script = ExtResource("9_lgxap")
+nivel = 25
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_o8wd3"]
+script = ExtResource("9_lgxap")
+nivel = 30
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_1e8el"]
+script = ExtResource("9_lgxap")
+nivel = 35
+moveID = 295
+
+[sub_resource type="Resource" id="Resource_ddpty"]
+script = ExtResource("9_lgxap")
+nivel = 40
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ved85"]
+script = ExtResource("9_lgxap")
+nivel = 45
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_3q7qv"]
+script = ExtResource("9_lgxap")
+nivel = 50
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_sc2e0"]
+script = ExtResource("9_lgxap")
+nivel = 55
+moveID = 493
+
+[sub_resource type="Resource" id="Resource_pjijf"]
+script = ExtResource("9_lgxap")
+nivel = 60
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_s4gqs"]
+script = ExtResource("9_lgxap")
+nivel = 65
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_arht7"]
+script = ExtResource("9_lgxap")
+nivel = 70
+moveID = 262
+
+[resource]
+script = ExtResource("10_1aj8g")
+id = 945
+baseHP = 80
+baseAttack = 130
+baseDefense = 100
+baseSpeed = 110
+baseSpAttack = 160
+baseSpDefense = 120
+types = Array[int]([17, 15])
+catchRate = 3
+evYieldSpAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([26, 26, 26])
+categoryName = "Eon"
+speciesName = "Latios"
+cryID = ExtResource("3_7aesy")
+natDexNum = 381
+height = 2.3
+weight = 70.0
+description = "It's larger than Mega Latias, and can
+achieve higher speeds in flight.
+This Pokémon can use its speed in battle
+to unleash a flurry of attacks."
+bodyColor = 6
+frontNormal = ExtResource("6_l8ap8")
+frontShiny = ExtResource("7_wamjg")
+backNormal = ExtResource("1_jefts")
+backShiny = ExtResource("2_4yj2f")
+icon = ExtResource("8_37pw4")
+backPicYOffset = 1
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_lgxap")]([SubResource("Resource_okjoh"), SubResource("Resource_w4wjb"), SubResource("Resource_2bqkc"), SubResource("Resource_dhlrh"), SubResource("Resource_pijfu"), SubResource("Resource_grnjk"), SubResource("Resource_t27kv"), SubResource("Resource_o8wd3"), SubResource("Resource_1e8el"), SubResource("Resource_ddpty"), SubResource("Resource_ved85"), SubResource("Resource_3q7qv"), SubResource("Resource_sc2e0"), SubResource("Resource_pjijf"), SubResource("Resource_s4gqs"), SubResource("Resource_arht7")])
+formSpeciesIDTable = Array[int]([381, 945])
+formChangeTable = Array[ExtResource("5_s2wge")]([SubResource("Resource_u2e41"), SubResource("Resource_llucr"), SubResource("Resource_4dc02")])
+isSubLegendary = true
+isMegaEvolution = true

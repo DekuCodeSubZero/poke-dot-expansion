@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dc4bieyvidwdb"]
+
+[ext_resource type="Texture2D" uid="uid://x17ute3llwbn" path="res://graphics/pokemon/eldegoss/back.png" id="1_du1lb"]
+[ext_resource type="Texture2D" uid="uid://cahu36wq0ip7w" path="res://graphics/pokemon/eldegoss/back_shiny.png" id="2_f0jc8"]
+[ext_resource type="AudioStream" uid="uid://b2hkeb84l5vgp" path="res://sfx/se/cries/eldegoss.wav" id="3_4u2rn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2vgsf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xhe4m"]
+[ext_resource type="Texture2D" uid="uid://ct8ptnky3mhds" path="res://graphics/pokemon/eldegoss/front.png" id="6_ksm55"]
+[ext_resource type="Texture2D" uid="uid://6rw7xknbuhjn" path="res://graphics/pokemon/eldegoss/front_shiny.png" id="7_phvv7"]
+[ext_resource type="Texture2D" uid="uid://b3774q66f7x07" path="res://graphics/pokemon/eldegoss/icon.png" id="8_vi43x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g6pu1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ldp3t"]
+
+[sub_resource type="Resource" id="Resource_ffryb"]
+script = ExtResource("9_g6pu1")
+nivel = 0
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_5jqg0"]
+script = ExtResource("9_g6pu1")
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_cr2pr"]
+script = ExtResource("9_g6pu1")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_j5efi"]
+script = ExtResource("9_g6pu1")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_oiet5"]
+script = ExtResource("9_g6pu1")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_t72r2"]
+script = ExtResource("9_g6pu1")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_ry6kc"]
+script = ExtResource("9_g6pu1")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_bfxk4"]
+script = ExtResource("9_g6pu1")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_5eigh"]
+script = ExtResource("9_g6pu1")
+nivel = 23
+moveID = 536
+
+[sub_resource type="Resource" id="Resource_tyvcy"]
+script = ExtResource("9_g6pu1")
+nivel = 28
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_sjglx"]
+script = ExtResource("9_g6pu1")
+nivel = 34
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_iutli"]
+script = ExtResource("9_g6pu1")
+nivel = 40
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_8otd6"]
+script = ExtResource("9_g6pu1")
+nivel = 46
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_kpw7o"]
+script = ExtResource("9_g6pu1")
+nivel = 52
+moveID = 538
+
+[resource]
+script = ExtResource("10_ldp3t")
+id = 830
+baseHP = 60
+baseAttack = 50
+baseDefense = 90
+baseSpeed = 60
+baseSpAttack = 80
+baseSpDefense = 120
+types = Array[int]([13, 13])
+catchRate = 75
+expYield = 161
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([238, 144, 27])
+categoryName = "Cotton Bloom"
+speciesName = "Eldegoss"
+cryID = ExtResource("3_4u2rn")
+natDexNum = 830
+height = 0.5
+weight = 2.5
+description = "The seeds attached to its cotton fluff
+are full of nutrients. It spreads them
+on the wind so that plants and other
+Pokémon can benefit from them."
+bodyColor = 3
+frontNormal = ExtResource("6_ksm55")
+frontShiny = ExtResource("7_phvv7")
+backNormal = ExtResource("1_du1lb")
+backShiny = ExtResource("2_f0jc8")
+icon = ExtResource("8_vi43x")
+frontPicYOffset = 4
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_g6pu1")]([SubResource("Resource_ffryb"), SubResource("Resource_5jqg0"), SubResource("Resource_cr2pr"), SubResource("Resource_j5efi"), SubResource("Resource_oiet5"), SubResource("Resource_t72r2"), SubResource("Resource_ry6kc"), SubResource("Resource_bfxk4"), SubResource("Resource_5eigh"), SubResource("Resource_tyvcy"), SubResource("Resource_sjglx"), SubResource("Resource_iutli"), SubResource("Resource_8otd6"), SubResource("Resource_kpw7o")])

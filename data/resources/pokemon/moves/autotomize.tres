@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dhelhcxhpw4ki"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rlvw1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_a8sst"]
+
+[sub_resource type="Resource" id="Resource_4qq4n"]
+script = ExtResource("1_rlvw1")
+moveEffect = 15
+stageSpeed = 2
+
+[resource]
+script = ExtResource("2_a8sst")
+id = 475
+moveName = "Autotomize"
+description = "Sheds additional weight to
+sharply raise Speed."
+effect = 5
+type = 9
+category = 3
+accuracy = 0
+target = 5
+pp = 15
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_rlvw1")]([SubResource("Resource_4qq4n")])

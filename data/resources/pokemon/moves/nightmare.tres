@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://befp4xw686y7a"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_is3go"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ge54t"]
+
+[sub_resource type="Resource" id="Resource_gt7g5"]
+script = ExtResource("1_is3go")
+moveEffect = 21
+
+[resource]
+script = ExtResource("2_ge54t")
+id = 171
+moveName = "Nightmare"
+description = "Inflicts 1/4 damage on a
+sleeping foe every turn."
+effect = 55
+type = 8
+category = 3
+pp = 15
+zMoveValue = 17
+ignoresProtect = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_is3go")]([SubResource("Resource_gt7g5")])

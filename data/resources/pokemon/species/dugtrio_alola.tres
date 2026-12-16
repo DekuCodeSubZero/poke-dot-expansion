@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://byp33pajf5bns"]
+
+[ext_resource type="Texture2D" uid="uid://b0kdxoerwgjka" path="res://graphics/pokemon/dugtrio/alola/back.png" id="1_xk6iq"]
+[ext_resource type="Texture2D" uid="uid://dlcbfr41bsfgu" path="res://graphics/pokemon/dugtrio/alola/back_shiny.png" id="2_rr2al"]
+[ext_resource type="AudioStream" uid="uid://bnf5lgsid8r3d" path="res://sfx/se/cries/dugtrio.wav" id="3_to6ds"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nwq8c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iam2b"]
+[ext_resource type="Texture2D" uid="uid://6d06qibx02ya" path="res://graphics/pokemon/dugtrio/alola/front.png" id="6_xwbu3"]
+[ext_resource type="Texture2D" uid="uid://csco1bci6djc6" path="res://graphics/pokemon/dugtrio/alola/front_shiny.png" id="7_uebik"]
+[ext_resource type="Texture2D" uid="uid://be00kgh0vmcpv" path="res://graphics/pokemon/dugtrio/alola/icon.png" id="8_l6qyn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q1mag"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v2k2r"]
+
+[sub_resource type="Resource" id="Resource_5glyj"]
+script = ExtResource("9_q1mag")
+nivel = 0
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_3ebfc"]
+script = ExtResource("9_q1mag")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_w7jrv"]
+script = ExtResource("9_q1mag")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_225f4"]
+script = ExtResource("9_q1mag")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_yy6n1"]
+script = ExtResource("9_q1mag")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_7mxl3"]
+script = ExtResource("9_q1mag")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_8yjux"]
+script = ExtResource("9_q1mag")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_id0sw"]
+script = ExtResource("9_q1mag")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_sw0an"]
+script = ExtResource("9_q1mag")
+nivel = 16
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_qy081"]
+script = ExtResource("9_q1mag")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_nmtlj"]
+script = ExtResource("9_q1mag")
+nivel = 24
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_715c6"]
+script = ExtResource("9_q1mag")
+nivel = 30
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_rijb8"]
+script = ExtResource("9_q1mag")
+nivel = 36
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_vvuc1"]
+script = ExtResource("9_q1mag")
+nivel = 42
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_eou36"]
+script = ExtResource("9_q1mag")
+nivel = 48
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_bmrnd"]
+script = ExtResource("9_q1mag")
+nivel = 54
+moveID = 90
+
+[resource]
+script = ExtResource("10_v2k2r")
+id = 964
+baseHP = 35
+baseAttack = 100
+baseDefense = 60
+baseSpeed = 110
+baseSpAttack = 50
+baseSpDefense = 70
+types = Array[int]([5, 9])
+catchRate = 50
+expYield = 149
+evYieldSpeed = 2
+itemRare = 433
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 221, 159])
+categoryName = "Mole"
+speciesName = "Dugtrio"
+cryID = ExtResource("3_to6ds")
+natDexNum = 51
+height = 0.7
+weight = 66.6
+description = "Their beautiful, metallic whiskers create
+a sort of protective helmet on
+heir heads, and they also function
+as highly precise sensors."
+bodyColor = 5
+frontNormal = ExtResource("6_xwbu3")
+frontShiny = ExtResource("7_uebik")
+backNormal = ExtResource("1_xk6iq")
+backShiny = ExtResource("2_rr2al")
+icon = ExtResource("8_l6qyn")
+frontPicYOffset = 11
+backPicYOffset = 17
+levelUpLearnset = Array[ExtResource("9_q1mag")]([SubResource("Resource_5glyj"), SubResource("Resource_3ebfc"), SubResource("Resource_w7jrv"), SubResource("Resource_225f4"), SubResource("Resource_yy6n1"), SubResource("Resource_7mxl3"), SubResource("Resource_8yjux"), SubResource("Resource_id0sw"), SubResource("Resource_sw0an"), SubResource("Resource_qy081"), SubResource("Resource_nmtlj"), SubResource("Resource_715c6"), SubResource("Resource_rijb8"), SubResource("Resource_vvuc1"), SubResource("Resource_eou36"), SubResource("Resource_bmrnd")])
+formSpeciesIDTable = Array[int]([51, 964])
+isAlolanForm = true
+isTelekinesisBanned = true

@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0hipms4ypto7"]
+
+[ext_resource type="Texture2D" uid="uid://dbj4x2uqqkt27" path="res://graphics/pokemon/galvantula/back.png" id="1_dn1we"]
+[ext_resource type="Texture2D" uid="uid://b28j0ptx7w61i" path="res://graphics/pokemon/galvantula/back_shiny.png" id="2_gk1s6"]
+[ext_resource type="AudioStream" uid="uid://qj65ovhipyq8" path="res://sfx/se/cries/galvantula.wav" id="3_d55ee"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ljrcg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cu3x4"]
+[ext_resource type="Texture2D" uid="uid://csj1weunfcn0v" path="res://graphics/pokemon/galvantula/front.png" id="6_n3hn7"]
+[ext_resource type="Texture2D" uid="uid://jan1d03y555a" path="res://graphics/pokemon/galvantula/front_shiny.png" id="7_kbuku"]
+[ext_resource type="Texture2D" uid="uid://dsmnbabeibjlv" path="res://graphics/pokemon/galvantula/icon.png" id="8_3s6dp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nofyg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ld2y2"]
+
+[sub_resource type="Resource" id="Resource_pnukv"]
+script = ExtResource("9_nofyg")
+nivel = 0
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_ntq2x"]
+script = ExtResource("9_nofyg")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_33lmg"]
+script = ExtResource("9_nofyg")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_ivjw7"]
+script = ExtResource("9_nofyg")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_lx66d"]
+script = ExtResource("9_nofyg")
+moveID = 527
+
+[sub_resource type="Resource" id="Resource_lcfka"]
+script = ExtResource("9_nofyg")
+nivel = 12
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_pcfw6"]
+script = ExtResource("9_nofyg")
+nivel = 16
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_1m5mu"]
+script = ExtResource("9_nofyg")
+nivel = 20
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_piwm7"]
+script = ExtResource("9_nofyg")
+nivel = 24
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_b1a5w"]
+script = ExtResource("9_nofyg")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_a7afo"]
+script = ExtResource("9_nofyg")
+nivel = 32
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_jbdg5"]
+script = ExtResource("9_nofyg")
+nivel = 39
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_g0mrc"]
+script = ExtResource("9_nofyg")
+nivel = 44
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_e4gyd"]
+script = ExtResource("9_nofyg")
+nivel = 50
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_82vgk"]
+script = ExtResource("9_nofyg")
+nivel = 56
+moveID = 405
+
+[resource]
+script = ExtResource("10_ld2y2")
+id = 596
+baseHP = 70
+baseAttack = 77
+baseDefense = 60
+baseSpeed = 108
+baseSpAttack = 97
+baseSpDefense = 60
+types = Array[int]([7, 14])
+catchRate = 75
+expYield = 165
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([14, 127, 68])
+categoryName = "EleSpider"
+speciesName = "Galvantula"
+cryID = ExtResource("3_d55ee")
+natDexNum = 596
+height = 0.8
+weight = 14.3
+description = "It creates barriers from electrified silk
+that stun foes. This works as a weapon as
+well as a defense. While it is immobilized
+by shock, they leisurely consume it."
+bodyColor = 2
+frontNormal = ExtResource("6_n3hn7")
+frontShiny = ExtResource("7_kbuku")
+backNormal = ExtResource("1_dn1we")
+backShiny = ExtResource("2_gk1s6")
+icon = ExtResource("8_3s6dp")
+frontPicYOffset = 10
+backPicYOffset = 18
+levelUpLearnset = Array[ExtResource("9_nofyg")]([SubResource("Resource_pnukv"), SubResource("Resource_ntq2x"), SubResource("Resource_33lmg"), SubResource("Resource_ivjw7"), SubResource("Resource_lx66d"), SubResource("Resource_lcfka"), SubResource("Resource_pcfw6"), SubResource("Resource_1m5mu"), SubResource("Resource_piwm7"), SubResource("Resource_b1a5w"), SubResource("Resource_a7afo"), SubResource("Resource_jbdg5"), SubResource("Resource_g0mrc"), SubResource("Resource_e4gyd"), SubResource("Resource_82vgk")])

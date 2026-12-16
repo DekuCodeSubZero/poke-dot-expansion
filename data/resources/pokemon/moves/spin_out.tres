@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dgwl3317judhd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_tycgg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cx528"]
+
+[sub_resource type="Resource" id="Resource_o0p50"]
+script = ExtResource("1_tycgg")
+moveEffect = 16
+selfTarget = true
+stageSpeed = -2
+
+[resource]
+script = ExtResource("2_cx528")
+id = 787
+moveName = "Spin Out"
+description = "Furiously strains its legs.
+Harshly lowers user's Speed."
+type = 9
+power = 100
+pp = 10
+makesContact = true
+skyBattleBanned = true
+additionalEffects = Array[ExtResource("1_tycgg")]([SubResource("Resource_o0p50")])

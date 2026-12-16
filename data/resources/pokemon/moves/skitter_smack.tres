@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://od0u8hk02nck"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_7td6x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cqfmo"]
+
+[sub_resource type="Resource" id="Resource_5hav8"]
+script = ExtResource("1_7td6x")
+moveEffect = 16
+chance = 100
+stageSpAtk = -1
+
+[resource]
+script = ExtResource("2_cqfmo")
+id = 734
+moveName = "Skitter Smack"
+description = "User skitters behind foe to
+attack. Lowers foe's Sp. Atk."
+type = 7
+power = 70
+accuracy = 90
+pp = 10
+makesContact = true
+additionalEffects = Array[ExtResource("1_7td6x")]([SubResource("Resource_5hav8")])

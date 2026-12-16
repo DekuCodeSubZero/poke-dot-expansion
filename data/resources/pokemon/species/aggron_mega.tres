@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cumai61b1m0ry"]
+
+[ext_resource type="Texture2D" uid="uid://xnit8xev6tbv" path="res://graphics/pokemon/aggron/mega/back.png" id="1_qhx0v"]
+[ext_resource type="Texture2D" uid="uid://bu7hy0ei0ecsc" path="res://graphics/pokemon/aggron/mega/back_shiny.png" id="2_prsh5"]
+[ext_resource type="AudioStream" uid="uid://cnt6o1imbrahw" path="res://sfx/se/cries/aggron_mega.wav" id="3_o74h4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_75kkp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_877cq"]
+[ext_resource type="Texture2D" uid="uid://cf7ds8mi44b7n" path="res://graphics/pokemon/aggron/mega/front.png" id="6_mw0b4"]
+[ext_resource type="Texture2D" uid="uid://l740as7bxfg6" path="res://graphics/pokemon/aggron/mega/front_shiny.png" id="7_dg5rx"]
+[ext_resource type="Texture2D" uid="uid://cjxqftvusmxv2" path="res://graphics/pokemon/aggron/mega/icon.png" id="8_0vtpn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1pfh3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xauhr"]
+
+[sub_resource type="Resource" id="Resource_xl7q6"]
+script = ExtResource("5_877cq")
+metodo = 14
+especieDestino = 933
+item = 319
+
+[sub_resource type="Resource" id="Resource_o0tnr"]
+script = ExtResource("5_877cq")
+metodo = 5
+especieDestino = 306
+
+[sub_resource type="Resource" id="Resource_gwhjx"]
+script = ExtResource("5_877cq")
+metodo = 7
+especieDestino = 306
+
+[sub_resource type="Resource" id="Resource_oehx0"]
+script = ExtResource("9_1pfh3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wxlej"]
+script = ExtResource("9_1pfh3")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_jwgio"]
+script = ExtResource("9_1pfh3")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_0102b"]
+script = ExtResource("9_1pfh3")
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_jvp4g"]
+script = ExtResource("9_1pfh3")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_48cha"]
+script = ExtResource("9_1pfh3")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_lte0w"]
+script = ExtResource("9_1pfh3")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_3kh7y"]
+script = ExtResource("9_1pfh3")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_ac1vp"]
+script = ExtResource("9_1pfh3")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_6dbsa"]
+script = ExtResource("9_1pfh3")
+nivel = 35
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_udgrc"]
+script = ExtResource("9_1pfh3")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_prs6k"]
+script = ExtResource("9_1pfh3")
+nivel = 48
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_cxxov"]
+script = ExtResource("9_1pfh3")
+nivel = 56
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_5mlrp"]
+script = ExtResource("9_1pfh3")
+nivel = 64
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_4de61"]
+script = ExtResource("9_1pfh3")
+nivel = 72
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_k2fr1"]
+script = ExtResource("9_1pfh3")
+nivel = 80
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_i2m48"]
+script = ExtResource("9_1pfh3")
+nivel = 88
+moveID = 368
+
+[resource]
+script = ExtResource("10_xauhr")
+id = 933
+baseHP = 70
+baseAttack = 140
+baseDefense = 230
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 80
+types = Array[int]([9, 9])
+catchRate = 45
+evYieldDefense = 3
+itemRare = 437
+genderRatio = 127
+eggCycles = 35
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([111, 111, 111])
+categoryName = "Iron Armor"
+speciesName = "Aggron"
+cryID = ExtResource("3_o74h4")
+natDexNum = 306
+height = 2.2
+weight = 395.0
+description = "When Aggron Mega Evolves into
+Mega Aggron, the destructive ability of
+its fearsome horns can turn a steel-clad
+tank into so much scrap metal."
+bodyColor = 7
+frontNormal = ExtResource("6_mw0b4")
+frontShiny = ExtResource("7_dg5rx")
+backNormal = ExtResource("1_qhx0v")
+backShiny = ExtResource("2_prsh5")
+icon = ExtResource("8_0vtpn")
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_1pfh3")]([SubResource("Resource_oehx0"), SubResource("Resource_wxlej"), SubResource("Resource_jwgio"), SubResource("Resource_0102b"), SubResource("Resource_jvp4g"), SubResource("Resource_48cha"), SubResource("Resource_lte0w"), SubResource("Resource_3kh7y"), SubResource("Resource_ac1vp"), SubResource("Resource_6dbsa"), SubResource("Resource_udgrc"), SubResource("Resource_prs6k"), SubResource("Resource_cxxov"), SubResource("Resource_5mlrp"), SubResource("Resource_4de61"), SubResource("Resource_k2fr1"), SubResource("Resource_i2m48")])
+formSpeciesIDTable = Array[int]([306, 933])
+formChangeTable = Array[ExtResource("5_877cq")]([SubResource("Resource_xl7q6"), SubResource("Resource_o0tnr"), SubResource("Resource_gwhjx")])
+isMegaEvolution = true

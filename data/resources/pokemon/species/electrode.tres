@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d1fcf56aipmfk"]
+
+[ext_resource type="Texture2D" uid="uid://pfk7hwdvd6g1" path="res://graphics/pokemon/electrode/back.png" id="1_sbgt8"]
+[ext_resource type="Texture2D" uid="uid://bf2ydkn27fp6f" path="res://graphics/pokemon/electrode/back_shiny.png" id="2_qtlg7"]
+[ext_resource type="AudioStream" uid="uid://b2tx3bx3l7ujr" path="res://sfx/se/cries/electrode.wav" id="3_evyjx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7xfo2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_druhm"]
+[ext_resource type="Texture2D" uid="uid://djn113eco6es0" path="res://graphics/pokemon/electrode/front.png" id="6_lunj2"]
+[ext_resource type="Texture2D" uid="uid://bmji04l76cnb7" path="res://graphics/pokemon/electrode/front_shiny.png" id="7_3ifod"]
+[ext_resource type="Texture2D" uid="uid://bgffbqqdgurdy" path="res://graphics/pokemon/electrode/icon.png" id="8_d6wdp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fmllc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pblaq"]
+
+[sub_resource type="Resource" id="Resource_4uk3b"]
+script = ExtResource("9_fmllc")
+moveID = 598
+
+[sub_resource type="Resource" id="Resource_8tg35"]
+script = ExtResource("9_fmllc")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_youi7"]
+script = ExtResource("9_fmllc")
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_7h1f4"]
+script = ExtResource("9_fmllc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_88wcw"]
+script = ExtResource("9_fmllc")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_qrr43"]
+script = ExtResource("9_fmllc")
+nivel = 9
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_iluwx"]
+script = ExtResource("9_fmllc")
+nivel = 11
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_eyxwb"]
+script = ExtResource("9_fmllc")
+nivel = 13
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_5w1ed"]
+script = ExtResource("9_fmllc")
+nivel = 16
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_ri5wu"]
+script = ExtResource("9_fmllc")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_oajts"]
+script = ExtResource("9_fmllc")
+nivel = 22
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_n22w8"]
+script = ExtResource("9_fmllc")
+nivel = 26
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_sffyq"]
+script = ExtResource("9_fmllc")
+nivel = 29
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_qrl47"]
+script = ExtResource("9_fmllc")
+nivel = 36
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_7cdvl"]
+script = ExtResource("9_fmllc")
+nivel = 41
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_jsujq"]
+script = ExtResource("9_fmllc")
+nivel = 47
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_i8cob"]
+script = ExtResource("9_fmllc")
+nivel = 54
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_sum0r"]
+script = ExtResource("9_fmllc")
+nivel = 58
+moveID = 243
+
+[resource]
+script = ExtResource("10_pblaq")
+id = 101
+baseHP = 60
+baseAttack = 50
+baseDefense = 70
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([14, 14])
+catchRate = 60
+expYield = 172
+evYieldSpeed = 2
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([43, 9, 106])
+categoryName = "Ball"
+speciesName = "Electrode"
+cryID = ExtResource("3_evyjx")
+natDexNum = 101
+height = 1.2
+weight = 66.6
+description = "They appear in great numbers at electric
+power plants. Because they feed on
+electricity, they cause massive and
+chaotic blackouts in nearby cities."
+frontNormal = ExtResource("6_lunj2")
+frontShiny = ExtResource("7_3ifod")
+backNormal = ExtResource("1_sbgt8")
+backShiny = ExtResource("2_qtlg7")
+icon = ExtResource("8_d6wdp")
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_fmllc")]([SubResource("Resource_4uk3b"), SubResource("Resource_8tg35"), SubResource("Resource_youi7"), SubResource("Resource_7h1f4"), SubResource("Resource_88wcw"), SubResource("Resource_qrr43"), SubResource("Resource_iluwx"), SubResource("Resource_eyxwb"), SubResource("Resource_5w1ed"), SubResource("Resource_ri5wu"), SubResource("Resource_oajts"), SubResource("Resource_n22w8"), SubResource("Resource_sffyq"), SubResource("Resource_qrl47"), SubResource("Resource_7cdvl"), SubResource("Resource_jsujq"), SubResource("Resource_i8cob"), SubResource("Resource_sum0r")])
+formSpeciesIDTable = Array[int]([101, 996])

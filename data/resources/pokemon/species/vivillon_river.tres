@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bjlh1ap57sq53"]
+
+[ext_resource type="Texture2D" uid="uid://duiwbqrdxrr50" path="res://graphics/pokemon/vivillon/back.png" id="1_cnyfk"]
+[ext_resource type="Texture2D" uid="uid://ifqoy7mx1w2s" path="res://graphics/pokemon/vivillon/back_shiny.png" id="2_m4b4m"]
+[ext_resource type="AudioStream" uid="uid://ckyspkk5t1bu3" path="res://sfx/se/cries/vivillon.wav" id="3_rfh4c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uec3u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_08fkk"]
+[ext_resource type="Texture2D" uid="uid://dojvqmt3f4fq5" path="res://graphics/pokemon/vivillon/front.png" id="6_xvnmw"]
+[ext_resource type="Texture2D" uid="uid://b85yylnwoqwqr" path="res://graphics/pokemon/vivillon/front_shiny.png" id="7_nb5i7"]
+[ext_resource type="Texture2D" uid="uid://dy4tgla71u27p" path="res://graphics/pokemon/vivillon/icon.png" id="8_trqru"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_52gcw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qfaew"]
+
+[sub_resource type="Resource" id="Resource_uepx8"]
+script = ExtResource("9_52gcw")
+nivel = 0
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_rosoi"]
+script = ExtResource("9_52gcw")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_mjaky"]
+script = ExtResource("9_52gcw")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_05fgn"]
+script = ExtResource("9_52gcw")
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_80kgm"]
+script = ExtResource("9_52gcw")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_ife3l"]
+script = ExtResource("9_52gcw")
+nivel = 12
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_enxqe"]
+script = ExtResource("9_52gcw")
+nivel = 17
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_lnnkv"]
+script = ExtResource("9_52gcw")
+nivel = 21
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_6tpdd"]
+script = ExtResource("9_52gcw")
+nivel = 25
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_5p1o2"]
+script = ExtResource("9_52gcw")
+nivel = 31
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_mk1in"]
+script = ExtResource("9_52gcw")
+nivel = 35
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_5fm72"]
+script = ExtResource("9_52gcw")
+nivel = 45
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_bgys3"]
+script = ExtResource("9_52gcw")
+nivel = 50
+moveID = 542
+
+[resource]
+script = ExtResource("10_qfaew")
+id = 1125
+baseHP = 80
+baseAttack = 52
+baseDefense = 50
+baseSpeed = 89
+baseSpAttack = 90
+baseSpDefense = 50
+types = Array[int]([7, 3])
+catchRate = 45
+evYieldHP = 1
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 14, 132])
+categoryName = "Scale"
+speciesName = "Vivillon"
+cryID = ExtResource("3_rfh4c")
+natDexNum = 666
+height = 1.2
+weight = 17.0
+description = "Its pattern depends on the climate and
+topography of the land it was born in. This
+form is from lands where large rivers flow.
+It scatters toxic color scales in battle."
+bodyColor = 5
+frontNormal = ExtResource("6_xvnmw")
+frontShiny = ExtResource("7_nb5i7")
+backNormal = ExtResource("1_cnyfk")
+backShiny = ExtResource("2_m4b4m")
+icon = ExtResource("8_trqru")
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_52gcw")]([SubResource("Resource_uepx8"), SubResource("Resource_rosoi"), SubResource("Resource_mjaky"), SubResource("Resource_05fgn"), SubResource("Resource_80kgm"), SubResource("Resource_ife3l"), SubResource("Resource_enxqe"), SubResource("Resource_lnnkv"), SubResource("Resource_6tpdd"), SubResource("Resource_5p1o2"), SubResource("Resource_mk1in"), SubResource("Resource_5fm72"), SubResource("Resource_bgys3")])
+formSpeciesIDTable = Array[int]([666, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132])

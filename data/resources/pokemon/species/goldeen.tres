@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c11eguxldt0es"]
+
+[ext_resource type="Texture2D" uid="uid://culd3s5nvvqlc" path="res://graphics/pokemon/goldeen/back.png" id="1_isiyt"]
+[ext_resource type="Texture2D" uid="uid://dluvb7ujyf2ww" path="res://graphics/pokemon/goldeen/back_shiny.png" id="2_navko"]
+[ext_resource type="AudioStream" uid="uid://kb50ghoi45dd" path="res://sfx/se/cries/goldeen.wav" id="3_u1pt5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ltegc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_546vu"]
+[ext_resource type="Texture2D" uid="uid://dxuwdpne2hxkg" path="res://graphics/pokemon/goldeen/front.png" id="6_d8a5d"]
+[ext_resource type="Texture2D" uid="uid://c0o5rse4kfxo7" path="res://graphics/pokemon/goldeen/front_shiny.png" id="7_f5m2j"]
+[ext_resource type="Texture2D" uid="uid://dmopdpbxk2ged" path="res://graphics/pokemon/goldeen/icon.png" id="8_toytp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2q6wv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n3yoj"]
+
+[sub_resource type="Resource" id="Resource_8setu"]
+script = ExtResource("4_ltegc")
+metodo = 1
+param = 33
+especieDestino = 119
+
+[sub_resource type="Resource" id="Resource_6p5wg"]
+script = ExtResource("9_2q6wv")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_88qf5"]
+script = ExtResource("9_2q6wv")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_728xe"]
+script = ExtResource("9_2q6wv")
+nivel = 5
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_icbq8"]
+script = ExtResource("9_2q6wv")
+nivel = 10
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_hmsim"]
+script = ExtResource("9_2q6wv")
+nivel = 15
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_tx680"]
+script = ExtResource("9_2q6wv")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_04ogg"]
+script = ExtResource("9_2q6wv")
+nivel = 25
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_6la0s"]
+script = ExtResource("9_2q6wv")
+nivel = 30
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_xxsrm"]
+script = ExtResource("9_2q6wv")
+nivel = 35
+moveID = 127
+
+[sub_resource type="Resource" id="Resource_81spe"]
+script = ExtResource("9_2q6wv")
+nivel = 40
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_q820t"]
+script = ExtResource("9_2q6wv")
+nivel = 45
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_wb6wn"]
+script = ExtResource("9_2q6wv")
+nivel = 50
+moveID = 32
+
+[resource]
+script = ExtResource("10_n3yoj")
+id = 118
+baseHP = 45
+baseAttack = 67
+baseDefense = 60
+baseSpeed = 63
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 225
+evYieldAttack = 1
+itemRare = 427
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 41, 31])
+categoryName = "Goldfish"
+speciesName = "Goldeen"
+cryID = ExtResource("3_u1pt5")
+natDexNum = 118
+height = 0.6
+weight = 15.0
+description = "In the springtime, schools of Goldeen
+can be seen swimming up falls and rivers.
+It metes out staggering damage with its
+single horn."
+frontNormal = ExtResource("6_d8a5d")
+frontShiny = ExtResource("7_f5m2j")
+backNormal = ExtResource("1_isiyt")
+backShiny = ExtResource("2_navko")
+icon = ExtResource("8_toytp")
+levelUpLearnset = Array[ExtResource("9_2q6wv")]([SubResource("Resource_6p5wg"), SubResource("Resource_88qf5"), SubResource("Resource_728xe"), SubResource("Resource_icbq8"), SubResource("Resource_hmsim"), SubResource("Resource_tx680"), SubResource("Resource_04ogg"), SubResource("Resource_6la0s"), SubResource("Resource_xxsrm"), SubResource("Resource_81spe"), SubResource("Resource_q820t"), SubResource("Resource_wb6wn")])
+evolutions = Array[ExtResource("4_ltegc")]([SubResource("Resource_8setu")])

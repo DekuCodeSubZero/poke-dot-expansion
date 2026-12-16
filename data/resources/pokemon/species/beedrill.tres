@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bn6t1hrlg01hu"]
+
+[ext_resource type="Texture2D" uid="uid://cugnbhq7h6btb" path="res://graphics/pokemon/beedrill/back.png" id="1_dxl5h"]
+[ext_resource type="Texture2D" uid="uid://b7dfumqq0cn6p" path="res://graphics/pokemon/beedrill/back_shiny.png" id="2_svtf4"]
+[ext_resource type="AudioStream" uid="uid://bxwaf6a0e4bxv" path="res://sfx/se/cries/beedrill.wav" id="3_svsyq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v44ca"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4u2bj"]
+[ext_resource type="Texture2D" uid="uid://cdaxm48m7rvih" path="res://graphics/pokemon/beedrill/front.png" id="6_ailju"]
+[ext_resource type="Texture2D" uid="uid://dx2qis5ei4ctt" path="res://graphics/pokemon/beedrill/front_shiny.png" id="7_kuhyh"]
+[ext_resource type="Texture2D" uid="uid://caabqiroi0d3n" path="res://graphics/pokemon/beedrill/icon.png" id="8_nngxm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pjfcd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mlk1h"]
+
+[sub_resource type="Resource" id="Resource_xavd6"]
+script = ExtResource("5_4u2bj")
+metodo = 14
+especieDestino = 910
+item = 296
+
+[sub_resource type="Resource" id="Resource_dc6c7"]
+script = ExtResource("5_4u2bj")
+metodo = 5
+especieDestino = 15
+
+[sub_resource type="Resource" id="Resource_781mx"]
+script = ExtResource("5_4u2bj")
+metodo = 7
+especieDestino = 15
+
+[sub_resource type="Resource" id="Resource_tf1r5"]
+script = ExtResource("9_pjfcd")
+nivel = 0
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_hbea2"]
+script = ExtResource("9_pjfcd")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_fnlhy"]
+script = ExtResource("9_pjfcd")
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_jk7eb"]
+script = ExtResource("9_pjfcd")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_h656l"]
+script = ExtResource("9_pjfcd")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_totab"]
+script = ExtResource("9_pjfcd")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_e6pnu"]
+script = ExtResource("9_pjfcd")
+nivel = 11
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_fgh30"]
+script = ExtResource("9_pjfcd")
+nivel = 14
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_ymhd4"]
+script = ExtResource("9_pjfcd")
+nivel = 17
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_8ioaq"]
+script = ExtResource("9_pjfcd")
+nivel = 20
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_k7euw"]
+script = ExtResource("9_pjfcd")
+nivel = 23
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_jvkom"]
+script = ExtResource("9_pjfcd")
+nivel = 26
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_725yw"]
+script = ExtResource("9_pjfcd")
+nivel = 29
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_m6bwb"]
+script = ExtResource("9_pjfcd")
+nivel = 32
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_0unuw"]
+script = ExtResource("9_pjfcd")
+nivel = 35
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_3oy68"]
+script = ExtResource("9_pjfcd")
+nivel = 38
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_x1na4"]
+script = ExtResource("9_pjfcd")
+nivel = 41
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_elh4i"]
+script = ExtResource("9_pjfcd")
+nivel = 44
+moveID = 565
+
+[resource]
+script = ExtResource("10_mlk1h")
+id = 15
+baseHP = 65
+baseDefense = 40
+baseSpeed = 75
+baseSpAttack = 45
+types = Array[int]([7, 4])
+catchRate = 45
+expYield = 198
+evYieldAttack = 2
+evYieldSpDefense = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 97])
+categoryName = "Poison Bee"
+speciesName = "Beedrill"
+cryID = ExtResource("3_svsyq")
+natDexNum = 15
+height = 1.0
+weight = 29.5
+description = "A Beedrill is extremely territorial.
+For safety reasons, no one should ever
+approach its nest. If angered, they will
+attack in a swarm."
+bodyColor = 2
+frontNormal = ExtResource("6_ailju")
+frontShiny = ExtResource("7_kuhyh")
+backNormal = ExtResource("1_dxl5h")
+backShiny = ExtResource("2_svtf4")
+icon = ExtResource("8_nngxm")
+levelUpLearnset = Array[ExtResource("9_pjfcd")]([SubResource("Resource_tf1r5"), SubResource("Resource_hbea2"), SubResource("Resource_fnlhy"), SubResource("Resource_jk7eb"), SubResource("Resource_h656l"), SubResource("Resource_totab"), SubResource("Resource_e6pnu"), SubResource("Resource_fgh30"), SubResource("Resource_ymhd4"), SubResource("Resource_8ioaq"), SubResource("Resource_k7euw"), SubResource("Resource_jvkom"), SubResource("Resource_725yw"), SubResource("Resource_m6bwb"), SubResource("Resource_0unuw"), SubResource("Resource_3oy68"), SubResource("Resource_x1na4"), SubResource("Resource_elh4i")])
+formSpeciesIDTable = Array[int]([15, 910])
+formChangeTable = Array[ExtResource("5_4u2bj")]([SubResource("Resource_xavd6"), SubResource("Resource_dc6c7"), SubResource("Resource_781mx")])

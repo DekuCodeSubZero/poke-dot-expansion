@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bg8m0fk4ju86c"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cyvdy"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ul20q"]
+
+[sub_resource type="Resource" id="Resource_x2qme"]
+script = ExtResource("1_cyvdy")
+moveEffect = 163
+selfTarget = true
+
+[resource]
+script = ExtResource("2_ul20q")
+id = 920
+moveName = "G-Max Gravitas"
+description = "G-Max Orbeetle attack.
+Changes gravity for 5 turns."
+effect = 255
+type = 15
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_cyvdy")]([SubResource("Resource_x2qme")])

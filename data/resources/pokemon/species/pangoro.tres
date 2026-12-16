@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://tsw5bxbj4ubv"]
+
+[ext_resource type="Texture2D" uid="uid://bu7uaeyqxmdxu" path="res://graphics/pokemon/pangoro/back.png" id="1_1karq"]
+[ext_resource type="Texture2D" uid="uid://bcrm8ngkt6dhl" path="res://graphics/pokemon/pangoro/back_shiny.png" id="2_sucb5"]
+[ext_resource type="AudioStream" uid="uid://u6vc6cgvh0wt" path="res://sfx/se/cries/pangoro.wav" id="3_1faas"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gi483"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_101gc"]
+[ext_resource type="Texture2D" uid="uid://d4hinuhst18up" path="res://graphics/pokemon/pangoro/front.png" id="6_encd2"]
+[ext_resource type="Texture2D" uid="uid://cxt5cnlj08l0v" path="res://graphics/pokemon/pangoro/front_shiny.png" id="7_736gp"]
+[ext_resource type="Texture2D" uid="uid://crnamf248t0i3" path="res://graphics/pokemon/pangoro/icon.png" id="8_q7gbj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_of4iv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3sjqf"]
+
+[sub_resource type="Resource" id="Resource_b6yjd"]
+script = ExtResource("9_of4iv")
+nivel = 0
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_jt1fb"]
+script = ExtResource("9_of4iv")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_kdlbh"]
+script = ExtResource("9_of4iv")
+moveID = 418
+
+[sub_resource type="Resource" id="Resource_ea8r6"]
+script = ExtResource("9_of4iv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_viwqg"]
+script = ExtResource("9_of4iv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4u85s"]
+script = ExtResource("9_of4iv")
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_tj0tv"]
+script = ExtResource("9_of4iv")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_wcsv2"]
+script = ExtResource("9_of4iv")
+nivel = 12
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_4bjqu"]
+script = ExtResource("9_of4iv")
+nivel = 16
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_w3rkw"]
+script = ExtResource("9_of4iv")
+nivel = 20
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_fwfmo"]
+script = ExtResource("9_of4iv")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_eghvb"]
+script = ExtResource("9_of4iv")
+nivel = 28
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_3q05g"]
+script = ExtResource("9_of4iv")
+nivel = 35
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_k85ia"]
+script = ExtResource("9_of4iv")
+nivel = 40
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_wye7w"]
+script = ExtResource("9_of4iv")
+nivel = 46
+moveID = 575
+
+[sub_resource type="Resource" id="Resource_kjv84"]
+script = ExtResource("9_of4iv")
+nivel = 52
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_fj4yt"]
+script = ExtResource("9_of4iv")
+nivel = 58
+moveID = 359
+
+[resource]
+script = ExtResource("10_3sjqf")
+id = 675
+baseHP = 95
+baseAttack = 124
+baseDefense = 78
+baseSpeed = 58
+baseSpAttack = 69
+baseSpDefense = 71
+types = Array[int]([2, 18])
+catchRate = 65
+expYield = 173
+evYieldAttack = 2
+itemRare = 464
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([89, 104, 113])
+categoryName = "Daunting"
+speciesName = "Pangoro"
+cryID = ExtResource("3_1faas")
+natDexNum = 675
+height = 2.1
+weight = 136.0
+description = "It boasts superb physical strength.
+Those who wish to become Pangoro's
+Trainer have no choice but to converse
+with their fists."
+bodyColor = 8
+frontNormal = ExtResource("6_encd2")
+frontShiny = ExtResource("7_736gp")
+backNormal = ExtResource("1_1karq")
+backShiny = ExtResource("2_sucb5")
+icon = ExtResource("8_q7gbj")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_of4iv")]([SubResource("Resource_b6yjd"), SubResource("Resource_jt1fb"), SubResource("Resource_kdlbh"), SubResource("Resource_ea8r6"), SubResource("Resource_viwqg"), SubResource("Resource_4u85s"), SubResource("Resource_tj0tv"), SubResource("Resource_wcsv2"), SubResource("Resource_4bjqu"), SubResource("Resource_w3rkw"), SubResource("Resource_fwfmo"), SubResource("Resource_eghvb"), SubResource("Resource_3q05g"), SubResource("Resource_k85ia"), SubResource("Resource_wye7w"), SubResource("Resource_kjv84"), SubResource("Resource_fj4yt")])

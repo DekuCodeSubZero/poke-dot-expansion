@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwlpv1g24nea2"]
+
+[ext_resource type="Texture2D" uid="uid://c8m1amlg3tny3" path="res://graphics/pokemon/flabebe/back.png" id="1_0uabe"]
+[ext_resource type="Texture2D" uid="uid://cpygbeyk1keg" path="res://graphics/pokemon/flabebe/back_shiny.png" id="2_m8qyi"]
+[ext_resource type="AudioStream" uid="uid://dqd7mngu27fqv" path="res://sfx/se/cries/flabebe.wav" id="3_ymrp4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ff1le"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6xe8j"]
+[ext_resource type="Texture2D" uid="uid://c0w28k8c6s0tn" path="res://graphics/pokemon/flabebe/front.png" id="6_ynuyf"]
+[ext_resource type="Texture2D" uid="uid://rgyqgrgokmlg" path="res://graphics/pokemon/flabebe/front_shiny.png" id="7_cmd8v"]
+[ext_resource type="Texture2D" uid="uid://ceerrlh4lhi0f" path="res://graphics/pokemon/flabebe/icon.png" id="8_oj28s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_20egl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8qtaw"]
+
+[sub_resource type="Resource" id="Resource_ejve3"]
+script = ExtResource("4_ff1le")
+metodo = 1
+param = 19
+
+[sub_resource type="Resource" id="Resource_1ho3l"]
+script = ExtResource("9_20egl")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_2rryy"]
+script = ExtResource("9_20egl")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_gtkpi"]
+script = ExtResource("9_20egl")
+nivel = 6
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_54hlw"]
+script = ExtResource("9_20egl")
+nivel = 10
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_2sbo4"]
+script = ExtResource("9_20egl")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_531ar"]
+script = ExtResource("9_20egl")
+nivel = 20
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_mcc3i"]
+script = ExtResource("9_20egl")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_e1k2g"]
+script = ExtResource("9_20egl")
+nivel = 24
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_nqdso"]
+script = ExtResource("9_20egl")
+nivel = 28
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_sdxqh"]
+script = ExtResource("9_20egl")
+nivel = 33
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_7v857"]
+script = ExtResource("9_20egl")
+nivel = 37
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_er73u"]
+script = ExtResource("9_20egl")
+nivel = 41
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_guj7q"]
+script = ExtResource("9_20egl")
+nivel = 45
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_0f52q"]
+script = ExtResource("9_20egl")
+nivel = 48
+moveID = 76
+
+[resource]
+script = ExtResource("10_8qtaw")
+id = 1134
+baseHP = 44
+baseAttack = 38
+baseDefense = 39
+baseSpeed = 42
+baseSpAttack = 61
+baseSpDefense = 79
+types = Array[int]([19, 19])
+catchRate = 225
+expYield = 61
+evYieldSpDefense = 1
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([166, 0, 180])
+categoryName = "Single Bloom"
+speciesName = "Flabébé"
+cryID = ExtResource("3_ymrp4")
+natDexNum = 669
+height = 0.1
+weight = 0.1
+description = "It receives strength from flowers
+and gives them some of its energy in
+return. This Pokémon likes orange
+flowers best of all."
+bodyColor = 8
+frontNormal = ExtResource("6_ynuyf")
+frontShiny = ExtResource("7_cmd8v")
+backNormal = ExtResource("1_0uabe")
+backShiny = ExtResource("2_m8qyi")
+icon = ExtResource("8_oj28s")
+frontPicYOffset = 6
+backPicYOffset = 12
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_20egl")]([SubResource("Resource_1ho3l"), SubResource("Resource_2rryy"), SubResource("Resource_gtkpi"), SubResource("Resource_54hlw"), SubResource("Resource_2sbo4"), SubResource("Resource_531ar"), SubResource("Resource_mcc3i"), SubResource("Resource_e1k2g"), SubResource("Resource_nqdso"), SubResource("Resource_sdxqh"), SubResource("Resource_7v857"), SubResource("Resource_er73u"), SubResource("Resource_guj7q"), SubResource("Resource_0f52q")])
+evolutions = Array[ExtResource("4_ff1le")]([SubResource("Resource_ejve3")])
+formSpeciesIDTable = Array[int]([669, 1133, 1134, 1135, 1136])

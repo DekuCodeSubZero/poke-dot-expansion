@@ -1,0 +1,153 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://78xcbbc4fy7w"]
+
+[ext_resource type="Texture2D" uid="uid://dtapax6bd7yo2" path="res://graphics/pokemon/weezing/galar/back.png" id="1_2ggpi"]
+[ext_resource type="Texture2D" uid="uid://ckwloldt8sami" path="res://graphics/pokemon/weezing/galar/back_shiny.png" id="2_1eq2v"]
+[ext_resource type="AudioStream" uid="uid://d4ib086bkqanr" path="res://sfx/se/cries/weezing.wav" id="3_qm2hg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dmju3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hllyg"]
+[ext_resource type="Texture2D" uid="uid://ufid6vgrlb30" path="res://graphics/pokemon/weezing/galar/front.png" id="6_0mq2w"]
+[ext_resource type="Texture2D" uid="uid://cqxy3v1s1br6t" path="res://graphics/pokemon/weezing/galar/front_shiny.png" id="7_gro2l"]
+[ext_resource type="Texture2D" uid="uid://8rmoj0tkl22c" path="res://graphics/pokemon/weezing/galar/icon.png" id="8_n7a7n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ml6et"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_he2lj"]
+
+[sub_resource type="Resource" id="Resource_cpsp6"]
+script = ExtResource("9_ml6et")
+nivel = 0
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_ssce0"]
+script = ExtResource("9_ml6et")
+moveID = 718
+
+[sub_resource type="Resource" id="Resource_nif43"]
+script = ExtResource("9_ml6et")
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_nuosr"]
+script = ExtResource("9_ml6et")
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_hrlos"]
+script = ExtResource("9_ml6et")
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_qyc2b"]
+script = ExtResource("9_ml6et")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_de1w0"]
+script = ExtResource("9_ml6et")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ioado"]
+script = ExtResource("9_ml6et")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_weblo"]
+script = ExtResource("9_ml6et")
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_4rx8y"]
+script = ExtResource("9_ml6et")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_3jq5c"]
+script = ExtResource("9_ml6et")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_ysefx"]
+script = ExtResource("9_ml6et")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_mew1a"]
+script = ExtResource("9_ml6et")
+nivel = 20
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_vtgdj"]
+script = ExtResource("9_ml6et")
+nivel = 24
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_3o1gm"]
+script = ExtResource("9_ml6et")
+nivel = 28
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_qlbu5"]
+script = ExtResource("9_ml6et")
+nivel = 32
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_b1552"]
+script = ExtResource("9_ml6et")
+nivel = 38
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_qyb43"]
+script = ExtResource("9_ml6et")
+nivel = 44
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_vaxc0"]
+script = ExtResource("9_ml6et")
+nivel = 50
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_41rqe"]
+script = ExtResource("9_ml6et")
+nivel = 56
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_01n57"]
+script = ExtResource("9_ml6et")
+nivel = 62
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_02rxi"]
+script = ExtResource("9_ml6et")
+nivel = 68
+moveID = 581
+
+[resource]
+script = ExtResource("10_he2lj")
+id = 980
+baseHP = 65
+baseAttack = 90
+baseDefense = 120
+baseSpeed = 60
+baseSpAttack = 85
+baseSpDefense = 70
+types = Array[int]([4, 19])
+catchRate = 60
+expYield = 172
+evYieldDefense = 2
+itemRare = 453
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 256, 228])
+categoryName = "Poison Gas"
+speciesName = "Weezing"
+cryID = ExtResource("3_qm2hg")
+natDexNum = 110
+height = 3.0
+weight = 16.0
+description = "Long ago, when droves of factories fouled
+the air with pollution, it changed into this
+form for some reason. It consumes air
+pollutant particles, expelling clean air."
+bodyColor = 7
+frontNormal = ExtResource("6_0mq2w")
+frontShiny = ExtResource("7_gro2l")
+backNormal = ExtResource("1_2ggpi")
+backShiny = ExtResource("2_1eq2v")
+icon = ExtResource("8_n7a7n")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_ml6et")]([SubResource("Resource_cpsp6"), SubResource("Resource_ssce0"), SubResource("Resource_nif43"), SubResource("Resource_nuosr"), SubResource("Resource_hrlos"), SubResource("Resource_qyc2b"), SubResource("Resource_de1w0"), SubResource("Resource_ioado"), SubResource("Resource_weblo"), SubResource("Resource_4rx8y"), SubResource("Resource_3jq5c"), SubResource("Resource_ysefx"), SubResource("Resource_mew1a"), SubResource("Resource_vtgdj"), SubResource("Resource_3o1gm"), SubResource("Resource_qlbu5"), SubResource("Resource_b1552"), SubResource("Resource_qyb43"), SubResource("Resource_vaxc0"), SubResource("Resource_41rqe"), SubResource("Resource_01n57"), SubResource("Resource_02rxi")])
+formSpeciesIDTable = Array[int]([110, 980])
+isGalarianForm = true

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bn72dllub86kw"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_58mbo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lx1ws"]
+
+[sub_resource type="Resource" id="Resource_nwlbx"]
+script = ExtResource("1_58mbo")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_lx1ws")
+id = 659
+moveName = "Fleur Cannon"
+description = "Unleashes a strong beam,
+but harshly lowers Sp. Atk."
+type = 19
+category = 2
+power = 130
+accuracy = 90
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_58mbo")]([SubResource("Resource_nwlbx")])

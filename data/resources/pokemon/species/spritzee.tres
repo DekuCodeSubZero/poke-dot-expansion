@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxj87banvlbgu"]
+
+[ext_resource type="Texture2D" uid="uid://11wfie4nd2da" path="res://graphics/pokemon/spritzee/back.png" id="1_ho6ud"]
+[ext_resource type="Texture2D" uid="uid://w2j6x76i46k" path="res://graphics/pokemon/spritzee/back_shiny.png" id="2_pd2x0"]
+[ext_resource type="AudioStream" uid="uid://g4dsiv7p41o1" path="res://sfx/se/cries/spritzee.wav" id="3_3o43l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3y2ev"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ckh8s"]
+[ext_resource type="Texture2D" uid="uid://daex8swi7n4v6" path="res://graphics/pokemon/spritzee/front.png" id="6_iywnt"]
+[ext_resource type="Texture2D" uid="uid://by7qp54nfo4ut" path="res://graphics/pokemon/spritzee/front_shiny.png" id="7_u75yd"]
+[ext_resource type="Texture2D" uid="uid://db6eh7gr1v7bt" path="res://graphics/pokemon/spritzee/icon.png" id="8_ddy5s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m00nv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6w85a"]
+
+[sub_resource type="Resource" id="Resource_kua52"]
+script = ExtResource("4_3y2ev")
+metodo = 2
+especieDestino = 683
+
+[sub_resource type="Resource" id="Resource_2qb2r"]
+script = ExtResource("4_3y2ev")
+metodo = 3
+param = 236
+especieDestino = 683
+
+[sub_resource type="Resource" id="Resource_4xbxm"]
+script = ExtResource("9_m00nv")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_td0pg"]
+script = ExtResource("9_m00nv")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_snkv1"]
+script = ExtResource("9_m00nv")
+nivel = 3
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_qbjje"]
+script = ExtResource("9_m00nv")
+nivel = 6
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_jyup3"]
+script = ExtResource("9_m00nv")
+nivel = 12
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_2amis"]
+script = ExtResource("9_m00nv")
+nivel = 12
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_ij28p"]
+script = ExtResource("9_m00nv")
+nivel = 18
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_gpg6s"]
+script = ExtResource("9_m00nv")
+nivel = 21
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_gsb81"]
+script = ExtResource("9_m00nv")
+nivel = 24
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_1r17n"]
+script = ExtResource("9_m00nv")
+nivel = 27
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_11kbm"]
+script = ExtResource("9_m00nv")
+nivel = 30
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_kmebi"]
+script = ExtResource("9_m00nv")
+nivel = 33
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_y5dtd"]
+script = ExtResource("9_m00nv")
+nivel = 36
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_yvfrm"]
+script = ExtResource("9_m00nv")
+nivel = 39
+moveID = 285
+
+[resource]
+script = ExtResource("10_6w85a")
+id = 682
+baseHP = 78
+baseAttack = 52
+baseDefense = 60
+baseSpeed = 23
+baseSpAttack = 63
+baseSpDefense = 65
+types = Array[int]([19, 19])
+catchRate = 200
+expYield = 68
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 0, 165])
+categoryName = "Perfume"
+speciesName = "Spritzee"
+cryID = ExtResource("3_3o43l")
+natDexNum = 682
+height = 0.2
+weight = 0.5
+description = "In the past, rather than using perfume,
+royal ladies carried a Spritzee that would
+waft a fragrance they liked. Its fragrance
+changes depending on what it has eaten."
+bodyColor = 9
+frontNormal = ExtResource("6_iywnt")
+frontShiny = ExtResource("7_u75yd")
+backNormal = ExtResource("1_ho6ud")
+backShiny = ExtResource("2_pd2x0")
+icon = ExtResource("8_ddy5s")
+frontPicYOffset = 12
+backPicYOffset = 11
+enemyMonElevation = 14
+levelUpLearnset = Array[ExtResource("9_m00nv")]([SubResource("Resource_4xbxm"), SubResource("Resource_td0pg"), SubResource("Resource_snkv1"), SubResource("Resource_qbjje"), SubResource("Resource_jyup3"), SubResource("Resource_2amis"), SubResource("Resource_ij28p"), SubResource("Resource_gpg6s"), SubResource("Resource_gsb81"), SubResource("Resource_1r17n"), SubResource("Resource_11kbm"), SubResource("Resource_kmebi"), SubResource("Resource_y5dtd"), SubResource("Resource_yvfrm")])
+evolutions = Array[ExtResource("4_3y2ev")]([SubResource("Resource_kua52"), SubResource("Resource_2qb2r")])

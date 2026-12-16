@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvh5n635x0lko"]
+
+[ext_resource type="Texture2D" uid="uid://d1kekdr2ncp0p" path="res://graphics/pokemon/quaxwell/back.png" id="1_4l1wt"]
+[ext_resource type="Texture2D" uid="uid://csbtjvkfu5wse" path="res://graphics/pokemon/quaxwell/back_shiny.png" id="2_mht1x"]
+[ext_resource type="AudioStream" uid="uid://b7hs2pdrmh70f" path="res://sfx/se/cries/quaxwell.wav" id="3_t46q1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3clr5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_it5ag"]
+[ext_resource type="Texture2D" uid="uid://1a4nb4stf20g" path="res://graphics/pokemon/quaxwell/front.png" id="6_rguw8"]
+[ext_resource type="Texture2D" uid="uid://b7wxqtj63tbi8" path="res://graphics/pokemon/quaxwell/front_shiny.png" id="7_kou5e"]
+[ext_resource type="Texture2D" uid="uid://0eukpn5mljvl" path="res://graphics/pokemon/quaxwell/icon.png" id="8_61ef8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2gxa7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ydww4"]
+
+[sub_resource type="Resource" id="Resource_3lfhh"]
+script = ExtResource("4_3clr5")
+metodo = 1
+param = 36
+especieDestino = 1297
+
+[sub_resource type="Resource" id="Resource_mqpkj"]
+script = ExtResource("9_2gxa7")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_rw7hx"]
+script = ExtResource("9_2gxa7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_eug1f"]
+script = ExtResource("9_2gxa7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_qmdcx"]
+script = ExtResource("9_2gxa7")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_h7sxl"]
+script = ExtResource("9_2gxa7")
+nivel = 7
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_rmafu"]
+script = ExtResource("9_2gxa7")
+nivel = 10
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_fsdq8"]
+script = ExtResource("9_2gxa7")
+nivel = 13
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_c3cax"]
+script = ExtResource("9_2gxa7")
+nivel = 17
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_syhtp"]
+script = ExtResource("9_2gxa7")
+nivel = 19
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_c6sua"]
+script = ExtResource("9_2gxa7")
+nivel = 23
+moveID = 821
+
+[sub_resource type="Resource" id="Resource_8lk2e"]
+script = ExtResource("9_2gxa7")
+nivel = 27
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_fnpq1"]
+script = ExtResource("9_2gxa7")
+nivel = 32
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_edcjv"]
+script = ExtResource("9_2gxa7")
+nivel = 38
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_lyjrw"]
+script = ExtResource("9_2gxa7")
+nivel = 43
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_2dwih"]
+script = ExtResource("9_2gxa7")
+nivel = 48
+moveID = 297
+
+[resource]
+script = ExtResource("10_ydww4")
+id = 1296
+baseHP = 70
+baseAttack = 85
+baseDefense = 65
+baseSpeed = 65
+baseSpAttack = 65
+baseSpDefense = 60
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 144
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([4, 2])
+abilities = Array[int]([67, 0, 153])
+categoryName = "Practicing"
+speciesName = "Quaxwell"
+cryID = ExtResource("3_t46q1")
+natDexNum = 1296
+height = 1.2
+weight = 21.5
+description = "The hardworking Quaxwell observes
+people and Pokémon from various
+regions and incorporates their
+movements into its own dance routines."
+bodyColor = 1
+frontNormal = ExtResource("6_rguw8")
+frontShiny = ExtResource("7_kou5e")
+backNormal = ExtResource("1_4l1wt")
+backShiny = ExtResource("2_mht1x")
+icon = ExtResource("8_61ef8")
+frontPicYOffset = 3
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_2gxa7")]([SubResource("Resource_mqpkj"), SubResource("Resource_rw7hx"), SubResource("Resource_eug1f"), SubResource("Resource_qmdcx"), SubResource("Resource_h7sxl"), SubResource("Resource_rmafu"), SubResource("Resource_fsdq8"), SubResource("Resource_c3cax"), SubResource("Resource_syhtp"), SubResource("Resource_c6sua"), SubResource("Resource_8lk2e"), SubResource("Resource_fnpq1"), SubResource("Resource_edcjv"), SubResource("Resource_lyjrw"), SubResource("Resource_2dwih")])
+evolutions = Array[ExtResource("4_3clr5")]([SubResource("Resource_3lfhh")])

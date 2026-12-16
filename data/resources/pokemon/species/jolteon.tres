@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsbmxekh1nsws"]
+
+[ext_resource type="Texture2D" uid="uid://bshs1sa4ve1gw" path="res://graphics/pokemon/jolteon/back.png" id="1_d00mb"]
+[ext_resource type="Texture2D" uid="uid://cwxu2oqyo3mby" path="res://graphics/pokemon/jolteon/back_shiny.png" id="2_vdkak"]
+[ext_resource type="AudioStream" uid="uid://c84jcylmko38i" path="res://sfx/se/cries/jolteon.wav" id="3_ma2sn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jjwg0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tte73"]
+[ext_resource type="Texture2D" uid="uid://b2kyhh0j4syw7" path="res://graphics/pokemon/jolteon/front.png" id="6_idcr3"]
+[ext_resource type="Texture2D" uid="uid://cvjc53nyg0vmd" path="res://graphics/pokemon/jolteon/front_shiny.png" id="7_iip00"]
+[ext_resource type="Texture2D" uid="uid://bfc5rycqrg52h" path="res://graphics/pokemon/jolteon/icon.png" id="8_21wyl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_an7on"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ei5vi"]
+
+[sub_resource type="Resource" id="Resource_pelit"]
+script = ExtResource("9_an7on")
+nivel = 0
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_21pr0"]
+script = ExtResource("9_an7on")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_kcouu"]
+script = ExtResource("9_an7on")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_n41kq"]
+script = ExtResource("9_an7on")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_lp1ud"]
+script = ExtResource("9_an7on")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_x8vol"]
+script = ExtResource("9_an7on")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_436v4"]
+script = ExtResource("9_an7on")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_gx32j"]
+script = ExtResource("9_an7on")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_f2k4d"]
+script = ExtResource("9_an7on")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_nawr2"]
+script = ExtResource("9_an7on")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_jfqw4"]
+script = ExtResource("9_an7on")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_yufb0"]
+script = ExtResource("9_an7on")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_dwpor"]
+script = ExtResource("9_an7on")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_hywyy"]
+script = ExtResource("9_an7on")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_2j6ub"]
+script = ExtResource("9_an7on")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_ayisb"]
+script = ExtResource("9_an7on")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_02yer"]
+script = ExtResource("9_an7on")
+nivel = 20
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_wub0e"]
+script = ExtResource("9_an7on")
+nivel = 25
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_24rvj"]
+script = ExtResource("9_an7on")
+nivel = 30
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_gny4t"]
+script = ExtResource("9_an7on")
+nivel = 35
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_nx16u"]
+script = ExtResource("9_an7on")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_acidf"]
+script = ExtResource("9_an7on")
+nivel = 45
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_co3sn"]
+script = ExtResource("9_an7on")
+nivel = 50
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_xhptk"]
+script = ExtResource("9_an7on")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_ei5vi")
+id = 135
+baseHP = 65
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 130
+baseSpAttack = 110
+types = Array[int]([14, 14])
+catchRate = 45
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([10, 10, 95])
+categoryName = "Lightning"
+speciesName = "Jolteon"
+cryID = ExtResource("3_ma2sn")
+natDexNum = 135
+height = 0.8
+weight = 24.5
+description = "Its cells generate weak power that is
+amplified by its fur's static electricity
+to drop thunderbolts. The bristling fur is
+made of electrically charged needles."
+bodyColor = 2
+frontNormal = ExtResource("6_idcr3")
+frontShiny = ExtResource("7_iip00")
+backNormal = ExtResource("1_d00mb")
+backShiny = ExtResource("2_vdkak")
+icon = ExtResource("8_21wyl")
+levelUpLearnset = Array[ExtResource("9_an7on")]([SubResource("Resource_pelit"), SubResource("Resource_21pr0"), SubResource("Resource_kcouu"), SubResource("Resource_n41kq"), SubResource("Resource_lp1ud"), SubResource("Resource_x8vol"), SubResource("Resource_436v4"), SubResource("Resource_gx32j"), SubResource("Resource_f2k4d"), SubResource("Resource_nawr2"), SubResource("Resource_jfqw4"), SubResource("Resource_yufb0"), SubResource("Resource_dwpor"), SubResource("Resource_hywyy"), SubResource("Resource_2j6ub"), SubResource("Resource_ayisb"), SubResource("Resource_02yer"), SubResource("Resource_wub0e"), SubResource("Resource_24rvj"), SubResource("Resource_gny4t"), SubResource("Resource_nx16u"), SubResource("Resource_acidf"), SubResource("Resource_co3sn"), SubResource("Resource_xhptk")])

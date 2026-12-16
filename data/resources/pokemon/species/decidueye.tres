@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://br6nmec4mr6aw"]
+
+[ext_resource type="Texture2D" uid="uid://mdctwptnefxx" path="res://graphics/pokemon/decidueye/back.png" id="1_udsf3"]
+[ext_resource type="Texture2D" uid="uid://bv5foswctor58" path="res://graphics/pokemon/decidueye/back_shiny.png" id="2_g5tuu"]
+[ext_resource type="AudioStream" uid="uid://e5jqcrbijywx" path="res://sfx/se/cries/decidueye.wav" id="3_omr2c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r4a1d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_um17p"]
+[ext_resource type="Texture2D" uid="uid://cfdjsmxj8ne5" path="res://graphics/pokemon/decidueye/front.png" id="6_oj2oe"]
+[ext_resource type="Texture2D" uid="uid://d3anrm570xcl1" path="res://graphics/pokemon/decidueye/front_shiny.png" id="7_048ry"]
+[ext_resource type="Texture2D" uid="uid://c17u1gkkohdfs" path="res://graphics/pokemon/decidueye/icon.png" id="8_532aq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c8e1e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_st1s0"]
+
+[sub_resource type="Resource" id="Resource_0a717"]
+script = ExtResource("9_c8e1e")
+nivel = 0
+moveID = 625
+
+[sub_resource type="Resource" id="Resource_cfn0u"]
+script = ExtResource("9_c8e1e")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_8e6st"]
+script = ExtResource("9_c8e1e")
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_odfvc"]
+script = ExtResource("9_c8e1e")
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_rrycm"]
+script = ExtResource("9_c8e1e")
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_hd774"]
+script = ExtResource("9_c8e1e")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_1ag8h"]
+script = ExtResource("9_c8e1e")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_c0sex"]
+script = ExtResource("9_c8e1e")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_1xxgb"]
+script = ExtResource("9_c8e1e")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5sj7t"]
+script = ExtResource("9_c8e1e")
+nivel = 9
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_oujax"]
+script = ExtResource("9_c8e1e")
+nivel = 12
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_8t4wu"]
+script = ExtResource("9_c8e1e")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_eoqqi"]
+script = ExtResource("9_c8e1e")
+nivel = 20
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_6t2qx"]
+script = ExtResource("9_c8e1e")
+nivel = 25
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_sdypn"]
+script = ExtResource("9_c8e1e")
+nivel = 30
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_llkcg"]
+script = ExtResource("9_c8e1e")
+nivel = 37
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_32x8h"]
+script = ExtResource("9_c8e1e")
+nivel = 44
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_d7i8y"]
+script = ExtResource("9_c8e1e")
+nivel = 51
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_5buqq"]
+script = ExtResource("9_c8e1e")
+nivel = 58
+moveID = 413
+
+[resource]
+script = ExtResource("10_st1s0")
+id = 724
+baseHP = 78
+baseAttack = 107
+baseDefense = 75
+baseSpeed = 70
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([13, 8])
+catchRate = 45
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([65, 0, 203])
+categoryName = "Arrow Quill"
+speciesName = "Decidueye"
+cryID = ExtResource("3_omr2c")
+natDexNum = 724
+height = 1.6
+weight = 36.6
+description = "Decidueye is cool and cautious.
+It fires arrow quills from its wings with
+such precision, they can pierce a pebble
+at distances of over a hundred yards."
+bodyColor = 5
+frontNormal = ExtResource("6_oj2oe")
+frontShiny = ExtResource("7_048ry")
+backNormal = ExtResource("1_udsf3")
+backShiny = ExtResource("2_g5tuu")
+icon = ExtResource("8_532aq")
+levelUpLearnset = Array[ExtResource("9_c8e1e")]([SubResource("Resource_0a717"), SubResource("Resource_cfn0u"), SubResource("Resource_8e6st"), SubResource("Resource_odfvc"), SubResource("Resource_rrycm"), SubResource("Resource_hd774"), SubResource("Resource_1ag8h"), SubResource("Resource_c0sex"), SubResource("Resource_1xxgb"), SubResource("Resource_5sj7t"), SubResource("Resource_oujax"), SubResource("Resource_8t4wu"), SubResource("Resource_eoqqi"), SubResource("Resource_6t2qx"), SubResource("Resource_sdypn"), SubResource("Resource_llkcg"), SubResource("Resource_32x8h"), SubResource("Resource_d7i8y"), SubResource("Resource_5buqq")])
+formSpeciesIDTable = Array[int]([724, 1008])

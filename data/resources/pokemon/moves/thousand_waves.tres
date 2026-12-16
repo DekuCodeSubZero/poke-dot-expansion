@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bmo4i0fwjurpv"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bb1b8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ulrck"]
+
+[sub_resource type="Resource" id="Resource_b4g0x"]
+script = ExtResource("1_bb1b8")
+moveEffect = 20
+
+[resource]
+script = ExtResource("2_ulrck")
+id = 615
+moveName = "Thousand Waves"
+description = "Those hit by the wave can
+no longer escape."
+type = 5
+power = 90
+target = 4
+pp = 10
+metronomeBanned = true
+skyBattleBanned = true
+additionalEffects = Array[ExtResource("1_bb1b8")]([SubResource("Resource_b4g0x")])

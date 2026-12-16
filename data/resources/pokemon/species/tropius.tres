@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpsddrbhxqtdt"]
+
+[ext_resource type="Texture2D" uid="uid://m1f41m43kayh" path="res://graphics/pokemon/tropius/back.png" id="1_yv1jl"]
+[ext_resource type="Texture2D" uid="uid://0cvhxpeyc085" path="res://graphics/pokemon/tropius/back_shiny.png" id="2_134ai"]
+[ext_resource type="AudioStream" uid="uid://cvfpo7dhfo2aa" path="res://sfx/se/cries/tropius.wav" id="3_rbsyv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f81kc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i34xq"]
+[ext_resource type="Texture2D" uid="uid://cx457eduppp2w" path="res://graphics/pokemon/tropius/front.png" id="6_rmus5"]
+[ext_resource type="Texture2D" uid="uid://de5rigu25wxkc" path="res://graphics/pokemon/tropius/front_shiny.png" id="7_tvt73"]
+[ext_resource type="Texture2D" uid="uid://c6bxq3a7jyobt" path="res://graphics/pokemon/tropius/icon.png" id="8_syx0l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_j46pi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t657w"]
+
+[sub_resource type="Resource" id="Resource_pxoe3"]
+script = ExtResource("9_j46pi")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_m7e57"]
+script = ExtResource("9_j46pi")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_1jxuk"]
+script = ExtResource("9_j46pi")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_d75ce"]
+script = ExtResource("9_j46pi")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_edbm2"]
+script = ExtResource("9_j46pi")
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_tiuum"]
+script = ExtResource("9_j46pi")
+nivel = 6
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_ubogx"]
+script = ExtResource("9_j46pi")
+nivel = 10
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_keb1t"]
+script = ExtResource("9_j46pi")
+nivel = 16
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_fyymn"]
+script = ExtResource("9_j46pi")
+nivel = 21
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_dje82"]
+script = ExtResource("9_j46pi")
+nivel = 30
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_s3yre"]
+script = ExtResource("9_j46pi")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_fikpa"]
+script = ExtResource("9_j46pi")
+nivel = 41
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_y0jhq"]
+script = ExtResource("9_j46pi")
+nivel = 46
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_mr4vt"]
+script = ExtResource("9_j46pi")
+nivel = 50
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_yqlb5"]
+script = ExtResource("9_j46pi")
+nivel = 56
+moveID = 76
+
+[resource]
+script = ExtResource("10_t657w")
+id = 357
+baseHP = 99
+baseAttack = 68
+baseDefense = 83
+baseSpeed = 51
+baseSpAttack = 72
+baseSpDefense = 87
+types = Array[int]([13, 3])
+catchRate = 200
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([34, 94, 139])
+categoryName = "Fruit"
+speciesName = "Tropius"
+cryID = ExtResource("3_rbsyv")
+natDexNum = 357
+height = 2.0
+weight = 100.0
+description = "It flies by flapping its broad leaves.
+The bunch of fruit that grows around its
+neck is deliciously sweet. In the spring,
+it scatters pollen from its neck."
+bodyColor = 3
+frontNormal = ExtResource("6_rmus5")
+frontShiny = ExtResource("7_tvt73")
+backNormal = ExtResource("1_yv1jl")
+backShiny = ExtResource("2_134ai")
+icon = ExtResource("8_syx0l")
+levelUpLearnset = Array[ExtResource("9_j46pi")]([SubResource("Resource_pxoe3"), SubResource("Resource_m7e57"), SubResource("Resource_1jxuk"), SubResource("Resource_d75ce"), SubResource("Resource_edbm2"), SubResource("Resource_tiuum"), SubResource("Resource_ubogx"), SubResource("Resource_keb1t"), SubResource("Resource_fyymn"), SubResource("Resource_dje82"), SubResource("Resource_s3yre"), SubResource("Resource_fikpa"), SubResource("Resource_y0jhq"), SubResource("Resource_mr4vt"), SubResource("Resource_yqlb5")])

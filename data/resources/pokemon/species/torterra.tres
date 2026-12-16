@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyp5js0d760ur"]
+
+[ext_resource type="Texture2D" uid="uid://ba178ha1487l8" path="res://graphics/pokemon/torterra/back.png" id="1_yn6vn"]
+[ext_resource type="Texture2D" uid="uid://cb5oetpsn7faj" path="res://graphics/pokemon/torterra/back_shiny.png" id="2_0uxq7"]
+[ext_resource type="AudioStream" uid="uid://x1dqymfp1vdx" path="res://sfx/se/cries/torterra.wav" id="3_6xbnn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_smhj1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7arpn"]
+[ext_resource type="Texture2D" uid="uid://bmlaips0lq6vb" path="res://graphics/pokemon/torterra/front.png" id="6_kf0ep"]
+[ext_resource type="Texture2D" uid="uid://cey5ojg5ib01x" path="res://graphics/pokemon/torterra/front_shiny.png" id="7_pyeih"]
+[ext_resource type="Texture2D" uid="uid://dheawusjnepi0" path="res://graphics/pokemon/torterra/icon.png" id="8_dylj5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vya3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o182c"]
+
+[sub_resource type="Resource" id="Resource_cos2t"]
+script = ExtResource("9_8vya3")
+nivel = 0
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_v4itd"]
+script = ExtResource("9_8vya3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_rid5a"]
+script = ExtResource("9_8vya3")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_vx7no"]
+script = ExtResource("9_8vya3")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_ja2nq"]
+script = ExtResource("9_8vya3")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_bjc16"]
+script = ExtResource("9_8vya3")
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_2jm1v"]
+script = ExtResource("9_8vya3")
+nivel = 17
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_tk342"]
+script = ExtResource("9_8vya3")
+nivel = 22
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_lnbyy"]
+script = ExtResource("9_8vya3")
+nivel = 27
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_quxg6"]
+script = ExtResource("9_8vya3")
+nivel = 33
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_h0smy"]
+script = ExtResource("9_8vya3")
+nivel = 39
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_sy7sc"]
+script = ExtResource("9_8vya3")
+nivel = 45
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_hx7kx"]
+script = ExtResource("9_8vya3")
+nivel = 51
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_7668s"]
+script = ExtResource("9_8vya3")
+nivel = 57
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_a58xp"]
+script = ExtResource("9_8vya3")
+nivel = 63
+moveID = 766
+
+[resource]
+script = ExtResource("10_o182c")
+id = 389
+baseHP = 95
+baseAttack = 109
+baseDefense = 105
+baseSpeed = 56
+baseSpAttack = 75
+baseSpDefense = 85
+types = Array[int]([13, 5])
+catchRate = 45
+expYield = 263
+evYieldAttack = 2
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 75])
+categoryName = "Continent"
+speciesName = "Torterra"
+cryID = ExtResource("3_6xbnn")
+natDexNum = 389
+height = 2.2
+weight = 310.0
+description = "Some Pokémon are born on a Torterra's
+back and spend their entire life there.
+Ancient people imagined that beneath 
+the ground, a gigantic Torterra dwelled."
+bodyColor = 3
+frontNormal = ExtResource("6_kf0ep")
+frontShiny = ExtResource("7_pyeih")
+backNormal = ExtResource("1_yn6vn")
+backShiny = ExtResource("2_0uxq7")
+icon = ExtResource("8_dylj5")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_8vya3")]([SubResource("Resource_cos2t"), SubResource("Resource_v4itd"), SubResource("Resource_rid5a"), SubResource("Resource_vx7no"), SubResource("Resource_ja2nq"), SubResource("Resource_bjc16"), SubResource("Resource_2jm1v"), SubResource("Resource_tk342"), SubResource("Resource_lnbyy"), SubResource("Resource_quxg6"), SubResource("Resource_h0smy"), SubResource("Resource_sy7sc"), SubResource("Resource_hx7kx"), SubResource("Resource_7668s"), SubResource("Resource_a58xp")])

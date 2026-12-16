@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcfqacrf8cspt"]
+
+[ext_resource type="Texture2D" uid="uid://baend4ltx8dxu" path="res://graphics/pokemon/magneton/back.png" id="1_cf2rd"]
+[ext_resource type="Texture2D" uid="uid://cwdnfkgfxnuym" path="res://graphics/pokemon/magneton/back_shiny.png" id="2_k24tu"]
+[ext_resource type="AudioStream" uid="uid://bt1uch3utrdjq" path="res://sfx/se/cries/magneton.wav" id="3_80610"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hdw6i"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_avewh"]
+[ext_resource type="Texture2D" uid="uid://6ms3f18ct23e" path="res://graphics/pokemon/magneton/front.png" id="6_s68i6"]
+[ext_resource type="Texture2D" uid="uid://0wh2o3w4o478" path="res://graphics/pokemon/magneton/front_shiny.png" id="7_jjnj2"]
+[ext_resource type="Texture2D" uid="uid://do0fgt7fdmnom" path="res://graphics/pokemon/magneton/icon.png" id="8_dui33"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wrwqb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ymevg"]
+
+[sub_resource type="Resource" id="Resource_ott7k"]
+script = ExtResource("4_hdw6i")
+metodo = 1
+especieDestino = 462
+
+[sub_resource type="Resource" id="Resource_kxv1x"]
+script = ExtResource("4_hdw6i")
+metodo = 3
+param = 213
+especieDestino = 462
+
+[sub_resource type="Resource" id="Resource_ce70a"]
+script = ExtResource("9_wrwqb")
+nivel = 0
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_lxuwn"]
+script = ExtResource("9_wrwqb")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_6ktwb"]
+script = ExtResource("9_wrwqb")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_cpn2e"]
+script = ExtResource("9_wrwqb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_yq45i"]
+script = ExtResource("9_wrwqb")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_j1n20"]
+script = ExtResource("9_wrwqb")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_gv7x8"]
+script = ExtResource("9_wrwqb")
+nivel = 12
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_h2fpr"]
+script = ExtResource("9_wrwqb")
+nivel = 16
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_prc2d"]
+script = ExtResource("9_wrwqb")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_wts1j"]
+script = ExtResource("9_wrwqb")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_e43ss"]
+script = ExtResource("9_wrwqb")
+nivel = 28
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_kccq8"]
+script = ExtResource("9_wrwqb")
+nivel = 34
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_4e3jj"]
+script = ExtResource("9_wrwqb")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_u8cnj"]
+script = ExtResource("9_wrwqb")
+nivel = 46
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_gwvdq"]
+script = ExtResource("9_wrwqb")
+nivel = 52
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_x0lt0"]
+script = ExtResource("9_wrwqb")
+nivel = 58
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_kyr6f"]
+script = ExtResource("9_wrwqb")
+nivel = 64
+moveID = 192
+
+[resource]
+script = ExtResource("10_ymevg")
+id = 82
+baseHP = 50
+baseAttack = 60
+baseDefense = 95
+baseSpeed = 70
+baseSpAttack = 120
+types = Array[int]([14, 14])
+catchRate = 60
+evYieldSpAttack = 2
+itemRare = 441
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([42, 5, 148])
+categoryName = "Magnet"
+speciesName = "Magneton"
+cryID = ExtResource("3_80610")
+natDexNum = 82
+height = 1.0
+weight = 60.0
+description = "It is actually three Magnemite linked
+by magnetism. It generates powerful radio
+waves that raise temperatures by 3.6
+degrees F within a 3,300-foot radius."
+bodyColor = 7
+frontNormal = ExtResource("6_s68i6")
+frontShiny = ExtResource("7_jjnj2")
+backNormal = ExtResource("1_cf2rd")
+backShiny = ExtResource("2_k24tu")
+icon = ExtResource("8_dui33")
+levelUpLearnset = Array[ExtResource("9_wrwqb")]([SubResource("Resource_ce70a"), SubResource("Resource_lxuwn"), SubResource("Resource_6ktwb"), SubResource("Resource_cpn2e"), SubResource("Resource_yq45i"), SubResource("Resource_j1n20"), SubResource("Resource_gv7x8"), SubResource("Resource_h2fpr"), SubResource("Resource_prc2d"), SubResource("Resource_wts1j"), SubResource("Resource_e43ss"), SubResource("Resource_kccq8"), SubResource("Resource_4e3jj"), SubResource("Resource_u8cnj"), SubResource("Resource_gwvdq"), SubResource("Resource_x0lt0"), SubResource("Resource_kyr6f")])
+evolutions = Array[ExtResource("4_hdw6i")]([SubResource("Resource_ott7k"), SubResource("Resource_kxv1x")])

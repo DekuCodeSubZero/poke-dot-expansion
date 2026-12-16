@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbwinge6ok77i"]
+
+[ext_resource type="Texture2D" uid="uid://brj4kp6vfj3sj" path="res://graphics/pokemon/grimer/back.png" id="1_xafgu"]
+[ext_resource type="Texture2D" uid="uid://b0a0l010ntgk6" path="res://graphics/pokemon/grimer/back_shiny.png" id="2_yegmv"]
+[ext_resource type="AudioStream" uid="uid://chw7505h2bquw" path="res://sfx/se/cries/grimer.wav" id="3_i33tx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3r8ie"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_42jq1"]
+[ext_resource type="Texture2D" uid="uid://bet1mh2m2ouy7" path="res://graphics/pokemon/grimer/front.png" id="6_attfj"]
+[ext_resource type="Texture2D" uid="uid://hbx3iagulip0" path="res://graphics/pokemon/grimer/front_shiny.png" id="7_8t3uv"]
+[ext_resource type="Texture2D" uid="uid://cbwxd1i6xmhol" path="res://graphics/pokemon/grimer/icon.png" id="8_c3lom"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dubsc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x20jy"]
+
+[sub_resource type="Resource" id="Resource_r8w0h"]
+script = ExtResource("4_3r8ie")
+metodo = 1
+param = 38
+especieDestino = 89
+
+[sub_resource type="Resource" id="Resource_t61cu"]
+script = ExtResource("9_dubsc")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_rytft"]
+script = ExtResource("9_dubsc")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_gb81t"]
+script = ExtResource("9_dubsc")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_sx22a"]
+script = ExtResource("9_dubsc")
+nivel = 7
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_t06y8"]
+script = ExtResource("9_dubsc")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_jvnq8"]
+script = ExtResource("9_dubsc")
+nivel = 15
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_p8u6j"]
+script = ExtResource("9_dubsc")
+nivel = 18
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_n7qyk"]
+script = ExtResource("9_dubsc")
+nivel = 21
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_1i5qw"]
+script = ExtResource("9_dubsc")
+nivel = 26
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_ghp7o"]
+script = ExtResource("9_dubsc")
+nivel = 29
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_ytves"]
+script = ExtResource("9_dubsc")
+nivel = 32
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_mi8io"]
+script = ExtResource("9_dubsc")
+nivel = 37
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_id6e0"]
+script = ExtResource("9_dubsc")
+nivel = 40
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_olg4j"]
+script = ExtResource("9_dubsc")
+nivel = 43
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_3qfur"]
+script = ExtResource("9_dubsc")
+nivel = 46
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_afbo0"]
+script = ExtResource("9_dubsc")
+nivel = 48
+moveID = 262
+
+[resource]
+script = ExtResource("10_x20jy")
+id = 88
+baseHP = 80
+baseAttack = 80
+baseDefense = 50
+baseSpeed = 25
+baseSpAttack = 40
+types = Array[int]([4, 4])
+catchRate = 190
+evYieldHP = 1
+itemRare = 487
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([1, 60, 143])
+categoryName = "Sludge"
+speciesName = "Grimer"
+cryID = ExtResource("3_i33tx")
+natDexNum = 88
+height = 0.9
+weight = 30.0
+description = "Born from polluted sludge in the sea,
+Grimer's favorite food is anything filthy.
+They feed on wastewater pumped out from
+factories."
+bodyColor = 6
+frontNormal = ExtResource("6_attfj")
+frontShiny = ExtResource("7_8t3uv")
+backNormal = ExtResource("1_xafgu")
+backShiny = ExtResource("2_yegmv")
+icon = ExtResource("8_c3lom")
+levelUpLearnset = Array[ExtResource("9_dubsc")]([SubResource("Resource_t61cu"), SubResource("Resource_rytft"), SubResource("Resource_gb81t"), SubResource("Resource_sx22a"), SubResource("Resource_t06y8"), SubResource("Resource_jvnq8"), SubResource("Resource_p8u6j"), SubResource("Resource_n7qyk"), SubResource("Resource_1i5qw"), SubResource("Resource_ghp7o"), SubResource("Resource_ytves"), SubResource("Resource_mi8io"), SubResource("Resource_id6e0"), SubResource("Resource_olg4j"), SubResource("Resource_3qfur"), SubResource("Resource_afbo0")])
+evolutions = Array[ExtResource("4_3r8ie")]([SubResource("Resource_r8w0h")])
+formSpeciesIDTable = Array[int]([88, 970])

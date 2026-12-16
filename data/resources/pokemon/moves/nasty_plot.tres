@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dexnbk7mg6llq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_pvrg2"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_iyvj2"]
+
+[sub_resource type="Resource" id="Resource_xhp6r"]
+script = ExtResource("1_pvrg2")
+moveEffect = 15
+stageSpAtk = 2
+
+[resource]
+script = ExtResource("2_iyvj2")
+id = 417
+moveName = "Nasty Plot"
+description = "Thinks bad thoughts to
+sharply raise Sp. Atk."
+effect = 2
+type = 18
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_pvrg2")]([SubResource("Resource_xhp6r")])

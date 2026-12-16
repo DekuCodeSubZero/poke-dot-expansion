@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ca406ut4sof46"]
+
+[ext_resource type="Texture2D" uid="uid://cn25r4evirtkt" path="res://graphics/pokemon/drampa/back.png" id="1_mp27j"]
+[ext_resource type="Texture2D" uid="uid://bmfyw0a3kqgnv" path="res://graphics/pokemon/drampa/back_shiny.png" id="2_st3nv"]
+[ext_resource type="AudioStream" uid="uid://ch474u1ic77w0" path="res://sfx/se/cries/drampa.wav" id="3_nei0b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7i05v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3vnkx"]
+[ext_resource type="Texture2D" uid="uid://xa3qympai1kn" path="res://graphics/pokemon/drampa/front.png" id="6_u1ro6"]
+[ext_resource type="Texture2D" uid="uid://ba8xdaasnvsdy" path="res://graphics/pokemon/drampa/front_shiny.png" id="7_3fc8u"]
+[ext_resource type="Texture2D" uid="uid://dbgy16dcm3vj2" path="res://graphics/pokemon/drampa/icon.png" id="8_enlic"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e7l7r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g2wbq"]
+
+[sub_resource type="Resource" id="Resource_jtr6e"]
+script = ExtResource("5_3vnkx")
+metodo = 14
+especieDestino = 1548
+item = 853
+
+[sub_resource type="Resource" id="Resource_nwsdm"]
+script = ExtResource("5_3vnkx")
+metodo = 5
+especieDestino = 780
+
+[sub_resource type="Resource" id="Resource_bs43k"]
+script = ExtResource("5_3vnkx")
+metodo = 7
+especieDestino = 780
+
+[sub_resource type="Resource" id="Resource_4xsk6"]
+script = ExtResource("9_e7l7r")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_cjt14"]
+script = ExtResource("9_e7l7r")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_d2vid"]
+script = ExtResource("9_e7l7r")
+nivel = 5
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_sa7f5"]
+script = ExtResource("9_e7l7r")
+nivel = 10
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_yd0oc"]
+script = ExtResource("9_e7l7r")
+nivel = 15
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_alp2d"]
+script = ExtResource("9_e7l7r")
+nivel = 20
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_5ovy6"]
+script = ExtResource("9_e7l7r")
+nivel = 25
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_b7cix"]
+script = ExtResource("9_e7l7r")
+nivel = 30
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_o8e6g"]
+script = ExtResource("9_e7l7r")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_soh0h"]
+script = ExtResource("9_e7l7r")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ig6sj"]
+script = ExtResource("9_e7l7r")
+nivel = 45
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_143ue"]
+script = ExtResource("9_e7l7r")
+nivel = 50
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_rw8nv"]
+script = ExtResource("9_e7l7r")
+nivel = 55
+moveID = 200
+
+[resource]
+script = ExtResource("10_g2wbq")
+id = 780
+baseHP = 78
+baseAttack = 60
+baseDefense = 85
+baseSpeed = 36
+baseSpAttack = 135
+baseSpDefense = 91
+types = Array[int]([1, 17])
+catchRate = 70
+expYield = 170
+evYieldSpAttack = 2
+itemRare = 521
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([201, 157, 13])
+categoryName = "Placid"
+speciesName = "Drampa"
+cryID = ExtResource("3_nei0b")
+natDexNum = 780
+height = 3.0
+weight = 185.0
+description = "This Pokémon is friendly to people and
+loves children most of all. It comes from
+deep in the mountains to play with
+children it likes in town."
+bodyColor = 8
+frontNormal = ExtResource("6_u1ro6")
+frontShiny = ExtResource("7_3fc8u")
+backNormal = ExtResource("1_mp27j")
+backShiny = ExtResource("2_st3nv")
+icon = ExtResource("8_enlic")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_e7l7r")]([SubResource("Resource_4xsk6"), SubResource("Resource_cjt14"), SubResource("Resource_d2vid"), SubResource("Resource_sa7f5"), SubResource("Resource_yd0oc"), SubResource("Resource_alp2d"), SubResource("Resource_5ovy6"), SubResource("Resource_b7cix"), SubResource("Resource_o8e6g"), SubResource("Resource_soh0h"), SubResource("Resource_ig6sj"), SubResource("Resource_143ue"), SubResource("Resource_rw8nv")])
+formSpeciesIDTable = Array[int]([780, 1548])
+formChangeTable = Array[ExtResource("5_3vnkx")]([SubResource("Resource_jtr6e"), SubResource("Resource_nwsdm"), SubResource("Resource_bs43k")])

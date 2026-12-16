@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://du5onvf5ioxd8"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_byc3b"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_y0fbk"]
+
+[sub_resource type="Resource" id="Resource_84ew8"]
+script = ExtResource("1_byc3b")
+moveEffect = 9
+chance = 20
+
+[resource]
+script = ExtResource("2_y0fbk")
+id = 750
+moveName = "Fiery Wrath"
+description = "An attack fueled by your
+wrath. May cause flinching."
+type = 18
+category = 2
+power = 90
+target = 4
+pp = 10
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_byc3b")]([SubResource("Resource_84ew8")])

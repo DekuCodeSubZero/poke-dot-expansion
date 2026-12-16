@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnyocnp3cosjy"]
+
+[ext_resource type="Texture2D" uid="uid://d11vss2kkh348" path="res://graphics/pokemon/solrock/back.png" id="1_npuu6"]
+[ext_resource type="Texture2D" uid="uid://i6wa63svq04i" path="res://graphics/pokemon/solrock/back_shiny.png" id="2_kbrtx"]
+[ext_resource type="AudioStream" uid="uid://b0wtwrjancth1" path="res://sfx/se/cries/solrock.wav" id="3_afwmp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qqxvo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jsyte"]
+[ext_resource type="Texture2D" uid="uid://crbl1hw36iaau" path="res://graphics/pokemon/solrock/front.png" id="6_6ym8y"]
+[ext_resource type="Texture2D" uid="uid://ct1kcqdfanh4x" path="res://graphics/pokemon/solrock/front_shiny.png" id="7_745nn"]
+[ext_resource type="Texture2D" uid="uid://f4n8icmhw5f1" path="res://graphics/pokemon/solrock/icon.png" id="8_h85m2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mp22d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8r33o"]
+
+[sub_resource type="Resource" id="Resource_8dowu"]
+script = ExtResource("9_mp22d")
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_6knrp"]
+script = ExtResource("9_mp22d")
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_b38pj"]
+script = ExtResource("9_mp22d")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_oakp7"]
+script = ExtResource("9_mp22d")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_3ithv"]
+script = ExtResource("9_mp22d")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_gmub7"]
+script = ExtResource("9_mp22d")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_6wlp2"]
+script = ExtResource("9_mp22d")
+nivel = 5
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_5flo0"]
+script = ExtResource("9_mp22d")
+nivel = 10
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_scsx2"]
+script = ExtResource("9_mp22d")
+nivel = 15
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_aq8s1"]
+script = ExtResource("9_mp22d")
+nivel = 20
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_6xgpv"]
+script = ExtResource("9_mp22d")
+nivel = 25
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_h0nbb"]
+script = ExtResource("9_mp22d")
+nivel = 30
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_r5v43"]
+script = ExtResource("9_mp22d")
+nivel = 35
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_xu34s"]
+script = ExtResource("9_mp22d")
+nivel = 40
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_pqtgn"]
+script = ExtResource("9_mp22d")
+nivel = 45
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_sg2em"]
+script = ExtResource("9_mp22d")
+nivel = 50
+moveID = 153
+
+[resource]
+script = ExtResource("10_8r33o")
+id = 338
+baseAttack = 95
+baseDefense = 85
+baseSpeed = 70
+baseSpAttack = 55
+baseSpDefense = 65
+types = Array[int]([6, 15])
+catchRate = 45
+expYield = 161
+evYieldAttack = 2
+itemCommon = 143
+itemRare = 216
+genderRatio = 255
+eggCycles = 25
+growthRate = 4
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Meteorite"
+speciesName = "Solrock"
+cryID = ExtResource("3_afwmp")
+natDexNum = 338
+height = 1.2
+weight = 154.0
+description = "Solar energy is the source of this 
+Pokémon's power. On sunny days, groups of
+Solrock line up facing the sun and absorb
+its light."
+frontNormal = ExtResource("6_6ym8y")
+frontShiny = ExtResource("7_745nn")
+backNormal = ExtResource("1_npuu6")
+backShiny = ExtResource("2_kbrtx")
+icon = ExtResource("8_h85m2")
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_mp22d")]([SubResource("Resource_8dowu"), SubResource("Resource_6knrp"), SubResource("Resource_b38pj"), SubResource("Resource_oakp7"), SubResource("Resource_3ithv"), SubResource("Resource_gmub7"), SubResource("Resource_6wlp2"), SubResource("Resource_5flo0"), SubResource("Resource_scsx2"), SubResource("Resource_aq8s1"), SubResource("Resource_6xgpv"), SubResource("Resource_h0nbb"), SubResource("Resource_r5v43"), SubResource("Resource_xu34s"), SubResource("Resource_pqtgn"), SubResource("Resource_sg2em")])

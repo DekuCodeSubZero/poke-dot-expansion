@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bts57bc6xq3hd"]
+
+[ext_resource type="Texture2D" uid="uid://1qfpqwjwpu74" path="res://graphics/pokemon/greninja/back.png" id="1_kkjee"]
+[ext_resource type="Texture2D" uid="uid://5l6rgbh061il" path="res://graphics/pokemon/greninja/back_shiny.png" id="2_bysxe"]
+[ext_resource type="AudioStream" uid="uid://bckpbdd5ko4j0" path="res://sfx/se/cries/greninja.wav" id="3_ql6jo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fbaul"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6ifb0"]
+[ext_resource type="Texture2D" uid="uid://bwlky2lhi50as" path="res://graphics/pokemon/greninja/front.png" id="6_4k7f8"]
+[ext_resource type="Texture2D" uid="uid://bk5rkc5g5dbd7" path="res://graphics/pokemon/greninja/front_shiny.png" id="7_nyoo6"]
+[ext_resource type="Texture2D" uid="uid://cfq36xgehw8kg" path="res://graphics/pokemon/greninja/icon.png" id="8_vfl8v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qly8o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_35ang"]
+
+[sub_resource type="Resource" id="Resource_rue7b"]
+script = ExtResource("5_6ifb0")
+metodo = 14
+especieDestino = 1540
+item = 845
+
+[sub_resource type="Resource" id="Resource_711pp"]
+script = ExtResource("5_6ifb0")
+metodo = 30
+especieDestino = 1113
+ability = 210
+
+[sub_resource type="Resource" id="Resource_rsium"]
+script = ExtResource("5_6ifb0")
+metodo = 5
+especieDestino = 1112
+
+[sub_resource type="Resource" id="Resource_j8guq"]
+script = ExtResource("5_6ifb0")
+metodo = 7
+especieDestino = 1112
+
+[sub_resource type="Resource" id="Resource_3hadx"]
+script = ExtResource("9_qly8o")
+nivel = 0
+moveID = 594
+
+[sub_resource type="Resource" id="Resource_4ti2q"]
+script = ExtResource("9_qly8o")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_xs28h"]
+script = ExtResource("9_qly8o")
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_t0v43"]
+script = ExtResource("9_qly8o")
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_x47ht"]
+script = ExtResource("9_qly8o")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_n351r"]
+script = ExtResource("9_qly8o")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_31s38"]
+script = ExtResource("9_qly8o")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_76vek"]
+script = ExtResource("9_qly8o")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_fv18p"]
+script = ExtResource("9_qly8o")
+nivel = 10
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_l8o6b"]
+script = ExtResource("9_qly8o")
+nivel = 14
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_myio1"]
+script = ExtResource("9_qly8o")
+nivel = 19
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_qqoj8"]
+script = ExtResource("9_qly8o")
+nivel = 23
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_nemem"]
+script = ExtResource("9_qly8o")
+nivel = 28
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_7e70q"]
+script = ExtResource("9_qly8o")
+nivel = 33
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_i1m4f"]
+script = ExtResource("9_qly8o")
+nivel = 42
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_6mhpu"]
+script = ExtResource("9_qly8o")
+nivel = 49
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_yc83r"]
+script = ExtResource("9_qly8o")
+nivel = 56
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_lyv1v"]
+script = ExtResource("9_qly8o")
+nivel = 68
+moveID = 56
+
+[resource]
+script = ExtResource("10_35ang")
+id = 1112
+baseHP = 72
+baseAttack = 95
+baseDefense = 67
+baseSpeed = 122
+baseSpAttack = 103
+baseSpDefense = 71
+types = Array[int]([12, 18])
+catchRate = 45
+evYieldSpeed = 3
+eggCycles = 20
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([210, 0, 0])
+categoryName = "Ninja"
+speciesName = "Greninja"
+cryID = ExtResource("3_ql6jo")
+natDexNum = 658
+height = 1.5
+weight = 40.0
+description = "It appears and vanishes with a ninja's
+grace. It toys with its enemies using
+swift movements, while slicing them with
+throwing stars made of compressed water."
+bodyColor = 1
+frontNormal = ExtResource("6_4k7f8")
+frontShiny = ExtResource("7_nyoo6")
+backNormal = ExtResource("1_kkjee")
+backShiny = ExtResource("2_bysxe")
+icon = ExtResource("8_vfl8v")
+frontPicYOffset = 7
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_qly8o")]([SubResource("Resource_3hadx"), SubResource("Resource_4ti2q"), SubResource("Resource_xs28h"), SubResource("Resource_t0v43"), SubResource("Resource_x47ht"), SubResource("Resource_n351r"), SubResource("Resource_31s38"), SubResource("Resource_76vek"), SubResource("Resource_fv18p"), SubResource("Resource_l8o6b"), SubResource("Resource_myio1"), SubResource("Resource_qqoj8"), SubResource("Resource_nemem"), SubResource("Resource_7e70q"), SubResource("Resource_i1m4f"), SubResource("Resource_6mhpu"), SubResource("Resource_yc83r"), SubResource("Resource_lyv1v")])
+formSpeciesIDTable = Array[int]([658, 1112, 1113, 1540])
+formChangeTable = Array[ExtResource("5_6ifb0")]([SubResource("Resource_rue7b"), SubResource("Resource_711pp"), SubResource("Resource_rsium"), SubResource("Resource_j8guq")])

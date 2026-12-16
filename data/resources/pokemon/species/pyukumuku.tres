@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://by5mri5gbowf6"]
+
+[ext_resource type="Texture2D" uid="uid://dv3vvjx3gi54j" path="res://graphics/pokemon/pyukumuku/back.png" id="1_upjhn"]
+[ext_resource type="Texture2D" uid="uid://ccbb4r1rv6n3q" path="res://graphics/pokemon/pyukumuku/back_shiny.png" id="2_yvjb5"]
+[ext_resource type="AudioStream" uid="uid://cmacaxjsqfjei" path="res://sfx/se/cries/pyukumuku.wav" id="3_wgd2i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cbm1p"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uco8d"]
+[ext_resource type="Texture2D" uid="uid://cxsukmcdugwej" path="res://graphics/pokemon/pyukumuku/front.png" id="6_rco42"]
+[ext_resource type="Texture2D" uid="uid://3xv6ivk8dyy4" path="res://graphics/pokemon/pyukumuku/front_shiny.png" id="7_2jj8f"]
+[ext_resource type="Texture2D" uid="uid://b2simqu0545e4" path="res://graphics/pokemon/pyukumuku/icon.png" id="8_to1b6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_810sm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_othmb"]
+
+[sub_resource type="Resource" id="Resource_2rule"]
+script = ExtResource("9_810sm")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_dvete"]
+script = ExtResource("9_810sm")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_w3qig"]
+script = ExtResource("9_810sm")
+nivel = 5
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ahp5r"]
+script = ExtResource("9_810sm")
+nivel = 10
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_bn7pp"]
+script = ExtResource("9_810sm")
+nivel = 15
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_0j6dw"]
+script = ExtResource("9_810sm")
+nivel = 20
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_kppmx"]
+script = ExtResource("9_810sm")
+nivel = 25
+moveID = 648
+
+[sub_resource type="Resource" id="Resource_wdlno"]
+script = ExtResource("9_810sm")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_f7ra2"]
+script = ExtResource("9_810sm")
+nivel = 35
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_vftn0"]
+script = ExtResource("9_810sm")
+nivel = 40
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_i5nuf"]
+script = ExtResource("9_810sm")
+nivel = 45
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_qu0lu"]
+script = ExtResource("9_810sm")
+nivel = 50
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_76sj1"]
+script = ExtResource("9_810sm")
+nivel = 55
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_4smwu"]
+script = ExtResource("9_810sm")
+nivel = 60
+moveID = 262
+
+[resource]
+script = ExtResource("10_othmb")
+id = 771
+baseHP = 55
+baseAttack = 60
+baseDefense = 130
+baseSpeed = 5
+baseSpAttack = 30
+baseSpDefense = 130
+types = Array[int]([12, 12])
+catchRate = 60
+expYield = 144
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([215, 0, 109])
+categoryName = "Sea Cucumber"
+speciesName = "Pyukumuku"
+cryID = ExtResource("3_wgd2i")
+natDexNum = 771
+height = 0.3
+weight = 1.2
+description = "It lives in shallow seas, such as areas
+near a beach. The sticky mucous that
+covers their bodies can be used to soothe
+sunburned skin. How convenient!"
+bodyColor = 4
+frontNormal = ExtResource("6_rco42")
+frontShiny = ExtResource("7_2jj8f")
+backNormal = ExtResource("1_upjhn")
+backShiny = ExtResource("2_yvjb5")
+icon = ExtResource("8_to1b6")
+frontPicYOffset = 15
+backPicYOffset = 16
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_810sm")]([SubResource("Resource_2rule"), SubResource("Resource_dvete"), SubResource("Resource_w3qig"), SubResource("Resource_ahp5r"), SubResource("Resource_bn7pp"), SubResource("Resource_0j6dw"), SubResource("Resource_kppmx"), SubResource("Resource_wdlno"), SubResource("Resource_f7ra2"), SubResource("Resource_vftn0"), SubResource("Resource_i5nuf"), SubResource("Resource_qu0lu"), SubResource("Resource_76sj1"), SubResource("Resource_4smwu")])

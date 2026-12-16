@@ -1,0 +1,77 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://g53m37qomp0f"]
+
+[ext_resource type="Texture2D" uid="uid://ccq7piirm4qo1" path="res://graphics/pokemon/applin/back.png" id="1_pcah3"]
+[ext_resource type="Texture2D" uid="uid://ccmuegwjv04gs" path="res://graphics/pokemon/applin/back_shiny.png" id="2_g04dc"]
+[ext_resource type="AudioStream" uid="uid://b10xrxyc2dkh3" path="res://sfx/se/cries/applin.wav" id="3_xdoh1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_prhjf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wkx3m"]
+[ext_resource type="Texture2D" uid="uid://bu2gsrve8vlek" path="res://graphics/pokemon/applin/front.png" id="6_c2jei"]
+[ext_resource type="Texture2D" uid="uid://bfsngqf56jvjy" path="res://graphics/pokemon/applin/front_shiny.png" id="7_7mwfj"]
+[ext_resource type="Texture2D" uid="uid://ceorlesjsonfg" path="res://graphics/pokemon/applin/icon.png" id="8_rrnuo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w30aj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ng3qy"]
+
+[sub_resource type="Resource" id="Resource_q5qwu"]
+script = ExtResource("4_prhjf")
+metodo = 3
+param = 222
+especieDestino = 841
+
+[sub_resource type="Resource" id="Resource_bswul"]
+script = ExtResource("4_prhjf")
+metodo = 3
+param = 221
+especieDestino = 842
+
+[sub_resource type="Resource" id="Resource_sv1s4"]
+script = ExtResource("4_prhjf")
+metodo = 3
+param = 800
+especieDestino = 1408
+
+[sub_resource type="Resource" id="Resource_4rn7m"]
+script = ExtResource("9_w30aj")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_rsviu"]
+script = ExtResource("9_w30aj")
+moveID = 110
+
+[resource]
+script = ExtResource("10_ng3qy")
+id = 840
+baseHP = 40
+baseAttack = 40
+baseDefense = 80
+baseSpeed = 20
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([13, 17])
+expYield = 52
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([247, 82, 171])
+categoryName = "Apple Core"
+speciesName = "Applin"
+cryID = ExtResource("3_xdoh1")
+natDexNum = 840
+height = 0.2
+weight = 0.5
+description = "It spends its entire life inside an
+apple. It hides from its natural enemies,
+bird Pokémon, by pretending it's just an
+apple and nothing more."
+bodyColor = 3
+frontNormal = ExtResource("6_c2jei")
+frontShiny = ExtResource("7_7mwfj")
+backNormal = ExtResource("1_pcah3")
+backShiny = ExtResource("2_g04dc")
+icon = ExtResource("8_rrnuo")
+frontPicYOffset = 16
+backPicYOffset = 15
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_w30aj")]([SubResource("Resource_4rn7m"), SubResource("Resource_rsviu")])
+evolutions = Array[ExtResource("4_prhjf")]([SubResource("Resource_q5qwu"), SubResource("Resource_bswul"), SubResource("Resource_sv1s4")])

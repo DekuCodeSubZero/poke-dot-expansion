@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ghlcaacdw63x"]
+
+[ext_resource type="Texture2D" uid="uid://dp481s5m6c0so" path="res://graphics/pokemon/torracat/back.png" id="1_bf0jl"]
+[ext_resource type="Texture2D" uid="uid://cn2k12berujid" path="res://graphics/pokemon/torracat/back_shiny.png" id="2_ddnbm"]
+[ext_resource type="AudioStream" uid="uid://bgp80i2bc2e2j" path="res://sfx/se/cries/torracat.wav" id="3_23wnt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nr24p"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r7nay"]
+[ext_resource type="Texture2D" uid="uid://c5r33r0vil3tw" path="res://graphics/pokemon/torracat/front.png" id="6_whpx3"]
+[ext_resource type="Texture2D" uid="uid://cpkfx4q86wrf2" path="res://graphics/pokemon/torracat/front_shiny.png" id="7_b2qrb"]
+[ext_resource type="Texture2D" uid="uid://w3ghhfds7lx0" path="res://graphics/pokemon/torracat/icon.png" id="8_dg2g1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_juav5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6mij3"]
+
+[sub_resource type="Resource" id="Resource_jg7mp"]
+script = ExtResource("4_nr24p")
+metodo = 1
+param = 34
+especieDestino = 727
+
+[sub_resource type="Resource" id="Resource_op4bj"]
+script = ExtResource("9_juav5")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_rt30k"]
+script = ExtResource("9_juav5")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_hrw41"]
+script = ExtResource("9_juav5")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_6f5qy"]
+script = ExtResource("9_juav5")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_5mruq"]
+script = ExtResource("9_juav5")
+nivel = 9
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_gji7h"]
+script = ExtResource("9_juav5")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_cwhlg"]
+script = ExtResource("9_juav5")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ai0ok"]
+script = ExtResource("9_juav5")
+nivel = 20
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_hptq2"]
+script = ExtResource("9_juav5")
+nivel = 25
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_rrbqe"]
+script = ExtResource("9_juav5")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_y4yig"]
+script = ExtResource("9_juav5")
+nivel = 35
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_ar4ae"]
+script = ExtResource("9_juav5")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_u3ypj"]
+script = ExtResource("9_juav5")
+nivel = 45
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_rwpad"]
+script = ExtResource("9_juav5")
+nivel = 50
+moveID = 394
+
+[resource]
+script = ExtResource("10_6mij3")
+id = 726
+baseHP = 65
+baseAttack = 85
+baseDefense = 50
+baseSpeed = 90
+baseSpAttack = 80
+baseSpDefense = 50
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 147
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 22])
+categoryName = "Fire Cat"
+speciesName = "Torracat"
+cryID = ExtResource("3_23wnt")
+natDexNum = 726
+height = 0.7
+weight = 25.0
+description = "At its throat, it bears a bell of fire. The
+bell rings brightly whenever this Pokémon
+spits fire. With a single punch, it can bend
+an iron bar right over."
+frontNormal = ExtResource("6_whpx3")
+frontShiny = ExtResource("7_b2qrb")
+backNormal = ExtResource("1_bf0jl")
+backShiny = ExtResource("2_ddnbm")
+icon = ExtResource("8_dg2g1")
+frontPicYOffset = 2
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_juav5")]([SubResource("Resource_op4bj"), SubResource("Resource_rt30k"), SubResource("Resource_hrw41"), SubResource("Resource_6f5qy"), SubResource("Resource_5mruq"), SubResource("Resource_gji7h"), SubResource("Resource_cwhlg"), SubResource("Resource_ai0ok"), SubResource("Resource_hptq2"), SubResource("Resource_rrbqe"), SubResource("Resource_y4yig"), SubResource("Resource_ar4ae"), SubResource("Resource_u3ypj"), SubResource("Resource_rwpad")])
+evolutions = Array[ExtResource("4_nr24p")]([SubResource("Resource_jg7mp")])

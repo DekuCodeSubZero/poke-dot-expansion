@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cmhrufnovj7pd"]
+
+[ext_resource type="Texture2D" uid="uid://ccmxskf71ngqm" path="res://graphics/pokemon/melmetal/gmax/back.png" id="1_ny7pe"]
+[ext_resource type="Texture2D" uid="uid://brpu5v162b6ln" path="res://graphics/pokemon/melmetal/gmax/back_shiny.png" id="2_yfbr3"]
+[ext_resource type="AudioStream" uid="uid://c4p5pbev4sgfi" path="res://sfx/se/cries/melmetal.wav" id="3_jsepa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5l2an"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p7k4y"]
+[ext_resource type="Texture2D" uid="uid://dh5upc625j72h" path="res://graphics/pokemon/melmetal/gmax/front.png" id="6_05f0a"]
+[ext_resource type="Texture2D" uid="uid://doevlt1i7e63y" path="res://graphics/pokemon/melmetal/gmax/front_shiny.png" id="7_nmruw"]
+[ext_resource type="Texture2D" uid="uid://dhchqd6ioxbea" path="res://graphics/pokemon/melmetal/gmax/icon.png" id="8_boxo5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oacjl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o6h0w"]
+
+[sub_resource type="Resource" id="Resource_vv5yn"]
+script = ExtResource("5_p7k4y")
+metodo = 20
+especieDestino = 1502
+
+[sub_resource type="Resource" id="Resource_7ar7l"]
+script = ExtResource("5_p7k4y")
+metodo = 5
+especieDestino = 809
+
+[sub_resource type="Resource" id="Resource_nxri4"]
+script = ExtResource("5_p7k4y")
+metodo = 7
+especieDestino = 809
+
+[sub_resource type="Resource" id="Resource_m5ake"]
+script = ExtResource("9_oacjl")
+nivel = 0
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_fmb3f"]
+script = ExtResource("9_oacjl")
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_uihyw"]
+script = ExtResource("9_oacjl")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_qkjgn"]
+script = ExtResource("9_oacjl")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ho5vq"]
+script = ExtResource("9_oacjl")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_cncm8"]
+script = ExtResource("9_oacjl")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_bqptn"]
+script = ExtResource("9_oacjl")
+nivel = 24
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_701lt"]
+script = ExtResource("9_oacjl")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_xfsxi"]
+script = ExtResource("9_oacjl")
+nivel = 40
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_v1y7x"]
+script = ExtResource("9_oacjl")
+nivel = 48
+moveID = 5
+
+[sub_resource type="Resource" id="Resource_4utrr"]
+script = ExtResource("9_oacjl")
+nivel = 56
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_v3oyt"]
+script = ExtResource("9_oacjl")
+nivel = 64
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_00bjj"]
+script = ExtResource("9_oacjl")
+nivel = 72
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_34w3q"]
+script = ExtResource("9_oacjl")
+nivel = 80
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_dcuqv"]
+script = ExtResource("9_oacjl")
+nivel = 88
+moveID = 689
+
+[sub_resource type="Resource" id="Resource_wfhvc"]
+script = ExtResource("9_oacjl")
+nivel = 96
+moveID = 63
+
+[resource]
+script = ExtResource("10_o6h0w")
+id = 1502
+baseHP = 135
+baseAttack = 143
+baseDefense = 143
+baseSpeed = 34
+baseSpAttack = 80
+baseSpDefense = 65
+types = Array[int]([9, 9])
+catchRate = 3
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([89, 0, 0])
+categoryName = "Hex Nut"
+speciesName = "Melmetal"
+cryID = ExtResource("3_jsepa")
+natDexNum = 809
+height = 25.0
+description = "In a distant land, there are
+legends about a cyclopean giant. In fact,
+the giant was a Melmetal that was
+flooded with Gigantamax energy."
+bodyColor = 7
+frontNormal = ExtResource("6_05f0a")
+frontShiny = ExtResource("7_nmruw")
+backNormal = ExtResource("1_ny7pe")
+backShiny = ExtResource("2_yfbr3")
+icon = ExtResource("8_boxo5")
+frontPicYOffset = 1
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_oacjl")]([SubResource("Resource_m5ake"), SubResource("Resource_fmb3f"), SubResource("Resource_uihyw"), SubResource("Resource_qkjgn"), SubResource("Resource_ho5vq"), SubResource("Resource_cncm8"), SubResource("Resource_bqptn"), SubResource("Resource_701lt"), SubResource("Resource_xfsxi"), SubResource("Resource_v1y7x"), SubResource("Resource_4utrr"), SubResource("Resource_v3oyt"), SubResource("Resource_00bjj"), SubResource("Resource_34w3q"), SubResource("Resource_dcuqv"), SubResource("Resource_wfhvc")])
+formSpeciesIDTable = Array[int]([809, 1502])
+formChangeTable = Array[ExtResource("5_p7k4y")]([SubResource("Resource_vv5yn"), SubResource("Resource_7ar7l"), SubResource("Resource_nxri4")])
+isMythical = true
+isGigantamax = true
+isFrontierBanned = true

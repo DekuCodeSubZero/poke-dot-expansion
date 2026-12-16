@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://r0h8dhwligvg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_83jub"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r06r2"]
+
+[sub_resource type="Resource" id="Resource_3xk8k"]
+script = ExtResource("1_83jub")
+moveEffect = 8
+chance = 100
+
+[resource]
+script = ExtResource("2_r06r2")
+id = 223
+moveName = "Dynamic Punch"
+description = "Powerful and sure to cause
+confusion, but inaccurate."
+type = 2
+power = 100
+accuracy = 50
+makesContact = true
+punchingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_83jub")]([SubResource("Resource_3xk8k")])

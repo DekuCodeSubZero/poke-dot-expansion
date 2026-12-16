@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://llqa3op2lhsr"]
+
+[ext_resource type="Texture2D" uid="uid://dfn6ujtdyvw3j" path="res://graphics/pokemon/kingler/gmax/back.png" id="1_a7b5i"]
+[ext_resource type="Texture2D" uid="uid://beh732prufh5k" path="res://graphics/pokemon/kingler/gmax/back_shiny.png" id="2_pt1bq"]
+[ext_resource type="AudioStream" uid="uid://blqmoj274wp7w" path="res://sfx/se/cries/kingler.wav" id="3_lnia4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2sjse"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_37xfh"]
+[ext_resource type="Texture2D" uid="uid://dc2m66abyness" path="res://graphics/pokemon/kingler/gmax/front.png" id="6_31ufl"]
+[ext_resource type="Texture2D" uid="uid://cw7dqtdqbb1vi" path="res://graphics/pokemon/kingler/gmax/front_shiny.png" id="7_hfahu"]
+[ext_resource type="Texture2D" uid="uid://b2fker0eyfe6k" path="res://graphics/pokemon/kingler/gmax/icon.png" id="8_7iyue"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vmru1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u6yj5"]
+
+[sub_resource type="Resource" id="Resource_e8byn"]
+script = ExtResource("5_37xfh")
+metodo = 20
+especieDestino = 1497
+
+[sub_resource type="Resource" id="Resource_tfni2"]
+script = ExtResource("5_37xfh")
+metodo = 5
+especieDestino = 99
+
+[sub_resource type="Resource" id="Resource_g84xn"]
+script = ExtResource("5_37xfh")
+metodo = 7
+especieDestino = 99
+
+[sub_resource type="Resource" id="Resource_w1tg7"]
+script = ExtResource("9_vmru1")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_raeen"]
+script = ExtResource("9_vmru1")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_dj6g3"]
+script = ExtResource("9_vmru1")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_61ime"]
+script = ExtResource("9_vmru1")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ydi7b"]
+script = ExtResource("9_vmru1")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_d47uc"]
+script = ExtResource("9_vmru1")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_brsgl"]
+script = ExtResource("9_vmru1")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_ux5sp"]
+script = ExtResource("9_vmru1")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_h2oyn"]
+script = ExtResource("9_vmru1")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_qiiac"]
+script = ExtResource("9_vmru1")
+nivel = 24
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_ktxmi"]
+script = ExtResource("9_vmru1")
+nivel = 31
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_jygx3"]
+script = ExtResource("9_vmru1")
+nivel = 36
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_jcvoa"]
+script = ExtResource("9_vmru1")
+nivel = 42
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_sl06a"]
+script = ExtResource("9_vmru1")
+nivel = 48
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_es3fs"]
+script = ExtResource("9_vmru1")
+nivel = 54
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_ktmok"]
+script = ExtResource("9_vmru1")
+nivel = 60
+moveID = 12
+
+[resource]
+script = ExtResource("10_u6yj5")
+id = 1497
+baseHP = 55
+baseAttack = 130
+baseDefense = 115
+baseSpeed = 75
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 60
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([52, 75, 125])
+categoryName = "Pincer"
+speciesName = "Kingler"
+cryID = ExtResource("3_lnia4")
+natDexNum = 99
+height = 19.0
+description = "The flow of Gigantamax energy has
+spurred this Pokémon's left pincer
+to grow to an enormous size. That
+claw can pulverize anything."
+frontNormal = ExtResource("6_31ufl")
+frontShiny = ExtResource("7_hfahu")
+backNormal = ExtResource("1_a7b5i")
+backShiny = ExtResource("2_pt1bq")
+icon = ExtResource("8_7iyue")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_vmru1")]([SubResource("Resource_w1tg7"), SubResource("Resource_raeen"), SubResource("Resource_dj6g3"), SubResource("Resource_61ime"), SubResource("Resource_ydi7b"), SubResource("Resource_d47uc"), SubResource("Resource_brsgl"), SubResource("Resource_ux5sp"), SubResource("Resource_h2oyn"), SubResource("Resource_qiiac"), SubResource("Resource_ktxmi"), SubResource("Resource_jygx3"), SubResource("Resource_jcvoa"), SubResource("Resource_sl06a"), SubResource("Resource_es3fs"), SubResource("Resource_ktmok")])
+formSpeciesIDTable = Array[int]([99, 1497])
+formChangeTable = Array[ExtResource("5_37xfh")]([SubResource("Resource_e8byn"), SubResource("Resource_tfni2"), SubResource("Resource_g84xn")])
+isGigantamax = true

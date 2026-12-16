@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://f4ivtphhigkm"]
+
+[ext_resource type="Texture2D" uid="uid://dn250r0gsw3ne" path="res://graphics/pokemon/scrafty/mega/back.png" id="1_4lrgi"]
+[ext_resource type="Texture2D" uid="uid://1184pwso83cf" path="res://graphics/pokemon/scrafty/mega/back_shiny.png" id="2_x8e6h"]
+[ext_resource type="AudioStream" uid="uid://brmo7qqlbph0s" path="res://sfx/se/cries/scrafty_mega.wav" id="3_jrh53"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lbp55"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u2eiw"]
+[ext_resource type="Texture2D" uid="uid://dhwncvjvsb1yb" path="res://graphics/pokemon/scrafty/mega/front.png" id="6_oydme"]
+[ext_resource type="Texture2D" uid="uid://bmcv4y3521g8l" path="res://graphics/pokemon/scrafty/mega/front_shiny.png" id="7_brumu"]
+[ext_resource type="Texture2D" uid="uid://b252ge8mriu8c" path="res://graphics/pokemon/scrafty/mega/icon.png" id="8_u6vi5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s802v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_348nv"]
+
+[sub_resource type="Resource" id="Resource_605aw"]
+script = ExtResource("5_u2eiw")
+metodo = 14
+especieDestino = 1535
+item = 840
+
+[sub_resource type="Resource" id="Resource_fysei"]
+script = ExtResource("5_u2eiw")
+metodo = 5
+especieDestino = 560
+
+[sub_resource type="Resource" id="Resource_djy66"]
+script = ExtResource("5_u2eiw")
+metodo = 7
+especieDestino = 560
+
+[sub_resource type="Resource" id="Resource_6wnxl"]
+script = ExtResource("9_s802v")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_f7nmc"]
+script = ExtResource("9_s802v")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_3v2p7"]
+script = ExtResource("9_s802v")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_n11ij"]
+script = ExtResource("9_s802v")
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_bvmd7"]
+script = ExtResource("9_s802v")
+nivel = 12
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_hukga"]
+script = ExtResource("9_s802v")
+nivel = 16
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_8ov6m"]
+script = ExtResource("9_s802v")
+nivel = 20
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_o6th2"]
+script = ExtResource("9_s802v")
+nivel = 24
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_rim4l"]
+script = ExtResource("9_s802v")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_yl2dj"]
+script = ExtResource("9_s802v")
+nivel = 32
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_qic5h"]
+script = ExtResource("9_s802v")
+nivel = 36
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_dhcut"]
+script = ExtResource("9_s802v")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_8c6tv"]
+script = ExtResource("9_s802v")
+nivel = 48
+moveID = 136
+
+[sub_resource type="Resource" id="Resource_yqel6"]
+script = ExtResource("9_s802v")
+nivel = 54
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_blroy"]
+script = ExtResource("9_s802v")
+nivel = 60
+moveID = 457
+
+[resource]
+script = ExtResource("10_348nv")
+id = 1535
+baseHP = 65
+baseAttack = 130
+baseDefense = 135
+baseSpeed = 68
+baseSpAttack = 55
+baseSpDefense = 135
+types = Array[int]([18, 2])
+catchRate = 90
+expYield = 171
+evYieldDefense = 1
+evYieldSpDefense = 1
+itemRare = 490
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([22, 22, 22])
+categoryName = "Hoodlum"
+speciesName = "Scrafty"
+cryID = ExtResource("3_jrh53")
+natDexNum = 560
+height = 1.1
+weight = 31.0
+description = "Mega Evolution has caused Scrafty's
+shed skin to turn white, growing
+tough and supple. Of course, this
+Pokémon is still as feisty as ever."
+bodyColor = 5
+frontNormal = ExtResource("6_oydme")
+frontShiny = ExtResource("7_brumu")
+backNormal = ExtResource("1_4lrgi")
+backShiny = ExtResource("2_x8e6h")
+icon = ExtResource("8_u6vi5")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_s802v")]([SubResource("Resource_6wnxl"), SubResource("Resource_f7nmc"), SubResource("Resource_3v2p7"), SubResource("Resource_n11ij"), SubResource("Resource_bvmd7"), SubResource("Resource_hukga"), SubResource("Resource_8ov6m"), SubResource("Resource_o6th2"), SubResource("Resource_rim4l"), SubResource("Resource_yl2dj"), SubResource("Resource_qic5h"), SubResource("Resource_dhcut"), SubResource("Resource_8c6tv"), SubResource("Resource_yqel6"), SubResource("Resource_blroy")])
+formSpeciesIDTable = Array[int]([560, 1535])
+formChangeTable = Array[ExtResource("5_u2eiw")]([SubResource("Resource_605aw"), SubResource("Resource_fysei"), SubResource("Resource_djy66")])
+isMegaEvolution = true

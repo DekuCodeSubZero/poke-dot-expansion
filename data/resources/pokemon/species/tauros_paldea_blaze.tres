@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cw2u6c40dgs2u"]
+
+[ext_resource type="Texture2D" uid="uid://d077wdf0tum8w" path="res://graphics/pokemon/tauros/paldea_blaze/back.png" id="1_srowt"]
+[ext_resource type="Texture2D" uid="uid://b3uacgkdc7jfa" path="res://graphics/pokemon/tauros/paldea_blaze/back_shiny.png" id="2_jbqnx"]
+[ext_resource type="AudioStream" uid="uid://cw4u68tx35vqi" path="res://sfx/se/cries/tauros.wav" id="3_xl3fc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m130b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r2476"]
+[ext_resource type="Texture2D" uid="uid://dntohdyovereo" path="res://graphics/pokemon/tauros/paldea_blaze/front.png" id="6_2t6fo"]
+[ext_resource type="Texture2D" uid="uid://crrb6d2y8ahgl" path="res://graphics/pokemon/tauros/paldea_blaze/front_shiny.png" id="7_g8rda"]
+[ext_resource type="Texture2D" uid="uid://bt4y64etae661" path="res://graphics/pokemon/tauros/paldea_blaze/icon.png" id="8_y0xnr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i8shq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4wdca"]
+
+[sub_resource type="Resource" id="Resource_rtjhd"]
+script = ExtResource("9_i8shq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_aw2sa"]
+script = ExtResource("9_i8shq")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_p6lxb"]
+script = ExtResource("9_i8shq")
+nivel = 5
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_v403i"]
+script = ExtResource("9_i8shq")
+nivel = 10
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_rc13p"]
+script = ExtResource("9_i8shq")
+nivel = 15
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_6dwtf"]
+script = ExtResource("9_i8shq")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_0cmgq"]
+script = ExtResource("9_i8shq")
+nivel = 25
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_lbhsj"]
+script = ExtResource("9_i8shq")
+nivel = 30
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_2uh5h"]
+script = ExtResource("9_i8shq")
+nivel = 35
+moveID = 801
+
+[sub_resource type="Resource" id="Resource_o4lfe"]
+script = ExtResource("9_i8shq")
+nivel = 40
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_lup1a"]
+script = ExtResource("9_i8shq")
+nivel = 45
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_xjnfb"]
+script = ExtResource("9_i8shq")
+nivel = 50
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_33uu2"]
+script = ExtResource("9_i8shq")
+nivel = 55
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_o34cv"]
+script = ExtResource("9_i8shq")
+nivel = 60
+moveID = 370
+
+[resource]
+script = ExtResource("10_4wdca")
+id = 1403
+baseHP = 75
+baseAttack = 110
+baseDefense = 105
+baseSpeed = 100
+baseSpAttack = 30
+baseSpDefense = 70
+types = Array[int]([2, 11])
+catchRate = 45
+expYield = 172
+evYieldAttack = 2
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 83, 291])
+categoryName = "Wild Bull"
+speciesName = "Tauros"
+cryID = ExtResource("3_xl3fc")
+natDexNum = 128
+height = 1.4
+weight = 85.0
+description = "When heated by fire energy, its horns can
+get hotter than 1,800 degrees Fahrenheit.
+Those gored by them will suffer
+both wounds and burns."
+bodyColor = 4
+frontNormal = ExtResource("6_2t6fo")
+frontShiny = ExtResource("7_g8rda")
+backNormal = ExtResource("1_srowt")
+backShiny = ExtResource("2_jbqnx")
+icon = ExtResource("8_y0xnr")
+frontPicYOffset = 5
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_i8shq")]([SubResource("Resource_rtjhd"), SubResource("Resource_aw2sa"), SubResource("Resource_p6lxb"), SubResource("Resource_v403i"), SubResource("Resource_rc13p"), SubResource("Resource_6dwtf"), SubResource("Resource_0cmgq"), SubResource("Resource_lbhsj"), SubResource("Resource_2uh5h"), SubResource("Resource_o4lfe"), SubResource("Resource_lup1a"), SubResource("Resource_xjnfb"), SubResource("Resource_33uu2"), SubResource("Resource_o34cv")])
+formSpeciesIDTable = Array[int]([128, 1402, 1403, 1404])
+isPaldeanForm = true

@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dp1ldvj668a0n"]
+
+[ext_resource type="Texture2D" uid="uid://cuxwdwp2cvoxq" path="res://graphics/pokemon/turtonator/back.png" id="1_jgf4l"]
+[ext_resource type="Texture2D" uid="uid://ilnqf0qvyrcc" path="res://graphics/pokemon/turtonator/back_shiny.png" id="2_0fyu1"]
+[ext_resource type="AudioStream" uid="uid://bhylk4fu1pv07" path="res://sfx/se/cries/turtonator.wav" id="3_6nonq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nof48"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y8xcq"]
+[ext_resource type="Texture2D" uid="uid://bp6y463vphd6b" path="res://graphics/pokemon/turtonator/front.png" id="6_gwaf5"]
+[ext_resource type="Texture2D" uid="uid://dx1iw4hw0mgsb" path="res://graphics/pokemon/turtonator/front_shiny.png" id="7_aggt5"]
+[ext_resource type="Texture2D" uid="uid://d1qmt1xismh1v" path="res://graphics/pokemon/turtonator/icon.png" id="8_qimm6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_foxis"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eeq7c"]
+
+[sub_resource type="Resource" id="Resource_ieow7"]
+script = ExtResource("9_foxis")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_frhui"]
+script = ExtResource("9_foxis")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_15a4v"]
+script = ExtResource("9_foxis")
+nivel = 4
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_q7l16"]
+script = ExtResource("9_foxis")
+nivel = 8
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_n5vhh"]
+script = ExtResource("9_foxis")
+nivel = 12
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_q7kn0"]
+script = ExtResource("9_foxis")
+nivel = 16
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_gtmq5"]
+script = ExtResource("9_foxis")
+nivel = 20
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_paa50"]
+script = ExtResource("9_foxis")
+nivel = 24
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_uxhnp"]
+script = ExtResource("9_foxis")
+nivel = 28
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_a2pqs"]
+script = ExtResource("9_foxis")
+nivel = 32
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_ey3nd"]
+script = ExtResource("9_foxis")
+nivel = 36
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_p4aqp"]
+script = ExtResource("9_foxis")
+nivel = 40
+moveID = 658
+
+[sub_resource type="Resource" id="Resource_yef6y"]
+script = ExtResource("9_foxis")
+nivel = 44
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_of5jl"]
+script = ExtResource("9_foxis")
+nivel = 48
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_rl7s4"]
+script = ExtResource("9_foxis")
+nivel = 52
+moveID = 153
+
+[resource]
+script = ExtResource("10_eeq7c")
+id = 776
+baseHP = 60
+baseAttack = 78
+baseDefense = 135
+baseSpeed = 36
+baseSpAttack = 91
+baseSpDefense = 85
+types = Array[int]([11, 17])
+catchRate = 70
+expYield = 170
+evYieldDefense = 2
+itemRare = 426
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([75, 0, 0])
+categoryName = "Blast Turtle"
+speciesName = "Turtonator"
+cryID = ExtResource("3_6nonq")
+natDexNum = 776
+height = 2.0
+weight = 212.0
+description = "The shell on its back is chemically
+unstable and explodes violently if struck.
+The hole in its stomach is its weak point.
+It gushes fire from its nostrils."
+frontNormal = ExtResource("6_gwaf5")
+frontShiny = ExtResource("7_aggt5")
+backNormal = ExtResource("1_jgf4l")
+backShiny = ExtResource("2_0fyu1")
+icon = ExtResource("8_qimm6")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_foxis")]([SubResource("Resource_ieow7"), SubResource("Resource_frhui"), SubResource("Resource_15a4v"), SubResource("Resource_q7l16"), SubResource("Resource_n5vhh"), SubResource("Resource_q7kn0"), SubResource("Resource_gtmq5"), SubResource("Resource_paa50"), SubResource("Resource_uxhnp"), SubResource("Resource_a2pqs"), SubResource("Resource_ey3nd"), SubResource("Resource_p4aqp"), SubResource("Resource_yef6y"), SubResource("Resource_of5jl"), SubResource("Resource_rl7s4")])

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bj3pjmegm63ib"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_brtv5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5x87i"]
+
+[sub_resource type="Resource" id="Resource_maipn"]
+script = ExtResource("1_brtv5")
+moveEffect = 167
+
+[resource]
+script = ExtResource("2_5x87i")
+id = 931
+moveName = "G-Max Steelsurge"
+description = "G-Max Copperajah attack.
+Scatters sharp spikes."
+effect = 255
+type = 9
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_brtv5")]([SubResource("Resource_maipn")])

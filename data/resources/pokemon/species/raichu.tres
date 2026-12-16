@@ -1,0 +1,155 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bun7o8dyxpoej"]
+
+[ext_resource type="Texture2D" uid="uid://b0rqy74y1t2jp" path="res://graphics/pokemon/raichu/back.png" id="1_o17dp"]
+[ext_resource type="Texture2D" uid="uid://ctpuocyhdmbe0" path="res://graphics/pokemon/raichu/back_shiny.png" id="2_7fi6n"]
+[ext_resource type="AudioStream" uid="uid://dy5ccpolyixgq" path="res://sfx/se/cries/raichu.wav" id="3_3mk4d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wrwoc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_311b8"]
+[ext_resource type="Texture2D" uid="uid://rjhoao7imrd0" path="res://graphics/pokemon/raichu/front.png" id="6_o8scl"]
+[ext_resource type="Texture2D" uid="uid://dnl32awj3udnd" path="res://graphics/pokemon/raichu/front_shiny.png" id="7_1lhb8"]
+[ext_resource type="Texture2D" uid="uid://cm826tl6rv4s7" path="res://graphics/pokemon/raichu/icon.png" id="8_0jq88"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tmrc0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_88sjw"]
+
+[sub_resource type="Resource" id="Resource_mmim1"]
+script = ExtResource("5_311b8")
+metodo = 14
+especieDestino = 1553
+item = 858
+
+[sub_resource type="Resource" id="Resource_sx0m3"]
+script = ExtResource("5_311b8")
+metodo = 14
+especieDestino = 1554
+item = 859
+
+[sub_resource type="Resource" id="Resource_6ld4n"]
+script = ExtResource("5_311b8")
+metodo = 5
+especieDestino = 26
+
+[sub_resource type="Resource" id="Resource_xflgv"]
+script = ExtResource("5_311b8")
+metodo = 7
+especieDestino = 26
+
+[sub_resource type="Resource" id="Resource_jui36"]
+script = ExtResource("9_tmrc0")
+nivel = 0
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_klqls"]
+script = ExtResource("9_tmrc0")
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_g8nl0"]
+script = ExtResource("9_tmrc0")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_eran8"]
+script = ExtResource("9_tmrc0")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_lvdub"]
+script = ExtResource("9_tmrc0")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_6q3ro"]
+script = ExtResource("9_tmrc0")
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_ulyf3"]
+script = ExtResource("9_tmrc0")
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_qjb4c"]
+script = ExtResource("9_tmrc0")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_b5s2f"]
+script = ExtResource("9_tmrc0")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_6oj1y"]
+script = ExtResource("9_tmrc0")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_k6pfs"]
+script = ExtResource("9_tmrc0")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_x7go4"]
+script = ExtResource("9_tmrc0")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_6rlpk"]
+script = ExtResource("9_tmrc0")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_b8qgb"]
+script = ExtResource("9_tmrc0")
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_fw8aa"]
+script = ExtResource("9_tmrc0")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_0rmvc"]
+script = ExtResource("9_tmrc0")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_v3e4x"]
+script = ExtResource("9_tmrc0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_uocm8"]
+script = ExtResource("9_tmrc0")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_52xeg"]
+script = ExtResource("9_tmrc0")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_epvov"]
+script = ExtResource("9_tmrc0")
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_bnlbh"]
+script = ExtResource("9_tmrc0")
+nivel = 5
+moveID = 85
+
+[resource]
+script = ExtResource("10_88sjw")
+id = 26
+baseHP = 60
+baseAttack = 90
+baseDefense = 55
+baseSpAttack = 90
+types = Array[int]([14, 14])
+catchRate = 75
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([9, 0, 31])
+categoryName = "Mouse"
+speciesName = "Raichu"
+cryID = ExtResource("3_3mk4d")
+natDexNum = 26
+height = 0.8
+weight = 30.0
+description = "If it stores too much electricity, its
+behavior turns aggressive. To avoid this,
+it occasionally discharges excess energy
+and calms itself down."
+bodyColor = 2
+frontNormal = ExtResource("6_o8scl")
+frontShiny = ExtResource("7_1lhb8")
+backNormal = ExtResource("1_o17dp")
+backShiny = ExtResource("2_7fi6n")
+icon = ExtResource("8_0jq88")
+levelUpLearnset = Array[ExtResource("9_tmrc0")]([SubResource("Resource_jui36"), SubResource("Resource_klqls"), SubResource("Resource_g8nl0"), SubResource("Resource_eran8"), SubResource("Resource_lvdub"), SubResource("Resource_6q3ro"), SubResource("Resource_ulyf3"), SubResource("Resource_qjb4c"), SubResource("Resource_b5s2f"), SubResource("Resource_6oj1y"), SubResource("Resource_k6pfs"), SubResource("Resource_x7go4"), SubResource("Resource_6rlpk"), SubResource("Resource_b8qgb"), SubResource("Resource_fw8aa"), SubResource("Resource_0rmvc"), SubResource("Resource_v3e4x"), SubResource("Resource_uocm8"), SubResource("Resource_52xeg"), SubResource("Resource_epvov"), SubResource("Resource_bnlbh")])
+formSpeciesIDTable = Array[int]([26, 958, 1553, 1554])
+formChangeTable = Array[ExtResource("5_311b8")]([SubResource("Resource_mmim1"), SubResource("Resource_sx0m3"), SubResource("Resource_6ld4n"), SubResource("Resource_xflgv")])

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://he62fqympaqh"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0nns3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4h155"]
+
+[sub_resource type="Resource" id="Resource_o8pv6"]
+script = ExtResource("1_0nns3")
+moveEffect = 61
+
+[resource]
+script = ExtResource("2_4h155")
+id = 373
+moveName = "Embargo"
+description = "Prevents the foe from
+using any items."
+effect = 153
+type = 18
+category = 3
+pp = 15
+zMoveValue = 17
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_0nns3")]([SubResource("Resource_o8pv6")])

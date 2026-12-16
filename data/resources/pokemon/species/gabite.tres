@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cejukm7nf00nq"]
+
+[ext_resource type="Texture2D" uid="uid://bvfqec27bvj0i" path="res://graphics/pokemon/gabite/back.png" id="1_j6rrd"]
+[ext_resource type="Texture2D" uid="uid://cn4pi5dj17tjd" path="res://graphics/pokemon/gabite/back_shiny.png" id="2_swh8r"]
+[ext_resource type="AudioStream" uid="uid://dbb16kyo06aqc" path="res://sfx/se/cries/gabite.wav" id="3_ikcef"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ip0rs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ovoug"]
+[ext_resource type="Texture2D" uid="uid://bsfq62vbxoax3" path="res://graphics/pokemon/gabite/front.png" id="6_m3ybv"]
+[ext_resource type="Texture2D" uid="uid://bxjj2x1757dq2" path="res://graphics/pokemon/gabite/front_shiny.png" id="7_p3xml"]
+[ext_resource type="Texture2D" uid="uid://c4uf2umn86pf5" path="res://graphics/pokemon/gabite/icon.png" id="8_de6ta"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6fj33"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vdgpi"]
+
+[sub_resource type="Resource" id="Resource_f5d0c"]
+script = ExtResource("4_ip0rs")
+metodo = 1
+param = 48
+especieDestino = 445
+
+[sub_resource type="Resource" id="Resource_21psq"]
+script = ExtResource("9_6fj33")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_nfhck"]
+script = ExtResource("9_6fj33")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v5hqa"]
+script = ExtResource("9_6fj33")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_qy5fs"]
+script = ExtResource("9_6fj33")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_1ovsw"]
+script = ExtResource("9_6fj33")
+nivel = 18
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_hm864"]
+script = ExtResource("9_6fj33")
+nivel = 27
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_m35xs"]
+script = ExtResource("9_6fj33")
+nivel = 34
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_8xbhf"]
+script = ExtResource("9_6fj33")
+nivel = 42
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_5pk0o"]
+script = ExtResource("9_6fj33")
+nivel = 50
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_7835c"]
+script = ExtResource("9_6fj33")
+nivel = 58
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_kklds"]
+script = ExtResource("9_6fj33")
+nivel = 66
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_7ukx1"]
+script = ExtResource("9_6fj33")
+nivel = 74
+moveID = 407
+
+[resource]
+script = ExtResource("10_vdgpi")
+id = 444
+baseHP = 68
+baseAttack = 90
+baseDefense = 65
+baseSpeed = 82
+baseSpAttack = 50
+baseSpDefense = 55
+types = Array[int]([17, 5])
+catchRate = 45
+expYield = 144
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([8, 0, 24])
+categoryName = "Cave"
+speciesName = "Gabite"
+cryID = ExtResource("3_ikcef")
+natDexNum = 444
+height = 1.4
+weight = 56.0
+description = "Shiny objects are its passion. It can be
+found in its cave, scarcely moving,
+its gaze fixed on the jewels it's amassed
+or Carbink it has caught."
+bodyColor = 1
+frontNormal = ExtResource("6_m3ybv")
+frontShiny = ExtResource("7_p3xml")
+backNormal = ExtResource("1_j6rrd")
+backShiny = ExtResource("2_swh8r")
+icon = ExtResource("8_de6ta")
+frontPicYOffset = 2
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_6fj33")]([SubResource("Resource_21psq"), SubResource("Resource_nfhck"), SubResource("Resource_v5hqa"), SubResource("Resource_qy5fs"), SubResource("Resource_1ovsw"), SubResource("Resource_hm864"), SubResource("Resource_m35xs"), SubResource("Resource_8xbhf"), SubResource("Resource_5pk0o"), SubResource("Resource_7835c"), SubResource("Resource_kklds"), SubResource("Resource_7ukx1")])
+evolutions = Array[ExtResource("4_ip0rs")]([SubResource("Resource_f5d0c")])

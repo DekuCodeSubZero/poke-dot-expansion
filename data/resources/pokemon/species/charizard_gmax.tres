@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://coa2knfuhqup7"]
+
+[ext_resource type="Texture2D" uid="uid://b1vr4u6knvqg3" path="res://graphics/pokemon/charizard/gmax/back.png" id="1_titae"]
+[ext_resource type="Texture2D" uid="uid://bocnvrumv7e0" path="res://graphics/pokemon/charizard/gmax/back_shiny.png" id="2_i7hlu"]
+[ext_resource type="AudioStream" uid="uid://c6gwc5yjjntch" path="res://sfx/se/cries/charizard.wav" id="3_4peu0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1uf6w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vhsye"]
+[ext_resource type="Texture2D" uid="uid://pmq3r3n0xsth" path="res://graphics/pokemon/charizard/gmax/front.png" id="6_froso"]
+[ext_resource type="Texture2D" uid="uid://dd4yqmbhn84av" path="res://graphics/pokemon/charizard/gmax/front_shiny.png" id="7_bsupa"]
+[ext_resource type="Texture2D" uid="uid://ba2mxcwcv00wk" path="res://graphics/pokemon/charizard/gmax/icon.png" id="8_wxaji"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uon3n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pqj23"]
+
+[sub_resource type="Resource" id="Resource_citw3"]
+script = ExtResource("5_vhsye")
+metodo = 14
+especieDestino = 907
+item = 293
+
+[sub_resource type="Resource" id="Resource_5ph8g"]
+script = ExtResource("5_vhsye")
+metodo = 14
+especieDestino = 908
+item = 294
+
+[sub_resource type="Resource" id="Resource_pficp"]
+script = ExtResource("5_vhsye")
+metodo = 20
+especieDestino = 1491
+
+[sub_resource type="Resource" id="Resource_7ipvf"]
+script = ExtResource("5_vhsye")
+metodo = 5
+especieDestino = 6
+
+[sub_resource type="Resource" id="Resource_ts0bi"]
+script = ExtResource("5_vhsye")
+metodo = 7
+especieDestino = 6
+
+[sub_resource type="Resource" id="Resource_0amdn"]
+script = ExtResource("9_uon3n")
+nivel = 0
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_r3j53"]
+script = ExtResource("9_uon3n")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_m5lt1"]
+script = ExtResource("9_uon3n")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6yf4j"]
+script = ExtResource("9_uon3n")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_fbqbw"]
+script = ExtResource("9_uon3n")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_tuvpg"]
+script = ExtResource("9_uon3n")
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_20i1w"]
+script = ExtResource("9_uon3n")
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_towvx"]
+script = ExtResource("9_uon3n")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_stunk"]
+script = ExtResource("9_uon3n")
+nivel = 19
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_p5vsf"]
+script = ExtResource("9_uon3n")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_l1em2"]
+script = ExtResource("9_uon3n")
+nivel = 30
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_ob250"]
+script = ExtResource("9_uon3n")
+nivel = 39
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_v0kgs"]
+script = ExtResource("9_uon3n")
+nivel = 46
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_wbob7"]
+script = ExtResource("9_uon3n")
+nivel = 54
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_fclk6"]
+script = ExtResource("9_uon3n")
+nivel = 62
+moveID = 394
+
+[resource]
+script = ExtResource("10_pqj23")
+id = 1491
+baseHP = 78
+baseAttack = 84
+baseDefense = 78
+baseSpeed = 100
+baseSpDefense = 85
+types = Array[int]([11, 3])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([66, 0, 94])
+categoryName = "Flame"
+speciesName = "Charizard"
+cryID = ExtResource("3_4peu0")
+natDexNum = 6
+height = 28.0
+description = "The flame inside its body burns
+hotter than 3,600 degrees Fahrenheit.
+When Charizard roars, that
+temperature climbs even higher."
+frontNormal = ExtResource("6_froso")
+frontShiny = ExtResource("7_bsupa")
+backNormal = ExtResource("1_titae")
+backShiny = ExtResource("2_i7hlu")
+icon = ExtResource("8_wxaji")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_uon3n")]([SubResource("Resource_0amdn"), SubResource("Resource_r3j53"), SubResource("Resource_m5lt1"), SubResource("Resource_6yf4j"), SubResource("Resource_fbqbw"), SubResource("Resource_tuvpg"), SubResource("Resource_20i1w"), SubResource("Resource_towvx"), SubResource("Resource_stunk"), SubResource("Resource_p5vsf"), SubResource("Resource_l1em2"), SubResource("Resource_ob250"), SubResource("Resource_v0kgs"), SubResource("Resource_wbob7"), SubResource("Resource_fclk6")])
+formSpeciesIDTable = Array[int]([6, 907, 908, 1491])
+formChangeTable = Array[ExtResource("5_vhsye")]([SubResource("Resource_citw3"), SubResource("Resource_5ph8g"), SubResource("Resource_pficp"), SubResource("Resource_7ipvf"), SubResource("Resource_ts0bi")])
+isGigantamax = true

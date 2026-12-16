@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://gkclmwr8w5k5"]
+
+[ext_resource type="Texture2D" uid="uid://lhukq4wv8cbb" path="res://graphics/pokemon/pawmo/back.png" id="1_et2uc"]
+[ext_resource type="Texture2D" uid="uid://dm3thdd71fyki" path="res://graphics/pokemon/pawmo/back_shiny.png" id="2_dg3nf"]
+[ext_resource type="AudioStream" uid="uid://cfi7h7arppq2i" path="res://sfx/se/cries/pawmo.wav" id="3_83fge"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r4yj4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5o8a7"]
+[ext_resource type="Texture2D" uid="uid://bxna35w1bovgk" path="res://graphics/pokemon/pawmo/front.png" id="6_lqa0s"]
+[ext_resource type="Texture2D" uid="uid://dvhexgxif6c47" path="res://graphics/pokemon/pawmo/front_shiny.png" id="7_dtcsc"]
+[ext_resource type="Texture2D" uid="uid://bpru6u5jjbsuy" path="res://graphics/pokemon/pawmo/icon.png" id="8_vmmak"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3ca12"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pv3sq"]
+
+[sub_resource type="Resource" id="Resource_2smux"]
+script = ExtResource("4_r4yj4")
+metodo = 1
+especieDestino = 1307
+
+[sub_resource type="Resource" id="Resource_4kujt"]
+script = ExtResource("9_3ca12")
+nivel = 0
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_yr68e"]
+script = ExtResource("9_3ca12")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_058s7"]
+script = ExtResource("9_3ca12")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_lh48d"]
+script = ExtResource("9_3ca12")
+nivel = 3
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_fu0g4"]
+script = ExtResource("9_3ca12")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_eturt"]
+script = ExtResource("9_3ca12")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_bupo4"]
+script = ExtResource("9_3ca12")
+nivel = 12
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_pt75q"]
+script = ExtResource("9_3ca12")
+nivel = 15
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_mnxve"]
+script = ExtResource("9_3ca12")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sea0o"]
+script = ExtResource("9_3ca12")
+nivel = 23
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_7ey6s"]
+script = ExtResource("9_3ca12")
+nivel = 27
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_d2aei"]
+script = ExtResource("9_3ca12")
+nivel = 32
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_0rsqi"]
+script = ExtResource("9_3ca12")
+nivel = 38
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_eovh7"]
+script = ExtResource("9_3ca12")
+nivel = 42
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_8r4dd"]
+script = ExtResource("9_3ca12")
+nivel = 46
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_2xem2"]
+script = ExtResource("9_3ca12")
+nivel = 52
+moveID = 528
+
+[resource]
+script = ExtResource("10_pv3sq")
+id = 1306
+baseHP = 60
+baseAttack = 75
+baseDefense = 40
+baseSpeed = 85
+baseSpAttack = 50
+baseSpDefense = 40
+types = Array[int]([14, 2])
+catchRate = 80
+expYield = 123
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([10, 30, 89])
+categoryName = "Mouse"
+speciesName = "Pawmo"
+cryID = ExtResource("3_83fge")
+natDexNum = 1306
+height = 0.4
+weight = 6.5
+description = "When its group is attacked, Pawmo
+is the first to leap into battle,
+defeating enemies with a fighting
+technique that utilizes electric shocks."
+bodyColor = 2
+frontNormal = ExtResource("6_lqa0s")
+frontShiny = ExtResource("7_dtcsc")
+backNormal = ExtResource("1_et2uc")
+backShiny = ExtResource("2_dg3nf")
+icon = ExtResource("8_vmmak")
+frontPicYOffset = 4
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_3ca12")]([SubResource("Resource_4kujt"), SubResource("Resource_yr68e"), SubResource("Resource_058s7"), SubResource("Resource_lh48d"), SubResource("Resource_fu0g4"), SubResource("Resource_eturt"), SubResource("Resource_bupo4"), SubResource("Resource_pt75q"), SubResource("Resource_mnxve"), SubResource("Resource_sea0o"), SubResource("Resource_7ey6s"), SubResource("Resource_d2aei"), SubResource("Resource_0rsqi"), SubResource("Resource_eovh7"), SubResource("Resource_8r4dd"), SubResource("Resource_2xem2")])
+evolutions = Array[ExtResource("4_r4yj4")]([SubResource("Resource_2smux")])

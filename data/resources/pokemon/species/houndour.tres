@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2vdmdpopgelu"]
+
+[ext_resource type="Texture2D" uid="uid://dugf2i4sv73my" path="res://graphics/pokemon/houndour/back.png" id="1_dlj5g"]
+[ext_resource type="Texture2D" uid="uid://djg8k73mmyo6e" path="res://graphics/pokemon/houndour/back_shiny.png" id="2_6khvs"]
+[ext_resource type="AudioStream" uid="uid://bhek1vy8pfg6h" path="res://sfx/se/cries/houndour.wav" id="3_nbggi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4uwkg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t8sxe"]
+[ext_resource type="Texture2D" uid="uid://bpeleoqgp7hh5" path="res://graphics/pokemon/houndour/front.png" id="6_t4nbu"]
+[ext_resource type="Texture2D" uid="uid://biya8uobi7ul6" path="res://graphics/pokemon/houndour/front_shiny.png" id="7_qthfb"]
+[ext_resource type="Texture2D" uid="uid://6gesgeihstuu" path="res://graphics/pokemon/houndour/icon.png" id="8_1o56y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jcg4y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_57d2r"]
+
+[sub_resource type="Resource" id="Resource_upffv"]
+script = ExtResource("4_4uwkg")
+metodo = 1
+param = 24
+especieDestino = 229
+
+[sub_resource type="Resource" id="Resource_03xci"]
+script = ExtResource("9_jcg4y")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_rihv0"]
+script = ExtResource("9_jcg4y")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_0cr3w"]
+script = ExtResource("9_jcg4y")
+nivel = 4
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_faaun"]
+script = ExtResource("9_jcg4y")
+nivel = 8
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_wc1e0"]
+script = ExtResource("9_jcg4y")
+nivel = 13
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_e06mm"]
+script = ExtResource("9_jcg4y")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_qqby4"]
+script = ExtResource("9_jcg4y")
+nivel = 20
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_dk8iy"]
+script = ExtResource("9_jcg4y")
+nivel = 25
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_hk4vt"]
+script = ExtResource("9_jcg4y")
+nivel = 28
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_ne4ti"]
+script = ExtResource("9_jcg4y")
+nivel = 32
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_w4rbx"]
+script = ExtResource("9_jcg4y")
+nivel = 37
+moveID = 820
+
+[sub_resource type="Resource" id="Resource_y2p0g"]
+script = ExtResource("9_jcg4y")
+nivel = 40
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_awfxx"]
+script = ExtResource("9_jcg4y")
+nivel = 44
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_imvsf"]
+script = ExtResource("9_jcg4y")
+nivel = 49
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_v3blu"]
+script = ExtResource("9_jcg4y")
+nivel = 52
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_2mitg"]
+script = ExtResource("9_jcg4y")
+nivel = 56
+moveID = 517
+
+[resource]
+script = ExtResource("10_57d2r")
+id = 228
+baseHP = 45
+baseAttack = 60
+baseDefense = 30
+baseSpeed = 65
+baseSpAttack = 80
+baseSpDefense = 50
+types = Array[int]([18, 11])
+catchRate = 120
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([48, 18, 127])
+categoryName = "Dark"
+speciesName = "Houndour"
+cryID = ExtResource("3_nbggi")
+natDexNum = 228
+height = 0.6
+weight = 10.8
+description = "Houndour communicate with each other
+using a variety of cries to corner their
+prey. This Pokémon's remarkable teamwork
+is simply unparalleled."
+bodyColor = 4
+frontNormal = ExtResource("6_t4nbu")
+frontShiny = ExtResource("7_qthfb")
+backNormal = ExtResource("1_dlj5g")
+backShiny = ExtResource("2_6khvs")
+icon = ExtResource("8_1o56y")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_jcg4y")]([SubResource("Resource_03xci"), SubResource("Resource_rihv0"), SubResource("Resource_0cr3w"), SubResource("Resource_faaun"), SubResource("Resource_wc1e0"), SubResource("Resource_e06mm"), SubResource("Resource_qqby4"), SubResource("Resource_dk8iy"), SubResource("Resource_hk4vt"), SubResource("Resource_ne4ti"), SubResource("Resource_w4rbx"), SubResource("Resource_y2p0g"), SubResource("Resource_awfxx"), SubResource("Resource_imvsf"), SubResource("Resource_v3blu"), SubResource("Resource_2mitg")])
+evolutions = Array[ExtResource("4_4uwkg")]([SubResource("Resource_upffv")])

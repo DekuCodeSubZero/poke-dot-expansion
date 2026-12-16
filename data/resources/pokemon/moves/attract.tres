@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://fb1v268pd5e0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jcvii"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_rwhcu"]
+
+[sub_resource type="Resource" id="Resource_xlags"]
+script = ExtResource("1_jcvii")
+moveEffect = 75
+
+[resource]
+script = ExtResource("2_rwhcu")
+id = 213
+moveName = "Attract"
+description = "Makes the opposite gender
+less likely to attack."
+effect = 67
+type = 1
+category = 3
+pp = 15
+zMoveValue = 1
+magicCoatAffected = true
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_jcvii")]([SubResource("Resource_xlags")])

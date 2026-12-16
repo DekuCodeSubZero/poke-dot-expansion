@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ds834i7ihfb0s"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ayct8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_squ0v"]
+
+[sub_resource type="Resource" id="Resource_n6iqm"]
+script = ExtResource("1_ayct8")
+moveEffect = 15
+selfTarget = true
+onSide = true
+stageDef = 1
+
+[resource]
+script = ExtResource("2_squ0v")
+id = 892
+moveName = "Max Steelspike"
+description = "Steel Dynamax attack.
+Raises allies' Defense."
+effect = 255
+type = 9
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_ayct8")]([SubResource("Resource_n6iqm")])

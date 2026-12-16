@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfyna523waxs1"]
+
+[ext_resource type="Texture2D" uid="uid://digxx8vtb2eb4" path="res://graphics/pokemon/cramorant/gulping/back.png" id="1_k3lyq"]
+[ext_resource type="Texture2D" uid="uid://dgq7pujo4thqj" path="res://graphics/pokemon/cramorant/gulping/back_shiny.png" id="2_rddha"]
+[ext_resource type="AudioStream" uid="uid://bfb2kioqtxpy5" path="res://sfx/se/cries/cramorant_gulping.wav" id="3_703d8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oj2p4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tj7st"]
+[ext_resource type="Texture2D" uid="uid://b30b1exyimf1j" path="res://graphics/pokemon/cramorant/gulping/front.png" id="6_ei7d3"]
+[ext_resource type="Texture2D" uid="uid://dav7tgks356ya" path="res://graphics/pokemon/cramorant/gulping/front_shiny.png" id="7_2ntn8"]
+[ext_resource type="Texture2D" uid="uid://usbkfdromdhq" path="res://graphics/pokemon/cramorant/gulping/icon.png" id="8_wucfd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ptj5d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yqxy0"]
+
+[sub_resource type="Resource" id="Resource_5stot"]
+script = ExtResource("5_tj7st")
+metodo = 24
+especieDestino = 845
+ability = 241
+
+[sub_resource type="Resource" id="Resource_tnb4b"]
+script = ExtResource("5_tj7st")
+metodo = 24
+especieDestino = 845
+ability = 241
+
+[sub_resource type="Resource" id="Resource_5w8c3"]
+script = ExtResource("5_tj7st")
+metodo = 9
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_7qimj"]
+script = ExtResource("5_tj7st")
+metodo = 5
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_4d6ij"]
+script = ExtResource("5_tj7st")
+metodo = 7
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_1j3ak"]
+script = ExtResource("9_ptj5d")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_m6x7u"]
+script = ExtResource("9_ptj5d")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_63paa"]
+script = ExtResource("9_ptj5d")
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_3kceq"]
+script = ExtResource("9_ptj5d")
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_arauk"]
+script = ExtResource("9_ptj5d")
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_2k5yg"]
+script = ExtResource("9_ptj5d")
+nivel = 7
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_yxly6"]
+script = ExtResource("9_ptj5d")
+nivel = 14
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_grpm2"]
+script = ExtResource("9_ptj5d")
+nivel = 21
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_kpomt"]
+script = ExtResource("9_ptj5d")
+nivel = 28
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_qyovu"]
+script = ExtResource("9_ptj5d")
+nivel = 35
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_apjv5"]
+script = ExtResource("9_ptj5d")
+nivel = 42
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_3xcdx"]
+script = ExtResource("9_ptj5d")
+nivel = 49
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_moyqc"]
+script = ExtResource("9_ptj5d")
+nivel = 56
+moveID = 56
+
+[resource]
+script = ExtResource("10_yqxy0")
+id = 1211
+baseHP = 70
+baseAttack = 85
+baseDefense = 55
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 95
+types = Array[int]([3, 12])
+catchRate = 45
+expYield = 166
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([241, 0, 0])
+categoryName = "Gulp"
+speciesName = "Cramorant"
+cryID = ExtResource("3_703d8")
+natDexNum = 845
+height = 0.8
+weight = 18.0
+description = "Cramorant's gluttony led it to try
+to swallow an Arrokuda whole, which
+in turn led to Cramorant getting an
+Arrokuda stuck in its throat."
+bodyColor = 1
+frontNormal = ExtResource("6_ei7d3")
+frontShiny = ExtResource("7_2ntn8")
+backNormal = ExtResource("1_k3lyq")
+backShiny = ExtResource("2_rddha")
+icon = ExtResource("8_wucfd")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_ptj5d")]([SubResource("Resource_1j3ak"), SubResource("Resource_m6x7u"), SubResource("Resource_63paa"), SubResource("Resource_3kceq"), SubResource("Resource_arauk"), SubResource("Resource_2k5yg"), SubResource("Resource_yxly6"), SubResource("Resource_grpm2"), SubResource("Resource_kpomt"), SubResource("Resource_qyovu"), SubResource("Resource_apjv5"), SubResource("Resource_3xcdx"), SubResource("Resource_moyqc")])
+formSpeciesIDTable = Array[int]([845, 1211, 1212])
+formChangeTable = Array[ExtResource("5_tj7st")]([SubResource("Resource_5stot"), SubResource("Resource_tnb4b"), SubResource("Resource_5w8c3"), SubResource("Resource_7qimj"), SubResource("Resource_4d6ij")])

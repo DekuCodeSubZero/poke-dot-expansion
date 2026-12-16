@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://x0xp1wg3af7r"]
+
+[ext_resource type="Texture2D" uid="uid://wrfpmecmsfd0" path="res://graphics/pokemon/zapdos/galar/back.png" id="1_cd0i1"]
+[ext_resource type="Texture2D" uid="uid://bfyrh5b4dq1oh" path="res://graphics/pokemon/zapdos/galar/back_shiny.png" id="2_u1qsv"]
+[ext_resource type="AudioStream" uid="uid://f8ix3w15ov8q" path="res://sfx/se/cries/zapdos.wav" id="3_nl8e8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8fpmo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_su5cu"]
+[ext_resource type="Texture2D" uid="uid://b5cbyq06xsayu" path="res://graphics/pokemon/zapdos/galar/front.png" id="6_j46tr"]
+[ext_resource type="Texture2D" uid="uid://6tfsi0jrnl5e" path="res://graphics/pokemon/zapdos/galar/front_shiny.png" id="7_5hcxo"]
+[ext_resource type="Texture2D" uid="uid://74lbs2llagvs" path="res://graphics/pokemon/zapdos/galar/icon.png" id="8_qsmn1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oenlu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5dv4i"]
+
+[sub_resource type="Resource" id="Resource_twled"]
+script = ExtResource("9_oenlu")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_0enx5"]
+script = ExtResource("9_oenlu")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_knofw"]
+script = ExtResource("9_oenlu")
+nivel = 5
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_mdt8p"]
+script = ExtResource("9_oenlu")
+nivel = 10
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ap5qg"]
+script = ExtResource("9_oenlu")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_qbm2r"]
+script = ExtResource("9_oenlu")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_xmh0t"]
+script = ExtResource("9_oenlu")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_r8r1n"]
+script = ExtResource("9_oenlu")
+nivel = 30
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_y6sbg"]
+script = ExtResource("9_oenlu")
+nivel = 35
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_q3mrv"]
+script = ExtResource("9_oenlu")
+nivel = 40
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_4ttbm"]
+script = ExtResource("9_oenlu")
+nivel = 45
+moveID = 751
+
+[sub_resource type="Resource" id="Resource_bon2n"]
+script = ExtResource("9_oenlu")
+nivel = 50
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_x0ah1"]
+script = ExtResource("9_oenlu")
+nivel = 55
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_6o6fa"]
+script = ExtResource("9_oenlu")
+nivel = 60
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_4iwst"]
+script = ExtResource("9_oenlu")
+nivel = 65
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_2mdfr"]
+script = ExtResource("9_oenlu")
+nivel = 70
+moveID = 179
+
+[resource]
+script = ExtResource("10_5dv4i")
+id = 983
+baseHP = 90
+baseAttack = 125
+baseDefense = 90
+baseSpeed = 100
+baseSpAttack = 85
+baseSpDefense = 90
+types = Array[int]([2, 3])
+catchRate = 3
+expYield = 290
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([128, 0, 0])
+categoryName = "Strong Legs"
+speciesName = "Zapdos"
+cryID = ExtResource("3_nl8e8")
+natDexNum = 145
+height = 1.6
+weight = 58.2
+description = "When its feathers rub together, they
+produce a crackling sound like the
+zapping of electricity. Apparently, it runs
+through the mountains at over 180 mph."
+bodyColor = 2
+frontNormal = ExtResource("6_j46tr")
+frontShiny = ExtResource("7_5hcxo")
+backNormal = ExtResource("1_cd0i1")
+backShiny = ExtResource("2_u1qsv")
+icon = ExtResource("8_qsmn1")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_oenlu")]([SubResource("Resource_twled"), SubResource("Resource_0enx5"), SubResource("Resource_knofw"), SubResource("Resource_mdt8p"), SubResource("Resource_ap5qg"), SubResource("Resource_qbm2r"), SubResource("Resource_xmh0t"), SubResource("Resource_r8r1n"), SubResource("Resource_y6sbg"), SubResource("Resource_q3mrv"), SubResource("Resource_4ttbm"), SubResource("Resource_bon2n"), SubResource("Resource_x0ah1"), SubResource("Resource_6o6fa"), SubResource("Resource_4iwst"), SubResource("Resource_2mdfr")])
+formSpeciesIDTable = Array[int]([145, 983])
+isSubLegendary = true
+isGalarianForm = true

@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://duamr8g8cu3ta"]
+
+[ext_resource type="Texture2D" uid="uid://djcn750it0o55" path="res://graphics/pokemon/deoxys/defense/back.png" id="1_empld"]
+[ext_resource type="Texture2D" uid="uid://wuxhru7ryx37" path="res://graphics/pokemon/deoxys/defense/back_shiny.png" id="2_1ivqv"]
+[ext_resource type="AudioStream" uid="uid://d0swbgab1kyxk" path="res://sfx/se/cries/deoxys.wav" id="3_8bgd4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oe0qe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yni5m"]
+[ext_resource type="Texture2D" uid="uid://ldapitubmeqw" path="res://graphics/pokemon/deoxys/defense/front.png" id="6_0k1wf"]
+[ext_resource type="Texture2D" uid="uid://b0fheooowbt5" path="res://graphics/pokemon/deoxys/defense/front_shiny.png" id="7_am6ui"]
+[ext_resource type="Texture2D" uid="uid://csud6ckno8n0m" path="res://graphics/pokemon/deoxys/defense/icon.png" id="8_r0nt8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ttrxv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ogvsc"]
+
+[sub_resource type="Resource" id="Resource_pxrib"]
+script = ExtResource("5_yni5m")
+metodo = 2
+especieDestino = 1056
+item = 743
+
+[sub_resource type="Resource" id="Resource_52b05"]
+script = ExtResource("9_ttrxv")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_ymylx"]
+script = ExtResource("9_ttrxv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_k4xjs"]
+script = ExtResource("9_ttrxv")
+nivel = 7
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_a2dhr"]
+script = ExtResource("9_ttrxv")
+nivel = 13
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_l8poa"]
+script = ExtResource("9_ttrxv")
+nivel = 19
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_5k25f"]
+script = ExtResource("9_ttrxv")
+nivel = 25
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_jvixr"]
+script = ExtResource("9_ttrxv")
+nivel = 31
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_b6tj0"]
+script = ExtResource("9_ttrxv")
+nivel = 37
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_awd6n"]
+script = ExtResource("9_ttrxv")
+nivel = 43
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_hv3fq"]
+script = ExtResource("9_ttrxv")
+nivel = 49
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_4ebq7"]
+script = ExtResource("9_ttrxv")
+nivel = 55
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_7vyb3"]
+script = ExtResource("9_ttrxv")
+nivel = 55
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_q7cvi"]
+script = ExtResource("9_ttrxv")
+nivel = 61
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_b6o1n"]
+script = ExtResource("9_ttrxv")
+nivel = 67
+moveID = 354
+
+[sub_resource type="Resource" id="Resource_basf2"]
+script = ExtResource("9_ttrxv")
+nivel = 73
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_fk0fn"]
+script = ExtResource("9_ttrxv")
+nivel = 73
+moveID = 243
+
+[resource]
+script = ExtResource("10_ogvsc")
+id = 1055
+baseHP = 50
+baseAttack = 70
+baseDefense = 160
+baseSpeed = 90
+baseSpAttack = 70
+baseSpDefense = 160
+types = Array[int]([15, 15])
+catchRate = 3
+evYieldDefense = 2
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 0])
+categoryName = "DNA"
+speciesName = "Deoxys"
+cryID = ExtResource("3_8bgd4")
+natDexNum = 386
+height = 1.7
+weight = 60.8
+description = "When it changes form, an aurora
+appears. It absorbs attacks by
+altering its cellular structure."
+frontNormal = ExtResource("6_0k1wf")
+frontShiny = ExtResource("7_am6ui")
+backNormal = ExtResource("1_empld")
+backShiny = ExtResource("2_1ivqv")
+icon = ExtResource("8_r0nt8")
+levelUpLearnset = Array[ExtResource("9_ttrxv")]([SubResource("Resource_52b05"), SubResource("Resource_ymylx"), SubResource("Resource_k4xjs"), SubResource("Resource_a2dhr"), SubResource("Resource_l8poa"), SubResource("Resource_5k25f"), SubResource("Resource_jvixr"), SubResource("Resource_b6tj0"), SubResource("Resource_awd6n"), SubResource("Resource_hv3fq"), SubResource("Resource_4ebq7"), SubResource("Resource_7vyb3"), SubResource("Resource_q7cvi"), SubResource("Resource_b6o1n"), SubResource("Resource_basf2"), SubResource("Resource_fk0fn")])
+formSpeciesIDTable = Array[int]([386, 1054, 1055, 1056])
+formChangeTable = Array[ExtResource("5_yni5m")]([SubResource("Resource_pxrib")])
+isMythical = true
+isFrontierBanned = true

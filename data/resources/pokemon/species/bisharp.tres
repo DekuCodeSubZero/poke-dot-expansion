@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fhnvqruuu8n4"]
+
+[ext_resource type="Texture2D" uid="uid://pecpw6n4c1te" path="res://graphics/pokemon/bisharp/back.png" id="1_dv3s2"]
+[ext_resource type="Texture2D" uid="uid://djsadcg41xtp1" path="res://graphics/pokemon/bisharp/back_shiny.png" id="2_m1l67"]
+[ext_resource type="AudioStream" uid="uid://cnrbdf8leximv" path="res://sfx/se/cries/bisharp.wav" id="3_6kill"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h03ex"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yxnkv"]
+[ext_resource type="Texture2D" uid="uid://coj5w3042ie03" path="res://graphics/pokemon/bisharp/front.png" id="6_dvr6o"]
+[ext_resource type="Texture2D" uid="uid://bgvx48sn0hqek" path="res://graphics/pokemon/bisharp/front_shiny.png" id="7_l72b2"]
+[ext_resource type="Texture2D" uid="uid://caertibq6ocys" path="res://graphics/pokemon/bisharp/icon.png" id="8_bb510"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n0024"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8uiqt"]
+
+[sub_resource type="Resource" id="Resource_3wtcm"]
+script = ExtResource("4_h03ex")
+metodo = 1
+especieDestino = 1375
+
+[sub_resource type="Resource" id="Resource_8evrd"]
+script = ExtResource("9_n0024")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_0ir3a"]
+script = ExtResource("9_n0024")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_d3m6d"]
+script = ExtResource("9_n0024")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_drlvo"]
+script = ExtResource("9_n0024")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_1j73x"]
+script = ExtResource("9_n0024")
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_4uct2"]
+script = ExtResource("9_n0024")
+nivel = 15
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_bcl34"]
+script = ExtResource("9_n0024")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_0ppde"]
+script = ExtResource("9_n0024")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_wq3lo"]
+script = ExtResource("9_n0024")
+nivel = 30
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_uy253"]
+script = ExtResource("9_n0024")
+nivel = 35
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_pfvax"]
+script = ExtResource("9_n0024")
+nivel = 40
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_ij5q8"]
+script = ExtResource("9_n0024")
+nivel = 45
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_1w7t1"]
+script = ExtResource("9_n0024")
+nivel = 50
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_thk8y"]
+script = ExtResource("9_n0024")
+nivel = 57
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_st0ig"]
+script = ExtResource("9_n0024")
+nivel = 64
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_oy5uc"]
+script = ExtResource("9_n0024")
+nivel = 71
+moveID = 12
+
+[resource]
+script = ExtResource("10_8uiqt")
+id = 625
+baseHP = 65
+baseAttack = 125
+baseDefense = 100
+baseSpeed = 70
+baseSpAttack = 60
+baseSpDefense = 70
+types = Array[int]([18, 9])
+catchRate = 45
+expYield = 172
+evYieldAttack = 2
+itemRare = 767
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([128, 39, 46])
+categoryName = "Sword Blade"
+speciesName = "Bisharp"
+cryID = ExtResource("3_6kill")
+natDexNum = 625
+height = 1.6
+weight = 70.0
+description = "This pitiless Pokémon commands a group
+of Pawniard to hound prey into immobility.
+It battles to become the boss, but will be
+driven from the group if it loses."
+frontNormal = ExtResource("6_dvr6o")
+frontShiny = ExtResource("7_l72b2")
+backNormal = ExtResource("1_dv3s2")
+backShiny = ExtResource("2_m1l67")
+icon = ExtResource("8_bb510")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_n0024")]([SubResource("Resource_8evrd"), SubResource("Resource_0ir3a"), SubResource("Resource_d3m6d"), SubResource("Resource_drlvo"), SubResource("Resource_1j73x"), SubResource("Resource_4uct2"), SubResource("Resource_bcl34"), SubResource("Resource_0ppde"), SubResource("Resource_wq3lo"), SubResource("Resource_uy253"), SubResource("Resource_pfvax"), SubResource("Resource_ij5q8"), SubResource("Resource_1w7t1"), SubResource("Resource_thk8y"), SubResource("Resource_st0ig"), SubResource("Resource_oy5uc")])
+evolutions = Array[ExtResource("4_h03ex")]([SubResource("Resource_3wtcm")])

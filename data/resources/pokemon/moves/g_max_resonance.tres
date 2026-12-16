@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c1vu8ainb6gqw"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2bsi2"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1crxq"]
+
+[sub_resource type="Resource" id="Resource_jddad"]
+script = ExtResource("1_2bsi2")
+moveEffect = 161
+selfTarget = true
+
+[resource]
+script = ExtResource("2_1crxq")
+id = 911
+moveName = "G-Max Resonance"
+description = "G-Max Lapras attack.
+Reduces damage for 5 turns."
+effect = 255
+type = 16
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_2bsi2")]([SubResource("Resource_jddad")])

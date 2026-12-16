@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bl52vntrlhslu"]
+
+[ext_resource type="Texture2D" uid="uid://lh8uqwtcagp8" path="res://graphics/pokemon/kartana/back.png" id="1_61q0y"]
+[ext_resource type="Texture2D" uid="uid://ddmv8467obcvv" path="res://graphics/pokemon/kartana/back_shiny.png" id="2_5ns7n"]
+[ext_resource type="AudioStream" uid="uid://bvye5vb1gp8or" path="res://sfx/se/cries/kartana.wav" id="3_uxaef"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2w8ii"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jb7sr"]
+[ext_resource type="Texture2D" uid="uid://c47nhlu0nksu5" path="res://graphics/pokemon/kartana/front.png" id="6_2sxv5"]
+[ext_resource type="Texture2D" uid="uid://d28xacmc3e0g" path="res://graphics/pokemon/kartana/front_shiny.png" id="7_s3eir"]
+[ext_resource type="Texture2D" uid="uid://do500aemq5ckv" path="res://graphics/pokemon/kartana/icon.png" id="8_sm2ul"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8hb5i"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_640ln"]
+
+[sub_resource type="Resource" id="Resource_e6tdo"]
+script = ExtResource("9_8hb5i")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_7kkrn"]
+script = ExtResource("9_8hb5i")
+moveID = 410
+
+[sub_resource type="Resource" id="Resource_e87a7"]
+script = ExtResource("9_8hb5i")
+nivel = 5
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_2ak3t"]
+script = ExtResource("9_8hb5i")
+nivel = 10
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_kqssv"]
+script = ExtResource("9_8hb5i")
+nivel = 15
+moveID = 15
+
+[sub_resource type="Resource" id="Resource_f32cy"]
+script = ExtResource("9_8hb5i")
+nivel = 20
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_qhcc4"]
+script = ExtResource("9_8hb5i")
+nivel = 25
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_owufa"]
+script = ExtResource("9_8hb5i")
+nivel = 30
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_w53wg"]
+script = ExtResource("9_8hb5i")
+nivel = 35
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_1qqy6"]
+script = ExtResource("9_8hb5i")
+nivel = 40
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_pfwsb"]
+script = ExtResource("9_8hb5i")
+nivel = 45
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_p34d7"]
+script = ExtResource("9_8hb5i")
+nivel = 50
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_cr6lm"]
+script = ExtResource("9_8hb5i")
+nivel = 55
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_aeuat"]
+script = ExtResource("9_8hb5i")
+nivel = 60
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_2u7er"]
+script = ExtResource("9_8hb5i")
+nivel = 65
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_60isp"]
+script = ExtResource("9_8hb5i")
+nivel = 70
+moveID = 12
+
+[resource]
+script = ExtResource("10_640ln")
+id = 798
+baseHP = 59
+baseAttack = 181
+baseDefense = 131
+baseSpeed = 109
+baseSpAttack = 59
+baseSpDefense = 31
+types = Array[int]([13, 9])
+catchRate = 45
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Drawn Sword"
+speciesName = "Kartana"
+cryID = ExtResource("3_uxaef")
+natDexNum = 798
+height = 0.3
+weight = 0.1
+description = "This Ultra Beast came from the
+Ultra Wormhole. It seems not to attack
+enemies on its own, but its sharp body is
+a dangerous weapon in itself."
+bodyColor = 8
+frontNormal = ExtResource("6_2sxv5")
+frontShiny = ExtResource("7_s3eir")
+backNormal = ExtResource("1_61q0y")
+backShiny = ExtResource("2_5ns7n")
+icon = ExtResource("8_sm2ul")
+frontPicYOffset = 2
+backPicYOffset = 11
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_8hb5i")]([SubResource("Resource_e6tdo"), SubResource("Resource_7kkrn"), SubResource("Resource_e87a7"), SubResource("Resource_2ak3t"), SubResource("Resource_kqssv"), SubResource("Resource_f32cy"), SubResource("Resource_qhcc4"), SubResource("Resource_owufa"), SubResource("Resource_w53wg"), SubResource("Resource_1qqy6"), SubResource("Resource_pfwsb"), SubResource("Resource_p34d7"), SubResource("Resource_cr6lm"), SubResource("Resource_aeuat"), SubResource("Resource_2u7er"), SubResource("Resource_60isp")])
+isUltraBeast = true

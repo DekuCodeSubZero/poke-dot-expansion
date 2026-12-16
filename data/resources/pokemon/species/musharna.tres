@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfygxhdoyn0st"]
+
+[ext_resource type="Texture2D" uid="uid://bl0k7urc0wweg" path="res://graphics/pokemon/musharna/back.png" id="1_os7h6"]
+[ext_resource type="Texture2D" uid="uid://dk71so11ks0t6" path="res://graphics/pokemon/musharna/back_shiny.png" id="2_khw0d"]
+[ext_resource type="AudioStream" uid="uid://b6g2m2gwoe1ki" path="res://sfx/se/cries/musharna.wav" id="3_y8r1s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kvlud"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_frb8j"]
+[ext_resource type="Texture2D" uid="uid://b0rx0gxyh73t" path="res://graphics/pokemon/musharna/front.png" id="6_j7yce"]
+[ext_resource type="Texture2D" uid="uid://d0sv0mh6dwx8b" path="res://graphics/pokemon/musharna/front_shiny.png" id="7_73r3u"]
+[ext_resource type="Texture2D" uid="uid://bdil1c6nnkevt" path="res://graphics/pokemon/musharna/icon.png" id="8_6wetb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wd4b4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4wfma"]
+
+[sub_resource type="Resource" id="Resource_vn4jk"]
+script = ExtResource("9_wd4b4")
+moveID = 641
+
+[sub_resource type="Resource" id="Resource_v1sen"]
+script = ExtResource("9_wd4b4")
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_fp6e5"]
+script = ExtResource("9_wd4b4")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_6ttcb"]
+script = ExtResource("9_wd4b4")
+moveID = 277
+
+[sub_resource type="Resource" id="Resource_ly548"]
+script = ExtResource("9_wd4b4")
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_2xe33"]
+script = ExtResource("9_wd4b4")
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_3bbti"]
+script = ExtResource("9_wd4b4")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_qq67m"]
+script = ExtResource("9_wd4b4")
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_w7e6a"]
+script = ExtResource("9_wd4b4")
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_iv8cx"]
+script = ExtResource("9_wd4b4")
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_v8ov6"]
+script = ExtResource("9_wd4b4")
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_0ejkg"]
+script = ExtResource("9_wd4b4")
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_y8n6l"]
+script = ExtResource("9_wd4b4")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_vmtnw"]
+script = ExtResource("9_wd4b4")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_hqxha"]
+script = ExtResource("9_wd4b4")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_mnavl"]
+script = ExtResource("9_wd4b4")
+moveID = 60
+
+[resource]
+script = ExtResource("10_4wfma")
+id = 518
+baseHP = 116
+baseAttack = 55
+baseDefense = 85
+baseSpeed = 29
+baseSpAttack = 107
+baseSpDefense = 95
+types = Array[int]([15, 15])
+catchRate = 75
+expYield = 170
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([108, 28, 140])
+categoryName = "Drowsing"
+speciesName = "Musharna"
+cryID = ExtResource("3_y8r1s")
+natDexNum = 518
+height = 1.1
+weight = 60.5
+description = "The mist emanating from their foreheads
+is packed with the dreams of people and
+Pokémon. It changes into different colors
+depending on the dream that was eaten."
+bodyColor = 9
+frontNormal = ExtResource("6_j7yce")
+frontShiny = ExtResource("7_73r3u")
+backNormal = ExtResource("1_os7h6")
+backShiny = ExtResource("2_khw0d")
+icon = ExtResource("8_6wetb")
+frontPicYOffset = 6
+backPicYOffset = 8
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_wd4b4")]([SubResource("Resource_vn4jk"), SubResource("Resource_v1sen"), SubResource("Resource_fp6e5"), SubResource("Resource_6ttcb"), SubResource("Resource_ly548"), SubResource("Resource_2xe33"), SubResource("Resource_3bbti"), SubResource("Resource_qq67m"), SubResource("Resource_w7e6a"), SubResource("Resource_iv8cx"), SubResource("Resource_v8ov6"), SubResource("Resource_0ejkg"), SubResource("Resource_y8n6l"), SubResource("Resource_vmtnw"), SubResource("Resource_hqxha"), SubResource("Resource_mnavl")])

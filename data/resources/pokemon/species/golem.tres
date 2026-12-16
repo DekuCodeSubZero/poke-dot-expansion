@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://buagjm6gvahxa"]
+
+[ext_resource type="Texture2D" uid="uid://basbjjrgdqe58" path="res://graphics/pokemon/golem/back.png" id="1_cpl1q"]
+[ext_resource type="Texture2D" uid="uid://cuibaguiiogig" path="res://graphics/pokemon/golem/back_shiny.png" id="2_xn2vs"]
+[ext_resource type="AudioStream" uid="uid://cfbf3rmmperqj" path="res://sfx/se/cries/golem.wav" id="3_m5ila"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xfdjx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w5g5p"]
+[ext_resource type="Texture2D" uid="uid://c06lwsj4cj1yb" path="res://graphics/pokemon/golem/front.png" id="6_ukrwf"]
+[ext_resource type="Texture2D" uid="uid://cjkli4ka5tpb7" path="res://graphics/pokemon/golem/front_shiny.png" id="7_8b8rf"]
+[ext_resource type="Texture2D" uid="uid://ba5226kur3oi8" path="res://graphics/pokemon/golem/icon.png" id="8_kn75m"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qy106"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7f087"]
+
+[sub_resource type="Resource" id="Resource_5gkow"]
+script = ExtResource("9_qy106")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_xx6v7"]
+script = ExtResource("9_qy106")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_8got8"]
+script = ExtResource("9_qy106")
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_ppj23"]
+script = ExtResource("9_qy106")
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_flga4"]
+script = ExtResource("9_qy106")
+nivel = 16
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_h6b82"]
+script = ExtResource("9_qy106")
+nivel = 18
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_pj4qp"]
+script = ExtResource("9_qy106")
+nivel = 22
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_qpcq8"]
+script = ExtResource("9_qy106")
+nivel = 24
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_tgdxp"]
+script = ExtResource("9_qy106")
+nivel = 30
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_ubkbq"]
+script = ExtResource("9_qy106")
+nivel = 34
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_7i7vt"]
+script = ExtResource("9_qy106")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_o2e06"]
+script = ExtResource("9_qy106")
+nivel = 44
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_78pbr"]
+script = ExtResource("9_qy106")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_473nh"]
+script = ExtResource("9_qy106")
+nivel = 54
+moveID = 444
+
+[resource]
+script = ExtResource("10_7f087")
+id = 76
+baseHP = 80
+baseDefense = 130
+baseSpeed = 45
+baseSpAttack = 55
+types = Array[int]([6, 5])
+catchRate = 45
+expYield = 248
+evYieldDefense = 3
+itemRare = 245
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([69, 5, 8])
+categoryName = "Megaton"
+speciesName = "Golem"
+cryID = ExtResource("3_m5ila")
+natDexNum = 76
+height = 1.4
+weight = 300.0
+description = "It is said to live in volcanic craters
+on mountain peaks. Once a year, it sheds
+its hide and grows larger. The shed hide
+crumbles and returns to the soil."
+bodyColor = 5
+frontNormal = ExtResource("6_ukrwf")
+frontShiny = ExtResource("7_8b8rf")
+backNormal = ExtResource("1_cpl1q")
+backShiny = ExtResource("2_xn2vs")
+icon = ExtResource("8_kn75m")
+levelUpLearnset = Array[ExtResource("9_qy106")]([SubResource("Resource_5gkow"), SubResource("Resource_xx6v7"), SubResource("Resource_8got8"), SubResource("Resource_ppj23"), SubResource("Resource_flga4"), SubResource("Resource_h6b82"), SubResource("Resource_pj4qp"), SubResource("Resource_qpcq8"), SubResource("Resource_tgdxp"), SubResource("Resource_ubkbq"), SubResource("Resource_7i7vt"), SubResource("Resource_o2e06"), SubResource("Resource_78pbr"), SubResource("Resource_473nh")])
+formSpeciesIDTable = Array[int]([76, 969])

@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://qbfgaa46k8a3"]
+
+[ext_resource type="Texture2D" uid="uid://cxv04cuw0bdys" path="res://graphics/pokemon/gothorita/back.png" id="1_tceep"]
+[ext_resource type="Texture2D" uid="uid://dyvuje8svgo56" path="res://graphics/pokemon/gothorita/back_shiny.png" id="2_s7me6"]
+[ext_resource type="AudioStream" uid="uid://clp2bv84r3bog" path="res://sfx/se/cries/gothorita.wav" id="3_rap3p"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_apgmn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c1boo"]
+[ext_resource type="Texture2D" uid="uid://m5kgfqkugow0" path="res://graphics/pokemon/gothorita/front.png" id="6_3q7ss"]
+[ext_resource type="Texture2D" uid="uid://dkb8acl07k1i4" path="res://graphics/pokemon/gothorita/front_shiny.png" id="7_r7fe0"]
+[ext_resource type="Texture2D" uid="uid://dfgqqjose0skx" path="res://graphics/pokemon/gothorita/icon.png" id="8_ti0a5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_chuok"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cwfyk"]
+
+[sub_resource type="Resource" id="Resource_ypt46"]
+script = ExtResource("4_apgmn")
+metodo = 1
+param = 41
+especieDestino = 576
+
+[sub_resource type="Resource" id="Resource_3yatb"]
+script = ExtResource("9_chuok")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_32vit"]
+script = ExtResource("9_chuok")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_ktkv4"]
+script = ExtResource("9_chuok")
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_kq1f5"]
+script = ExtResource("9_chuok")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_6yx48"]
+script = ExtResource("9_chuok")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_55g3p"]
+script = ExtResource("9_chuok")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_gy0cd"]
+script = ExtResource("9_chuok")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_hbc2s"]
+script = ExtResource("9_chuok")
+nivel = 24
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_55t1r"]
+script = ExtResource("9_chuok")
+nivel = 28
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_h6mo5"]
+script = ExtResource("9_chuok")
+nivel = 35
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_gofet"]
+script = ExtResource("9_chuok")
+nivel = 46
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_y60o8"]
+script = ExtResource("9_chuok")
+nivel = 52
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_jsw5s"]
+script = ExtResource("9_chuok")
+nivel = 58
+moveID = 478
+
+[resource]
+script = ExtResource("10_cwfyk")
+id = 575
+baseHP = 60
+baseAttack = 45
+baseDefense = 70
+baseSpeed = 55
+baseSpAttack = 75
+baseSpDefense = 85
+types = Array[int]([15, 15])
+catchRate = 100
+expYield = 137
+evYieldSpDefense = 2
+genderRatio = 191
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([119, 172, 23])
+categoryName = "Manipulate"
+speciesName = "Gothorita"
+cryID = ExtResource("3_rap3p")
+natDexNum = 575
+height = 0.7
+weight = 18.0
+description = "Starlight is the source of their power.
+They use hypnosis to control people and
+Pokémon. Tales of Gothorita leading them
+astray are told in every corner."
+bodyColor = 6
+frontNormal = ExtResource("6_3q7ss")
+frontShiny = ExtResource("7_r7fe0")
+backNormal = ExtResource("1_tceep")
+backShiny = ExtResource("2_s7me6")
+icon = ExtResource("8_ti0a5")
+frontPicYOffset = 7
+backPicYOffset = 7
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_chuok")]([SubResource("Resource_3yatb"), SubResource("Resource_32vit"), SubResource("Resource_ktkv4"), SubResource("Resource_kq1f5"), SubResource("Resource_6yx48"), SubResource("Resource_55g3p"), SubResource("Resource_gy0cd"), SubResource("Resource_hbc2s"), SubResource("Resource_55t1r"), SubResource("Resource_h6mo5"), SubResource("Resource_gofet"), SubResource("Resource_y60o8"), SubResource("Resource_jsw5s")])
+evolutions = Array[ExtResource("4_apgmn")]([SubResource("Resource_ypt46")])

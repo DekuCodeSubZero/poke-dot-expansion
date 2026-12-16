@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6tep073bw4kp"]
+
+[ext_resource type="Texture2D" uid="uid://dria08r8lmvbw" path="res://graphics/pokemon/pelipper/back.png" id="1_djbih"]
+[ext_resource type="Texture2D" uid="uid://fiwwj12d5t1n" path="res://graphics/pokemon/pelipper/back_shiny.png" id="2_k7cqr"]
+[ext_resource type="AudioStream" uid="uid://b3icwuivlrimw" path="res://sfx/se/cries/pelipper.wav" id="3_6vmw8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kmm2c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xupwn"]
+[ext_resource type="Texture2D" uid="uid://by7ppv2frmc8p" path="res://graphics/pokemon/pelipper/front.png" id="6_mjvww"]
+[ext_resource type="Texture2D" uid="uid://b8beil3rimb1h" path="res://graphics/pokemon/pelipper/front_shiny.png" id="7_ti32a"]
+[ext_resource type="Texture2D" uid="uid://cxxthnrcdj27q" path="res://graphics/pokemon/pelipper/icon.png" id="8_yslg5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jyhvt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yn3vl"]
+
+[sub_resource type="Resource" id="Resource_17aoy"]
+script = ExtResource("9_jyhvt")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_uj5pn"]
+script = ExtResource("9_jyhvt")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_0g0pm"]
+script = ExtResource("9_jyhvt")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_xj7cy"]
+script = ExtResource("9_jyhvt")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_tw6id"]
+script = ExtResource("9_jyhvt")
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_olk5n"]
+script = ExtResource("9_jyhvt")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_dmmr8"]
+script = ExtResource("9_jyhvt")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jdhp3"]
+script = ExtResource("9_jyhvt")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_r80df"]
+script = ExtResource("9_jyhvt")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_tlb1w"]
+script = ExtResource("9_jyhvt")
+nivel = 15
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_0m1sv"]
+script = ExtResource("9_jyhvt")
+nivel = 20
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_f21x8"]
+script = ExtResource("9_jyhvt")
+nivel = 28
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_emqpx"]
+script = ExtResource("9_jyhvt")
+nivel = 28
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_07oox"]
+script = ExtResource("9_jyhvt")
+nivel = 28
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_6bfly"]
+script = ExtResource("9_jyhvt")
+nivel = 34
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_vjl2m"]
+script = ExtResource("9_jyhvt")
+nivel = 41
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_suxpd"]
+script = ExtResource("9_jyhvt")
+nivel = 48
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_68ncb"]
+script = ExtResource("9_jyhvt")
+nivel = 55
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_13pqd"]
+script = ExtResource("9_jyhvt")
+nivel = 62
+moveID = 56
+
+[resource]
+script = ExtResource("10_yn3vl")
+id = 279
+baseHP = 60
+baseAttack = 50
+baseDefense = 100
+baseSpeed = 65
+baseSpDefense = 70
+types = Array[int]([12, 3])
+catchRate = 45
+expYield = 154
+evYieldDefense = 2
+itemCommon = 156
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([51, 2, 44])
+categoryName = "Water Bird"
+speciesName = "Pelipper"
+cryID = ExtResource("3_6vmw8")
+natDexNum = 279
+height = 1.2
+weight = 28.0
+description = "It skims the tops of waves as it flies.
+When it spots prey, it uses its large beak
+to scoop up the victim with water.
+It protects its eggs in its beak."
+bodyColor = 2
+frontNormal = ExtResource("6_mjvww")
+frontShiny = ExtResource("7_ti32a")
+backNormal = ExtResource("1_djbih")
+backShiny = ExtResource("2_k7cqr")
+icon = ExtResource("8_yslg5")
+backPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_jyhvt")]([SubResource("Resource_17aoy"), SubResource("Resource_uj5pn"), SubResource("Resource_0g0pm"), SubResource("Resource_xj7cy"), SubResource("Resource_tw6id"), SubResource("Resource_olk5n"), SubResource("Resource_dmmr8"), SubResource("Resource_jdhp3"), SubResource("Resource_r80df"), SubResource("Resource_tlb1w"), SubResource("Resource_0m1sv"), SubResource("Resource_f21x8"), SubResource("Resource_emqpx"), SubResource("Resource_07oox"), SubResource("Resource_6bfly"), SubResource("Resource_vjl2m"), SubResource("Resource_suxpd"), SubResource("Resource_68ncb"), SubResource("Resource_13pqd")])

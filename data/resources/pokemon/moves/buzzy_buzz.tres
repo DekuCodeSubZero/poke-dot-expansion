@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://8pntrglxcyhu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_v010r"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_tnb8v"]
+
+[sub_resource type="Resource" id="Resource_48md8"]
+script = ExtResource("1_v010r")
+moveEffect = 5
+
+[resource]
+script = ExtResource("2_tnb8v")
+id = 681
+moveName = "Buzzy Buzz"
+description = "Shoots a jolt of electricity.
+This always paralyzes."
+type = 14
+category = 2
+power = 60
+pp = 20
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_v010r")]([SubResource("Resource_48md8")])

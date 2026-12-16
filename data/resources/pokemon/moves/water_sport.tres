@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bdadhb11ref5g"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l54ur"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cug8y"]
+
+[sub_resource type="Resource" id="Resource_qxli5"]
+script = ExtResource("1_l54ur")
+moveEffect = 85
+
+[resource]
+script = ExtResource("2_cug8y")
+id = 346
+moveName = "Water Sport"
+description = "Water weakens Fire-
+type moves for 5 turns."
+effect = 128
+type = 12
+category = 3
+accuracy = 0
+target = 9
+pp = 15
+zMoveValue = 20
+ignoresProtect = true
+mirrorMoveBanned = true
+skyBattleBanned = true
+validApprenticeMove = true
+argType = 11
+additionalEffects = Array[ExtResource("1_l54ur")]([SubResource("Resource_qxli5")])

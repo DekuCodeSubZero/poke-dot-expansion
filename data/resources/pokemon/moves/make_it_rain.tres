@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://crq8ecubk7w6j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_j01m5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_8gr38"]
+
+[sub_resource type="Resource" id="Resource_xodj0"]
+script = ExtResource("1_j01m5")
+moveEffect = 13
+
+[sub_resource type="Resource" id="Resource_q8njy"]
+script = ExtResource("1_j01m5")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_8gr38")
+id = 802
+moveName = "Make It Rain"
+description = "Lowers the user's Sp. Atk.
+Money is recovered after."
+type = 9
+category = 2
+power = 120
+accuracy = 95
+target = 4
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_j01m5")]([SubResource("Resource_xodj0"), SubResource("Resource_q8njy")])

@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dphtt2s530xvr"]
+
+[ext_resource type="Texture2D" uid="uid://c0gy2uta7m722" path="res://graphics/pokemon/fletchling/back.png" id="1_qmkff"]
+[ext_resource type="Texture2D" uid="uid://b28e60af43wa0" path="res://graphics/pokemon/fletchling/back_shiny.png" id="2_m7v32"]
+[ext_resource type="AudioStream" uid="uid://bnntwxm7wkaaj" path="res://sfx/se/cries/fletchling.wav" id="3_e8gau"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wrta1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qj2on"]
+[ext_resource type="Texture2D" uid="uid://bkoyp2alon74v" path="res://graphics/pokemon/fletchling/front.png" id="6_7o15g"]
+[ext_resource type="Texture2D" uid="uid://dop2p8wo1wvuy" path="res://graphics/pokemon/fletchling/front_shiny.png" id="7_a1qdq"]
+[ext_resource type="Texture2D" uid="uid://btwckdo2x85xf" path="res://graphics/pokemon/fletchling/icon.png" id="8_6ya6o"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i13y5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mkljc"]
+
+[sub_resource type="Resource" id="Resource_egdn3"]
+script = ExtResource("4_wrta1")
+metodo = 1
+param = 17
+especieDestino = 662
+
+[sub_resource type="Resource" id="Resource_2m0wt"]
+script = ExtResource("9_i13y5")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_eirgm"]
+script = ExtResource("9_i13y5")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_leqvy"]
+script = ExtResource("9_i13y5")
+nivel = 5
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_48sqb"]
+script = ExtResource("9_i13y5")
+nivel = 10
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_ad5jo"]
+script = ExtResource("9_i13y5")
+nivel = 15
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_h1021"]
+script = ExtResource("9_i13y5")
+nivel = 20
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_rm6n8"]
+script = ExtResource("9_i13y5")
+nivel = 25
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_h8u3a"]
+script = ExtResource("9_i13y5")
+nivel = 30
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_efoec"]
+script = ExtResource("9_i13y5")
+nivel = 35
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_5o6vm"]
+script = ExtResource("9_i13y5")
+nivel = 40
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_v2cj8"]
+script = ExtResource("9_i13y5")
+nivel = 45
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_o6756"]
+script = ExtResource("9_i13y5")
+nivel = 50
+moveID = 19
+
+[resource]
+script = ExtResource("10_mkljc")
+id = 661
+baseHP = 45
+baseAttack = 50
+baseDefense = 43
+baseSpeed = 62
+baseSpAttack = 40
+baseSpDefense = 38
+types = Array[int]([1, 3])
+expYield = 56
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 0, 177])
+categoryName = "Tiny Robin"
+speciesName = "Fletchling"
+cryID = ExtResource("3_e8gau")
+natDexNum = 661
+height = 0.3
+weight = 1.7
+description = "This amiable Pokémon is easy to train.
+But when battle is joined, it shows its
+ferocious side. It's merciless to
+intruders that enter its territory."
+frontNormal = ExtResource("6_7o15g")
+frontShiny = ExtResource("7_a1qdq")
+backNormal = ExtResource("1_qmkff")
+backShiny = ExtResource("2_m7v32")
+icon = ExtResource("8_6ya6o")
+frontPicYOffset = 13
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_i13y5")]([SubResource("Resource_2m0wt"), SubResource("Resource_eirgm"), SubResource("Resource_leqvy"), SubResource("Resource_48sqb"), SubResource("Resource_ad5jo"), SubResource("Resource_h1021"), SubResource("Resource_rm6n8"), SubResource("Resource_h8u3a"), SubResource("Resource_efoec"), SubResource("Resource_5o6vm"), SubResource("Resource_v2cj8"), SubResource("Resource_o6756")])
+evolutions = Array[ExtResource("4_wrta1")]([SubResource("Resource_egdn3")])

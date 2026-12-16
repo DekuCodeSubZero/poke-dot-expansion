@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cww15t3bkx1n4"]
+
+[ext_resource type="Texture2D" uid="uid://b00t4ydfghe6f" path="res://graphics/pokemon/tarountula/back.png" id="1_tbp7j"]
+[ext_resource type="Texture2D" uid="uid://bp85sw8rfgdi" path="res://graphics/pokemon/tarountula/back_shiny.png" id="2_y6o07"]
+[ext_resource type="AudioStream" uid="uid://luuccn55cxp2" path="res://sfx/se/cries/tarountula.wav" id="3_45a3q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bvnsb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lawtw"]
+[ext_resource type="Texture2D" uid="uid://35eva2ndpaw4" path="res://graphics/pokemon/tarountula/front.png" id="6_8x4c1"]
+[ext_resource type="Texture2D" uid="uid://btpj8f4f4r35o" path="res://graphics/pokemon/tarountula/front_shiny.png" id="7_bnfth"]
+[ext_resource type="Texture2D" uid="uid://dpb8302efubjc" path="res://graphics/pokemon/tarountula/icon.png" id="8_5ua1d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ewx4e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lkcb7"]
+
+[sub_resource type="Resource" id="Resource_ul5w2"]
+script = ExtResource("4_bvnsb")
+metodo = 1
+param = 15
+especieDestino = 1302
+
+[sub_resource type="Resource" id="Resource_pnofq"]
+script = ExtResource("9_ewx4e")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_e7lf2"]
+script = ExtResource("9_ewx4e")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_cx46g"]
+script = ExtResource("9_ewx4e")
+nivel = 5
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_3pt5e"]
+script = ExtResource("9_ewx4e")
+nivel = 8
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_lv8tv"]
+script = ExtResource("9_ewx4e")
+nivel = 11
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_c2cvb"]
+script = ExtResource("9_ewx4e")
+nivel = 14
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_phk0g"]
+script = ExtResource("9_ewx4e")
+nivel = 18
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_lc4hi"]
+script = ExtResource("9_ewx4e")
+nivel = 22
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_uaiym"]
+script = ExtResource("9_ewx4e")
+nivel = 25
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_o4cj7"]
+script = ExtResource("9_ewx4e")
+nivel = 29
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_djjkj"]
+script = ExtResource("9_ewx4e")
+nivel = 33
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_dp6ra"]
+script = ExtResource("9_ewx4e")
+nivel = 36
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_ksxhs"]
+script = ExtResource("9_ewx4e")
+nivel = 40
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_c58c4"]
+script = ExtResource("9_ewx4e")
+nivel = 44
+moveID = 734
+
+[resource]
+script = ExtResource("10_lkcb7")
+id = 1301
+baseHP = 35
+baseAttack = 41
+baseDefense = 45
+baseSpeed = 20
+baseSpAttack = 29
+baseSpDefense = 40
+types = Array[int]([7, 7])
+expYield = 42
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([15, 0, 198])
+categoryName = "String Ball"
+speciesName = "Tarountula"
+cryID = ExtResource("3_45a3q")
+natDexNum = 1301
+height = 0.3
+weight = 4.0
+description = "The thread it secretes from its
+rear is as strong as wire. The secret
+behind the thread's strength is the
+topic of ongoing research."
+bodyColor = 8
+frontNormal = ExtResource("6_8x4c1")
+frontShiny = ExtResource("7_bnfth")
+backNormal = ExtResource("1_tbp7j")
+backShiny = ExtResource("2_y6o07")
+icon = ExtResource("8_5ua1d")
+frontPicYOffset = 10
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_ewx4e")]([SubResource("Resource_pnofq"), SubResource("Resource_e7lf2"), SubResource("Resource_cx46g"), SubResource("Resource_3pt5e"), SubResource("Resource_lv8tv"), SubResource("Resource_c2cvb"), SubResource("Resource_phk0g"), SubResource("Resource_lc4hi"), SubResource("Resource_uaiym"), SubResource("Resource_o4cj7"), SubResource("Resource_djjkj"), SubResource("Resource_dp6ra"), SubResource("Resource_ksxhs"), SubResource("Resource_c58c4")])
+evolutions = Array[ExtResource("4_bvnsb")]([SubResource("Resource_ul5w2")])

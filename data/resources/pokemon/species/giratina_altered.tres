@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dihxwdxpewn4f"]
+
+[ext_resource type="Texture2D" uid="uid://c38dl8vc8u0q4" path="res://graphics/pokemon/giratina/back.png" id="1_t7wfi"]
+[ext_resource type="Texture2D" uid="uid://d3q5ibnyrikfk" path="res://graphics/pokemon/giratina/back_shiny.png" id="2_2mn8p"]
+[ext_resource type="AudioStream" uid="uid://dg27iyu6pqe00" path="res://sfx/se/cries/giratina.wav" id="3_cqnmc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g2bd1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v3igv"]
+[ext_resource type="Texture2D" uid="uid://jat7tvydk5ok" path="res://graphics/pokemon/giratina/front.png" id="6_klgbe"]
+[ext_resource type="Texture2D" uid="uid://16lnpka4tbl6" path="res://graphics/pokemon/giratina/front_shiny.png" id="7_4gljf"]
+[ext_resource type="Texture2D" uid="uid://cd6tal0c27hhv" path="res://graphics/pokemon/giratina/icon.png" id="8_11tx7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_en26s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_epdmh"]
+
+[sub_resource type="Resource" id="Resource_bf3lk"]
+script = ExtResource("5_v3igv")
+metodo = 1
+especieDestino = 487
+
+[sub_resource type="Resource" id="Resource_krp5r"]
+script = ExtResource("5_v3igv")
+metodo = 1
+especieDestino = 1071
+item = 403
+
+[sub_resource type="Resource" id="Resource_v77cf"]
+script = ExtResource("5_v3igv")
+metodo = 1
+especieDestino = 1071
+item = 793
+
+[sub_resource type="Resource" id="Resource_f54tn"]
+script = ExtResource("9_en26s")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_64mfn"]
+script = ExtResource("9_en26s")
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_ladh0"]
+script = ExtResource("9_en26s")
+nivel = 7
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_mx5cu"]
+script = ExtResource("9_en26s")
+nivel = 14
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_8t7k8"]
+script = ExtResource("9_en26s")
+nivel = 21
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_h2pjv"]
+script = ExtResource("9_en26s")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_dmtds"]
+script = ExtResource("9_en26s")
+nivel = 35
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_hnjy2"]
+script = ExtResource("9_en26s")
+nivel = 42
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_a4rj7"]
+script = ExtResource("9_en26s")
+nivel = 49
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_fo0pb"]
+script = ExtResource("9_en26s")
+nivel = 56
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_mp3ed"]
+script = ExtResource("9_en26s")
+nivel = 63
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_jm2pe"]
+script = ExtResource("9_en26s")
+nivel = 70
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_0huns"]
+script = ExtResource("9_en26s")
+nivel = 77
+moveID = 467
+
+[sub_resource type="Resource" id="Resource_3yya3"]
+script = ExtResource("9_en26s")
+nivel = 84
+moveID = 194
+
+[resource]
+script = ExtResource("10_epdmh")
+id = 487
+baseHP = 150
+baseAttack = 100
+baseDefense = 120
+baseSpeed = 90
+baseSpAttack = 100
+baseSpDefense = 120
+types = Array[int]([8, 17])
+catchRate = 3
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 140])
+categoryName = "Renegade"
+speciesName = "Giratina"
+cryID = ExtResource("3_cqnmc")
+natDexNum = 487
+height = 4.5
+weight = 750.0
+description = "This Pokémon is said to live in a world
+on the reverse side of ours, where common
+knowledge is distorted and strange.
+It was banished for its violence."
+bodyColor = 4
+frontNormal = ExtResource("6_klgbe")
+frontShiny = ExtResource("7_4gljf")
+backNormal = ExtResource("1_t7wfi")
+backShiny = ExtResource("2_2mn8p")
+icon = ExtResource("8_11tx7")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_en26s")]([SubResource("Resource_f54tn"), SubResource("Resource_64mfn"), SubResource("Resource_ladh0"), SubResource("Resource_mx5cu"), SubResource("Resource_8t7k8"), SubResource("Resource_h2pjv"), SubResource("Resource_dmtds"), SubResource("Resource_hnjy2"), SubResource("Resource_a4rj7"), SubResource("Resource_fo0pb"), SubResource("Resource_mp3ed"), SubResource("Resource_jm2pe"), SubResource("Resource_0huns"), SubResource("Resource_3yya3")])
+formSpeciesIDTable = Array[int]([487, 1071])
+formChangeTable = Array[ExtResource("5_v3igv")]([SubResource("Resource_bf3lk"), SubResource("Resource_krp5r"), SubResource("Resource_v77cf")])
+isRestrictedLegendary = true
+isFrontierBanned = true

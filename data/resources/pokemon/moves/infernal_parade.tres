@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b1jpyvpios4pr"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5pxlt"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qwv14"]
+
+[sub_resource type="Resource" id="Resource_ppdt3"]
+script = ExtResource("1_5pxlt")
+moveEffect = 3
+chance = 30
+
+[resource]
+script = ExtResource("2_qwv14")
+id = 772
+moveName = "Infernal Parade"
+description = "Hurts a foe harder if it has
+an ailment. May leave a burn."
+effect = 100
+type = 8
+category = 2
+power = 65
+pp = 15
+argStatus = 255
+additionalEffects = Array[ExtResource("1_5pxlt")]([SubResource("Resource_ppdt3")])

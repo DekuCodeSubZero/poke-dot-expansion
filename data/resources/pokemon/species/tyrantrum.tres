@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lud1bpp6y3pb"]
+
+[ext_resource type="Texture2D" uid="uid://bc4rfaqn0eih6" path="res://graphics/pokemon/tyrantrum/back.png" id="1_g82wd"]
+[ext_resource type="Texture2D" uid="uid://delfsexqgp880" path="res://graphics/pokemon/tyrantrum/back_shiny.png" id="2_27x55"]
+[ext_resource type="AudioStream" uid="uid://2id4dxvmp121" path="res://sfx/se/cries/tyrantrum.wav" id="3_6fhjk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r1lqb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cd21x"]
+[ext_resource type="Texture2D" uid="uid://bgpkeeca7kblw" path="res://graphics/pokemon/tyrantrum/front.png" id="6_ow0q6"]
+[ext_resource type="Texture2D" uid="uid://cee63xuy0cveu" path="res://graphics/pokemon/tyrantrum/front_shiny.png" id="7_priap"]
+[ext_resource type="Texture2D" uid="uid://4r8td437oq20" path="res://graphics/pokemon/tyrantrum/icon.png" id="8_md3qp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_04okn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hscvf"]
+
+[sub_resource type="Resource" id="Resource_p5145"]
+script = ExtResource("9_04okn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qbn60"]
+script = ExtResource("9_04okn")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_hhdah"]
+script = ExtResource("9_04okn")
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_3rrd5"]
+script = ExtResource("9_04okn")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_x7nkx"]
+script = ExtResource("9_04okn")
+nivel = 12
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_0box3"]
+script = ExtResource("9_04okn")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_himdy"]
+script = ExtResource("9_04okn")
+nivel = 20
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_484xj"]
+script = ExtResource("9_04okn")
+nivel = 24
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_jascm"]
+script = ExtResource("9_04okn")
+nivel = 28
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_eyhfn"]
+script = ExtResource("9_04okn")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_e4lo4"]
+script = ExtResource("9_04okn")
+nivel = 36
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_eiprn"]
+script = ExtResource("9_04okn")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_ty8dm"]
+script = ExtResource("9_04okn")
+nivel = 48
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_7pb7c"]
+script = ExtResource("9_04okn")
+nivel = 54
+moveID = 32
+
+[sub_resource type="Resource" id="Resource_4wdj6"]
+script = ExtResource("9_04okn")
+nivel = 60
+moveID = 416
+
+[sub_resource type="Resource" id="Resource_kg88y"]
+script = ExtResource("9_04okn")
+nivel = 66
+moveID = 457
+
+[resource]
+script = ExtResource("10_hscvf")
+id = 697
+baseHP = 82
+baseAttack = 121
+baseDefense = 119
+baseSpeed = 71
+baseSpAttack = 69
+baseSpDefense = 59
+types = Array[int]([6, 17])
+catchRate = 45
+expYield = 182
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([173, 0, 69])
+categoryName = "Despot"
+speciesName = "Tyrantrum"
+cryID = ExtResource("3_6fhjk")
+natDexNum = 697
+height = 2.5
+weight = 270.0
+description = "Thanks to its gargantuan jaws, which could
+shred thick metal plates as if they were
+paper, it was invincible in the ancient
+world it once inhabited."
+frontNormal = ExtResource("6_ow0q6")
+frontShiny = ExtResource("7_priap")
+backNormal = ExtResource("1_g82wd")
+backShiny = ExtResource("2_27x55")
+icon = ExtResource("8_md3qp")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_04okn")]([SubResource("Resource_p5145"), SubResource("Resource_qbn60"), SubResource("Resource_hhdah"), SubResource("Resource_3rrd5"), SubResource("Resource_x7nkx"), SubResource("Resource_0box3"), SubResource("Resource_himdy"), SubResource("Resource_484xj"), SubResource("Resource_jascm"), SubResource("Resource_eyhfn"), SubResource("Resource_e4lo4"), SubResource("Resource_eiprn"), SubResource("Resource_ty8dm"), SubResource("Resource_7pb7c"), SubResource("Resource_4wdj6"), SubResource("Resource_kg88y")])

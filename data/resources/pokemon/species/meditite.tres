@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dpqui2brfor1r"]
+
+[ext_resource type="Texture2D" uid="uid://1nurb10r252c" path="res://graphics/pokemon/meditite/back.png" id="1_ikiwx"]
+[ext_resource type="Texture2D" uid="uid://bkscvx3omql7a" path="res://graphics/pokemon/meditite/back_shiny.png" id="2_qa8ck"]
+[ext_resource type="AudioStream" uid="uid://d3no1ufvm67ho" path="res://sfx/se/cries/meditite.wav" id="3_77kgi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8u1qi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ls6pq"]
+[ext_resource type="Texture2D" uid="uid://6ca8eygsctkq" path="res://graphics/pokemon/meditite/front.png" id="6_7woaa"]
+[ext_resource type="Texture2D" uid="uid://yikgaynsfvmr" path="res://graphics/pokemon/meditite/front_shiny.png" id="7_68d5h"]
+[ext_resource type="Texture2D" uid="uid://cbkxj0ushv6ds" path="res://graphics/pokemon/meditite/icon.png" id="8_o12gq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qj3t0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xjq00"]
+
+[sub_resource type="Resource" id="Resource_l4wgt"]
+script = ExtResource("4_8u1qi")
+metodo = 1
+param = 37
+especieDestino = 308
+
+[sub_resource type="Resource" id="Resource_hoftd"]
+script = ExtResource("9_qj3t0")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_2pngv"]
+script = ExtResource("9_qj3t0")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_he16l"]
+script = ExtResource("9_qj3t0")
+nivel = 9
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_6q7v0"]
+script = ExtResource("9_qj3t0")
+nivel = 12
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_e1i07"]
+script = ExtResource("9_qj3t0")
+nivel = 15
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_d5opr"]
+script = ExtResource("9_qj3t0")
+nivel = 17
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_133io"]
+script = ExtResource("9_qj3t0")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_dj5pg"]
+script = ExtResource("9_qj3t0")
+nivel = 23
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_unevy"]
+script = ExtResource("9_qj3t0")
+nivel = 25
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_dtm3v"]
+script = ExtResource("9_qj3t0")
+nivel = 28
+moveID = 136
+
+[sub_resource type="Resource" id="Resource_57nwp"]
+script = ExtResource("9_qj3t0")
+nivel = 31
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_8xw14"]
+script = ExtResource("9_qj3t0")
+nivel = 33
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_6ehmh"]
+script = ExtResource("9_qj3t0")
+nivel = 36
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_fv7t5"]
+script = ExtResource("9_qj3t0")
+nivel = 39
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_gb62v"]
+script = ExtResource("9_qj3t0")
+nivel = 41
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_fdpm5"]
+script = ExtResource("9_qj3t0")
+nivel = 44
+moveID = 68
+
+[resource]
+script = ExtResource("10_xjq00")
+id = 307
+baseHP = 30
+baseAttack = 40
+baseDefense = 55
+baseSpeed = 60
+baseSpAttack = 40
+baseSpDefense = 55
+types = Array[int]([2, 15])
+catchRate = 180
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([74, 0, 140])
+categoryName = "Meditate"
+speciesName = "Meditite"
+cryID = ExtResource("3_77kgi")
+natDexNum = 307
+height = 0.6
+weight = 11.2
+description = "It continually meditates for hours every
+day. As a result of rigorous and dedicated
+yoga training, it has tempered its
+spiritual power so much it can fly."
+bodyColor = 1
+frontNormal = ExtResource("6_7woaa")
+frontShiny = ExtResource("7_68d5h")
+backNormal = ExtResource("1_ikiwx")
+backShiny = ExtResource("2_qa8ck")
+icon = ExtResource("8_o12gq")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_qj3t0")]([SubResource("Resource_hoftd"), SubResource("Resource_2pngv"), SubResource("Resource_he16l"), SubResource("Resource_6q7v0"), SubResource("Resource_e1i07"), SubResource("Resource_d5opr"), SubResource("Resource_133io"), SubResource("Resource_dj5pg"), SubResource("Resource_unevy"), SubResource("Resource_dtm3v"), SubResource("Resource_57nwp"), SubResource("Resource_8xw14"), SubResource("Resource_6ehmh"), SubResource("Resource_fv7t5"), SubResource("Resource_gb62v"), SubResource("Resource_fdpm5")])
+evolutions = Array[ExtResource("4_8u1qi")]([SubResource("Resource_l4wgt")])

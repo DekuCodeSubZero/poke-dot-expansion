@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bu3y6ffhg5h8x"]
+
+[ext_resource type="Texture2D" uid="uid://f8rrrut8753j" path="res://graphics/pokemon/burmy/back.png" id="1_1verw"]
+[ext_resource type="Texture2D" uid="uid://kpyj1mc7yc5a" path="res://graphics/pokemon/burmy/back_shiny.png" id="2_4gnij"]
+[ext_resource type="AudioStream" uid="uid://bdbritguqqnet" path="res://sfx/se/cries/burmy.wav" id="3_3rhf4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i6j6r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vebyo"]
+[ext_resource type="Texture2D" uid="uid://cvq4ou71c3b7y" path="res://graphics/pokemon/burmy/front.png" id="6_0s0sg"]
+[ext_resource type="Texture2D" uid="uid://cydw4aj40x6oc" path="res://graphics/pokemon/burmy/front_shiny.png" id="7_w7nj7"]
+[ext_resource type="Texture2D" uid="uid://bjoiyqy0aicrx" path="res://graphics/pokemon/burmy/icon.png" id="8_glkey"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_coon7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dq0og"]
+
+[sub_resource type="Resource" id="Resource_5j6f4"]
+script = ExtResource("4_i6j6r")
+metodo = 1
+param = 20
+especieDestino = 413
+
+[sub_resource type="Resource" id="Resource_spfg5"]
+script = ExtResource("4_i6j6r")
+metodo = 1
+param = 20
+especieDestino = 414
+
+[sub_resource type="Resource" id="Resource_7146m"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 412
+
+[sub_resource type="Resource" id="Resource_4haun"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 412
+
+[sub_resource type="Resource" id="Resource_6a6at"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 412
+
+[sub_resource type="Resource" id="Resource_p100g"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 412
+
+[sub_resource type="Resource" id="Resource_8igiw"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 412
+
+[sub_resource type="Resource" id="Resource_vjlnp"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 1057
+
+[sub_resource type="Resource" id="Resource_0bgx2"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 1057
+
+[sub_resource type="Resource" id="Resource_olvfr"]
+script = ExtResource("5_vebyo")
+metodo = 8
+especieDestino = 1058
+
+[sub_resource type="Resource" id="Resource_1cmmu"]
+script = ExtResource("9_coon7")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_p1nwe"]
+script = ExtResource("9_coon7")
+nivel = 10
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_s1jyu"]
+script = ExtResource("9_coon7")
+nivel = 15
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_hepaj"]
+script = ExtResource("9_coon7")
+nivel = 20
+moveID = 81
+
+[resource]
+script = ExtResource("10_dq0og")
+id = 412
+baseHP = 40
+baseAttack = 29
+baseDefense = 45
+baseSpeed = 36
+baseSpAttack = 29
+baseSpDefense = 45
+types = Array[int]([7, 7])
+catchRate = 120
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([61, 0, 142])
+categoryName = "Bagworm"
+speciesName = "Burmy"
+cryID = ExtResource("3_3rhf4")
+natDexNum = 412
+height = 0.2
+weight = 3.4
+description = "If its cloak is even slightly damaged, it
+will immediately repair it with whatever is
+near at hand. The Pokémon within the cloak
+is scrawny and vulnerable to the cold."
+bodyColor = 3
+frontNormal = ExtResource("6_0s0sg")
+frontShiny = ExtResource("7_w7nj7")
+backNormal = ExtResource("1_1verw")
+backShiny = ExtResource("2_4gnij")
+icon = ExtResource("8_glkey")
+frontPicYOffset = 13
+backPicYOffset = 6
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_coon7")]([SubResource("Resource_1cmmu"), SubResource("Resource_p1nwe"), SubResource("Resource_s1jyu"), SubResource("Resource_hepaj")])
+evolutions = Array[ExtResource("4_i6j6r")]([SubResource("Resource_5j6f4"), SubResource("Resource_spfg5")])
+formSpeciesIDTable = Array[int]([412, 1057, 1058])
+formChangeTable = Array[ExtResource("5_vebyo")]([SubResource("Resource_7146m"), SubResource("Resource_4haun"), SubResource("Resource_6a6at"), SubResource("Resource_p100g"), SubResource("Resource_8igiw"), SubResource("Resource_vjlnp"), SubResource("Resource_0bgx2"), SubResource("Resource_olvfr")])

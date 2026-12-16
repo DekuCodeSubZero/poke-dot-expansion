@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://845dha2cwd4t"]
+
+[ext_resource type="Texture2D" uid="uid://dccj23lsnt6jp" path="res://graphics/pokemon/pansear/back.png" id="1_lsr5j"]
+[ext_resource type="Texture2D" uid="uid://dodxi7n3lgd6l" path="res://graphics/pokemon/pansear/back_shiny.png" id="2_gkr8a"]
+[ext_resource type="AudioStream" uid="uid://dumwyiiekk5uf" path="res://sfx/se/cries/pansear.wav" id="3_dbk7b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p15gf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1t4ih"]
+[ext_resource type="Texture2D" uid="uid://duwollonu0qp" path="res://graphics/pokemon/pansear/front.png" id="6_qmpry"]
+[ext_resource type="Texture2D" uid="uid://uojkl202n1x4" path="res://graphics/pokemon/pansear/front_shiny.png" id="7_wep8o"]
+[ext_resource type="Texture2D" uid="uid://hqd26yqdhtga" path="res://graphics/pokemon/pansear/icon.png" id="8_v6vag"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3s3ii"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o5br4"]
+
+[sub_resource type="Resource" id="Resource_m7x0v"]
+script = ExtResource("4_p15gf")
+metodo = 3
+param = 211
+especieDestino = 514
+
+[sub_resource type="Resource" id="Resource_ohefg"]
+script = ExtResource("9_3s3ii")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_aavav"]
+script = ExtResource("9_3s3ii")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_rpshy"]
+script = ExtResource("9_3s3ii")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_udjl7"]
+script = ExtResource("9_3s3ii")
+nivel = 7
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_ecjun"]
+script = ExtResource("9_3s3ii")
+nivel = 10
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_k5ipm"]
+script = ExtResource("9_3s3ii")
+nivel = 13
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_bq16l"]
+script = ExtResource("9_3s3ii")
+nivel = 16
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_3bknh"]
+script = ExtResource("9_3s3ii")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_x0h00"]
+script = ExtResource("9_3s3ii")
+nivel = 22
+moveID = 481
+
+[sub_resource type="Resource" id="Resource_6rv7c"]
+script = ExtResource("9_3s3ii")
+nivel = 25
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_0720b"]
+script = ExtResource("9_3s3ii")
+nivel = 28
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_ox3gq"]
+script = ExtResource("9_3s3ii")
+nivel = 31
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_0doni"]
+script = ExtResource("9_3s3ii")
+nivel = 34
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_f11qq"]
+script = ExtResource("9_3s3ii")
+nivel = 37
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_5gyo3"]
+script = ExtResource("9_3s3ii")
+nivel = 40
+moveID = 363
+
+[sub_resource type="Resource" id="Resource_oj1re"]
+script = ExtResource("9_3s3ii")
+nivel = 43
+moveID = 242
+
+[resource]
+script = ExtResource("10_o5br4")
+id = 513
+baseHP = 50
+baseAttack = 53
+baseDefense = 48
+baseSpeed = 64
+baseSpAttack = 53
+baseSpDefense = 48
+types = Array[int]([11, 11])
+catchRate = 190
+expYield = 63
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 0, 66])
+categoryName = "High Temp"
+speciesName = "Pansear"
+cryID = ExtResource("3_dbk7b")
+natDexNum = 513
+height = 0.6
+weight = 11.0
+description = "The fire within the tuft on its head can
+reach up to 600ºF. Very intelligent,
+it roasts berries before eating them.
+It likes to help people."
+frontNormal = ExtResource("6_qmpry")
+frontShiny = ExtResource("7_wep8o")
+backNormal = ExtResource("1_lsr5j")
+backShiny = ExtResource("2_gkr8a")
+icon = ExtResource("8_v6vag")
+frontPicYOffset = 11
+backPicYOffset = 10
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_3s3ii")]([SubResource("Resource_ohefg"), SubResource("Resource_aavav"), SubResource("Resource_rpshy"), SubResource("Resource_udjl7"), SubResource("Resource_ecjun"), SubResource("Resource_k5ipm"), SubResource("Resource_bq16l"), SubResource("Resource_3bknh"), SubResource("Resource_x0h00"), SubResource("Resource_6rv7c"), SubResource("Resource_0720b"), SubResource("Resource_ox3gq"), SubResource("Resource_0doni"), SubResource("Resource_f11qq"), SubResource("Resource_5gyo3"), SubResource("Resource_oj1re")])
+evolutions = Array[ExtResource("4_p15gf")]([SubResource("Resource_m7x0v")])

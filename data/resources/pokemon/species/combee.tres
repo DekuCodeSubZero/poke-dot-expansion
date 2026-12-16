@@ -1,0 +1,73 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpgmxalu510bc"]
+
+[ext_resource type="Texture2D" uid="uid://p381hyrbx12g" path="res://graphics/pokemon/combee/back.png" id="1_tjmmx"]
+[ext_resource type="Texture2D" uid="uid://hqne6x6w3fjb" path="res://graphics/pokemon/combee/back_shiny.png" id="2_tsi05"]
+[ext_resource type="AudioStream" uid="uid://cll6s44g81k5c" path="res://sfx/se/cries/combee.wav" id="3_qr0gk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r4hr7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q0lek"]
+[ext_resource type="Texture2D" uid="uid://518ot7sn6m4" path="res://graphics/pokemon/combee/front.png" id="6_j44ao"]
+[ext_resource type="Texture2D" uid="uid://bfdj0kyl8viv3" path="res://graphics/pokemon/combee/front_shiny.png" id="7_obmj2"]
+[ext_resource type="Texture2D" uid="uid://y2ind40uhg5a" path="res://graphics/pokemon/combee/icon.png" id="8_epd0q"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v8rsp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_a5b3t"]
+
+[sub_resource type="Resource" id="Resource_pke1o"]
+script = ExtResource("4_r4hr7")
+metodo = 1
+param = 21
+especieDestino = 416
+
+[sub_resource type="Resource" id="Resource_bet7c"]
+script = ExtResource("9_v8rsp")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_nk0sp"]
+script = ExtResource("9_v8rsp")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_wfx83"]
+script = ExtResource("9_v8rsp")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_qspm3"]
+script = ExtResource("9_v8rsp")
+moveID = 522
+
+[resource]
+script = ExtResource("10_a5b3t")
+id = 415
+baseHP = 30
+baseAttack = 30
+baseDefense = 42
+baseSpeed = 70
+baseSpAttack = 30
+baseSpDefense = 42
+types = Array[int]([7, 3])
+catchRate = 120
+evYieldSpeed = 1
+itemCommon = 153
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([118, 0, 55])
+categoryName = "Tiny Bee"
+speciesName = "Combee"
+cryID = ExtResource("3_qr0gk")
+natDexNum = 415
+height = 0.3
+weight = 5.5
+description = "A Pokémon formed by three others.
+It constantly gathers honey from flowers
+to please Vespiquen. At night, they
+cluster to form a beehive and sleep."
+bodyColor = 2
+frontNormal = ExtResource("6_j44ao")
+frontShiny = ExtResource("7_obmj2")
+backNormal = ExtResource("1_tjmmx")
+backShiny = ExtResource("2_tsi05")
+icon = ExtResource("8_epd0q")
+frontPicYOffset = 16
+backPicYOffset = 22
+enemyMonElevation = 15
+levelUpLearnset = Array[ExtResource("9_v8rsp")]([SubResource("Resource_bet7c"), SubResource("Resource_nk0sp"), SubResource("Resource_wfx83"), SubResource("Resource_qspm3")])
+evolutions = Array[ExtResource("4_r4hr7")]([SubResource("Resource_pke1o")])

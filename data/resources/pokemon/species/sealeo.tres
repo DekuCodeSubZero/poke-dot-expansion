@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3iarqsox6s7h"]
+
+[ext_resource type="Texture2D" uid="uid://dfkncmcyi7cxk" path="res://graphics/pokemon/sealeo/back.png" id="1_hntxp"]
+[ext_resource type="Texture2D" uid="uid://5dm01daf1bbo" path="res://graphics/pokemon/sealeo/back_shiny.png" id="2_d03em"]
+[ext_resource type="AudioStream" uid="uid://82bdfj82wsxx" path="res://sfx/se/cries/sealeo.wav" id="3_qejut"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m0700"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uq47b"]
+[ext_resource type="Texture2D" uid="uid://co0mofkn1ao4p" path="res://graphics/pokemon/sealeo/front.png" id="6_x7h0o"]
+[ext_resource type="Texture2D" uid="uid://dutnnq6blfq03" path="res://graphics/pokemon/sealeo/front_shiny.png" id="7_k6ilt"]
+[ext_resource type="Texture2D" uid="uid://d4mxaa8plk3q2" path="res://graphics/pokemon/sealeo/icon.png" id="8_exqj2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1hrnp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lk5dk"]
+
+[sub_resource type="Resource" id="Resource_ypu7l"]
+script = ExtResource("4_m0700")
+metodo = 1
+param = 44
+especieDestino = 365
+
+[sub_resource type="Resource" id="Resource_rikqf"]
+script = ExtResource("9_1hrnp")
+nivel = 0
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_88mib"]
+script = ExtResource("9_1hrnp")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_pdn8q"]
+script = ExtResource("9_1hrnp")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_8wrnn"]
+script = ExtResource("9_1hrnp")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_kskyy"]
+script = ExtResource("9_1hrnp")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_esr83"]
+script = ExtResource("9_1hrnp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_a554k"]
+script = ExtResource("9_1hrnp")
+nivel = 12
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_krlln"]
+script = ExtResource("9_1hrnp")
+nivel = 16
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_67q42"]
+script = ExtResource("9_1hrnp")
+nivel = 20
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_xwd3a"]
+script = ExtResource("9_1hrnp")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_x5i2c"]
+script = ExtResource("9_1hrnp")
+nivel = 28
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_r6uqe"]
+script = ExtResource("9_1hrnp")
+nivel = 35
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_q1gic"]
+script = ExtResource("9_1hrnp")
+nivel = 40
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_kw2u4"]
+script = ExtResource("9_1hrnp")
+nivel = 46
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_kypq5"]
+script = ExtResource("9_1hrnp")
+nivel = 52
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_qeat6"]
+script = ExtResource("9_1hrnp")
+nivel = 58
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_ypnle"]
+script = ExtResource("9_1hrnp")
+nivel = 64
+moveID = 329
+
+[resource]
+script = ExtResource("10_lk5dk")
+id = 364
+baseHP = 90
+baseAttack = 60
+baseDefense = 70
+baseSpeed = 45
+baseSpAttack = 75
+baseSpDefense = 70
+types = Array[int]([16, 12])
+catchRate = 120
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([47, 115, 12])
+categoryName = "Ball Roll"
+speciesName = "Sealeo"
+cryID = ExtResource("3_qejut")
+natDexNum = 364
+height = 1.1
+weight = 87.6
+description = "Sealeo live in herds on ice floes. Using its
+powerful flippers, it shatters ice.
+It dives into the sea to hunt prey five
+times a day."
+bodyColor = 1
+frontNormal = ExtResource("6_x7h0o")
+frontShiny = ExtResource("7_k6ilt")
+backNormal = ExtResource("1_hntxp")
+backShiny = ExtResource("2_d03em")
+icon = ExtResource("8_exqj2")
+frontPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_1hrnp")]([SubResource("Resource_rikqf"), SubResource("Resource_88mib"), SubResource("Resource_pdn8q"), SubResource("Resource_8wrnn"), SubResource("Resource_kskyy"), SubResource("Resource_esr83"), SubResource("Resource_a554k"), SubResource("Resource_krlln"), SubResource("Resource_67q42"), SubResource("Resource_xwd3a"), SubResource("Resource_x5i2c"), SubResource("Resource_r6uqe"), SubResource("Resource_q1gic"), SubResource("Resource_kw2u4"), SubResource("Resource_kypq5"), SubResource("Resource_qeat6"), SubResource("Resource_ypnle")])
+evolutions = Array[ExtResource("4_m0700")]([SubResource("Resource_ypu7l")])

@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cu5nyt31iiygk"]
+
+[ext_resource type="Texture2D" uid="uid://dac72da50070t" path="res://graphics/pokemon/krokorok/back.png" id="1_k1mou"]
+[ext_resource type="Texture2D" uid="uid://bd2syqltjvx8d" path="res://graphics/pokemon/krokorok/back_shiny.png" id="2_mxohy"]
+[ext_resource type="AudioStream" uid="uid://d2nfe6n27ubhp" path="res://sfx/se/cries/krokorok.wav" id="3_pxi3n"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_26d5n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d12qp"]
+[ext_resource type="Texture2D" uid="uid://dljkjxta1rp4j" path="res://graphics/pokemon/krokorok/front.png" id="6_6kiwm"]
+[ext_resource type="Texture2D" uid="uid://bk3mch0mtrxc0" path="res://graphics/pokemon/krokorok/front_shiny.png" id="7_vimsy"]
+[ext_resource type="Texture2D" uid="uid://bmsj5ccyh04by" path="res://graphics/pokemon/krokorok/icon.png" id="8_05up6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oxr2o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rdpkc"]
+
+[sub_resource type="Resource" id="Resource_2ekim"]
+script = ExtResource("4_26d5n")
+metodo = 1
+param = 40
+especieDestino = 553
+
+[sub_resource type="Resource" id="Resource_6rx1o"]
+script = ExtResource("9_oxr2o")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_fu5e5"]
+script = ExtResource("9_oxr2o")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cam2g"]
+script = ExtResource("9_oxr2o")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_48x3c"]
+script = ExtResource("9_oxr2o")
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_i7qrf"]
+script = ExtResource("9_oxr2o")
+nivel = 9
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_hhhqe"]
+script = ExtResource("9_oxr2o")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_prk5j"]
+script = ExtResource("9_oxr2o")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_57uos"]
+script = ExtResource("9_oxr2o")
+nivel = 18
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_kw3ns"]
+script = ExtResource("9_oxr2o")
+nivel = 21
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_gd6rq"]
+script = ExtResource("9_oxr2o")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_yr8sv"]
+script = ExtResource("9_oxr2o")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ttmtu"]
+script = ExtResource("9_oxr2o")
+nivel = 32
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_j02f6"]
+script = ExtResource("9_oxr2o")
+nivel = 35
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_deb8u"]
+script = ExtResource("9_oxr2o")
+nivel = 42
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_nrcwf"]
+script = ExtResource("9_oxr2o")
+nivel = 47
+moveID = 37
+
+[resource]
+script = ExtResource("10_rdpkc")
+id = 552
+baseHP = 60
+baseAttack = 82
+baseDefense = 45
+baseSpeed = 74
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([5, 18])
+catchRate = 90
+expYield = 123
+evYieldAttack = 2
+itemRare = 440
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 153, 83])
+categoryName = "Desert Croc"
+speciesName = "Krokorok"
+cryID = ExtResource("3_pxi3n")
+natDexNum = 552
+height = 1.0
+weight = 33.4
+description = "They move in groups of a few individuals.
+Thanks to the special membrane covering
+its eyes, it can see its surroundings
+clearly, even in the dead of night."
+bodyColor = 5
+frontNormal = ExtResource("6_6kiwm")
+frontShiny = ExtResource("7_vimsy")
+backNormal = ExtResource("1_k1mou")
+backShiny = ExtResource("2_mxohy")
+icon = ExtResource("8_05up6")
+frontPicYOffset = 4
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_oxr2o")]([SubResource("Resource_6rx1o"), SubResource("Resource_fu5e5"), SubResource("Resource_cam2g"), SubResource("Resource_48x3c"), SubResource("Resource_i7qrf"), SubResource("Resource_hhhqe"), SubResource("Resource_prk5j"), SubResource("Resource_57uos"), SubResource("Resource_kw3ns"), SubResource("Resource_gd6rq"), SubResource("Resource_yr8sv"), SubResource("Resource_ttmtu"), SubResource("Resource_j02f6"), SubResource("Resource_deb8u"), SubResource("Resource_nrcwf")])
+evolutions = Array[ExtResource("4_26d5n")]([SubResource("Resource_2ekim")])

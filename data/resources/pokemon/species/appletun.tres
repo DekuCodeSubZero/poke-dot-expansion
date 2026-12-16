@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://upe5e6xmx23e"]
+
+[ext_resource type="Texture2D" uid="uid://e3rolrbil1y3" path="res://graphics/pokemon/appletun/back.png" id="1_4ie1j"]
+[ext_resource type="Texture2D" uid="uid://bw3c27fxxivbi" path="res://graphics/pokemon/appletun/back_shiny.png" id="2_pd6f4"]
+[ext_resource type="AudioStream" uid="uid://habip57pd32k" path="res://sfx/se/cries/appletun.wav" id="3_koou1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lumhn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xgit2"]
+[ext_resource type="Texture2D" uid="uid://bknhsao7mfmwa" path="res://graphics/pokemon/appletun/front.png" id="6_yh2mf"]
+[ext_resource type="Texture2D" uid="uid://nuu6pumf6f12" path="res://graphics/pokemon/appletun/front_shiny.png" id="7_icg23"]
+[ext_resource type="Texture2D" uid="uid://dtpsqht0l7ywq" path="res://graphics/pokemon/appletun/icon.png" id="8_bjmmf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pc1sh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5b6mi"]
+
+[sub_resource type="Resource" id="Resource_s7pni"]
+script = ExtResource("5_xgit2")
+metodo = 20
+especieDestino = 1511
+
+[sub_resource type="Resource" id="Resource_5uf4q"]
+script = ExtResource("5_xgit2")
+metodo = 5
+especieDestino = 842
+
+[sub_resource type="Resource" id="Resource_2vghc"]
+script = ExtResource("5_xgit2")
+metodo = 7
+especieDestino = 842
+
+[sub_resource type="Resource" id="Resource_nc53p"]
+script = ExtResource("9_pc1sh")
+nivel = 0
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_krg7g"]
+script = ExtResource("9_pc1sh")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_qkt76"]
+script = ExtResource("9_pc1sh")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_iq3hy"]
+script = ExtResource("9_pc1sh")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_l2shi"]
+script = ExtResource("9_pc1sh")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_15cxg"]
+script = ExtResource("9_pc1sh")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_tdv0p"]
+script = ExtResource("9_pc1sh")
+nivel = 4
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_6pnmk"]
+script = ExtResource("9_pc1sh")
+nivel = 8
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_d5sj1"]
+script = ExtResource("9_pc1sh")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_wbgka"]
+script = ExtResource("9_pc1sh")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_vw5xw"]
+script = ExtResource("9_pc1sh")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_xyrqq"]
+script = ExtResource("9_pc1sh")
+nivel = 24
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_1xuk2"]
+script = ExtResource("9_pc1sh")
+nivel = 28
+moveID = 715
+
+[sub_resource type="Resource" id="Resource_suwgi"]
+script = ExtResource("9_pc1sh")
+nivel = 32
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_fmmvm"]
+script = ExtResource("9_pc1sh")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_uqajm"]
+script = ExtResource("9_pc1sh")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_6t2ox"]
+script = ExtResource("9_pc1sh")
+nivel = 44
+moveID = 412
+
+[resource]
+script = ExtResource("10_5b6mi")
+id = 842
+baseHP = 110
+baseAttack = 85
+baseDefense = 80
+baseSpeed = 30
+baseSpAttack = 100
+baseSpDefense = 80
+types = Array[int]([13, 17])
+catchRate = 45
+expYield = 170
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([247, 82, 47])
+categoryName = "Apple Nectar"
+speciesName = "Appletun"
+cryID = ExtResource("3_koou1")
+natDexNum = 842
+height = 0.4
+weight = 13.0
+description = "Eating a sweet apple caused its evolution.
+A nectarous scent wafts from its body,
+luring in the bug Pokémon it preys on."
+bodyColor = 3
+frontNormal = ExtResource("6_yh2mf")
+frontShiny = ExtResource("7_icg23")
+backNormal = ExtResource("1_4ie1j")
+backShiny = ExtResource("2_pd6f4")
+icon = ExtResource("8_bjmmf")
+frontPicYOffset = 5
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_pc1sh")]([SubResource("Resource_nc53p"), SubResource("Resource_krg7g"), SubResource("Resource_qkt76"), SubResource("Resource_iq3hy"), SubResource("Resource_l2shi"), SubResource("Resource_15cxg"), SubResource("Resource_tdv0p"), SubResource("Resource_6pnmk"), SubResource("Resource_d5sj1"), SubResource("Resource_wbgka"), SubResource("Resource_vw5xw"), SubResource("Resource_xyrqq"), SubResource("Resource_1xuk2"), SubResource("Resource_suwgi"), SubResource("Resource_fmmvm"), SubResource("Resource_uqajm"), SubResource("Resource_6t2ox")])
+formSpeciesIDTable = Array[int]([842, 1511])
+formChangeTable = Array[ExtResource("5_xgit2")]([SubResource("Resource_s7pni"), SubResource("Resource_5uf4q"), SubResource("Resource_2vghc")])

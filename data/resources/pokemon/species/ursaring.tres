@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cyw37qmdemg7g"]
+
+[ext_resource type="Texture2D" uid="uid://bnpwgf8jvy1h1" path="res://graphics/pokemon/ursaring/back.png" id="1_vu7jk"]
+[ext_resource type="Texture2D" uid="uid://hisq3u7hf86n" path="res://graphics/pokemon/ursaring/back_shiny.png" id="2_ib7k8"]
+[ext_resource type="AudioStream" uid="uid://ul8bjyh8smp8" path="res://sfx/se/cries/ursaring.wav" id="3_64g5o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aybak"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3ur0h"]
+[ext_resource type="Texture2D" uid="uid://due0gs3wodq5t" path="res://graphics/pokemon/ursaring/front.png" id="6_i4y0r"]
+[ext_resource type="Texture2D" uid="uid://q7no66rttnb4" path="res://graphics/pokemon/ursaring/front_shiny.png" id="7_c6bew"]
+[ext_resource type="Texture2D" uid="uid://c480723lhleyn" path="res://graphics/pokemon/ursaring/icon.png" id="8_ntgcn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t2xe6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5ysey"]
+
+[sub_resource type="Resource" id="Resource_iqiqu"]
+script = ExtResource("4_aybak")
+metodo = 3
+param = 797
+especieDestino = 901
+
+[sub_resource type="Resource" id="Resource_t2b2w"]
+script = ExtResource("4_aybak")
+especieDestino = 1424
+
+[sub_resource type="Resource" id="Resource_f6hb7"]
+script = ExtResource("9_t2xe6")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_rdesx"]
+script = ExtResource("9_t2xe6")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ya3dy"]
+script = ExtResource("9_t2xe6")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_l6ilo"]
+script = ExtResource("9_t2xe6")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_2odl3"]
+script = ExtResource("9_t2xe6")
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_uyso6"]
+script = ExtResource("9_t2xe6")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_5hxse"]
+script = ExtResource("9_t2xe6")
+nivel = 13
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_mbtgk"]
+script = ExtResource("9_t2xe6")
+nivel = 17
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_kou2b"]
+script = ExtResource("9_t2xe6")
+nivel = 22
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_os2rh"]
+script = ExtResource("9_t2xe6")
+nivel = 25
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_m1sjd"]
+script = ExtResource("9_t2xe6")
+nivel = 29
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_bnx5n"]
+script = ExtResource("9_t2xe6")
+nivel = 35
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ewp42"]
+script = ExtResource("9_t2xe6")
+nivel = 41
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_x03tc"]
+script = ExtResource("9_t2xe6")
+nivel = 41
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_taiw4"]
+script = ExtResource("9_t2xe6")
+nivel = 48
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_okfrr"]
+script = ExtResource("9_t2xe6")
+nivel = 56
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_3m6ho"]
+script = ExtResource("9_t2xe6")
+nivel = 64
+moveID = 359
+
+[resource]
+script = ExtResource("10_5ysey")
+id = 217
+baseHP = 90
+baseAttack = 130
+baseDefense = 75
+baseSpeed = 55
+baseSpAttack = 75
+baseSpDefense = 75
+types = Array[int]([1, 1])
+catchRate = 60
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([62, 95, 127])
+categoryName = "Hibernator"
+speciesName = "Ursaring"
+cryID = ExtResource("3_64g5o")
+natDexNum = 217
+height = 1.8
+weight = 125.8
+description = "In forests, it is said that there are many
+streams and towering trees where an
+Ursaring gathers food. It walks through
+its forest collecting food every day."
+bodyColor = 5
+frontNormal = ExtResource("6_i4y0r")
+frontShiny = ExtResource("7_c6bew")
+backNormal = ExtResource("1_vu7jk")
+backShiny = ExtResource("2_ib7k8")
+icon = ExtResource("8_ntgcn")
+levelUpLearnset = Array[ExtResource("9_t2xe6")]([SubResource("Resource_f6hb7"), SubResource("Resource_rdesx"), SubResource("Resource_ya3dy"), SubResource("Resource_l6ilo"), SubResource("Resource_2odl3"), SubResource("Resource_uyso6"), SubResource("Resource_5hxse"), SubResource("Resource_mbtgk"), SubResource("Resource_kou2b"), SubResource("Resource_os2rh"), SubResource("Resource_m1sjd"), SubResource("Resource_bnx5n"), SubResource("Resource_ewp42"), SubResource("Resource_x03tc"), SubResource("Resource_taiw4"), SubResource("Resource_okfrr"), SubResource("Resource_3m6ho")])
+evolutions = Array[ExtResource("4_aybak")]([SubResource("Resource_iqiqu"), SubResource("Resource_t2b2w")])

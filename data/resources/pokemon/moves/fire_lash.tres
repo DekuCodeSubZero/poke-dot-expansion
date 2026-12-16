@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bdshwmhygtr2x"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_u0iey"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4eq2m"]
+
+[sub_resource type="Resource" id="Resource_42ulc"]
+script = ExtResource("1_u0iey")
+moveEffect = 16
+chance = 100
+stageDef = -1
+
+[resource]
+script = ExtResource("2_4eq2m")
+id = 643
+moveName = "Fire Lash"
+description = "Whips the foe with fire
+lowering its Defense."
+type = 11
+power = 90
+pp = 15
+makesContact = true
+additionalEffects = Array[ExtResource("1_u0iey")]([SubResource("Resource_42ulc")])

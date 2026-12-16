@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c2i2at2o12w5x"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nrolu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vsyky"]
+
+[sub_resource type="Resource" id="Resource_px6vr"]
+script = ExtResource("1_nrolu")
+moveEffect = 15
+stageAtk = 1
+stageAccuracy = 1
+
+[resource]
+script = ExtResource("2_vsyky")
+id = 468
+moveName = "Hone Claws"
+description = "Sharpens its claws to raise
+Attack and Accuracy."
+effect = 2
+type = 18
+category = 3
+accuracy = 0
+target = 5
+pp = 15
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_nrolu")]([SubResource("Resource_px6vr")])

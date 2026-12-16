@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdxu4a6o25gny"]
+
+[ext_resource type="Texture2D" uid="uid://cjtvkd3wc3qif" path="res://graphics/pokemon/zacian/back.png" id="1_fl7a4"]
+[ext_resource type="Texture2D" uid="uid://clpwy7ti3hcvs" path="res://graphics/pokemon/zacian/back_shiny.png" id="2_3xma1"]
+[ext_resource type="AudioStream" uid="uid://dt6fnj41tnoyn" path="res://sfx/se/cries/zacian_crowned.wav" id="3_uundy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gmcbe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4oqhs"]
+[ext_resource type="Texture2D" uid="uid://cwtnrn84r2ypj" path="res://graphics/pokemon/zacian/front.png" id="6_ra1ua"]
+[ext_resource type="Texture2D" uid="uid://dj43lbmp44fmd" path="res://graphics/pokemon/zacian/front_shiny.png" id="7_nejxb"]
+[ext_resource type="Texture2D" uid="uid://8nkbg78dt8w7" path="res://graphics/pokemon/zacian/icon.png" id="8_aqgd6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1qwrp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u8rgw"]
+
+[sub_resource type="Resource" id="Resource_prrrc"]
+script = ExtResource("5_4oqhs")
+metodo = 6
+especieDestino = 1227
+item = 288
+move = 442
+moveNuevo = 709
+
+[sub_resource type="Resource" id="Resource_m2yu7"]
+script = ExtResource("5_4oqhs")
+metodo = 7
+especieDestino = 888
+item = 288
+move = 709
+moveNuevo = 442
+
+[sub_resource type="Resource" id="Resource_b58hl"]
+script = ExtResource("9_1qwrp")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_alk2o"]
+script = ExtResource("9_1qwrp")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_2titj"]
+script = ExtResource("9_1qwrp")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_1v55t"]
+script = ExtResource("9_1qwrp")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_6t1xs"]
+script = ExtResource("9_1qwrp")
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_c1nkm"]
+script = ExtResource("9_1qwrp")
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_5tig0"]
+script = ExtResource("9_1qwrp")
+nivel = 11
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_i71on"]
+script = ExtResource("9_1qwrp")
+nivel = 22
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_2nwlk"]
+script = ExtResource("9_1qwrp")
+nivel = 33
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_kfep1"]
+script = ExtResource("9_1qwrp")
+nivel = 44
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_puur5"]
+script = ExtResource("9_1qwrp")
+nivel = 55
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_67bdv"]
+script = ExtResource("9_1qwrp")
+nivel = 66
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_cbsxl"]
+script = ExtResource("9_1qwrp")
+nivel = 77
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_ixav5"]
+script = ExtResource("9_1qwrp")
+nivel = 88
+moveID = 416
+
+[resource]
+script = ExtResource("10_u8rgw")
+id = 1227
+baseHP = 92
+baseDefense = 115
+baseSpeed = 148
+baseSpAttack = 80
+baseSpDefense = 115
+types = Array[int]([19, 9])
+catchRate = 10
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([234, 0, 0])
+categoryName = "Warrior"
+speciesName = "Zacian"
+cryID = ExtResource("3_uundy")
+natDexNum = 888
+height = 2.8
+weight = 355.0
+description = "Able to cut down anything with a
+single strike, it became known as the
+Fairy King's Sword, and it inspired
+awe in friend and foe alike."
+bodyColor = 1
+frontNormal = ExtResource("6_ra1ua")
+frontShiny = ExtResource("7_nejxb")
+backNormal = ExtResource("1_fl7a4")
+backShiny = ExtResource("2_3xma1")
+icon = ExtResource("8_aqgd6")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_1qwrp")]([SubResource("Resource_b58hl"), SubResource("Resource_alk2o"), SubResource("Resource_2titj"), SubResource("Resource_1v55t"), SubResource("Resource_6t1xs"), SubResource("Resource_c1nkm"), SubResource("Resource_5tig0"), SubResource("Resource_i71on"), SubResource("Resource_2nwlk"), SubResource("Resource_kfep1"), SubResource("Resource_puur5"), SubResource("Resource_67bdv"), SubResource("Resource_cbsxl"), SubResource("Resource_ixav5")])
+formSpeciesIDTable = Array[int]([888, 1227])
+formChangeTable = Array[ExtResource("5_4oqhs")]([SubResource("Resource_prrrc"), SubResource("Resource_m2yu7")])
+isRestrictedLegendary = true
+isFrontierBanned = true
+isDynamaxBanned = true

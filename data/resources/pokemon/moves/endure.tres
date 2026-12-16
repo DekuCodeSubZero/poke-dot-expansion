@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cyfafs4yhum4k"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_m71hl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7glb8"]
+
+[sub_resource type="Resource" id="Resource_ei0ff"]
+script = ExtResource("1_m71hl")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_7glb8")
+id = 203
+moveName = "Endure"
+description = "Endures any attack for
+1 turn, leaving at least 1 HP."
+effect = 63
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 1
+priority = 4
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_m71hl")]([SubResource("Resource_ei0ff")])

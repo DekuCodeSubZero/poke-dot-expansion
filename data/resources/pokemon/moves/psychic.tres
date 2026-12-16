@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://7upka0xlfkl3"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wqmuk"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r1g4p"]
+
+[sub_resource type="Resource" id="Resource_6v5gs"]
+script = ExtResource("1_wqmuk")
+moveEffect = 16
+chance = 10
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_r1g4p")
+id = 94
+moveName = "Psychic"
+description = "A powerful psychic attack
+that may lower Sp. Def."
+type = 15
+category = 2
+power = 90
+pp = 10
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_wqmuk")]([SubResource("Resource_6v5gs")])

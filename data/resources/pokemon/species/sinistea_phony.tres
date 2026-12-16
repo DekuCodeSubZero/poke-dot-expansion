@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://27wxsuh6wyc3"]
+
+[ext_resource type="Texture2D" uid="uid://b744m4trbku4e" path="res://graphics/pokemon/sinistea/back.png" id="1_l5cx1"]
+[ext_resource type="Texture2D" uid="uid://ccf12xit3u2il" path="res://graphics/pokemon/sinistea/back_shiny.png" id="2_ldqwv"]
+[ext_resource type="AudioStream" uid="uid://lpb67bcw7r7d" path="res://sfx/se/cries/sinistea.wav" id="3_30xi0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k1xr8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qvpbg"]
+[ext_resource type="Texture2D" uid="uid://ch4svxkxf64r2" path="res://graphics/pokemon/sinistea/front.png" id="6_ebs3c"]
+[ext_resource type="Texture2D" uid="uid://cbudpxekfuetx" path="res://graphics/pokemon/sinistea/front_shiny.png" id="7_oxonj"]
+[ext_resource type="Texture2D" uid="uid://dsufqctyp64cf" path="res://graphics/pokemon/sinistea/icon.png" id="8_hbi33"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cso7w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2x3yi"]
+
+[sub_resource type="Resource" id="Resource_p7l02"]
+script = ExtResource("4_k1xr8")
+metodo = 3
+param = 223
+especieDestino = 855
+
+[sub_resource type="Resource" id="Resource_aocvh"]
+script = ExtResource("9_cso7w")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_mw02h"]
+script = ExtResource("9_cso7w")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_w6qfp"]
+script = ExtResource("9_cso7w")
+nivel = 6
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_l1716"]
+script = ExtResource("9_cso7w")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_2vt8y"]
+script = ExtResource("9_cso7w")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_8gix0"]
+script = ExtResource("9_cso7w")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_7wov0"]
+script = ExtResource("9_cso7w")
+nivel = 36
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_v4ucu"]
+script = ExtResource("9_cso7w")
+nivel = 42
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_2hbcd"]
+script = ExtResource("9_cso7w")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_kpr76"]
+script = ExtResource("9_cso7w")
+nivel = 54
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_gehw1"]
+script = ExtResource("9_cso7w")
+nivel = 60
+moveID = 504
+
+[resource]
+script = ExtResource("10_2x3yi")
+id = 854
+baseHP = 40
+baseAttack = 45
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 74
+baseSpDefense = 54
+types = Array[int]([8, 8])
+catchRate = 120
+expYield = 62
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([133, 0, 130])
+categoryName = "Black Tea"
+speciesName = "Sinistea"
+cryID = ExtResource("3_30xi0")
+natDexNum = 854
+height = 0.1
+weight = 0.2
+description = "This Pokémon is said to have been born
+when a lonely spirit possessed a cold,
+leftover cup of tea."
+bodyColor = 6
+frontNormal = ExtResource("6_ebs3c")
+frontShiny = ExtResource("7_oxonj")
+backNormal = ExtResource("1_l5cx1")
+backShiny = ExtResource("2_ldqwv")
+icon = ExtResource("8_hbi33")
+frontPicYOffset = 17
+backPicYOffset = 16
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_cso7w")]([SubResource("Resource_aocvh"), SubResource("Resource_mw02h"), SubResource("Resource_w6qfp"), SubResource("Resource_l1716"), SubResource("Resource_2vt8y"), SubResource("Resource_8gix0"), SubResource("Resource_7wov0"), SubResource("Resource_v4ucu"), SubResource("Resource_2hbcd"), SubResource("Resource_kpr76"), SubResource("Resource_gehw1")])
+evolutions = Array[ExtResource("4_k1xr8")]([SubResource("Resource_p7l02")])
+formSpeciesIDTable = Array[int]([854, 1214])

@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ccx5m4ao33dk4"]
+
+[ext_resource type="Texture2D" uid="uid://bqxb76xwxdyvg" path="res://graphics/pokemon/blastoise/back.png" id="1_bghkf"]
+[ext_resource type="Texture2D" uid="uid://cu2xgh37l637y" path="res://graphics/pokemon/blastoise/back_shiny.png" id="2_1rd0i"]
+[ext_resource type="AudioStream" uid="uid://cid17tq54mvl6" path="res://sfx/se/cries/blastoise.wav" id="3_wh1pe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_53x8q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1xl6k"]
+[ext_resource type="Texture2D" uid="uid://ctjxv41w7x201" path="res://graphics/pokemon/blastoise/front.png" id="6_6edqw"]
+[ext_resource type="Texture2D" uid="uid://xxwvrskswe7p" path="res://graphics/pokemon/blastoise/front_shiny.png" id="7_crws6"]
+[ext_resource type="Texture2D" uid="uid://nuxflmxxpmwg" path="res://graphics/pokemon/blastoise/icon.png" id="8_xhn2g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bx6rp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oephu"]
+
+[sub_resource type="Resource" id="Resource_u8wj5"]
+script = ExtResource("5_1xl6k")
+metodo = 14
+especieDestino = 909
+item = 295
+
+[sub_resource type="Resource" id="Resource_wo2n0"]
+script = ExtResource("5_1xl6k")
+metodo = 20
+especieDestino = 1490
+
+[sub_resource type="Resource" id="Resource_ttowi"]
+script = ExtResource("5_1xl6k")
+metodo = 5
+especieDestino = 9
+
+[sub_resource type="Resource" id="Resource_8o2ww"]
+script = ExtResource("5_1xl6k")
+metodo = 7
+especieDestino = 9
+
+[sub_resource type="Resource" id="Resource_7wkli"]
+script = ExtResource("9_bx6rp")
+nivel = 0
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_dwdsc"]
+script = ExtResource("9_bx6rp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_g3xbo"]
+script = ExtResource("9_bx6rp")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_s2hk8"]
+script = ExtResource("9_bx6rp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_bsuf4"]
+script = ExtResource("9_bx6rp")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_bmms1"]
+script = ExtResource("9_bx6rp")
+nivel = 9
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_diogn"]
+script = ExtResource("9_bx6rp")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_8asvd"]
+script = ExtResource("9_bx6rp")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_8n0w2"]
+script = ExtResource("9_bx6rp")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_1su2i"]
+script = ExtResource("9_bx6rp")
+nivel = 25
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_0dxl8"]
+script = ExtResource("9_bx6rp")
+nivel = 30
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_fsjra"]
+script = ExtResource("9_bx6rp")
+nivel = 35
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_tdbe5"]
+script = ExtResource("9_bx6rp")
+nivel = 42
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_sc8w0"]
+script = ExtResource("9_bx6rp")
+nivel = 49
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_o3t6y"]
+script = ExtResource("9_bx6rp")
+nivel = 56
+moveID = 762
+
+[resource]
+script = ExtResource("10_oephu")
+id = 9
+baseHP = 79
+baseAttack = 83
+baseDefense = 100
+baseSpeed = 78
+baseSpAttack = 85
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 44])
+categoryName = "Shellfish"
+speciesName = "Blastoise"
+cryID = ExtResource("3_wh1pe")
+natDexNum = 9
+height = 1.6
+weight = 85.5
+description = "The waterspouts that protrude from its
+shell are highly accurate. Their bullets of
+water can precisely nail tin cans from
+a distance of over 160 feet."
+bodyColor = 1
+frontNormal = ExtResource("6_6edqw")
+frontShiny = ExtResource("7_crws6")
+backNormal = ExtResource("1_bghkf")
+backShiny = ExtResource("2_1rd0i")
+icon = ExtResource("8_xhn2g")
+levelUpLearnset = Array[ExtResource("9_bx6rp")]([SubResource("Resource_7wkli"), SubResource("Resource_dwdsc"), SubResource("Resource_g3xbo"), SubResource("Resource_s2hk8"), SubResource("Resource_bsuf4"), SubResource("Resource_bmms1"), SubResource("Resource_diogn"), SubResource("Resource_8asvd"), SubResource("Resource_8n0w2"), SubResource("Resource_1su2i"), SubResource("Resource_0dxl8"), SubResource("Resource_fsjra"), SubResource("Resource_tdbe5"), SubResource("Resource_sc8w0"), SubResource("Resource_o3t6y")])
+formSpeciesIDTable = Array[int]([9, 909, 1490])
+formChangeTable = Array[ExtResource("5_1xl6k")]([SubResource("Resource_u8wj5"), SubResource("Resource_wo2n0"), SubResource("Resource_ttowi"), SubResource("Resource_8o2ww")])

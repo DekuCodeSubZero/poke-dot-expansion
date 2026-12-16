@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5xkhuekjfird"]
+
+[ext_resource type="Texture2D" uid="uid://blm4masair6dg" path="res://graphics/pokemon/raticate/alola/back.png" id="1_kfsmo"]
+[ext_resource type="Texture2D" uid="uid://bp8fg5hkd03oj" path="res://graphics/pokemon/raticate/alola/back_shiny.png" id="2_lvmv7"]
+[ext_resource type="AudioStream" uid="uid://chw6xti8ucpuj" path="res://sfx/se/cries/raticate.wav" id="3_8cwcc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f8hvb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o3kb0"]
+[ext_resource type="Texture2D" uid="uid://jj4733y6hypv" path="res://graphics/pokemon/raticate/alola/front.png" id="6_mogy1"]
+[ext_resource type="Texture2D" uid="uid://tpqkgi0q8qsh" path="res://graphics/pokemon/raticate/alola/front_shiny.png" id="7_j5fxy"]
+[ext_resource type="Texture2D" uid="uid://c4flys2ip2liy" path="res://graphics/pokemon/raticate/alola/icon.png" id="8_exega"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ueqwn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fdj3a"]
+
+[sub_resource type="Resource" id="Resource_3rp8q"]
+script = ExtResource("9_ueqwn")
+nivel = 0
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_455j6"]
+script = ExtResource("9_ueqwn")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1hm07"]
+script = ExtResource("9_ueqwn")
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_i1rgw"]
+script = ExtResource("9_ueqwn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_evohb"]
+script = ExtResource("9_ueqwn")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_c3gu6"]
+script = ExtResource("9_ueqwn")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_maqad"]
+script = ExtResource("9_ueqwn")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_jqfts"]
+script = ExtResource("9_ueqwn")
+nivel = 4
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_01gg6"]
+script = ExtResource("9_ueqwn")
+nivel = 7
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_lg8a5"]
+script = ExtResource("9_ueqwn")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_l8uvb"]
+script = ExtResource("9_ueqwn")
+nivel = 13
+moveID = 228
+
+[sub_resource type="Resource" id="Resource_cwwm4"]
+script = ExtResource("9_ueqwn")
+nivel = 16
+moveID = 158
+
+[sub_resource type="Resource" id="Resource_8ty53"]
+script = ExtResource("9_ueqwn")
+nivel = 19
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_vmn8t"]
+script = ExtResource("9_ueqwn")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_fp8mv"]
+script = ExtResource("9_ueqwn")
+nivel = 29
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_dik6p"]
+script = ExtResource("9_ueqwn")
+nivel = 34
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_55ii2"]
+script = ExtResource("9_ueqwn")
+nivel = 39
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_3qg68"]
+script = ExtResource("9_ueqwn")
+nivel = 44
+moveID = 283
+
+[resource]
+script = ExtResource("10_fdj3a")
+id = 957
+baseHP = 75
+baseAttack = 71
+baseDefense = 70
+baseSpeed = 77
+baseSpAttack = 40
+baseSpDefense = 80
+types = Array[int]([18, 1])
+catchRate = 127
+expYield = 145
+evYieldSpeed = 2
+itemRare = 516
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 55, 47])
+categoryName = "Mouse"
+speciesName = "Raticate"
+cryID = ExtResource("3_8cwcc")
+natDexNum = 20
+height = 0.7
+weight = 25.5
+description = "It forms a group of Rattata, which it 
+assumes command of. Each group
+has its own territory, and disputes
+over food happen often."
+bodyColor = 4
+frontNormal = ExtResource("6_mogy1")
+frontShiny = ExtResource("7_j5fxy")
+backNormal = ExtResource("1_kfsmo")
+backShiny = ExtResource("2_lvmv7")
+icon = ExtResource("8_exega")
+frontPicYOffset = 8
+backPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_ueqwn")]([SubResource("Resource_3rp8q"), SubResource("Resource_455j6"), SubResource("Resource_1hm07"), SubResource("Resource_i1rgw"), SubResource("Resource_evohb"), SubResource("Resource_c3gu6"), SubResource("Resource_maqad"), SubResource("Resource_jqfts"), SubResource("Resource_01gg6"), SubResource("Resource_lg8a5"), SubResource("Resource_l8uvb"), SubResource("Resource_cwwm4"), SubResource("Resource_8ty53"), SubResource("Resource_vmn8t"), SubResource("Resource_fp8mv"), SubResource("Resource_dik6p"), SubResource("Resource_55ii2"), SubResource("Resource_3qg68")])
+formSpeciesIDTable = Array[int]([20, 957, 1476])
+isAlolanForm = true

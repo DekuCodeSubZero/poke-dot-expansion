@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxm21sxy0vy48"]
+
+[ext_resource type="Texture2D" uid="uid://ctkly4pp2yjrf" path="res://graphics/pokemon/chikorita/back.png" id="1_cbqbl"]
+[ext_resource type="Texture2D" uid="uid://nsmhc8lvdssp" path="res://graphics/pokemon/chikorita/back_shiny.png" id="2_g36sh"]
+[ext_resource type="AudioStream" uid="uid://bmoj5gi1ubcei" path="res://sfx/se/cries/chikorita.wav" id="3_5kux4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s0i54"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_aiib1"]
+[ext_resource type="Texture2D" uid="uid://bl64wb862vck5" path="res://graphics/pokemon/chikorita/front.png" id="6_l8ruh"]
+[ext_resource type="Texture2D" uid="uid://cc6trkwo6sbk8" path="res://graphics/pokemon/chikorita/front_shiny.png" id="7_mi5ia"]
+[ext_resource type="Texture2D" uid="uid://bgjl3ydlmayac" path="res://graphics/pokemon/chikorita/icon.png" id="8_mf2r6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_usyo6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_io1ws"]
+
+[sub_resource type="Resource" id="Resource_ynar7"]
+script = ExtResource("4_s0i54")
+metodo = 1
+param = 16
+especieDestino = 153
+
+[sub_resource type="Resource" id="Resource_nul7e"]
+script = ExtResource("9_usyo6")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_msiso"]
+script = ExtResource("9_usyo6")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_iiox4"]
+script = ExtResource("9_usyo6")
+nivel = 6
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_odp2l"]
+script = ExtResource("9_usyo6")
+nivel = 9
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_7dmy7"]
+script = ExtResource("9_usyo6")
+nivel = 12
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_a0y4o"]
+script = ExtResource("9_usyo6")
+nivel = 17
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_4npkb"]
+script = ExtResource("9_usyo6")
+nivel = 20
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_67gpr"]
+script = ExtResource("9_usyo6")
+nivel = 23
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_bc5ht"]
+script = ExtResource("9_usyo6")
+nivel = 28
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_2bo2a"]
+script = ExtResource("9_usyo6")
+nivel = 31
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_aoy6d"]
+script = ExtResource("9_usyo6")
+nivel = 34
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_8jcr8"]
+script = ExtResource("9_usyo6")
+nivel = 39
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_q7hhg"]
+script = ExtResource("9_usyo6")
+nivel = 42
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_2au5k"]
+script = ExtResource("9_usyo6")
+nivel = 45
+moveID = 76
+
+[resource]
+script = ExtResource("10_io1ws")
+id = 152
+baseHP = 45
+baseAttack = 49
+baseDefense = 65
+baseSpeed = 45
+baseSpAttack = 49
+baseSpDefense = 65
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 64
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 102])
+categoryName = "Leaf"
+speciesName = "Chikorita"
+cryID = ExtResource("3_5kux4")
+natDexNum = 152
+height = 0.9
+weight = 6.4
+description = "It waves its leaf around to keep foes
+at bay. However, a sweet fragrance also
+wafts from the leaf, creating a friendly
+atmosphere that becalms the battlers."
+bodyColor = 3
+frontNormal = ExtResource("6_l8ruh")
+frontShiny = ExtResource("7_mi5ia")
+backNormal = ExtResource("1_cbqbl")
+backShiny = ExtResource("2_g36sh")
+icon = ExtResource("8_mf2r6")
+backPicYOffset = 10
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_usyo6")]([SubResource("Resource_nul7e"), SubResource("Resource_msiso"), SubResource("Resource_iiox4"), SubResource("Resource_odp2l"), SubResource("Resource_7dmy7"), SubResource("Resource_a0y4o"), SubResource("Resource_4npkb"), SubResource("Resource_67gpr"), SubResource("Resource_bc5ht"), SubResource("Resource_2bo2a"), SubResource("Resource_aoy6d"), SubResource("Resource_8jcr8"), SubResource("Resource_q7hhg"), SubResource("Resource_2au5k")])
+evolutions = Array[ExtResource("4_s0i54")]([SubResource("Resource_ynar7")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cldguw3qngnu2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6ltts"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_g7ypp"]
+
+[sub_resource type="Resource" id="Resource_k4ac8"]
+script = ExtResource("1_6ltts")
+moveEffect = 109
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_g7ypp")
+id = 236
+moveName = "Moonlight"
+description = "Restores HP. The amount
+varies with the weather."
+effect = 78
+type = 19
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_6ltts")]([SubResource("Resource_k4ac8")])

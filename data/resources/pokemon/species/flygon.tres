@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cf7hm4igmn40f"]
+
+[ext_resource type="Texture2D" uid="uid://cr81of1dimn5d" path="res://graphics/pokemon/flygon/back.png" id="1_3ob24"]
+[ext_resource type="Texture2D" uid="uid://dkxmwkm35m4ya" path="res://graphics/pokemon/flygon/back_shiny.png" id="2_kqol8"]
+[ext_resource type="AudioStream" uid="uid://dhp3l5hvqdjrk" path="res://sfx/se/cries/flygon.wav" id="3_yrmc2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ixp0j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_70wvt"]
+[ext_resource type="Texture2D" uid="uid://cub35je4812t4" path="res://graphics/pokemon/flygon/front.png" id="6_p4qlk"]
+[ext_resource type="Texture2D" uid="uid://dns7i0jachsx1" path="res://graphics/pokemon/flygon/front_shiny.png" id="7_6gxvg"]
+[ext_resource type="Texture2D" uid="uid://jplrqkmqowje" path="res://graphics/pokemon/flygon/icon.png" id="8_fa552"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4uet5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l0hql"]
+
+[sub_resource type="Resource" id="Resource_teh1c"]
+script = ExtResource("9_4uet5")
+nivel = 0
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_m2afm"]
+script = ExtResource("9_4uet5")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_bsfof"]
+script = ExtResource("9_4uet5")
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_0kawh"]
+script = ExtResource("9_4uet5")
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_kwabd"]
+script = ExtResource("9_4uet5")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_06kfl"]
+script = ExtResource("9_4uet5")
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_oogw4"]
+script = ExtResource("9_4uet5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_sjtem"]
+script = ExtResource("9_4uet5")
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_5lw6l"]
+script = ExtResource("9_4uet5")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_6dd04"]
+script = ExtResource("9_4uet5")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_dgvjm"]
+script = ExtResource("9_4uet5")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_gsmhq"]
+script = ExtResource("9_4uet5")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_sneov"]
+script = ExtResource("9_4uet5")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_nfqtp"]
+script = ExtResource("9_4uet5")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_ijppn"]
+script = ExtResource("9_4uet5")
+nivel = 16
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_13mj6"]
+script = ExtResource("9_4uet5")
+nivel = 20
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_out2w"]
+script = ExtResource("9_4uet5")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ljkv4"]
+script = ExtResource("9_4uet5")
+nivel = 28
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_c5p4r"]
+script = ExtResource("9_4uet5")
+nivel = 32
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_1ufu7"]
+script = ExtResource("9_4uet5")
+nivel = 38
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_blhqq"]
+script = ExtResource("9_4uet5")
+nivel = 44
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_7x2kj"]
+script = ExtResource("9_4uet5")
+nivel = 52
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_6yrdq"]
+script = ExtResource("9_4uet5")
+nivel = 60
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_wyvys"]
+script = ExtResource("9_4uet5")
+nivel = 68
+moveID = 586
+
+[resource]
+script = ExtResource("10_l0hql")
+id = 330
+baseHP = 80
+baseAttack = 100
+baseDefense = 80
+baseSpeed = 100
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([5, 17])
+catchRate = 45
+expYield = 260
+evYieldAttack = 1
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([26, 26, 26])
+categoryName = "Mystic"
+speciesName = "Flygon"
+cryID = ExtResource("3_yrmc2")
+natDexNum = 330
+height = 2.0
+weight = 82.0
+description = "The flapping of its wings sounds like
+singing. To prevent detection by enemies,
+it hides itself by flapping up a cloud of
+desert sand."
+bodyColor = 3
+frontNormal = ExtResource("6_p4qlk")
+frontShiny = ExtResource("7_6gxvg")
+backNormal = ExtResource("1_3ob24")
+backShiny = ExtResource("2_kqol8")
+icon = ExtResource("8_fa552")
+frontPicYOffset = 1
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_4uet5")]([SubResource("Resource_teh1c"), SubResource("Resource_m2afm"), SubResource("Resource_bsfof"), SubResource("Resource_0kawh"), SubResource("Resource_kwabd"), SubResource("Resource_06kfl"), SubResource("Resource_oogw4"), SubResource("Resource_sjtem"), SubResource("Resource_5lw6l"), SubResource("Resource_6dd04"), SubResource("Resource_dgvjm"), SubResource("Resource_gsmhq"), SubResource("Resource_sneov"), SubResource("Resource_nfqtp"), SubResource("Resource_ijppn"), SubResource("Resource_13mj6"), SubResource("Resource_out2w"), SubResource("Resource_ljkv4"), SubResource("Resource_c5p4r"), SubResource("Resource_1ufu7"), SubResource("Resource_blhqq"), SubResource("Resource_7x2kj"), SubResource("Resource_6yrdq"), SubResource("Resource_wyvys")])

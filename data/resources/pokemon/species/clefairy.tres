@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlg1woha6usgg"]
+
+[ext_resource type="Texture2D" uid="uid://b3ywvjnbecjtm" path="res://graphics/pokemon/clefairy/back.png" id="1_iqvie"]
+[ext_resource type="Texture2D" uid="uid://cbrt70cb3we2" path="res://graphics/pokemon/clefairy/back_shiny.png" id="2_jjh0c"]
+[ext_resource type="AudioStream" uid="uid://ddl5lf57dj8lk" path="res://sfx/se/cries/clefairy.wav" id="3_wcpfy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7lhel"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8bfuv"]
+[ext_resource type="Texture2D" uid="uid://iug20pv32hby" path="res://graphics/pokemon/clefairy/front.png" id="6_l85r7"]
+[ext_resource type="Texture2D" uid="uid://dl2ns61macj65" path="res://graphics/pokemon/clefairy/front_shiny.png" id="7_wce67"]
+[ext_resource type="Texture2D" uid="uid://dxw3cl2ewbp16" path="res://graphics/pokemon/clefairy/icon.png" id="8_e5plk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m68gn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s7mcj"]
+
+[sub_resource type="Resource" id="Resource_6uqbw"]
+script = ExtResource("4_7lhel")
+metodo = 3
+param = 217
+especieDestino = 36
+
+[sub_resource type="Resource" id="Resource_n0mr3"]
+script = ExtResource("9_m68gn")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_0ykgp"]
+script = ExtResource("9_m68gn")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_kb24q"]
+script = ExtResource("9_m68gn")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_e75a3"]
+script = ExtResource("9_m68gn")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_lyj4l"]
+script = ExtResource("9_m68gn")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_bj1ay"]
+script = ExtResource("9_m68gn")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_6j3ui"]
+script = ExtResource("9_m68gn")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_1mo2k"]
+script = ExtResource("9_m68gn")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_famwm"]
+script = ExtResource("9_m68gn")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_v5dox"]
+script = ExtResource("9_m68gn")
+nivel = 4
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_n1r88"]
+script = ExtResource("9_m68gn")
+nivel = 8
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_ligyq"]
+script = ExtResource("9_m68gn")
+nivel = 12
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_h5gng"]
+script = ExtResource("9_m68gn")
+nivel = 16
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_0seim"]
+script = ExtResource("9_m68gn")
+nivel = 20
+moveID = 118
+
+[sub_resource type="Resource" id="Resource_ptiha"]
+script = ExtResource("9_m68gn")
+nivel = 24
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_rcqi0"]
+script = ExtResource("9_m68gn")
+nivel = 28
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_t52cv"]
+script = ExtResource("9_m68gn")
+nivel = 32
+moveID = 309
+
+[sub_resource type="Resource" id="Resource_qjwhe"]
+script = ExtResource("9_m68gn")
+nivel = 36
+moveID = 266
+
+[sub_resource type="Resource" id="Resource_mappw"]
+script = ExtResource("9_m68gn")
+nivel = 40
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_ugfrk"]
+script = ExtResource("9_m68gn")
+nivel = 44
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_xykfe"]
+script = ExtResource("9_m68gn")
+nivel = 48
+moveID = 361
+
+[resource]
+script = ExtResource("10_s7mcj")
+id = 35
+baseHP = 70
+baseAttack = 45
+baseDefense = 48
+baseSpeed = 35
+baseSpAttack = 60
+types = Array[int]([0, 0])
+catchRate = 150
+evYieldHP = 2
+itemRare = 217
+genderRatio = 191
+eggCycles = 10
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([56, 98, 132])
+categoryName = "Fairy"
+speciesName = "Clefairy"
+cryID = ExtResource("3_wcpfy")
+natDexNum = 35
+height = 0.6
+weight = 7.5
+description = "On every night of a full moon, they come
+out to play. When dawn arrives, the tired
+Clefairy go to sleep nestled up against
+each other in deep and quiet mountains."
+bodyColor = 9
+frontNormal = ExtResource("6_l85r7")
+frontShiny = ExtResource("7_wce67")
+backNormal = ExtResource("1_iqvie")
+backShiny = ExtResource("2_jjh0c")
+icon = ExtResource("8_e5plk")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_m68gn")]([SubResource("Resource_n0mr3"), SubResource("Resource_0ykgp"), SubResource("Resource_kb24q"), SubResource("Resource_e75a3"), SubResource("Resource_lyj4l"), SubResource("Resource_bj1ay"), SubResource("Resource_6j3ui"), SubResource("Resource_1mo2k"), SubResource("Resource_famwm"), SubResource("Resource_v5dox"), SubResource("Resource_n1r88"), SubResource("Resource_ligyq"), SubResource("Resource_h5gng"), SubResource("Resource_0seim"), SubResource("Resource_ptiha"), SubResource("Resource_rcqi0"), SubResource("Resource_t52cv"), SubResource("Resource_qjwhe"), SubResource("Resource_mappw"), SubResource("Resource_ugfrk"), SubResource("Resource_xykfe")])
+evolutions = Array[ExtResource("4_7lhel")]([SubResource("Resource_6uqbw")])

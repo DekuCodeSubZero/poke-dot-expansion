@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://loam0g3svx88"]
+
+[ext_resource type="Texture2D" uid="uid://b1555cxxqa11h" path="res://graphics/pokemon/mamoswine/back.png" id="1_bag07"]
+[ext_resource type="Texture2D" uid="uid://djd6idgll4jct" path="res://graphics/pokemon/mamoswine/back_shiny.png" id="2_car2j"]
+[ext_resource type="AudioStream" uid="uid://h3kihidn5262" path="res://sfx/se/cries/mamoswine.wav" id="3_5l1pe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_knho5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4r1aa"]
+[ext_resource type="Texture2D" uid="uid://bl3j0dv6q4upo" path="res://graphics/pokemon/mamoswine/front.png" id="6_wf8bt"]
+[ext_resource type="Texture2D" uid="uid://gl8qyr64hwfc" path="res://graphics/pokemon/mamoswine/front_shiny.png" id="7_osvrk"]
+[ext_resource type="Texture2D" uid="uid://bqwj8gggjjc3k" path="res://graphics/pokemon/mamoswine/icon.png" id="8_0mxrb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_o3lol"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1wvoj"]
+
+[sub_resource type="Resource" id="Resource_rqqeg"]
+script = ExtResource("9_o3lol")
+nivel = 0
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_8i8ia"]
+script = ExtResource("9_o3lol")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kceni"]
+script = ExtResource("9_o3lol")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_5dn04"]
+script = ExtResource("9_o3lol")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_6h2vl"]
+script = ExtResource("9_o3lol")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_n8m80"]
+script = ExtResource("9_o3lol")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_xs8q8"]
+script = ExtResource("9_o3lol")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_usgak"]
+script = ExtResource("9_o3lol")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_tacva"]
+script = ExtResource("9_o3lol")
+nivel = 20
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_fkp43"]
+script = ExtResource("9_o3lol")
+nivel = 25
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_nqk3v"]
+script = ExtResource("9_o3lol")
+nivel = 30
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_l7s7p"]
+script = ExtResource("9_o3lol")
+nivel = 37
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_ksw7y"]
+script = ExtResource("9_o3lol")
+nivel = 44
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_bvh1s"]
+script = ExtResource("9_o3lol")
+nivel = 51
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_w6nt3"]
+script = ExtResource("9_o3lol")
+nivel = 58
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_y3352"]
+script = ExtResource("9_o3lol")
+nivel = 65
+moveID = 37
+
+[resource]
+script = ExtResource("10_1wvoj")
+id = 473
+baseHP = 110
+baseAttack = 130
+baseDefense = 80
+baseSpeed = 80
+baseSpAttack = 70
+baseSpDefense = 60
+types = Array[int]([16, 5])
+catchRate = 50
+expYield = 265
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([12, 81, 47])
+categoryName = "Twin Tusk"
+speciesName = "Mamoswine"
+cryID = ExtResource("3_5l1pe")
+natDexNum = 473
+height = 2.5
+weight = 291.0
+description = "A frozen Mamoswine was dug from ice
+dating back 10,000 years. It woke up to
+much amazement. This Pokémon has been
+around for a long, long, long time."
+bodyColor = 5
+frontNormal = ExtResource("6_wf8bt")
+frontShiny = ExtResource("7_osvrk")
+backNormal = ExtResource("1_bag07")
+backShiny = ExtResource("2_car2j")
+icon = ExtResource("8_0mxrb")
+frontPicYOffset = 4
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_o3lol")]([SubResource("Resource_rqqeg"), SubResource("Resource_8i8ia"), SubResource("Resource_kceni"), SubResource("Resource_5dn04"), SubResource("Resource_6h2vl"), SubResource("Resource_n8m80"), SubResource("Resource_xs8q8"), SubResource("Resource_usgak"), SubResource("Resource_tacva"), SubResource("Resource_fkp43"), SubResource("Resource_nqk3v"), SubResource("Resource_l7s7p"), SubResource("Resource_ksw7y"), SubResource("Resource_bvh1s"), SubResource("Resource_w6nt3"), SubResource("Resource_y3352")])

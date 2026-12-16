@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d34hoch47sqmu"]
+
+[ext_resource type="Texture2D" uid="uid://uwi22lrjv8xu" path="res://graphics/pokemon/iron_crown/back.png" id="1_2lnhl"]
+[ext_resource type="Texture2D" uid="uid://bogswlw70vy7c" path="res://graphics/pokemon/iron_crown/back_shiny.png" id="2_7fnl7"]
+[ext_resource type="AudioStream" uid="uid://kvdsmmgoeypp" path="res://sfx/se/cries/iron_crown.wav" id="3_obfmd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ldu5d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_avd10"]
+[ext_resource type="Texture2D" uid="uid://f21vwi8mjyc8" path="res://graphics/pokemon/iron_crown/front.png" id="6_p1okv"]
+[ext_resource type="Texture2D" uid="uid://2wlvt5leyibq" path="res://graphics/pokemon/iron_crown/front_shiny.png" id="7_ggmqm"]
+[ext_resource type="Texture2D" uid="uid://pw8m7wlk45un" path="res://graphics/pokemon/iron_crown/icon.png" id="8_5wntc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ts5ml"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fttgy"]
+
+[sub_resource type="Resource" id="Resource_nqyy6"]
+script = ExtResource("9_ts5ml")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_x4bq5"]
+script = ExtResource("9_ts5ml")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_4h73p"]
+script = ExtResource("9_ts5ml")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_10im6"]
+script = ExtResource("9_ts5ml")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_i4bjk"]
+script = ExtResource("9_ts5ml")
+nivel = 7
+moveID = 647
+
+[sub_resource type="Resource" id="Resource_r4fgd"]
+script = ExtResource("9_ts5ml")
+nivel = 14
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_e3ye0"]
+script = ExtResource("9_ts5ml")
+nivel = 21
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_hfmyh"]
+script = ExtResource("9_ts5ml")
+nivel = 28
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_y05x6"]
+script = ExtResource("9_ts5ml")
+nivel = 35
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_js3wg"]
+script = ExtResource("9_ts5ml")
+nivel = 42
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_lgrd8"]
+script = ExtResource("9_ts5ml")
+nivel = 49
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_jykhy"]
+script = ExtResource("9_ts5ml")
+nivel = 56
+moveID = 839
+
+[sub_resource type="Resource" id="Resource_r3j5q"]
+script = ExtResource("9_ts5ml")
+nivel = 63
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_0i17k"]
+script = ExtResource("9_ts5ml")
+nivel = 70
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_46ngy"]
+script = ExtResource("9_ts5ml")
+nivel = 77
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_6d6vr"]
+script = ExtResource("9_ts5ml")
+nivel = 84
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_h7jvo"]
+script = ExtResource("9_ts5ml")
+nivel = 91
+moveID = 63
+
+[resource]
+script = ExtResource("10_fttgy")
+id = 1430
+baseHP = 90
+baseAttack = 72
+baseDefense = 100
+baseSpeed = 98
+baseSpAttack = 122
+baseSpDefense = 108
+types = Array[int]([9, 15])
+catchRate = 10
+expYield = 295
+evYieldSpAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Crown"
+cryID = ExtResource("3_obfmd")
+natDexNum = 1430
+height = 1.6
+weight = 156.0
+description = "It resembles a mysterious object
+introduced in a paranormal magazine
+as a cutting-edge weapon
+shaped like Cobalion."
+bodyColor = 1
+frontNormal = ExtResource("6_p1okv")
+frontShiny = ExtResource("7_ggmqm")
+backNormal = ExtResource("1_2lnhl")
+backShiny = ExtResource("2_7fnl7")
+icon = ExtResource("8_5wntc")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_ts5ml")]([SubResource("Resource_nqyy6"), SubResource("Resource_x4bq5"), SubResource("Resource_4h73p"), SubResource("Resource_10im6"), SubResource("Resource_i4bjk"), SubResource("Resource_r4fgd"), SubResource("Resource_e3ye0"), SubResource("Resource_hfmyh"), SubResource("Resource_y05x6"), SubResource("Resource_js3wg"), SubResource("Resource_lgrd8"), SubResource("Resource_jykhy"), SubResource("Resource_r3j5q"), SubResource("Resource_0i17k"), SubResource("Resource_46ngy"), SubResource("Resource_6d6vr"), SubResource("Resource_h7jvo")])
+isParadox = true

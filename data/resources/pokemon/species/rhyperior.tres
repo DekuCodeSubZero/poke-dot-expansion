@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpu2wb8f4j6yf"]
+
+[ext_resource type="Texture2D" uid="uid://swt8ee3kgngy" path="res://graphics/pokemon/rhyperior/back.png" id="1_jbgph"]
+[ext_resource type="Texture2D" uid="uid://bqj7ewd6gbtf3" path="res://graphics/pokemon/rhyperior/back_shiny.png" id="2_7j6s0"]
+[ext_resource type="AudioStream" uid="uid://d2txymcbmk6dp" path="res://sfx/se/cries/rhyperior.wav" id="3_84n6b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hrf73"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_umwrr"]
+[ext_resource type="Texture2D" uid="uid://bkov7j265ce6c" path="res://graphics/pokemon/rhyperior/front.png" id="6_qnc0c"]
+[ext_resource type="Texture2D" uid="uid://cwbf0gbkwvwna" path="res://graphics/pokemon/rhyperior/front_shiny.png" id="7_yuw0d"]
+[ext_resource type="Texture2D" uid="uid://c3jsna4ffxex7" path="res://graphics/pokemon/rhyperior/icon.png" id="8_jm4qq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_npvi4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y5i4j"]
+
+[sub_resource type="Resource" id="Resource_3gud3"]
+script = ExtResource("9_npvi4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bvksb"]
+script = ExtResource("9_npvi4")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_klo00"]
+script = ExtResource("9_npvi4")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_maa86"]
+script = ExtResource("9_npvi4")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_niaur"]
+script = ExtResource("9_npvi4")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_j7n5r"]
+script = ExtResource("9_npvi4")
+nivel = 15
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_ewcew"]
+script = ExtResource("9_npvi4")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ftj4s"]
+script = ExtResource("9_npvi4")
+nivel = 25
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_xpxj2"]
+script = ExtResource("9_npvi4")
+nivel = 30
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_2x2c6"]
+script = ExtResource("9_npvi4")
+nivel = 35
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_ied3a"]
+script = ExtResource("9_npvi4")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_r1lgu"]
+script = ExtResource("9_npvi4")
+nivel = 47
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_1wlt8"]
+script = ExtResource("9_npvi4")
+nivel = 54
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_kbqic"]
+script = ExtResource("9_npvi4")
+nivel = 61
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_fanw0"]
+script = ExtResource("9_npvi4")
+nivel = 68
+moveID = 32
+
+[sub_resource type="Resource" id="Resource_r7e65"]
+script = ExtResource("9_npvi4")
+nivel = 75
+moveID = 439
+
+[resource]
+script = ExtResource("10_y5i4j")
+id = 464
+baseHP = 115
+baseAttack = 140
+baseDefense = 130
+baseSpeed = 40
+baseSpAttack = 55
+baseSpDefense = 55
+types = Array[int]([5, 6])
+catchRate = 30
+expYield = 268
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([31, 116, 120])
+categoryName = "Drill"
+speciesName = "Rhyperior"
+cryID = ExtResource("3_84n6b")
+natDexNum = 464
+height = 2.4
+weight = 282.8
+description = "It can launch a rock held in its hand
+like a missile by tightening and then
+expanding its muscles instantaneously.
+Geodude are shot at rare times."
+bodyColor = 7
+frontNormal = ExtResource("6_qnc0c")
+frontShiny = ExtResource("7_yuw0d")
+backNormal = ExtResource("1_jbgph")
+backShiny = ExtResource("2_7j6s0")
+icon = ExtResource("8_jm4qq")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_npvi4")]([SubResource("Resource_3gud3"), SubResource("Resource_bvksb"), SubResource("Resource_klo00"), SubResource("Resource_maa86"), SubResource("Resource_niaur"), SubResource("Resource_j7n5r"), SubResource("Resource_ewcew"), SubResource("Resource_ftj4s"), SubResource("Resource_xpxj2"), SubResource("Resource_2x2c6"), SubResource("Resource_ied3a"), SubResource("Resource_r1lgu"), SubResource("Resource_1wlt8"), SubResource("Resource_kbqic"), SubResource("Resource_fanw0"), SubResource("Resource_r7e65")])

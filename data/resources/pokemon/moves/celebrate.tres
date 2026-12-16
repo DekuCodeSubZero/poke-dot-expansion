@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c1i81pvewx31r"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_w0a2h"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0cpxp"]
+
+[sub_resource type="Resource" id="Resource_nbq8f"]
+script = ExtResource("1_w0a2h")
+moveEffect = 121
+
+[resource]
+script = ExtResource("2_0cpxp")
+id = 606
+moveName = "Celebrate"
+description = "Congratulates you on your
+special day."
+effect = 35
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 40
+zMoveValue = 2
+ignoresProtect = true
+mirrorMoveBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+additionalEffects = Array[ExtResource("1_w0a2h")]([SubResource("Resource_nbq8f")])

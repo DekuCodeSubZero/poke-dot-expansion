@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://504qpl3bya77"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_g3o6j"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7qej8"]
+
+[sub_resource type="Resource" id="Resource_a4hnq"]
+script = ExtResource("1_g3o6j")
+moveEffect = 29
+
+[resource]
+script = ExtResource("2_7qej8")
+id = 603
+moveName = "Happy Hour"
+description = "Doubles the amount of
+Prize Money received."
+effect = 36
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 30
+zMoveValue = 2
+ignoresProtect = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_g3o6j")]([SubResource("Resource_a4hnq")])

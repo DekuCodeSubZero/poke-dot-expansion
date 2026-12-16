@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpllfj8v7rbx4"]
+
+[ext_resource type="Texture2D" uid="uid://bxc35kosfy6a1" path="res://graphics/pokemon/lycanroc/back.png" id="1_u16hy"]
+[ext_resource type="Texture2D" uid="uid://bjt3fjxpp6bdh" path="res://graphics/pokemon/lycanroc/back_shiny.png" id="2_lgbdu"]
+[ext_resource type="AudioStream" uid="uid://kujwxpv4nka4" path="res://sfx/se/cries/lycanroc_midday.wav" id="3_thjts"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oelg2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gi6c6"]
+[ext_resource type="Texture2D" uid="uid://6jqcuaejqsi" path="res://graphics/pokemon/lycanroc/front.png" id="6_hrucu"]
+[ext_resource type="Texture2D" uid="uid://bme4mftl3itot" path="res://graphics/pokemon/lycanroc/front_shiny.png" id="7_0hw08"]
+[ext_resource type="Texture2D" uid="uid://cn1nkguabm2q7" path="res://graphics/pokemon/lycanroc/icon.png" id="8_byx6f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_61tly"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kyqhi"]
+
+[sub_resource type="Resource" id="Resource_lbqvf"]
+script = ExtResource("9_61tly")
+nivel = 0
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_62odf"]
+script = ExtResource("9_61tly")
+moveID = 663
+
+[sub_resource type="Resource" id="Resource_vpp2w"]
+script = ExtResource("9_61tly")
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_isnb3"]
+script = ExtResource("9_61tly")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_g5diw"]
+script = ExtResource("9_61tly")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_juumd"]
+script = ExtResource("9_61tly")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_hum4o"]
+script = ExtResource("9_61tly")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_qbr8w"]
+script = ExtResource("9_61tly")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wj2tk"]
+script = ExtResource("9_61tly")
+nivel = 12
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_3dqro"]
+script = ExtResource("9_61tly")
+nivel = 16
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_58ehl"]
+script = ExtResource("9_61tly")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_7e7qv"]
+script = ExtResource("9_61tly")
+nivel = 24
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_ly2em"]
+script = ExtResource("9_61tly")
+nivel = 30
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_6kbas"]
+script = ExtResource("9_61tly")
+nivel = 36
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_sj15n"]
+script = ExtResource("9_61tly")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_rdqav"]
+script = ExtResource("9_61tly")
+nivel = 48
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_jd3c8"]
+script = ExtResource("9_61tly")
+nivel = 54
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_pdyd0"]
+script = ExtResource("9_61tly")
+nivel = 60
+moveID = 444
+
+[resource]
+script = ExtResource("10_kyqhi")
+id = 745
+baseHP = 75
+baseAttack = 115
+baseDefense = 65
+baseSpeed = 112
+baseSpAttack = 55
+baseSpDefense = 65
+types = Array[int]([6, 6])
+catchRate = 90
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([51, 146, 80])
+categoryName = "Wolf"
+speciesName = "Lycanroc"
+cryID = ExtResource("3_thjts")
+natDexNum = 745
+height = 0.8
+weight = 25.0
+description = "It has a calm and collected
+demeanor. It swiftly closes in on its prey,
+then slices them with the rocks in
+its mane."
+bodyColor = 5
+frontNormal = ExtResource("6_hrucu")
+frontShiny = ExtResource("7_0hw08")
+backNormal = ExtResource("1_u16hy")
+backShiny = ExtResource("2_lgbdu")
+icon = ExtResource("8_byx6f")
+frontPicYOffset = 5
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_61tly")]([SubResource("Resource_lbqvf"), SubResource("Resource_62odf"), SubResource("Resource_vpp2w"), SubResource("Resource_isnb3"), SubResource("Resource_g5diw"), SubResource("Resource_juumd"), SubResource("Resource_hum4o"), SubResource("Resource_qbr8w"), SubResource("Resource_wj2tk"), SubResource("Resource_3dqro"), SubResource("Resource_58ehl"), SubResource("Resource_7e7qv"), SubResource("Resource_ly2em"), SubResource("Resource_6kbas"), SubResource("Resource_sj15n"), SubResource("Resource_rdqav"), SubResource("Resource_jd3c8"), SubResource("Resource_pdyd0")])
+formSpeciesIDTable = Array[int]([745, 1173, 1174])

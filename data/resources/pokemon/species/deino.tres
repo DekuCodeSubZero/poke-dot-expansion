@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dddxlv4rm1wxf"]
+
+[ext_resource type="Texture2D" uid="uid://beuqa6xy2dl5f" path="res://graphics/pokemon/deino/back.png" id="1_pcuxq"]
+[ext_resource type="Texture2D" uid="uid://byyi5xskl06ly" path="res://graphics/pokemon/deino/back_shiny.png" id="2_06h5f"]
+[ext_resource type="AudioStream" uid="uid://c1kemh0r4xqbk" path="res://sfx/se/cries/deino.wav" id="3_e7res"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m4e5i"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mehq4"]
+[ext_resource type="Texture2D" uid="uid://bg6ujy4wq2mpf" path="res://graphics/pokemon/deino/front.png" id="6_qpedj"]
+[ext_resource type="Texture2D" uid="uid://c7kukuxtt4sp6" path="res://graphics/pokemon/deino/front_shiny.png" id="7_1mhch"]
+[ext_resource type="Texture2D" uid="uid://c1cm5i6u7qirw" path="res://graphics/pokemon/deino/icon.png" id="8_tltjd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4xwgp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_e6orr"]
+
+[sub_resource type="Resource" id="Resource_w2565"]
+script = ExtResource("4_m4e5i")
+metodo = 1
+param = 50
+especieDestino = 634
+
+[sub_resource type="Resource" id="Resource_axre5"]
+script = ExtResource("9_4xwgp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_3prbt"]
+script = ExtResource("9_4xwgp")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_hqnxj"]
+script = ExtResource("9_4xwgp")
+nivel = 4
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_6uw1u"]
+script = ExtResource("9_4xwgp")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_7asmi"]
+script = ExtResource("9_4xwgp")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_r4bdv"]
+script = ExtResource("9_4xwgp")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_4t0lk"]
+script = ExtResource("9_4xwgp")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_sp41g"]
+script = ExtResource("9_4xwgp")
+nivel = 24
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_4g3i1"]
+script = ExtResource("9_4xwgp")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_g8tu1"]
+script = ExtResource("9_4xwgp")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_bl8xm"]
+script = ExtResource("9_4xwgp")
+nivel = 36
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_nu57q"]
+script = ExtResource("9_4xwgp")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_awv56"]
+script = ExtResource("9_4xwgp")
+nivel = 44
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_8pyb8"]
+script = ExtResource("9_4xwgp")
+nivel = 48
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_tb137"]
+script = ExtResource("9_4xwgp")
+nivel = 52
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_mat2k"]
+script = ExtResource("9_4xwgp")
+nivel = 56
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_mgcsh"]
+script = ExtResource("9_4xwgp")
+nivel = 60
+moveID = 200
+
+[resource]
+script = ExtResource("10_e6orr")
+id = 633
+baseHP = 52
+baseAttack = 65
+baseDefense = 50
+baseSpeed = 38
+baseSpAttack = 45
+baseSpDefense = 50
+types = Array[int]([18, 17])
+catchRate = 45
+expYield = 60
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([55, 0, 0])
+categoryName = "Irate"
+speciesName = "Deino"
+cryID = ExtResource("3_e7res")
+natDexNum = 633
+height = 0.8
+weight = 17.3
+description = "Lacking sight, it's unaware of its
+surroundings, so it bumps into things and
+eats anything that moves. Approaching
+it carelessly is dangerous."
+bodyColor = 1
+frontNormal = ExtResource("6_qpedj")
+frontShiny = ExtResource("7_1mhch")
+backNormal = ExtResource("1_pcuxq")
+backShiny = ExtResource("2_06h5f")
+icon = ExtResource("8_tltjd")
+frontPicYOffset = 10
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_4xwgp")]([SubResource("Resource_axre5"), SubResource("Resource_3prbt"), SubResource("Resource_hqnxj"), SubResource("Resource_6uw1u"), SubResource("Resource_7asmi"), SubResource("Resource_r4bdv"), SubResource("Resource_4t0lk"), SubResource("Resource_sp41g"), SubResource("Resource_4g3i1"), SubResource("Resource_g8tu1"), SubResource("Resource_bl8xm"), SubResource("Resource_nu57q"), SubResource("Resource_awv56"), SubResource("Resource_8pyb8"), SubResource("Resource_tb137"), SubResource("Resource_mat2k"), SubResource("Resource_mgcsh")])
+evolutions = Array[ExtResource("4_m4e5i")]([SubResource("Resource_w2565")])

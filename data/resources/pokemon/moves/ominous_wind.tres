@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://chb07uqdgan20"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rf1sy"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_nj5r3"]
+
+[sub_resource type="Resource" id="Resource_tp8hs"]
+script = ExtResource("1_rf1sy")
+moveEffect = 15
+chance = 10
+selfTarget = true
+stageAtk = 1
+stageDef = 1
+stageSpAtk = 1
+stageSpDef = 1
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_nj5r3")
+id = 466
+moveName = "Ominous Wind"
+description = "A repulsive attack that may
+raise all stats."
+type = 8
+category = 2
+power = 60
+windMove = true
+additionalEffects = Array[ExtResource("1_rf1sy")]([SubResource("Resource_tp8hs")])

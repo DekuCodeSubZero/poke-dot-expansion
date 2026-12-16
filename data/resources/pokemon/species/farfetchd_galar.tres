@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dkni2jidaqnov"]
+
+[ext_resource type="Texture2D" uid="uid://3iyyku2arg0x" path="res://graphics/pokemon/farfetchd/galar/back.png" id="1_o3gga"]
+[ext_resource type="Texture2D" uid="uid://ddih3i5o4e2bi" path="res://graphics/pokemon/farfetchd/galar/back_shiny.png" id="2_n40x6"]
+[ext_resource type="AudioStream" uid="uid://bwn7503wx037w" path="res://sfx/se/cries/farfetchd.wav" id="3_bibj1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dwwcc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lklks"]
+[ext_resource type="Texture2D" uid="uid://bbsbilgdshev" path="res://graphics/pokemon/farfetchd/galar/front.png" id="6_qck4h"]
+[ext_resource type="Texture2D" uid="uid://ckmsh5wiohip5" path="res://graphics/pokemon/farfetchd/galar/front_shiny.png" id="7_ea5jo"]
+[ext_resource type="Texture2D" uid="uid://7p4778gi5i4o" path="res://graphics/pokemon/farfetchd/galar/icon.png" id="8_2mw1i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tvhwv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u3j34"]
+
+[sub_resource type="Resource" id="Resource_bobs6"]
+script = ExtResource("4_dwwcc")
+metodo = 7
+especieDestino = 865
+
+[sub_resource type="Resource" id="Resource_8vtt6"]
+script = ExtResource("9_tvhwv")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_s5cw7"]
+script = ExtResource("9_tvhwv")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_v5uvv"]
+script = ExtResource("9_tvhwv")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_1l136"]
+script = ExtResource("9_tvhwv")
+nivel = 10
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_0jiqu"]
+script = ExtResource("9_tvhwv")
+nivel = 15
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_32460"]
+script = ExtResource("9_tvhwv")
+nivel = 20
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_2b8mx"]
+script = ExtResource("9_tvhwv")
+nivel = 25
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_wrndf"]
+script = ExtResource("9_tvhwv")
+nivel = 30
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_ca1hp"]
+script = ExtResource("9_tvhwv")
+nivel = 35
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_0womh"]
+script = ExtResource("9_tvhwv")
+nivel = 40
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_vnvv4"]
+script = ExtResource("9_tvhwv")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_s5ho8"]
+script = ExtResource("9_tvhwv")
+nivel = 50
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_mrsnm"]
+script = ExtResource("9_tvhwv")
+nivel = 55
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_4qx1x"]
+script = ExtResource("9_tvhwv")
+nivel = 60
+moveID = 515
+
+[sub_resource type="Resource" id="Resource_ebb3a"]
+script = ExtResource("9_tvhwv")
+nivel = 65
+moveID = 413
+
+[resource]
+script = ExtResource("10_u3j34")
+id = 979
+baseHP = 52
+baseAttack = 95
+baseDefense = 55
+baseSpeed = 55
+baseSpAttack = 58
+baseSpDefense = 62
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 132
+evYieldAttack = 1
+itemCommon = 393
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 5])
+abilities = Array[int]([80, 0, 113])
+categoryName = "Wild Duck"
+speciesName = "Farfetch'd"
+cryID = ExtResource("3_bibj1")
+natDexNum = 83
+height = 0.8
+weight = 42.0
+description = "The stalks of leeks are thicker and longer
+in the Galar region. Brave Farfetch'd
+warriors that adapted to these stalks
+took on a unique form."
+bodyColor = 5
+frontNormal = ExtResource("6_qck4h")
+frontShiny = ExtResource("7_ea5jo")
+backNormal = ExtResource("1_o3gga")
+backShiny = ExtResource("2_n40x6")
+icon = ExtResource("8_2mw1i")
+frontPicYOffset = 9
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_tvhwv")]([SubResource("Resource_8vtt6"), SubResource("Resource_s5cw7"), SubResource("Resource_v5uvv"), SubResource("Resource_1l136"), SubResource("Resource_0jiqu"), SubResource("Resource_32460"), SubResource("Resource_2b8mx"), SubResource("Resource_wrndf"), SubResource("Resource_ca1hp"), SubResource("Resource_0womh"), SubResource("Resource_vnvv4"), SubResource("Resource_s5ho8"), SubResource("Resource_mrsnm"), SubResource("Resource_4qx1x"), SubResource("Resource_ebb3a")])
+evolutions = Array[ExtResource("4_dwwcc")]([SubResource("Resource_bobs6")])
+formSpeciesIDTable = Array[int]([83, 979])
+isGalarianForm = true

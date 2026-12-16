@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c6pmvwpjd0c72"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_g5y26"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0tsam"]
+
+[sub_resource type="Resource" id="Resource_l7qse"]
+script = ExtResource("1_g5y26")
+moveEffect = 15
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_0tsam")
+id = 96
+moveName = "Meditate"
+description = "Meditates in a peaceful
+fashion to raise Attack."
+effect = 2
+type = 15
+category = 3
+accuracy = 0
+target = 5
+pp = 40
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_g5y26")]([SubResource("Resource_l7qse")])

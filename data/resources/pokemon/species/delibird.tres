@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b216oi0fpasy7"]
+
+[ext_resource type="Texture2D" uid="uid://ptfnfjuaglex" path="res://graphics/pokemon/delibird/back.png" id="1_77017"]
+[ext_resource type="Texture2D" uid="uid://b8k1ost1yr30e" path="res://graphics/pokemon/delibird/back_shiny.png" id="2_q784x"]
+[ext_resource type="AudioStream" uid="uid://bfhcrdmfy1sh0" path="res://sfx/se/cries/delibird.wav" id="3_dh4dy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p504l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qcqan"]
+[ext_resource type="Texture2D" uid="uid://dmwt68n8hams" path="res://graphics/pokemon/delibird/front.png" id="6_b1ohb"]
+[ext_resource type="Texture2D" uid="uid://bgxlskuhxxq8q" path="res://graphics/pokemon/delibird/front_shiny.png" id="7_yyflp"]
+[ext_resource type="Texture2D" uid="uid://cj8o4ihgkqppn" path="res://graphics/pokemon/delibird/icon.png" id="8_phxyj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c53bk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qydmd"]
+
+[sub_resource type="Resource" id="Resource_qqd8e"]
+script = ExtResource("9_c53bk")
+moveID = 217
+
+[sub_resource type="Resource" id="Resource_k4anu"]
+script = ExtResource("9_c53bk")
+nivel = 25
+moveID = 65
+
+[resource]
+script = ExtResource("10_qydmd")
+id = 225
+baseHP = 45
+baseAttack = 55
+baseDefense = 45
+baseSpeed = 75
+baseSpAttack = 65
+baseSpDefense = 45
+types = Array[int]([16, 3])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([72, 55, 15])
+categoryName = "Delivery"
+speciesName = "Delibird"
+cryID = ExtResource("3_dh4dy")
+natDexNum = 225
+height = 0.9
+weight = 16.0
+description = "It carries food bundled up in its tail.
+There was a famous explorer who
+managed to scale Mt. Everest thanks
+to a Delibird sharing its food."
+frontNormal = ExtResource("6_b1ohb")
+frontShiny = ExtResource("7_yyflp")
+backNormal = ExtResource("1_77017")
+backShiny = ExtResource("2_q784x")
+icon = ExtResource("8_phxyj")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_c53bk")]([SubResource("Resource_qqd8e"), SubResource("Resource_k4anu")])

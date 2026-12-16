@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b5i6md3pfhhan"]
+
+[ext_resource type="Texture2D" uid="uid://i5g72nrgd4s7" path="res://graphics/pokemon/raging_bolt/back.png" id="1_l7w36"]
+[ext_resource type="Texture2D" uid="uid://bincseupm85op" path="res://graphics/pokemon/raging_bolt/back_shiny.png" id="2_7y4q2"]
+[ext_resource type="AudioStream" uid="uid://ogawafndsovl" path="res://sfx/se/cries/raging_bolt.wav" id="3_i3ig7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tdb5n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0a1aa"]
+[ext_resource type="Texture2D" uid="uid://h2nhuu1umd31" path="res://graphics/pokemon/raging_bolt/front.png" id="6_dqob8"]
+[ext_resource type="Texture2D" uid="uid://5llljbndjn6b" path="res://graphics/pokemon/raging_bolt/front_shiny.png" id="7_52kao"]
+[ext_resource type="Texture2D" uid="uid://busx6p8okma8b" path="res://graphics/pokemon/raging_bolt/icon.png" id="8_pissq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t7600"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_63l2f"]
+
+[sub_resource type="Resource" id="Resource_c4ma4"]
+script = ExtResource("9_t7600")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ookx8"]
+script = ExtResource("9_t7600")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_52ocg"]
+script = ExtResource("9_t7600")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_b2tuv"]
+script = ExtResource("9_t7600")
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_ftoqk"]
+script = ExtResource("9_t7600")
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_tt57d"]
+script = ExtResource("9_t7600")
+nivel = 7
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_nkvkd"]
+script = ExtResource("9_t7600")
+nivel = 14
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_0gw6x"]
+script = ExtResource("9_t7600")
+nivel = 21
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_wqd4x"]
+script = ExtResource("9_t7600")
+nivel = 28
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_flvuf"]
+script = ExtResource("9_t7600")
+nivel = 35
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_uy0pv"]
+script = ExtResource("9_t7600")
+nivel = 42
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_lvtc6"]
+script = ExtResource("9_t7600")
+nivel = 49
+moveID = 837
+
+[sub_resource type="Resource" id="Resource_ur60v"]
+script = ExtResource("9_t7600")
+nivel = 56
+moveID = 655
+
+[sub_resource type="Resource" id="Resource_srqvm"]
+script = ExtResource("9_t7600")
+nivel = 63
+moveID = 732
+
+[sub_resource type="Resource" id="Resource_tr1hm"]
+script = ExtResource("9_t7600")
+nivel = 70
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_q5vm1"]
+script = ExtResource("9_t7600")
+nivel = 77
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_elwgi"]
+script = ExtResource("9_t7600")
+nivel = 84
+moveID = 704
+
+[sub_resource type="Resource" id="Resource_8awy5"]
+script = ExtResource("9_t7600")
+nivel = 91
+moveID = 87
+
+[resource]
+script = ExtResource("10_63l2f")
+id = 1428
+baseHP = 125
+baseAttack = 73
+baseDefense = 91
+baseSpeed = 75
+baseSpAttack = 137
+baseSpDefense = 89
+types = Array[int]([14, 17])
+catchRate = 10
+expYield = 295
+evYieldSpAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Raging Bolt"
+cryID = ExtResource("3_i3ig7")
+natDexNum = 1428
+height = 5.2
+weight = 480.0
+description = "It bears resemblance to a Pokémon
+that became a hot topic for a short
+while after a paranomal magazine
+touted it as Raikou's ancestor."
+bodyColor = 2
+frontNormal = ExtResource("6_dqob8")
+frontShiny = ExtResource("7_52kao")
+backNormal = ExtResource("1_l7w36")
+backShiny = ExtResource("2_7y4q2")
+icon = ExtResource("8_pissq")
+levelUpLearnset = Array[ExtResource("9_t7600")]([SubResource("Resource_c4ma4"), SubResource("Resource_ookx8"), SubResource("Resource_52ocg"), SubResource("Resource_b2tuv"), SubResource("Resource_ftoqk"), SubResource("Resource_tt57d"), SubResource("Resource_nkvkd"), SubResource("Resource_0gw6x"), SubResource("Resource_wqd4x"), SubResource("Resource_flvuf"), SubResource("Resource_uy0pv"), SubResource("Resource_lvtc6"), SubResource("Resource_ur60v"), SubResource("Resource_srqvm"), SubResource("Resource_tr1hm"), SubResource("Resource_q5vm1"), SubResource("Resource_elwgi"), SubResource("Resource_8awy5")])
+isParadox = true

@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://drlgjy2hats5o"]
+
+[ext_resource type="Texture2D" uid="uid://oa5in4miqrsd" path="res://graphics/pokemon/yungoos/back.png" id="1_kmfya"]
+[ext_resource type="Texture2D" uid="uid://dd0gjpik3i017" path="res://graphics/pokemon/yungoos/back_shiny.png" id="2_p0kfx"]
+[ext_resource type="AudioStream" uid="uid://blxv4mhwljaoq" path="res://sfx/se/cries/yungoos.wav" id="3_tcgf2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_im32t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e351g"]
+[ext_resource type="Texture2D" uid="uid://iepny24ylbfp" path="res://graphics/pokemon/yungoos/front.png" id="6_pq4c4"]
+[ext_resource type="Texture2D" uid="uid://dfvremfvw7u32" path="res://graphics/pokemon/yungoos/front_shiny.png" id="7_6n0rl"]
+[ext_resource type="Texture2D" uid="uid://b46553faxb3tq" path="res://graphics/pokemon/yungoos/icon.png" id="8_4dsss"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ch28t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pmdtw"]
+
+[sub_resource type="Resource" id="Resource_r7edi"]
+script = ExtResource("4_im32t")
+metodo = 1
+param = 20
+especieDestino = 735
+
+[sub_resource type="Resource" id="Resource_t1p0c"]
+script = ExtResource("9_ch28t")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_428ql"]
+script = ExtResource("9_ch28t")
+nivel = 3
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_mpuqi"]
+script = ExtResource("9_ch28t")
+nivel = 7
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_x1dfw"]
+script = ExtResource("9_ch28t")
+nivel = 10
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_xx21s"]
+script = ExtResource("9_ch28t")
+nivel = 13
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_cavmk"]
+script = ExtResource("9_ch28t")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_h7d8x"]
+script = ExtResource("9_ch28t")
+nivel = 22
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_sm0jy"]
+script = ExtResource("9_ch28t")
+nivel = 25
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_labjn"]
+script = ExtResource("9_ch28t")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_34rfi"]
+script = ExtResource("9_ch28t")
+nivel = 31
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_pl3of"]
+script = ExtResource("9_ch28t")
+nivel = 34
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_qbw78"]
+script = ExtResource("9_ch28t")
+nivel = 37
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_2318w"]
+script = ExtResource("9_ch28t")
+nivel = 40
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_5mjkf"]
+script = ExtResource("9_ch28t")
+nivel = 43
+moveID = 156
+
+[resource]
+script = ExtResource("10_pmdtw")
+id = 734
+baseHP = 48
+baseAttack = 70
+baseDefense = 30
+baseSpeed = 45
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([1, 1])
+expYield = 51
+evYieldAttack = 1
+itemRare = 516
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([198, 173, 91])
+categoryName = "Loitering"
+speciesName = "Yungoos"
+cryID = ExtResource("3_tcgf2")
+natDexNum = 734
+height = 0.4
+weight = 6.0
+description = "With its sharp fangs, it will bite anything.
+It wanders around in a never-ending
+search for food. At dusk, it collapses
+and falls asleep on the spot."
+bodyColor = 5
+frontNormal = ExtResource("6_pq4c4")
+frontShiny = ExtResource("7_6n0rl")
+backNormal = ExtResource("1_kmfya")
+backShiny = ExtResource("2_p0kfx")
+icon = ExtResource("8_4dsss")
+frontPicYOffset = 12
+backPicYOffset = 14
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_ch28t")]([SubResource("Resource_t1p0c"), SubResource("Resource_428ql"), SubResource("Resource_mpuqi"), SubResource("Resource_x1dfw"), SubResource("Resource_xx21s"), SubResource("Resource_cavmk"), SubResource("Resource_h7d8x"), SubResource("Resource_sm0jy"), SubResource("Resource_labjn"), SubResource("Resource_34rfi"), SubResource("Resource_pl3of"), SubResource("Resource_qbw78"), SubResource("Resource_2318w"), SubResource("Resource_5mjkf")])
+evolutions = Array[ExtResource("4_im32t")]([SubResource("Resource_r7edi")])

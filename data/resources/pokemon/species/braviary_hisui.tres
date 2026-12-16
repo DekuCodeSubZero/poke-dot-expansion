@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwctdbqlbl5d3"]
+
+[ext_resource type="Texture2D" uid="uid://b4o1xa6kwxn55" path="res://graphics/pokemon/braviary/hisui/back.png" id="1_mchkg"]
+[ext_resource type="Texture2D" uid="uid://cg43tcpq85q4q" path="res://graphics/pokemon/braviary/hisui/back_shiny.png" id="2_v2560"]
+[ext_resource type="AudioStream" uid="uid://bih4dibhgjiry" path="res://sfx/se/cries/braviary.wav" id="3_8rtkc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c1342"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fgg6u"]
+[ext_resource type="Texture2D" uid="uid://bw120tq60vgx4" path="res://graphics/pokemon/braviary/hisui/front.png" id="6_u7aux"]
+[ext_resource type="Texture2D" uid="uid://cgmn8h2ej522r" path="res://graphics/pokemon/braviary/hisui/front_shiny.png" id="7_i248o"]
+[ext_resource type="Texture2D" uid="uid://b3xrn85sxxpcj" path="res://graphics/pokemon/braviary/hisui/icon.png" id="8_4dymc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0gyu2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_23fo6"]
+
+[sub_resource type="Resource" id="Resource_sg8gn"]
+script = ExtResource("9_0gyu2")
+nivel = 0
+moveID = 768
+
+[sub_resource type="Resource" id="Resource_202ca"]
+script = ExtResource("9_0gyu2")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_k3vdm"]
+script = ExtResource("9_0gyu2")
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_husrh"]
+script = ExtResource("9_0gyu2")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_jgk8i"]
+script = ExtResource("9_0gyu2")
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_nxfjn"]
+script = ExtResource("9_0gyu2")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_nqvwp"]
+script = ExtResource("9_0gyu2")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_a2nh7"]
+script = ExtResource("9_0gyu2")
+nivel = 18
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_hxw0c"]
+script = ExtResource("9_0gyu2")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_pecao"]
+script = ExtResource("9_0gyu2")
+nivel = 30
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_cc2dw"]
+script = ExtResource("9_0gyu2")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_6nvot"]
+script = ExtResource("9_0gyu2")
+nivel = 42
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_t5dgr"]
+script = ExtResource("9_0gyu2")
+nivel = 48
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_q5c54"]
+script = ExtResource("9_0gyu2")
+nivel = 57
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_wnh8f"]
+script = ExtResource("9_0gyu2")
+nivel = 64
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_x3cuk"]
+script = ExtResource("9_0gyu2")
+nivel = 72
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_fpy2x"]
+script = ExtResource("9_0gyu2")
+nivel = 80
+moveID = 542
+
+[resource]
+script = ExtResource("10_23fo6")
+id = 1004
+baseHP = 110
+baseAttack = 83
+baseDefense = 70
+baseSpeed = 65
+baseSpAttack = 112
+baseSpDefense = 70
+types = Array[int]([15, 3])
+catchRate = 60
+expYield = 179
+evYieldSpAttack = 2
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 125, 110])
+categoryName = "Battle Cry"
+speciesName = "Braviary"
+cryID = ExtResource("3_8rtkc")
+natDexNum = 628
+height = 1.7
+weight = 43.4
+description = "Screaming a bloodcurdling battle
+cry, this huge and ferocious bird
+Pokémon goes out on the hunt."
+bodyColor = 8
+frontNormal = ExtResource("6_u7aux")
+frontShiny = ExtResource("7_i248o")
+backNormal = ExtResource("1_mchkg")
+backShiny = ExtResource("2_v2560")
+icon = ExtResource("8_4dymc")
+backPicYOffset = 7
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_0gyu2")]([SubResource("Resource_sg8gn"), SubResource("Resource_202ca"), SubResource("Resource_k3vdm"), SubResource("Resource_husrh"), SubResource("Resource_jgk8i"), SubResource("Resource_nxfjn"), SubResource("Resource_nqvwp"), SubResource("Resource_a2nh7"), SubResource("Resource_hxw0c"), SubResource("Resource_pecao"), SubResource("Resource_cc2dw"), SubResource("Resource_6nvot"), SubResource("Resource_t5dgr"), SubResource("Resource_q5c54"), SubResource("Resource_wnh8f"), SubResource("Resource_x3cuk"), SubResource("Resource_fpy2x")])
+formSpeciesIDTable = Array[int]([628, 1004])
+isHisuianForm = true

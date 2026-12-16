@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8cd0xl8i64a3"]
+
+[ext_resource type="Texture2D" uid="uid://bj3d4xtju436o" path="res://graphics/pokemon/clefable/mega/back.png" id="1_4nm1m"]
+[ext_resource type="Texture2D" uid="uid://cprcgy0ehf8a4" path="res://graphics/pokemon/clefable/mega/back_shiny.png" id="2_4jyi1"]
+[ext_resource type="AudioStream" uid="uid://umynuibejhkq" path="res://sfx/se/cries/clefable_mega.wav" id="3_voiqi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_epvf0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qch76"]
+[ext_resource type="Texture2D" uid="uid://b5k2d5ayruh4d" path="res://graphics/pokemon/clefable/mega/front.png" id="6_kcmsh"]
+[ext_resource type="Texture2D" uid="uid://dphs7vofm1hq6" path="res://graphics/pokemon/clefable/mega/front_shiny.png" id="7_hmevh"]
+[ext_resource type="Texture2D" uid="uid://btrkhjsgm1ydj" path="res://graphics/pokemon/clefable/mega/icon.png" id="8_kllem"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_03hmv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pop2p"]
+
+[sub_resource type="Resource" id="Resource_k3512"]
+script = ExtResource("5_qch76")
+metodo = 14
+especieDestino = 1524
+item = 829
+
+[sub_resource type="Resource" id="Resource_q4vxh"]
+script = ExtResource("5_qch76")
+metodo = 5
+especieDestino = 36
+
+[sub_resource type="Resource" id="Resource_ogoo5"]
+script = ExtResource("5_qch76")
+metodo = 7
+especieDestino = 36
+
+[sub_resource type="Resource" id="Resource_hlsml"]
+script = ExtResource("9_03hmv")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_fopl5"]
+script = ExtResource("9_03hmv")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gvyl3"]
+script = ExtResource("9_03hmv")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_yifoh"]
+script = ExtResource("9_03hmv")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_axl02"]
+script = ExtResource("9_03hmv")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_ujka0"]
+script = ExtResource("9_03hmv")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_40pf4"]
+script = ExtResource("9_03hmv")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_sckln"]
+script = ExtResource("9_03hmv")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_1olvu"]
+script = ExtResource("9_03hmv")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_hhgor"]
+script = ExtResource("9_03hmv")
+moveID = 266
+
+[sub_resource type="Resource" id="Resource_jaee3"]
+script = ExtResource("9_03hmv")
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_dhdro"]
+script = ExtResource("9_03hmv")
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_x2cs7"]
+script = ExtResource("9_03hmv")
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_uabpc"]
+script = ExtResource("9_03hmv")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_3mvip"]
+script = ExtResource("9_03hmv")
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_xkw34"]
+script = ExtResource("9_03hmv")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_sw4ox"]
+script = ExtResource("9_03hmv")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_cmp0y"]
+script = ExtResource("9_03hmv")
+moveID = 118
+
+[sub_resource type="Resource" id="Resource_fsvwf"]
+script = ExtResource("9_03hmv")
+moveID = 309
+
+[sub_resource type="Resource" id="Resource_5mxtx"]
+script = ExtResource("9_03hmv")
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_25pea"]
+script = ExtResource("9_03hmv")
+moveID = 719
+
+[resource]
+script = ExtResource("10_pop2p")
+id = 1524
+baseHP = 95
+baseAttack = 80
+baseDefense = 93
+baseSpeed = 70
+baseSpAttack = 135
+baseSpDefense = 110
+types = Array[int]([19, 3])
+catchRate = 25
+expYield = 242
+evYieldHP = 3
+itemRare = 217
+genderRatio = 191
+eggCycles = 10
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([156, 156, 156])
+categoryName = "Fairy"
+speciesName = "Clefable"
+cryID = ExtResource("3_voiqi")
+natDexNum = 36
+height = 1.7
+weight = 42.3
+description = "It flies by using the power of
+moonlight to control gravity within
+a radius of over 32 feet around it."
+bodyColor = 9
+frontNormal = ExtResource("6_kcmsh")
+frontShiny = ExtResource("7_hmevh")
+backNormal = ExtResource("1_4nm1m")
+backShiny = ExtResource("2_4jyi1")
+icon = ExtResource("8_kllem")
+backPicYOffset = 3
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_03hmv")]([SubResource("Resource_hlsml"), SubResource("Resource_fopl5"), SubResource("Resource_gvyl3"), SubResource("Resource_yifoh"), SubResource("Resource_axl02"), SubResource("Resource_ujka0"), SubResource("Resource_40pf4"), SubResource("Resource_sckln"), SubResource("Resource_1olvu"), SubResource("Resource_hhgor"), SubResource("Resource_jaee3"), SubResource("Resource_dhdro"), SubResource("Resource_x2cs7"), SubResource("Resource_uabpc"), SubResource("Resource_3mvip"), SubResource("Resource_xkw34"), SubResource("Resource_sw4ox"), SubResource("Resource_cmp0y"), SubResource("Resource_fsvwf"), SubResource("Resource_5mxtx"), SubResource("Resource_25pea")])
+formSpeciesIDTable = Array[int]([36, 1524])
+formChangeTable = Array[ExtResource("5_qch76")]([SubResource("Resource_k3512"), SubResource("Resource_q4vxh"), SubResource("Resource_ogoo5")])
+isMegaEvolution = true

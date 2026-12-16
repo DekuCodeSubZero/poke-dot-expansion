@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxn4mpfe7o3a3"]
+
+[ext_resource type="Texture2D" uid="uid://cx66865xybvtm" path="res://graphics/pokemon/chandelure/back.png" id="1_u7sva"]
+[ext_resource type="Texture2D" uid="uid://cw5lcj6sxrpad" path="res://graphics/pokemon/chandelure/back_shiny.png" id="2_df618"]
+[ext_resource type="AudioStream" uid="uid://cgi7e55xyjpmn" path="res://sfx/se/cries/chandelure.wav" id="3_c0htt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1o1rr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u4uh0"]
+[ext_resource type="Texture2D" uid="uid://cf8whuyl1cnkn" path="res://graphics/pokemon/chandelure/front.png" id="6_ygs1k"]
+[ext_resource type="Texture2D" uid="uid://cpm7532a3s77i" path="res://graphics/pokemon/chandelure/front_shiny.png" id="7_fpkg8"]
+[ext_resource type="Texture2D" uid="uid://d0vyfd2uycydw" path="res://graphics/pokemon/chandelure/icon.png" id="8_fv8o8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1uh4q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_flak1"]
+
+[sub_resource type="Resource" id="Resource_tnak6"]
+script = ExtResource("5_u4uh0")
+metodo = 14
+especieDestino = 1537
+item = 842
+
+[sub_resource type="Resource" id="Resource_fmdat"]
+script = ExtResource("5_u4uh0")
+metodo = 5
+especieDestino = 609
+
+[sub_resource type="Resource" id="Resource_bgub3"]
+script = ExtResource("5_u4uh0")
+metodo = 7
+especieDestino = 609
+
+[sub_resource type="Resource" id="Resource_1iddf"]
+script = ExtResource("9_1uh4q")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_l0nsi"]
+script = ExtResource("9_1uh4q")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_c2hv7"]
+script = ExtResource("9_1uh4q")
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_hrpnq"]
+script = ExtResource("9_1uh4q")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_7gwbe"]
+script = ExtResource("9_1uh4q")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_3qxno"]
+script = ExtResource("9_1uh4q")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_e4chg"]
+script = ExtResource("9_1uh4q")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_g0d75"]
+script = ExtResource("9_1uh4q")
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_nmvsw"]
+script = ExtResource("9_1uh4q")
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_4q536"]
+script = ExtResource("9_1uh4q")
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_sweo1"]
+script = ExtResource("9_1uh4q")
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_j8xg0"]
+script = ExtResource("9_1uh4q")
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_sisqw"]
+script = ExtResource("9_1uh4q")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fys4r"]
+script = ExtResource("9_1uh4q")
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_417me"]
+script = ExtResource("9_1uh4q")
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_j35kk"]
+script = ExtResource("9_1uh4q")
+moveID = 517
+
+[resource]
+script = ExtResource("10_flak1")
+id = 609
+baseHP = 60
+baseAttack = 55
+baseDefense = 90
+baseSpeed = 80
+baseSpAttack = 145
+baseSpDefense = 90
+types = Array[int]([8, 11])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([18, 49, 151])
+categoryName = "Luring"
+speciesName = "Chandelure"
+cryID = ExtResource("3_c0htt")
+natDexNum = 609
+height = 1.0
+weight = 34.3
+description = "Being consumed in Chandelure's flame burns
+up the spirit, leaving the body behind.
+By waving the flames on its arms, it puts
+its foes into a hypnotic trance."
+bodyColor = 4
+frontNormal = ExtResource("6_ygs1k")
+frontShiny = ExtResource("7_fpkg8")
+backNormal = ExtResource("1_u7sva")
+backShiny = ExtResource("2_df618")
+icon = ExtResource("8_fv8o8")
+frontPicYOffset = 4
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_1uh4q")]([SubResource("Resource_1iddf"), SubResource("Resource_l0nsi"), SubResource("Resource_c2hv7"), SubResource("Resource_hrpnq"), SubResource("Resource_7gwbe"), SubResource("Resource_3qxno"), SubResource("Resource_e4chg"), SubResource("Resource_g0d75"), SubResource("Resource_nmvsw"), SubResource("Resource_4q536"), SubResource("Resource_sweo1"), SubResource("Resource_j8xg0"), SubResource("Resource_sisqw"), SubResource("Resource_fys4r"), SubResource("Resource_417me"), SubResource("Resource_j35kk")])
+formSpeciesIDTable = Array[int]([609, 1537])
+formChangeTable = Array[ExtResource("5_u4uh0")]([SubResource("Resource_tnak6"), SubResource("Resource_fmdat"), SubResource("Resource_bgub3")])

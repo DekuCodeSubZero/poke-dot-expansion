@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dum4l7lf6xa4g"]
+
+[ext_resource type="Texture2D" uid="uid://b5l0hqryl4dav" path="res://graphics/pokemon/primarina/back.png" id="1_ffbg6"]
+[ext_resource type="Texture2D" uid="uid://bcafwwpf6pqxs" path="res://graphics/pokemon/primarina/back_shiny.png" id="2_kyno4"]
+[ext_resource type="AudioStream" uid="uid://d1i3wnqgjhs2v" path="res://sfx/se/cries/primarina.wav" id="3_vp6tc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_737rc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6j14a"]
+[ext_resource type="Texture2D" uid="uid://by48i8ts83rh2" path="res://graphics/pokemon/primarina/front.png" id="6_ugjba"]
+[ext_resource type="Texture2D" uid="uid://cn3tq716uls7k" path="res://graphics/pokemon/primarina/front_shiny.png" id="7_wxk4l"]
+[ext_resource type="Texture2D" uid="uid://cjk4fygkojjkw" path="res://graphics/pokemon/primarina/icon.png" id="8_02rn4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tr6ah"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q71au"]
+
+[sub_resource type="Resource" id="Resource_bx1cb"]
+script = ExtResource("9_tr6ah")
+nivel = 0
+moveID = 627
+
+[sub_resource type="Resource" id="Resource_573ns"]
+script = ExtResource("9_tr6ah")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_6dhk7"]
+script = ExtResource("9_tr6ah")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_57e02"]
+script = ExtResource("9_tr6ah")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_trc18"]
+script = ExtResource("9_tr6ah")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_tdeiv"]
+script = ExtResource("9_tr6ah")
+nivel = 9
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_i30ly"]
+script = ExtResource("9_tr6ah")
+nivel = 12
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_6a7yq"]
+script = ExtResource("9_tr6ah")
+nivel = 15
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_x3kog"]
+script = ExtResource("9_tr6ah")
+nivel = 20
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_whdk2"]
+script = ExtResource("9_tr6ah")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_qjqtd"]
+script = ExtResource("9_tr6ah")
+nivel = 30
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_or1t3"]
+script = ExtResource("9_tr6ah")
+nivel = 37
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_gpowa"]
+script = ExtResource("9_tr6ah")
+nivel = 44
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_pvx4e"]
+script = ExtResource("9_tr6ah")
+nivel = 51
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_88kd4"]
+script = ExtResource("9_tr6ah")
+nivel = 58
+moveID = 56
+
+[resource]
+script = ExtResource("10_q71au")
+id = 730
+baseHP = 80
+baseAttack = 74
+baseDefense = 74
+baseSpeed = 60
+baseSpAttack = 126
+baseSpDefense = 116
+types = Array[int]([12, 19])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 204])
+categoryName = "Soloist"
+speciesName = "Primarina"
+cryID = ExtResource("3_vp6tc")
+natDexNum = 730
+height = 1.8
+weight = 44.0
+description = "It controls its water balloons with song.
+The melody is learned from others of
+its kind and is passed down from one
+generation to the next."
+bodyColor = 1
+frontNormal = ExtResource("6_ugjba")
+frontShiny = ExtResource("7_wxk4l")
+backNormal = ExtResource("1_ffbg6")
+backShiny = ExtResource("2_kyno4")
+icon = ExtResource("8_02rn4")
+levelUpLearnset = Array[ExtResource("9_tr6ah")]([SubResource("Resource_bx1cb"), SubResource("Resource_573ns"), SubResource("Resource_6dhk7"), SubResource("Resource_57e02"), SubResource("Resource_trc18"), SubResource("Resource_tdeiv"), SubResource("Resource_i30ly"), SubResource("Resource_6a7yq"), SubResource("Resource_x3kog"), SubResource("Resource_whdk2"), SubResource("Resource_qjqtd"), SubResource("Resource_or1t3"), SubResource("Resource_gpowa"), SubResource("Resource_pvx4e"), SubResource("Resource_88kd4")])

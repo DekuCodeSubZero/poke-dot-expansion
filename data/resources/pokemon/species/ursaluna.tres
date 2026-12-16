@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://6kridpt4okg6"]
+
+[ext_resource type="Texture2D" uid="uid://delhnq6rm540f" path="res://graphics/pokemon/ursaluna/back.png" id="1_2wn45"]
+[ext_resource type="Texture2D" uid="uid://dnoyjh8w8tj0t" path="res://graphics/pokemon/ursaluna/back_shiny.png" id="2_ufk6o"]
+[ext_resource type="AudioStream" uid="uid://bapgu5qtb2wi1" path="res://sfx/se/cries/ursaluna.wav" id="3_yf4kj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8j0dy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_24hc3"]
+[ext_resource type="Texture2D" uid="uid://t5cp2wi5h8w5" path="res://graphics/pokemon/ursaluna/front.png" id="6_g5vxi"]
+[ext_resource type="Texture2D" uid="uid://c5e8awb42lkbc" path="res://graphics/pokemon/ursaluna/front_shiny.png" id="7_yx57b"]
+[ext_resource type="Texture2D" uid="uid://dpmkqo2foj5o2" path="res://graphics/pokemon/ursaluna/icon.png" id="8_snhcn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6fl6g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ubc0u"]
+
+[sub_resource type="Resource" id="Resource_m2s3m"]
+script = ExtResource("9_6fl6g")
+nivel = 0
+moveID = 766
+
+[sub_resource type="Resource" id="Resource_qcodc"]
+script = ExtResource("9_6fl6g")
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_qk1od"]
+script = ExtResource("9_6fl6g")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_n55si"]
+script = ExtResource("9_6fl6g")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_n3er4"]
+script = ExtResource("9_6fl6g")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_p436a"]
+script = ExtResource("9_6fl6g")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_s42rx"]
+script = ExtResource("9_6fl6g")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_wd02t"]
+script = ExtResource("9_6fl6g")
+nivel = 13
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_4mpe3"]
+script = ExtResource("9_6fl6g")
+nivel = 17
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_xtady"]
+script = ExtResource("9_6fl6g")
+nivel = 22
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_5ty12"]
+script = ExtResource("9_6fl6g")
+nivel = 25
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_prhoq"]
+script = ExtResource("9_6fl6g")
+nivel = 29
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_dlxmu"]
+script = ExtResource("9_6fl6g")
+nivel = 35
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_7uqxo"]
+script = ExtResource("9_6fl6g")
+nivel = 41
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_yw05l"]
+script = ExtResource("9_6fl6g")
+nivel = 41
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_pgb6d"]
+script = ExtResource("9_6fl6g")
+nivel = 48
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_h7ku0"]
+script = ExtResource("9_6fl6g")
+nivel = 56
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_1l6sw"]
+script = ExtResource("9_6fl6g")
+nivel = 64
+moveID = 359
+
+[resource]
+script = ExtResource("10_ubc0u")
+id = 901
+baseHP = 130
+baseAttack = 140
+baseDefense = 105
+baseSpeed = 50
+baseSpAttack = 45
+baseSpDefense = 80
+types = Array[int]([5, 1])
+catchRate = 20
+expYield = 275
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([62, 171, 127])
+categoryName = "Peat"
+speciesName = "Ursaluna"
+cryID = ExtResource("3_yf4kj")
+natDexNum = 901
+height = 2.4
+weight = 290.0
+description = "Swampy terrain gives Ursaluna its burly
+physique and newfound capacity to
+manipulate peat at will."
+bodyColor = 5
+frontNormal = ExtResource("6_g5vxi")
+frontShiny = ExtResource("7_yx57b")
+backNormal = ExtResource("1_2wn45")
+backShiny = ExtResource("2_ufk6o")
+icon = ExtResource("8_snhcn")
+frontPicYOffset = 3
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_6fl6g")]([SubResource("Resource_m2s3m"), SubResource("Resource_qcodc"), SubResource("Resource_qk1od"), SubResource("Resource_n55si"), SubResource("Resource_n3er4"), SubResource("Resource_p436a"), SubResource("Resource_s42rx"), SubResource("Resource_wd02t"), SubResource("Resource_4mpe3"), SubResource("Resource_xtady"), SubResource("Resource_5ty12"), SubResource("Resource_prhoq"), SubResource("Resource_dlxmu"), SubResource("Resource_7uqxo"), SubResource("Resource_yw05l"), SubResource("Resource_pgb6d"), SubResource("Resource_h7ku0"), SubResource("Resource_1l6sw")])
+formSpeciesIDTable = Array[int]([901, 1424])

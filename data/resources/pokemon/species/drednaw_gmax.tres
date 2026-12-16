@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://s32bm60sy46i"]
+
+[ext_resource type="Texture2D" uid="uid://b3h8yb46b4gu2" path="res://graphics/pokemon/drednaw/gmax/back.png" id="1_sjwbr"]
+[ext_resource type="Texture2D" uid="uid://b556s43vrt2fl" path="res://graphics/pokemon/drednaw/gmax/back_shiny.png" id="2_3g27n"]
+[ext_resource type="AudioStream" uid="uid://hkwv1lqirnyp" path="res://sfx/se/cries/drednaw.wav" id="3_jqjw5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7tvmj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fjkx6"]
+[ext_resource type="Texture2D" uid="uid://caopfbdnyc7ev" path="res://graphics/pokemon/drednaw/gmax/front.png" id="6_2fc84"]
+[ext_resource type="Texture2D" uid="uid://dq0sxntmwuydt" path="res://graphics/pokemon/drednaw/gmax/front_shiny.png" id="7_rv34q"]
+[ext_resource type="Texture2D" uid="uid://di6coxid5srmt" path="res://graphics/pokemon/drednaw/gmax/icon.png" id="8_1cqup"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jdhy2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vvlal"]
+
+[sub_resource type="Resource" id="Resource_lo18b"]
+script = ExtResource("5_fjkx6")
+metodo = 20
+especieDestino = 1508
+
+[sub_resource type="Resource" id="Resource_820c8"]
+script = ExtResource("5_fjkx6")
+metodo = 5
+especieDestino = 834
+
+[sub_resource type="Resource" id="Resource_38vbi"]
+script = ExtResource("5_fjkx6")
+metodo = 7
+especieDestino = 834
+
+[sub_resource type="Resource" id="Resource_ff5p0"]
+script = ExtResource("9_jdhy2")
+nivel = 0
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_r2k2l"]
+script = ExtResource("9_jdhy2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_22lol"]
+script = ExtResource("9_jdhy2")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_bpfxs"]
+script = ExtResource("9_jdhy2")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_w1rkh"]
+script = ExtResource("9_jdhy2")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_et0ho"]
+script = ExtResource("9_jdhy2")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_p13nw"]
+script = ExtResource("9_jdhy2")
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_b2q13"]
+script = ExtResource("9_jdhy2")
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_j3d63"]
+script = ExtResource("9_jdhy2")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_8m4om"]
+script = ExtResource("9_jdhy2")
+nivel = 30
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_omhru"]
+script = ExtResource("9_jdhy2")
+nivel = 39
+moveID = 692
+
+[sub_resource type="Resource" id="Resource_h76ve"]
+script = ExtResource("9_jdhy2")
+nivel = 48
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_qix28"]
+script = ExtResource("9_jdhy2")
+nivel = 57
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_pxu7g"]
+script = ExtResource("9_jdhy2")
+nivel = 66
+moveID = 457
+
+[resource]
+script = ExtResource("10_vvlal")
+id = 1508
+baseHP = 90
+baseAttack = 115
+baseDefense = 90
+baseSpeed = 74
+baseSpAttack = 48
+baseSpDefense = 68
+types = Array[int]([12, 6])
+catchRate = 75
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([173, 75, 33])
+categoryName = "Bite"
+speciesName = "Drednaw"
+cryID = ExtResource("3_jqjw5")
+natDexNum = 834
+height = 24.0
+description = "In the Galar region, there's a tale
+about this Pokémon chewing up a
+mountain and using the rubble to stop a
+flood."
+bodyColor = 3
+frontNormal = ExtResource("6_2fc84")
+frontShiny = ExtResource("7_rv34q")
+backNormal = ExtResource("1_sjwbr")
+backShiny = ExtResource("2_3g27n")
+icon = ExtResource("8_1cqup")
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_jdhy2")]([SubResource("Resource_ff5p0"), SubResource("Resource_r2k2l"), SubResource("Resource_22lol"), SubResource("Resource_bpfxs"), SubResource("Resource_w1rkh"), SubResource("Resource_et0ho"), SubResource("Resource_p13nw"), SubResource("Resource_b2q13"), SubResource("Resource_j3d63"), SubResource("Resource_8m4om"), SubResource("Resource_omhru"), SubResource("Resource_h76ve"), SubResource("Resource_qix28"), SubResource("Resource_pxu7g")])
+formSpeciesIDTable = Array[int]([834, 1508])
+formChangeTable = Array[ExtResource("5_fjkx6")]([SubResource("Resource_lo18b"), SubResource("Resource_820c8"), SubResource("Resource_38vbi")])
+isGigantamax = true

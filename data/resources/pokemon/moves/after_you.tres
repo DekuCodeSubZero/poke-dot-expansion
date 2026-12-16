@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://sus5fm037i6c"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ndx8o"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_klyye"]
+
+[sub_resource type="Resource" id="Resource_4vy2e"]
+script = ExtResource("1_ndx8o")
+moveEffect = 131
+
+[resource]
+script = ExtResource("2_klyye")
+id = 495
+moveName = "After You"
+description = "Helps out the target, letting
+it move next."
+effect = 196
+type = 1
+category = 3
+accuracy = 0
+pp = 15
+zMoveValue = 14
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_ndx8o")]([SubResource("Resource_4vy2e")])

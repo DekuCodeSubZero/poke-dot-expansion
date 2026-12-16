@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dhg5fm01xttvn"]
+
+[ext_resource type="Texture2D" uid="uid://cjy6v38754svn" path="res://graphics/pokemon/wooper/paldea/back.png" id="1_irmxd"]
+[ext_resource type="Texture2D" uid="uid://bo3n27wjdxdg0" path="res://graphics/pokemon/wooper/paldea/back_shiny.png" id="2_tkl1k"]
+[ext_resource type="AudioStream" uid="uid://yr1154vwngxq" path="res://sfx/se/cries/wooper.wav" id="3_o44d7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5howv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sofpu"]
+[ext_resource type="Texture2D" uid="uid://ccyt1jbcy588u" path="res://graphics/pokemon/wooper/paldea/front.png" id="6_abl7i"]
+[ext_resource type="Texture2D" uid="uid://cx548b8ffkgr2" path="res://graphics/pokemon/wooper/paldea/front_shiny.png" id="7_bakwm"]
+[ext_resource type="Texture2D" uid="uid://brdw0x7bybw6x" path="res://graphics/pokemon/wooper/paldea/icon.png" id="8_cjpcp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_asvre"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_670ed"]
+
+[sub_resource type="Resource" id="Resource_e0gym"]
+script = ExtResource("4_5howv")
+metodo = 1
+param = 20
+especieDestino = 1371
+
+[sub_resource type="Resource" id="Resource_ykro3"]
+script = ExtResource("9_asvre")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_hf5o1"]
+script = ExtResource("9_asvre")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_53lqw"]
+script = ExtResource("9_asvre")
+nivel = 4
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1ehp7"]
+script = ExtResource("9_asvre")
+nivel = 8
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_upkr0"]
+script = ExtResource("9_asvre")
+nivel = 12
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_jvdlr"]
+script = ExtResource("9_asvre")
+nivel = 16
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_p46tm"]
+script = ExtResource("9_asvre")
+nivel = 21
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_eclty"]
+script = ExtResource("9_asvre")
+nivel = 24
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_f1pmd"]
+script = ExtResource("9_asvre")
+nivel = 28
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_26u8s"]
+script = ExtResource("9_asvre")
+nivel = 32
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_eorw6"]
+script = ExtResource("9_asvre")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_0m3xr"]
+script = ExtResource("9_asvre")
+nivel = 40
+moveID = 89
+
+[resource]
+script = ExtResource("10_670ed")
+id = 1405
+baseHP = 55
+baseAttack = 45
+baseDefense = 45
+baseSpeed = 15
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([4, 5])
+expYield = 42
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([38, 11, 109])
+categoryName = "Poison Fish"
+speciesName = "Wooper"
+cryID = ExtResource("3_o44d7")
+natDexNum = 194
+height = 0.4
+weight = 11.0
+description = "After losing a territorial struggle,
+Wooper began living on land.
+The Pokémon changed over time, developing
+a poisonous film to protect its body."
+bodyColor = 5
+frontNormal = ExtResource("6_abl7i")
+frontShiny = ExtResource("7_bakwm")
+backNormal = ExtResource("1_irmxd")
+backShiny = ExtResource("2_tkl1k")
+icon = ExtResource("8_cjpcp")
+frontPicYOffset = 16
+backPicYOffset = 12
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_asvre")]([SubResource("Resource_ykro3"), SubResource("Resource_hf5o1"), SubResource("Resource_53lqw"), SubResource("Resource_1ehp7"), SubResource("Resource_upkr0"), SubResource("Resource_jvdlr"), SubResource("Resource_p46tm"), SubResource("Resource_eclty"), SubResource("Resource_f1pmd"), SubResource("Resource_26u8s"), SubResource("Resource_eorw6"), SubResource("Resource_0m3xr")])
+evolutions = Array[ExtResource("4_5howv")]([SubResource("Resource_e0gym")])
+formSpeciesIDTable = Array[int]([194, 1405])
+isPaldeanForm = true

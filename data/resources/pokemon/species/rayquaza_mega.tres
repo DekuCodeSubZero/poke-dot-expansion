@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8f8obywtkkb6"]
+
+[ext_resource type="Texture2D" uid="uid://bv3s2tpy04fwe" path="res://graphics/pokemon/rayquaza/mega/back.png" id="1_8rtxo"]
+[ext_resource type="Texture2D" uid="uid://bwh4kctmckqej" path="res://graphics/pokemon/rayquaza/mega/back_shiny.png" id="2_bsxs2"]
+[ext_resource type="AudioStream" uid="uid://ikabop0u2qwt" path="res://sfx/se/cries/rayquaza_mega.wav" id="3_l7uwl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7a25o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tj3kf"]
+[ext_resource type="Texture2D" uid="uid://5483va46glu" path="res://graphics/pokemon/rayquaza/mega/front.png" id="6_1e7ht"]
+[ext_resource type="Texture2D" uid="uid://b8ysp36ht1ewk" path="res://graphics/pokemon/rayquaza/mega/front_shiny.png" id="7_vg5a3"]
+[ext_resource type="Texture2D" uid="uid://bhad1x2svkkw4" path="res://graphics/pokemon/rayquaza/mega/icon.png" id="8_yfvx8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hxpqr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wh2re"]
+
+[sub_resource type="Resource" id="Resource_qfjmm"]
+script = ExtResource("5_tj3kf")
+metodo = 15
+especieDestino = 953
+move = 620
+
+[sub_resource type="Resource" id="Resource_3eteb"]
+script = ExtResource("5_tj3kf")
+metodo = 5
+especieDestino = 384
+
+[sub_resource type="Resource" id="Resource_1paru"]
+script = ExtResource("5_tj3kf")
+metodo = 7
+especieDestino = 384
+
+[sub_resource type="Resource" id="Resource_5t07a"]
+script = ExtResource("9_hxpqr")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_bb2br"]
+script = ExtResource("9_hxpqr")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_lyss8"]
+script = ExtResource("9_hxpqr")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_18p48"]
+script = ExtResource("9_hxpqr")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_mjm2s"]
+script = ExtResource("9_hxpqr")
+moveID = 620
+
+[sub_resource type="Resource" id="Resource_vqcgb"]
+script = ExtResource("9_hxpqr")
+nivel = 9
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_i6d87"]
+script = ExtResource("9_hxpqr")
+nivel = 18
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_ypp5f"]
+script = ExtResource("9_hxpqr")
+nivel = 27
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_p8eny"]
+script = ExtResource("9_hxpqr")
+nivel = 36
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_612ve"]
+script = ExtResource("9_hxpqr")
+nivel = 45
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_0w40m"]
+script = ExtResource("9_hxpqr")
+nivel = 54
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_loqme"]
+script = ExtResource("9_hxpqr")
+nivel = 63
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_xgo3d"]
+script = ExtResource("9_hxpqr")
+nivel = 72
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_e5iem"]
+script = ExtResource("9_hxpqr")
+nivel = 81
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_uogfb"]
+script = ExtResource("9_hxpqr")
+nivel = 90
+moveID = 63
+
+[resource]
+script = ExtResource("10_wh2re")
+id = 953
+baseHP = 105
+baseAttack = 180
+baseDefense = 100
+baseSpeed = 115
+baseSpAttack = 180
+baseSpDefense = 100
+types = Array[int]([17, 3])
+catchRate = 3
+evYieldAttack = 2
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([191, 191, 191])
+categoryName = "Sky High"
+speciesName = "Rayquaza"
+cryID = ExtResource("3_l7uwl")
+natDexNum = 384
+height = 10.8
+weight = 392.0
+description = "Particles stream from the filaments that
+extend from its jaw. They can control the
+density and humidity of the air, allowing
+Rayquaza to manipulate the weather."
+bodyColor = 3
+frontNormal = ExtResource("6_1e7ht")
+frontShiny = ExtResource("7_vg5a3")
+backNormal = ExtResource("1_8rtxo")
+backShiny = ExtResource("2_bsxs2")
+icon = ExtResource("8_yfvx8")
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_hxpqr")]([SubResource("Resource_5t07a"), SubResource("Resource_bb2br"), SubResource("Resource_lyss8"), SubResource("Resource_18p48"), SubResource("Resource_mjm2s"), SubResource("Resource_vqcgb"), SubResource("Resource_i6d87"), SubResource("Resource_ypp5f"), SubResource("Resource_p8eny"), SubResource("Resource_612ve"), SubResource("Resource_0w40m"), SubResource("Resource_loqme"), SubResource("Resource_xgo3d"), SubResource("Resource_e5iem"), SubResource("Resource_uogfb")])
+formSpeciesIDTable = Array[int]([384, 953])
+formChangeTable = Array[ExtResource("5_tj3kf")]([SubResource("Resource_qfjmm"), SubResource("Resource_3eteb"), SubResource("Resource_1paru")])
+isRestrictedLegendary = true
+isMegaEvolution = true
+isFrontierBanned = true

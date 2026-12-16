@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsfsdw7cqjfq3"]
+
+[ext_resource type="Texture2D" uid="uid://digqx5edvlwvy" path="res://graphics/pokemon/scovillain/mega/back.png" id="1_pmybg"]
+[ext_resource type="Texture2D" uid="uid://u1eumpfrfssy" path="res://graphics/pokemon/scovillain/mega/back_shiny.png" id="2_dno6n"]
+[ext_resource type="AudioStream" uid="uid://dikuyltdr1fl" path="res://sfx/se/cries/scovillain_mega.wav" id="3_h4qjm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_22ir7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jiwf5"]
+[ext_resource type="Texture2D" uid="uid://ck1hemltxf3gy" path="res://graphics/pokemon/scovillain/mega/front.png" id="6_g0bvp"]
+[ext_resource type="Texture2D" uid="uid://c8aer4jughivi" path="res://graphics/pokemon/scovillain/mega/front_shiny.png" id="7_ajdp4"]
+[ext_resource type="Texture2D" uid="uid://cnbhcwvb4l58l" path="res://graphics/pokemon/scovillain/mega/icon.png" id="8_hx2gg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cncgy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_83ksu"]
+
+[sub_resource type="Resource" id="Resource_fg4o3"]
+script = ExtResource("5_jiwf5")
+metodo = 14
+especieDestino = 1567
+item = 870
+
+[sub_resource type="Resource" id="Resource_76tav"]
+script = ExtResource("5_jiwf5")
+metodo = 5
+especieDestino = 1340
+
+[sub_resource type="Resource" id="Resource_f1juf"]
+script = ExtResource("5_jiwf5")
+metodo = 7
+especieDestino = 1340
+
+[sub_resource type="Resource" id="Resource_hcx85"]
+script = ExtResource("9_cncgy")
+nivel = 0
+moveID = 786
+
+[sub_resource type="Resource" id="Resource_wkj0w"]
+script = ExtResource("9_cncgy")
+nivel = 0
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_ycb2b"]
+script = ExtResource("9_cncgy")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_okfdg"]
+script = ExtResource("9_cncgy")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_gfr3j"]
+script = ExtResource("9_cncgy")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_isw7g"]
+script = ExtResource("9_cncgy")
+nivel = 4
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_yhqb7"]
+script = ExtResource("9_cncgy")
+nivel = 10
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_xs8kh"]
+script = ExtResource("9_cncgy")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_4lyh1"]
+script = ExtResource("9_cncgy")
+nivel = 17
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_55im0"]
+script = ExtResource("9_cncgy")
+nivel = 21
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_or1jw"]
+script = ExtResource("9_cncgy")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qalo0"]
+script = ExtResource("9_cncgy")
+nivel = 28
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_yw7rr"]
+script = ExtResource("9_cncgy")
+nivel = 33
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_fieqw"]
+script = ExtResource("9_cncgy")
+nivel = 38
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ep42t"]
+script = ExtResource("9_cncgy")
+nivel = 44
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_evmwn"]
+script = ExtResource("9_cncgy")
+nivel = 48
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_vpo3a"]
+script = ExtResource("9_cncgy")
+nivel = 48
+moveID = 315
+
+[resource]
+script = ExtResource("10_83ksu")
+id = 1567
+baseHP = 65
+baseAttack = 138
+baseDefense = 85
+baseSpeed = 75
+baseSpAttack = 138
+baseSpDefense = 85
+types = Array[int]([13, 11])
+catchRate = 75
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([318, 318, 318])
+categoryName = "Spicy Pepper"
+speciesName = "Scovillain"
+cryID = ExtResource("3_h4qjm")
+natDexNum = 1340
+height = 1.2
+weight = 22.0
+description = "Mega Evolution has dialed up this
+Pokémon's spiciness. It swings its
+“necktie” around to wallop its foes."
+bodyColor = 3
+frontNormal = ExtResource("6_g0bvp")
+frontShiny = ExtResource("7_ajdp4")
+backNormal = ExtResource("1_pmybg")
+backShiny = ExtResource("2_dno6n")
+icon = ExtResource("8_hx2gg")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_cncgy")]([SubResource("Resource_hcx85"), SubResource("Resource_wkj0w"), SubResource("Resource_ycb2b"), SubResource("Resource_okfdg"), SubResource("Resource_gfr3j"), SubResource("Resource_isw7g"), SubResource("Resource_yhqb7"), SubResource("Resource_xs8kh"), SubResource("Resource_4lyh1"), SubResource("Resource_55im0"), SubResource("Resource_or1jw"), SubResource("Resource_qalo0"), SubResource("Resource_yw7rr"), SubResource("Resource_fieqw"), SubResource("Resource_ep42t"), SubResource("Resource_evmwn"), SubResource("Resource_vpo3a")])
+formSpeciesIDTable = Array[int]([1340, 1567])
+formChangeTable = Array[ExtResource("5_jiwf5")]([SubResource("Resource_fg4o3"), SubResource("Resource_76tav"), SubResource("Resource_f1juf")])
+isMegaEvolution = true

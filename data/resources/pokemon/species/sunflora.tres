@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cl6ts86hhg4dx"]
+
+[ext_resource type="Texture2D" uid="uid://b6eprhlrbdr7s" path="res://graphics/pokemon/sunflora/back.png" id="1_hqlae"]
+[ext_resource type="Texture2D" uid="uid://1frms1dtoljc" path="res://graphics/pokemon/sunflora/back_shiny.png" id="2_sqdh8"]
+[ext_resource type="AudioStream" uid="uid://cmwf7gd60mwe5" path="res://sfx/se/cries/sunflora.wav" id="3_shs83"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8dwyv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ei13b"]
+[ext_resource type="Texture2D" uid="uid://dm2g83y78k1k5" path="res://graphics/pokemon/sunflora/front.png" id="6_nvh3c"]
+[ext_resource type="Texture2D" uid="uid://6wymedemtd0" path="res://graphics/pokemon/sunflora/front_shiny.png" id="7_spm24"]
+[ext_resource type="Texture2D" uid="uid://d10soa3fy5ihk" path="res://graphics/pokemon/sunflora/icon.png" id="8_8b1tp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xniae"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bidud"]
+
+[sub_resource type="Resource" id="Resource_pi74d"]
+script = ExtResource("9_xniae")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_petfh"]
+script = ExtResource("9_xniae")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_um8yr"]
+script = ExtResource("9_xniae")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_cqqa5"]
+script = ExtResource("9_xniae")
+nivel = 4
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_kuc6i"]
+script = ExtResource("9_xniae")
+nivel = 7
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_hxh76"]
+script = ExtResource("9_xniae")
+nivel = 10
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_ntl0c"]
+script = ExtResource("9_xniae")
+nivel = 13
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_mgfje"]
+script = ExtResource("9_xniae")
+nivel = 16
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_bqlkx"]
+script = ExtResource("9_xniae")
+nivel = 19
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_n8uln"]
+script = ExtResource("9_xniae")
+nivel = 22
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_qj6l8"]
+script = ExtResource("9_xniae")
+nivel = 25
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_grayn"]
+script = ExtResource("9_xniae")
+nivel = 28
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_o4ks6"]
+script = ExtResource("9_xniae")
+nivel = 31
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_hirx3"]
+script = ExtResource("9_xniae")
+nivel = 34
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_qnbml"]
+script = ExtResource("9_xniae")
+nivel = 39
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_3h1l1"]
+script = ExtResource("9_xniae")
+nivel = 43
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_l5y8o"]
+script = ExtResource("9_xniae")
+nivel = 50
+moveID = 572
+
+[resource]
+script = ExtResource("10_bidud")
+id = 192
+baseHP = 75
+baseAttack = 75
+baseDefense = 55
+baseSpeed = 30
+baseSpAttack = 105
+baseSpDefense = 85
+types = Array[int]([13, 13])
+catchRate = 120
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 94, 48])
+categoryName = "Sun"
+speciesName = "Sunflora"
+cryID = ExtResource("3_shs83")
+natDexNum = 192
+height = 0.8
+weight = 8.5
+description = "Sunflora convert solar energy into
+nutrition. They are highly active in the
+warm daytime but suddenly stop moving as
+soon as the sun sets."
+bodyColor = 2
+frontNormal = ExtResource("6_nvh3c")
+frontShiny = ExtResource("7_spm24")
+backNormal = ExtResource("1_hqlae")
+backShiny = ExtResource("2_sqdh8")
+icon = ExtResource("8_8b1tp")
+frontPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_xniae")]([SubResource("Resource_pi74d"), SubResource("Resource_petfh"), SubResource("Resource_um8yr"), SubResource("Resource_cqqa5"), SubResource("Resource_kuc6i"), SubResource("Resource_hxh76"), SubResource("Resource_ntl0c"), SubResource("Resource_mgfje"), SubResource("Resource_bqlkx"), SubResource("Resource_n8uln"), SubResource("Resource_qj6l8"), SubResource("Resource_grayn"), SubResource("Resource_o4ks6"), SubResource("Resource_hirx3"), SubResource("Resource_qnbml"), SubResource("Resource_3h1l1"), SubResource("Resource_l5y8o")])

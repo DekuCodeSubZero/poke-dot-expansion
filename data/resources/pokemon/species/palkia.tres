@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://da2737xsxhhh4"]
+
+[ext_resource type="Texture2D" uid="uid://bumphehtt18bm" path="res://graphics/pokemon/palkia/back.png" id="1_d54lm"]
+[ext_resource type="Texture2D" uid="uid://b0ydq5rxmic2m" path="res://graphics/pokemon/palkia/back_shiny.png" id="2_2h1uc"]
+[ext_resource type="AudioStream" uid="uid://cbxn8555npj7l" path="res://sfx/se/cries/palkia.wav" id="3_8cntx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_boqt7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m512a"]
+[ext_resource type="Texture2D" uid="uid://djxhkpoyonsqc" path="res://graphics/pokemon/palkia/front.png" id="6_w6cdy"]
+[ext_resource type="Texture2D" uid="uid://rq6qmrmbtoh4" path="res://graphics/pokemon/palkia/front_shiny.png" id="7_mmix1"]
+[ext_resource type="Texture2D" uid="uid://15hxahgw48hn" path="res://graphics/pokemon/palkia/icon.png" id="8_donpi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rhsef"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1h814"]
+
+[sub_resource type="Resource" id="Resource_ryl1e"]
+script = ExtResource("5_m512a")
+metodo = 1
+especieDestino = 484
+
+[sub_resource type="Resource" id="Resource_mf3b6"]
+script = ExtResource("5_m512a")
+metodo = 1
+especieDestino = 1070
+item = 794
+
+[sub_resource type="Resource" id="Resource_21nwh"]
+script = ExtResource("9_rhsef")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_dmdi0"]
+script = ExtResource("9_rhsef")
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_vu344"]
+script = ExtResource("9_rhsef")
+nivel = 8
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_8lfqu"]
+script = ExtResource("9_rhsef")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_uuswt"]
+script = ExtResource("9_rhsef")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_mq0dg"]
+script = ExtResource("9_rhsef")
+nivel = 32
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_7lsaf"]
+script = ExtResource("9_rhsef")
+nivel = 48
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_db80k"]
+script = ExtResource("9_rhsef")
+nivel = 56
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_66shj"]
+script = ExtResource("9_rhsef")
+nivel = 64
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_v8spf"]
+script = ExtResource("9_rhsef")
+nivel = 72
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_v0oh3"]
+script = ExtResource("9_rhsef")
+nivel = 80
+moveID = 460
+
+[sub_resource type="Resource" id="Resource_p2aip"]
+script = ExtResource("9_rhsef")
+nivel = 88
+moveID = 56
+
+[resource]
+script = ExtResource("10_1h814")
+id = 484
+baseHP = 90
+baseAttack = 120
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 150
+baseSpDefense = 120
+types = Array[int]([12, 17])
+catchRate = 3
+expYield = 340
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 140])
+categoryName = "Spatial"
+speciesName = "Palkia"
+cryID = ExtResource("3_8cntx")
+natDexNum = 484
+height = 4.2
+weight = 336.0
+description = "Palkia has the ability to distort space.
+Its total control over the boundaries of
+space enable it to transport itself to
+faraway places and other dimensions."
+bodyColor = 6
+frontNormal = ExtResource("6_w6cdy")
+frontShiny = ExtResource("7_mmix1")
+backNormal = ExtResource("1_d54lm")
+backShiny = ExtResource("2_2h1uc")
+icon = ExtResource("8_donpi")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_rhsef")]([SubResource("Resource_21nwh"), SubResource("Resource_dmdi0"), SubResource("Resource_vu344"), SubResource("Resource_8lfqu"), SubResource("Resource_uuswt"), SubResource("Resource_mq0dg"), SubResource("Resource_7lsaf"), SubResource("Resource_db80k"), SubResource("Resource_66shj"), SubResource("Resource_v8spf"), SubResource("Resource_v0oh3"), SubResource("Resource_p2aip")])
+formSpeciesIDTable = Array[int]([484, 1070])
+formChangeTable = Array[ExtResource("5_m512a")]([SubResource("Resource_ryl1e"), SubResource("Resource_mf3b6")])
+isRestrictedLegendary = true
+isFrontierBanned = true

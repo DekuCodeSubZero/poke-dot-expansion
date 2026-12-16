@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bfjpypr888gyt"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vybdg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_uv610"]
+
+[sub_resource type="Resource" id="Resource_u2nnb"]
+script = ExtResource("1_vybdg")
+moveEffect = 140
+
+[resource]
+script = ExtResource("2_uv610")
+id = 738
+moveName = "Corrosive Gas"
+description = "Highly acidic gas melts items
+held by surrounding Pokémon."
+effect = 252
+type = 4
+category = 3
+target = 6
+pp = 40
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_vybdg")]([SubResource("Resource_u2nnb")])

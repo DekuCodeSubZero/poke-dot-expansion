@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b3jl3xfxsh4ey"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_h1ygj"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ijrqp"]
+
+[sub_resource type="Resource" id="Resource_4nkss"]
+script = ExtResource("1_h1ygj")
+moveEffect = 16
+onSide = true
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_ijrqp")
+id = 910
+moveName = "G-Max Foam Burst"
+description = "G-Max Kingler attack.
+Harshly lowers foes' Speed."
+effect = 255
+type = 12
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_h1ygj")]([SubResource("Resource_4nkss")])

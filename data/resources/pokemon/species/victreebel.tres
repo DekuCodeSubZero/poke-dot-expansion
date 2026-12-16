@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://csonn12l16k0w"]
+
+[ext_resource type="Texture2D" uid="uid://b55rwed2o35s5" path="res://graphics/pokemon/victreebel/back.png" id="1_y5rxd"]
+[ext_resource type="Texture2D" uid="uid://bnpxcrvmffeb1" path="res://graphics/pokemon/victreebel/back_shiny.png" id="2_fiqv0"]
+[ext_resource type="AudioStream" uid="uid://bthgax1m4h2n5" path="res://sfx/se/cries/victreebel.wav" id="3_sbodf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fvgpa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rjkwf"]
+[ext_resource type="Texture2D" uid="uid://ba5bjtcwgrtk" path="res://graphics/pokemon/victreebel/front.png" id="6_ao28o"]
+[ext_resource type="Texture2D" uid="uid://b5sfeha25dyer" path="res://graphics/pokemon/victreebel/front_shiny.png" id="7_chnsn"]
+[ext_resource type="Texture2D" uid="uid://das3l5yj83oqv" path="res://graphics/pokemon/victreebel/icon.png" id="8_phvbl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6sy05"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lm4y5"]
+
+[sub_resource type="Resource" id="Resource_0h4ml"]
+script = ExtResource("5_rjkwf")
+metodo = 14
+especieDestino = 1525
+item = 830
+
+[sub_resource type="Resource" id="Resource_gv8ek"]
+script = ExtResource("5_rjkwf")
+metodo = 5
+especieDestino = 71
+
+[sub_resource type="Resource" id="Resource_sxhai"]
+script = ExtResource("5_rjkwf")
+metodo = 7
+especieDestino = 71
+
+[sub_resource type="Resource" id="Resource_a7dwp"]
+script = ExtResource("9_6sy05")
+nivel = 0
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_vdhoo"]
+script = ExtResource("9_6sy05")
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_cmojl"]
+script = ExtResource("9_6sy05")
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_ar7ya"]
+script = ExtResource("9_6sy05")
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_xyedc"]
+script = ExtResource("9_6sy05")
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_x6xac"]
+script = ExtResource("9_6sy05")
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_0ffpy"]
+script = ExtResource("9_6sy05")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_qml14"]
+script = ExtResource("9_6sy05")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_yuncv"]
+script = ExtResource("9_6sy05")
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_sblan"]
+script = ExtResource("9_6sy05")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_4jxlm"]
+script = ExtResource("9_6sy05")
+nivel = 44
+moveID = 348
+
+[resource]
+script = ExtResource("10_lm4y5")
+id = 71
+baseHP = 80
+baseAttack = 105
+baseDefense = 65
+baseSpeed = 70
+baseSpAttack = 100
+types = Array[int]([13, 4])
+catchRate = 45
+expYield = 245
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 82])
+categoryName = "Flycatcher"
+speciesName = "Victreebel"
+cryID = ExtResource("3_sbodf")
+natDexNum = 71
+height = 1.7
+weight = 15.5
+description = "The long vine extending from its head is
+waved about as if it were a living thing to
+attract prey. When an unsuspecting victim
+approaches, it is swallowed whole."
+bodyColor = 3
+frontNormal = ExtResource("6_ao28o")
+frontShiny = ExtResource("7_chnsn")
+backNormal = ExtResource("1_y5rxd")
+backShiny = ExtResource("2_fiqv0")
+icon = ExtResource("8_phvbl")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_6sy05")]([SubResource("Resource_a7dwp"), SubResource("Resource_vdhoo"), SubResource("Resource_cmojl"), SubResource("Resource_ar7ya"), SubResource("Resource_xyedc"), SubResource("Resource_x6xac"), SubResource("Resource_0ffpy"), SubResource("Resource_qml14"), SubResource("Resource_yuncv"), SubResource("Resource_sblan"), SubResource("Resource_4jxlm")])
+formSpeciesIDTable = Array[int]([71, 1525])
+formChangeTable = Array[ExtResource("5_rjkwf")]([SubResource("Resource_0h4ml"), SubResource("Resource_gv8ek"), SubResource("Resource_sxhai")])

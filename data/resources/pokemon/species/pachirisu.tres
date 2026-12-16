@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bp33wffk2c43g"]
+
+[ext_resource type="Texture2D" uid="uid://b1fc4wc88cddb" path="res://graphics/pokemon/pachirisu/back.png" id="1_4exae"]
+[ext_resource type="Texture2D" uid="uid://mwwnd3gixbm3" path="res://graphics/pokemon/pachirisu/back_shiny.png" id="2_gov43"]
+[ext_resource type="AudioStream" uid="uid://d3p5h54ykiwlk" path="res://sfx/se/cries/pachirisu.wav" id="3_bps0w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yr8rq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gl4ax"]
+[ext_resource type="Texture2D" uid="uid://bqxd7g7mjk06m" path="res://graphics/pokemon/pachirisu/front.png" id="6_1lif6"]
+[ext_resource type="Texture2D" uid="uid://cneejilouu357" path="res://graphics/pokemon/pachirisu/front_shiny.png" id="7_ohpx2"]
+[ext_resource type="Texture2D" uid="uid://dn46ljh0jir6w" path="res://graphics/pokemon/pachirisu/icon.png" id="8_57lmm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wqltf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2e71q"]
+
+[sub_resource type="Resource" id="Resource_0ak11"]
+script = ExtResource("9_wqltf")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_67maj"]
+script = ExtResource("9_wqltf")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_42cfb"]
+script = ExtResource("9_wqltf")
+nivel = 5
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_lo82u"]
+script = ExtResource("9_wqltf")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_1gcvq"]
+script = ExtResource("9_wqltf")
+nivel = 13
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_amv83"]
+script = ExtResource("9_wqltf")
+nivel = 17
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_p7cru"]
+script = ExtResource("9_wqltf")
+nivel = 19
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_228dw"]
+script = ExtResource("9_wqltf")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_qqgn2"]
+script = ExtResource("9_wqltf")
+nivel = 25
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_k13nd"]
+script = ExtResource("9_wqltf")
+nivel = 29
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_d5hsn"]
+script = ExtResource("9_wqltf")
+nivel = 33
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_mk3dg"]
+script = ExtResource("9_wqltf")
+nivel = 37
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_xges6"]
+script = ExtResource("9_wqltf")
+nivel = 41
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_rl8ob"]
+script = ExtResource("9_wqltf")
+nivel = 45
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_b6kjo"]
+script = ExtResource("9_wqltf")
+nivel = 49
+moveID = 87
+
+[resource]
+script = ExtResource("10_2e71q")
+id = 417
+baseHP = 60
+baseAttack = 45
+baseDefense = 70
+baseSpeed = 95
+baseSpAttack = 45
+baseSpDefense = 90
+types = Array[int]([14, 14])
+catchRate = 200
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 10
+friendship = 100
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([50, 53, 10])
+categoryName = "EleSquirrel"
+speciesName = "Pachirisu"
+cryID = ExtResource("3_bps0w")
+natDexNum = 417
+height = 0.4
+weight = 3.9
+description = "A pair may be seen rubbing their cheek
+pouches together in an effort to share
+stored electricity. It stores them with
+berries in tree holes."
+bodyColor = 8
+frontNormal = ExtResource("6_1lif6")
+frontShiny = ExtResource("7_ohpx2")
+backNormal = ExtResource("1_4exae")
+backShiny = ExtResource("2_gov43")
+icon = ExtResource("8_57lmm")
+frontPicYOffset = 12
+backPicYOffset = 3
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_wqltf")]([SubResource("Resource_0ak11"), SubResource("Resource_67maj"), SubResource("Resource_42cfb"), SubResource("Resource_lo82u"), SubResource("Resource_1gcvq"), SubResource("Resource_amv83"), SubResource("Resource_p7cru"), SubResource("Resource_228dw"), SubResource("Resource_qqgn2"), SubResource("Resource_k13nd"), SubResource("Resource_d5hsn"), SubResource("Resource_mk3dg"), SubResource("Resource_xges6"), SubResource("Resource_rl8ob"), SubResource("Resource_b6kjo")])

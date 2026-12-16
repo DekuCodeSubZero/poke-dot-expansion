@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dgek3l0ysr8ia"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_a32ws"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5hji6"]
+
+[sub_resource type="Resource" id="Resource_7q4aa"]
+script = ExtResource("1_a32ws")
+moveEffect = 16
+onSide = true
+stageEvasion = -1
+
+[resource]
+script = ExtResource("2_5hji6")
+id = 923
+moveName = "G-Max Tartness"
+description = "G-Max Flapple attack.
+Lowers foes' evasiveness."
+effect = 255
+type = 13
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_a32ws")]([SubResource("Resource_7q4aa")])

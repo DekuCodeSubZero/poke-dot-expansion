@@ -1,0 +1,146 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwh48apf0gkmy"]
+
+[ext_resource type="Texture2D" uid="uid://cv0ahtua7ntor" path="res://graphics/pokemon/wormadam/trash/back.png" id="1_6rqsy"]
+[ext_resource type="Texture2D" uid="uid://d1wqcfdnv7khd" path="res://graphics/pokemon/wormadam/trash/back_shiny.png" id="2_fb0cx"]
+[ext_resource type="AudioStream" uid="uid://dolni3p5iobtu" path="res://sfx/se/cries/wormadam.wav" id="3_efpkr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_546ss"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4hg44"]
+[ext_resource type="Texture2D" uid="uid://bir4p84kv6dkq" path="res://graphics/pokemon/wormadam/trash/front.png" id="6_4vrhf"]
+[ext_resource type="Texture2D" uid="uid://b6s47c07xijk4" path="res://graphics/pokemon/wormadam/trash/front_shiny.png" id="7_xyypp"]
+[ext_resource type="Texture2D" uid="uid://t2tlutur826s" path="res://graphics/pokemon/wormadam/trash/icon.png" id="8_otilx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bdkwh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0o1mr"]
+
+[sub_resource type="Resource" id="Resource_2577f"]
+script = ExtResource("9_bdkwh")
+nivel = 0
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_rvvnt"]
+script = ExtResource("9_bdkwh")
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_d25hm"]
+script = ExtResource("9_bdkwh")
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_br1n1"]
+script = ExtResource("9_bdkwh")
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_ngpvg"]
+script = ExtResource("9_bdkwh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_m45hb"]
+script = ExtResource("9_bdkwh")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_t7hgq"]
+script = ExtResource("9_bdkwh")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_wdn71"]
+script = ExtResource("9_bdkwh")
+nivel = 10
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_qka5t"]
+script = ExtResource("9_bdkwh")
+nivel = 15
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_th648"]
+script = ExtResource("9_bdkwh")
+nivel = 20
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_jaqc7"]
+script = ExtResource("9_bdkwh")
+nivel = 23
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_j21fl"]
+script = ExtResource("9_bdkwh")
+nivel = 26
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_shanq"]
+script = ExtResource("9_bdkwh")
+nivel = 29
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_da1s5"]
+script = ExtResource("9_bdkwh")
+nivel = 32
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_0bxbu"]
+script = ExtResource("9_bdkwh")
+nivel = 35
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_vv2lb"]
+script = ExtResource("9_bdkwh")
+nivel = 38
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_w5m5r"]
+script = ExtResource("9_bdkwh")
+nivel = 41
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_bhred"]
+script = ExtResource("9_bdkwh")
+nivel = 44
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_01d6c"]
+script = ExtResource("9_bdkwh")
+nivel = 47
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_8qt0h"]
+script = ExtResource("9_bdkwh")
+nivel = 50
+moveID = 405
+
+[resource]
+script = ExtResource("10_0o1mr")
+id = 1060
+baseHP = 60
+baseAttack = 69
+baseDefense = 95
+baseSpeed = 36
+baseSpAttack = 69
+baseSpDefense = 95
+types = Array[int]([7, 9])
+catchRate = 45
+evYieldDefense = 1
+evYieldSpDefense = 1
+itemRare = 436
+genderRatio = 254
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([107, 0, 142])
+categoryName = "Bagworm"
+speciesName = "Wormadam"
+cryID = ExtResource("3_efpkr")
+natDexNum = 413
+height = 0.5
+weight = 6.5
+description = "Its body, composed of refuse, blends in to
+the scenery enough to be inconspicuous.
+This seems to be the perfect way for it to
+evade the detection of predators."
+frontNormal = ExtResource("6_4vrhf")
+frontShiny = ExtResource("7_xyypp")
+backNormal = ExtResource("1_6rqsy")
+backShiny = ExtResource("2_fb0cx")
+icon = ExtResource("8_otilx")
+frontPicYOffset = 10
+backPicYOffset = 2
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_bdkwh")]([SubResource("Resource_2577f"), SubResource("Resource_rvvnt"), SubResource("Resource_d25hm"), SubResource("Resource_br1n1"), SubResource("Resource_ngpvg"), SubResource("Resource_m45hb"), SubResource("Resource_t7hgq"), SubResource("Resource_wdn71"), SubResource("Resource_qka5t"), SubResource("Resource_th648"), SubResource("Resource_jaqc7"), SubResource("Resource_j21fl"), SubResource("Resource_shanq"), SubResource("Resource_da1s5"), SubResource("Resource_0bxbu"), SubResource("Resource_vv2lb"), SubResource("Resource_w5m5r"), SubResource("Resource_bhred"), SubResource("Resource_01d6c"), SubResource("Resource_8qt0h")])
+formSpeciesIDTable = Array[int]([413, 1059, 1060])

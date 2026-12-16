@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://nffkytkji0em"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jvm6y"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_2x06x"]
+
+[sub_resource type="Resource" id="Resource_pbnqu"]
+script = ExtResource("1_jvm6y")
+moveEffect = 2
+chance = 30
+
+[resource]
+script = ExtResource("2_2x06x")
+id = 398
+moveName = "Poison Jab"
+description = "A stabbing attack that
+may poison the foe."
+type = 4
+power = 80
+pp = 20
+makesContact = true
+additionalEffects = Array[ExtResource("1_jvm6y")]([SubResource("Resource_pbnqu")])

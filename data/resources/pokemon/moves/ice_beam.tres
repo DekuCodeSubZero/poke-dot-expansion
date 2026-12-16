@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c5xe1ep7yvkjd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_g4y4x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kxihc"]
+
+[sub_resource type="Resource" id="Resource_osjse"]
+script = ExtResource("1_g4y4x")
+moveEffect = 7
+chance = 10
+
+[resource]
+script = ExtResource("2_kxihc")
+id = 58
+moveName = "Ice Beam"
+description = "Blasts the foe with an icy
+beam. May cause frostbite."
+type = 16
+category = 2
+power = 90
+pp = 10
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_g4y4x")]([SubResource("Resource_osjse")])

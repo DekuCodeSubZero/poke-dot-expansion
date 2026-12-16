@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bta4rpxiedalb"]
+
+[ext_resource type="Texture2D" uid="uid://58bac4yucams" path="res://graphics/pokemon/revavroom/back.png" id="1_g27mu"]
+[ext_resource type="Texture2D" uid="uid://d2jm6e1ke684j" path="res://graphics/pokemon/revavroom/back_shiny.png" id="2_8nog6"]
+[ext_resource type="AudioStream" uid="uid://ocwgxgq183ro" path="res://sfx/se/cries/revavroom.wav" id="3_6w4rx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v8cno"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e8iso"]
+[ext_resource type="Texture2D" uid="uid://dubbncx7pv7jt" path="res://graphics/pokemon/revavroom/front.png" id="6_f30n7"]
+[ext_resource type="Texture2D" uid="uid://dtf0e3kf8l8r4" path="res://graphics/pokemon/revavroom/front_shiny.png" id="7_o8xyh"]
+[ext_resource type="Texture2D" uid="uid://bgv0dg5pq5tx5" path="res://graphics/pokemon/revavroom/icon.png" id="8_q8dew"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tu52q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_avmpe"]
+
+[sub_resource type="Resource" id="Resource_hnw61"]
+script = ExtResource("9_tu52q")
+nivel = 0
+moveID = 508
+
+[sub_resource type="Resource" id="Resource_dwr5a"]
+script = ExtResource("9_tu52q")
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_4m2k6"]
+script = ExtResource("9_tu52q")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_lcfsk"]
+script = ExtResource("9_tu52q")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_nvuqf"]
+script = ExtResource("9_tu52q")
+nivel = 4
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_tvi7x"]
+script = ExtResource("9_tu52q")
+nivel = 7
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fjj1t"]
+script = ExtResource("9_tu52q")
+nivel = 10
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_e604f"]
+script = ExtResource("9_tu52q")
+nivel = 13
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_apq3r"]
+script = ExtResource("9_tu52q")
+nivel = 17
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_c2hiv"]
+script = ExtResource("9_tu52q")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_nyqv1"]
+script = ExtResource("9_tu52q")
+nivel = 25
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_43tav"]
+script = ExtResource("9_tu52q")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_118ho"]
+script = ExtResource("9_tu52q")
+nivel = 32
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_ca1ct"]
+script = ExtResource("9_tu52q")
+nivel = 36
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_2lpf7"]
+script = ExtResource("9_tu52q")
+nivel = 46
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_4mlyr"]
+script = ExtResource("9_tu52q")
+nivel = 52
+moveID = 787
+
+[sub_resource type="Resource" id="Resource_8s70u"]
+script = ExtResource("9_tu52q")
+nivel = 58
+moveID = 441
+
+[resource]
+script = ExtResource("10_avmpe")
+id = 1355
+baseHP = 80
+baseAttack = 119
+baseDefense = 90
+baseSpeed = 90
+baseSpAttack = 54
+baseSpDefense = 67
+types = Array[int]([9, 4])
+catchRate = 75
+expYield = 175
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([142, 0, 111])
+categoryName = "Multi-Cyl"
+speciesName = "Revavroom"
+cryID = ExtResource("3_6w4rx")
+natDexNum = 1355
+height = 1.8
+weight = 120.0
+description = "It creates a gas out of poison and
+minerals from rocks. It then
+detonates the gas in its cylinders- now
+numbering eight-to generate energy."
+bodyColor = 7
+frontNormal = ExtResource("6_f30n7")
+frontShiny = ExtResource("7_o8xyh")
+backNormal = ExtResource("1_g27mu")
+backShiny = ExtResource("2_8nog6")
+icon = ExtResource("8_q8dew")
+frontPicYOffset = 8
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_tu52q")]([SubResource("Resource_hnw61"), SubResource("Resource_dwr5a"), SubResource("Resource_4m2k6"), SubResource("Resource_lcfsk"), SubResource("Resource_nvuqf"), SubResource("Resource_tvi7x"), SubResource("Resource_fjj1t"), SubResource("Resource_e604f"), SubResource("Resource_apq3r"), SubResource("Resource_c2hiv"), SubResource("Resource_nyqv1"), SubResource("Resource_43tav"), SubResource("Resource_118ho"), SubResource("Resource_ca1ct"), SubResource("Resource_2lpf7"), SubResource("Resource_4mlyr"), SubResource("Resource_8s70u")])

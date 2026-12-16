@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://psa8d2a3cs01"]
+
+[ext_resource type="Texture2D" uid="uid://sks77x1eoq16" path="res://graphics/pokemon/mareanie/back.png" id="1_hhrod"]
+[ext_resource type="Texture2D" uid="uid://x2ght4ftair0" path="res://graphics/pokemon/mareanie/back_shiny.png" id="2_p0w5a"]
+[ext_resource type="AudioStream" uid="uid://c07p441o1fsdx" path="res://sfx/se/cries/mareanie.wav" id="3_6hljp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yns0e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wqffo"]
+[ext_resource type="Texture2D" uid="uid://dfyg5dvemliyy" path="res://graphics/pokemon/mareanie/front.png" id="6_4j7t6"]
+[ext_resource type="Texture2D" uid="uid://cqqgdi680l5br" path="res://graphics/pokemon/mareanie/front_shiny.png" id="7_77rkn"]
+[ext_resource type="Texture2D" uid="uid://bc3ni0ebsfjom" path="res://graphics/pokemon/mareanie/icon.png" id="8_4ujnl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m8w4y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ddprc"]
+
+[sub_resource type="Resource" id="Resource_775s4"]
+script = ExtResource("4_yns0e")
+metodo = 1
+param = 38
+especieDestino = 748
+
+[sub_resource type="Resource" id="Resource_v3xnn"]
+script = ExtResource("9_m8w4y")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_vk1ee"]
+script = ExtResource("9_m8w4y")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_k0x4n"]
+script = ExtResource("9_m8w4y")
+nivel = 5
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_7xyge"]
+script = ExtResource("9_m8w4y")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_uykwh"]
+script = ExtResource("9_m8w4y")
+nivel = 15
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_rit0d"]
+script = ExtResource("9_m8w4y")
+nivel = 20
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_h78p2"]
+script = ExtResource("9_m8w4y")
+nivel = 25
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_lioda"]
+script = ExtResource("9_m8w4y")
+nivel = 30
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_ryf5r"]
+script = ExtResource("9_m8w4y")
+nivel = 35
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_427v6"]
+script = ExtResource("9_m8w4y")
+nivel = 40
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_yuyje"]
+script = ExtResource("9_m8w4y")
+nivel = 45
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_a633i"]
+script = ExtResource("9_m8w4y")
+nivel = 50
+moveID = 92
+
+[resource]
+script = ExtResource("10_ddprc")
+id = 747
+baseHP = 50
+baseAttack = 53
+baseDefense = 62
+baseSpeed = 45
+baseSpAttack = 43
+baseSpDefense = 52
+types = Array[int]([4, 12])
+catchRate = 190
+expYield = 61
+evYieldDefense = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([196, 7, 144])
+categoryName = "Brutal Star"
+speciesName = "Mareanie"
+cryID = ExtResource("3_6hljp")
+natDexNum = 747
+height = 0.4
+weight = 8.0
+description = "It's found crawling on beaches and
+seafloors. The coral that grows on
+Corsola's head is as good as a five-star
+banquet to this Pokémon."
+bodyColor = 1
+frontNormal = ExtResource("6_4j7t6")
+frontShiny = ExtResource("7_77rkn")
+backNormal = ExtResource("1_hhrod")
+backShiny = ExtResource("2_p0w5a")
+icon = ExtResource("8_4ujnl")
+frontPicYOffset = 14
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_m8w4y")]([SubResource("Resource_v3xnn"), SubResource("Resource_vk1ee"), SubResource("Resource_k0x4n"), SubResource("Resource_7xyge"), SubResource("Resource_uykwh"), SubResource("Resource_rit0d"), SubResource("Resource_h78p2"), SubResource("Resource_lioda"), SubResource("Resource_ryf5r"), SubResource("Resource_427v6"), SubResource("Resource_yuyje"), SubResource("Resource_a633i")])
+evolutions = Array[ExtResource("4_yns0e")]([SubResource("Resource_775s4")])

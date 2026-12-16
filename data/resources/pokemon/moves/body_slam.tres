@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bteesw7h5fori"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bnw4i"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_mnqq8"]
+
+[sub_resource type="Resource" id="Resource_n0xf6"]
+script = ExtResource("1_bnw4i")
+moveEffect = 5
+chance = 30
+
+[resource]
+script = ExtResource("2_mnqq8")
+id = 34
+moveName = "Body Slam"
+description = "A full-body slam that may
+cause paralysis."
+type = 1
+power = 85
+pp = 15
+makesContact = true
+minimizeDoubleDamage = true
+skyBattleBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_bnw4i")]([SubResource("Resource_n0xf6")])

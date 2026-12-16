@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://v6s28vmyiabs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lmmai"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6q7cu"]
+
+[sub_resource type="Resource" id="Resource_2kjfa"]
+script = ExtResource("1_lmmai")
+moveEffect = 8
+chance = 20
+
+[resource]
+script = ExtResource("2_6q7cu")
+id = 718
+moveName = "Strange Steam"
+description = "Emits a strange steam to
+potentially confuse the foe."
+type = 19
+category = 2
+power = 90
+accuracy = 95
+pp = 10
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_lmmai")]([SubResource("Resource_2kjfa")])

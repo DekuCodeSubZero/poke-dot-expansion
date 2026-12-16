@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://kmoqco53sabu"]
+
+[ext_resource type="Texture2D" uid="uid://dx62p0vbtp0ok" path="res://graphics/pokemon/poochyena/back.png" id="1_5vuh4"]
+[ext_resource type="Texture2D" uid="uid://c3o3rh5w32ddc" path="res://graphics/pokemon/poochyena/back_shiny.png" id="2_7merr"]
+[ext_resource type="AudioStream" uid="uid://dk0mg1qw4ekaj" path="res://sfx/se/cries/poochyena.wav" id="3_2eixo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_52j5e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_apol3"]
+[ext_resource type="Texture2D" uid="uid://dfisvkqk6fcbe" path="res://graphics/pokemon/poochyena/front.png" id="6_ttmmj"]
+[ext_resource type="Texture2D" uid="uid://ry1tpt1tm7p8" path="res://graphics/pokemon/poochyena/front_shiny.png" id="7_1e0g6"]
+[ext_resource type="Texture2D" uid="uid://xkux8bby52hr" path="res://graphics/pokemon/poochyena/icon.png" id="8_13nfx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fdpl7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ricqh"]
+
+[sub_resource type="Resource" id="Resource_0hkgf"]
+script = ExtResource("4_52j5e")
+metodo = 1
+param = 18
+especieDestino = 262
+
+[sub_resource type="Resource" id="Resource_k7ii0"]
+script = ExtResource("9_fdpl7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_g2eg0"]
+script = ExtResource("9_fdpl7")
+nivel = 4
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_x0o2s"]
+script = ExtResource("9_fdpl7")
+nivel = 7
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_kfwl4"]
+script = ExtResource("9_fdpl7")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1ll6a"]
+script = ExtResource("9_fdpl7")
+nivel = 13
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_0fbea"]
+script = ExtResource("9_fdpl7")
+nivel = 16
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_1yegn"]
+script = ExtResource("9_fdpl7")
+nivel = 19
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_10i0k"]
+script = ExtResource("9_fdpl7")
+nivel = 22
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_7qxe0"]
+script = ExtResource("9_fdpl7")
+nivel = 25
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_tcv2u"]
+script = ExtResource("9_fdpl7")
+nivel = 28
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_s2052"]
+script = ExtResource("9_fdpl7")
+nivel = 31
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_15gwd"]
+script = ExtResource("9_fdpl7")
+nivel = 34
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_vk42m"]
+script = ExtResource("9_fdpl7")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_d5siv"]
+script = ExtResource("9_fdpl7")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_g322n"]
+script = ExtResource("9_fdpl7")
+nivel = 44
+moveID = 583
+
+[resource]
+script = ExtResource("10_ricqh")
+id = 261
+baseHP = 35
+baseAttack = 55
+baseDefense = 35
+baseSpeed = 35
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([18, 18])
+expYield = 56
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 95, 155])
+categoryName = "Bite"
+speciesName = "Poochyena"
+cryID = ExtResource("3_2eixo")
+natDexNum = 261
+height = 0.5
+weight = 13.6
+description = "It savagely threatens foes with bared
+fangs. It chases after fleeing targets
+tenaciously. It turns tail and runs,
+however, if the foe strikes back."
+bodyColor = 7
+frontNormal = ExtResource("6_ttmmj")
+frontShiny = ExtResource("7_1e0g6")
+backNormal = ExtResource("1_5vuh4")
+backShiny = ExtResource("2_7merr")
+icon = ExtResource("8_13nfx")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_fdpl7")]([SubResource("Resource_k7ii0"), SubResource("Resource_g2eg0"), SubResource("Resource_x0o2s"), SubResource("Resource_kfwl4"), SubResource("Resource_1ll6a"), SubResource("Resource_0fbea"), SubResource("Resource_1yegn"), SubResource("Resource_10i0k"), SubResource("Resource_7qxe0"), SubResource("Resource_tcv2u"), SubResource("Resource_s2052"), SubResource("Resource_15gwd"), SubResource("Resource_vk42m"), SubResource("Resource_d5siv"), SubResource("Resource_g322n")])
+evolutions = Array[ExtResource("4_52j5e")]([SubResource("Resource_0hkgf")])

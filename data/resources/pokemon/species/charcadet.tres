@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://pcygj6dkfwgs"]
+
+[ext_resource type="Texture2D" uid="uid://b1pmf51k874j" path="res://graphics/pokemon/charcadet/back.png" id="1_euuh7"]
+[ext_resource type="Texture2D" uid="uid://xuvyhx3t2503" path="res://graphics/pokemon/charcadet/back_shiny.png" id="2_vkid7"]
+[ext_resource type="AudioStream" uid="uid://klieyw4pmk70" path="res://sfx/se/cries/charcadet.wav" id="3_7hkre"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_70ohl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kv52c"]
+[ext_resource type="Texture2D" uid="uid://bmhpkr3hve2d0" path="res://graphics/pokemon/charcadet/front.png" id="6_vmy5g"]
+[ext_resource type="Texture2D" uid="uid://bvrvd2l8bhbrj" path="res://graphics/pokemon/charcadet/front_shiny.png" id="7_qm8o7"]
+[ext_resource type="Texture2D" uid="uid://7bmed8suvemu" path="res://graphics/pokemon/charcadet/icon.png" id="8_hf1eg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bvenx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vd34v"]
+
+[sub_resource type="Resource" id="Resource_bglsi"]
+script = ExtResource("4_70ohl")
+metodo = 3
+param = 763
+especieDestino = 1324
+
+[sub_resource type="Resource" id="Resource_1u0eu"]
+script = ExtResource("4_70ohl")
+metodo = 3
+param = 768
+especieDestino = 1325
+
+[sub_resource type="Resource" id="Resource_hjuyn"]
+script = ExtResource("9_bvenx")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ejufm"]
+script = ExtResource("9_bvenx")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_y4swc"]
+script = ExtResource("9_bvenx")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ndu63"]
+script = ExtResource("9_bvenx")
+nivel = 8
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_64ngr"]
+script = ExtResource("9_bvenx")
+nivel = 12
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_dvifq"]
+script = ExtResource("9_bvenx")
+nivel = 16
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_qhx6q"]
+script = ExtResource("9_bvenx")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_j7n5n"]
+script = ExtResource("9_bvenx")
+nivel = 24
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_c8oa5"]
+script = ExtResource("9_bvenx")
+nivel = 28
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_qnvdd"]
+script = ExtResource("9_bvenx")
+nivel = 32
+moveID = 436
+
+[resource]
+script = ExtResource("10_vd34v")
+id = 1323
+baseHP = 40
+baseAttack = 50
+baseDefense = 40
+baseSpeed = 35
+baseSpAttack = 50
+baseSpDefense = 40
+types = Array[int]([11, 11])
+catchRate = 90
+expYield = 51
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([18, 0, 49])
+categoryName = "Fire Child"
+speciesName = "Charcadet"
+cryID = ExtResource("3_7hkre")
+natDexNum = 1323
+height = 0.6
+weight = 10.5
+description = "Burnt charcoal came to life and
+became a Pokémon. Possessing a fiery
+fighting spirit, Charcadet will
+battle even tough opponents."
+frontNormal = ExtResource("6_vmy5g")
+frontShiny = ExtResource("7_qm8o7")
+backNormal = ExtResource("1_euuh7")
+backShiny = ExtResource("2_vkid7")
+icon = ExtResource("8_hf1eg")
+frontPicYOffset = 9
+backPicYOffset = 6
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_bvenx")]([SubResource("Resource_hjuyn"), SubResource("Resource_ejufm"), SubResource("Resource_y4swc"), SubResource("Resource_ndu63"), SubResource("Resource_64ngr"), SubResource("Resource_dvifq"), SubResource("Resource_qhx6q"), SubResource("Resource_j7n5n"), SubResource("Resource_c8oa5"), SubResource("Resource_qnvdd")])
+evolutions = Array[ExtResource("4_70ohl")]([SubResource("Resource_bglsi"), SubResource("Resource_1u0eu")])

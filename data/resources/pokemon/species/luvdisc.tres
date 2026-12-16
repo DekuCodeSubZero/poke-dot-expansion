@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfg588wldl82c"]
+
+[ext_resource type="Texture2D" uid="uid://blcn6o524o735" path="res://graphics/pokemon/luvdisc/back.png" id="1_nsb0r"]
+[ext_resource type="Texture2D" uid="uid://rly4v28euajt" path="res://graphics/pokemon/luvdisc/back_shiny.png" id="2_bgy2r"]
+[ext_resource type="AudioStream" uid="uid://efdj01k6i3j0" path="res://sfx/se/cries/luvdisc.wav" id="3_o1brr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0306w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r4pfk"]
+[ext_resource type="Texture2D" uid="uid://bi3devsi448u2" path="res://graphics/pokemon/luvdisc/front.png" id="6_y5728"]
+[ext_resource type="Texture2D" uid="uid://db88b6yj6xov6" path="res://graphics/pokemon/luvdisc/front_shiny.png" id="7_3a1ql"]
+[ext_resource type="Texture2D" uid="uid://cr88fh53s5056" path="res://graphics/pokemon/luvdisc/icon.png" id="8_fyukh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lyxb1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_di5st"]
+
+[sub_resource type="Resource" id="Resource_4imlq"]
+script = ExtResource("9_lyxb1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_7jkqi"]
+script = ExtResource("9_lyxb1")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_o2w74"]
+script = ExtResource("9_lyxb1")
+nivel = 4
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_fkjym"]
+script = ExtResource("9_lyxb1")
+nivel = 7
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_40qxj"]
+script = ExtResource("9_lyxb1")
+nivel = 13
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_yiqs4"]
+script = ExtResource("9_lyxb1")
+nivel = 17
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_rgvm2"]
+script = ExtResource("9_lyxb1")
+nivel = 20
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_054ve"]
+script = ExtResource("9_lyxb1")
+nivel = 22
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_rdmj2"]
+script = ExtResource("9_lyxb1")
+nivel = 26
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_e5a4a"]
+script = ExtResource("9_lyxb1")
+nivel = 31
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_kpws4"]
+script = ExtResource("9_lyxb1")
+nivel = 34
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ynakp"]
+script = ExtResource("9_lyxb1")
+nivel = 37
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_td2ju"]
+script = ExtResource("9_lyxb1")
+nivel = 40
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_g2xa1"]
+script = ExtResource("9_lyxb1")
+nivel = 42
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_vhusf"]
+script = ExtResource("9_lyxb1")
+nivel = 46
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_fs371"]
+script = ExtResource("9_lyxb1")
+nivel = 49
+moveID = 219
+
+[resource]
+script = ExtResource("10_di5st")
+id = 370
+baseHP = 43
+baseAttack = 30
+baseDefense = 55
+baseSpeed = 97
+baseSpAttack = 40
+baseSpDefense = 65
+types = Array[int]([12, 12])
+catchRate = 225
+evYieldSpeed = 1
+itemCommon = 152
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 0, 93])
+categoryName = "Rendezvous"
+speciesName = "Luvdisc"
+cryID = ExtResource("3_o1brr")
+natDexNum = 370
+height = 0.6
+weight = 8.7
+description = "Luvdisc make the branches of Corsola
+their nests. There is a custom from long
+ago of giving a Luvdisc as a gift to
+express one's feelings of love."
+bodyColor = 9
+frontNormal = ExtResource("6_y5728")
+frontShiny = ExtResource("7_3a1ql")
+backNormal = ExtResource("1_nsb0r")
+backShiny = ExtResource("2_bgy2r")
+icon = ExtResource("8_fyukh")
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_lyxb1")]([SubResource("Resource_4imlq"), SubResource("Resource_7jkqi"), SubResource("Resource_o2w74"), SubResource("Resource_fkjym"), SubResource("Resource_40qxj"), SubResource("Resource_yiqs4"), SubResource("Resource_rgvm2"), SubResource("Resource_054ve"), SubResource("Resource_rdmj2"), SubResource("Resource_e5a4a"), SubResource("Resource_kpws4"), SubResource("Resource_ynakp"), SubResource("Resource_td2ju"), SubResource("Resource_g2xa1"), SubResource("Resource_vhusf"), SubResource("Resource_fs371")])

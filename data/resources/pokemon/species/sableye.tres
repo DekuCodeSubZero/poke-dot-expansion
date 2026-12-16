@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cffsu5dtlgyuj"]
+
+[ext_resource type="Texture2D" uid="uid://cmlvye7lu5sjd" path="res://graphics/pokemon/sableye/back.png" id="1_13id8"]
+[ext_resource type="Texture2D" uid="uid://7452nltm1hk6" path="res://graphics/pokemon/sableye/back_shiny.png" id="2_ygwlu"]
+[ext_resource type="AudioStream" uid="uid://bsn6mkjcku0xi" path="res://sfx/se/cries/sableye.wav" id="3_4owb6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rq4mp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kvrx7"]
+[ext_resource type="Texture2D" uid="uid://cwod86b4rwfoq" path="res://graphics/pokemon/sableye/front.png" id="6_83tcf"]
+[ext_resource type="Texture2D" uid="uid://cete86avrgvqg" path="res://graphics/pokemon/sableye/front_shiny.png" id="7_xd7xy"]
+[ext_resource type="Texture2D" uid="uid://cthib700m8m6e" path="res://graphics/pokemon/sableye/icon.png" id="8_02uhu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i6c5d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_plpty"]
+
+[sub_resource type="Resource" id="Resource_n5yke"]
+script = ExtResource("5_kvrx7")
+metodo = 14
+especieDestino = 931
+item = 317
+
+[sub_resource type="Resource" id="Resource_rrrlg"]
+script = ExtResource("5_kvrx7")
+metodo = 5
+especieDestino = 302
+
+[sub_resource type="Resource" id="Resource_jvq2f"]
+script = ExtResource("5_kvrx7")
+metodo = 7
+especieDestino = 302
+
+[sub_resource type="Resource" id="Resource_ble7f"]
+script = ExtResource("9_i6c5d")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_5j06g"]
+script = ExtResource("9_i6c5d")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_0k8uh"]
+script = ExtResource("9_i6c5d")
+nivel = 3
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_nbx6j"]
+script = ExtResource("9_i6c5d")
+nivel = 9
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_2o86t"]
+script = ExtResource("9_i6c5d")
+nivel = 12
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_m4vyw"]
+script = ExtResource("9_i6c5d")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_cwb2p"]
+script = ExtResource("9_i6c5d")
+nivel = 18
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_03hx0"]
+script = ExtResource("9_i6c5d")
+nivel = 21
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_2ucn2"]
+script = ExtResource("9_i6c5d")
+nivel = 24
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_oar7b"]
+script = ExtResource("9_i6c5d")
+nivel = 27
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_r08sc"]
+script = ExtResource("9_i6c5d")
+nivel = 30
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_0sdn8"]
+script = ExtResource("9_i6c5d")
+nivel = 33
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_p6kmy"]
+script = ExtResource("9_i6c5d")
+nivel = 36
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_n2gky"]
+script = ExtResource("9_i6c5d")
+nivel = 39
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_4is0i"]
+script = ExtResource("9_i6c5d")
+nivel = 42
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_r80ck"]
+script = ExtResource("9_i6c5d")
+nivel = 45
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_og70g"]
+script = ExtResource("9_i6c5d")
+nivel = 48
+moveID = 492
+
+[resource]
+script = ExtResource("10_plpty")
+id = 302
+baseHP = 50
+baseAttack = 75
+baseDefense = 75
+baseSpeed = 50
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([18, 8])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 1
+itemRare = 474
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([51, 100, 158])
+categoryName = "Darkness"
+speciesName = "Sableye"
+cryID = ExtResource("3_4owb6")
+natDexNum = 302
+height = 0.5
+weight = 11.0
+description = "It digs branching holes in caves using its
+sharp claws in search of food--raw gems.
+A Sableye lurks in darkness and is seen
+only rarely."
+bodyColor = 6
+frontNormal = ExtResource("6_83tcf")
+frontShiny = ExtResource("7_xd7xy")
+backNormal = ExtResource("1_13id8")
+backShiny = ExtResource("2_ygwlu")
+icon = ExtResource("8_02uhu")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_i6c5d")]([SubResource("Resource_ble7f"), SubResource("Resource_5j06g"), SubResource("Resource_0k8uh"), SubResource("Resource_nbx6j"), SubResource("Resource_2o86t"), SubResource("Resource_m4vyw"), SubResource("Resource_cwb2p"), SubResource("Resource_03hx0"), SubResource("Resource_2ucn2"), SubResource("Resource_oar7b"), SubResource("Resource_r08sc"), SubResource("Resource_0sdn8"), SubResource("Resource_p6kmy"), SubResource("Resource_n2gky"), SubResource("Resource_4is0i"), SubResource("Resource_r80ck"), SubResource("Resource_og70g")])
+formSpeciesIDTable = Array[int]([302, 931])
+formChangeTable = Array[ExtResource("5_kvrx7")]([SubResource("Resource_n5yke"), SubResource("Resource_rrrlg"), SubResource("Resource_jvq2f")])

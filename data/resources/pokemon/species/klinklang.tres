@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbosy5e8ur46t"]
+
+[ext_resource type="Texture2D" uid="uid://de1w1mp8rauh4" path="res://graphics/pokemon/klinklang/back.png" id="1_rmy7f"]
+[ext_resource type="Texture2D" uid="uid://df5hyshqvw4y7" path="res://graphics/pokemon/klinklang/back_shiny.png" id="2_n37wk"]
+[ext_resource type="AudioStream" uid="uid://u54r3e1mgs83" path="res://sfx/se/cries/klinklang.wav" id="3_sacfl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k0emk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4ekua"]
+[ext_resource type="Texture2D" uid="uid://c1iixpvwi8ose" path="res://graphics/pokemon/klinklang/front.png" id="6_qthha"]
+[ext_resource type="Texture2D" uid="uid://dfdlhtw3de55l" path="res://graphics/pokemon/klinklang/front_shiny.png" id="7_s62kg"]
+[ext_resource type="Texture2D" uid="uid://dlki4fl70opb4" path="res://graphics/pokemon/klinklang/icon.png" id="8_xr5xx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4euqp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4yxpk"]
+
+[sub_resource type="Resource" id="Resource_nq8nb"]
+script = ExtResource("9_4euqp")
+moveID = 637
+
+[sub_resource type="Resource" id="Resource_jniaj"]
+script = ExtResource("9_4euqp")
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_oa5nn"]
+script = ExtResource("9_4euqp")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_csa2e"]
+script = ExtResource("9_4euqp")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_n6hgb"]
+script = ExtResource("9_4euqp")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_occek"]
+script = ExtResource("9_4euqp")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_lhkjv"]
+script = ExtResource("9_4euqp")
+nivel = 12
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_bsnpj"]
+script = ExtResource("9_4euqp")
+nivel = 16
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_kraf2"]
+script = ExtResource("9_4euqp")
+nivel = 20
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_kr05u"]
+script = ExtResource("9_4euqp")
+nivel = 24
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_40k4g"]
+script = ExtResource("9_4euqp")
+nivel = 28
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ya3ea"]
+script = ExtResource("9_4euqp")
+nivel = 32
+moveID = 544
+
+[sub_resource type="Resource" id="Resource_xlpea"]
+script = ExtResource("9_4euqp")
+nivel = 36
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_jkyu4"]
+script = ExtResource("9_4euqp")
+nivel = 42
+moveID = 508
+
+[sub_resource type="Resource" id="Resource_5812s"]
+script = ExtResource("9_4euqp")
+nivel = 48
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_6x2d0"]
+script = ExtResource("9_4euqp")
+nivel = 56
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_saaut"]
+script = ExtResource("9_4euqp")
+nivel = 64
+moveID = 604
+
+[resource]
+script = ExtResource("10_4yxpk")
+id = 601
+baseHP = 60
+baseAttack = 100
+baseDefense = 115
+baseSpeed = 90
+baseSpAttack = 70
+baseSpDefense = 85
+types = Array[int]([9, 9])
+catchRate = 30
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 20
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([57, 58, 29])
+categoryName = "Gear"
+speciesName = "Klinklang"
+cryID = ExtResource("3_sacfl")
+natDexNum = 601
+height = 0.6
+weight = 81.0
+description = "Its red core functions as an energy tank.
+It is rotated at high speed for a rapid
+energy charge. It fires the charged energy
+through its spikes into an area."
+bodyColor = 7
+frontNormal = ExtResource("6_qthha")
+frontShiny = ExtResource("7_s62kg")
+backNormal = ExtResource("1_rmy7f")
+backShiny = ExtResource("2_n37wk")
+icon = ExtResource("8_xr5xx")
+frontPicYOffset = 2
+backPicYOffset = 7
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_4euqp")]([SubResource("Resource_nq8nb"), SubResource("Resource_jniaj"), SubResource("Resource_oa5nn"), SubResource("Resource_csa2e"), SubResource("Resource_n6hgb"), SubResource("Resource_occek"), SubResource("Resource_lhkjv"), SubResource("Resource_bsnpj"), SubResource("Resource_kraf2"), SubResource("Resource_kr05u"), SubResource("Resource_40k4g"), SubResource("Resource_ya3ea"), SubResource("Resource_xlpea"), SubResource("Resource_jkyu4"), SubResource("Resource_5812s"), SubResource("Resource_6x2d0"), SubResource("Resource_saaut")])

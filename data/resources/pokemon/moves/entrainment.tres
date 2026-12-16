@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://tnd3kvb42frc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_web1w"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_uh32a"]
+
+[sub_resource type="Resource" id="Resource_bgkl1"]
+script = ExtResource("1_web1w")
+moveEffect = 93
+
+[resource]
+script = ExtResource("2_uh32a")
+id = 494
+moveName = "Entrainment"
+description = "Makes the foe mimic the
+user, gaining its Ability."
+effect = 171
+type = 1
+category = 3
+pp = 15
+zMoveValue = 20
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_web1w")]([SubResource("Resource_bgkl1")])

@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cuyjfycepvg73"]
+
+[ext_resource type="Texture2D" uid="uid://lphqkp6y0mnu" path="res://graphics/pokemon/mudsdale/back.png" id="1_akpl7"]
+[ext_resource type="Texture2D" uid="uid://vqsn305klw3v" path="res://graphics/pokemon/mudsdale/back_shiny.png" id="2_sbhbx"]
+[ext_resource type="AudioStream" uid="uid://bd585ccjhwc72" path="res://sfx/se/cries/mudsdale.wav" id="3_w2u4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ivdtt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_olmvy"]
+[ext_resource type="Texture2D" uid="uid://bt8hji37urpya" path="res://graphics/pokemon/mudsdale/front.png" id="6_kq1vw"]
+[ext_resource type="Texture2D" uid="uid://df3aje0sv2usx" path="res://graphics/pokemon/mudsdale/front_shiny.png" id="7_vg28q"]
+[ext_resource type="Texture2D" uid="uid://cuy688iy162lh" path="res://graphics/pokemon/mudsdale/icon.png" id="8_ilcwo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3sphq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o2t03"]
+
+[sub_resource type="Resource" id="Resource_kdoon"]
+script = ExtResource("9_3sphq")
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_1bu12"]
+script = ExtResource("9_3sphq")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_87l53"]
+script = ExtResource("9_3sphq")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_2lrcl"]
+script = ExtResource("9_3sphq")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_wmqg6"]
+script = ExtResource("9_3sphq")
+nivel = 12
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_04g12"]
+script = ExtResource("9_3sphq")
+nivel = 16
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_gd242"]
+script = ExtResource("9_3sphq")
+nivel = 20
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_x4crh"]
+script = ExtResource("9_3sphq")
+nivel = 24
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_bnwlg"]
+script = ExtResource("9_3sphq")
+nivel = 28
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_q6ams"]
+script = ExtResource("9_3sphq")
+nivel = 34
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_gafkn"]
+script = ExtResource("9_3sphq")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_lepqy"]
+script = ExtResource("9_3sphq")
+nivel = 46
+moveID = 25
+
+[sub_resource type="Resource" id="Resource_7wqor"]
+script = ExtResource("9_3sphq")
+nivel = 52
+moveID = 276
+
+[resource]
+script = ExtResource("10_o2t03")
+id = 750
+baseHP = 100
+baseAttack = 125
+baseDefense = 100
+baseSpeed = 35
+baseSpAttack = 55
+baseSpDefense = 85
+types = Array[int]([5, 5])
+catchRate = 60
+expYield = 175
+evYieldAttack = 2
+itemRare = 478
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([20, 192, 39])
+categoryName = "Draft Horse"
+speciesName = "Mudsdale"
+cryID = ExtResource("3_w2u4e")
+natDexNum = 750
+height = 2.5
+weight = 920.0
+description = "Its heavy, mud-covered kicks are its
+best means of attack, and it can reduce
+large trucks to scrap without breaking
+a sweat."
+bodyColor = 5
+frontNormal = ExtResource("6_kq1vw")
+frontShiny = ExtResource("7_vg28q")
+backNormal = ExtResource("1_akpl7")
+backShiny = ExtResource("2_sbhbx")
+icon = ExtResource("8_ilcwo")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_3sphq")]([SubResource("Resource_kdoon"), SubResource("Resource_1bu12"), SubResource("Resource_87l53"), SubResource("Resource_2lrcl"), SubResource("Resource_wmqg6"), SubResource("Resource_04g12"), SubResource("Resource_gd242"), SubResource("Resource_x4crh"), SubResource("Resource_bnwlg"), SubResource("Resource_q6ams"), SubResource("Resource_gafkn"), SubResource("Resource_lepqy"), SubResource("Resource_7wqor")])

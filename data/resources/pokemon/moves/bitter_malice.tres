@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bd5ki8u5w4t1l"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nn6sq"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_t62iv"]
+
+[sub_resource type="Resource" id="Resource_qb6hd"]
+script = ExtResource("1_nn6sq")
+moveEffect = 16
+chance = 100
+stageAtk = -1
+
+[resource]
+script = ExtResource("2_t62iv")
+id = 769
+moveName = "Bitter Malice"
+description = "A spine-chilling resentment.
+Lowers the foe's Attack."
+type = 8
+category = 2
+power = 75
+pp = 15
+additionalEffects = Array[ExtResource("1_nn6sq")]([SubResource("Resource_qb6hd")])

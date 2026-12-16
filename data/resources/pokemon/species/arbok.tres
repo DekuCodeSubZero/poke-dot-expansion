@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dpwn3xd5ug15w"]
+
+[ext_resource type="Texture2D" uid="uid://ciswnjhkkkse7" path="res://graphics/pokemon/arbok/back.png" id="1_6u4vd"]
+[ext_resource type="Texture2D" uid="uid://djwsyidip44ky" path="res://graphics/pokemon/arbok/back_shiny.png" id="2_dufhp"]
+[ext_resource type="AudioStream" uid="uid://ba2d3jwsaglcs" path="res://sfx/se/cries/arbok.wav" id="3_stgb0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h7cu5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i1565"]
+[ext_resource type="Texture2D" uid="uid://cw5yy87mi0unj" path="res://graphics/pokemon/arbok/front.png" id="6_8j7jv"]
+[ext_resource type="Texture2D" uid="uid://roux3eorg102" path="res://graphics/pokemon/arbok/front_shiny.png" id="7_y0f1x"]
+[ext_resource type="Texture2D" uid="uid://8y71y8ogquae" path="res://graphics/pokemon/arbok/icon.png" id="8_yf0pb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4d0kj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_075nj"]
+
+[sub_resource type="Resource" id="Resource_u2pvw"]
+script = ExtResource("9_4d0kj")
+nivel = 0
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_shy7v"]
+script = ExtResource("9_4d0kj")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_iqyyv"]
+script = ExtResource("9_4d0kj")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_5kbca"]
+script = ExtResource("9_4d0kj")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_rtybl"]
+script = ExtResource("9_4d0kj")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_cq23h"]
+script = ExtResource("9_4d0kj")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_8lpkp"]
+script = ExtResource("9_4d0kj")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_qlwkt"]
+script = ExtResource("9_4d0kj")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_li5x2"]
+script = ExtResource("9_4d0kj")
+nivel = 12
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_spiis"]
+script = ExtResource("9_4d0kj")
+nivel = 17
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_bx1um"]
+script = ExtResource("9_4d0kj")
+nivel = 20
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_rcnua"]
+script = ExtResource("9_4d0kj")
+nivel = 27
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_hhbte"]
+script = ExtResource("9_4d0kj")
+nivel = 27
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_y0hjy"]
+script = ExtResource("9_4d0kj")
+nivel = 27
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_bqe8w"]
+script = ExtResource("9_4d0kj")
+nivel = 32
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_t2qa4"]
+script = ExtResource("9_4d0kj")
+nivel = 39
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_xsroo"]
+script = ExtResource("9_4d0kj")
+nivel = 44
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_sfwm2"]
+script = ExtResource("9_4d0kj")
+nivel = 48
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_j4juw"]
+script = ExtResource("9_4d0kj")
+nivel = 51
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_plc8p"]
+script = ExtResource("9_4d0kj")
+nivel = 56
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_duj1j"]
+script = ExtResource("9_4d0kj")
+nivel = 63
+moveID = 441
+
+[resource]
+script = ExtResource("10_075nj")
+id = 24
+baseHP = 60
+baseDefense = 69
+baseSpeed = 80
+baseSpAttack = 65
+types = Array[int]([4, 4])
+catchRate = 90
+expYield = 157
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([22, 61, 127])
+categoryName = "Cobra"
+speciesName = "Arbok"
+cryID = ExtResource("3_stgb0")
+natDexNum = 24
+height = 3.5
+weight = 65.0
+description = "This Pokémon has a terrifically strong
+constricting power. It can even flatten
+steel oil drums. Once it wraps its body
+around its foe, escaping is impossible."
+bodyColor = 6
+frontNormal = ExtResource("6_8j7jv")
+frontShiny = ExtResource("7_y0f1x")
+backNormal = ExtResource("1_6u4vd")
+backShiny = ExtResource("2_dufhp")
+icon = ExtResource("8_yf0pb")
+levelUpLearnset = Array[ExtResource("9_4d0kj")]([SubResource("Resource_u2pvw"), SubResource("Resource_shy7v"), SubResource("Resource_iqyyv"), SubResource("Resource_5kbca"), SubResource("Resource_rtybl"), SubResource("Resource_cq23h"), SubResource("Resource_8lpkp"), SubResource("Resource_qlwkt"), SubResource("Resource_li5x2"), SubResource("Resource_spiis"), SubResource("Resource_bx1um"), SubResource("Resource_rcnua"), SubResource("Resource_hhbte"), SubResource("Resource_y0hjy"), SubResource("Resource_bqe8w"), SubResource("Resource_t2qa4"), SubResource("Resource_xsroo"), SubResource("Resource_sfwm2"), SubResource("Resource_j4juw"), SubResource("Resource_plc8p"), SubResource("Resource_duj1j")])

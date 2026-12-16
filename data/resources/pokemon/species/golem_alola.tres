@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://jb71kbyupx7c"]
+
+[ext_resource type="Texture2D" uid="uid://2xpsrehn7amd" path="res://graphics/pokemon/golem/alola/back.png" id="1_pso6w"]
+[ext_resource type="Texture2D" uid="uid://bh5ekpkevdkqk" path="res://graphics/pokemon/golem/alola/back_shiny.png" id="2_3lpru"]
+[ext_resource type="AudioStream" uid="uid://cfbf3rmmperqj" path="res://sfx/se/cries/golem.wav" id="3_y8wlc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_51tnq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tdcx0"]
+[ext_resource type="Texture2D" uid="uid://u3m0adq0lnv2" path="res://graphics/pokemon/golem/alola/front.png" id="6_u33bs"]
+[ext_resource type="Texture2D" uid="uid://56t8sbym2h7c" path="res://graphics/pokemon/golem/alola/front_shiny.png" id="7_v743a"]
+[ext_resource type="Texture2D" uid="uid://dbdpiu8sg5jul" path="res://graphics/pokemon/golem/alola/icon.png" id="8_7wkvw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bxc76"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rfaqg"]
+
+[sub_resource type="Resource" id="Resource_a0yfj"]
+script = ExtResource("9_bxc76")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x04j8"]
+script = ExtResource("9_bxc76")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_f4561"]
+script = ExtResource("9_bxc76")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_xv05k"]
+script = ExtResource("9_bxc76")
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_k6vi7"]
+script = ExtResource("9_bxc76")
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_tmn4l"]
+script = ExtResource("9_bxc76")
+nivel = 12
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_xcqhd"]
+script = ExtResource("9_bxc76")
+nivel = 16
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_4yc0r"]
+script = ExtResource("9_bxc76")
+nivel = 18
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_e8mwl"]
+script = ExtResource("9_bxc76")
+nivel = 22
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_m6mr7"]
+script = ExtResource("9_bxc76")
+nivel = 24
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_fenta"]
+script = ExtResource("9_bxc76")
+nivel = 30
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_6qlik"]
+script = ExtResource("9_bxc76")
+nivel = 34
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_bl0al"]
+script = ExtResource("9_bxc76")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_jxpoh"]
+script = ExtResource("9_bxc76")
+nivel = 44
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_vlime"]
+script = ExtResource("9_bxc76")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_2pone"]
+script = ExtResource("9_bxc76")
+nivel = 54
+moveID = 444
+
+[resource]
+script = ExtResource("10_rfaqg")
+id = 969
+baseHP = 80
+baseAttack = 120
+baseDefense = 130
+baseSpeed = 45
+baseSpAttack = 55
+baseSpDefense = 65
+types = Array[int]([6, 14])
+catchRate = 45
+evYieldDefense = 3
+itemCommon = 456
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([42, 5, 206])
+categoryName = "Megaton"
+speciesName = "Golem"
+cryID = ExtResource("3_y8wlc")
+natDexNum = 76
+height = 1.7
+weight = 316.0
+description = "It fires rocks charged with electricity.
+Even if the rock isn't fired that
+accurately, just grazing an opponent
+will cause numbness and fainting."
+bodyColor = 5
+frontNormal = ExtResource("6_u33bs")
+frontShiny = ExtResource("7_v743a")
+backNormal = ExtResource("1_pso6w")
+backShiny = ExtResource("2_3lpru")
+icon = ExtResource("8_7wkvw")
+frontPicYOffset = 1
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_bxc76")]([SubResource("Resource_a0yfj"), SubResource("Resource_x04j8"), SubResource("Resource_f4561"), SubResource("Resource_xv05k"), SubResource("Resource_k6vi7"), SubResource("Resource_tmn4l"), SubResource("Resource_xcqhd"), SubResource("Resource_4yc0r"), SubResource("Resource_e8mwl"), SubResource("Resource_m6mr7"), SubResource("Resource_fenta"), SubResource("Resource_6qlik"), SubResource("Resource_bl0al"), SubResource("Resource_jxpoh"), SubResource("Resource_vlime"), SubResource("Resource_2pone")])
+formSpeciesIDTable = Array[int]([76, 969])
+isAlolanForm = true

@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxgvqv2g4mh3c"]
+
+[ext_resource type="Texture2D" uid="uid://cs0033tati1lk" path="res://graphics/pokemon/gurdurr/back.png" id="1_gjgb3"]
+[ext_resource type="Texture2D" uid="uid://bgdw7em3jyp4b" path="res://graphics/pokemon/gurdurr/back_shiny.png" id="2_vg4le"]
+[ext_resource type="AudioStream" uid="uid://bqjcp1vvlp7ab" path="res://sfx/se/cries/gurdurr.wav" id="3_flb0e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_t8jom"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_088e8"]
+[ext_resource type="Texture2D" uid="uid://da064xeslx4qe" path="res://graphics/pokemon/gurdurr/front.png" id="6_sx0hn"]
+[ext_resource type="Texture2D" uid="uid://jwwpr14jrp4m" path="res://graphics/pokemon/gurdurr/front_shiny.png" id="7_g27hs"]
+[ext_resource type="Texture2D" uid="uid://b0arwjlalhd5l" path="res://graphics/pokemon/gurdurr/icon.png" id="8_8wx1u"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h8l7s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m5img"]
+
+[sub_resource type="Resource" id="Resource_uoaro"]
+script = ExtResource("4_t8jom")
+metodo = 2
+especieDestino = 534
+
+[sub_resource type="Resource" id="Resource_a4r7e"]
+script = ExtResource("4_t8jom")
+metodo = 3
+param = 796
+especieDestino = 534
+
+[sub_resource type="Resource" id="Resource_h25he"]
+script = ExtResource("9_h8l7s")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_gfln4"]
+script = ExtResource("9_h8l7s")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_aaung"]
+script = ExtResource("9_h8l7s")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_tnsxg"]
+script = ExtResource("9_h8l7s")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_xjbc1"]
+script = ExtResource("9_h8l7s")
+nivel = 12
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_wr0a5"]
+script = ExtResource("9_h8l7s")
+nivel = 16
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_sg1bp"]
+script = ExtResource("9_h8l7s")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_b0h6c"]
+script = ExtResource("9_h8l7s")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_bj5x2"]
+script = ExtResource("9_h8l7s")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_tilo2"]
+script = ExtResource("9_h8l7s")
+nivel = 36
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_jllga"]
+script = ExtResource("9_h8l7s")
+nivel = 42
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_t3f7h"]
+script = ExtResource("9_h8l7s")
+nivel = 48
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_2c67m"]
+script = ExtResource("9_h8l7s")
+nivel = 54
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_g4bwu"]
+script = ExtResource("9_h8l7s")
+nivel = 60
+moveID = 264
+
+[resource]
+script = ExtResource("10_m5img")
+id = 533
+baseHP = 85
+baseAttack = 105
+baseDefense = 85
+baseSpeed = 40
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([2, 2])
+catchRate = 90
+expYield = 142
+evYieldAttack = 2
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 125, 89])
+categoryName = "Muscular"
+speciesName = "Gurdurr"
+cryID = ExtResource("3_flb0e")
+natDexNum = 533
+height = 1.2
+weight = 40.0
+description = "They strengthen their bodies by carrying
+steel beams. This Pokémon is so muscular
+and strongly built that even a group of
+wrestlers could not make it budge an inch."
+bodyColor = 7
+frontNormal = ExtResource("6_sx0hn")
+frontShiny = ExtResource("7_g27hs")
+backNormal = ExtResource("1_gjgb3")
+backShiny = ExtResource("2_vg4le")
+icon = ExtResource("8_8wx1u")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_h8l7s")]([SubResource("Resource_h25he"), SubResource("Resource_gfln4"), SubResource("Resource_aaung"), SubResource("Resource_tnsxg"), SubResource("Resource_xjbc1"), SubResource("Resource_wr0a5"), SubResource("Resource_sg1bp"), SubResource("Resource_b0h6c"), SubResource("Resource_bj5x2"), SubResource("Resource_tilo2"), SubResource("Resource_jllga"), SubResource("Resource_t3f7h"), SubResource("Resource_2c67m"), SubResource("Resource_g4bwu")])
+evolutions = Array[ExtResource("4_t8jom")]([SubResource("Resource_uoaro"), SubResource("Resource_a4r7e")])

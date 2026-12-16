@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://crorgwy1flms6"]
+
+[ext_resource type="Texture2D" uid="uid://c1cctlwgbo0k6" path="res://graphics/pokemon/skorupi/back.png" id="1_snkbf"]
+[ext_resource type="Texture2D" uid="uid://cm0wpdj44orln" path="res://graphics/pokemon/skorupi/back_shiny.png" id="2_by3ll"]
+[ext_resource type="AudioStream" uid="uid://b4u2pknf4vbox" path="res://sfx/se/cries/skorupi.wav" id="3_30unj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_74i01"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_godoy"]
+[ext_resource type="Texture2D" uid="uid://bvybysbjprwyq" path="res://graphics/pokemon/skorupi/front.png" id="6_4w8ve"]
+[ext_resource type="Texture2D" uid="uid://6shscjr64huw" path="res://graphics/pokemon/skorupi/front_shiny.png" id="7_epete"]
+[ext_resource type="Texture2D" uid="uid://ccenesvsqfdge" path="res://graphics/pokemon/skorupi/icon.png" id="8_1r7nj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vj2mx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_afk0i"]
+
+[sub_resource type="Resource" id="Resource_mcu28"]
+script = ExtResource("4_74i01")
+metodo = 1
+param = 40
+especieDestino = 452
+
+[sub_resource type="Resource" id="Resource_t6xnf"]
+script = ExtResource("9_vj2mx")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_2hmcf"]
+script = ExtResource("9_vj2mx")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_l8pu4"]
+script = ExtResource("9_vj2mx")
+nivel = 3
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_jphh2"]
+script = ExtResource("9_vj2mx")
+nivel = 6
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_af06k"]
+script = ExtResource("9_vj2mx")
+nivel = 9
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_if3rs"]
+script = ExtResource("9_vj2mx")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_vebg8"]
+script = ExtResource("9_vj2mx")
+nivel = 15
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_upj31"]
+script = ExtResource("9_vj2mx")
+nivel = 18
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_cpaj0"]
+script = ExtResource("9_vj2mx")
+nivel = 21
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_5voig"]
+script = ExtResource("9_vj2mx")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_8xvrn"]
+script = ExtResource("9_vj2mx")
+nivel = 27
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_25r86"]
+script = ExtResource("9_vj2mx")
+nivel = 30
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_x8h5f"]
+script = ExtResource("9_vj2mx")
+nivel = 33
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_a1wn5"]
+script = ExtResource("9_vj2mx")
+nivel = 36
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_f0f6i"]
+script = ExtResource("9_vj2mx")
+nivel = 39
+moveID = 440
+
+[sub_resource type="Resource" id="Resource_b7pwh"]
+script = ExtResource("9_vj2mx")
+nivel = 42
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_csjji"]
+script = ExtResource("9_vj2mx")
+nivel = 45
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_42o2n"]
+script = ExtResource("9_vj2mx")
+nivel = 48
+moveID = 242
+
+[resource]
+script = ExtResource("10_afk0i")
+id = 451
+baseHP = 40
+baseAttack = 50
+baseDefense = 90
+baseSpeed = 65
+baseSpAttack = 30
+baseSpDefense = 55
+types = Array[int]([4, 7])
+catchRate = 120
+evYieldDefense = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([3, 9])
+abilities = Array[int]([4, 97, 51])
+categoryName = "Scorpion"
+speciesName = "Skorupi"
+cryID = ExtResource("3_30unj")
+natDexNum = 451
+height = 0.8
+weight = 12.0
+description = "It grips prey with its tail claws and
+injects poison. It tenaciously hangs
+on until the poison takes.
+It can survive a year without food."
+bodyColor = 6
+frontNormal = ExtResource("6_4w8ve")
+frontShiny = ExtResource("7_epete")
+backNormal = ExtResource("1_snkbf")
+backShiny = ExtResource("2_by3ll")
+icon = ExtResource("8_1r7nj")
+frontPicYOffset = 11
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_vj2mx")]([SubResource("Resource_t6xnf"), SubResource("Resource_2hmcf"), SubResource("Resource_l8pu4"), SubResource("Resource_jphh2"), SubResource("Resource_af06k"), SubResource("Resource_if3rs"), SubResource("Resource_vebg8"), SubResource("Resource_upj31"), SubResource("Resource_cpaj0"), SubResource("Resource_5voig"), SubResource("Resource_8xvrn"), SubResource("Resource_25r86"), SubResource("Resource_x8h5f"), SubResource("Resource_a1wn5"), SubResource("Resource_f0f6i"), SubResource("Resource_b7pwh"), SubResource("Resource_csjji"), SubResource("Resource_42o2n")])
+evolutions = Array[ExtResource("4_74i01")]([SubResource("Resource_mcu28")])

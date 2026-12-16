@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://df14yvr87spmi"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ht1fv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_rto85"]
+
+[sub_resource type="Resource" id="Resource_861hc"]
+script = ExtResource("1_ht1fv")
+moveEffect = 15
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_rto85")
+id = 159
+moveName = "Sharpen"
+description = "Reduces the polygon count
+and raises Attack."
+effect = 2
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 30
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ht1fv")]([SubResource("Resource_861hc")])

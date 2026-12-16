@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bf0f36kis0fwi"]
+
+[ext_resource type="Texture2D" uid="uid://omtrmxqvp0bm" path="res://graphics/pokemon/cursola/back.png" id="1_xy7yf"]
+[ext_resource type="Texture2D" uid="uid://panugyxciuxa" path="res://graphics/pokemon/cursola/back_shiny.png" id="2_1837p"]
+[ext_resource type="AudioStream" uid="uid://wp3gk3bwfbq8" path="res://sfx/se/cries/cursola.wav" id="3_ogkg5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h7odn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bbbjl"]
+[ext_resource type="Texture2D" uid="uid://cngmtmllrycfv" path="res://graphics/pokemon/cursola/front.png" id="6_xfgi5"]
+[ext_resource type="Texture2D" uid="uid://dvxid76q1vy45" path="res://graphics/pokemon/cursola/front_shiny.png" id="7_wx6d4"]
+[ext_resource type="Texture2D" uid="uid://dx8kx1i75u53u" path="res://graphics/pokemon/cursola/icon.png" id="8_snxyc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b8rn0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yobnx"]
+
+[sub_resource type="Resource" id="Resource_epojt"]
+script = ExtResource("9_b8rn0")
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_uc6cm"]
+script = ExtResource("9_b8rn0")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_afr8k"]
+script = ExtResource("9_b8rn0")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_7lbch"]
+script = ExtResource("9_b8rn0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_eaqfm"]
+script = ExtResource("9_b8rn0")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_7f1ie"]
+script = ExtResource("9_b8rn0")
+nivel = 15
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_bprdh"]
+script = ExtResource("9_b8rn0")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_m32ky"]
+script = ExtResource("9_b8rn0")
+nivel = 25
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_tecay"]
+script = ExtResource("9_b8rn0")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_f4cfo"]
+script = ExtResource("9_b8rn0")
+nivel = 35
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_phign"]
+script = ExtResource("9_b8rn0")
+nivel = 40
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_b731e"]
+script = ExtResource("9_b8rn0")
+nivel = 45
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_wvf4p"]
+script = ExtResource("9_b8rn0")
+nivel = 50
+moveID = 288
+
+[sub_resource type="Resource" id="Resource_dkvkm"]
+script = ExtResource("9_b8rn0")
+nivel = 55
+moveID = 243
+
+[resource]
+script = ExtResource("10_yobnx")
+id = 864
+baseHP = 60
+baseAttack = 95
+baseDefense = 50
+baseSpeed = 30
+baseSpAttack = 145
+baseSpDefense = 130
+types = Array[int]([8, 8])
+catchRate = 30
+expYield = 179
+evYieldSpAttack = 2
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([133, 0, 253])
+categoryName = "Coral"
+speciesName = "Cursola"
+cryID = ExtResource("3_ogkg5")
+natDexNum = 864
+height = 1.0
+weight = 0.4
+description = "Its shell is overflowing with its
+heightened otherworldly energy. The
+ectoplasm serves as protection for this
+Pokémon's core spirit."
+bodyColor = 8
+frontNormal = ExtResource("6_xfgi5")
+frontShiny = ExtResource("7_wx6d4")
+backNormal = ExtResource("1_xy7yf")
+backShiny = ExtResource("2_1837p")
+icon = ExtResource("8_snxyc")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_b8rn0")]([SubResource("Resource_epojt"), SubResource("Resource_uc6cm"), SubResource("Resource_afr8k"), SubResource("Resource_7lbch"), SubResource("Resource_eaqfm"), SubResource("Resource_7f1ie"), SubResource("Resource_bprdh"), SubResource("Resource_m32ky"), SubResource("Resource_tecay"), SubResource("Resource_f4cfo"), SubResource("Resource_phign"), SubResource("Resource_b731e"), SubResource("Resource_wvf4p"), SubResource("Resource_dkvkm")])

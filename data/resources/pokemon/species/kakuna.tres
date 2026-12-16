@@ -1,0 +1,64 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwfesgfo3870u"]
+
+[ext_resource type="Texture2D" uid="uid://bjyd3w5ky5xek" path="res://graphics/pokemon/kakuna/back.png" id="1_0o71x"]
+[ext_resource type="Texture2D" uid="uid://kpij5t07jrtf" path="res://graphics/pokemon/kakuna/back_shiny.png" id="2_5lrr2"]
+[ext_resource type="AudioStream" uid="uid://dhl0vunl62vav" path="res://sfx/se/cries/kakuna.wav" id="3_myuh5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_edfi2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tn3i3"]
+[ext_resource type="Texture2D" uid="uid://jnbfwh263a8w" path="res://graphics/pokemon/kakuna/front.png" id="6_glgcq"]
+[ext_resource type="Texture2D" uid="uid://jp3ae63842q0" path="res://graphics/pokemon/kakuna/front_shiny.png" id="7_nvqcp"]
+[ext_resource type="Texture2D" uid="uid://cyilu03y1gftm" path="res://graphics/pokemon/kakuna/icon.png" id="8_6ibdx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3tlhd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4ujrn"]
+
+[sub_resource type="Resource" id="Resource_klgw2"]
+script = ExtResource("4_edfi2")
+metodo = 1
+param = 10
+especieDestino = 15
+
+[sub_resource type="Resource" id="Resource_dmqil"]
+script = ExtResource("9_3tlhd")
+nivel = 0
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_yrmqt"]
+script = ExtResource("9_3tlhd")
+moveID = 106
+
+[resource]
+script = ExtResource("10_4ujrn")
+id = 14
+baseHP = 45
+baseAttack = 25
+baseDefense = 50
+baseSpeed = 35
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([7, 4])
+catchRate = 120
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([61, 0, 0])
+categoryName = "Cocoon"
+speciesName = "Kakuna"
+cryID = ExtResource("3_myuh5")
+natDexNum = 14
+height = 0.6
+weight = 10.0
+description = "It remains virtually immobile while it
+clings to a tree. However, on the inside,
+it busily prepares for evolution. This is
+evident from how hot its shell becomes."
+bodyColor = 2
+frontNormal = ExtResource("6_glgcq")
+frontShiny = ExtResource("7_nvqcp")
+backNormal = ExtResource("1_0o71x")
+backShiny = ExtResource("2_5lrr2")
+icon = ExtResource("8_6ibdx")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_3tlhd")]([SubResource("Resource_dmqil"), SubResource("Resource_yrmqt")])
+evolutions = Array[ExtResource("4_edfi2")]([SubResource("Resource_klgw2")])

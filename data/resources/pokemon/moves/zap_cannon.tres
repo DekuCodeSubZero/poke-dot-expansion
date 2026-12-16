@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bkfxpba2osrms"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_b3w50"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_41a12"]
+
+[sub_resource type="Resource" id="Resource_otc2x"]
+script = ExtResource("1_b3w50")
+moveEffect = 5
+chance = 100
+
+[resource]
+script = ExtResource("2_41a12")
+id = 192
+moveName = "Zap Cannon"
+description = "Powerful and sure to cause
+paralysis, but inaccurate."
+type = 14
+category = 2
+power = 120
+accuracy = 50
+ballisticMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_b3w50")]([SubResource("Resource_otc2x")])

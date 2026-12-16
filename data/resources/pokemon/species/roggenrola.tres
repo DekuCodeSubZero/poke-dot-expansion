@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8gsgf1amrwyc"]
+
+[ext_resource type="Texture2D" uid="uid://bbkdx4su3781a" path="res://graphics/pokemon/roggenrola/back.png" id="1_bcllw"]
+[ext_resource type="Texture2D" uid="uid://b7slow6glb8u1" path="res://graphics/pokemon/roggenrola/back_shiny.png" id="2_pk4l0"]
+[ext_resource type="AudioStream" uid="uid://di818f1dwxyxj" path="res://sfx/se/cries/roggenrola.wav" id="3_yup6r"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_io71c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0nnix"]
+[ext_resource type="Texture2D" uid="uid://nv40mweeto0e" path="res://graphics/pokemon/roggenrola/front.png" id="6_xrxxk"]
+[ext_resource type="Texture2D" uid="uid://cttrch7drh8il" path="res://graphics/pokemon/roggenrola/front_shiny.png" id="7_dupat"]
+[ext_resource type="Texture2D" uid="uid://dpahauqlr7msh" path="res://graphics/pokemon/roggenrola/icon.png" id="8_62akm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7h0q1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pwcxf"]
+
+[sub_resource type="Resource" id="Resource_wbteo"]
+script = ExtResource("4_io71c")
+metodo = 1
+param = 25
+especieDestino = 525
+
+[sub_resource type="Resource" id="Resource_12c2d"]
+script = ExtResource("9_7h0q1")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_0b087"]
+script = ExtResource("9_7h0q1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qqwt0"]
+script = ExtResource("9_7h0q1")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_mt2pv"]
+script = ExtResource("9_7h0q1")
+nivel = 8
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_njryk"]
+script = ExtResource("9_7h0q1")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_tael3"]
+script = ExtResource("9_7h0q1")
+nivel = 16
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_uww42"]
+script = ExtResource("9_7h0q1")
+nivel = 20
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_xgpdp"]
+script = ExtResource("9_7h0q1")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_e32dc"]
+script = ExtResource("9_7h0q1")
+nivel = 28
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_8yxy7"]
+script = ExtResource("9_7h0q1")
+nivel = 32
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_5sxrs"]
+script = ExtResource("9_7h0q1")
+nivel = 36
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_bgbim"]
+script = ExtResource("9_7h0q1")
+nivel = 40
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_u752v"]
+script = ExtResource("9_7h0q1")
+nivel = 44
+moveID = 153
+
+[resource]
+script = ExtResource("10_pwcxf")
+id = 524
+baseHP = 55
+baseAttack = 75
+baseDefense = 85
+baseSpeed = 15
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([6, 6])
+expYield = 56
+evYieldDefense = 1
+itemCommon = 245
+itemRare = 437
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 133, 159])
+categoryName = "Mantle"
+speciesName = "Roggenrola"
+cryID = ExtResource("3_yup6r")
+natDexNum = 524
+height = 0.4
+weight = 18.0
+description = "The hexagonal cavity is its ear.
+It walks in the direction of sounds it
+hears, but if the sounds cease, it panics
+and topples over."
+bodyColor = 1
+frontNormal = ExtResource("6_xrxxk")
+frontShiny = ExtResource("7_dupat")
+backNormal = ExtResource("1_bcllw")
+backShiny = ExtResource("2_pk4l0")
+icon = ExtResource("8_62akm")
+frontPicYOffset = 14
+backPicYOffset = 13
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_7h0q1")]([SubResource("Resource_12c2d"), SubResource("Resource_0b087"), SubResource("Resource_qqwt0"), SubResource("Resource_mt2pv"), SubResource("Resource_njryk"), SubResource("Resource_tael3"), SubResource("Resource_uww42"), SubResource("Resource_xgpdp"), SubResource("Resource_e32dc"), SubResource("Resource_8yxy7"), SubResource("Resource_5sxrs"), SubResource("Resource_bgbim"), SubResource("Resource_u752v")])
+evolutions = Array[ExtResource("4_io71c")]([SubResource("Resource_wbteo")])

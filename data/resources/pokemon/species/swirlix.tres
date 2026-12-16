@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://becx1aumpf7tr"]
+
+[ext_resource type="Texture2D" uid="uid://dylkaciaexdva" path="res://graphics/pokemon/swirlix/back.png" id="1_oo8mn"]
+[ext_resource type="Texture2D" uid="uid://cetkjthc251ci" path="res://graphics/pokemon/swirlix/back_shiny.png" id="2_hflpl"]
+[ext_resource type="AudioStream" uid="uid://bfod6mk47171v" path="res://sfx/se/cries/swirlix.wav" id="3_fncyb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_05ilu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_emgal"]
+[ext_resource type="Texture2D" uid="uid://bg35qtp4ticsv" path="res://graphics/pokemon/swirlix/front.png" id="6_tvp3j"]
+[ext_resource type="Texture2D" uid="uid://bjawxbbxbp4as" path="res://graphics/pokemon/swirlix/front_shiny.png" id="7_fair6"]
+[ext_resource type="Texture2D" uid="uid://dn8nuf8k21klm" path="res://graphics/pokemon/swirlix/icon.png" id="8_4o6wh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y8ktm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0bi5k"]
+
+[sub_resource type="Resource" id="Resource_icf3m"]
+script = ExtResource("4_05ilu")
+metodo = 2
+especieDestino = 685
+
+[sub_resource type="Resource" id="Resource_vb151"]
+script = ExtResource("4_05ilu")
+metodo = 3
+param = 235
+especieDestino = 685
+
+[sub_resource type="Resource" id="Resource_vp6io"]
+script = ExtResource("9_y8ktm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sqf64"]
+script = ExtResource("9_y8ktm")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_7l0rt"]
+script = ExtResource("9_y8ktm")
+nivel = 3
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_r4y6w"]
+script = ExtResource("9_y8ktm")
+nivel = 6
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_imq72"]
+script = ExtResource("9_y8ktm")
+nivel = 9
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_kk6kv"]
+script = ExtResource("9_y8ktm")
+nivel = 12
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_w7ftq"]
+script = ExtResource("9_y8ktm")
+nivel = 15
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_27lyl"]
+script = ExtResource("9_y8ktm")
+nivel = 18
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_mdwdb"]
+script = ExtResource("9_y8ktm")
+nivel = 21
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_smqrh"]
+script = ExtResource("9_y8ktm")
+nivel = 24
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_y6pfm"]
+script = ExtResource("9_y8ktm")
+nivel = 27
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_dqh1f"]
+script = ExtResource("9_y8ktm")
+nivel = 30
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_t44al"]
+script = ExtResource("9_y8ktm")
+nivel = 33
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_fh60h"]
+script = ExtResource("9_y8ktm")
+nivel = 36
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_0r47v"]
+script = ExtResource("9_y8ktm")
+nivel = 39
+moveID = 283
+
+[resource]
+script = ExtResource("10_0bi5k")
+id = 684
+baseHP = 62
+baseAttack = 48
+baseDefense = 66
+baseSpeed = 49
+baseSpAttack = 59
+baseSpDefense = 57
+types = Array[int]([19, 19])
+catchRate = 200
+expYield = 68
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([175, 0, 84])
+categoryName = "Cotton Candy"
+speciesName = "Swirlix"
+cryID = ExtResource("3_fncyb")
+natDexNum = 684
+height = 0.4
+weight = 3.5
+description = "Because it eats nothing but sweets, its
+fur is as sticky sweet as cotton candy.
+To entangle its opponents in battle, it
+extrudes sticky white threads."
+bodyColor = 8
+frontNormal = ExtResource("6_tvp3j")
+frontShiny = ExtResource("7_fair6")
+backNormal = ExtResource("1_oo8mn")
+backShiny = ExtResource("2_hflpl")
+icon = ExtResource("8_4o6wh")
+frontPicYOffset = 14
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_y8ktm")]([SubResource("Resource_vp6io"), SubResource("Resource_sqf64"), SubResource("Resource_7l0rt"), SubResource("Resource_r4y6w"), SubResource("Resource_imq72"), SubResource("Resource_kk6kv"), SubResource("Resource_w7ftq"), SubResource("Resource_27lyl"), SubResource("Resource_mdwdb"), SubResource("Resource_smqrh"), SubResource("Resource_y6pfm"), SubResource("Resource_dqh1f"), SubResource("Resource_t44al"), SubResource("Resource_fh60h"), SubResource("Resource_0r47v")])
+evolutions = Array[ExtResource("4_05ilu")]([SubResource("Resource_icf3m"), SubResource("Resource_vb151")])

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c2j0ujpy0dwua"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_d1cud"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hi5j7"]
+
+[sub_resource type="Resource" id="Resource_ydxmy"]
+script = ExtResource("1_d1cud")
+moveEffect = 5
+chance = 100
+
+[resource]
+script = ExtResource("2_hi5j7")
+id = 609
+moveName = "Nuzzle"
+description = "Rubs its cheeks against
+the foe, paralyzing it."
+type = 14
+power = 20
+pp = 20
+makesContact = true
+additionalEffects = Array[ExtResource("1_d1cud")]([SubResource("Resource_ydxmy")])

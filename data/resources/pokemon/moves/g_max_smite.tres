@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c23vnnhrf6wai"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jxglr"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0tvm3"]
+
+[sub_resource type="Resource" id="Resource_h736g"]
+script = ExtResource("1_jxglr")
+moveEffect = 8
+onSide = true
+
+[resource]
+script = ExtResource("2_0tvm3")
+id = 928
+moveName = "G-Max Smite"
+description = "G-Max Hatterene attack.
+Confuses opponents."
+effect = 255
+type = 19
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_jxglr")]([SubResource("Resource_h736g")])

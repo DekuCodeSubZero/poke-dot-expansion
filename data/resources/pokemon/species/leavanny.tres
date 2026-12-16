@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cctpv37m61vro"]
+
+[ext_resource type="Texture2D" uid="uid://b8dbdov4nqxs2" path="res://graphics/pokemon/leavanny/back.png" id="1_gja2y"]
+[ext_resource type="Texture2D" uid="uid://b26lu87bcnlhr" path="res://graphics/pokemon/leavanny/back_shiny.png" id="2_6pose"]
+[ext_resource type="AudioStream" uid="uid://cwsk4vpjodkbi" path="res://sfx/se/cries/leavanny.wav" id="3_ysfu0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r7kak"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8f1ep"]
+[ext_resource type="Texture2D" uid="uid://dasiihwlji2gx" path="res://graphics/pokemon/leavanny/front.png" id="6_utd2e"]
+[ext_resource type="Texture2D" uid="uid://iihju8smje8h" path="res://graphics/pokemon/leavanny/front_shiny.png" id="7_6vr02"]
+[ext_resource type="Texture2D" uid="uid://7te6g46c06aw" path="res://graphics/pokemon/leavanny/icon.png" id="8_258lk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k8gwv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5raib"]
+
+[sub_resource type="Resource" id="Resource_ptun4"]
+script = ExtResource("9_k8gwv")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_blcw0"]
+script = ExtResource("9_k8gwv")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_d0dpq"]
+script = ExtResource("9_k8gwv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_75y8o"]
+script = ExtResource("9_k8gwv")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_itnlc"]
+script = ExtResource("9_k8gwv")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_5k1ny"]
+script = ExtResource("9_k8gwv")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_3mnyo"]
+script = ExtResource("9_k8gwv")
+nivel = 22
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_7w2vv"]
+script = ExtResource("9_k8gwv")
+nivel = 29
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_5hmsc"]
+script = ExtResource("9_k8gwv")
+nivel = 32
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_0n6yy"]
+script = ExtResource("9_k8gwv")
+nivel = 36
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_q57ri"]
+script = ExtResource("9_k8gwv")
+nivel = 39
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_2pq04"]
+script = ExtResource("9_k8gwv")
+nivel = 43
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_bh2no"]
+script = ExtResource("9_k8gwv")
+nivel = 46
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_1obmo"]
+script = ExtResource("9_k8gwv")
+nivel = 50
+moveID = 437
+
+[resource]
+script = ExtResource("10_5raib")
+id = 542
+baseHP = 75
+baseAttack = 103
+baseDefense = 80
+baseSpeed = 92
+baseSpAttack = 70
+types = Array[int]([7, 13])
+catchRate = 45
+expYield = 250
+evYieldAttack = 3
+itemRare = 464
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 34, 142])
+categoryName = "Nurturing"
+speciesName = "Leavanny"
+cryID = ExtResource("3_ysfu0")
+natDexNum = 542
+height = 1.2
+weight = 20.5
+description = "It keeps its eggs warm with heat from
+fermenting leaves. It also uses leaves to
+weave warm wrappings for Sewaddle by
+using the silk secreted from its mouth."
+bodyColor = 2
+frontNormal = ExtResource("6_utd2e")
+frontShiny = ExtResource("7_6vr02")
+backNormal = ExtResource("1_gja2y")
+backShiny = ExtResource("2_6pose")
+icon = ExtResource("8_258lk")
+levelUpLearnset = Array[ExtResource("9_k8gwv")]([SubResource("Resource_ptun4"), SubResource("Resource_blcw0"), SubResource("Resource_d0dpq"), SubResource("Resource_75y8o"), SubResource("Resource_itnlc"), SubResource("Resource_5k1ny"), SubResource("Resource_3mnyo"), SubResource("Resource_7w2vv"), SubResource("Resource_5hmsc"), SubResource("Resource_0n6yy"), SubResource("Resource_q57ri"), SubResource("Resource_2pq04"), SubResource("Resource_bh2no"), SubResource("Resource_1obmo")])

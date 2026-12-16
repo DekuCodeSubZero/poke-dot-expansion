@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpmyir6owldhd"]
+
+[ext_resource type="Texture2D" uid="uid://dkj0g5xrx20ft" path="res://graphics/pokemon/houndstone/back.png" id="1_dnaqc"]
+[ext_resource type="Texture2D" uid="uid://cawc0qqbxxovh" path="res://graphics/pokemon/houndstone/back_shiny.png" id="2_1kxil"]
+[ext_resource type="AudioStream" uid="uid://dovxlb2onfhpb" path="res://sfx/se/cries/houndstone.wav" id="3_nq6cb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tgtl2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fp6xg"]
+[ext_resource type="Texture2D" uid="uid://c1jng0umrfofw" path="res://graphics/pokemon/houndstone/front.png" id="6_a7787"]
+[ext_resource type="Texture2D" uid="uid://dfobror51ilfj" path="res://graphics/pokemon/houndstone/front_shiny.png" id="7_kgbb7"]
+[ext_resource type="Texture2D" uid="uid://ck6by4snd4os5" path="res://graphics/pokemon/houndstone/icon.png" id="8_weuk4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cmcmm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q3sry"]
+
+[sub_resource type="Resource" id="Resource_f0r1k"]
+script = ExtResource("9_cmcmm")
+nivel = 0
+moveID = 782
+
+[sub_resource type="Resource" id="Resource_e2grp"]
+script = ExtResource("9_cmcmm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_o1t2c"]
+script = ExtResource("9_cmcmm")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_8y8tb"]
+script = ExtResource("9_cmcmm")
+nivel = 3
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_md3e5"]
+script = ExtResource("9_cmcmm")
+nivel = 6
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_kpuxx"]
+script = ExtResource("9_cmcmm")
+nivel = 6
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ytxww"]
+script = ExtResource("9_cmcmm")
+nivel = 9
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_eq481"]
+script = ExtResource("9_cmcmm")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_5s7u3"]
+script = ExtResource("9_cmcmm")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_ea4js"]
+script = ExtResource("9_cmcmm")
+nivel = 24
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_wpri7"]
+script = ExtResource("9_cmcmm")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_4dx5t"]
+script = ExtResource("9_cmcmm")
+nivel = 36
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_bxncj"]
+script = ExtResource("9_cmcmm")
+nivel = 41
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_tkwfi"]
+script = ExtResource("9_cmcmm")
+nivel = 46
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_fqba2"]
+script = ExtResource("9_cmcmm")
+nivel = 51
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_54eo5"]
+script = ExtResource("9_cmcmm")
+nivel = 58
+moveID = 38
+
+[resource]
+script = ExtResource("10_q3sry")
+id = 1361
+baseHP = 72
+baseAttack = 101
+baseDefense = 100
+baseSpeed = 68
+baseSpAttack = 50
+baseSpDefense = 97
+types = Array[int]([8, 8])
+catchRate = 60
+expYield = 171
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([146, 0, 218])
+categoryName = "Ghost Dog"
+speciesName = "Houndstone"
+cryID = ExtResource("3_nq6cb")
+natDexNum = 1361
+height = 2.0
+weight = 15.0
+description = "Houndstone spends most of its
+time sleeping in graveyards. Among all
+the dog Pokémon, this one is most
+loyal to its master."
+bodyColor = 8
+frontNormal = ExtResource("6_a7787")
+frontShiny = ExtResource("7_kgbb7")
+backNormal = ExtResource("1_dnaqc")
+backShiny = ExtResource("2_1kxil")
+icon = ExtResource("8_weuk4")
+frontPicYOffset = 5
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_cmcmm")]([SubResource("Resource_f0r1k"), SubResource("Resource_e2grp"), SubResource("Resource_o1t2c"), SubResource("Resource_8y8tb"), SubResource("Resource_md3e5"), SubResource("Resource_kpuxx"), SubResource("Resource_ytxww"), SubResource("Resource_eq481"), SubResource("Resource_5s7u3"), SubResource("Resource_ea4js"), SubResource("Resource_wpri7"), SubResource("Resource_4dx5t"), SubResource("Resource_bxncj"), SubResource("Resource_tkwfi"), SubResource("Resource_fqba2"), SubResource("Resource_54eo5")])

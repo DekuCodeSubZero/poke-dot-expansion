@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://tiymsum8ruh8"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_t3xhs"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_8g6b2"]
+
+[sub_resource type="Resource" id="Resource_wkbln"]
+script = ExtResource("1_t3xhs")
+moveEffect = 5
+chance = 20
+
+[resource]
+script = ExtResource("2_8g6b2")
+id = 775
+moveName = "Wildbolt Storm"
+description = "Hits with a brutal tempest.
+May inflict paralysis."
+type = 14
+category = 2
+power = 100
+accuracy = 80
+target = 4
+pp = 10
+windMove = true
+alwaysHitsInRain = true
+additionalEffects = Array[ExtResource("1_t3xhs")]([SubResource("Resource_wkbln")])

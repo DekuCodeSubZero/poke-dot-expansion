@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dl37bt1fh5b6w"]
+
+[ext_resource type="Texture2D" uid="uid://bitusoph1t22q" path="res://graphics/pokemon/abomasnow/mega/back.png" id="1_5bs1t"]
+[ext_resource type="Texture2D" uid="uid://cdjhs7bg0lejy" path="res://graphics/pokemon/abomasnow/mega/back_shiny.png" id="2_g0fly"]
+[ext_resource type="AudioStream" uid="uid://c7f8glfips26l" path="res://sfx/se/cries/abomasnow_mega.wav" id="3_p7dyx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d161n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r0q3m"]
+[ext_resource type="Texture2D" uid="uid://c1boq3onkfgnk" path="res://graphics/pokemon/abomasnow/mega/front.png" id="6_bqfsv"]
+[ext_resource type="Texture2D" uid="uid://cda6beot33dgs" path="res://graphics/pokemon/abomasnow/mega/front_shiny.png" id="7_gpr18"]
+[ext_resource type="Texture2D" uid="uid://b6o0gyx4rople" path="res://graphics/pokemon/abomasnow/mega/icon.png" id="8_voxmg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fehkq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ds1lx"]
+
+[sub_resource type="Resource" id="Resource_q1vuc"]
+script = ExtResource("5_r0q3m")
+metodo = 14
+especieDestino = 949
+item = 335
+
+[sub_resource type="Resource" id="Resource_3wqqi"]
+script = ExtResource("5_r0q3m")
+metodo = 5
+especieDestino = 460
+
+[sub_resource type="Resource" id="Resource_jayd7"]
+script = ExtResource("5_r0q3m")
+metodo = 7
+especieDestino = 460
+
+[sub_resource type="Resource" id="Resource_562qk"]
+script = ExtResource("9_fehkq")
+nivel = 0
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_v5e76"]
+script = ExtResource("9_fehkq")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cc651"]
+script = ExtResource("9_fehkq")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_ink3l"]
+script = ExtResource("9_fehkq")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_2t237"]
+script = ExtResource("9_fehkq")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_j3we5"]
+script = ExtResource("9_fehkq")
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_x62ou"]
+script = ExtResource("9_fehkq")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_3bv8r"]
+script = ExtResource("9_fehkq")
+nivel = 20
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_67qcy"]
+script = ExtResource("9_fehkq")
+nivel = 25
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_obigv"]
+script = ExtResource("9_fehkq")
+nivel = 30
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_my1qt"]
+script = ExtResource("9_fehkq")
+nivel = 35
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_nwnqb"]
+script = ExtResource("9_fehkq")
+nivel = 43
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_e5iik"]
+script = ExtResource("9_fehkq")
+nivel = 49
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_x5371"]
+script = ExtResource("9_fehkq")
+nivel = 56
+moveID = 329
+
+[resource]
+script = ExtResource("10_ds1lx")
+id = 949
+baseHP = 90
+baseAttack = 132
+baseDefense = 105
+baseSpeed = 30
+baseSpAttack = 132
+baseSpDefense = 105
+types = Array[int]([13, 16])
+catchRate = 60
+expYield = 208
+evYieldAttack = 1
+evYieldSpAttack = 1
+itemRare = 430
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([117, 117, 117])
+categoryName = "Frost Tree"
+speciesName = "Abomasnow"
+cryID = ExtResource("3_p7dyx")
+natDexNum = 460
+height = 2.7
+weight = 185.0
+description = "The sprouts on Abomasnow's back grow into
+great shafts of ice when it Mega Evolves.
+Dislikes associating with others and
+chooses to live quietly deep in mountains."
+bodyColor = 8
+frontNormal = ExtResource("6_bqfsv")
+frontShiny = ExtResource("7_gpr18")
+backNormal = ExtResource("1_5bs1t")
+backShiny = ExtResource("2_g0fly")
+icon = ExtResource("8_voxmg")
+frontPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_fehkq")]([SubResource("Resource_562qk"), SubResource("Resource_v5e76"), SubResource("Resource_cc651"), SubResource("Resource_ink3l"), SubResource("Resource_2t237"), SubResource("Resource_j3we5"), SubResource("Resource_x62ou"), SubResource("Resource_3bv8r"), SubResource("Resource_67qcy"), SubResource("Resource_obigv"), SubResource("Resource_my1qt"), SubResource("Resource_nwnqb"), SubResource("Resource_e5iik"), SubResource("Resource_x5371")])
+formSpeciesIDTable = Array[int]([460, 949])
+formChangeTable = Array[ExtResource("5_r0q3m")]([SubResource("Resource_q1vuc"), SubResource("Resource_3wqqi"), SubResource("Resource_jayd7")])
+isMegaEvolution = true

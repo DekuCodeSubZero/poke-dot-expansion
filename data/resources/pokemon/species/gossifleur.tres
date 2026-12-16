@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://vcxixr7faj2h"]
+
+[ext_resource type="Texture2D" uid="uid://dka0mkmtnyapo" path="res://graphics/pokemon/gossifleur/back.png" id="1_3wtgm"]
+[ext_resource type="Texture2D" uid="uid://do6dlhdyr7ikd" path="res://graphics/pokemon/gossifleur/back_shiny.png" id="2_u2jqu"]
+[ext_resource type="AudioStream" uid="uid://b0fnurex55oag" path="res://sfx/se/cries/gossifleur.wav" id="3_m1vk1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qrlld"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4f1t7"]
+[ext_resource type="Texture2D" uid="uid://f7eahtni5acw" path="res://graphics/pokemon/gossifleur/front.png" id="6_8lj0r"]
+[ext_resource type="Texture2D" uid="uid://b80p86t1psm1n" path="res://graphics/pokemon/gossifleur/front_shiny.png" id="7_2d752"]
+[ext_resource type="Texture2D" uid="uid://cbo3fn8gabrpw" path="res://graphics/pokemon/gossifleur/icon.png" id="8_ut526"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3a13i"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j45cg"]
+
+[sub_resource type="Resource" id="Resource_h6k2k"]
+script = ExtResource("4_qrlld")
+metodo = 1
+param = 20
+especieDestino = 830
+
+[sub_resource type="Resource" id="Resource_eulew"]
+script = ExtResource("9_3a13i")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_23h4h"]
+script = ExtResource("9_3a13i")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_nnpgu"]
+script = ExtResource("9_3a13i")
+nivel = 4
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_51av2"]
+script = ExtResource("9_3a13i")
+nivel = 8
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_umfnd"]
+script = ExtResource("9_3a13i")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_yrdc6"]
+script = ExtResource("9_3a13i")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_dc8u6"]
+script = ExtResource("9_3a13i")
+nivel = 21
+moveID = 536
+
+[sub_resource type="Resource" id="Resource_mjker"]
+script = ExtResource("9_3a13i")
+nivel = 24
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_08vc5"]
+script = ExtResource("9_3a13i")
+nivel = 28
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_niakt"]
+script = ExtResource("9_3a13i")
+nivel = 32
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_vxns6"]
+script = ExtResource("9_3a13i")
+nivel = 36
+moveID = 437
+
+[resource]
+script = ExtResource("10_j45cg")
+id = 829
+baseHP = 40
+baseAttack = 40
+baseDefense = 60
+baseSpeed = 10
+baseSpAttack = 40
+baseSpDefense = 60
+types = Array[int]([13, 13])
+catchRate = 190
+expYield = 50
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([238, 144, 27])
+categoryName = "Flowering"
+speciesName = "Gossifleur"
+cryID = ExtResource("3_m1vk1")
+natDexNum = 829
+height = 0.4
+weight = 2.2
+description = "It anchors itself in the ground with its
+single leg, then basks in the sun. After
+absorbing enough sunlight, its petals
+spread as it blooms brilliantly."
+bodyColor = 3
+frontNormal = ExtResource("6_8lj0r")
+frontShiny = ExtResource("7_2d752")
+backNormal = ExtResource("1_3wtgm")
+backShiny = ExtResource("2_u2jqu")
+icon = ExtResource("8_ut526")
+frontPicYOffset = 11
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_3a13i")]([SubResource("Resource_eulew"), SubResource("Resource_23h4h"), SubResource("Resource_nnpgu"), SubResource("Resource_51av2"), SubResource("Resource_umfnd"), SubResource("Resource_yrdc6"), SubResource("Resource_dc8u6"), SubResource("Resource_mjker"), SubResource("Resource_08vc5"), SubResource("Resource_niakt"), SubResource("Resource_vxns6")])
+evolutions = Array[ExtResource("4_qrlld")]([SubResource("Resource_h6k2k")])

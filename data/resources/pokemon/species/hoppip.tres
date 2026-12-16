@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdbpadoawiwap"]
+
+[ext_resource type="Texture2D" uid="uid://irvkgi2fa1w" path="res://graphics/pokemon/hoppip/back.png" id="1_78wwv"]
+[ext_resource type="Texture2D" uid="uid://cm5dnymrt2xsf" path="res://graphics/pokemon/hoppip/back_shiny.png" id="2_7am0l"]
+[ext_resource type="AudioStream" uid="uid://cpqlq1p3p16sq" path="res://sfx/se/cries/hoppip.wav" id="3_221ho"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nh352"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1jbgd"]
+[ext_resource type="Texture2D" uid="uid://dr24nnr3lmj5w" path="res://graphics/pokemon/hoppip/front.png" id="6_5rjhs"]
+[ext_resource type="Texture2D" uid="uid://djood5tpxpfin" path="res://graphics/pokemon/hoppip/front_shiny.png" id="7_lw802"]
+[ext_resource type="Texture2D" uid="uid://b1ph650ijuq8j" path="res://graphics/pokemon/hoppip/icon.png" id="8_a6v54"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mhuri"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vg73h"]
+
+[sub_resource type="Resource" id="Resource_httvt"]
+script = ExtResource("4_nh352")
+metodo = 1
+param = 18
+especieDestino = 188
+
+[sub_resource type="Resource" id="Resource_tx4y5"]
+script = ExtResource("9_mhuri")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_dbepm"]
+script = ExtResource("9_mhuri")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_201me"]
+script = ExtResource("9_mhuri")
+nivel = 4
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_mxo2b"]
+script = ExtResource("9_mhuri")
+nivel = 6
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_l3vsa"]
+script = ExtResource("9_mhuri")
+nivel = 8
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_emcc0"]
+script = ExtResource("9_mhuri")
+nivel = 10
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_trgmv"]
+script = ExtResource("9_mhuri")
+nivel = 10
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_vn75f"]
+script = ExtResource("9_mhuri")
+nivel = 10
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_kxd8v"]
+script = ExtResource("9_mhuri")
+nivel = 12
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_bd4xm"]
+script = ExtResource("9_mhuri")
+nivel = 15
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_kjr6o"]
+script = ExtResource("9_mhuri")
+nivel = 19
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_jpmmk"]
+script = ExtResource("9_mhuri")
+nivel = 22
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_k8q57"]
+script = ExtResource("9_mhuri")
+nivel = 24
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_6mnao"]
+script = ExtResource("9_mhuri")
+nivel = 27
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_gq64y"]
+script = ExtResource("9_mhuri")
+nivel = 29
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_v1sbh"]
+script = ExtResource("9_mhuri")
+nivel = 32
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_qhh2c"]
+script = ExtResource("9_mhuri")
+nivel = 35
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_p1yel"]
+script = ExtResource("9_mhuri")
+nivel = 38
+moveID = 262
+
+[resource]
+script = ExtResource("10_vg73h")
+id = 187
+baseHP = 35
+baseAttack = 35
+baseDefense = 40
+baseSpeed = 50
+baseSpAttack = 35
+baseSpDefense = 55
+types = Array[int]([13, 3])
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([6, 7])
+abilities = Array[int]([34, 102, 151])
+categoryName = "Cottonweed"
+speciesName = "Hoppip"
+cryID = ExtResource("3_221ho")
+natDexNum = 187
+height = 0.4
+weight = 0.5
+description = "This Pokémon drifts and floats with the
+wind. If it senses the approach of strong
+winds, a Hoppip links leaves with others
+to prepare against being blown away."
+bodyColor = 9
+frontNormal = ExtResource("6_5rjhs")
+frontShiny = ExtResource("7_lw802")
+backNormal = ExtResource("1_78wwv")
+backShiny = ExtResource("2_7am0l")
+icon = ExtResource("8_a6v54")
+levelUpLearnset = Array[ExtResource("9_mhuri")]([SubResource("Resource_tx4y5"), SubResource("Resource_dbepm"), SubResource("Resource_201me"), SubResource("Resource_mxo2b"), SubResource("Resource_l3vsa"), SubResource("Resource_emcc0"), SubResource("Resource_trgmv"), SubResource("Resource_vn75f"), SubResource("Resource_kxd8v"), SubResource("Resource_bd4xm"), SubResource("Resource_kjr6o"), SubResource("Resource_jpmmk"), SubResource("Resource_k8q57"), SubResource("Resource_6mnao"), SubResource("Resource_gq64y"), SubResource("Resource_v1sbh"), SubResource("Resource_qhh2c"), SubResource("Resource_p1yel")])
+evolutions = Array[ExtResource("4_nh352")]([SubResource("Resource_httvt")])

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://1rhvso2yv10"]
+
+[ext_resource type="Texture2D" uid="uid://d03xx0v58aa2c" path="res://graphics/pokemon/volcanion/back.png" id="1_vdel6"]
+[ext_resource type="Texture2D" uid="uid://ca155fwetkmqb" path="res://graphics/pokemon/volcanion/back_shiny.png" id="2_68xqn"]
+[ext_resource type="AudioStream" uid="uid://dnb1eay7cnn14" path="res://sfx/se/cries/volcanion.wav" id="3_75nhs"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_njcf0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tnwcr"]
+[ext_resource type="Texture2D" uid="uid://hqpwk5lcqjxl" path="res://graphics/pokemon/volcanion/front.png" id="6_qkihd"]
+[ext_resource type="Texture2D" uid="uid://dj0qflju6vodk" path="res://graphics/pokemon/volcanion/front_shiny.png" id="7_hg556"]
+[ext_resource type="Texture2D" uid="uid://buyq4e4cygglm" path="res://graphics/pokemon/volcanion/icon.png" id="8_fcchh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m185l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dhdv6"]
+
+[sub_resource type="Resource" id="Resource_5i7f4"]
+script = ExtResource("9_m185l")
+moveID = 592
+
+[sub_resource type="Resource" id="Resource_n0wwu"]
+script = ExtResource("9_m185l")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_a78ng"]
+script = ExtResource("9_m185l")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_1sue0"]
+script = ExtResource("9_m185l")
+nivel = 6
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_6rdg8"]
+script = ExtResource("9_m185l")
+nivel = 12
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_itafl"]
+script = ExtResource("9_m185l")
+nivel = 18
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_jndxh"]
+script = ExtResource("9_m185l")
+nivel = 24
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_2mn7r"]
+script = ExtResource("9_m185l")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_f6ocm"]
+script = ExtResource("9_m185l")
+nivel = 36
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_gphsl"]
+script = ExtResource("9_m185l")
+nivel = 42
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_8yjck"]
+script = ExtResource("9_m185l")
+nivel = 48
+moveID = 503
+
+[sub_resource type="Resource" id="Resource_mly5a"]
+script = ExtResource("9_m185l")
+nivel = 54
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_j65wm"]
+script = ExtResource("9_m185l")
+nivel = 60
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_l83yw"]
+script = ExtResource("9_m185l")
+nivel = 60
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_t8yfv"]
+script = ExtResource("9_m185l")
+nivel = 66
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_0f0jh"]
+script = ExtResource("9_m185l")
+nivel = 78
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_4iw6e"]
+script = ExtResource("9_m185l")
+nivel = 84
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_5fc56"]
+script = ExtResource("9_m185l")
+nivel = 90
+moveID = 153
+
+[resource]
+script = ExtResource("10_dhdv6")
+id = 721
+baseHP = 80
+baseAttack = 110
+baseDefense = 120
+baseSpeed = 70
+baseSpAttack = 130
+baseSpDefense = 90
+types = Array[int]([11, 12])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([11, 0, 0])
+categoryName = "Steam"
+speciesName = "Volcanion"
+cryID = ExtResource("3_75nhs")
+natDexNum = 721
+height = 1.7
+weight = 195.0
+description = "It lets out billows of steam from the arms
+on its back and disappears into the dense
+fog. It's said to live in mountains where
+humans do not tread."
+bodyColor = 5
+frontNormal = ExtResource("6_qkihd")
+frontShiny = ExtResource("7_hg556")
+backNormal = ExtResource("1_vdel6")
+backShiny = ExtResource("2_68xqn")
+icon = ExtResource("8_fcchh")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_m185l")]([SubResource("Resource_5i7f4"), SubResource("Resource_n0wwu"), SubResource("Resource_a78ng"), SubResource("Resource_1sue0"), SubResource("Resource_6rdg8"), SubResource("Resource_itafl"), SubResource("Resource_jndxh"), SubResource("Resource_2mn7r"), SubResource("Resource_f6ocm"), SubResource("Resource_gphsl"), SubResource("Resource_8yjck"), SubResource("Resource_mly5a"), SubResource("Resource_j65wm"), SubResource("Resource_l83yw"), SubResource("Resource_t8yfv"), SubResource("Resource_0f0jh"), SubResource("Resource_4iw6e"), SubResource("Resource_5fc56")])
+isMythical = true
+isFrontierBanned = true

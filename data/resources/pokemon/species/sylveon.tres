@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmsk0gms38u1v"]
+
+[ext_resource type="Texture2D" uid="uid://dh85jlcbo7s26" path="res://graphics/pokemon/sylveon/back.png" id="1_r7liu"]
+[ext_resource type="Texture2D" uid="uid://vdvs0a3aidsn" path="res://graphics/pokemon/sylveon/back_shiny.png" id="2_wwrww"]
+[ext_resource type="AudioStream" uid="uid://bhqe4crip7dti" path="res://sfx/se/cries/sylveon.wav" id="3_et80m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bw023"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h7luh"]
+[ext_resource type="Texture2D" uid="uid://bvcitekvujpsl" path="res://graphics/pokemon/sylveon/front.png" id="6_axltj"]
+[ext_resource type="Texture2D" uid="uid://bwtvvcc103fvh" path="res://graphics/pokemon/sylveon/front_shiny.png" id="7_e07dr"]
+[ext_resource type="Texture2D" uid="uid://b7kbmmopuppav" path="res://graphics/pokemon/sylveon/icon.png" id="8_go4b0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_khvjb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_epkfi"]
+
+[sub_resource type="Resource" id="Resource_7lccr"]
+script = ExtResource("9_khvjb")
+nivel = 0
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_546ca"]
+script = ExtResource("9_khvjb")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_alp2j"]
+script = ExtResource("9_khvjb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x3ex6"]
+script = ExtResource("9_khvjb")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_w7608"]
+script = ExtResource("9_khvjb")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_3d702"]
+script = ExtResource("9_khvjb")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_07u0b"]
+script = ExtResource("9_khvjb")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_e2k6t"]
+script = ExtResource("9_khvjb")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_a0h4q"]
+script = ExtResource("9_khvjb")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_3u76c"]
+script = ExtResource("9_khvjb")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_mp8aa"]
+script = ExtResource("9_khvjb")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_i54fw"]
+script = ExtResource("9_khvjb")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_h2vyo"]
+script = ExtResource("9_khvjb")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_hwjyr"]
+script = ExtResource("9_khvjb")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_ku2gp"]
+script = ExtResource("9_khvjb")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_fp7l4"]
+script = ExtResource("9_khvjb")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_58r43"]
+script = ExtResource("9_khvjb")
+nivel = 25
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_uas1x"]
+script = ExtResource("9_khvjb")
+nivel = 30
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_5lvnt"]
+script = ExtResource("9_khvjb")
+nivel = 35
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_u7725"]
+script = ExtResource("9_khvjb")
+nivel = 40
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_miot0"]
+script = ExtResource("9_khvjb")
+nivel = 45
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_c0vwg"]
+script = ExtResource("9_khvjb")
+nivel = 50
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_c3c2u"]
+script = ExtResource("9_khvjb")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_epkfi")
+id = 700
+baseHP = 95
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 60
+baseSpAttack = 110
+baseSpDefense = 130
+types = Array[int]([19, 19])
+catchRate = 45
+expYield = 184
+evYieldSpDefense = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([56, 56, 182])
+categoryName = "Intertwine"
+speciesName = "Sylveon"
+cryID = ExtResource("3_et80m")
+natDexNum = 700
+height = 1.0
+weight = 23.5
+description = "Its ribbonlike feelers give off an aura
+that weakens hostility in its prey, causing
+them to let down their guard. A moment
+later, it pounces."
+bodyColor = 9
+frontNormal = ExtResource("6_axltj")
+frontShiny = ExtResource("7_e07dr")
+backNormal = ExtResource("1_r7liu")
+backShiny = ExtResource("2_wwrww")
+icon = ExtResource("8_go4b0")
+frontPicYOffset = 4
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_khvjb")]([SubResource("Resource_7lccr"), SubResource("Resource_546ca"), SubResource("Resource_alp2j"), SubResource("Resource_x3ex6"), SubResource("Resource_w7608"), SubResource("Resource_3d702"), SubResource("Resource_07u0b"), SubResource("Resource_e2k6t"), SubResource("Resource_a0h4q"), SubResource("Resource_3u76c"), SubResource("Resource_mp8aa"), SubResource("Resource_i54fw"), SubResource("Resource_h2vyo"), SubResource("Resource_hwjyr"), SubResource("Resource_ku2gp"), SubResource("Resource_fp7l4"), SubResource("Resource_58r43"), SubResource("Resource_uas1x"), SubResource("Resource_5lvnt"), SubResource("Resource_u7725"), SubResource("Resource_miot0"), SubResource("Resource_c0vwg"), SubResource("Resource_c3c2u")])

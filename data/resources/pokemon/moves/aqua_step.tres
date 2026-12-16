@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dvegnssk1ilkg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wsok4"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jup6c"]
+
+[sub_resource type="Resource" id="Resource_co7ar"]
+script = ExtResource("1_wsok4")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_jup6c")
+id = 800
+moveName = "Aqua Step"
+description = "Hits with light, fluid dance
+steps. Ups the user's Speed."
+type = 12
+power = 80
+pp = 10
+makesContact = true
+danceMove = true
+additionalEffects = Array[ExtResource("1_wsok4")]([SubResource("Resource_co7ar")])

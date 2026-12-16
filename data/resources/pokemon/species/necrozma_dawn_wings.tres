@@ -1,0 +1,146 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3jqabdotqydu"]
+
+[ext_resource type="Texture2D" uid="uid://bin8a3f7fi842" path="res://graphics/pokemon/necrozma/dawn_wings/back.png" id="1_d8mhw"]
+[ext_resource type="Texture2D" uid="uid://buoxeg3xr0vt5" path="res://graphics/pokemon/necrozma/dawn_wings/back_shiny.png" id="2_it8oa"]
+[ext_resource type="AudioStream" uid="uid://cs8dletlieo5" path="res://sfx/se/cries/necrozma_dawn_wings.wav" id="3_nwnka"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_762bk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yuv8a"]
+[ext_resource type="Texture2D" uid="uid://c7p0fkoa05lx5" path="res://graphics/pokemon/necrozma/dawn_wings/front.png" id="6_r1wf1"]
+[ext_resource type="Texture2D" uid="uid://bdfdt2spg8ti3" path="res://graphics/pokemon/necrozma/dawn_wings/front_shiny.png" id="7_wk7yh"]
+[ext_resource type="Texture2D" uid="uid://sdddeaoxcng1" path="res://graphics/pokemon/necrozma/dawn_wings/icon.png" id="8_j7cis"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cr5ok"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_egapx"]
+
+[sub_resource type="Resource" id="Resource_jmacx"]
+script = ExtResource("5_yuv8a")
+metodo = 19
+especieDestino = 1209
+item = 391
+
+[sub_resource type="Resource" id="Resource_mpd6w"]
+script = ExtResource("5_yuv8a")
+metodo = 5
+especieDestino = 1208
+
+[sub_resource type="Resource" id="Resource_sqsds"]
+script = ExtResource("5_yuv8a")
+metodo = 7
+especieDestino = 1208
+
+[sub_resource type="Resource" id="Resource_alg72"]
+script = ExtResource("9_cr5ok")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_iweug"]
+script = ExtResource("9_cr5ok")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_tellb"]
+script = ExtResource("9_cr5ok")
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_ccqc7"]
+script = ExtResource("9_cr5ok")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_v05u8"]
+script = ExtResource("9_cr5ok")
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_scwxa"]
+script = ExtResource("9_cr5ok")
+nivel = 8
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_i4xkk"]
+script = ExtResource("9_cr5ok")
+nivel = 16
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_seng5"]
+script = ExtResource("9_cr5ok")
+nivel = 24
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_6mw73"]
+script = ExtResource("9_cr5ok")
+nivel = 32
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_exph1"]
+script = ExtResource("9_cr5ok")
+nivel = 40
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_7es3j"]
+script = ExtResource("9_cr5ok")
+nivel = 48
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_cbt3j"]
+script = ExtResource("9_cr5ok")
+nivel = 56
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_85olg"]
+script = ExtResource("9_cr5ok")
+nivel = 64
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_35u66"]
+script = ExtResource("9_cr5ok")
+nivel = 72
+moveID = 675
+
+[sub_resource type="Resource" id="Resource_2bmpi"]
+script = ExtResource("9_cr5ok")
+nivel = 80
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_y3gu0"]
+script = ExtResource("9_cr5ok")
+nivel = 88
+moveID = 665
+
+[resource]
+script = ExtResource("10_egapx")
+id = 1208
+baseHP = 97
+baseAttack = 113
+baseDefense = 109
+baseSpeed = 77
+baseSpAttack = 157
+baseSpDefense = 127
+types = Array[int]([15, 8])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([232, 0, 0])
+categoryName = "Prism"
+speciesName = "Necrozma"
+cryID = ExtResource("3_nwnka")
+natDexNum = 800
+height = 4.2
+weight = 350.0
+description = "This is its form while it's
+devouring the light of Lunala. It grasps
+foes in its giant claws and rips them
+apart with brute force."
+bodyColor = 1
+frontNormal = ExtResource("6_r1wf1")
+frontShiny = ExtResource("7_wk7yh")
+backNormal = ExtResource("1_d8mhw")
+backShiny = ExtResource("2_it8oa")
+icon = ExtResource("8_j7cis")
+backPicYOffset = 2
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_cr5ok")]([SubResource("Resource_alg72"), SubResource("Resource_iweug"), SubResource("Resource_tellb"), SubResource("Resource_ccqc7"), SubResource("Resource_v05u8"), SubResource("Resource_scwxa"), SubResource("Resource_i4xkk"), SubResource("Resource_seng5"), SubResource("Resource_6mw73"), SubResource("Resource_exph1"), SubResource("Resource_7es3j"), SubResource("Resource_cbt3j"), SubResource("Resource_85olg"), SubResource("Resource_35u66"), SubResource("Resource_2bmpi"), SubResource("Resource_y3gu0")])
+formSpeciesIDTable = Array[int]([800, 1207, 1208, 1209])
+formChangeTable = Array[ExtResource("5_yuv8a")]([SubResource("Resource_jmacx"), SubResource("Resource_mpd6w"), SubResource("Resource_sqsds")])
+isRestrictedLegendary = true
+cannotBeTraded = true
+isFrontierBanned = true

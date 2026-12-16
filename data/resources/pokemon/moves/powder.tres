@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dpr4d31rf0ti6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_uv6f1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hhk4f"]
+
+[sub_resource type="Resource" id="Resource_dd5hr"]
+script = ExtResource("1_uv6f1")
+moveEffect = 59
+
+[resource]
+script = ExtResource("2_hhk4f")
+id = 600
+moveName = "Powder"
+description = "Damages the foe if it uses
+a Fire-type move."
+effect = 205
+type = 7
+category = 3
+pp = 20
+zMoveValue = 21
+priority = 1
+magicCoatAffected = true
+powderMove = true
+additionalEffects = Array[ExtResource("1_uv6f1")]([SubResource("Resource_dd5hr")])

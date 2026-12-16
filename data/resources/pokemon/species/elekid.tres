@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bgxaggdgoifu5"]
+
+[ext_resource type="Texture2D" uid="uid://cj12dal6qsxbb" path="res://graphics/pokemon/elekid/back.png" id="1_rs28n"]
+[ext_resource type="Texture2D" uid="uid://3blssv1id64y" path="res://graphics/pokemon/elekid/back_shiny.png" id="2_w0fxq"]
+[ext_resource type="AudioStream" uid="uid://dq6mcfh724jqx" path="res://sfx/se/cries/elekid.wav" id="3_x4xhb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vdm88"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8nqfg"]
+[ext_resource type="Texture2D" uid="uid://c7j0iovd4nubq" path="res://graphics/pokemon/elekid/front.png" id="6_l85yc"]
+[ext_resource type="Texture2D" uid="uid://xckyifwcquqf" path="res://graphics/pokemon/elekid/front_shiny.png" id="7_ogosq"]
+[ext_resource type="Texture2D" uid="uid://detui4la1w401" path="res://graphics/pokemon/elekid/icon.png" id="8_0y7an"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v2ll2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f8oje"]
+
+[sub_resource type="Resource" id="Resource_uevid"]
+script = ExtResource("4_vdm88")
+metodo = 1
+param = 30
+especieDestino = 125
+
+[sub_resource type="Resource" id="Resource_6lvle"]
+script = ExtResource("9_v2ll2")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4ydpf"]
+script = ExtResource("9_v2ll2")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_mt1wv"]
+script = ExtResource("9_v2ll2")
+nivel = 4
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_1vb76"]
+script = ExtResource("9_v2ll2")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_tc8of"]
+script = ExtResource("9_v2ll2")
+nivel = 12
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_igvu7"]
+script = ExtResource("9_v2ll2")
+nivel = 16
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_jdgl2"]
+script = ExtResource("9_v2ll2")
+nivel = 20
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_g5ocj"]
+script = ExtResource("9_v2ll2")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_uforq"]
+script = ExtResource("9_v2ll2")
+nivel = 28
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_lrked"]
+script = ExtResource("9_v2ll2")
+nivel = 32
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_qci0e"]
+script = ExtResource("9_v2ll2")
+nivel = 36
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_ujaxt"]
+script = ExtResource("9_v2ll2")
+nivel = 40
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_n8nxj"]
+script = ExtResource("9_v2ll2")
+nivel = 44
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_t0pcp"]
+script = ExtResource("9_v2ll2")
+nivel = 48
+moveID = 87
+
+[resource]
+script = ExtResource("10_f8oje")
+id = 239
+baseHP = 45
+baseAttack = 63
+baseDefense = 37
+baseSpeed = 95
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([14, 14])
+catchRate = 45
+evYieldSpeed = 1
+itemRare = 230
+genderRatio = 63
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([9, 0, 72])
+categoryName = "Electric"
+speciesName = "Elekid"
+cryID = ExtResource("3_x4xhb")
+natDexNum = 239
+height = 0.6
+weight = 23.5
+description = "If it touches metal and discharges the
+electricity it has stored in its body, an
+Elekid begins swinging its arms in circles
+to recharge itself."
+bodyColor = 2
+frontNormal = ExtResource("6_l85yc")
+frontShiny = ExtResource("7_ogosq")
+backNormal = ExtResource("1_rs28n")
+backShiny = ExtResource("2_w0fxq")
+icon = ExtResource("8_0y7an")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_v2ll2")]([SubResource("Resource_6lvle"), SubResource("Resource_4ydpf"), SubResource("Resource_mt1wv"), SubResource("Resource_1vb76"), SubResource("Resource_tc8of"), SubResource("Resource_igvu7"), SubResource("Resource_jdgl2"), SubResource("Resource_g5ocj"), SubResource("Resource_uforq"), SubResource("Resource_lrked"), SubResource("Resource_qci0e"), SubResource("Resource_ujaxt"), SubResource("Resource_n8nxj"), SubResource("Resource_t0pcp")])
+evolutions = Array[ExtResource("4_vdm88")]([SubResource("Resource_uevid")])

@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2keusrp54rcb"]
+
+[ext_resource type="Texture2D" uid="uid://dd5xwc0c3ip11" path="res://graphics/pokemon/zapdos/back.png" id="1_wmldr"]
+[ext_resource type="Texture2D" uid="uid://y86bucxe4hyl" path="res://graphics/pokemon/zapdos/back_shiny.png" id="2_5ldnv"]
+[ext_resource type="AudioStream" uid="uid://f8ix3w15ov8q" path="res://sfx/se/cries/zapdos.wav" id="3_kqca5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ex5tw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pd71u"]
+[ext_resource type="Texture2D" uid="uid://db8e0pr7jsq6" path="res://graphics/pokemon/zapdos/front.png" id="6_luxs1"]
+[ext_resource type="Texture2D" uid="uid://dj3vua3w43c1s" path="res://graphics/pokemon/zapdos/front_shiny.png" id="7_1pmbj"]
+[ext_resource type="Texture2D" uid="uid://b4pj7m15fpija" path="res://graphics/pokemon/zapdos/icon.png" id="8_6vqoq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_873pg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g8hxn"]
+
+[sub_resource type="Resource" id="Resource_8xf6j"]
+script = ExtResource("9_873pg")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_45wbj"]
+script = ExtResource("9_873pg")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_is8j6"]
+script = ExtResource("9_873pg")
+nivel = 5
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_spf87"]
+script = ExtResource("9_873pg")
+nivel = 10
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_83xro"]
+script = ExtResource("9_873pg")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_pcfvw"]
+script = ExtResource("9_873pg")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_loe1a"]
+script = ExtResource("9_873pg")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_0dkfy"]
+script = ExtResource("9_873pg")
+nivel = 30
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_2pi5s"]
+script = ExtResource("9_873pg")
+nivel = 35
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_6fnxy"]
+script = ExtResource("9_873pg")
+nivel = 40
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_lis34"]
+script = ExtResource("9_873pg")
+nivel = 45
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_7mt7x"]
+script = ExtResource("9_873pg")
+nivel = 50
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_cr1uw"]
+script = ExtResource("9_873pg")
+nivel = 55
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_yi80m"]
+script = ExtResource("9_873pg")
+nivel = 60
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_sq0h2"]
+script = ExtResource("9_873pg")
+nivel = 65
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_2fxgl"]
+script = ExtResource("9_873pg")
+nivel = 70
+moveID = 192
+
+[resource]
+script = ExtResource("10_g8hxn")
+id = 145
+baseHP = 90
+baseAttack = 90
+baseDefense = 85
+baseSpeed = 100
+baseSpAttack = 125
+types = Array[int]([14, 3])
+catchRate = 3
+expYield = 290
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 9])
+categoryName = "Electric"
+speciesName = "Zapdos"
+cryID = ExtResource("3_kqca5")
+natDexNum = 145
+height = 1.6
+weight = 52.6
+description = "Zapdos is a legendary bird Pokémon that
+has the ability to control electricity.
+It usually lives in thunderclouds. It gains
+power if it is stricken by lightning bolts."
+bodyColor = 2
+frontNormal = ExtResource("6_luxs1")
+frontShiny = ExtResource("7_1pmbj")
+backNormal = ExtResource("1_wmldr")
+backShiny = ExtResource("2_5ldnv")
+icon = ExtResource("8_6vqoq")
+frontPicYOffset = 4
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_873pg")]([SubResource("Resource_8xf6j"), SubResource("Resource_45wbj"), SubResource("Resource_is8j6"), SubResource("Resource_spf87"), SubResource("Resource_83xro"), SubResource("Resource_pcfvw"), SubResource("Resource_loe1a"), SubResource("Resource_0dkfy"), SubResource("Resource_2pi5s"), SubResource("Resource_6fnxy"), SubResource("Resource_lis34"), SubResource("Resource_7mt7x"), SubResource("Resource_cr1uw"), SubResource("Resource_yi80m"), SubResource("Resource_sq0h2"), SubResource("Resource_2fxgl")])
+formSpeciesIDTable = Array[int]([145, 983])
+isSubLegendary = true

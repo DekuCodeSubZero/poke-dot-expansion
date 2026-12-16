@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bfefxf76d85xe"]
+
+[ext_resource type="Texture2D" uid="uid://bv4f5crjdmew3" path="res://graphics/pokemon/tapu_bulu/back.png" id="1_o7umk"]
+[ext_resource type="Texture2D" uid="uid://dqp3rmfcta5wh" path="res://graphics/pokemon/tapu_bulu/back_shiny.png" id="2_maaqf"]
+[ext_resource type="AudioStream" uid="uid://1eejdlm8nf3g" path="res://sfx/se/cries/tapu_bulu.wav" id="3_d3h6j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qs2e1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_eg2d4"]
+[ext_resource type="Texture2D" uid="uid://074otwdir7xc" path="res://graphics/pokemon/tapu_bulu/front.png" id="6_olrio"]
+[ext_resource type="Texture2D" uid="uid://4358vutxj5py" path="res://graphics/pokemon/tapu_bulu/front_shiny.png" id="7_p3c37"]
+[ext_resource type="Texture2D" uid="uid://dga1ptggnx3vh" path="res://graphics/pokemon/tapu_bulu/icon.png" id="8_j3qxj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7nyuk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f157v"]
+
+[sub_resource type="Resource" id="Resource_cgk3t"]
+script = ExtResource("9_7nyuk")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_1un4k"]
+script = ExtResource("9_7nyuk")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_6onqd"]
+script = ExtResource("9_7nyuk")
+nivel = 5
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_yukqg"]
+script = ExtResource("9_7nyuk")
+nivel = 10
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_42g82"]
+script = ExtResource("9_7nyuk")
+nivel = 15
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_84cm1"]
+script = ExtResource("9_7nyuk")
+nivel = 20
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_ucus1"]
+script = ExtResource("9_7nyuk")
+nivel = 25
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_8h4if"]
+script = ExtResource("9_7nyuk")
+nivel = 30
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_15sjm"]
+script = ExtResource("9_7nyuk")
+nivel = 35
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_4j0am"]
+script = ExtResource("9_7nyuk")
+nivel = 40
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_bk1ck"]
+script = ExtResource("9_7nyuk")
+nivel = 45
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_7ndkt"]
+script = ExtResource("9_7nyuk")
+nivel = 50
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_skyxc"]
+script = ExtResource("9_7nyuk")
+nivel = 55
+moveID = 671
+
+[sub_resource type="Resource" id="Resource_wwcwj"]
+script = ExtResource("9_7nyuk")
+nivel = 60
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_nnhvv"]
+script = ExtResource("9_7nyuk")
+nivel = 65
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_66ct8"]
+script = ExtResource("9_7nyuk")
+nivel = 70
+moveID = 130
+
+[sub_resource type="Resource" id="Resource_aqvtn"]
+script = ExtResource("9_7nyuk")
+nivel = 75
+moveID = 580
+
+[resource]
+script = ExtResource("10_f157v")
+id = 787
+baseHP = 70
+baseAttack = 130
+baseDefense = 115
+baseSpeed = 75
+baseSpAttack = 85
+baseSpDefense = 95
+types = Array[int]([13, 19])
+catchRate = 3
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([229, 0, 140])
+categoryName = "Land Spirit"
+speciesName = "Tapu Bulu"
+cryID = ExtResource("3_d3h6j")
+natDexNum = 787
+height = 1.9
+weight = 45.5
+description = "It causes vegetation to grow, and then
+it absorbs energy from the growth.
+It pulls large trees up by the roots and
+swings them around at its enemies."
+frontNormal = ExtResource("6_olrio")
+frontShiny = ExtResource("7_p3c37")
+backNormal = ExtResource("1_o7umk")
+backShiny = ExtResource("2_maaqf")
+icon = ExtResource("8_j3qxj")
+backPicYOffset = 1
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_7nyuk")]([SubResource("Resource_cgk3t"), SubResource("Resource_1un4k"), SubResource("Resource_6onqd"), SubResource("Resource_yukqg"), SubResource("Resource_42g82"), SubResource("Resource_84cm1"), SubResource("Resource_ucus1"), SubResource("Resource_8h4if"), SubResource("Resource_15sjm"), SubResource("Resource_4j0am"), SubResource("Resource_bk1ck"), SubResource("Resource_7ndkt"), SubResource("Resource_skyxc"), SubResource("Resource_wwcwj"), SubResource("Resource_nnhvv"), SubResource("Resource_66ct8"), SubResource("Resource_aqvtn")])
+isSubLegendary = true

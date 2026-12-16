@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bbkv4kmj2ph46"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_fmbrk"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_axc8n"]
+
+[sub_resource type="Resource" id="Resource_m6bdf"]
+script = ExtResource("1_fmbrk")
+moveEffect = 5
+chance = 10
+
+[resource]
+script = ExtResource("2_axc8n")
+id = 344
+moveName = "Volt Tackle"
+description = "A life-risking tackle that
+hurts the user. May paralyze."
+effect = 270
+type = 14
+power = 120
+pp = 15
+makesContact = true
+validApprenticeMove = true
+recoilPercentage = 33
+additionalEffects = Array[ExtResource("1_fmbrk")]([SubResource("Resource_m6bdf")])

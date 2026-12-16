@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cfk54dkpcnmr3"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_dpi7g"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ms2fa"]
+
+[sub_resource type="Resource" id="Resource_vjrm7"]
+script = ExtResource("1_dpi7g")
+moveEffect = 5
+chance = 30
+
+[resource]
+script = ExtResource("2_ms2fa")
+id = 553
+moveName = "Freeze Shock"
+description = "A powerful 2-turn move that
+may paralyze the foe."
+effect = 28
+type = 16
+power = 140
+accuracy = 90
+metronomeBanned = true
+sleepTalkBanned = true
+instructBanned = true
+additionalEffects = Array[ExtResource("1_dpi7g")]([SubResource("Resource_vjrm7")])

@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://s7ggyce3p4vr"]
+
+[ext_resource type="Texture2D" uid="uid://ccxh67ctgt5wd" path="res://graphics/pokemon/victini/back.png" id="1_bwxya"]
+[ext_resource type="Texture2D" uid="uid://dvebjnc4bnfkr" path="res://graphics/pokemon/victini/back_shiny.png" id="2_umwdq"]
+[ext_resource type="AudioStream" uid="uid://fvppa07x01uo" path="res://sfx/se/cries/victini.wav" id="3_2hnfa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kh1cs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_55bo8"]
+[ext_resource type="Texture2D" uid="uid://c10plhg2rojwy" path="res://graphics/pokemon/victini/front.png" id="6_4262c"]
+[ext_resource type="Texture2D" uid="uid://ceg4o83sresxl" path="res://graphics/pokemon/victini/front_shiny.png" id="7_ay6mb"]
+[ext_resource type="Texture2D" uid="uid://houeixdeaj32" path="res://graphics/pokemon/victini/icon.png" id="8_87oor"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_iv2do"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xgvmk"]
+
+[sub_resource type="Resource" id="Resource_8ymx3"]
+script = ExtResource("9_iv2do")
+moveID = 557
+
+[sub_resource type="Resource" id="Resource_ljlb5"]
+script = ExtResource("9_iv2do")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_2f26h"]
+script = ExtResource("9_iv2do")
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_idlxq"]
+script = ExtResource("9_iv2do")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_7qa1w"]
+script = ExtResource("9_iv2do")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ewdks"]
+script = ExtResource("9_iv2do")
+nivel = 7
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_8dqrc"]
+script = ExtResource("9_iv2do")
+nivel = 14
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_k11xa"]
+script = ExtResource("9_iv2do")
+nivel = 21
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_1oftp"]
+script = ExtResource("9_iv2do")
+nivel = 28
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_iw7ql"]
+script = ExtResource("9_iv2do")
+nivel = 35
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_6nqih"]
+script = ExtResource("9_iv2do")
+nivel = 42
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_icpum"]
+script = ExtResource("9_iv2do")
+nivel = 49
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_mn70q"]
+script = ExtResource("9_iv2do")
+nivel = 56
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_1i7qc"]
+script = ExtResource("9_iv2do")
+nivel = 63
+moveID = 545
+
+[sub_resource type="Resource" id="Resource_2fhii"]
+script = ExtResource("9_iv2do")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_hia7r"]
+script = ExtResource("9_iv2do")
+nivel = 77
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_k4yw4"]
+script = ExtResource("9_iv2do")
+nivel = 84
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_sdquq"]
+script = ExtResource("9_iv2do")
+nivel = 91
+moveID = 515
+
+[resource]
+script = ExtResource("10_xgvmk")
+id = 494
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([15, 11])
+catchRate = 3
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([162, 0, 0])
+categoryName = "Victory"
+speciesName = "Victini"
+cryID = ExtResource("3_2hnfa")
+natDexNum = 494
+height = 0.4
+weight = 4.0
+description = "This Pokémon brings victory.
+It is said that Trainers with Victini
+always win, regardless of the type
+of encounter."
+bodyColor = 2
+frontNormal = ExtResource("6_4262c")
+frontShiny = ExtResource("7_ay6mb")
+backNormal = ExtResource("1_bwxya")
+backShiny = ExtResource("2_umwdq")
+icon = ExtResource("8_87oor")
+frontPicYOffset = 10
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_iv2do")]([SubResource("Resource_8ymx3"), SubResource("Resource_ljlb5"), SubResource("Resource_2f26h"), SubResource("Resource_idlxq"), SubResource("Resource_7qa1w"), SubResource("Resource_ewdks"), SubResource("Resource_8dqrc"), SubResource("Resource_k11xa"), SubResource("Resource_1oftp"), SubResource("Resource_iw7ql"), SubResource("Resource_6nqih"), SubResource("Resource_icpum"), SubResource("Resource_mn70q"), SubResource("Resource_1i7qc"), SubResource("Resource_2fhii"), SubResource("Resource_hia7r"), SubResource("Resource_k4yw4"), SubResource("Resource_sdquq")])
+isMythical = true
+isFrontierBanned = true

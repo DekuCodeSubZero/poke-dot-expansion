@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://tfcjly4vtinn"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gnged"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1y5bg"]
+
+[sub_resource type="Resource" id="Resource_g43m4"]
+script = ExtResource("1_gnged")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_1y5bg")
+id = 561
+moveName = "Mat Block"
+description = "Evades damaging moves.
+Only works on 1st turn."
+effect = 208
+type = 2
+category = 3
+accuracy = 0
+target = 5
+pp = 15
+zMoveValue = 11
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+skyBattleBanned = true
+protectMethod = 12
+additionalEffects = Array[ExtResource("1_gnged")]([SubResource("Resource_g43m4")])

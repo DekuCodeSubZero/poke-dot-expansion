@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://biiudj8c183yb"]
+
+[ext_resource type="Texture2D" uid="uid://bnf14l1f44vxp" path="res://graphics/pokemon/volbeat/back.png" id="1_u7sn0"]
+[ext_resource type="Texture2D" uid="uid://0amc057jekea" path="res://graphics/pokemon/volbeat/back_shiny.png" id="2_1t3ed"]
+[ext_resource type="AudioStream" uid="uid://nhw5kdfmv13p" path="res://sfx/se/cries/volbeat.wav" id="3_mgowt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ds18l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hhvre"]
+[ext_resource type="Texture2D" uid="uid://b34pvwjmw1as6" path="res://graphics/pokemon/volbeat/front.png" id="6_uy7fe"]
+[ext_resource type="Texture2D" uid="uid://d01wjgpqxv0tv" path="res://graphics/pokemon/volbeat/front_shiny.png" id="7_s05ig"]
+[ext_resource type="Texture2D" uid="uid://c44umi1scjvl7" path="res://graphics/pokemon/volbeat/icon.png" id="8_j7aho"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g5314"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bg8dr"]
+
+[sub_resource type="Resource" id="Resource_8x2vb"]
+script = ExtResource("9_g5314")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sonc2"]
+script = ExtResource("9_g5314")
+nivel = 5
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_ugfxp"]
+script = ExtResource("9_g5314")
+nivel = 8
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_1ggd8"]
+script = ExtResource("9_g5314")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_dgipu"]
+script = ExtResource("9_g5314")
+nivel = 15
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_1pk0i"]
+script = ExtResource("9_g5314")
+nivel = 19
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_asiqm"]
+script = ExtResource("9_g5314")
+nivel = 22
+moveID = 294
+
+[sub_resource type="Resource" id="Resource_o3e46"]
+script = ExtResource("9_g5314")
+nivel = 26
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_70bmv"]
+script = ExtResource("9_g5314")
+nivel = 29
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_yl7ny"]
+script = ExtResource("9_g5314")
+nivel = 33
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_04vbj"]
+script = ExtResource("9_g5314")
+nivel = 36
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_4jf6j"]
+script = ExtResource("9_g5314")
+nivel = 40
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_4tdem"]
+script = ExtResource("9_g5314")
+nivel = 43
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xeq1p"]
+script = ExtResource("9_g5314")
+nivel = 47
+moveID = 611
+
+[resource]
+script = ExtResource("10_bg8dr")
+id = 313
+baseHP = 65
+baseAttack = 73
+baseSpeed = 85
+baseSpAttack = 47
+types = Array[int]([7, 7])
+catchRate = 150
+expYield = 151
+evYieldSpeed = 1
+itemRare = 459
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([3, 8])
+abilities = Array[int]([35, 68, 158])
+categoryName = "Firefly"
+speciesName = "Volbeat"
+cryID = ExtResource("3_mgowt")
+natDexNum = 313
+height = 0.7
+weight = 17.7
+description = "With their taillights lit, Volbeat fly in
+a swarm, drawing geometric designs in the
+night sky. They move their nests if their
+pond water becomes dirty."
+bodyColor = 7
+frontNormal = ExtResource("6_uy7fe")
+frontShiny = ExtResource("7_s05ig")
+backNormal = ExtResource("1_u7sn0")
+backShiny = ExtResource("2_1t3ed")
+icon = ExtResource("8_j7aho")
+frontPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_g5314")]([SubResource("Resource_8x2vb"), SubResource("Resource_sonc2"), SubResource("Resource_ugfxp"), SubResource("Resource_1ggd8"), SubResource("Resource_dgipu"), SubResource("Resource_1pk0i"), SubResource("Resource_asiqm"), SubResource("Resource_o3e46"), SubResource("Resource_70bmv"), SubResource("Resource_yl7ny"), SubResource("Resource_04vbj"), SubResource("Resource_4jf6j"), SubResource("Resource_4tdem"), SubResource("Resource_xeq1p")])

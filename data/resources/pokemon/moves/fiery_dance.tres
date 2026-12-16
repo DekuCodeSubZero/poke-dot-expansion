@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bga1vn2nrs8ov"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_eosj7"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_t1ktk"]
+
+[sub_resource type="Resource" id="Resource_02tng"]
+script = ExtResource("1_eosj7")
+moveEffect = 15
+chance = 50
+selfTarget = true
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_t1ktk")
+id = 552
+moveName = "Fiery Dance"
+description = "Dances cloaked in flames.
+May raise Sp. Atk."
+type = 11
+category = 2
+power = 80
+pp = 10
+danceMove = true
+additionalEffects = Array[ExtResource("1_eosj7")]([SubResource("Resource_02tng")])

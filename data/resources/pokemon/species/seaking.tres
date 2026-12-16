@@ -1,0 +1,102 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyghiouqleo0j"]
+
+[ext_resource type="Texture2D" uid="uid://fam340xfo6ww" path="res://graphics/pokemon/seaking/back.png" id="1_1l2c0"]
+[ext_resource type="Texture2D" uid="uid://dgi10jokjw8p1" path="res://graphics/pokemon/seaking/back_shiny.png" id="2_trjpp"]
+[ext_resource type="AudioStream" uid="uid://hpuh3w2bsv8t" path="res://sfx/se/cries/seaking.wav" id="3_bf05s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_agfw3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_366mf"]
+[ext_resource type="Texture2D" uid="uid://1vjicxyi4ruy" path="res://graphics/pokemon/seaking/front.png" id="6_ylr3f"]
+[ext_resource type="Texture2D" uid="uid://dd20kjshp3qv2" path="res://graphics/pokemon/seaking/front_shiny.png" id="7_wb3rs"]
+[ext_resource type="Texture2D" uid="uid://d3nlsoa76hhbu" path="res://graphics/pokemon/seaking/icon.png" id="8_ywmt5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wm7yt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v17sy"]
+
+[sub_resource type="Resource" id="Resource_wl0hy"]
+script = ExtResource("9_wm7yt")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_o644x"]
+script = ExtResource("9_wm7yt")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_5ckla"]
+script = ExtResource("9_wm7yt")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_bcsp6"]
+script = ExtResource("9_wm7yt")
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_fsko4"]
+script = ExtResource("9_wm7yt")
+nivel = 15
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_4cpl3"]
+script = ExtResource("9_wm7yt")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_kh4pj"]
+script = ExtResource("9_wm7yt")
+nivel = 25
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_2iwpn"]
+script = ExtResource("9_wm7yt")
+nivel = 30
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_csm5w"]
+script = ExtResource("9_wm7yt")
+nivel = 37
+moveID = 127
+
+[sub_resource type="Resource" id="Resource_lry60"]
+script = ExtResource("9_wm7yt")
+nivel = 44
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_it1qo"]
+script = ExtResource("9_wm7yt")
+nivel = 51
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_sctbr"]
+script = ExtResource("9_wm7yt")
+nivel = 58
+moveID = 32
+
+[resource]
+script = ExtResource("10_v17sy")
+id = 119
+baseHP = 80
+baseAttack = 92
+baseDefense = 65
+baseSpeed = 68
+baseSpDefense = 80
+types = Array[int]([12, 12])
+catchRate = 60
+evYieldAttack = 2
+itemRare = 427
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 41, 31])
+categoryName = "Goldfish"
+speciesName = "Seaking"
+cryID = ExtResource("3_bf05s")
+natDexNum = 119
+height = 1.3
+weight = 39.0
+description = "It punches holes in boulders on stream-
+beds. This is a clever innovation that
+prevents its eggs from being attacked or
+washed away by the current."
+frontNormal = ExtResource("6_ylr3f")
+frontShiny = ExtResource("7_wb3rs")
+backNormal = ExtResource("1_1l2c0")
+backShiny = ExtResource("2_trjpp")
+icon = ExtResource("8_ywmt5")
+levelUpLearnset = Array[ExtResource("9_wm7yt")]([SubResource("Resource_wl0hy"), SubResource("Resource_o644x"), SubResource("Resource_5ckla"), SubResource("Resource_bcsp6"), SubResource("Resource_fsko4"), SubResource("Resource_4cpl3"), SubResource("Resource_kh4pj"), SubResource("Resource_2iwpn"), SubResource("Resource_csm5w"), SubResource("Resource_lry60"), SubResource("Resource_it1qo"), SubResource("Resource_sctbr")])

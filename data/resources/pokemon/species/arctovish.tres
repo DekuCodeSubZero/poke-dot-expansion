@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8km77rew7yje"]
+
+[ext_resource type="Texture2D" uid="uid://bvkdc0xs8h3e" path="res://graphics/pokemon/arctovish/back.png" id="1_gj217"]
+[ext_resource type="Texture2D" uid="uid://c1dep0w7p2acg" path="res://graphics/pokemon/arctovish/back_shiny.png" id="2_eoi0u"]
+[ext_resource type="AudioStream" uid="uid://clw1xfwc5hjhy" path="res://sfx/se/cries/arctovish.wav" id="3_6wr0s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_deine"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jt1db"]
+[ext_resource type="Texture2D" uid="uid://43rljhjvlibt" path="res://graphics/pokemon/arctovish/front.png" id="6_3ifig"]
+[ext_resource type="Texture2D" uid="uid://cckif0q7w75qm" path="res://graphics/pokemon/arctovish/front_shiny.png" id="7_ki2i3"]
+[ext_resource type="Texture2D" uid="uid://146ey7701ct5" path="res://graphics/pokemon/arctovish/icon.png" id="8_lu6pe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4w6jx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sn7jf"]
+
+[sub_resource type="Resource" id="Resource_8odj7"]
+script = ExtResource("9_4w6jx")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_innxc"]
+script = ExtResource("9_4w6jx")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_gbuy4"]
+script = ExtResource("9_4w6jx")
+nivel = 7
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_81pi7"]
+script = ExtResource("9_4w6jx")
+nivel = 14
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_b2ntt"]
+script = ExtResource("9_4w6jx")
+nivel = 21
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_2cid2"]
+script = ExtResource("9_4w6jx")
+nivel = 28
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_rrtpe"]
+script = ExtResource("9_4w6jx")
+nivel = 35
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_lrw7x"]
+script = ExtResource("9_4w6jx")
+nivel = 42
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_3jgbs"]
+script = ExtResource("9_4w6jx")
+nivel = 49
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_gfl2p"]
+script = ExtResource("9_4w6jx")
+nivel = 56
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_rrv0d"]
+script = ExtResource("9_4w6jx")
+nivel = 63
+moveID = 701
+
+[sub_resource type="Resource" id="Resource_gip1q"]
+script = ExtResource("9_4w6jx")
+nivel = 70
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_4ps20"]
+script = ExtResource("9_4w6jx")
+nivel = 77
+moveID = 59
+
+[resource]
+script = ExtResource("10_sn7jf")
+id = 883
+baseHP = 90
+baseAttack = 90
+baseDefense = 100
+baseSpeed = 55
+baseSpAttack = 80
+baseSpDefense = 90
+types = Array[int]([12, 16])
+catchRate = 45
+expYield = 177
+evYieldDefense = 2
+genderRatio = 255
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([11, 115, 202])
+categoryName = "Fossil"
+speciesName = "Arctovish"
+cryID = ExtResource("3_6wr0s")
+natDexNum = 883
+height = 2.0
+weight = 175.0
+description = "Though it's able to capture prey by
+freezing its surroundings, it has trouble
+eating the prey afterward because its
+mouth is on top of its head."
+bodyColor = 1
+frontNormal = ExtResource("6_3ifig")
+frontShiny = ExtResource("7_ki2i3")
+backNormal = ExtResource("1_gj217")
+backShiny = ExtResource("2_eoi0u")
+icon = ExtResource("8_lu6pe")
+frontPicYOffset = 3
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_4w6jx")]([SubResource("Resource_8odj7"), SubResource("Resource_innxc"), SubResource("Resource_gbuy4"), SubResource("Resource_81pi7"), SubResource("Resource_b2ntt"), SubResource("Resource_2cid2"), SubResource("Resource_rrtpe"), SubResource("Resource_lrw7x"), SubResource("Resource_3jgbs"), SubResource("Resource_gfl2p"), SubResource("Resource_rrv0d"), SubResource("Resource_gip1q"), SubResource("Resource_4ps20")])

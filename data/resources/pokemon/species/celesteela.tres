@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cndgtj22nfjjy"]
+
+[ext_resource type="Texture2D" uid="uid://digipgt043lkn" path="res://graphics/pokemon/celesteela/back.png" id="1_jyadu"]
+[ext_resource type="Texture2D" uid="uid://jpb7uwtyuhps" path="res://graphics/pokemon/celesteela/back_shiny.png" id="2_4vokl"]
+[ext_resource type="AudioStream" uid="uid://b6he2rckkbrtk" path="res://sfx/se/cries/celesteela.wav" id="3_7tfva"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f6027"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2w5td"]
+[ext_resource type="Texture2D" uid="uid://dfrrurds8pmn5" path="res://graphics/pokemon/celesteela/front.png" id="6_fyovf"]
+[ext_resource type="Texture2D" uid="uid://dtrtkr41wxcrp" path="res://graphics/pokemon/celesteela/front_shiny.png" id="7_k66kk"]
+[ext_resource type="Texture2D" uid="uid://dt7h2230kn88c" path="res://graphics/pokemon/celesteela/icon.png" id="8_qsygr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_04nyx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dw6py"]
+
+[sub_resource type="Resource" id="Resource_4ve7x"]
+script = ExtResource("9_04nyx")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_k6rhw"]
+script = ExtResource("9_04nyx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kheve"]
+script = ExtResource("9_04nyx")
+nivel = 5
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_n2fdm"]
+script = ExtResource("9_04nyx")
+nivel = 10
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_8u2qq"]
+script = ExtResource("9_04nyx")
+nivel = 15
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_nxxwq"]
+script = ExtResource("9_04nyx")
+nivel = 20
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_0dvwq"]
+script = ExtResource("9_04nyx")
+nivel = 25
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_boudv"]
+script = ExtResource("9_04nyx")
+nivel = 30
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_ftg7v"]
+script = ExtResource("9_04nyx")
+nivel = 35
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_6df4e"]
+script = ExtResource("9_04nyx")
+nivel = 40
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_x7myy"]
+script = ExtResource("9_04nyx")
+nivel = 45
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_ga6il"]
+script = ExtResource("9_04nyx")
+nivel = 50
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_v6dnr"]
+script = ExtResource("9_04nyx")
+nivel = 55
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_ocy5r"]
+script = ExtResource("9_04nyx")
+nivel = 60
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_tpv4e"]
+script = ExtResource("9_04nyx")
+nivel = 65
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_w846f"]
+script = ExtResource("9_04nyx")
+nivel = 70
+moveID = 130
+
+[resource]
+script = ExtResource("10_dw6py")
+id = 797
+baseHP = 97
+baseAttack = 101
+baseDefense = 103
+baseSpeed = 61
+baseSpAttack = 107
+baseSpDefense = 101
+types = Array[int]([9, 3])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Launch"
+speciesName = "Celesteela"
+cryID = ExtResource("3_7tfva")
+natDexNum = 797
+height = 9.2
+weight = 999.9
+description = "It appeared from the Ultra Wormhole.
+One kind of Ultra Beast, witnesses saw
+it flying across the sky by expelling gas
+from its two arms."
+bodyColor = 3
+frontNormal = ExtResource("6_fyovf")
+frontShiny = ExtResource("7_k66kk")
+backNormal = ExtResource("1_jyadu")
+backShiny = ExtResource("2_4vokl")
+icon = ExtResource("8_qsygr")
+levelUpLearnset = Array[ExtResource("9_04nyx")]([SubResource("Resource_4ve7x"), SubResource("Resource_k6rhw"), SubResource("Resource_kheve"), SubResource("Resource_n2fdm"), SubResource("Resource_8u2qq"), SubResource("Resource_nxxwq"), SubResource("Resource_0dvwq"), SubResource("Resource_boudv"), SubResource("Resource_ftg7v"), SubResource("Resource_6df4e"), SubResource("Resource_x7myy"), SubResource("Resource_ga6il"), SubResource("Resource_v6dnr"), SubResource("Resource_ocy5r"), SubResource("Resource_tpv4e"), SubResource("Resource_w846f")])
+isUltraBeast = true

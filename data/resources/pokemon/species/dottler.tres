@@ -1,0 +1,90 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dhqac18lewc4s"]
+
+[ext_resource type="Texture2D" uid="uid://b3h3g3kiw0q4i" path="res://graphics/pokemon/dottler/back.png" id="1_pnjwj"]
+[ext_resource type="Texture2D" uid="uid://dtonh321xcshe" path="res://graphics/pokemon/dottler/back_shiny.png" id="2_dte3e"]
+[ext_resource type="AudioStream" uid="uid://b4iijtao35uum" path="res://sfx/se/cries/dottler.wav" id="3_1ec7k"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_02ucf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yhy0u"]
+[ext_resource type="Texture2D" uid="uid://mfdpyosjr7sl" path="res://graphics/pokemon/dottler/front.png" id="6_g8gjc"]
+[ext_resource type="Texture2D" uid="uid://dxiimbwapi6dv" path="res://graphics/pokemon/dottler/front_shiny.png" id="7_jaxdr"]
+[ext_resource type="Texture2D" uid="uid://8dglg2h7e0ri" path="res://graphics/pokemon/dottler/icon.png" id="8_28v7j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ycuce"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_is72v"]
+
+[sub_resource type="Resource" id="Resource_ootgd"]
+script = ExtResource("4_02ucf")
+metodo = 1
+param = 30
+especieDestino = 826
+
+[sub_resource type="Resource" id="Resource_jxueg"]
+script = ExtResource("9_ycuce")
+nivel = 0
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_ec85v"]
+script = ExtResource("9_ycuce")
+nivel = 0
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_f0a18"]
+script = ExtResource("9_ycuce")
+nivel = 0
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_c6ghk"]
+script = ExtResource("9_ycuce")
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_4x52t"]
+script = ExtResource("9_ycuce")
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_can8u"]
+script = ExtResource("9_ycuce")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_wntbn"]
+script = ExtResource("9_ycuce")
+moveID = 522
+
+[resource]
+script = ExtResource("10_is72v")
+id = 825
+baseHP = 50
+baseAttack = 35
+baseDefense = 80
+baseSpeed = 30
+baseSpAttack = 50
+baseSpDefense = 90
+types = Array[int]([7, 15])
+catchRate = 120
+expYield = 117
+evYieldSpDefense = 2
+itemRare = 452
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 14, 140])
+categoryName = "Radome"
+speciesName = "Dottler"
+cryID = ExtResource("3_1ec7k")
+natDexNum = 825
+height = 0.4
+weight = 19.5
+description = "It barely moves, but it's still alive.
+Hiding in its shell without food or
+water seems to have awakened its
+psychic powers."
+bodyColor = 2
+frontNormal = ExtResource("6_g8gjc")
+frontShiny = ExtResource("7_jaxdr")
+backNormal = ExtResource("1_pnjwj")
+backShiny = ExtResource("2_dte3e")
+icon = ExtResource("8_28v7j")
+frontPicYOffset = 13
+backPicYOffset = 17
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ycuce")]([SubResource("Resource_jxueg"), SubResource("Resource_ec85v"), SubResource("Resource_f0a18"), SubResource("Resource_c6ghk"), SubResource("Resource_4x52t"), SubResource("Resource_can8u"), SubResource("Resource_wntbn")])
+evolutions = Array[ExtResource("4_02ucf")]([SubResource("Resource_ootgd")])

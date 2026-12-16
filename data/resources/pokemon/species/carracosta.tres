@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxkw3htde2dpf"]
+
+[ext_resource type="Texture2D" uid="uid://gnbyo8fgomub" path="res://graphics/pokemon/carracosta/back.png" id="1_p4ba8"]
+[ext_resource type="Texture2D" uid="uid://cqwd3tofle2yr" path="res://graphics/pokemon/carracosta/back_shiny.png" id="2_3bmb3"]
+[ext_resource type="AudioStream" uid="uid://djdjsswinc2rb" path="res://sfx/se/cries/carracosta.wav" id="3_psvla"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_supgl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w86lm"]
+[ext_resource type="Texture2D" uid="uid://w1ikhjq32cj7" path="res://graphics/pokemon/carracosta/front.png" id="6_a7osb"]
+[ext_resource type="Texture2D" uid="uid://btb7p6yifltqh" path="res://graphics/pokemon/carracosta/front_shiny.png" id="7_lc6mg"]
+[ext_resource type="Texture2D" uid="uid://cnoing6grs4m0" path="res://graphics/pokemon/carracosta/icon.png" id="8_ncu7j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4767r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dyow3"]
+
+[sub_resource type="Resource" id="Resource_abuay"]
+script = ExtResource("9_4767r")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_lus3d"]
+script = ExtResource("9_4767r")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_l7c4h"]
+script = ExtResource("9_4767r")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_i32ob"]
+script = ExtResource("9_4767r")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_54shn"]
+script = ExtResource("9_4767r")
+nivel = 9
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_m4uvn"]
+script = ExtResource("9_4767r")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_yquf7"]
+script = ExtResource("9_4767r")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_eaix8"]
+script = ExtResource("9_4767r")
+nivel = 18
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_f1fo0"]
+script = ExtResource("9_4767r")
+nivel = 21
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_xe2ch"]
+script = ExtResource("9_4767r")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_j5be3"]
+script = ExtResource("9_4767r")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_w8ksw"]
+script = ExtResource("9_4767r")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_jf08e"]
+script = ExtResource("9_4767r")
+nivel = 33
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_557es"]
+script = ExtResource("9_4767r")
+nivel = 36
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_315ku"]
+script = ExtResource("9_4767r")
+nivel = 41
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_qixck"]
+script = ExtResource("9_4767r")
+nivel = 46
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_uqgi6"]
+script = ExtResource("9_4767r")
+nivel = 51
+moveID = 504
+
+[resource]
+script = ExtResource("10_dyow3")
+id = 565
+baseHP = 74
+baseAttack = 108
+baseDefense = 133
+baseSpeed = 32
+baseSpAttack = 83
+baseSpDefense = 65
+types = Array[int]([12, 6])
+catchRate = 45
+expYield = 173
+evYieldDefense = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([116, 5, 33])
+categoryName = "Prototurtle"
+speciesName = "Carracosta"
+cryID = ExtResource("3_psvla")
+natDexNum = 565
+height = 1.2
+weight = 81.0
+description = "They can live both in the ocean and
+on land. Incredible jaw strength enables
+them to chew up steel beams and rocks
+along with their prey."
+bodyColor = 1
+frontNormal = ExtResource("6_a7osb")
+frontShiny = ExtResource("7_lc6mg")
+backNormal = ExtResource("1_p4ba8")
+backShiny = ExtResource("2_3bmb3")
+icon = ExtResource("8_ncu7j")
+frontPicYOffset = 4
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_4767r")]([SubResource("Resource_abuay"), SubResource("Resource_lus3d"), SubResource("Resource_l7c4h"), SubResource("Resource_i32ob"), SubResource("Resource_54shn"), SubResource("Resource_m4uvn"), SubResource("Resource_yquf7"), SubResource("Resource_eaix8"), SubResource("Resource_f1fo0"), SubResource("Resource_xe2ch"), SubResource("Resource_j5be3"), SubResource("Resource_w8ksw"), SubResource("Resource_jf08e"), SubResource("Resource_557es"), SubResource("Resource_315ku"), SubResource("Resource_qixck"), SubResource("Resource_uqgi6")])

@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ift7u06t7onn"]
+
+[ext_resource type="Texture2D" uid="uid://b8akswbsr7tuq" path="res://graphics/pokemon/sliggoo/back.png" id="1_8rquo"]
+[ext_resource type="Texture2D" uid="uid://pel7liaw8oob" path="res://graphics/pokemon/sliggoo/back_shiny.png" id="2_vbru7"]
+[ext_resource type="AudioStream" uid="uid://c1vrb0nfi3f1e" path="res://sfx/se/cries/sliggoo.wav" id="3_hqxbs"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_onxur"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a5aci"]
+[ext_resource type="Texture2D" uid="uid://cu24t3ktvqwb" path="res://graphics/pokemon/sliggoo/front.png" id="6_ev3u7"]
+[ext_resource type="Texture2D" uid="uid://dubseqqri60m0" path="res://graphics/pokemon/sliggoo/front_shiny.png" id="7_6c50t"]
+[ext_resource type="Texture2D" uid="uid://bqdqu63ubwk6l" path="res://graphics/pokemon/sliggoo/icon.png" id="8_umaxs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q0oob"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x5rck"]
+
+[sub_resource type="Resource" id="Resource_k5bbe"]
+script = ExtResource("4_onxur")
+metodo = 1
+param = 50
+especieDestino = 706
+
+[sub_resource type="Resource" id="Resource_b0k8c"]
+script = ExtResource("4_onxur")
+metodo = 1
+param = 50
+especieDestino = 706
+
+[sub_resource type="Resource" id="Resource_rgqjn"]
+script = ExtResource("9_q0oob")
+nivel = 0
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_prtat"]
+script = ExtResource("9_q0oob")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_7wuiv"]
+script = ExtResource("9_q0oob")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_5hke3"]
+script = ExtResource("9_q0oob")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_5et80"]
+script = ExtResource("9_q0oob")
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_u270y"]
+script = ExtResource("9_q0oob")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_nmqel"]
+script = ExtResource("9_q0oob")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_dh1fo"]
+script = ExtResource("9_q0oob")
+nivel = 20
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_vf5ir"]
+script = ExtResource("9_q0oob")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_yrn2x"]
+script = ExtResource("9_q0oob")
+nivel = 30
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_w5mho"]
+script = ExtResource("9_q0oob")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_5whxm"]
+script = ExtResource("9_q0oob")
+nivel = 43
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_78to2"]
+script = ExtResource("9_q0oob")
+nivel = 49
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_35ggn"]
+script = ExtResource("9_q0oob")
+nivel = 56
+moveID = 330
+
+[resource]
+script = ExtResource("10_x5rck")
+id = 705
+baseHP = 68
+baseAttack = 75
+baseDefense = 53
+baseSpeed = 60
+baseSpAttack = 83
+baseSpDefense = 113
+types = Array[int]([17, 17])
+catchRate = 45
+expYield = 158
+evYieldSpDefense = 2
+itemRare = 490
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([157, 93, 183])
+categoryName = "Soft Tissue"
+speciesName = "Sliggoo"
+cryID = ExtResource("3_hqxbs")
+natDexNum = 705
+height = 0.8
+weight = 17.5
+description = "This Pokémon's mucous can dissolve
+anything. Toothless, it sprays mucous
+on its prey. Once they're nicely dissolved,
+it slurps them up."
+bodyColor = 6
+frontNormal = ExtResource("6_ev3u7")
+frontShiny = ExtResource("7_6c50t")
+backNormal = ExtResource("1_8rquo")
+backShiny = ExtResource("2_vbru7")
+icon = ExtResource("8_umaxs")
+frontPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_q0oob")]([SubResource("Resource_rgqjn"), SubResource("Resource_prtat"), SubResource("Resource_7wuiv"), SubResource("Resource_5hke3"), SubResource("Resource_5et80"), SubResource("Resource_u270y"), SubResource("Resource_nmqel"), SubResource("Resource_dh1fo"), SubResource("Resource_vf5ir"), SubResource("Resource_yrn2x"), SubResource("Resource_w5mho"), SubResource("Resource_5whxm"), SubResource("Resource_78to2"), SubResource("Resource_35ggn")])
+evolutions = Array[ExtResource("4_onxur")]([SubResource("Resource_k5bbe"), SubResource("Resource_b0k8c")])
+formSpeciesIDTable = Array[int]([705, 1005])

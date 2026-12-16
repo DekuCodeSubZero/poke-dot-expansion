@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bpgudih75m5v0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_xw5me"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_fqer7"]
+
+[sub_resource type="Resource" id="Resource_2402v"]
+script = ExtResource("1_xw5me")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_fqer7")
+id = 811
+moveName = "Trailblaze"
+description = "The user attacks suddenly,
+raising its Speed."
+type = 13
+power = 50
+pp = 20
+makesContact = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_xw5me")]([SubResource("Resource_2402v")])

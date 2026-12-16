@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://clgnxnhnkhinj"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jcqv7"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cf35d"]
+
+[sub_resource type="Resource" id="Resource_x4j48"]
+script = ExtResource("1_jcqv7")
+moveEffect = 16
+chance = 100
+stageDef = -1
+
+[resource]
+script = ExtResource("2_cf35d")
+id = 716
+moveName = "Grav Apple"
+description = "Drops an apple from above.
+Lowers the foe's Defense."
+effect = 228
+type = 13
+power = 90
+pp = 10
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_jcqv7")]([SubResource("Resource_x4j48")])

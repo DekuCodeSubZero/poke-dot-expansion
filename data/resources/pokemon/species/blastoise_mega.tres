@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://basv36ac043i1"]
+
+[ext_resource type="Texture2D" uid="uid://dmy3jddi7tvfi" path="res://graphics/pokemon/blastoise/mega/back.png" id="1_6i6xi"]
+[ext_resource type="Texture2D" uid="uid://cp4oxss5afg3m" path="res://graphics/pokemon/blastoise/mega/back_shiny.png" id="2_cuko6"]
+[ext_resource type="AudioStream" uid="uid://2jxaxyag507r" path="res://sfx/se/cries/blastoise_mega.wav" id="3_ho5uw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c23rb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uxcp7"]
+[ext_resource type="Texture2D" uid="uid://h5or7acxw8gm" path="res://graphics/pokemon/blastoise/mega/front.png" id="6_f115t"]
+[ext_resource type="Texture2D" uid="uid://cdo8vlcqu617g" path="res://graphics/pokemon/blastoise/mega/front_shiny.png" id="7_dh83m"]
+[ext_resource type="Texture2D" uid="uid://dseepvfp47sbc" path="res://graphics/pokemon/blastoise/mega/icon.png" id="8_qq016"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6xvql"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pjy82"]
+
+[sub_resource type="Resource" id="Resource_u8wj5"]
+script = ExtResource("5_uxcp7")
+metodo = 14
+especieDestino = 909
+item = 295
+
+[sub_resource type="Resource" id="Resource_wo2n0"]
+script = ExtResource("5_uxcp7")
+metodo = 20
+especieDestino = 1490
+
+[sub_resource type="Resource" id="Resource_ttowi"]
+script = ExtResource("5_uxcp7")
+metodo = 5
+especieDestino = 9
+
+[sub_resource type="Resource" id="Resource_8o2ww"]
+script = ExtResource("5_uxcp7")
+metodo = 7
+especieDestino = 9
+
+[sub_resource type="Resource" id="Resource_7wkli"]
+script = ExtResource("9_6xvql")
+nivel = 0
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_dwdsc"]
+script = ExtResource("9_6xvql")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_g3xbo"]
+script = ExtResource("9_6xvql")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_s2hk8"]
+script = ExtResource("9_6xvql")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_bsuf4"]
+script = ExtResource("9_6xvql")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_bmms1"]
+script = ExtResource("9_6xvql")
+nivel = 9
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_diogn"]
+script = ExtResource("9_6xvql")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_8asvd"]
+script = ExtResource("9_6xvql")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_8n0w2"]
+script = ExtResource("9_6xvql")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_1su2i"]
+script = ExtResource("9_6xvql")
+nivel = 25
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_0dxl8"]
+script = ExtResource("9_6xvql")
+nivel = 30
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_fsjra"]
+script = ExtResource("9_6xvql")
+nivel = 35
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_tdbe5"]
+script = ExtResource("9_6xvql")
+nivel = 42
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_sc8w0"]
+script = ExtResource("9_6xvql")
+nivel = 49
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_o3t6y"]
+script = ExtResource("9_6xvql")
+nivel = 56
+moveID = 762
+
+[resource]
+script = ExtResource("10_pjy82")
+id = 909
+baseHP = 79
+baseAttack = 103
+baseDefense = 120
+baseSpeed = 78
+baseSpAttack = 135
+baseSpDefense = 115
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([178, 178, 178])
+categoryName = "Shellfish"
+speciesName = "Blastoise"
+cryID = ExtResource("3_ho5uw")
+natDexNum = 9
+height = 1.6
+weight = 101.1
+description = "The cannon on its back is as powerful
+as a tank gun. Its tough legs and back
+enable it to withstand the recoil from
+firing the cannon."
+bodyColor = 1
+frontNormal = ExtResource("6_f115t")
+frontShiny = ExtResource("7_dh83m")
+backNormal = ExtResource("1_6i6xi")
+backShiny = ExtResource("2_cuko6")
+icon = ExtResource("8_qq016")
+levelUpLearnset = Array[ExtResource("9_6xvql")]([SubResource("Resource_7wkli"), SubResource("Resource_dwdsc"), SubResource("Resource_g3xbo"), SubResource("Resource_s2hk8"), SubResource("Resource_bsuf4"), SubResource("Resource_bmms1"), SubResource("Resource_diogn"), SubResource("Resource_8asvd"), SubResource("Resource_8n0w2"), SubResource("Resource_1su2i"), SubResource("Resource_0dxl8"), SubResource("Resource_fsjra"), SubResource("Resource_tdbe5"), SubResource("Resource_sc8w0"), SubResource("Resource_o3t6y")])
+formSpeciesIDTable = Array[int]([9, 909, 1490])
+formChangeTable = Array[ExtResource("5_uxcp7")]([SubResource("Resource_u8wj5"), SubResource("Resource_wo2n0"), SubResource("Resource_ttowi"), SubResource("Resource_8o2ww")])
+isMegaEvolution = true

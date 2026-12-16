@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://kxl5p60pe25b"]
+
+[ext_resource type="Texture2D" uid="uid://dow04x1r6w8xf" path="res://graphics/pokemon/emolga/back.png" id="1_musk4"]
+[ext_resource type="Texture2D" uid="uid://dnygy85ssdy5y" path="res://graphics/pokemon/emolga/back_shiny.png" id="2_x741u"]
+[ext_resource type="AudioStream" uid="uid://d0q10y1fb8glv" path="res://sfx/se/cries/emolga.wav" id="3_0lvpq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ha2i7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qefqn"]
+[ext_resource type="Texture2D" uid="uid://dwja4ygbhxqu" path="res://graphics/pokemon/emolga/front.png" id="6_us1d3"]
+[ext_resource type="Texture2D" uid="uid://b87y33xwi3xnk" path="res://graphics/pokemon/emolga/front_shiny.png" id="7_7rdvk"]
+[ext_resource type="Texture2D" uid="uid://bfmpifwfnpp2l" path="res://graphics/pokemon/emolga/icon.png" id="8_i45v1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n4wku"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_iam67"]
+
+[sub_resource type="Resource" id="Resource_4uk0s"]
+script = ExtResource("9_n4wku")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_r3ur8"]
+script = ExtResource("9_n4wku")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_byo67"]
+script = ExtResource("9_n4wku")
+nivel = 5
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_68848"]
+script = ExtResource("9_n4wku")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_bouds"]
+script = ExtResource("9_n4wku")
+nivel = 15
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_axlab"]
+script = ExtResource("9_n4wku")
+nivel = 20
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_u36ow"]
+script = ExtResource("9_n4wku")
+nivel = 25
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_3ptwx"]
+script = ExtResource("9_n4wku")
+nivel = 30
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_8qnw6"]
+script = ExtResource("9_n4wku")
+nivel = 35
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_fflw6"]
+script = ExtResource("9_n4wku")
+nivel = 40
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_v6r5i"]
+script = ExtResource("9_n4wku")
+nivel = 45
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_a54ei"]
+script = ExtResource("9_n4wku")
+nivel = 50
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_mupyo"]
+script = ExtResource("9_n4wku")
+nivel = 55
+moveID = 97
+
+[resource]
+script = ExtResource("10_iam67")
+id = 587
+baseHP = 55
+baseAttack = 75
+baseDefense = 60
+baseSpeed = 103
+baseSpAttack = 75
+baseSpDefense = 60
+types = Array[int]([14, 3])
+catchRate = 200
+expYield = 150
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([9, 0, 78])
+categoryName = "Sky Squirrel"
+speciesName = "Emolga"
+cryID = ExtResource("3_0lvpq")
+natDexNum = 587
+height = 0.4
+weight = 5.0
+description = "It glides using its cape-like membrane.
+It grills berries and bug Pokémon with
+electric shocks from the pouches on its
+cheeks and makes a meal of them."
+bodyColor = 8
+frontNormal = ExtResource("6_us1d3")
+frontShiny = ExtResource("7_7rdvk")
+backNormal = ExtResource("1_musk4")
+backShiny = ExtResource("2_x741u")
+icon = ExtResource("8_i45v1")
+frontPicYOffset = 17
+backPicYOffset = 16
+enemyMonElevation = 19
+levelUpLearnset = Array[ExtResource("9_n4wku")]([SubResource("Resource_4uk0s"), SubResource("Resource_r3ur8"), SubResource("Resource_byo67"), SubResource("Resource_68848"), SubResource("Resource_bouds"), SubResource("Resource_axlab"), SubResource("Resource_u36ow"), SubResource("Resource_3ptwx"), SubResource("Resource_8qnw6"), SubResource("Resource_fflw6"), SubResource("Resource_v6r5i"), SubResource("Resource_a54ei"), SubResource("Resource_mupyo")])

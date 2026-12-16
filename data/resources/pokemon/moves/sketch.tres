@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bgk6es7mitiue"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_eoyno"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_8i5b8"]
+
+[sub_resource type="Resource" id="Resource_jib46"]
+script = ExtResource("1_eoyno")
+moveEffect = 115
+
+[resource]
+script = ExtResource("2_8i5b8")
+id = 166
+moveName = "Sketch"
+description = "Copies the foe's last move
+permanently."
+effect = 46
+type = 1
+category = 3
+accuracy = 0
+pp = 1
+zMoveValue = 2
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+encoreBanned = true
+sketchBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_eoyno")]([SubResource("Resource_jib46")])

@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://oid12eguv01v"]
+
+[ext_resource type="Texture2D" uid="uid://wdrl2wu6bing" path="res://graphics/pokemon/meganium/mega/back.png" id="1_domdj"]
+[ext_resource type="Texture2D" uid="uid://cn0afi5mjn2vx" path="res://graphics/pokemon/meganium/mega/back_shiny.png" id="2_6lxce"]
+[ext_resource type="AudioStream" uid="uid://la3al3jtigpp" path="res://sfx/se/cries/meganium_mega.wav" id="3_dka6i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ib5ca"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dk537"]
+[ext_resource type="Texture2D" uid="uid://ddfaxpbagnc31" path="res://graphics/pokemon/meganium/mega/front.png" id="6_plqf2"]
+[ext_resource type="Texture2D" uid="uid://bv25o74bfcjka" path="res://graphics/pokemon/meganium/mega/front_shiny.png" id="7_8uvyo"]
+[ext_resource type="Texture2D" uid="uid://cj5ygu05lj2e1" path="res://graphics/pokemon/meganium/mega/icon.png" id="8_vo5n3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c4mfh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f88vc"]
+
+[sub_resource type="Resource" id="Resource_4xt8c"]
+script = ExtResource("5_dk537")
+metodo = 14
+especieDestino = 1528
+item = 833
+
+[sub_resource type="Resource" id="Resource_ew84v"]
+script = ExtResource("5_dk537")
+metodo = 5
+especieDestino = 154
+
+[sub_resource type="Resource" id="Resource_yfiwi"]
+script = ExtResource("5_dk537")
+metodo = 7
+especieDestino = 154
+
+[sub_resource type="Resource" id="Resource_hq2kv"]
+script = ExtResource("9_c4mfh")
+nivel = 0
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_knkkj"]
+script = ExtResource("9_c4mfh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ft0d2"]
+script = ExtResource("9_c4mfh")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gi13t"]
+script = ExtResource("9_c4mfh")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_bjlh1"]
+script = ExtResource("9_c4mfh")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_ptban"]
+script = ExtResource("9_c4mfh")
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_v73dl"]
+script = ExtResource("9_c4mfh")
+nivel = 12
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_cwatf"]
+script = ExtResource("9_c4mfh")
+nivel = 18
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_hpp7e"]
+script = ExtResource("9_c4mfh")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_na0xd"]
+script = ExtResource("9_c4mfh")
+nivel = 26
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_pcn3t"]
+script = ExtResource("9_c4mfh")
+nivel = 34
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_b3j44"]
+script = ExtResource("9_c4mfh")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_x3w7s"]
+script = ExtResource("9_c4mfh")
+nivel = 46
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_uome2"]
+script = ExtResource("9_c4mfh")
+nivel = 54
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_562gl"]
+script = ExtResource("9_c4mfh")
+nivel = 60
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_5ns3w"]
+script = ExtResource("9_c4mfh")
+nivel = 65
+moveID = 76
+
+[resource]
+script = ExtResource("10_f88vc")
+id = 1528
+baseHP = 80
+baseAttack = 92
+baseDefense = 115
+baseSpeed = 80
+baseSpAttack = 143
+baseSpDefense = 115
+types = Array[int]([13, 19])
+catchRate = 45
+expYield = 263
+evYieldDefense = 1
+evYieldSpDefense = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([315, 315, 315])
+categoryName = "Herb"
+speciesName = "Meganium"
+cryID = ExtResource("3_dka6i")
+natDexNum = 154
+height = 2.4
+weight = 201.0
+description = "This Pokémon can fire a tremendously
+powerful Solar Beam from its four
+flowers. Another name for this is
+Mega Sol Cannon."
+bodyColor = 3
+frontNormal = ExtResource("6_plqf2")
+frontShiny = ExtResource("7_8uvyo")
+backNormal = ExtResource("1_domdj")
+backShiny = ExtResource("2_6lxce")
+icon = ExtResource("8_vo5n3")
+levelUpLearnset = Array[ExtResource("9_c4mfh")]([SubResource("Resource_hq2kv"), SubResource("Resource_knkkj"), SubResource("Resource_ft0d2"), SubResource("Resource_gi13t"), SubResource("Resource_bjlh1"), SubResource("Resource_ptban"), SubResource("Resource_v73dl"), SubResource("Resource_cwatf"), SubResource("Resource_hpp7e"), SubResource("Resource_na0xd"), SubResource("Resource_pcn3t"), SubResource("Resource_b3j44"), SubResource("Resource_x3w7s"), SubResource("Resource_uome2"), SubResource("Resource_562gl"), SubResource("Resource_5ns3w")])
+formSpeciesIDTable = Array[int]([154, 1528])
+formChangeTable = Array[ExtResource("5_dk537")]([SubResource("Resource_4xt8c"), SubResource("Resource_ew84v"), SubResource("Resource_yfiwi")])
+isMegaEvolution = true

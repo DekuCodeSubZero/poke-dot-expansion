@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://desu8orbscsc2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_sjytp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ck2fr"]
+
+[sub_resource type="Resource" id="Resource_71k8j"]
+script = ExtResource("1_sjytp")
+moveEffect = 16
+stageAccuracy = 1
+
+[resource]
+script = ExtResource("2_ck2fr")
+id = 28
+moveName = "Sand Attack"
+description = "Lowers the foe's accuracy
+by hurling sand in its face."
+effect = 2
+type = 5
+category = 3
+pp = 15
+zMoveValue = 26
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_sjytp")]([SubResource("Resource_71k8j")])

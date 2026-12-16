@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ojfuj4j8mvvc"]
+
+[ext_resource type="Texture2D" uid="uid://c55qmuhdtxac1" path="res://graphics/pokemon/scizor/mega/back.png" id="1_yhikr"]
+[ext_resource type="Texture2D" uid="uid://dpf0jsc12nwl6" path="res://graphics/pokemon/scizor/mega/back_shiny.png" id="2_cfiem"]
+[ext_resource type="AudioStream" uid="uid://cmiw4uf3kcnm5" path="res://sfx/se/cries/scizor_mega.wav" id="3_1ium2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8dc6d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4n0qx"]
+[ext_resource type="Texture2D" uid="uid://b3lq2jt0mnsej" path="res://graphics/pokemon/scizor/mega/front.png" id="6_ub1ur"]
+[ext_resource type="Texture2D" uid="uid://tygbb6jhn6pk" path="res://graphics/pokemon/scizor/mega/front_shiny.png" id="7_n25pu"]
+[ext_resource type="Texture2D" uid="uid://k7takdx775me" path="res://graphics/pokemon/scizor/mega/icon.png" id="8_nonqw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gf0q6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b1n0l"]
+
+[sub_resource type="Resource" id="Resource_1dpru"]
+script = ExtResource("5_4n0qx")
+metodo = 14
+especieDestino = 923
+item = 309
+
+[sub_resource type="Resource" id="Resource_pbfuo"]
+script = ExtResource("5_4n0qx")
+metodo = 5
+especieDestino = 212
+
+[sub_resource type="Resource" id="Resource_txd0i"]
+script = ExtResource("5_4n0qx")
+metodo = 7
+especieDestino = 212
+
+[sub_resource type="Resource" id="Resource_5goie"]
+script = ExtResource("9_gf0q6")
+nivel = 0
+moveID = 418
+
+[sub_resource type="Resource" id="Resource_ir7ae"]
+script = ExtResource("9_gf0q6")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_wcp8h"]
+script = ExtResource("9_gf0q6")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_db5qf"]
+script = ExtResource("9_gf0q6")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_mwust"]
+script = ExtResource("9_gf0q6")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_fvqpf"]
+script = ExtResource("9_gf0q6")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_h3hp6"]
+script = ExtResource("9_gf0q6")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_be2mc"]
+script = ExtResource("9_gf0q6")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_gdw7j"]
+script = ExtResource("9_gf0q6")
+nivel = 12
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_pe5v2"]
+script = ExtResource("9_gf0q6")
+nivel = 16
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_6vtnk"]
+script = ExtResource("9_gf0q6")
+nivel = 20
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_0tn6o"]
+script = ExtResource("9_gf0q6")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_cyr28"]
+script = ExtResource("9_gf0q6")
+nivel = 28
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_tosw2"]
+script = ExtResource("9_gf0q6")
+nivel = 32
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_fobca"]
+script = ExtResource("9_gf0q6")
+nivel = 36
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_tm42h"]
+script = ExtResource("9_gf0q6")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_blptj"]
+script = ExtResource("9_gf0q6")
+nivel = 44
+moveID = 14
+
+[resource]
+script = ExtResource("10_b1n0l")
+id = 923
+baseHP = 70
+baseAttack = 150
+baseDefense = 140
+baseSpeed = 75
+baseSpAttack = 65
+baseSpDefense = 100
+types = Array[int]([7, 9])
+catchRate = 25
+expYield = 210
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([101, 101, 101])
+categoryName = "Pincer"
+speciesName = "Scizor"
+cryID = ExtResource("3_1ium2")
+natDexNum = 212
+height = 2.0
+weight = 125.0
+description = "The excess energy that bathes this
+Pokémon keeps it in constant danger of
+overflow. It can't sustain a battle over
+long periods of time."
+frontNormal = ExtResource("6_ub1ur")
+frontShiny = ExtResource("7_n25pu")
+backNormal = ExtResource("1_yhikr")
+backShiny = ExtResource("2_cfiem")
+icon = ExtResource("8_nonqw")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_gf0q6")]([SubResource("Resource_5goie"), SubResource("Resource_ir7ae"), SubResource("Resource_wcp8h"), SubResource("Resource_db5qf"), SubResource("Resource_mwust"), SubResource("Resource_fvqpf"), SubResource("Resource_h3hp6"), SubResource("Resource_be2mc"), SubResource("Resource_gdw7j"), SubResource("Resource_pe5v2"), SubResource("Resource_6vtnk"), SubResource("Resource_0tn6o"), SubResource("Resource_cyr28"), SubResource("Resource_tosw2"), SubResource("Resource_fobca"), SubResource("Resource_tm42h"), SubResource("Resource_blptj")])
+formSpeciesIDTable = Array[int]([212, 923])
+formChangeTable = Array[ExtResource("5_4n0qx")]([SubResource("Resource_1dpru"), SubResource("Resource_pbfuo"), SubResource("Resource_txd0i")])
+isMegaEvolution = true

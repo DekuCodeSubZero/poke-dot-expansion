@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c60lbm8xjaom4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rg012"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cpx5m"]
+
+[sub_resource type="Resource" id="Resource_567ml"]
+script = ExtResource("1_rg012")
+moveEffect = 8
+
+[resource]
+script = ExtResource("2_cpx5m")
+id = 186
+moveName = "Sweet Kiss"
+description = "Demands a kiss with a cute
+look. Causes confusion."
+effect = 25
+type = 19
+category = 3
+accuracy = 75
+pp = 10
+zMoveValue = 17
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_rg012")]([SubResource("Resource_567ml")])

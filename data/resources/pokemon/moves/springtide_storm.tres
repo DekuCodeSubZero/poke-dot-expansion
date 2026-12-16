@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dkta86ogd6xjs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vgjwp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ggvx7"]
+
+[sub_resource type="Resource" id="Resource_m3580"]
+script = ExtResource("1_vgjwp")
+moveEffect = 16
+chance = 30
+stageAtk = -1
+
+[resource]
+script = ExtResource("2_ggvx7")
+id = 759
+moveName = "Springtide Storm"
+description = "Wraps a foe in fierce winds.
+Varies with the user's form."
+type = 19
+category = 2
+power = 100
+accuracy = 80
+target = 4
+windMove = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_vgjwp")]([SubResource("Resource_m3580")])

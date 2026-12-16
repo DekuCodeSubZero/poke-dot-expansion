@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dgx0va4joeau5"]
+
+[ext_resource type="Texture2D" uid="uid://b5hqm236fnq4a" path="res://graphics/pokemon/hypno/back.png" id="1_n0ppw"]
+[ext_resource type="Texture2D" uid="uid://b5elhu2grvsxs" path="res://graphics/pokemon/hypno/back_shiny.png" id="2_1xnwv"]
+[ext_resource type="AudioStream" uid="uid://5p054vt8v1jv" path="res://sfx/se/cries/hypno.wav" id="3_0otuh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7t2a0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pienh"]
+[ext_resource type="Texture2D" uid="uid://b8b3xw8sdr0u1" path="res://graphics/pokemon/hypno/front.png" id="6_mse6e"]
+[ext_resource type="Texture2D" uid="uid://k17ro50mxtcb" path="res://graphics/pokemon/hypno/front_shiny.png" id="7_khgvr"]
+[ext_resource type="Texture2D" uid="uid://b8ib4ahqqqhyt" path="res://graphics/pokemon/hypno/icon.png" id="8_v7rxy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lhfke"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_66d3e"]
+
+[sub_resource type="Resource" id="Resource_ll4rc"]
+script = ExtResource("9_lhfke")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_giixt"]
+script = ExtResource("9_lhfke")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_t8kg8"]
+script = ExtResource("9_lhfke")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_3nbly"]
+script = ExtResource("9_lhfke")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_f40n4"]
+script = ExtResource("9_lhfke")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_62byj"]
+script = ExtResource("9_lhfke")
+nivel = 13
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_pwt8v"]
+script = ExtResource("9_lhfke")
+nivel = 17
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_ecw0m"]
+script = ExtResource("9_lhfke")
+nivel = 21
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_fdwy6"]
+script = ExtResource("9_lhfke")
+nivel = 25
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_31fw3"]
+script = ExtResource("9_lhfke")
+nivel = 32
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_vow1m"]
+script = ExtResource("9_lhfke")
+nivel = 37
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_7cjan"]
+script = ExtResource("9_lhfke")
+nivel = 42
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_twh5s"]
+script = ExtResource("9_lhfke")
+nivel = 47
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_bytq2"]
+script = ExtResource("9_lhfke")
+nivel = 51
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_6x7oe"]
+script = ExtResource("9_lhfke")
+nivel = 56
+moveID = 248
+
+[resource]
+script = ExtResource("10_66d3e")
+id = 97
+baseHP = 85
+baseAttack = 73
+baseDefense = 70
+baseSpeed = 67
+baseSpDefense = 115
+types = Array[int]([15, 15])
+catchRate = 75
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([15, 108, 39])
+categoryName = "Hypnosis"
+speciesName = "Hypno"
+cryID = ExtResource("3_0otuh")
+natDexNum = 97
+height = 1.6
+weight = 75.6
+description = "The arcing movement and glitter of the
+pendulum in a Hypno's hand lull the foe
+into deep hypnosis. While searching for
+prey, it polishes the pendulum."
+bodyColor = 2
+frontNormal = ExtResource("6_mse6e")
+frontShiny = ExtResource("7_khgvr")
+backNormal = ExtResource("1_n0ppw")
+backShiny = ExtResource("2_1xnwv")
+icon = ExtResource("8_v7rxy")
+levelUpLearnset = Array[ExtResource("9_lhfke")]([SubResource("Resource_ll4rc"), SubResource("Resource_giixt"), SubResource("Resource_t8kg8"), SubResource("Resource_3nbly"), SubResource("Resource_f40n4"), SubResource("Resource_62byj"), SubResource("Resource_pwt8v"), SubResource("Resource_ecw0m"), SubResource("Resource_fdwy6"), SubResource("Resource_31fw3"), SubResource("Resource_vow1m"), SubResource("Resource_7cjan"), SubResource("Resource_twh5s"), SubResource("Resource_bytq2"), SubResource("Resource_6x7oe")])

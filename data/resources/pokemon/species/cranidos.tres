@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxp7tpcb2rtc6"]
+
+[ext_resource type="Texture2D" uid="uid://bqfjnocsk7ss1" path="res://graphics/pokemon/cranidos/back.png" id="1_7gmfk"]
+[ext_resource type="Texture2D" uid="uid://d2fim5wimx37p" path="res://graphics/pokemon/cranidos/back_shiny.png" id="2_d03bs"]
+[ext_resource type="AudioStream" uid="uid://cnj3kqe8mxq68" path="res://sfx/se/cries/cranidos.wav" id="3_7dhfs"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vqg1a"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ap0vw"]
+[ext_resource type="Texture2D" uid="uid://cpy15q2vwk6xu" path="res://graphics/pokemon/cranidos/front.png" id="6_frxsg"]
+[ext_resource type="Texture2D" uid="uid://cxsohhaiv2bbf" path="res://graphics/pokemon/cranidos/front_shiny.png" id="7_7igaj"]
+[ext_resource type="Texture2D" uid="uid://d17dao4sbjt5n" path="res://graphics/pokemon/cranidos/icon.png" id="8_cfpyy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_htbkv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rhpst"]
+
+[sub_resource type="Resource" id="Resource_byt0y"]
+script = ExtResource("4_vqg1a")
+metodo = 1
+param = 30
+especieDestino = 409
+
+[sub_resource type="Resource" id="Resource_523xy"]
+script = ExtResource("9_htbkv")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_p8irr"]
+script = ExtResource("9_htbkv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2go36"]
+script = ExtResource("9_htbkv")
+nivel = 6
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_fa4tl"]
+script = ExtResource("9_htbkv")
+nivel = 10
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_sggqa"]
+script = ExtResource("9_htbkv")
+nivel = 15
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6epww"]
+script = ExtResource("9_htbkv")
+nivel = 19
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_u7alo"]
+script = ExtResource("9_htbkv")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_g8u6f"]
+script = ExtResource("9_htbkv")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_dprna"]
+script = ExtResource("9_htbkv")
+nivel = 33
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_y0xbl"]
+script = ExtResource("9_htbkv")
+nivel = 37
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_stlai"]
+script = ExtResource("9_htbkv")
+nivel = 42
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_bbjx3"]
+script = ExtResource("9_htbkv")
+nivel = 46
+moveID = 457
+
+[resource]
+script = ExtResource("10_rhpst")
+id = 408
+baseHP = 67
+baseAttack = 125
+baseDefense = 40
+baseSpeed = 58
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([6, 6])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([104, 0, 125])
+categoryName = "Head Butt"
+speciesName = "Cranidos"
+cryID = ExtResource("3_7dhfs")
+natDexNum = 408
+height = 0.9
+weight = 31.5
+description = "A lifelong jungle dweller from 100 million
+years ago, its skull is as hard as iron. 
+It would snap obstructing trees with
+headbutts."
+bodyColor = 1
+frontNormal = ExtResource("6_frxsg")
+frontShiny = ExtResource("7_7igaj")
+backNormal = ExtResource("1_7gmfk")
+backShiny = ExtResource("2_d03bs")
+icon = ExtResource("8_cfpyy")
+frontPicYOffset = 10
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_htbkv")]([SubResource("Resource_523xy"), SubResource("Resource_p8irr"), SubResource("Resource_2go36"), SubResource("Resource_fa4tl"), SubResource("Resource_sggqa"), SubResource("Resource_6epww"), SubResource("Resource_u7alo"), SubResource("Resource_g8u6f"), SubResource("Resource_dprna"), SubResource("Resource_y0xbl"), SubResource("Resource_stlai"), SubResource("Resource_bbjx3")])
+evolutions = Array[ExtResource("4_vqg1a")]([SubResource("Resource_byt0y")])

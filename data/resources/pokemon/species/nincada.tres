@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwmitd01g5tgy"]
+
+[ext_resource type="Texture2D" uid="uid://b1pc1rqmy40u4" path="res://graphics/pokemon/nincada/back.png" id="1_p7e45"]
+[ext_resource type="Texture2D" uid="uid://csjn0r3akk23c" path="res://graphics/pokemon/nincada/back_shiny.png" id="2_5eqia"]
+[ext_resource type="AudioStream" uid="uid://dydffmbsu1f4t" path="res://sfx/se/cries/nincada.wav" id="3_mtugq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_us7p5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wqw73"]
+[ext_resource type="Texture2D" uid="uid://cgf6yml17s6ud" path="res://graphics/pokemon/nincada/front.png" id="6_n4vk4"]
+[ext_resource type="Texture2D" uid="uid://f73s2tehmr2q" path="res://graphics/pokemon/nincada/front_shiny.png" id="7_x35eb"]
+[ext_resource type="Texture2D" uid="uid://d3aetgw3u277e" path="res://graphics/pokemon/nincada/icon.png" id="8_6d0yg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oop0t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2ijab"]
+
+[sub_resource type="Resource" id="Resource_bt1sa"]
+script = ExtResource("4_us7p5")
+metodo = 1
+param = 20
+especieDestino = 291
+
+[sub_resource type="Resource" id="Resource_fpv1x"]
+script = ExtResource("4_us7p5")
+metodo = 4
+param = 291
+especieDestino = 292
+
+[sub_resource type="Resource" id="Resource_wp06e"]
+script = ExtResource("9_oop0t")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_bl5wi"]
+script = ExtResource("9_oop0t")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_78xdq"]
+script = ExtResource("9_oop0t")
+nivel = 5
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_7sgk7"]
+script = ExtResource("9_oop0t")
+nivel = 10
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_ed2w1"]
+script = ExtResource("9_oop0t")
+nivel = 15
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_a3eyv"]
+script = ExtResource("9_oop0t")
+nivel = 21
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_d6nts"]
+script = ExtResource("9_oop0t")
+nivel = 25
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_kechb"]
+script = ExtResource("9_oop0t")
+nivel = 30
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_we18t"]
+script = ExtResource("9_oop0t")
+nivel = 35
+moveID = 170
+
+[sub_resource type="Resource" id="Resource_1ab4f"]
+script = ExtResource("9_oop0t")
+nivel = 40
+moveID = 91
+
+[resource]
+script = ExtResource("10_2ijab")
+id = 290
+baseHP = 31
+baseAttack = 45
+baseDefense = 90
+baseSpeed = 40
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([7, 5])
+evYieldDefense = 1
+itemRare = 433
+genderRatio = 127
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([14, 0, 50])
+categoryName = "Trainee"
+speciesName = "Nincada"
+cryID = ExtResource("3_mtugq")
+natDexNum = 290
+height = 0.5
+weight = 5.5
+description = "It makes its nest at the roots of a mighty
+tree. Using its whiskerlike antennae, it
+probes its surroundings in the
+pitch-black darkness of soil."
+bodyColor = 7
+frontNormal = ExtResource("6_n4vk4")
+frontShiny = ExtResource("7_x35eb")
+backNormal = ExtResource("1_p7e45")
+backShiny = ExtResource("2_5eqia")
+icon = ExtResource("8_6d0yg")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_oop0t")]([SubResource("Resource_wp06e"), SubResource("Resource_bl5wi"), SubResource("Resource_78xdq"), SubResource("Resource_7sgk7"), SubResource("Resource_ed2w1"), SubResource("Resource_a3eyv"), SubResource("Resource_d6nts"), SubResource("Resource_kechb"), SubResource("Resource_we18t"), SubResource("Resource_1ab4f")])
+evolutions = Array[ExtResource("4_us7p5")]([SubResource("Resource_bt1sa"), SubResource("Resource_fpv1x")])

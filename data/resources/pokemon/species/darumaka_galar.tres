@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8n6afce8wqkq"]
+
+[ext_resource type="Texture2D" uid="uid://carp3ntd11j08" path="res://graphics/pokemon/darumaka/galar/back.png" id="1_4abcb"]
+[ext_resource type="Texture2D" uid="uid://d1614tyio37qa" path="res://graphics/pokemon/darumaka/galar/back_shiny.png" id="2_ps468"]
+[ext_resource type="AudioStream" uid="uid://ceddi3kc5c467" path="res://sfx/se/cries/darumaka.wav" id="3_8c0nc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_603xk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7wrre"]
+[ext_resource type="Texture2D" uid="uid://b150m3iogi8vi" path="res://graphics/pokemon/darumaka/galar/front.png" id="6_54r8s"]
+[ext_resource type="Texture2D" uid="uid://bm41dsiuvxr4n" path="res://graphics/pokemon/darumaka/galar/front_shiny.png" id="7_cux1u"]
+[ext_resource type="Texture2D" uid="uid://32v6mbb02krf" path="res://graphics/pokemon/darumaka/galar/icon.png" id="8_yf1hn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5j51d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vstro"]
+
+[sub_resource type="Resource" id="Resource_osqp8"]
+script = ExtResource("4_603xk")
+metodo = 3
+param = 215
+especieDestino = 990
+
+[sub_resource type="Resource" id="Resource_v1ih2"]
+script = ExtResource("9_5j51d")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_i5xh3"]
+script = ExtResource("9_5j51d")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_lbndj"]
+script = ExtResource("9_5j51d")
+nivel = 4
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_3p1jc"]
+script = ExtResource("9_5j51d")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_nwfxe"]
+script = ExtResource("9_5j51d")
+nivel = 12
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_ymxiv"]
+script = ExtResource("9_5j51d")
+nivel = 16
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_bb4a1"]
+script = ExtResource("9_5j51d")
+nivel = 20
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_65d7f"]
+script = ExtResource("9_5j51d")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qclqs"]
+script = ExtResource("9_5j51d")
+nivel = 28
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_ytoq2"]
+script = ExtResource("9_5j51d")
+nivel = 32
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_evunb"]
+script = ExtResource("9_5j51d")
+nivel = 36
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_c2kac"]
+script = ExtResource("9_5j51d")
+nivel = 40
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_h4s4t"]
+script = ExtResource("9_5j51d")
+nivel = 44
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_tbh24"]
+script = ExtResource("9_5j51d")
+nivel = 48
+moveID = 276
+
+[resource]
+script = ExtResource("10_vstro")
+id = 989
+baseHP = 70
+baseAttack = 90
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 15
+baseSpDefense = 45
+types = Array[int]([16, 16])
+catchRate = 120
+expYield = 63
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([55, 0, 39])
+categoryName = "Zen Charm"
+speciesName = "Darumaka"
+cryID = ExtResource("3_8c0nc")
+natDexNum = 554
+height = 0.7
+weight = 40.0
+description = "The colder they get, the more
+energetic they are. They freeze their
+breath to make snowballs, using them
+as ammo for playful snowball fights."
+bodyColor = 8
+frontNormal = ExtResource("6_54r8s")
+frontShiny = ExtResource("7_cux1u")
+backNormal = ExtResource("1_4abcb")
+backShiny = ExtResource("2_ps468")
+icon = ExtResource("8_yf1hn")
+frontPicYOffset = 15
+backPicYOffset = 11
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_5j51d")]([SubResource("Resource_v1ih2"), SubResource("Resource_i5xh3"), SubResource("Resource_lbndj"), SubResource("Resource_3p1jc"), SubResource("Resource_nwfxe"), SubResource("Resource_ymxiv"), SubResource("Resource_bb4a1"), SubResource("Resource_65d7f"), SubResource("Resource_qclqs"), SubResource("Resource_ytoq2"), SubResource("Resource_evunb"), SubResource("Resource_c2kac"), SubResource("Resource_h4s4t"), SubResource("Resource_tbh24")])
+evolutions = Array[ExtResource("4_603xk")]([SubResource("Resource_osqp8")])
+formSpeciesIDTable = Array[int]([554, 989])
+isGalarianForm = true

@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b73sdmam401kv"]
+
+[ext_resource type="Texture2D" uid="uid://bu8kbhh8slq0d" path="res://graphics/pokemon/dracovish/back.png" id="1_cd641"]
+[ext_resource type="Texture2D" uid="uid://mghjcv33tl2q" path="res://graphics/pokemon/dracovish/back_shiny.png" id="2_pf40n"]
+[ext_resource type="AudioStream" uid="uid://l167cdo8p6l2" path="res://sfx/se/cries/dracovish.wav" id="3_6hw2l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1i1sa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6jldw"]
+[ext_resource type="Texture2D" uid="uid://k4tf4u1jtm16" path="res://graphics/pokemon/dracovish/front.png" id="6_cdx1b"]
+[ext_resource type="Texture2D" uid="uid://37v86ad26453" path="res://graphics/pokemon/dracovish/front_shiny.png" id="7_yq637"]
+[ext_resource type="Texture2D" uid="uid://b7t3os0ark4pm" path="res://graphics/pokemon/dracovish/icon.png" id="8_mul8m"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bcuce"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6meng"]
+
+[sub_resource type="Resource" id="Resource_wlrc3"]
+script = ExtResource("9_bcuce")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_xa5bk"]
+script = ExtResource("9_bcuce")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_v6wtd"]
+script = ExtResource("9_bcuce")
+nivel = 7
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_f4dqj"]
+script = ExtResource("9_bcuce")
+nivel = 14
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_wkmqi"]
+script = ExtResource("9_bcuce")
+nivel = 21
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_dioa8"]
+script = ExtResource("9_bcuce")
+nivel = 28
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_mot6p"]
+script = ExtResource("9_bcuce")
+nivel = 35
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_gkeim"]
+script = ExtResource("9_bcuce")
+nivel = 42
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_hvhk6"]
+script = ExtResource("9_bcuce")
+nivel = 49
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_j6etg"]
+script = ExtResource("9_bcuce")
+nivel = 56
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_51utc"]
+script = ExtResource("9_bcuce")
+nivel = 63
+moveID = 701
+
+[sub_resource type="Resource" id="Resource_rrtkd"]
+script = ExtResource("9_bcuce")
+nivel = 70
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_k71su"]
+script = ExtResource("9_bcuce")
+nivel = 77
+moveID = 407
+
+[resource]
+script = ExtResource("10_6meng")
+id = 882
+baseHP = 90
+baseAttack = 90
+baseDefense = 100
+baseSpeed = 75
+baseSpAttack = 70
+baseSpDefense = 80
+types = Array[int]([12, 17])
+catchRate = 45
+expYield = 177
+evYieldDefense = 2
+genderRatio = 255
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([11, 173, 146])
+categoryName = "Fossil"
+speciesName = "Dracovish"
+cryID = ExtResource("3_6hw2l")
+natDexNum = 882
+height = 2.3
+weight = 215.0
+description = "Powerful legs and jaws made it the apex
+predator of its time. Its own overhunting
+of its prey was what drove it to
+extinction."
+bodyColor = 3
+frontNormal = ExtResource("6_cdx1b")
+frontShiny = ExtResource("7_yq637")
+backNormal = ExtResource("1_cd641")
+backShiny = ExtResource("2_pf40n")
+icon = ExtResource("8_mul8m")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_bcuce")]([SubResource("Resource_wlrc3"), SubResource("Resource_xa5bk"), SubResource("Resource_v6wtd"), SubResource("Resource_f4dqj"), SubResource("Resource_wkmqi"), SubResource("Resource_dioa8"), SubResource("Resource_mot6p"), SubResource("Resource_gkeim"), SubResource("Resource_hvhk6"), SubResource("Resource_j6etg"), SubResource("Resource_51utc"), SubResource("Resource_rrtkd"), SubResource("Resource_k71su")])

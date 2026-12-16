@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://nrw5nfb30owf"]
+
+[ext_resource type="Texture2D" uid="uid://bnastyqy235y8" path="res://graphics/pokemon/sprigatito/back.png" id="1_ffg84"]
+[ext_resource type="Texture2D" uid="uid://ck5cop5shu2l2" path="res://graphics/pokemon/sprigatito/back_shiny.png" id="2_so12t"]
+[ext_resource type="AudioStream" uid="uid://dyulq10ft1lkg" path="res://sfx/se/cries/sprigatito.wav" id="3_7od14"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n41fs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lmtt2"]
+[ext_resource type="Texture2D" uid="uid://cqyixaliyvdky" path="res://graphics/pokemon/sprigatito/front.png" id="6_wjfgl"]
+[ext_resource type="Texture2D" uid="uid://j7e5tq610t5v" path="res://graphics/pokemon/sprigatito/front_shiny.png" id="7_thjt2"]
+[ext_resource type="Texture2D" uid="uid://bx0kmxc3t7kei" path="res://graphics/pokemon/sprigatito/icon.png" id="8_7701y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7d43m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m0ove"]
+
+[sub_resource type="Resource" id="Resource_l3hhs"]
+script = ExtResource("4_n41fs")
+metodo = 1
+param = 16
+especieDestino = 1290
+
+[sub_resource type="Resource" id="Resource_sutb6"]
+script = ExtResource("9_7d43m")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_0g758"]
+script = ExtResource("9_7d43m")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_lmd65"]
+script = ExtResource("9_7d43m")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_qhw8k"]
+script = ExtResource("9_7d43m")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_7p6vm"]
+script = ExtResource("9_7d43m")
+nivel = 10
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_n1pih"]
+script = ExtResource("9_7d43m")
+nivel = 13
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_4jy73"]
+script = ExtResource("9_7d43m")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jllwr"]
+script = ExtResource("9_7d43m")
+nivel = 17
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_u6v28"]
+script = ExtResource("9_7d43m")
+nivel = 21
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_unib0"]
+script = ExtResource("9_7d43m")
+nivel = 25
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_dagtf"]
+script = ExtResource("9_7d43m")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_whq4s"]
+script = ExtResource("9_7d43m")
+nivel = 32
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_wwlav"]
+script = ExtResource("9_7d43m")
+nivel = 36
+moveID = 583
+
+[resource]
+script = ExtResource("10_m0ove")
+id = 1289
+baseHP = 40
+baseAttack = 61
+baseDefense = 54
+baseSpeed = 65
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 62
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 168])
+categoryName = "Grass Cat"
+speciesName = "Sprigatito"
+cryID = ExtResource("3_7od14")
+natDexNum = 1289
+height = 0.4
+weight = 4.1
+description = "The sweet scent its body gives off
+mesmerizes those around it. The
+scent grows stronger when this
+Pokémon is in the sun."
+bodyColor = 3
+frontNormal = ExtResource("6_wjfgl")
+frontShiny = ExtResource("7_thjt2")
+backNormal = ExtResource("1_ffg84")
+backShiny = ExtResource("2_so12t")
+icon = ExtResource("8_7701y")
+frontPicYOffset = 8
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_7d43m")]([SubResource("Resource_sutb6"), SubResource("Resource_0g758"), SubResource("Resource_lmd65"), SubResource("Resource_qhw8k"), SubResource("Resource_7p6vm"), SubResource("Resource_n1pih"), SubResource("Resource_4jy73"), SubResource("Resource_jllwr"), SubResource("Resource_u6v28"), SubResource("Resource_unib0"), SubResource("Resource_dagtf"), SubResource("Resource_whq4s"), SubResource("Resource_wwlav")])
+evolutions = Array[ExtResource("4_n41fs")]([SubResource("Resource_l3hhs")])

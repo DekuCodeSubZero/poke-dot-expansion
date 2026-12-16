@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvqdhf4jjymrm"]
+
+[ext_resource type="Texture2D" uid="uid://8fd2xf46da2o" path="res://graphics/pokemon/vibrava/back.png" id="1_0g13f"]
+[ext_resource type="Texture2D" uid="uid://c0wmqos5urogd" path="res://graphics/pokemon/vibrava/back_shiny.png" id="2_2t036"]
+[ext_resource type="AudioStream" uid="uid://b5n247m1byvmc" path="res://sfx/se/cries/vibrava.wav" id="3_lonjm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_usnn7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kwrej"]
+[ext_resource type="Texture2D" uid="uid://mnt1nj81gnr4" path="res://graphics/pokemon/vibrava/front.png" id="6_x7sew"]
+[ext_resource type="Texture2D" uid="uid://cptacc2hx8kjj" path="res://graphics/pokemon/vibrava/front_shiny.png" id="7_7tjxa"]
+[ext_resource type="Texture2D" uid="uid://pmgtpf1etoor" path="res://graphics/pokemon/vibrava/icon.png" id="8_mhr20"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c7q8n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sxep0"]
+
+[sub_resource type="Resource" id="Resource_04d4w"]
+script = ExtResource("4_usnn7")
+metodo = 1
+param = 45
+especieDestino = 330
+
+[sub_resource type="Resource" id="Resource_vxd81"]
+script = ExtResource("9_c7q8n")
+nivel = 0
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_44r7q"]
+script = ExtResource("9_c7q8n")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_6a3b0"]
+script = ExtResource("9_c7q8n")
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_tmkei"]
+script = ExtResource("9_c7q8n")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_60wig"]
+script = ExtResource("9_c7q8n")
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_d2esy"]
+script = ExtResource("9_c7q8n")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_whyi0"]
+script = ExtResource("9_c7q8n")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_3j0g1"]
+script = ExtResource("9_c7q8n")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_henqi"]
+script = ExtResource("9_c7q8n")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_4ie2e"]
+script = ExtResource("9_c7q8n")
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_faok8"]
+script = ExtResource("9_c7q8n")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_hrj0g"]
+script = ExtResource("9_c7q8n")
+nivel = 16
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_kvolt"]
+script = ExtResource("9_c7q8n")
+nivel = 20
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_57xxh"]
+script = ExtResource("9_c7q8n")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_tkxet"]
+script = ExtResource("9_c7q8n")
+nivel = 28
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_qmt1j"]
+script = ExtResource("9_c7q8n")
+nivel = 32
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_1rwxe"]
+script = ExtResource("9_c7q8n")
+nivel = 38
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_g4k6p"]
+script = ExtResource("9_c7q8n")
+nivel = 44
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_q1gro"]
+script = ExtResource("9_c7q8n")
+nivel = 50
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_yv5gh"]
+script = ExtResource("9_c7q8n")
+nivel = 56
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_yg6ql"]
+script = ExtResource("9_c7q8n")
+nivel = 62
+moveID = 586
+
+[resource]
+script = ExtResource("10_sxep0")
+id = 329
+baseHP = 50
+baseAttack = 70
+baseDefense = 50
+baseSpeed = 70
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([5, 17])
+catchRate = 120
+evYieldAttack = 1
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([26, 26, 26])
+categoryName = "Vibration"
+speciesName = "Vibrava"
+cryID = ExtResource("3_lonjm")
+natDexNum = 329
+height = 1.1
+weight = 15.3
+description = "It looses ultrasonic waves by rubbing its
+wings together. Since a Vibrava's wings
+are still in the process of growing, it can
+only fly short distances."
+bodyColor = 3
+frontNormal = ExtResource("6_x7sew")
+frontShiny = ExtResource("7_7tjxa")
+backNormal = ExtResource("1_0g13f")
+backShiny = ExtResource("2_2t036")
+icon = ExtResource("8_mhr20")
+levelUpLearnset = Array[ExtResource("9_c7q8n")]([SubResource("Resource_vxd81"), SubResource("Resource_44r7q"), SubResource("Resource_6a3b0"), SubResource("Resource_tmkei"), SubResource("Resource_60wig"), SubResource("Resource_d2esy"), SubResource("Resource_whyi0"), SubResource("Resource_3j0g1"), SubResource("Resource_henqi"), SubResource("Resource_4ie2e"), SubResource("Resource_faok8"), SubResource("Resource_hrj0g"), SubResource("Resource_kvolt"), SubResource("Resource_57xxh"), SubResource("Resource_tkxet"), SubResource("Resource_qmt1j"), SubResource("Resource_1rwxe"), SubResource("Resource_g4k6p"), SubResource("Resource_q1gro"), SubResource("Resource_yv5gh"), SubResource("Resource_yg6ql")])
+evolutions = Array[ExtResource("4_usnn7")]([SubResource("Resource_04d4w")])

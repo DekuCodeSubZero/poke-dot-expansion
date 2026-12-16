@@ -1,0 +1,95 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://djjpqedj3iar1"]
+
+[ext_resource type="Texture2D" uid="uid://drpe4ll1v0y5k" path="res://graphics/pokemon/chingling/back.png" id="1_ygf7f"]
+[ext_resource type="Texture2D" uid="uid://bdreyviei531x" path="res://graphics/pokemon/chingling/back_shiny.png" id="2_n0tc5"]
+[ext_resource type="AudioStream" uid="uid://dfe7dmjpsbwbb" path="res://sfx/se/cries/chingling.wav" id="3_hlttn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_huflo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r1omd"]
+[ext_resource type="Texture2D" uid="uid://cavnveh4rug5k" path="res://graphics/pokemon/chingling/front.png" id="6_d6q22"]
+[ext_resource type="Texture2D" uid="uid://6rs25vn3sgg3" path="res://graphics/pokemon/chingling/front_shiny.png" id="7_7n1f4"]
+[ext_resource type="Texture2D" uid="uid://pw751iyw51eh" path="res://graphics/pokemon/chingling/icon.png" id="8_qtmnb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pgrq5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2ge4w"]
+
+[sub_resource type="Resource" id="Resource_beck5"]
+script = ExtResource("4_huflo")
+metodo = 1
+especieDestino = 358
+
+[sub_resource type="Resource" id="Resource_5o7xb"]
+script = ExtResource("9_pgrq5")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_o7ksj"]
+script = ExtResource("9_pgrq5")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_x2m78"]
+script = ExtResource("9_pgrq5")
+nivel = 7
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7pwfx"]
+script = ExtResource("9_pgrq5")
+nivel = 10
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_y6oan"]
+script = ExtResource("9_pgrq5")
+nivel = 13
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_otn60"]
+script = ExtResource("9_pgrq5")
+nivel = 16
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_6htyw"]
+script = ExtResource("9_pgrq5")
+nivel = 19
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_al12i"]
+script = ExtResource("9_pgrq5")
+nivel = 32
+moveID = 253
+
+[resource]
+script = ExtResource("10_2ge4w")
+id = 433
+baseHP = 45
+baseAttack = 30
+baseDefense = 50
+baseSpeed = 45
+baseSpAttack = 65
+baseSpDefense = 50
+types = Array[int]([15, 15])
+catchRate = 120
+evYieldSpAttack = 1
+itemRare = 467
+genderRatio = 127
+eggCycles = 25
+growthRate = 4
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Bell"
+speciesName = "Chingling"
+cryID = ExtResource("3_hlttn")
+natDexNum = 433
+height = 0.2
+weight = 0.6
+description = "There is an orb inside its mouth.
+When it hops, the orb bounces all
+over and makes a ringing sound.
+It can cry for an awfully long time."
+bodyColor = 2
+frontNormal = ExtResource("6_d6q22")
+frontShiny = ExtResource("7_7n1f4")
+backNormal = ExtResource("1_ygf7f")
+backShiny = ExtResource("2_n0tc5")
+icon = ExtResource("8_qtmnb")
+frontPicYOffset = 15
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_pgrq5")]([SubResource("Resource_5o7xb"), SubResource("Resource_o7ksj"), SubResource("Resource_x2m78"), SubResource("Resource_7pwfx"), SubResource("Resource_y6oan"), SubResource("Resource_otn60"), SubResource("Resource_6htyw"), SubResource("Resource_al12i")])
+evolutions = Array[ExtResource("4_huflo")]([SubResource("Resource_beck5")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ds1ib27jc18k4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_fnvnl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_2k10t"]
+
+[sub_resource type="Resource" id="Resource_vd3y1"]
+script = ExtResource("1_fnvnl")
+moveEffect = 16
+onSide = true
+stageSpAtk = -1
+
+[resource]
+script = ExtResource("2_2k10t")
+id = 890
+moveName = "Max Flutterby"
+description = "Bug Dynamax attack.
+Lowers foes' Sp. Atk."
+effect = 255
+type = 7
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_fnvnl")]([SubResource("Resource_vd3y1")])

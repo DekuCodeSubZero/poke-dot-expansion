@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cjr5vbk4f67t7"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lnuvk"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_s14mj"]
+
+[sub_resource type="Resource" id="Resource_4gy1o"]
+script = ExtResource("1_lnuvk")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_s14mj")
+id = 20
+moveName = "Bind"
+description = "Binds and squeezes the foe
+for 4 or 5 turns."
+type = 1
+power = 15
+accuracy = 85
+pp = 20
+makesContact = true
+ignoresKingsRock = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_lnuvk")]([SubResource("Resource_4gy1o")])

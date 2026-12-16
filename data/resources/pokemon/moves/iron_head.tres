@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c378lpexea3h"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wjjhb"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vjj6t"]
+
+[sub_resource type="Resource" id="Resource_eofxs"]
+script = ExtResource("1_wjjhb")
+moveEffect = 9
+chance = 20
+
+[resource]
+script = ExtResource("2_vjj6t")
+id = 442
+moveName = "Iron Head"
+description = "Slams the foe with a hard
+head. May cause flinching."
+type = 9
+power = 80
+pp = 15
+makesContact = true
+additionalEffects = Array[ExtResource("1_wjjhb")]([SubResource("Resource_eofxs")])

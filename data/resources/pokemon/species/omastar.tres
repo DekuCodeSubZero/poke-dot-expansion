@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmo2ajo0mv8ot"]
+
+[ext_resource type="Texture2D" uid="uid://fjg356b48q2r" path="res://graphics/pokemon/omastar/back.png" id="1_cjh2f"]
+[ext_resource type="Texture2D" uid="uid://ceauxrs5lw04x" path="res://graphics/pokemon/omastar/back_shiny.png" id="2_n3eaa"]
+[ext_resource type="AudioStream" uid="uid://c7p0lb4i4tfqs" path="res://sfx/se/cries/omastar.wav" id="3_d5472"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kn38t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0fr6l"]
+[ext_resource type="Texture2D" uid="uid://bkmr0m227rcqe" path="res://graphics/pokemon/omastar/front.png" id="6_j208b"]
+[ext_resource type="Texture2D" uid="uid://dxf42guq1jlbr" path="res://graphics/pokemon/omastar/front_shiny.png" id="7_smk1e"]
+[ext_resource type="Texture2D" uid="uid://cfc6gtw576u6m" path="res://graphics/pokemon/omastar/icon.png" id="8_72u1a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fygrd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8mixf"]
+
+[sub_resource type="Resource" id="Resource_83big"]
+script = ExtResource("9_fygrd")
+nivel = 0
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_btyr3"]
+script = ExtResource("9_fygrd")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_r5dax"]
+script = ExtResource("9_fygrd")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_j2g81"]
+script = ExtResource("9_fygrd")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_4ri0h"]
+script = ExtResource("9_fygrd")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_f67ra"]
+script = ExtResource("9_fygrd")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_5wicj"]
+script = ExtResource("9_fygrd")
+nivel = 15
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_pbqn1"]
+script = ExtResource("9_fygrd")
+nivel = 20
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_bpidp"]
+script = ExtResource("9_fygrd")
+nivel = 25
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_rywby"]
+script = ExtResource("9_fygrd")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_rggkw"]
+script = ExtResource("9_fygrd")
+nivel = 35
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_k1axj"]
+script = ExtResource("9_fygrd")
+nivel = 43
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_vmroh"]
+script = ExtResource("9_fygrd")
+nivel = 49
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_bm6iv"]
+script = ExtResource("9_fygrd")
+nivel = 56
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_fpj6p"]
+script = ExtResource("9_fygrd")
+nivel = 63
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_kk6gy"]
+script = ExtResource("9_fygrd")
+nivel = 70
+moveID = 56
+
+[resource]
+script = ExtResource("10_8mixf")
+id = 139
+baseHP = 70
+baseAttack = 60
+baseDefense = 125
+baseSpeed = 55
+baseSpAttack = 115
+types = Array[int]([6, 12])
+catchRate = 45
+evYieldDefense = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([33, 75, 133])
+categoryName = "Spiral"
+speciesName = "Omastar"
+cryID = ExtResource("3_d5472")
+natDexNum = 139
+height = 1.0
+weight = 35.0
+description = "An Omastar uses its tentacles to capture
+its prey. It is believed to have become
+extinct because its shell grew too large,
+making its movements slow and ponderous."
+bodyColor = 1
+frontNormal = ExtResource("6_j208b")
+frontShiny = ExtResource("7_smk1e")
+backNormal = ExtResource("1_cjh2f")
+backShiny = ExtResource("2_n3eaa")
+icon = ExtResource("8_72u1a")
+levelUpLearnset = Array[ExtResource("9_fygrd")]([SubResource("Resource_83big"), SubResource("Resource_btyr3"), SubResource("Resource_r5dax"), SubResource("Resource_j2g81"), SubResource("Resource_4ri0h"), SubResource("Resource_f67ra"), SubResource("Resource_5wicj"), SubResource("Resource_pbqn1"), SubResource("Resource_bpidp"), SubResource("Resource_rywby"), SubResource("Resource_rggkw"), SubResource("Resource_k1axj"), SubResource("Resource_vmroh"), SubResource("Resource_bm6iv"), SubResource("Resource_fpj6p"), SubResource("Resource_kk6gy")])

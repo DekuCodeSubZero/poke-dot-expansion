@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3hd66fdgws5w"]
+
+[ext_resource type="Texture2D" uid="uid://up1fqx2dn70i" path="res://graphics/pokemon/staraptor/back.png" id="1_rr7dl"]
+[ext_resource type="Texture2D" uid="uid://b871dwwkm7v2o" path="res://graphics/pokemon/staraptor/back_shiny.png" id="2_pksa6"]
+[ext_resource type="AudioStream" uid="uid://cu11ptb3y813h" path="res://sfx/se/cries/staraptor.wav" id="3_ast5x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mmil2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2si1q"]
+[ext_resource type="Texture2D" uid="uid://dmyi43h85fpl3" path="res://graphics/pokemon/staraptor/front.png" id="6_u2d1v"]
+[ext_resource type="Texture2D" uid="uid://cn7lo2mer2sv1" path="res://graphics/pokemon/staraptor/front_shiny.png" id="7_pndeh"]
+[ext_resource type="Texture2D" uid="uid://cqcdxp31f7bk3" path="res://graphics/pokemon/staraptor/icon.png" id="8_463im"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wn15b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bjld2"]
+
+[sub_resource type="Resource" id="Resource_uapy2"]
+script = ExtResource("5_2si1q")
+metodo = 14
+especieDestino = 1557
+item = 862
+
+[sub_resource type="Resource" id="Resource_2xshl"]
+script = ExtResource("5_2si1q")
+metodo = 5
+especieDestino = 398
+
+[sub_resource type="Resource" id="Resource_xwf4k"]
+script = ExtResource("5_2si1q")
+metodo = 7
+especieDestino = 398
+
+[sub_resource type="Resource" id="Resource_hb3y6"]
+script = ExtResource("9_wn15b")
+nivel = 0
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_s7bwj"]
+script = ExtResource("9_wn15b")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_5mjdy"]
+script = ExtResource("9_wn15b")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_q8umq"]
+script = ExtResource("9_wn15b")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_571su"]
+script = ExtResource("9_wn15b")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_q1l28"]
+script = ExtResource("9_wn15b")
+nivel = 13
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_d8mra"]
+script = ExtResource("9_wn15b")
+nivel = 18
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_qun21"]
+script = ExtResource("9_wn15b")
+nivel = 23
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_yr8ge"]
+script = ExtResource("9_wn15b")
+nivel = 28
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_3evqq"]
+script = ExtResource("9_wn15b")
+nivel = 33
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ouwy1"]
+script = ExtResource("9_wn15b")
+nivel = 41
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_6d4g8"]
+script = ExtResource("9_wn15b")
+nivel = 49
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_ujjsj"]
+script = ExtResource("9_wn15b")
+nivel = 57
+moveID = 515
+
+[resource]
+script = ExtResource("10_bjld2")
+id = 398
+baseHP = 85
+baseAttack = 120
+baseDefense = 70
+baseSpeed = 100
+baseSpAttack = 50
+types = Array[int]([1, 3])
+catchRate = 45
+expYield = 243
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([22, 0, 120])
+categoryName = "Predator"
+speciesName = "Staraptor"
+cryID = ExtResource("3_ast5x")
+natDexNum = 398
+height = 1.2
+weight = 24.9
+description = "When Staravia evolve into Staraptor,
+they leave the flock to live alone. It has
+a savage nature. It will courageously
+challenge foes that are much larger."
+bodyColor = 5
+frontNormal = ExtResource("6_u2d1v")
+frontShiny = ExtResource("7_pndeh")
+backNormal = ExtResource("1_rr7dl")
+backShiny = ExtResource("2_pksa6")
+icon = ExtResource("8_463im")
+frontPicYOffset = 3
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_wn15b")]([SubResource("Resource_hb3y6"), SubResource("Resource_s7bwj"), SubResource("Resource_5mjdy"), SubResource("Resource_q8umq"), SubResource("Resource_571su"), SubResource("Resource_q1l28"), SubResource("Resource_d8mra"), SubResource("Resource_qun21"), SubResource("Resource_yr8ge"), SubResource("Resource_3evqq"), SubResource("Resource_ouwy1"), SubResource("Resource_6d4g8"), SubResource("Resource_ujjsj")])
+formSpeciesIDTable = Array[int]([398, 1557])
+formChangeTable = Array[ExtResource("5_2si1q")]([SubResource("Resource_uapy2"), SubResource("Resource_2xshl"), SubResource("Resource_xwf4k")])

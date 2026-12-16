@@ -1,0 +1,155 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyaf276tbsr22"]
+
+[ext_resource type="Texture2D" uid="uid://7jafjwvi6piw" path="res://graphics/pokemon/xerneas/active/back.png" id="1_p61km"]
+[ext_resource type="Texture2D" uid="uid://c30tym7bld6e" path="res://graphics/pokemon/xerneas/active/back_shiny.png" id="2_sskno"]
+[ext_resource type="AudioStream" uid="uid://bnmy1tajigmib" path="res://sfx/se/cries/xerneas.wav" id="3_nuiun"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mjpax"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dfojb"]
+[ext_resource type="Texture2D" uid="uid://cfvhoqg86jrc6" path="res://graphics/pokemon/xerneas/active/front.png" id="6_go2kd"]
+[ext_resource type="Texture2D" uid="uid://bnqwnxxfx0h5c" path="res://graphics/pokemon/xerneas/active/front_shiny.png" id="7_mu61s"]
+[ext_resource type="Texture2D" uid="uid://dieqjn5p8mehh" path="res://graphics/pokemon/xerneas/active/icon.png" id="8_empjv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bd7ul"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ei55t"]
+
+[sub_resource type="Resource" id="Resource_qdqxn"]
+script = ExtResource("5_dfojb")
+metodo = 6
+especieDestino = 1163
+
+[sub_resource type="Resource" id="Resource_nxx0n"]
+script = ExtResource("5_dfojb")
+metodo = 7
+especieDestino = 716
+
+[sub_resource type="Resource" id="Resource_lm3eg"]
+script = ExtResource("9_bd7ul")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_dtae3"]
+script = ExtResource("9_bd7ul")
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_jr8nt"]
+script = ExtResource("9_bd7ul")
+nivel = 5
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_sjud4"]
+script = ExtResource("9_bd7ul")
+nivel = 10
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_7w3og"]
+script = ExtResource("9_bd7ul")
+nivel = 15
+moveID = 267
+
+[sub_resource type="Resource" id="Resource_n5veq"]
+script = ExtResource("9_bd7ul")
+nivel = 20
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_cmnjt"]
+script = ExtResource("9_bd7ul")
+nivel = 25
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_t8ahf"]
+script = ExtResource("9_bd7ul")
+nivel = 30
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_6s5jo"]
+script = ExtResource("9_bd7ul")
+nivel = 35
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_tfjo4"]
+script = ExtResource("9_bd7ul")
+nivel = 40
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_2m0d1"]
+script = ExtResource("9_bd7ul")
+nivel = 45
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_t361a"]
+script = ExtResource("9_bd7ul")
+nivel = 50
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_7y6bc"]
+script = ExtResource("9_bd7ul")
+nivel = 55
+moveID = 601
+
+[sub_resource type="Resource" id="Resource_hp5ww"]
+script = ExtResource("9_bd7ul")
+nivel = 60
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_puyoh"]
+script = ExtResource("9_bd7ul")
+nivel = 65
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_e2vtd"]
+script = ExtResource("9_bd7ul")
+nivel = 70
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_h348l"]
+script = ExtResource("9_bd7ul")
+nivel = 75
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_k2low"]
+script = ExtResource("9_bd7ul")
+nivel = 80
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_k3tg0"]
+script = ExtResource("9_bd7ul")
+nivel = 85
+moveID = 416
+
+[resource]
+script = ExtResource("10_ei55t")
+id = 1163
+baseHP = 126
+baseAttack = 131
+baseDefense = 95
+baseSpeed = 99
+baseSpAttack = 131
+baseSpDefense = 98
+types = Array[int]([19, 19])
+catchRate = 45
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([187, 0, 0])
+categoryName = "Life"
+speciesName = "Xerneas"
+cryID = ExtResource("3_nuiun")
+natDexNum = 716
+height = 3.0
+weight = 215.0
+description = "Legends say that when the horns on
+its head shine in seven colors, it is
+sharing everlasting life. It slept for a
+thousand years in the form of a tree"
+bodyColor = 1
+frontNormal = ExtResource("6_go2kd")
+frontShiny = ExtResource("7_mu61s")
+backNormal = ExtResource("1_p61km")
+backShiny = ExtResource("2_sskno")
+icon = ExtResource("8_empjv")
+levelUpLearnset = Array[ExtResource("9_bd7ul")]([SubResource("Resource_lm3eg"), SubResource("Resource_dtae3"), SubResource("Resource_jr8nt"), SubResource("Resource_sjud4"), SubResource("Resource_7w3og"), SubResource("Resource_n5veq"), SubResource("Resource_cmnjt"), SubResource("Resource_t8ahf"), SubResource("Resource_6s5jo"), SubResource("Resource_tfjo4"), SubResource("Resource_2m0d1"), SubResource("Resource_t361a"), SubResource("Resource_7y6bc"), SubResource("Resource_hp5ww"), SubResource("Resource_puyoh"), SubResource("Resource_e2vtd"), SubResource("Resource_h348l"), SubResource("Resource_k2low"), SubResource("Resource_k3tg0")])
+formSpeciesIDTable = Array[int]([716, 1163])
+formChangeTable = Array[ExtResource("5_dfojb")]([SubResource("Resource_qdqxn"), SubResource("Resource_nxx0n")])
+isRestrictedLegendary = true
+isFrontierBanned = true

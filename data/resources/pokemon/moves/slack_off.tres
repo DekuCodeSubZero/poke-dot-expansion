@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://fw8bj4jvom2f"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qtx16"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5rp5w"]
+
+[sub_resource type="Resource" id="Resource_ft3ox"]
+script = ExtResource("1_qtx16")
+moveEffect = 108
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_5rp5w")
+id = 303
+moveName = "Slack Off"
+description = "Slacks off and restores
+half the maximum HP."
+effect = 14
+type = 1
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_qtx16")]([SubResource("Resource_ft3ox")])

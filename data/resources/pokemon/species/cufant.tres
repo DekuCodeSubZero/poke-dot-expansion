@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsk6at0gpxhq"]
+
+[ext_resource type="Texture2D" uid="uid://b5vv5mw7ol7yr" path="res://graphics/pokemon/cufant/back.png" id="1_kjkv2"]
+[ext_resource type="Texture2D" uid="uid://ud1yddr8ptr2" path="res://graphics/pokemon/cufant/back_shiny.png" id="2_ken8s"]
+[ext_resource type="AudioStream" uid="uid://c1gbwdltw66xq" path="res://sfx/se/cries/cufant.wav" id="3_xlseq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lrui5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ixuxa"]
+[ext_resource type="Texture2D" uid="uid://daiolppy8fmh5" path="res://graphics/pokemon/cufant/front.png" id="6_c1msi"]
+[ext_resource type="Texture2D" uid="uid://s6odw5ff6sl2" path="res://graphics/pokemon/cufant/front_shiny.png" id="7_2b2u1"]
+[ext_resource type="Texture2D" uid="uid://msnctq7ays62" path="res://graphics/pokemon/cufant/icon.png" id="8_maeaf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ib06g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2eux7"]
+
+[sub_resource type="Resource" id="Resource_8shvn"]
+script = ExtResource("4_lrui5")
+metodo = 1
+param = 34
+especieDestino = 879
+
+[sub_resource type="Resource" id="Resource_q610g"]
+script = ExtResource("9_ib06g")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ukns3"]
+script = ExtResource("9_ib06g")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_y216j"]
+script = ExtResource("9_ib06g")
+nivel = 5
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_uonu6"]
+script = ExtResource("9_ib06g")
+nivel = 10
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_msvja"]
+script = ExtResource("9_ib06g")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_54s7d"]
+script = ExtResource("9_ib06g")
+nivel = 20
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_3srj1"]
+script = ExtResource("9_ib06g")
+nivel = 25
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ohl65"]
+script = ExtResource("9_ib06g")
+nivel = 30
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_0k3ry"]
+script = ExtResource("9_ib06g")
+nivel = 35
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_r5j0q"]
+script = ExtResource("9_ib06g")
+nivel = 40
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_pi4p0"]
+script = ExtResource("9_ib06g")
+nivel = 45
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_jjhml"]
+script = ExtResource("9_ib06g")
+nivel = 50
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_ojddu"]
+script = ExtResource("9_ib06g")
+nivel = 55
+moveID = 276
+
+[resource]
+script = ExtResource("10_2eux7")
+id = 878
+baseHP = 72
+baseAttack = 80
+baseDefense = 49
+baseSpeed = 40
+baseSpAttack = 40
+baseSpDefense = 49
+types = Array[int]([9, 9])
+catchRate = 190
+expYield = 66
+evYieldAttack = 1
+itemRare = 485
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([5, 10])
+abilities = Array[int]([125, 0, 134])
+categoryName = "Copperderm"
+speciesName = "Cufant"
+cryID = ExtResource("3_xlseq")
+natDexNum = 878
+height = 1.2
+weight = 100.0
+description = "It digs up the ground with its trunk.
+It's also very strong, being able to
+carry loads of over five tons without any
+problem at all."
+bodyColor = 2
+frontNormal = ExtResource("6_c1msi")
+frontShiny = ExtResource("7_2b2u1")
+backNormal = ExtResource("1_kjkv2")
+backShiny = ExtResource("2_ken8s")
+icon = ExtResource("8_maeaf")
+frontPicYOffset = 11
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_ib06g")]([SubResource("Resource_q610g"), SubResource("Resource_ukns3"), SubResource("Resource_y216j"), SubResource("Resource_uonu6"), SubResource("Resource_msvja"), SubResource("Resource_54s7d"), SubResource("Resource_3srj1"), SubResource("Resource_ohl65"), SubResource("Resource_0k3ry"), SubResource("Resource_r5j0q"), SubResource("Resource_pi4p0"), SubResource("Resource_jjhml"), SubResource("Resource_ojddu")])
+evolutions = Array[ExtResource("4_lrui5")]([SubResource("Resource_8shvn")])

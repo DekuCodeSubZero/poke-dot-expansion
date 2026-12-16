@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dywuwvdn0niwo"]
+
+[ext_resource type="Texture2D" uid="uid://ck33ntjwp7xkd" path="res://graphics/pokemon/sizzlipede/back.png" id="1_xmn5c"]
+[ext_resource type="Texture2D" uid="uid://dfglo0rgk5dh8" path="res://graphics/pokemon/sizzlipede/back_shiny.png" id="2_45xvu"]
+[ext_resource type="AudioStream" uid="uid://dxiskjvj5nnre" path="res://sfx/se/cries/sizzlipede.wav" id="3_5ooo1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bvqpa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n0o6l"]
+[ext_resource type="Texture2D" uid="uid://dl4vfvl85x16d" path="res://graphics/pokemon/sizzlipede/front.png" id="6_da53s"]
+[ext_resource type="Texture2D" uid="uid://bc1mtq8fntyvq" path="res://graphics/pokemon/sizzlipede/front_shiny.png" id="7_u704g"]
+[ext_resource type="Texture2D" uid="uid://b4wr808me13xv" path="res://graphics/pokemon/sizzlipede/icon.png" id="8_deqjs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m8pma"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_r8gy2"]
+
+[sub_resource type="Resource" id="Resource_rqufm"]
+script = ExtResource("4_bvqpa")
+metodo = 1
+param = 28
+especieDestino = 851
+
+[sub_resource type="Resource" id="Resource_2nxkg"]
+script = ExtResource("9_m8pma")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_yvv5y"]
+script = ExtResource("9_m8pma")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_jqhds"]
+script = ExtResource("9_m8pma")
+nivel = 5
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_g33mi"]
+script = ExtResource("9_m8pma")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_05tgx"]
+script = ExtResource("9_m8pma")
+nivel = 15
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_x3r0p"]
+script = ExtResource("9_m8pma")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_4eqmn"]
+script = ExtResource("9_m8pma")
+nivel = 25
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_51rws"]
+script = ExtResource("9_m8pma")
+nivel = 30
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_x8q8d"]
+script = ExtResource("9_m8pma")
+nivel = 35
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_7pubn"]
+script = ExtResource("9_m8pma")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_cotj3"]
+script = ExtResource("9_m8pma")
+nivel = 45
+moveID = 643
+
+[sub_resource type="Resource" id="Resource_kdt8g"]
+script = ExtResource("9_m8pma")
+nivel = 50
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_vks1q"]
+script = ExtResource("9_m8pma")
+nivel = 55
+moveID = 645
+
+[resource]
+script = ExtResource("10_r8gy2")
+id = 850
+baseHP = 50
+baseAttack = 65
+baseDefense = 45
+baseSpeed = 45
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([11, 7])
+catchRate = 190
+expYield = 61
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([18, 73, 49])
+categoryName = "Radiator"
+speciesName = "Sizzlipede"
+cryID = ExtResource("3_5ooo1")
+natDexNum = 850
+height = 0.7
+weight = 1.0
+description = "It stores flammable gas in its body and
+uses it to generate heat. The yellow
+sections on its belly get particularly hot."
+frontNormal = ExtResource("6_da53s")
+frontShiny = ExtResource("7_u704g")
+backNormal = ExtResource("1_xmn5c")
+backShiny = ExtResource("2_45xvu")
+icon = ExtResource("8_deqjs")
+frontPicYOffset = 17
+backPicYOffset = 16
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_m8pma")]([SubResource("Resource_2nxkg"), SubResource("Resource_yvv5y"), SubResource("Resource_jqhds"), SubResource("Resource_g33mi"), SubResource("Resource_05tgx"), SubResource("Resource_x3r0p"), SubResource("Resource_4eqmn"), SubResource("Resource_51rws"), SubResource("Resource_x8q8d"), SubResource("Resource_7pubn"), SubResource("Resource_cotj3"), SubResource("Resource_kdt8g"), SubResource("Resource_vks1q")])
+evolutions = Array[ExtResource("4_bvqpa")]([SubResource("Resource_rqufm")])

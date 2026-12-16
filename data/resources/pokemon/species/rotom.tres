@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bknpr3e7tu6im"]
+
+[ext_resource type="Texture2D" uid="uid://4mncr5ptvg7k" path="res://graphics/pokemon/rotom/back.png" id="1_akgts"]
+[ext_resource type="Texture2D" uid="uid://rbnhj5o7o5d2" path="res://graphics/pokemon/rotom/back_shiny.png" id="2_cpcgp"]
+[ext_resource type="AudioStream" uid="uid://dl3hw7amaq78a" path="res://sfx/se/cries/rotom.wav" id="3_lxmo0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_icqef"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ihivb"]
+[ext_resource type="Texture2D" uid="uid://bn3017hpftkhp" path="res://graphics/pokemon/rotom/front.png" id="6_qy543"]
+[ext_resource type="Texture2D" uid="uid://c65kh2rfq2hns" path="res://graphics/pokemon/rotom/front_shiny.png" id="7_f8m2w"]
+[ext_resource type="Texture2D" uid="uid://yfxr4bjy5mn0" path="res://graphics/pokemon/rotom/icon.png" id="8_c2gk8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_iara5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3duw7"]
+
+[sub_resource type="Resource" id="Resource_o4ftf"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 479
+item = 694
+
+[sub_resource type="Resource" id="Resource_vr2ar"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 1064
+item = 694
+
+[sub_resource type="Resource" id="Resource_f13ut"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 1065
+item = 694
+
+[sub_resource type="Resource" id="Resource_7w7we"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 1066
+item = 694
+
+[sub_resource type="Resource" id="Resource_a0bru"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 1067
+item = 694
+
+[sub_resource type="Resource" id="Resource_s4xen"]
+script = ExtResource("5_ihivb")
+metodo = 22
+especieDestino = 1068
+item = 694
+
+[sub_resource type="Resource" id="Resource_hbke6"]
+script = ExtResource("9_iara5")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_bqybk"]
+script = ExtResource("9_iara5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_dqwti"]
+script = ExtResource("9_iara5")
+nivel = 5
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_d716q"]
+script = ExtResource("9_iara5")
+nivel = 10
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_bulai"]
+script = ExtResource("9_iara5")
+nivel = 15
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_wtvhb"]
+script = ExtResource("9_iara5")
+nivel = 20
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_n4tnl"]
+script = ExtResource("9_iara5")
+nivel = 25
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_55xc3"]
+script = ExtResource("9_iara5")
+nivel = 30
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_mai5h"]
+script = ExtResource("9_iara5")
+nivel = 35
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_2lqqi"]
+script = ExtResource("9_iara5")
+nivel = 40
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_4yreh"]
+script = ExtResource("9_iara5")
+nivel = 45
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_m42pd"]
+script = ExtResource("9_iara5")
+nivel = 50
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_x56jq"]
+script = ExtResource("9_iara5")
+nivel = 55
+moveID = 253
+
+[resource]
+script = ExtResource("10_3duw7")
+id = 479
+baseHP = 50
+baseAttack = 50
+baseDefense = 77
+baseSpeed = 91
+baseSpAttack = 95
+baseSpDefense = 77
+types = Array[int]([0, 0])
+catchRate = 45
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Plasma"
+speciesName = "Rotom"
+cryID = ExtResource("3_lxmo0")
+natDexNum = 479
+height = 0.3
+weight = 0.3
+description = "Its body is composed of plasma and loves
+to surprise others. One boy's invention led
+to the development of many machines that
+can use of Rotom's unique capabilities."
+frontNormal = ExtResource("6_qy543")
+frontShiny = ExtResource("7_f8m2w")
+backNormal = ExtResource("1_akgts")
+backShiny = ExtResource("2_cpcgp")
+icon = ExtResource("8_c2gk8")
+frontPicYOffset = 11
+backPicYOffset = 5
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_iara5")]([SubResource("Resource_hbke6"), SubResource("Resource_bqybk"), SubResource("Resource_dqwti"), SubResource("Resource_d716q"), SubResource("Resource_bulai"), SubResource("Resource_wtvhb"), SubResource("Resource_n4tnl"), SubResource("Resource_55xc3"), SubResource("Resource_mai5h"), SubResource("Resource_2lqqi"), SubResource("Resource_4yreh"), SubResource("Resource_m42pd"), SubResource("Resource_x56jq")])
+formSpeciesIDTable = Array[int]([479, 1064, 1065, 1066, 1067, 1068])
+formChangeTable = Array[ExtResource("5_ihivb")]([SubResource("Resource_o4ftf"), SubResource("Resource_vr2ar"), SubResource("Resource_f13ut"), SubResource("Resource_7w7we"), SubResource("Resource_a0bru"), SubResource("Resource_s4xen")])

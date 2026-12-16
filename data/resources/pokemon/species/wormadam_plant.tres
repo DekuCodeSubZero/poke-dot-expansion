@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cycjrvg4tdh8u"]
+
+[ext_resource type="Texture2D" uid="uid://b76543yvvgo0c" path="res://graphics/pokemon/wormadam/back.png" id="1_lk5fc"]
+[ext_resource type="Texture2D" uid="uid://bpn5l8c1kvysc" path="res://graphics/pokemon/wormadam/back_shiny.png" id="2_e6gtk"]
+[ext_resource type="AudioStream" uid="uid://dolni3p5iobtu" path="res://sfx/se/cries/wormadam.wav" id="3_7rfmw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7hbyj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a8c4g"]
+[ext_resource type="Texture2D" uid="uid://2gg28a78mu4f" path="res://graphics/pokemon/wormadam/front.png" id="6_6ls2i"]
+[ext_resource type="Texture2D" uid="uid://b5g00fwlghrc8" path="res://graphics/pokemon/wormadam/front_shiny.png" id="7_3hn7k"]
+[ext_resource type="Texture2D" uid="uid://wmqydq5igfy3" path="res://graphics/pokemon/wormadam/icon.png" id="8_q2nui"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ma2mx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n223a"]
+
+[sub_resource type="Resource" id="Resource_1hpux"]
+script = ExtResource("9_ma2mx")
+nivel = 0
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_udx54"]
+script = ExtResource("9_ma2mx")
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_vlkp6"]
+script = ExtResource("9_ma2mx")
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_c240d"]
+script = ExtResource("9_ma2mx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wnpne"]
+script = ExtResource("9_ma2mx")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_ppkls"]
+script = ExtResource("9_ma2mx")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_6ti5c"]
+script = ExtResource("9_ma2mx")
+nivel = 10
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_mti3s"]
+script = ExtResource("9_ma2mx")
+nivel = 15
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_3yivt"]
+script = ExtResource("9_ma2mx")
+nivel = 20
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_of86n"]
+script = ExtResource("9_ma2mx")
+nivel = 23
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_rmu8y"]
+script = ExtResource("9_ma2mx")
+nivel = 26
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_nr0gl"]
+script = ExtResource("9_ma2mx")
+nivel = 29
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_yotuh"]
+script = ExtResource("9_ma2mx")
+nivel = 32
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_00f4b"]
+script = ExtResource("9_ma2mx")
+nivel = 35
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_yhkks"]
+script = ExtResource("9_ma2mx")
+nivel = 38
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_dgu42"]
+script = ExtResource("9_ma2mx")
+nivel = 41
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_140t7"]
+script = ExtResource("9_ma2mx")
+nivel = 44
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_y8vua"]
+script = ExtResource("9_ma2mx")
+nivel = 47
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_sfyrk"]
+script = ExtResource("9_ma2mx")
+nivel = 50
+moveID = 405
+
+[resource]
+script = ExtResource("10_n223a")
+id = 413
+baseHP = 60
+baseAttack = 59
+baseDefense = 85
+baseSpeed = 36
+baseSpAttack = 79
+baseSpDefense = 105
+types = Array[int]([7, 13])
+catchRate = 45
+evYieldSpDefense = 2
+itemRare = 436
+genderRatio = 254
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([107, 0, 142])
+categoryName = "Bagworm"
+speciesName = "Wormadam"
+cryID = ExtResource("3_7rfmw")
+natDexNum = 413
+height = 0.5
+weight = 6.5
+description = "Its appearance changes depending
+on where Burmy evolved. The materials
+on hand become a part of its body.
+The cloak is never shed."
+bodyColor = 3
+frontNormal = ExtResource("6_6ls2i")
+frontShiny = ExtResource("7_3hn7k")
+backNormal = ExtResource("1_lk5fc")
+backShiny = ExtResource("2_e6gtk")
+icon = ExtResource("8_q2nui")
+frontPicYOffset = 10
+backPicYOffset = 2
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_ma2mx")]([SubResource("Resource_1hpux"), SubResource("Resource_udx54"), SubResource("Resource_vlkp6"), SubResource("Resource_c240d"), SubResource("Resource_wnpne"), SubResource("Resource_ppkls"), SubResource("Resource_6ti5c"), SubResource("Resource_mti3s"), SubResource("Resource_3yivt"), SubResource("Resource_of86n"), SubResource("Resource_rmu8y"), SubResource("Resource_nr0gl"), SubResource("Resource_yotuh"), SubResource("Resource_00f4b"), SubResource("Resource_yhkks"), SubResource("Resource_dgu42"), SubResource("Resource_140t7"), SubResource("Resource_y8vua"), SubResource("Resource_sfyrk")])
+formSpeciesIDTable = Array[int]([413, 1059, 1060])

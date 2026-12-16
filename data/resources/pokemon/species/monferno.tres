@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bc61hfo4r1xxu"]
+
+[ext_resource type="Texture2D" uid="uid://bxn3d8gvue8ae" path="res://graphics/pokemon/monferno/back.png" id="1_sywfu"]
+[ext_resource type="Texture2D" uid="uid://c5l80iuu3j27o" path="res://graphics/pokemon/monferno/back_shiny.png" id="2_cewvd"]
+[ext_resource type="AudioStream" uid="uid://bbjhf1ghdcxi5" path="res://sfx/se/cries/monferno.wav" id="3_jqcge"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ov4qy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hymct"]
+[ext_resource type="Texture2D" uid="uid://pgpla3sy1mph" path="res://graphics/pokemon/monferno/front.png" id="6_kdujy"]
+[ext_resource type="Texture2D" uid="uid://ct2pmyvklitq4" path="res://graphics/pokemon/monferno/front_shiny.png" id="7_1ach0"]
+[ext_resource type="Texture2D" uid="uid://b7yysdlitexvk" path="res://graphics/pokemon/monferno/icon.png" id="8_o2ufd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_exfhm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rgyro"]
+
+[sub_resource type="Resource" id="Resource_xtlr2"]
+script = ExtResource("4_ov4qy")
+metodo = 1
+param = 36
+especieDestino = 392
+
+[sub_resource type="Resource" id="Resource_s676e"]
+script = ExtResource("9_exfhm")
+nivel = 0
+moveID = 183
+
+[sub_resource type="Resource" id="Resource_hchfu"]
+script = ExtResource("9_exfhm")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_24ij1"]
+script = ExtResource("9_exfhm")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_qft0b"]
+script = ExtResource("9_exfhm")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_rc7l2"]
+script = ExtResource("9_exfhm")
+nivel = 9
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_pe81i"]
+script = ExtResource("9_exfhm")
+nivel = 16
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_blaao"]
+script = ExtResource("9_exfhm")
+nivel = 19
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_mnq8o"]
+script = ExtResource("9_exfhm")
+nivel = 26
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_iwqi7"]
+script = ExtResource("9_exfhm")
+nivel = 29
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_ib6ym"]
+script = ExtResource("9_exfhm")
+nivel = 36
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_wmfj2"]
+script = ExtResource("9_exfhm")
+nivel = 39
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_ap7aa"]
+script = ExtResource("9_exfhm")
+nivel = 46
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_5y1la"]
+script = ExtResource("9_exfhm")
+nivel = 49
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_sj2uc"]
+script = ExtResource("9_exfhm")
+nivel = 56
+moveID = 394
+
+[resource]
+script = ExtResource("10_rgyro")
+id = 391
+baseHP = 64
+baseAttack = 78
+baseDefense = 52
+baseSpeed = 81
+baseSpAttack = 78
+baseSpDefense = 52
+types = Array[int]([11, 2])
+catchRate = 45
+expYield = 142
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([66, 0, 89])
+categoryName = "Playful"
+speciesName = "Monferno"
+cryID = ExtResource("3_jqcge")
+natDexNum = 391
+height = 0.9
+weight = 22.0
+description = "It carefully controls the intensity of
+the flame on its tail, so as to keep its
+foes at an adequate distance.
+Its fiery tail is but one weapon."
+bodyColor = 5
+frontNormal = ExtResource("6_kdujy")
+frontShiny = ExtResource("7_1ach0")
+backNormal = ExtResource("1_sywfu")
+backShiny = ExtResource("2_cewvd")
+icon = ExtResource("8_o2ufd")
+frontPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_exfhm")]([SubResource("Resource_s676e"), SubResource("Resource_hchfu"), SubResource("Resource_24ij1"), SubResource("Resource_qft0b"), SubResource("Resource_rc7l2"), SubResource("Resource_pe81i"), SubResource("Resource_blaao"), SubResource("Resource_mnq8o"), SubResource("Resource_iwqi7"), SubResource("Resource_ib6ym"), SubResource("Resource_wmfj2"), SubResource("Resource_ap7aa"), SubResource("Resource_5y1la"), SubResource("Resource_sj2uc")])
+evolutions = Array[ExtResource("4_ov4qy")]([SubResource("Resource_xtlr2")])

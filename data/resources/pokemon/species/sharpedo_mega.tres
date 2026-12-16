@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdqdtngkh33fr"]
+
+[ext_resource type="Texture2D" uid="uid://c7xgx68ae4xi8" path="res://graphics/pokemon/sharpedo/mega/back.png" id="1_ajlpt"]
+[ext_resource type="Texture2D" uid="uid://dqukn8ngrx7jv" path="res://graphics/pokemon/sharpedo/mega/back_shiny.png" id="2_l63p2"]
+[ext_resource type="AudioStream" uid="uid://dftdnn2f5jod2" path="res://sfx/se/cries/sharpedo_mega.wav" id="3_u6wcc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_012rj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uvdpw"]
+[ext_resource type="Texture2D" uid="uid://c3t218arpmor2" path="res://graphics/pokemon/sharpedo/mega/front.png" id="6_k838n"]
+[ext_resource type="Texture2D" uid="uid://ceje3pvju56ig" path="res://graphics/pokemon/sharpedo/mega/front_shiny.png" id="7_e23by"]
+[ext_resource type="Texture2D" uid="uid://bgpcjr4f51e4l" path="res://graphics/pokemon/sharpedo/mega/icon.png" id="8_cnfnt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kihx5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_26tnt"]
+
+[sub_resource type="Resource" id="Resource_qyamm"]
+script = ExtResource("5_uvdpw")
+metodo = 14
+especieDestino = 936
+item = 322
+
+[sub_resource type="Resource" id="Resource_bift6"]
+script = ExtResource("5_uvdpw")
+metodo = 5
+especieDestino = 319
+
+[sub_resource type="Resource" id="Resource_mvjae"]
+script = ExtResource("5_uvdpw")
+metodo = 7
+especieDestino = 319
+
+[sub_resource type="Resource" id="Resource_voajp"]
+script = ExtResource("9_kihx5")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_06n55"]
+script = ExtResource("9_kihx5")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_8ohxt"]
+script = ExtResource("9_kihx5")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_5kfy5"]
+script = ExtResource("9_kihx5")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_geoel"]
+script = ExtResource("9_kihx5")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t40p7"]
+script = ExtResource("9_kihx5")
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_w3g6s"]
+script = ExtResource("9_kihx5")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_jmtey"]
+script = ExtResource("9_kihx5")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_fmbiv"]
+script = ExtResource("9_kihx5")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_tx4r5"]
+script = ExtResource("9_kihx5")
+nivel = 20
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_qhif6"]
+script = ExtResource("9_kihx5")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_hv8fq"]
+script = ExtResource("9_kihx5")
+nivel = 28
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_a21pu"]
+script = ExtResource("9_kihx5")
+nivel = 34
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_yh8kf"]
+script = ExtResource("9_kihx5")
+nivel = 40
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_qp3a2"]
+script = ExtResource("9_kihx5")
+nivel = 46
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_gm3wy"]
+script = ExtResource("9_kihx5")
+nivel = 52
+moveID = 36
+
+[resource]
+script = ExtResource("10_26tnt")
+id = 936
+baseHP = 70
+baseAttack = 140
+baseDefense = 70
+baseSpeed = 105
+baseSpAttack = 110
+baseSpDefense = 65
+types = Array[int]([12, 18])
+catchRate = 60
+expYield = 196
+evYieldAttack = 2
+itemRare = 399
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([173, 173, 173])
+categoryName = "Brutal"
+speciesName = "Sharpedo"
+cryID = ExtResource("3_u6wcc")
+natDexNum = 319
+height = 2.5
+weight = 130.3
+description = "The yellow patterns it bears are old scars.
+The energy from Mega Evolution runs
+through them, causing it sharp pain and
+suffering."
+bodyColor = 1
+frontNormal = ExtResource("6_k838n")
+frontShiny = ExtResource("7_e23by")
+backNormal = ExtResource("1_ajlpt")
+backShiny = ExtResource("2_l63p2")
+icon = ExtResource("8_cnfnt")
+backPicYOffset = 3
+enemyMonElevation = 1
+levelUpLearnset = Array[ExtResource("9_kihx5")]([SubResource("Resource_voajp"), SubResource("Resource_06n55"), SubResource("Resource_8ohxt"), SubResource("Resource_5kfy5"), SubResource("Resource_geoel"), SubResource("Resource_t40p7"), SubResource("Resource_w3g6s"), SubResource("Resource_jmtey"), SubResource("Resource_fmbiv"), SubResource("Resource_tx4r5"), SubResource("Resource_qhif6"), SubResource("Resource_hv8fq"), SubResource("Resource_a21pu"), SubResource("Resource_yh8kf"), SubResource("Resource_qp3a2"), SubResource("Resource_gm3wy")])
+formSpeciesIDTable = Array[int]([319, 936])
+formChangeTable = Array[ExtResource("5_uvdpw")]([SubResource("Resource_qyamm"), SubResource("Resource_bift6"), SubResource("Resource_mvjae")])
+isMegaEvolution = true

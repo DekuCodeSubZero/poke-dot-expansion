@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlfp363ecjhy"]
+
+[ext_resource type="Texture2D" uid="uid://cwiia46yh32xc" path="res://graphics/pokemon/ting_lu/back.png" id="1_nyvk0"]
+[ext_resource type="Texture2D" uid="uid://cvj6wy4t2cpuy" path="res://graphics/pokemon/ting_lu/back_shiny.png" id="2_5jhsh"]
+[ext_resource type="AudioStream" uid="uid://bwjp701g0oc28" path="res://sfx/se/cries/ting_lu.wav" id="3_mgeis"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yh0yt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ki5we"]
+[ext_resource type="Texture2D" uid="uid://b7p1aera26k2n" path="res://graphics/pokemon/ting_lu/front.png" id="6_uqme1"]
+[ext_resource type="Texture2D" uid="uid://ba1wg0vtumk0q" path="res://graphics/pokemon/ting_lu/front_shiny.png" id="7_8v35l"]
+[ext_resource type="Texture2D" uid="uid://bdkaw8h4o6xex" path="res://graphics/pokemon/ting_lu/icon.png" id="8_hvkxs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6xain"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1f0po"]
+
+[sub_resource type="Resource" id="Resource_auhv4"]
+script = ExtResource("9_6xain")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_cruue"]
+script = ExtResource("9_6xain")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_36vux"]
+script = ExtResource("9_6xain")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_73foo"]
+script = ExtResource("9_6xain")
+nivel = 5
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_stolx"]
+script = ExtResource("9_6xain")
+nivel = 10
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_4eqqw"]
+script = ExtResource("9_6xain")
+nivel = 15
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_d3c0k"]
+script = ExtResource("9_6xain")
+nivel = 20
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_g03ax"]
+script = ExtResource("9_6xain")
+nivel = 25
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_ujnej"]
+script = ExtResource("9_6xain")
+nivel = 30
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_83kca"]
+script = ExtResource("9_6xain")
+nivel = 35
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_st5ha"]
+script = ExtResource("9_6xain")
+nivel = 40
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_tgrnj"]
+script = ExtResource("9_6xain")
+nivel = 45
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_86rr3"]
+script = ExtResource("9_6xain")
+nivel = 50
+moveID = 803
+
+[sub_resource type="Resource" id="Resource_4vtxj"]
+script = ExtResource("9_6xain")
+nivel = 55
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_8yiv7"]
+script = ExtResource("9_6xain")
+nivel = 60
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_qfaca"]
+script = ExtResource("9_6xain")
+nivel = 65
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_k6a5l"]
+script = ExtResource("9_6xain")
+nivel = 70
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_30d2s"]
+script = ExtResource("9_6xain")
+nivel = 75
+moveID = 90
+
+[resource]
+script = ExtResource("10_1f0po")
+id = 1396
+baseHP = 155
+baseAttack = 110
+baseDefense = 125
+baseSpeed = 45
+baseSpAttack = 55
+baseSpDefense = 80
+types = Array[int]([18, 5])
+catchRate = 6
+expYield = 285
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([284, 0, 0])
+categoryName = "Ruinous"
+speciesName = "Ting-Lu"
+cryID = ExtResource("3_mgeis")
+natDexNum = 1396
+height = 2.7
+weight = 699.7
+description = "It slowly brings its exceedingly
+heavy head down upon the ground,
+splitting the earth open with huge
+fissures that run over 160 feet deep."
+bodyColor = 5
+frontNormal = ExtResource("6_uqme1")
+frontShiny = ExtResource("7_8v35l")
+backNormal = ExtResource("1_nyvk0")
+backShiny = ExtResource("2_5jhsh")
+icon = ExtResource("8_hvkxs")
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_6xain")]([SubResource("Resource_auhv4"), SubResource("Resource_cruue"), SubResource("Resource_36vux"), SubResource("Resource_73foo"), SubResource("Resource_stolx"), SubResource("Resource_4eqqw"), SubResource("Resource_d3c0k"), SubResource("Resource_g03ax"), SubResource("Resource_ujnej"), SubResource("Resource_83kca"), SubResource("Resource_st5ha"), SubResource("Resource_tgrnj"), SubResource("Resource_86rr3"), SubResource("Resource_4vtxj"), SubResource("Resource_8yiv7"), SubResource("Resource_qfaca"), SubResource("Resource_k6a5l"), SubResource("Resource_30d2s")])
+isSubLegendary = true

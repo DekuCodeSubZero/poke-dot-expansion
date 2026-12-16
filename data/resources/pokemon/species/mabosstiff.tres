@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dlxdbiora3tjx"]
+
+[ext_resource type="Texture2D" uid="uid://4ano4gyxw2p" path="res://graphics/pokemon/mabosstiff/back.png" id="1_m608n"]
+[ext_resource type="Texture2D" uid="uid://cc81dfr87cc3i" path="res://graphics/pokemon/mabosstiff/back_shiny.png" id="2_huhhg"]
+[ext_resource type="AudioStream" uid="uid://cnw71nvpu8seb" path="res://sfx/se/cries/mabosstiff.wav" id="3_om8kf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ne5nu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iv1ck"]
+[ext_resource type="Texture2D" uid="uid://dnu1ak380voll" path="res://graphics/pokemon/mabosstiff/front.png" id="6_h1hnp"]
+[ext_resource type="Texture2D" uid="uid://ckwj3na4ntb4c" path="res://graphics/pokemon/mabosstiff/front_shiny.png" id="7_8iimc"]
+[ext_resource type="Texture2D" uid="uid://bqgvbcwdhniyj" path="res://graphics/pokemon/mabosstiff/icon.png" id="8_3f82w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b4ree"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j4hqg"]
+
+[sub_resource type="Resource" id="Resource_1x3em"]
+script = ExtResource("9_b4ree")
+nivel = 0
+moveID = 820
+
+[sub_resource type="Resource" id="Resource_ecbwl"]
+script = ExtResource("9_b4ree")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_oq6x5"]
+script = ExtResource("9_b4ree")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_kqvhf"]
+script = ExtResource("9_b4ree")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_lrfu4"]
+script = ExtResource("9_b4ree")
+nivel = 4
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_2tin2"]
+script = ExtResource("9_b4ree")
+nivel = 7
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_olxtn"]
+script = ExtResource("9_b4ree")
+nivel = 10
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_8p3bp"]
+script = ExtResource("9_b4ree")
+nivel = 14
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1djrx"]
+script = ExtResource("9_b4ree")
+nivel = 18
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_ddjsh"]
+script = ExtResource("9_b4ree")
+nivel = 22
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_p13x8"]
+script = ExtResource("9_b4ree")
+nivel = 26
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_5ld6q"]
+script = ExtResource("9_b4ree")
+nivel = 34
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_mg1eh"]
+script = ExtResource("9_b4ree")
+nivel = 39
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_uigvh"]
+script = ExtResource("9_b4ree")
+nivel = 43
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_v11nj"]
+script = ExtResource("9_b4ree")
+nivel = 48
+moveID = 692
+
+[sub_resource type="Resource" id="Resource_e371w"]
+script = ExtResource("9_b4ree")
+nivel = 55
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_4csst"]
+script = ExtResource("9_b4ree")
+nivel = 60
+moveID = 200
+
+[resource]
+script = ExtResource("10_j4hqg")
+id = 1331
+baseHP = 80
+baseAttack = 120
+baseDefense = 90
+baseSpeed = 85
+baseSpAttack = 60
+baseSpDefense = 70
+types = Array[int]([18, 18])
+catchRate = 75
+expYield = 177
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 275, 198])
+categoryName = "Boss"
+speciesName = "Mabosstiff"
+cryID = ExtResource("3_om8kf")
+natDexNum = 1331
+height = 1.1
+weight = 61.0
+description = "Mabosstiff loves playing with
+children. Though usually gentle, it
+takes on an intimidating look when
+protecting its family."
+bodyColor = 7
+frontNormal = ExtResource("6_h1hnp")
+frontShiny = ExtResource("7_8iimc")
+backNormal = ExtResource("1_m608n")
+backShiny = ExtResource("2_huhhg")
+icon = ExtResource("8_3f82w")
+frontPicYOffset = 5
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_b4ree")]([SubResource("Resource_1x3em"), SubResource("Resource_ecbwl"), SubResource("Resource_oq6x5"), SubResource("Resource_kqvhf"), SubResource("Resource_lrfu4"), SubResource("Resource_2tin2"), SubResource("Resource_olxtn"), SubResource("Resource_8p3bp"), SubResource("Resource_1djrx"), SubResource("Resource_ddjsh"), SubResource("Resource_p13x8"), SubResource("Resource_5ld6q"), SubResource("Resource_mg1eh"), SubResource("Resource_uigvh"), SubResource("Resource_v11nj"), SubResource("Resource_e371w"), SubResource("Resource_4csst")])

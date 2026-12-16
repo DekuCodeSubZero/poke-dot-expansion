@@ -1,0 +1,101 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://be6ugj40w1rwf"]
+
+[ext_resource type="Texture2D" uid="uid://d0xfy2roveugj" path="res://graphics/pokemon/gastrodon/back.png" id="1_8vfxb"]
+[ext_resource type="Texture2D" uid="uid://bossto8bo710y" path="res://graphics/pokemon/gastrodon/back_shiny.png" id="2_26wad"]
+[ext_resource type="AudioStream" uid="uid://cfk0e4dwk2b3c" path="res://sfx/se/cries/gastrodon.wav" id="3_awc0d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_33w8h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uleta"]
+[ext_resource type="Texture2D" uid="uid://dnughqscyweiw" path="res://graphics/pokemon/gastrodon/front.png" id="6_cdqjt"]
+[ext_resource type="Texture2D" uid="uid://bp1cbtl23iuy0" path="res://graphics/pokemon/gastrodon/front_shiny.png" id="7_a3xym"]
+[ext_resource type="Texture2D" uid="uid://b46ev1o4eb3gw" path="res://graphics/pokemon/gastrodon/icon.png" id="8_t2mmu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lvxw7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sag8v"]
+
+[sub_resource type="Resource" id="Resource_3fojy"]
+script = ExtResource("9_lvxw7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_3j5lh"]
+script = ExtResource("9_lvxw7")
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_2335b"]
+script = ExtResource("9_lvxw7")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_eil8u"]
+script = ExtResource("9_lvxw7")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_6pd7o"]
+script = ExtResource("9_lvxw7")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_xy3rj"]
+script = ExtResource("9_lvxw7")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_h2da4"]
+script = ExtResource("9_lvxw7")
+nivel = 25
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_r6w3g"]
+script = ExtResource("9_lvxw7")
+nivel = 33
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_1nss4"]
+script = ExtResource("9_lvxw7")
+nivel = 39
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_e1fpo"]
+script = ExtResource("9_lvxw7")
+nivel = 46
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_d4fp1"]
+script = ExtResource("9_lvxw7")
+nivel = 53
+moveID = 262
+
+[resource]
+script = ExtResource("10_sag8v")
+id = 423
+baseHP = 111
+baseAttack = 83
+baseDefense = 68
+baseSpeed = 39
+baseSpAttack = 92
+baseSpDefense = 82
+types = Array[int]([12, 5])
+catchRate = 75
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 11])
+abilities = Array[int]([60, 114, 159])
+categoryName = "Sea Slug"
+speciesName = "Gastrodon"
+cryID = ExtResource("3_awc0d")
+natDexNum = 423
+height = 0.9
+weight = 29.9
+description = "It appears on shallow-water beaches to
+eat sand for nourishment. Should one
+Gastrodon encounter another of a
+different color, a fierce battle will ensue."
+bodyColor = 6
+frontNormal = ExtResource("6_cdqjt")
+frontShiny = ExtResource("7_a3xym")
+backNormal = ExtResource("1_8vfxb")
+backShiny = ExtResource("2_26wad")
+icon = ExtResource("8_t2mmu")
+frontPicYOffset = 8
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_lvxw7")]([SubResource("Resource_3fojy"), SubResource("Resource_3j5lh"), SubResource("Resource_2335b"), SubResource("Resource_eil8u"), SubResource("Resource_6pd7o"), SubResource("Resource_xy3rj"), SubResource("Resource_h2da4"), SubResource("Resource_r6w3g"), SubResource("Resource_1nss4"), SubResource("Resource_e1fpo"), SubResource("Resource_d4fp1")])
+formSpeciesIDTable = Array[int]([423, 1063])

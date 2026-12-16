@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://wwomy4fpsfy1"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_uuf4j"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7rdfb"]
+
+[sub_resource type="Resource" id="Resource_nk5qv"]
+script = ExtResource("1_uuf4j")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_7rdfb")
+id = 229
+moveName = "Rapid Spin"
+description = "Spins to remove traps
+and raise Speed."
+effect = 269
+type = 1
+power = 50
+pp = 40
+makesContact = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_uuf4j")]([SubResource("Resource_nk5qv")])

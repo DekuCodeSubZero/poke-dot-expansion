@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bag7pj21x6duh"]
+
+[ext_resource type="Texture2D" uid="uid://duk2s3ul5wrj8" path="res://graphics/pokemon/golduck/back.png" id="1_em8fg"]
+[ext_resource type="Texture2D" uid="uid://cudah0ow4xt1w" path="res://graphics/pokemon/golduck/back_shiny.png" id="2_56frf"]
+[ext_resource type="AudioStream" uid="uid://cytady2qyrjfc" path="res://sfx/se/cries/golduck.wav" id="3_sp0up"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4rfr1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i1sax"]
+[ext_resource type="Texture2D" uid="uid://cyj7t4a5fpiqb" path="res://graphics/pokemon/golduck/front.png" id="6_twg0y"]
+[ext_resource type="Texture2D" uid="uid://cr3g3auupt6mj" path="res://graphics/pokemon/golduck/front_shiny.png" id="7_qoa13"]
+[ext_resource type="Texture2D" uid="uid://c4py5w0hpcfyn" path="res://graphics/pokemon/golduck/icon.png" id="8_7eyo1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k1qdv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gw836"]
+
+[sub_resource type="Resource" id="Resource_lgwqk"]
+script = ExtResource("9_k1qdv")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_83l8a"]
+script = ExtResource("9_k1qdv")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_5782x"]
+script = ExtResource("9_k1qdv")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_kgdac"]
+script = ExtResource("9_k1qdv")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_kgn62"]
+script = ExtResource("9_k1qdv")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_ut3a8"]
+script = ExtResource("9_k1qdv")
+nivel = 9
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_hr2q8"]
+script = ExtResource("9_k1qdv")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_1pyj0"]
+script = ExtResource("9_k1qdv")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_i5mty"]
+script = ExtResource("9_k1qdv")
+nivel = 18
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_t2n0a"]
+script = ExtResource("9_k1qdv")
+nivel = 21
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_c0f0b"]
+script = ExtResource("9_k1qdv")
+nivel = 24
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_fky5e"]
+script = ExtResource("9_k1qdv")
+nivel = 27
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_bstul"]
+script = ExtResource("9_k1qdv")
+nivel = 30
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_382k7"]
+script = ExtResource("9_k1qdv")
+nivel = 36
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_fh8ts"]
+script = ExtResource("9_k1qdv")
+nivel = 40
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_wkfc5"]
+script = ExtResource("9_k1qdv")
+nivel = 45
+moveID = 472
+
+[resource]
+script = ExtResource("10_gw836")
+id = 55
+baseHP = 80
+baseAttack = 82
+baseDefense = 78
+baseSpeed = 85
+baseSpDefense = 80
+types = Array[int]([12, 12])
+catchRate = 75
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([6, 13, 33])
+categoryName = "Duck"
+speciesName = "Golduck"
+cryID = ExtResource("3_sp0up")
+natDexNum = 55
+height = 1.7
+weight = 76.6
+description = "A Golduck is an adept swimmer.
+It sometimes joins competitive swimmers
+in training. It uses psychic powers when
+its forehead shimmers with light."
+bodyColor = 1
+frontNormal = ExtResource("6_twg0y")
+frontShiny = ExtResource("7_qoa13")
+backNormal = ExtResource("1_em8fg")
+backShiny = ExtResource("2_56frf")
+icon = ExtResource("8_7eyo1")
+levelUpLearnset = Array[ExtResource("9_k1qdv")]([SubResource("Resource_lgwqk"), SubResource("Resource_83l8a"), SubResource("Resource_5782x"), SubResource("Resource_kgdac"), SubResource("Resource_kgn62"), SubResource("Resource_ut3a8"), SubResource("Resource_hr2q8"), SubResource("Resource_1pyj0"), SubResource("Resource_i5mty"), SubResource("Resource_t2n0a"), SubResource("Resource_c0f0b"), SubResource("Resource_fky5e"), SubResource("Resource_bstul"), SubResource("Resource_382k7"), SubResource("Resource_fh8ts"), SubResource("Resource_wkfc5")])

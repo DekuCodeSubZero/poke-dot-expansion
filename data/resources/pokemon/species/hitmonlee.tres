@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bbcqqemcqmruj"]
+
+[ext_resource type="Texture2D" uid="uid://c6cqbs7vkid3h" path="res://graphics/pokemon/hitmonlee/back.png" id="1_8eokl"]
+[ext_resource type="Texture2D" uid="uid://bjswupc2cha6v" path="res://graphics/pokemon/hitmonlee/back_shiny.png" id="2_nauc6"]
+[ext_resource type="AudioStream" uid="uid://cp8d3yeb3n4hf" path="res://sfx/se/cries/hitmonlee.wav" id="3_sf07a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_l3ay2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0dqo1"]
+[ext_resource type="Texture2D" uid="uid://dki40i3x28aj8" path="res://graphics/pokemon/hitmonlee/front.png" id="6_22se1"]
+[ext_resource type="Texture2D" uid="uid://dhggvub8e7a84" path="res://graphics/pokemon/hitmonlee/front_shiny.png" id="7_q2luw"]
+[ext_resource type="Texture2D" uid="uid://begvqduf6uvpw" path="res://graphics/pokemon/hitmonlee/icon.png" id="8_ib15h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_et8x8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8gw66"]
+
+[sub_resource type="Resource" id="Resource_ed4d8"]
+script = ExtResource("9_et8x8")
+nivel = 0
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_neib6"]
+script = ExtResource("9_et8x8")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_vry81"]
+script = ExtResource("9_et8x8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v5p3a"]
+script = ExtResource("9_et8x8")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_08b4c"]
+script = ExtResource("9_et8x8")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_knfyu"]
+script = ExtResource("9_et8x8")
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_8pbg3"]
+script = ExtResource("9_et8x8")
+nivel = 4
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_ns0sw"]
+script = ExtResource("9_et8x8")
+nivel = 8
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_s68ha"]
+script = ExtResource("9_et8x8")
+nivel = 12
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_8h8yx"]
+script = ExtResource("9_et8x8")
+nivel = 16
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_24qyh"]
+script = ExtResource("9_et8x8")
+nivel = 21
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_kse1j"]
+script = ExtResource("9_et8x8")
+nivel = 24
+moveID = 299
+
+[sub_resource type="Resource" id="Resource_mp2qm"]
+script = ExtResource("9_et8x8")
+nivel = 28
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_v6geg"]
+script = ExtResource("9_et8x8")
+nivel = 32
+moveID = 25
+
+[sub_resource type="Resource" id="Resource_rgfo2"]
+script = ExtResource("9_et8x8")
+nivel = 36
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_y2n3b"]
+script = ExtResource("9_et8x8")
+nivel = 40
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_n10xm"]
+script = ExtResource("9_et8x8")
+nivel = 44
+moveID = 136
+
+[sub_resource type="Resource" id="Resource_ktuq1"]
+script = ExtResource("9_et8x8")
+nivel = 50
+moveID = 781
+
+[resource]
+script = ExtResource("10_8gw66")
+id = 106
+baseHP = 50
+baseAttack = 120
+baseDefense = 53
+baseSpeed = 87
+baseSpAttack = 35
+types = Array[int]([2, 2])
+catchRate = 45
+evYieldAttack = 2
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([7, 120, 84])
+categoryName = "Kicking"
+speciesName = "Hitmonlee"
+cryID = ExtResource("3_sf07a")
+natDexNum = 106
+height = 1.5
+weight = 49.8
+description = "Its legs freely stretch and contract.
+Using these springlike limbs, it bowls over
+foes with devastating kicks. After battle,
+it rubs down its tired legs."
+bodyColor = 5
+frontNormal = ExtResource("6_22se1")
+frontShiny = ExtResource("7_q2luw")
+backNormal = ExtResource("1_8eokl")
+backShiny = ExtResource("2_nauc6")
+icon = ExtResource("8_ib15h")
+levelUpLearnset = Array[ExtResource("9_et8x8")]([SubResource("Resource_ed4d8"), SubResource("Resource_neib6"), SubResource("Resource_vry81"), SubResource("Resource_v5p3a"), SubResource("Resource_08b4c"), SubResource("Resource_knfyu"), SubResource("Resource_8pbg3"), SubResource("Resource_ns0sw"), SubResource("Resource_s68ha"), SubResource("Resource_8h8yx"), SubResource("Resource_24qyh"), SubResource("Resource_kse1j"), SubResource("Resource_mp2qm"), SubResource("Resource_v6geg"), SubResource("Resource_rgfo2"), SubResource("Resource_y2n3b"), SubResource("Resource_n10xm"), SubResource("Resource_ktuq1")])

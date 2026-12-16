@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c81pgwnevesd8"]
+
+[ext_resource type="Texture2D" uid="uid://blwv8346k5048" path="res://graphics/pokemon/trumbeak/back.png" id="1_vmpxg"]
+[ext_resource type="Texture2D" uid="uid://0qtdtsd10sny" path="res://graphics/pokemon/trumbeak/back_shiny.png" id="2_1lf3s"]
+[ext_resource type="AudioStream" uid="uid://d3d6mqbgiho7i" path="res://sfx/se/cries/trumbeak.wav" id="3_lf0t5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b1gf1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dv68a"]
+[ext_resource type="Texture2D" uid="uid://byipxrnrabjc4" path="res://graphics/pokemon/trumbeak/front.png" id="6_cycl5"]
+[ext_resource type="Texture2D" uid="uid://dlxcrnen6ej7n" path="res://graphics/pokemon/trumbeak/front_shiny.png" id="7_lkde4"]
+[ext_resource type="Texture2D" uid="uid://ccxc58jx5df3r" path="res://graphics/pokemon/trumbeak/icon.png" id="8_cymg1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_upr0h"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vtme8"]
+
+[sub_resource type="Resource" id="Resource_rsufm"]
+script = ExtResource("4_b1gf1")
+metodo = 1
+param = 28
+especieDestino = 733
+
+[sub_resource type="Resource" id="Resource_2pxgq"]
+script = ExtResource("9_upr0h")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_x4fj4"]
+script = ExtResource("9_upr0h")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_a1caw"]
+script = ExtResource("9_upr0h")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_hi2qv"]
+script = ExtResource("9_upr0h")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_bnt0k"]
+script = ExtResource("9_upr0h")
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_62bml"]
+script = ExtResource("9_upr0h")
+nivel = 13
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_xasg8"]
+script = ExtResource("9_upr0h")
+nivel = 16
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_v0thn"]
+script = ExtResource("9_upr0h")
+nivel = 21
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_g4mpd"]
+script = ExtResource("9_upr0h")
+nivel = 24
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_0g1ta"]
+script = ExtResource("9_upr0h")
+nivel = 29
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_4csei"]
+script = ExtResource("9_upr0h")
+nivel = 32
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_iwe7q"]
+script = ExtResource("9_upr0h")
+nivel = 37
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_jpd0c"]
+script = ExtResource("9_upr0h")
+nivel = 40
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_fi0ea"]
+script = ExtResource("9_upr0h")
+nivel = 45
+moveID = 304
+
+[resource]
+script = ExtResource("10_vtme8")
+id = 732
+baseHP = 55
+baseAttack = 85
+baseDefense = 50
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([1, 3])
+catchRate = 120
+expYield = 124
+evYieldAttack = 2
+itemRare = 523
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 92, 53])
+categoryName = "Bugle Beak"
+speciesName = "Trumbeak"
+cryID = ExtResource("3_lf0t5")
+natDexNum = 732
+height = 0.6
+weight = 14.8
+description = "By bending its beak, it can produce a
+variety of calls and brand itself a noisy
+nuisance for its neighbors. It eats
+berries and stores their seeds in its beak."
+bodyColor = 4
+frontNormal = ExtResource("6_cycl5")
+frontShiny = ExtResource("7_lkde4")
+backNormal = ExtResource("1_vmpxg")
+backShiny = ExtResource("2_1lf3s")
+icon = ExtResource("8_cymg1")
+frontPicYOffset = 4
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_upr0h")]([SubResource("Resource_2pxgq"), SubResource("Resource_x4fj4"), SubResource("Resource_a1caw"), SubResource("Resource_hi2qv"), SubResource("Resource_bnt0k"), SubResource("Resource_62bml"), SubResource("Resource_xasg8"), SubResource("Resource_v0thn"), SubResource("Resource_g4mpd"), SubResource("Resource_0g1ta"), SubResource("Resource_4csei"), SubResource("Resource_iwe7q"), SubResource("Resource_jpd0c"), SubResource("Resource_fi0ea")])
+evolutions = Array[ExtResource("4_b1gf1")]([SubResource("Resource_rsufm")])

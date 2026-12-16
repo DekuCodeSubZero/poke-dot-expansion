@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cm01x4isajo7l"]
+
+[ext_resource type="Texture2D" uid="uid://gpmne0p7ql6p" path="res://graphics/pokemon/ambipom/back.png" id="1_a5j2l"]
+[ext_resource type="Texture2D" uid="uid://61j1j2eh3svt" path="res://graphics/pokemon/ambipom/back_shiny.png" id="2_826ky"]
+[ext_resource type="AudioStream" uid="uid://bkrue8pgmq4oe" path="res://sfx/se/cries/ambipom.wav" id="3_dnr4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s0q43"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pkop1"]
+[ext_resource type="Texture2D" uid="uid://6xkquagc6bmx" path="res://graphics/pokemon/ambipom/front.png" id="6_hfq4o"]
+[ext_resource type="Texture2D" uid="uid://dokp32hwrxm4t" path="res://graphics/pokemon/ambipom/front_shiny.png" id="7_f8dwc"]
+[ext_resource type="Texture2D" uid="uid://dcddp4c7u3g2i" path="res://graphics/pokemon/ambipom/icon.png" id="8_s6yr1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i5ata"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5ffaw"]
+
+[sub_resource type="Resource" id="Resource_p8w57"]
+script = ExtResource("9_i5ata")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_rluxv"]
+script = ExtResource("9_i5ata")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_71mia"]
+script = ExtResource("9_i5ata")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_384u0"]
+script = ExtResource("9_i5ata")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_nre43"]
+script = ExtResource("9_i5ata")
+nivel = 11
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_oegjc"]
+script = ExtResource("9_i5ata")
+nivel = 15
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_iqhsn"]
+script = ExtResource("9_i5ata")
+nivel = 18
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_2pmeh"]
+script = ExtResource("9_i5ata")
+nivel = 22
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_5ein3"]
+script = ExtResource("9_i5ata")
+nivel = 25
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_su0w8"]
+script = ExtResource("9_i5ata")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_fio75"]
+script = ExtResource("9_i5ata")
+nivel = 32
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_c2mcp"]
+script = ExtResource("9_i5ata")
+nivel = 36
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_2veaj"]
+script = ExtResource("9_i5ata")
+nivel = 39
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_q8xfr"]
+script = ExtResource("9_i5ata")
+nivel = 43
+moveID = 387
+
+[resource]
+script = ExtResource("10_5ffaw")
+id = 424
+baseHP = 75
+baseAttack = 100
+baseDefense = 66
+baseSpeed = 115
+baseSpAttack = 60
+baseSpDefense = 66
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+friendship = 100
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([101, 53, 92])
+categoryName = "Long Tail"
+speciesName = "Ambipom"
+cryID = ExtResource("3_dnr4e")
+natDexNum = 424
+height = 1.2
+weight = 20.3
+description = "They live on large trees. Split into two,
+the tails are so adept at handling and
+doing things, Ambipom rarely uses
+its hands now."
+bodyColor = 6
+frontNormal = ExtResource("6_hfq4o")
+frontShiny = ExtResource("7_f8dwc")
+backNormal = ExtResource("1_a5j2l")
+backShiny = ExtResource("2_826ky")
+icon = ExtResource("8_s6yr1")
+frontPicYOffset = 1
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_i5ata")]([SubResource("Resource_p8w57"), SubResource("Resource_rluxv"), SubResource("Resource_71mia"), SubResource("Resource_384u0"), SubResource("Resource_nre43"), SubResource("Resource_oegjc"), SubResource("Resource_iqhsn"), SubResource("Resource_2pmeh"), SubResource("Resource_5ein3"), SubResource("Resource_su0w8"), SubResource("Resource_fio75"), SubResource("Resource_c2mcp"), SubResource("Resource_2veaj"), SubResource("Resource_q8xfr")])

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ch4baem8jy6nk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_n3n3d"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0sp0w"]
+
+[sub_resource type="Resource" id="Resource_ia081"]
+script = ExtResource("1_n3n3d")
+moveEffect = 50
+chance = 100
+
+[resource]
+script = ExtResource("2_0sp0w")
+id = 792
+moveName = "Salt Cure"
+description = "Hurts foe every turn. Double
+damage to Steel and Water."
+type = 6
+power = 40
+pp = 15
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_n3n3d")]([SubResource("Resource_ia081")])

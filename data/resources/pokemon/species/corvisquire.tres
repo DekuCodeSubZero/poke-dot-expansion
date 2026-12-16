@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ghvbtnkn005v"]
+
+[ext_resource type="Texture2D" uid="uid://on7agu7quof8" path="res://graphics/pokemon/corvisquire/back.png" id="1_k2p5b"]
+[ext_resource type="Texture2D" uid="uid://b0enjm6ovfqfn" path="res://graphics/pokemon/corvisquire/back_shiny.png" id="2_ast3v"]
+[ext_resource type="AudioStream" uid="uid://r5jjh68jfjro" path="res://sfx/se/cries/corvisquire.wav" id="3_fexov"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0qw8j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qsq7c"]
+[ext_resource type="Texture2D" uid="uid://mk4bq5jsuj54" path="res://graphics/pokemon/corvisquire/front.png" id="6_w6oqx"]
+[ext_resource type="Texture2D" uid="uid://c7epci7gwhwji" path="res://graphics/pokemon/corvisquire/front_shiny.png" id="7_vnb4n"]
+[ext_resource type="Texture2D" uid="uid://bbcj1snrykmqm" path="res://graphics/pokemon/corvisquire/icon.png" id="8_j8e8n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1mk8t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rdnck"]
+
+[sub_resource type="Resource" id="Resource_2onqe"]
+script = ExtResource("4_0qw8j")
+metodo = 1
+param = 38
+especieDestino = 823
+
+[sub_resource type="Resource" id="Resource_sfon0"]
+script = ExtResource("9_1mk8t")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ethl6"]
+script = ExtResource("9_1mk8t")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_scgjq"]
+script = ExtResource("9_1mk8t")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_cyhap"]
+script = ExtResource("9_1mk8t")
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_xb8iv"]
+script = ExtResource("9_1mk8t")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_r7u8h"]
+script = ExtResource("9_1mk8t")
+nivel = 16
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_loqla"]
+script = ExtResource("9_1mk8t")
+nivel = 22
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_xu3s1"]
+script = ExtResource("9_1mk8t")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_40nb3"]
+script = ExtResource("9_1mk8t")
+nivel = 34
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_qil10"]
+script = ExtResource("9_1mk8t")
+nivel = 40
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_3uxpu"]
+script = ExtResource("9_1mk8t")
+nivel = 46
+moveID = 413
+
+[resource]
+script = ExtResource("10_rdnck")
+id = 822
+baseHP = 68
+baseAttack = 67
+baseDefense = 55
+baseSpeed = 77
+baseSpAttack = 43
+baseSpDefense = 55
+types = Array[int]([3, 3])
+catchRate = 120
+expYield = 128
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 127, 145])
+categoryName = "Raven"
+speciesName = "Corvisquire"
+cryID = ExtResource("3_fexov")
+natDexNum = 822
+height = 0.8
+weight = 16.0
+description = "Smart enough to use tools in battle,
+these Pokémon have been seen picking up
+rocks and flinging them or using ropes
+to wrap up enemies."
+bodyColor = 1
+frontNormal = ExtResource("6_w6oqx")
+frontShiny = ExtResource("7_vnb4n")
+backNormal = ExtResource("1_k2p5b")
+backShiny = ExtResource("2_ast3v")
+icon = ExtResource("8_j8e8n")
+frontPicYOffset = 5
+backPicYOffset = 9
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_1mk8t")]([SubResource("Resource_sfon0"), SubResource("Resource_ethl6"), SubResource("Resource_scgjq"), SubResource("Resource_cyhap"), SubResource("Resource_xb8iv"), SubResource("Resource_r7u8h"), SubResource("Resource_loqla"), SubResource("Resource_xu3s1"), SubResource("Resource_40nb3"), SubResource("Resource_qil10"), SubResource("Resource_3uxpu")])
+evolutions = Array[ExtResource("4_0qw8j")]([SubResource("Resource_2onqe")])

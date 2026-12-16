@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ckqjv1t0okftu"]
+
+[ext_resource type="Texture2D" uid="uid://b25st1jfm2xr1" path="res://graphics/pokemon/froakie/back.png" id="1_n0rmn"]
+[ext_resource type="Texture2D" uid="uid://dgpjo8uwcly8u" path="res://graphics/pokemon/froakie/back_shiny.png" id="2_rci3t"]
+[ext_resource type="AudioStream" uid="uid://c3215n4xcyrlh" path="res://sfx/se/cries/froakie.wav" id="3_q7h0w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cvnpr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d0yry"]
+[ext_resource type="Texture2D" uid="uid://c57prde1n0cn2" path="res://graphics/pokemon/froakie/front.png" id="6_sug5s"]
+[ext_resource type="Texture2D" uid="uid://d2xck27ihgn7y" path="res://graphics/pokemon/froakie/front_shiny.png" id="7_e303k"]
+[ext_resource type="Texture2D" uid="uid://e604a5kwcsud" path="res://graphics/pokemon/froakie/icon.png" id="8_v3apw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sjb4b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5luct"]
+
+[sub_resource type="Resource" id="Resource_gm1km"]
+script = ExtResource("4_cvnpr")
+metodo = 1
+param = 16
+especieDestino = 657
+
+[sub_resource type="Resource" id="Resource_vaj5c"]
+script = ExtResource("9_sjb4b")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_qocbg"]
+script = ExtResource("9_sjb4b")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_67pic"]
+script = ExtResource("9_sjb4b")
+nivel = 5
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ofn6e"]
+script = ExtResource("9_sjb4b")
+nivel = 8
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_hep28"]
+script = ExtResource("9_sjb4b")
+nivel = 10
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_lk21s"]
+script = ExtResource("9_sjb4b")
+nivel = 14
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_qkni8"]
+script = ExtResource("9_sjb4b")
+nivel = 18
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_37axr"]
+script = ExtResource("9_sjb4b")
+nivel = 21
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_smhb5"]
+script = ExtResource("9_sjb4b")
+nivel = 25
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_labvq"]
+script = ExtResource("9_sjb4b")
+nivel = 29
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_pt8a5"]
+script = ExtResource("9_sjb4b")
+nivel = 35
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_gwhbc"]
+script = ExtResource("9_sjb4b")
+nivel = 39
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_ewtgj"]
+script = ExtResource("9_sjb4b")
+nivel = 43
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_vmfqc"]
+script = ExtResource("9_sjb4b")
+nivel = 48
+moveID = 56
+
+[resource]
+script = ExtResource("10_5luct")
+id = 656
+baseHP = 41
+baseAttack = 56
+baseDefense = 40
+baseSpeed = 71
+baseSpAttack = 62
+baseSpDefense = 44
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 63
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([67, 0, 168])
+categoryName = "Bubble Frog"
+speciesName = "Froakie"
+cryID = ExtResource("3_q7h0w")
+natDexNum = 656
+height = 0.3
+weight = 7.0
+description = "It protects its skin by covering its body
+in bubbles it secretes from its chest and
+back. Beneath its happy-go-lucky air, it
+keeps a watchful eye on its surroundings."
+bodyColor = 1
+frontNormal = ExtResource("6_sug5s")
+frontShiny = ExtResource("7_e303k")
+backNormal = ExtResource("1_n0rmn")
+backShiny = ExtResource("2_rci3t")
+icon = ExtResource("8_v3apw")
+frontPicYOffset = 12
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_sjb4b")]([SubResource("Resource_vaj5c"), SubResource("Resource_qocbg"), SubResource("Resource_67pic"), SubResource("Resource_ofn6e"), SubResource("Resource_hep28"), SubResource("Resource_lk21s"), SubResource("Resource_qkni8"), SubResource("Resource_37axr"), SubResource("Resource_smhb5"), SubResource("Resource_labvq"), SubResource("Resource_pt8a5"), SubResource("Resource_gwhbc"), SubResource("Resource_ewtgj"), SubResource("Resource_vmfqc")])
+evolutions = Array[ExtResource("4_cvnpr")]([SubResource("Resource_gm1km")])

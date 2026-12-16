@@ -1,0 +1,104 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqoj4apkeddg6"]
+
+[ext_resource type="Texture2D" uid="uid://c0tslc8yks1v0" path="res://graphics/pokemon/arrokuda/back.png" id="1_3p6yv"]
+[ext_resource type="Texture2D" uid="uid://btcr6ubj8qiey" path="res://graphics/pokemon/arrokuda/back_shiny.png" id="2_i55w4"]
+[ext_resource type="AudioStream" uid="uid://dc3srnmsnr3ui" path="res://sfx/se/cries/arrokuda.wav" id="3_80qvk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0iale"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lpvx1"]
+[ext_resource type="Texture2D" uid="uid://dtvcgdhkatsvw" path="res://graphics/pokemon/arrokuda/front.png" id="6_xr4l1"]
+[ext_resource type="Texture2D" uid="uid://dp2qr0rukcwq5" path="res://graphics/pokemon/arrokuda/front_shiny.png" id="7_syrvr"]
+[ext_resource type="Texture2D" uid="uid://cudgy5a2fkisf" path="res://graphics/pokemon/arrokuda/icon.png" id="8_v6usr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_03bw5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3m8nn"]
+
+[sub_resource type="Resource" id="Resource_jfrvr"]
+script = ExtResource("4_0iale")
+metodo = 1
+param = 26
+especieDestino = 847
+
+[sub_resource type="Resource" id="Resource_m8ekt"]
+script = ExtResource("9_03bw5")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_dsooy"]
+script = ExtResource("9_03bw5")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_6mi1s"]
+script = ExtResource("9_03bw5")
+nivel = 6
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_shwsb"]
+script = ExtResource("9_03bw5")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ndgd7"]
+script = ExtResource("9_03bw5")
+nivel = 18
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_cwfaa"]
+script = ExtResource("9_03bw5")
+nivel = 24
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_w5ak5"]
+script = ExtResource("9_03bw5")
+nivel = 30
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_3n7u5"]
+script = ExtResource("9_03bw5")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_xr03v"]
+script = ExtResource("9_03bw5")
+nivel = 42
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_fwuiy"]
+script = ExtResource("9_03bw5")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_3m8nn")
+id = 846
+baseHP = 41
+baseAttack = 63
+baseDefense = 40
+baseSpeed = 66
+baseSpAttack = 40
+baseSpDefense = 30
+types = Array[int]([12, 12])
+expYield = 56
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 0, 239])
+categoryName = "Rush"
+speciesName = "Arrokuda"
+cryID = ExtResource("3_80qvk")
+natDexNum = 846
+height = 0.5
+weight = 1.0
+description = "If it sees any movement around it, this
+Pokémon charges for it straightaway,
+leading with its sharply pointed jaw.
+It's very proud of that jaw."
+bodyColor = 5
+frontNormal = ExtResource("6_xr4l1")
+frontShiny = ExtResource("7_syrvr")
+backNormal = ExtResource("1_3p6yv")
+backShiny = ExtResource("2_i55w4")
+icon = ExtResource("8_v6usr")
+frontPicYOffset = 17
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_03bw5")]([SubResource("Resource_m8ekt"), SubResource("Resource_dsooy"), SubResource("Resource_6mi1s"), SubResource("Resource_shwsb"), SubResource("Resource_ndgd7"), SubResource("Resource_cwfaa"), SubResource("Resource_w5ak5"), SubResource("Resource_3n7u5"), SubResource("Resource_xr03v"), SubResource("Resource_fwuiy")])
+evolutions = Array[ExtResource("4_0iale")]([SubResource("Resource_jfrvr")])

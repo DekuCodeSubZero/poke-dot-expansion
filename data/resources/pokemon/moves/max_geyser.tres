@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bq103efcao8k1"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0dolu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hn81u"]
+
+[sub_resource type="Resource" id="Resource_dbt5h"]
+script = ExtResource("1_0dolu")
+moveEffect = 149
+
+[resource]
+script = ExtResource("2_hn81u")
+id = 894
+moveName = "Max Geyser"
+description = "Water Dynamax attack.
+Summons rain."
+effect = 255
+type = 12
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_0dolu")]([SubResource("Resource_dbt5h")])

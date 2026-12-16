@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xdjucksh8vva"]
+
+[ext_resource type="Texture2D" uid="uid://c2g24kteuxpag" path="res://graphics/pokemon/pikipek/back.png" id="1_at80x"]
+[ext_resource type="Texture2D" uid="uid://dnpj3g3pnyrhu" path="res://graphics/pokemon/pikipek/back_shiny.png" id="2_lhtkp"]
+[ext_resource type="AudioStream" uid="uid://cp5wa1v5u08fg" path="res://sfx/se/cries/pikipek.wav" id="3_vf73j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_l3xqn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0u02u"]
+[ext_resource type="Texture2D" uid="uid://bobne3sxi24a2" path="res://graphics/pokemon/pikipek/front.png" id="6_i5iyw"]
+[ext_resource type="Texture2D" uid="uid://ckiv0gdntxhig" path="res://graphics/pokemon/pikipek/front_shiny.png" id="7_01n0x"]
+[ext_resource type="Texture2D" uid="uid://btqmoscjoujiy" path="res://graphics/pokemon/pikipek/icon.png" id="8_qvhvt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0gx3d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h1i5c"]
+
+[sub_resource type="Resource" id="Resource_542xs"]
+script = ExtResource("4_l3xqn")
+metodo = 1
+param = 14
+especieDestino = 732
+
+[sub_resource type="Resource" id="Resource_0eady"]
+script = ExtResource("9_0gx3d")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_bi8yi"]
+script = ExtResource("9_0gx3d")
+nivel = 3
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_sp6hy"]
+script = ExtResource("9_0gx3d")
+nivel = 7
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_5p1v5"]
+script = ExtResource("9_0gx3d")
+nivel = 9
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_ooh1y"]
+script = ExtResource("9_0gx3d")
+nivel = 13
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_uobmg"]
+script = ExtResource("9_0gx3d")
+nivel = 15
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_l87ug"]
+script = ExtResource("9_0gx3d")
+nivel = 19
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_2xsa1"]
+script = ExtResource("9_0gx3d")
+nivel = 21
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_cjspq"]
+script = ExtResource("9_0gx3d")
+nivel = 25
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_l0y5u"]
+script = ExtResource("9_0gx3d")
+nivel = 27
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_r1b1q"]
+script = ExtResource("9_0gx3d")
+nivel = 31
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_prv2w"]
+script = ExtResource("9_0gx3d")
+nivel = 33
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_ko36g"]
+script = ExtResource("9_0gx3d")
+nivel = 37
+moveID = 304
+
+[resource]
+script = ExtResource("10_h1i5c")
+id = 731
+baseHP = 35
+baseAttack = 75
+baseDefense = 30
+baseSpeed = 65
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([1, 3])
+expYield = 53
+evYieldAttack = 1
+itemCommon = 520
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 92, 53])
+categoryName = "Woodpecker"
+speciesName = "Pikipek"
+cryID = ExtResource("3_vf73j")
+natDexNum = 731
+height = 0.3
+weight = 1.2
+description = "This Pokémon feeds on berries, whose
+leftover seeds become the ammunition for
+the attacks it fires off from its mouth.
+It uses holes in trees for nesting."
+bodyColor = 4
+frontNormal = ExtResource("6_i5iyw")
+frontShiny = ExtResource("7_01n0x")
+backNormal = ExtResource("1_at80x")
+backShiny = ExtResource("2_lhtkp")
+icon = ExtResource("8_qvhvt")
+frontPicYOffset = 10
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_0gx3d")]([SubResource("Resource_0eady"), SubResource("Resource_bi8yi"), SubResource("Resource_sp6hy"), SubResource("Resource_5p1v5"), SubResource("Resource_ooh1y"), SubResource("Resource_uobmg"), SubResource("Resource_l87ug"), SubResource("Resource_2xsa1"), SubResource("Resource_cjspq"), SubResource("Resource_l0y5u"), SubResource("Resource_r1b1q"), SubResource("Resource_prv2w"), SubResource("Resource_ko36g")])
+evolutions = Array[ExtResource("4_l3xqn")]([SubResource("Resource_542xs")])

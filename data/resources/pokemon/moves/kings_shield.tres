@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cr0xanps8ml4x"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_uri83"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_22h4j"]
+
+[sub_resource type="Resource" id="Resource_ve204"]
+script = ExtResource("1_uri83")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_22h4j")
+id = 588
+moveName = "King's Shield"
+description = "Evades damage and
+lowers Attack on contact."
+effect = 59
+type = 9
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+priority = 4
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+instructBanned = true
+protectMethod = 3
+additionalEffects = Array[ExtResource("1_uri83")]([SubResource("Resource_ve204")])

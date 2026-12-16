@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://v6su50rkipg6"]
+
+[ext_resource type="Texture2D" uid="uid://5l1w4n76wigg" path="res://graphics/pokemon/persian/alola/back.png" id="1_brcfa"]
+[ext_resource type="Texture2D" uid="uid://gq84i0w5qm0j" path="res://graphics/pokemon/persian/alola/back_shiny.png" id="2_q4oo5"]
+[ext_resource type="AudioStream" uid="uid://cikhyjpvn20kt" path="res://sfx/se/cries/persian.wav" id="3_rjhak"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6kwwd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w88eu"]
+[ext_resource type="Texture2D" uid="uid://boxrhb5vhy3qx" path="res://graphics/pokemon/persian/alola/front.png" id="6_6koi8"]
+[ext_resource type="Texture2D" uid="uid://lg3s6qyd2a0o" path="res://graphics/pokemon/persian/alola/front_shiny.png" id="7_qomp4"]
+[ext_resource type="Texture2D" uid="uid://dhl0s1q4ev4mw" path="res://graphics/pokemon/persian/alola/icon.png" id="8_v2ooj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c7ifw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xdviy"]
+
+[sub_resource type="Resource" id="Resource_0pbl5"]
+script = ExtResource("9_c7ifw")
+nivel = 0
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_5w3n4"]
+script = ExtResource("9_c7ifw")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_323na"]
+script = ExtResource("9_c7ifw")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_q3267"]
+script = ExtResource("9_c7ifw")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_61nx1"]
+script = ExtResource("9_c7ifw")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_tkref"]
+script = ExtResource("9_c7ifw")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_ilb6j"]
+script = ExtResource("9_c7ifw")
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_8iax0"]
+script = ExtResource("9_c7ifw")
+nivel = 12
+moveID = 6
+
+[sub_resource type="Resource" id="Resource_kyeaq"]
+script = ExtResource("9_c7ifw")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_xbicj"]
+script = ExtResource("9_c7ifw")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_batb7"]
+script = ExtResource("9_c7ifw")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_jrfk6"]
+script = ExtResource("9_c7ifw")
+nivel = 31
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ucggv"]
+script = ExtResource("9_c7ifw")
+nivel = 36
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_o21in"]
+script = ExtResource("9_c7ifw")
+nivel = 42
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_8khwd"]
+script = ExtResource("9_c7ifw")
+nivel = 48
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_iye8s"]
+script = ExtResource("9_c7ifw")
+nivel = 54
+moveID = 583
+
+[resource]
+script = ExtResource("10_xdviy")
+id = 966
+baseHP = 65
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 115
+baseSpAttack = 75
+baseSpDefense = 65
+types = Array[int]([18, 18])
+catchRate = 90
+expYield = 154
+evYieldSpeed = 2
+itemRare = 462
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([169, 101, 155])
+categoryName = "Classy Cat"
+speciesName = "Persian"
+cryID = ExtResource("3_rjhak")
+natDexNum = 53
+height = 1.1
+weight = 33.0
+description = "It looks down on everyone other than
+itself. In contrast to its lovely face, it
+is so brutal that it tortures its weakened
+prey rather than finishing them off."
+bodyColor = 7
+frontNormal = ExtResource("6_6koi8")
+frontShiny = ExtResource("7_qomp4")
+backNormal = ExtResource("1_brcfa")
+backShiny = ExtResource("2_q4oo5")
+icon = ExtResource("8_v2ooj")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_c7ifw")]([SubResource("Resource_0pbl5"), SubResource("Resource_5w3n4"), SubResource("Resource_323na"), SubResource("Resource_q3267"), SubResource("Resource_61nx1"), SubResource("Resource_tkref"), SubResource("Resource_ilb6j"), SubResource("Resource_8iax0"), SubResource("Resource_kyeaq"), SubResource("Resource_xbicj"), SubResource("Resource_batb7"), SubResource("Resource_jrfk6"), SubResource("Resource_ucggv"), SubResource("Resource_o21in"), SubResource("Resource_8khwd"), SubResource("Resource_iye8s")])
+formSpeciesIDTable = Array[int]([53, 966])
+isAlolanForm = true

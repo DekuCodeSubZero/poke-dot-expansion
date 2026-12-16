@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bs82dv4u6e6lt"]
+
+[ext_resource type="Texture2D" uid="uid://banmt6ksa66un" path="res://graphics/pokemon/infernape/back.png" id="1_n2arg"]
+[ext_resource type="Texture2D" uid="uid://d0lqqv62fyi6y" path="res://graphics/pokemon/infernape/back_shiny.png" id="2_vgecm"]
+[ext_resource type="AudioStream" uid="uid://8oooaa1fh2uj" path="res://sfx/se/cries/infernape.wav" id="3_4lwtm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1qyje"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mdv2w"]
+[ext_resource type="Texture2D" uid="uid://bn4o2fxsicdx0" path="res://graphics/pokemon/infernape/front.png" id="6_5h36n"]
+[ext_resource type="Texture2D" uid="uid://bpshx0nn7l3h3" path="res://graphics/pokemon/infernape/front_shiny.png" id="7_mnha7"]
+[ext_resource type="Texture2D" uid="uid://b6lh38g2go406" path="res://graphics/pokemon/infernape/icon.png" id="8_anu2y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gimyx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xrs5q"]
+
+[sub_resource type="Resource" id="Resource_lshfl"]
+script = ExtResource("9_gimyx")
+nivel = 0
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_yudvr"]
+script = ExtResource("9_gimyx")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_0s0r2"]
+script = ExtResource("9_gimyx")
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_446no"]
+script = ExtResource("9_gimyx")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_w2iqu"]
+script = ExtResource("9_gimyx")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ij3rp"]
+script = ExtResource("9_gimyx")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_3t6fk"]
+script = ExtResource("9_gimyx")
+moveID = 183
+
+[sub_resource type="Resource" id="Resource_3w38i"]
+script = ExtResource("9_gimyx")
+nivel = 16
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_isjor"]
+script = ExtResource("9_gimyx")
+nivel = 19
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_2ehq4"]
+script = ExtResource("9_gimyx")
+nivel = 26
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_t5rvu"]
+script = ExtResource("9_gimyx")
+nivel = 29
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_yoqkv"]
+script = ExtResource("9_gimyx")
+nivel = 42
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_qqkfw"]
+script = ExtResource("9_gimyx")
+nivel = 47
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_b31no"]
+script = ExtResource("9_gimyx")
+nivel = 52
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_t141j"]
+script = ExtResource("9_gimyx")
+nivel = 58
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_y3gcm"]
+script = ExtResource("9_gimyx")
+nivel = 65
+moveID = 761
+
+[resource]
+script = ExtResource("10_xrs5q")
+id = 392
+baseHP = 76
+baseAttack = 104
+baseDefense = 71
+baseSpeed = 108
+baseSpAttack = 104
+baseSpDefense = 71
+types = Array[int]([11, 2])
+catchRate = 45
+expYield = 267
+evYieldAttack = 1
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([66, 0, 89])
+categoryName = "Flame"
+speciesName = "Infernape"
+cryID = ExtResource("3_4lwtm")
+natDexNum = 392
+height = 1.2
+weight = 55.0
+description = "Its crown of fire is indicative of its
+fiery nature. It uses a special kind of
+martial arts involving all of its limbs to
+take on any opponent."
+bodyColor = 5
+frontNormal = ExtResource("6_5h36n")
+frontShiny = ExtResource("7_mnha7")
+backNormal = ExtResource("1_n2arg")
+backShiny = ExtResource("2_vgecm")
+icon = ExtResource("8_anu2y")
+frontPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_gimyx")]([SubResource("Resource_lshfl"), SubResource("Resource_yudvr"), SubResource("Resource_0s0r2"), SubResource("Resource_446no"), SubResource("Resource_w2iqu"), SubResource("Resource_ij3rp"), SubResource("Resource_3t6fk"), SubResource("Resource_3w38i"), SubResource("Resource_isjor"), SubResource("Resource_2ehq4"), SubResource("Resource_t5rvu"), SubResource("Resource_yoqkv"), SubResource("Resource_qqkfw"), SubResource("Resource_b31no"), SubResource("Resource_t141j"), SubResource("Resource_y3gcm")])

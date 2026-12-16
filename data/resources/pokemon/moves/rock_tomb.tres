@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://kpjjaac3x4y5"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lk7vf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vhmia"]
+
+[sub_resource type="Resource" id="Resource_d7ycs"]
+script = ExtResource("1_lk7vf")
+moveEffect = 16
+chance = 100
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_vhmia")
+id = 317
+moveName = "Rock Tomb"
+description = "Stops the foe from moving
+with rocks and lowers Speed."
+type = 6
+power = 60
+accuracy = 95
+pp = 15
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_lk7vf")]([SubResource("Resource_d7ycs")])

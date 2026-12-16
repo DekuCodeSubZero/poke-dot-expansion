@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dj0uycf66t0jq"]
+
+[ext_resource type="Texture2D" uid="uid://ej8gfmsc8biy" path="res://graphics/pokemon/sliggoo/hisui/back.png" id="1_jx81e"]
+[ext_resource type="Texture2D" uid="uid://27xarmg2ytio" path="res://graphics/pokemon/sliggoo/hisui/back_shiny.png" id="2_8w0mc"]
+[ext_resource type="AudioStream" uid="uid://c1vrb0nfi3f1e" path="res://sfx/se/cries/sliggoo.wav" id="3_a0e6f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1pr1a"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wjnq2"]
+[ext_resource type="Texture2D" uid="uid://iidqkebs2pdp" path="res://graphics/pokemon/sliggoo/hisui/front.png" id="6_pxi3i"]
+[ext_resource type="Texture2D" uid="uid://uxk738lxhao6" path="res://graphics/pokemon/sliggoo/hisui/front_shiny.png" id="7_f73x0"]
+[ext_resource type="Texture2D" uid="uid://bbefhjro0oou8" path="res://graphics/pokemon/sliggoo/hisui/icon.png" id="8_eck6a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qgl1w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n1lbp"]
+
+[sub_resource type="Resource" id="Resource_nd2ms"]
+script = ExtResource("4_1pr1a")
+metodo = 1
+param = 50
+especieDestino = 1006
+
+[sub_resource type="Resource" id="Resource_vnjog"]
+script = ExtResource("4_1pr1a")
+metodo = 1
+param = 50
+especieDestino = 1006
+
+[sub_resource type="Resource" id="Resource_dwayr"]
+script = ExtResource("9_qgl1w")
+nivel = 0
+moveID = 770
+
+[sub_resource type="Resource" id="Resource_26fsc"]
+script = ExtResource("9_qgl1w")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ws5y8"]
+script = ExtResource("9_qgl1w")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_0cod7"]
+script = ExtResource("9_qgl1w")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_mlr6e"]
+script = ExtResource("9_qgl1w")
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_us4l7"]
+script = ExtResource("9_qgl1w")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_fsbf8"]
+script = ExtResource("9_qgl1w")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_ira0r"]
+script = ExtResource("9_qgl1w")
+nivel = 20
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_xhhr5"]
+script = ExtResource("9_qgl1w")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_fc7m2"]
+script = ExtResource("9_qgl1w")
+nivel = 30
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_vph7e"]
+script = ExtResource("9_qgl1w")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_osltw"]
+script = ExtResource("9_qgl1w")
+nivel = 43
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_quntw"]
+script = ExtResource("9_qgl1w")
+nivel = 49
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_mmjy0"]
+script = ExtResource("9_qgl1w")
+nivel = 56
+moveID = 330
+
+[resource]
+script = ExtResource("10_n1lbp")
+id = 1005
+baseHP = 58
+baseAttack = 75
+baseDefense = 83
+baseSpeed = 40
+baseSpAttack = 83
+baseSpDefense = 113
+types = Array[int]([17, 9])
+catchRate = 45
+expYield = 158
+evYieldSpDefense = 2
+itemRare = 490
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([157, 75, 183])
+categoryName = "Snail"
+speciesName = "Sliggoo"
+cryID = ExtResource("3_a0e6f")
+natDexNum = 705
+height = 0.7
+weight = 68.5
+description = "A creature given to melancholy.
+Its metallic shell developed as a
+result of the mucus on its skin reacting
+with the iron in Hisui's water."
+bodyColor = 6
+frontNormal = ExtResource("6_pxi3i")
+frontShiny = ExtResource("7_f73x0")
+backNormal = ExtResource("1_jx81e")
+backShiny = ExtResource("2_8w0mc")
+icon = ExtResource("8_eck6a")
+frontPicYOffset = 7
+backPicYOffset = 1
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_qgl1w")]([SubResource("Resource_dwayr"), SubResource("Resource_26fsc"), SubResource("Resource_ws5y8"), SubResource("Resource_0cod7"), SubResource("Resource_mlr6e"), SubResource("Resource_us4l7"), SubResource("Resource_fsbf8"), SubResource("Resource_ira0r"), SubResource("Resource_xhhr5"), SubResource("Resource_fc7m2"), SubResource("Resource_vph7e"), SubResource("Resource_osltw"), SubResource("Resource_quntw"), SubResource("Resource_mmjy0")])
+evolutions = Array[ExtResource("4_1pr1a")]([SubResource("Resource_nd2ms"), SubResource("Resource_vnjog")])
+formSpeciesIDTable = Array[int]([705, 1005])
+isHisuianForm = true

@@ -1,0 +1,104 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://t7e2pdwb7ks6"]
+
+[ext_resource type="Texture2D" uid="uid://cfp2lu6tk6jii" path="res://graphics/pokemon/charmeleon/back.png" id="1_x01wx"]
+[ext_resource type="Texture2D" uid="uid://cwtm77pgbdpmi" path="res://graphics/pokemon/charmeleon/back_shiny.png" id="2_oe24q"]
+[ext_resource type="AudioStream" uid="uid://cc8jcamgx1svi" path="res://sfx/se/cries/charmeleon.wav" id="3_dcqdl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_75cjr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1ya2p"]
+[ext_resource type="Texture2D" uid="uid://w8cil8eu1t7x" path="res://graphics/pokemon/charmeleon/front.png" id="6_p24g2"]
+[ext_resource type="Texture2D" uid="uid://eww6ic3kbpgg" path="res://graphics/pokemon/charmeleon/front_shiny.png" id="7_fpioy"]
+[ext_resource type="Texture2D" uid="uid://tapkc8ghogo4" path="res://graphics/pokemon/charmeleon/icon.png" id="8_ld2da"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f6rk2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cduu7"]
+
+[sub_resource type="Resource" id="Resource_dv416"]
+script = ExtResource("4_75cjr")
+metodo = 1
+param = 36
+especieDestino = 6
+
+[sub_resource type="Resource" id="Resource_osqvs"]
+script = ExtResource("9_f6rk2")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_io8e0"]
+script = ExtResource("9_f6rk2")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_2cdw6"]
+script = ExtResource("9_f6rk2")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_mr15s"]
+script = ExtResource("9_f6rk2")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_x210d"]
+script = ExtResource("9_f6rk2")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_parpk"]
+script = ExtResource("9_f6rk2")
+nivel = 19
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_saqvw"]
+script = ExtResource("9_f6rk2")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_6ax3h"]
+script = ExtResource("9_f6rk2")
+nivel = 30
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_8lxtm"]
+script = ExtResource("9_f6rk2")
+nivel = 37
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_6t0ce"]
+script = ExtResource("9_f6rk2")
+nivel = 48
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_2fe2w"]
+script = ExtResource("9_f6rk2")
+nivel = 54
+moveID = 394
+
+[resource]
+script = ExtResource("10_cduu7")
+id = 5
+baseHP = 58
+baseAttack = 64
+baseDefense = 58
+baseSpeed = 80
+baseSpDefense = 65
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 142
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([66, 0, 94])
+categoryName = "Flame"
+speciesName = "Charmeleon"
+cryID = ExtResource("3_dcqdl")
+natDexNum = 5
+height = 1.1
+weight = 19.0
+description = "Without pity, its sharp claws destroy foes.
+If it encounters a strong enemy, it
+becomes agitated, and the flame on its
+tail flares with a bluish white color."
+frontNormal = ExtResource("6_p24g2")
+frontShiny = ExtResource("7_fpioy")
+backNormal = ExtResource("1_x01wx")
+backShiny = ExtResource("2_oe24q")
+icon = ExtResource("8_ld2da")
+levelUpLearnset = Array[ExtResource("9_f6rk2")]([SubResource("Resource_osqvs"), SubResource("Resource_io8e0"), SubResource("Resource_2cdw6"), SubResource("Resource_mr15s"), SubResource("Resource_x210d"), SubResource("Resource_parpk"), SubResource("Resource_saqvw"), SubResource("Resource_6ax3h"), SubResource("Resource_8lxtm"), SubResource("Resource_6t0ce"), SubResource("Resource_2fe2w")])
+evolutions = Array[ExtResource("4_75cjr")]([SubResource("Resource_dv416")])

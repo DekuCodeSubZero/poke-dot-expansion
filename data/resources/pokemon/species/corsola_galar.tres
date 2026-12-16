@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7lw500ryl4au"]
+
+[ext_resource type="Texture2D" uid="uid://8jiubthvahpa" path="res://graphics/pokemon/corsola/galar/back.png" id="1_005e5"]
+[ext_resource type="Texture2D" uid="uid://d3rns88hexgth" path="res://graphics/pokemon/corsola/galar/back_shiny.png" id="2_q6ysn"]
+[ext_resource type="AudioStream" uid="uid://53i5av0ffkr2" path="res://sfx/se/cries/corsola.wav" id="3_8sdub"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ig0ix"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hl751"]
+[ext_resource type="Texture2D" uid="uid://d4e10twa8idhc" path="res://graphics/pokemon/corsola/galar/front.png" id="6_l4ste"]
+[ext_resource type="Texture2D" uid="uid://dbnn65jb8thoy" path="res://graphics/pokemon/corsola/galar/front_shiny.png" id="7_dmqlr"]
+[ext_resource type="Texture2D" uid="uid://0pfwxvu5lsig" path="res://graphics/pokemon/corsola/galar/icon.png" id="8_amsaf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ep5qi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mmqxh"]
+
+[sub_resource type="Resource" id="Resource_y4pj4"]
+script = ExtResource("4_ig0ix")
+metodo = 1
+param = 38
+especieDestino = 864
+
+[sub_resource type="Resource" id="Resource_low62"]
+script = ExtResource("9_ep5qi")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kb0ap"]
+script = ExtResource("9_ep5qi")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_n3c2p"]
+script = ExtResource("9_ep5qi")
+nivel = 5
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_k0nsc"]
+script = ExtResource("9_ep5qi")
+nivel = 10
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_3edi2"]
+script = ExtResource("9_ep5qi")
+nivel = 15
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_wwebb"]
+script = ExtResource("9_ep5qi")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_p2yn0"]
+script = ExtResource("9_ep5qi")
+nivel = 25
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_j33qy"]
+script = ExtResource("9_ep5qi")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_rix4w"]
+script = ExtResource("9_ep5qi")
+nivel = 35
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_42nig"]
+script = ExtResource("9_ep5qi")
+nivel = 40
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_5u4yt"]
+script = ExtResource("9_ep5qi")
+nivel = 45
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_oek2d"]
+script = ExtResource("9_ep5qi")
+nivel = 50
+moveID = 288
+
+[sub_resource type="Resource" id="Resource_l65mc"]
+script = ExtResource("9_ep5qi")
+nivel = 55
+moveID = 243
+
+[resource]
+script = ExtResource("10_mmqxh")
+id = 986
+baseHP = 60
+baseAttack = 55
+baseDefense = 100
+baseSpeed = 30
+baseSpAttack = 65
+baseSpDefense = 100
+types = Array[int]([8, 8])
+catchRate = 60
+expYield = 144
+evYieldSpDefense = 1
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([133, 0, 130])
+categoryName = "Coral"
+speciesName = "Corsola"
+cryID = ExtResource("3_8sdub")
+natDexNum = 222
+height = 0.6
+weight = 0.5
+description = "Sudden climate change wiped out this
+ancient kind of Corsola. With its branches,
+it absorbs others' life-force. It curses
+those unaware that kick it by accident."
+bodyColor = 8
+frontNormal = ExtResource("6_l4ste")
+frontShiny = ExtResource("7_dmqlr")
+backNormal = ExtResource("1_005e5")
+backShiny = ExtResource("2_q6ysn")
+icon = ExtResource("8_amsaf")
+frontPicYOffset = 11
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_ep5qi")]([SubResource("Resource_low62"), SubResource("Resource_kb0ap"), SubResource("Resource_n3c2p"), SubResource("Resource_k0nsc"), SubResource("Resource_3edi2"), SubResource("Resource_wwebb"), SubResource("Resource_p2yn0"), SubResource("Resource_j33qy"), SubResource("Resource_rix4w"), SubResource("Resource_42nig"), SubResource("Resource_5u4yt"), SubResource("Resource_oek2d"), SubResource("Resource_l65mc")])
+evolutions = Array[ExtResource("4_ig0ix")]([SubResource("Resource_y4pj4")])
+formSpeciesIDTable = Array[int]([222, 986])
+isGalarianForm = true

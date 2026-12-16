@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://chjqeyk7glise"]
+
+[ext_resource type="Texture2D" uid="uid://dbvj6tktra7sl" path="res://graphics/pokemon/greedent/back.png" id="1_4xmab"]
+[ext_resource type="Texture2D" uid="uid://culoeyewrtoqe" path="res://graphics/pokemon/greedent/back_shiny.png" id="2_eo14i"]
+[ext_resource type="AudioStream" uid="uid://bkss1aafyst3q" path="res://sfx/se/cries/greedent.wav" id="3_yxdwa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o1sow"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qiagq"]
+[ext_resource type="Texture2D" uid="uid://cjxxthc6jynlc" path="res://graphics/pokemon/greedent/front.png" id="6_4fslc"]
+[ext_resource type="Texture2D" uid="uid://doqednkkninu5" path="res://graphics/pokemon/greedent/front_shiny.png" id="7_cjqm6"]
+[ext_resource type="Texture2D" uid="uid://by0c72vyjula" path="res://graphics/pokemon/greedent/icon.png" id="8_betn1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_baamd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_haet4"]
+
+[sub_resource type="Resource" id="Resource_tcup3"]
+script = ExtResource("9_baamd")
+nivel = 0
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_av4ax"]
+script = ExtResource("9_baamd")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hm3f1"]
+script = ExtResource("9_baamd")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ik6ag"]
+script = ExtResource("9_baamd")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_dc0jy"]
+script = ExtResource("9_baamd")
+moveID = 693
+
+[sub_resource type="Resource" id="Resource_3woss"]
+script = ExtResource("9_baamd")
+nivel = 15
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_gvscg"]
+script = ExtResource("9_baamd")
+nivel = 15
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_u5p5h"]
+script = ExtResource("9_baamd")
+nivel = 15
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_fl50d"]
+script = ExtResource("9_baamd")
+nivel = 20
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_7nt25"]
+script = ExtResource("9_baamd")
+nivel = 27
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_j5ev6"]
+script = ExtResource("9_baamd")
+nivel = 34
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_c0bin"]
+script = ExtResource("9_baamd")
+nivel = 41
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_raltg"]
+script = ExtResource("9_baamd")
+nivel = 48
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_27kn4"]
+script = ExtResource("9_baamd")
+nivel = 55
+moveID = 562
+
+[resource]
+script = ExtResource("10_haet4")
+id = 820
+baseHP = 120
+baseAttack = 95
+baseDefense = 95
+baseSpeed = 20
+baseSpAttack = 55
+baseSpDefense = 75
+types = Array[int]([1, 1])
+catchRate = 90
+expYield = 161
+evYieldHP = 2
+itemRare = 523
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([167, 0, 82])
+categoryName = "Greedy"
+speciesName = "Greedent"
+cryID = ExtResource("3_yxdwa")
+natDexNum = 820
+height = 0.6
+weight = 6.0
+description = "It stashes berries in its tail--so many
+berries that they fall out constantly.
+But this Pokémon is a bit slow-witted,
+so it doesn't notice the loss."
+bodyColor = 5
+frontNormal = ExtResource("6_4fslc")
+frontShiny = ExtResource("7_cjqm6")
+backNormal = ExtResource("1_4xmab")
+backShiny = ExtResource("2_eo14i")
+icon = ExtResource("8_betn1")
+frontPicYOffset = 4
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_baamd")]([SubResource("Resource_tcup3"), SubResource("Resource_av4ax"), SubResource("Resource_hm3f1"), SubResource("Resource_ik6ag"), SubResource("Resource_dc0jy"), SubResource("Resource_3woss"), SubResource("Resource_gvscg"), SubResource("Resource_u5p5h"), SubResource("Resource_fl50d"), SubResource("Resource_7nt25"), SubResource("Resource_j5ev6"), SubResource("Resource_c0bin"), SubResource("Resource_raltg"), SubResource("Resource_27kn4")])

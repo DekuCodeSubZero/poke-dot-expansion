@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d3gmp36vorso4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5vl6x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_3v68u"]
+
+[sub_resource type="Resource" id="Resource_f3kop"]
+script = ExtResource("1_5vl6x")
+moveEffect = 5
+chance = 30
+
+[resource]
+script = ExtResource("2_3v68u")
+id = 435
+moveName = "Discharge"
+description = "Zaps all others with
+electricity. May paralyze."
+type = 14
+category = 2
+power = 80
+target = 6
+pp = 15
+additionalEffects = Array[ExtResource("1_5vl6x")]([SubResource("Resource_f3kop")])

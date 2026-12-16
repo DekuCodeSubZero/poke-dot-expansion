@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://buyh50oqpt7bu"]
+
+[ext_resource type="Texture2D" uid="uid://c1i7swnlln6x7" path="res://graphics/pokemon/aromatisse/back.png" id="1_a1ajo"]
+[ext_resource type="Texture2D" uid="uid://brglc2bxicu7x" path="res://graphics/pokemon/aromatisse/back_shiny.png" id="2_ippw3"]
+[ext_resource type="AudioStream" uid="uid://vc6mlcwcw1qa" path="res://sfx/se/cries/aromatisse.wav" id="3_7681c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_awbgr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tpquk"]
+[ext_resource type="Texture2D" uid="uid://dn4i1nsdfsq0" path="res://graphics/pokemon/aromatisse/front.png" id="6_ahopr"]
+[ext_resource type="Texture2D" uid="uid://by08rypfsio3h" path="res://graphics/pokemon/aromatisse/front_shiny.png" id="7_prh7w"]
+[ext_resource type="Texture2D" uid="uid://0sknt2qvqupp" path="res://graphics/pokemon/aromatisse/icon.png" id="8_hj5ti"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_l7ac1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pxrwc"]
+
+[sub_resource type="Resource" id="Resource_ylwq3"]
+script = ExtResource("9_l7ac1")
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_aqerl"]
+script = ExtResource("9_l7ac1")
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_x7344"]
+script = ExtResource("9_l7ac1")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_npcnd"]
+script = ExtResource("9_l7ac1")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_6tgnj"]
+script = ExtResource("9_l7ac1")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_exq20"]
+script = ExtResource("9_l7ac1")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_tl7yc"]
+script = ExtResource("9_l7ac1")
+nivel = 9
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_nr5df"]
+script = ExtResource("9_l7ac1")
+nivel = 12
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_2fm7x"]
+script = ExtResource("9_l7ac1")
+nivel = 15
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_upwv6"]
+script = ExtResource("9_l7ac1")
+nivel = 18
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_nyeyi"]
+script = ExtResource("9_l7ac1")
+nivel = 21
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_7dd2x"]
+script = ExtResource("9_l7ac1")
+nivel = 24
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_3r2vb"]
+script = ExtResource("9_l7ac1")
+nivel = 27
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_cios5"]
+script = ExtResource("9_l7ac1")
+nivel = 30
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_0du6y"]
+script = ExtResource("9_l7ac1")
+nivel = 33
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_dklnn"]
+script = ExtResource("9_l7ac1")
+nivel = 36
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_wyvpc"]
+script = ExtResource("9_l7ac1")
+nivel = 39
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_iot7k"]
+script = ExtResource("9_l7ac1")
+nivel = 42
+moveID = 244
+
+[resource]
+script = ExtResource("10_pxrwc")
+id = 683
+baseHP = 101
+baseAttack = 72
+baseDefense = 72
+baseSpeed = 29
+baseSpAttack = 99
+baseSpDefense = 89
+types = Array[int]([19, 19])
+catchRate = 140
+expYield = 162
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 0, 165])
+categoryName = "Fragrance"
+speciesName = "Aromatisse"
+cryID = ExtResource("3_7681c")
+natDexNum = 683
+height = 0.8
+weight = 15.5
+description = "Its scent is so overpowering that,
+unless a Trainer happens to really enjoy
+the smell, he or she will have a hard time
+walking alongside it."
+bodyColor = 9
+frontNormal = ExtResource("6_ahopr")
+frontShiny = ExtResource("7_prh7w")
+backNormal = ExtResource("1_a1ajo")
+backShiny = ExtResource("2_ippw3")
+icon = ExtResource("8_hj5ti")
+frontPicYOffset = 4
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_l7ac1")]([SubResource("Resource_ylwq3"), SubResource("Resource_aqerl"), SubResource("Resource_x7344"), SubResource("Resource_npcnd"), SubResource("Resource_6tgnj"), SubResource("Resource_exq20"), SubResource("Resource_tl7yc"), SubResource("Resource_nr5df"), SubResource("Resource_2fm7x"), SubResource("Resource_upwv6"), SubResource("Resource_nyeyi"), SubResource("Resource_7dd2x"), SubResource("Resource_3r2vb"), SubResource("Resource_cios5"), SubResource("Resource_0du6y"), SubResource("Resource_dklnn"), SubResource("Resource_wyvpc"), SubResource("Resource_iot7k")])

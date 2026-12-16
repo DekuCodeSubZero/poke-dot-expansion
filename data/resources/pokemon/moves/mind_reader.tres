@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bapqq3bfqkjpq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lf1xn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qmjut"]
+
+[sub_resource type="Resource" id="Resource_hq8nj"]
+script = ExtResource("1_lf1xn")
+moveEffect = 73
+
+[resource]
+script = ExtResource("2_qmjut")
+id = 170
+moveName = "Mind Reader"
+description = "Senses the foe's action to
+ensure the next move's hit."
+effect = 45
+type = 1
+category = 3
+accuracy = 0
+zMoveValue = 17
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_lf1xn")]([SubResource("Resource_hq8nj")])

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://duixplcc2xyxp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ytkmd"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_nwcck"]
+
+[sub_resource type="Resource" id="Resource_p56lg"]
+script = ExtResource("1_ytkmd")
+moveEffect = 66
+
+[resource]
+script = ExtResource("2_nwcck")
+id = 393
+moveName = "Magnet Rise"
+description = "The user levitates with
+electromagnetism."
+effect = 158
+type = 14
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 26
+ignoresProtect = true
+snatchAffected = true
+gravityBanned = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_ytkmd")]([SubResource("Resource_p56lg")])

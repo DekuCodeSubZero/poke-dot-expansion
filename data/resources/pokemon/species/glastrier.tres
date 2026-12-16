@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://do7ovmyxoq2dp"]
+
+[ext_resource type="Texture2D" uid="uid://bpxh2u38e0jde" path="res://graphics/pokemon/glastrier/back.png" id="1_6fdya"]
+[ext_resource type="Texture2D" uid="uid://bwdbyvit5gmfh" path="res://graphics/pokemon/glastrier/back_shiny.png" id="2_eujww"]
+[ext_resource type="AudioStream" uid="uid://dajpaj5ad2qpx" path="res://sfx/se/cries/glastrier.wav" id="3_p18py"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_y2cov"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nb7c7"]
+[ext_resource type="Texture2D" uid="uid://c22aset20qd6h" path="res://graphics/pokemon/glastrier/front.png" id="6_hbm4n"]
+[ext_resource type="Texture2D" uid="uid://d3vlkmoffdfr" path="res://graphics/pokemon/glastrier/front_shiny.png" id="7_dc06m"]
+[ext_resource type="Texture2D" uid="uid://l0ocb5vp25d5" path="res://graphics/pokemon/glastrier/icon.png" id="8_jal7b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_opmqy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jbpgp"]
+
+[sub_resource type="Resource" id="Resource_7rwqu"]
+script = ExtResource("9_opmqy")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_gi8bq"]
+script = ExtResource("9_opmqy")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_wkpy0"]
+script = ExtResource("9_opmqy")
+nivel = 6
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_r3yo0"]
+script = ExtResource("9_opmqy")
+nivel = 12
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_pfrjw"]
+script = ExtResource("9_opmqy")
+nivel = 18
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_rf85h"]
+script = ExtResource("9_opmqy")
+nivel = 24
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_oh5ij"]
+script = ExtResource("9_opmqy")
+nivel = 30
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_5gne4"]
+script = ExtResource("9_opmqy")
+nivel = 36
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_2abbf"]
+script = ExtResource("9_opmqy")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_1x15h"]
+script = ExtResource("9_opmqy")
+nivel = 48
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_2cnjn"]
+script = ExtResource("9_opmqy")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_ry4lx"]
+script = ExtResource("9_opmqy")
+nivel = 60
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fji3q"]
+script = ExtResource("9_opmqy")
+nivel = 66
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_5ncg0"]
+script = ExtResource("9_opmqy")
+nivel = 72
+moveID = 14
+
+[resource]
+script = ExtResource("10_jbpgp")
+id = 896
+baseHP = 100
+baseAttack = 145
+baseDefense = 130
+baseSpeed = 30
+baseSpAttack = 65
+baseSpDefense = 110
+types = Array[int]([16, 16])
+catchRate = 3
+expYield = 290
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([264, 0, 0])
+categoryName = "Wild Horse"
+speciesName = "Glastrier"
+cryID = ExtResource("3_p18py")
+natDexNum = 896
+height = 2.2
+weight = 800.0
+description = "Glastrier emits intense cold from its
+hooves. It's also a belligerent Pokémon--
+anything it wants, it takes by force."
+bodyColor = 8
+frontNormal = ExtResource("6_hbm4n")
+frontShiny = ExtResource("7_dc06m")
+backNormal = ExtResource("1_6fdya")
+backShiny = ExtResource("2_eujww")
+icon = ExtResource("8_jal7b")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_opmqy")]([SubResource("Resource_7rwqu"), SubResource("Resource_gi8bq"), SubResource("Resource_wkpy0"), SubResource("Resource_r3yo0"), SubResource("Resource_pfrjw"), SubResource("Resource_rf85h"), SubResource("Resource_oh5ij"), SubResource("Resource_5gne4"), SubResource("Resource_2abbf"), SubResource("Resource_1x15h"), SubResource("Resource_2cnjn"), SubResource("Resource_ry4lx"), SubResource("Resource_fji3q"), SubResource("Resource_5ncg0")])
+isSubLegendary = true

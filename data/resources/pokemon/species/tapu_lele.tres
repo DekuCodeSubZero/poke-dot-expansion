@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y6ijip5s43wp"]
+
+[ext_resource type="Texture2D" uid="uid://rnlqbgao88py" path="res://graphics/pokemon/tapu_lele/back.png" id="1_sp0ls"]
+[ext_resource type="Texture2D" uid="uid://bc6ij1y2yax16" path="res://graphics/pokemon/tapu_lele/back_shiny.png" id="2_tgj78"]
+[ext_resource type="AudioStream" uid="uid://c5ykhle1smbs7" path="res://sfx/se/cries/tapu_lele.wav" id="3_k8nxl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wcm6j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ay28r"]
+[ext_resource type="Texture2D" uid="uid://rs1lgft1ak40" path="res://graphics/pokemon/tapu_lele/front.png" id="6_3qvro"]
+[ext_resource type="Texture2D" uid="uid://o20u8ub6gpvq" path="res://graphics/pokemon/tapu_lele/front_shiny.png" id="7_84xwx"]
+[ext_resource type="Texture2D" uid="uid://d0jn4m4fw0lue" path="res://graphics/pokemon/tapu_lele/icon.png" id="8_3nmlq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bj3xh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3o0je"]
+
+[sub_resource type="Resource" id="Resource_tresm"]
+script = ExtResource("9_bj3xh")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ga3b7"]
+script = ExtResource("9_bj3xh")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_tycei"]
+script = ExtResource("9_bj3xh")
+nivel = 5
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_ko17s"]
+script = ExtResource("9_bj3xh")
+nivel = 10
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_dn2yl"]
+script = ExtResource("9_bj3xh")
+nivel = 15
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_ksqci"]
+script = ExtResource("9_bj3xh")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_42yi3"]
+script = ExtResource("9_bj3xh")
+nivel = 25
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_scoeu"]
+script = ExtResource("9_bj3xh")
+nivel = 30
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_m4han"]
+script = ExtResource("9_bj3xh")
+nivel = 35
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_w5qwu"]
+script = ExtResource("9_bj3xh")
+nivel = 40
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_ific6"]
+script = ExtResource("9_bj3xh")
+nivel = 45
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_kwq8h"]
+script = ExtResource("9_bj3xh")
+nivel = 50
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_tmnbe"]
+script = ExtResource("9_bj3xh")
+nivel = 55
+moveID = 671
+
+[sub_resource type="Resource" id="Resource_ia8mg"]
+script = ExtResource("9_bj3xh")
+nivel = 60
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_8hp6b"]
+script = ExtResource("9_bj3xh")
+nivel = 65
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_gcbr6"]
+script = ExtResource("9_bj3xh")
+nivel = 70
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_qx26h"]
+script = ExtResource("9_bj3xh")
+nivel = 75
+moveID = 641
+
+[resource]
+script = ExtResource("10_3o0je")
+id = 786
+baseHP = 70
+baseAttack = 85
+baseDefense = 75
+baseSpeed = 95
+baseSpAttack = 130
+baseSpDefense = 115
+types = Array[int]([15, 19])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([227, 0, 140])
+categoryName = "Land Spirit"
+speciesName = "Tapu Lele"
+cryID = ExtResource("3_k8nxl")
+natDexNum = 786
+height = 1.2
+weight = 18.6
+description = "A fragrant aroma of flowers follows it.
+As it flutters about, it scatters its
+strangely glowing scales. Touching them
+is said to restore good health."
+bodyColor = 9
+frontNormal = ExtResource("6_3qvro")
+frontShiny = ExtResource("7_84xwx")
+backNormal = ExtResource("1_sp0ls")
+backShiny = ExtResource("2_tgj78")
+icon = ExtResource("8_3nmlq")
+frontPicYOffset = 6
+backPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_bj3xh")]([SubResource("Resource_tresm"), SubResource("Resource_ga3b7"), SubResource("Resource_tycei"), SubResource("Resource_ko17s"), SubResource("Resource_dn2yl"), SubResource("Resource_ksqci"), SubResource("Resource_42yi3"), SubResource("Resource_scoeu"), SubResource("Resource_m4han"), SubResource("Resource_w5qwu"), SubResource("Resource_ific6"), SubResource("Resource_kwq8h"), SubResource("Resource_tmnbe"), SubResource("Resource_ia8mg"), SubResource("Resource_8hp6b"), SubResource("Resource_gcbr6"), SubResource("Resource_qx26h")])
+isSubLegendary = true

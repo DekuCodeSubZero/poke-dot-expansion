@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bh1dfkkoyeyel"]
+
+[ext_resource type="Texture2D" uid="uid://1o3nv58nbrnf" path="res://graphics/pokemon/garchomp/mega_z/back.png" id="1_wxrpw"]
+[ext_resource type="Texture2D" uid="uid://c4grijy4lyu22" path="res://graphics/pokemon/garchomp/mega_z/back_shiny.png" id="2_wkpsn"]
+[ext_resource type="AudioStream" uid="uid://cre57yhgoko41" path="res://sfx/se/cries/garchomp.wav" id="3_1fopp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_843km"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gnuvn"]
+[ext_resource type="Texture2D" uid="uid://b7x6d5p7jmj40" path="res://graphics/pokemon/garchomp/mega_z/front.png" id="6_5aht6"]
+[ext_resource type="Texture2D" uid="uid://cgqy15apuec0h" path="res://graphics/pokemon/garchomp/mega_z/front_shiny.png" id="7_5nudc"]
+[ext_resource type="Texture2D" uid="uid://lgh2ch8gi6xn" path="res://graphics/pokemon/garchomp/mega_z/icon.png" id="8_q3xkn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1byht"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_amtg2"]
+
+[sub_resource type="Resource" id="Resource_cl2bn"]
+script = ExtResource("5_gnuvn")
+metodo = 14
+especieDestino = 947
+item = 333
+
+[sub_resource type="Resource" id="Resource_1lhj5"]
+script = ExtResource("5_gnuvn")
+metodo = 14
+especieDestino = 1558
+item = 863
+
+[sub_resource type="Resource" id="Resource_6hbt0"]
+script = ExtResource("5_gnuvn")
+metodo = 5
+especieDestino = 445
+
+[sub_resource type="Resource" id="Resource_my67a"]
+script = ExtResource("5_gnuvn")
+metodo = 7
+especieDestino = 445
+
+[sub_resource type="Resource" id="Resource_fxhfm"]
+script = ExtResource("9_1byht")
+nivel = 0
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_lootq"]
+script = ExtResource("9_1byht")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_j1beo"]
+script = ExtResource("9_1byht")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_uxu14"]
+script = ExtResource("9_1byht")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_p4dtc"]
+script = ExtResource("9_1byht")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_75r2w"]
+script = ExtResource("9_1byht")
+nivel = 18
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_l1s7v"]
+script = ExtResource("9_1byht")
+nivel = 27
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1hdfe"]
+script = ExtResource("9_1byht")
+nivel = 34
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_7ha6y"]
+script = ExtResource("9_1byht")
+nivel = 42
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_07ypp"]
+script = ExtResource("9_1byht")
+nivel = 52
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_8lf5n"]
+script = ExtResource("9_1byht")
+nivel = 62
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_jwodo"]
+script = ExtResource("9_1byht")
+nivel = 72
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_imqpx"]
+script = ExtResource("9_1byht")
+nivel = 82
+moveID = 407
+
+[resource]
+script = ExtResource("10_amtg2")
+id = 1558
+baseHP = 108
+baseAttack = 130
+baseDefense = 85
+baseSpeed = 151
+baseSpAttack = 141
+baseSpDefense = 85
+types = Array[int]([17, 17])
+catchRate = 45
+expYield = 300
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([26, 26, 26])
+categoryName = "Mach"
+speciesName = "Garchomp"
+cryID = ExtResource("3_1fopp")
+natDexNum = 445
+height = 1.9
+weight = 99.0
+description = "Garchomp has gained a new Mega-Evolved
+form. It flies around foes at Mach speed
+and cuts them to shreds with its sinister
+wing claws."
+bodyColor = 1
+frontNormal = ExtResource("6_5aht6")
+frontShiny = ExtResource("7_5nudc")
+backNormal = ExtResource("1_wxrpw")
+backShiny = ExtResource("2_wkpsn")
+icon = ExtResource("8_q3xkn")
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_1byht")]([SubResource("Resource_fxhfm"), SubResource("Resource_lootq"), SubResource("Resource_j1beo"), SubResource("Resource_uxu14"), SubResource("Resource_p4dtc"), SubResource("Resource_75r2w"), SubResource("Resource_l1s7v"), SubResource("Resource_1hdfe"), SubResource("Resource_7ha6y"), SubResource("Resource_07ypp"), SubResource("Resource_8lf5n"), SubResource("Resource_jwodo"), SubResource("Resource_imqpx")])
+formSpeciesIDTable = Array[int]([445, 947, 1558])
+formChangeTable = Array[ExtResource("5_gnuvn")]([SubResource("Resource_cl2bn"), SubResource("Resource_1lhj5"), SubResource("Resource_6hbt0"), SubResource("Resource_my67a")])
+isMegaEvolution = true

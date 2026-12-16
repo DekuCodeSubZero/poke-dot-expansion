@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwjgs7i1j8r8d"]
+
+[ext_resource type="Texture2D" uid="uid://dsh4pxr34if8n" path="res://graphics/pokemon/mightyena/back.png" id="1_lebib"]
+[ext_resource type="Texture2D" uid="uid://phjgm7aljnmo" path="res://graphics/pokemon/mightyena/back_shiny.png" id="2_t3mr1"]
+[ext_resource type="AudioStream" uid="uid://bp4gudtxmbupl" path="res://sfx/se/cries/mightyena.wav" id="3_wswwh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cndrc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b3dcf"]
+[ext_resource type="Texture2D" uid="uid://cs8feverudtx8" path="res://graphics/pokemon/mightyena/front.png" id="6_lmg28"]
+[ext_resource type="Texture2D" uid="uid://ducj5abmm8m08" path="res://graphics/pokemon/mightyena/front_shiny.png" id="7_1jo12"]
+[ext_resource type="Texture2D" uid="uid://demg0pl15bksq" path="res://graphics/pokemon/mightyena/icon.png" id="8_inhcx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b06je"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_85gsr"]
+
+[sub_resource type="Resource" id="Resource_i1rp5"]
+script = ExtResource("9_b06je")
+nivel = 0
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_6tf6p"]
+script = ExtResource("9_b06je")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_1uugo"]
+script = ExtResource("9_b06je")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_iyjjx"]
+script = ExtResource("9_b06je")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_cnf0f"]
+script = ExtResource("9_b06je")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_qehh2"]
+script = ExtResource("9_b06je")
+moveID = 168
+
+[sub_resource type="Resource" id="Resource_ogy5y"]
+script = ExtResource("9_b06je")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_4a61p"]
+script = ExtResource("9_b06je")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ofro3"]
+script = ExtResource("9_b06je")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qng81"]
+script = ExtResource("9_b06je")
+nivel = 13
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_n1hvl"]
+script = ExtResource("9_b06je")
+nivel = 13
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_07ro4"]
+script = ExtResource("9_b06je")
+nivel = 16
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_h261d"]
+script = ExtResource("9_b06je")
+nivel = 20
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_s1e60"]
+script = ExtResource("9_b06je")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_cpmn8"]
+script = ExtResource("9_b06je")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qh2qc"]
+script = ExtResource("9_b06je")
+nivel = 36
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_6hrk3"]
+script = ExtResource("9_b06je")
+nivel = 44
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_m4kfk"]
+script = ExtResource("9_b06je")
+nivel = 48
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_wskq6"]
+script = ExtResource("9_b06je")
+nivel = 52
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_yk40l"]
+script = ExtResource("9_b06je")
+nivel = 56
+moveID = 583
+
+[resource]
+script = ExtResource("10_85gsr")
+id = 262
+baseHP = 70
+baseAttack = 90
+baseDefense = 70
+baseSpeed = 70
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([18, 18])
+catchRate = 127
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 95, 153])
+categoryName = "Bite"
+speciesName = "Mightyena"
+cryID = ExtResource("3_wswwh")
+natDexNum = 262
+height = 1.0
+weight = 37.0
+description = "In the wild, Mightyena live in a pack.
+They never defy their leader's orders.
+They defeat foes with perfectly
+coordinated teamwork."
+bodyColor = 7
+frontNormal = ExtResource("6_lmg28")
+frontShiny = ExtResource("7_1jo12")
+backNormal = ExtResource("1_lebib")
+backShiny = ExtResource("2_t3mr1")
+icon = ExtResource("8_inhcx")
+levelUpLearnset = Array[ExtResource("9_b06je")]([SubResource("Resource_i1rp5"), SubResource("Resource_6tf6p"), SubResource("Resource_1uugo"), SubResource("Resource_iyjjx"), SubResource("Resource_cnf0f"), SubResource("Resource_qehh2"), SubResource("Resource_ogy5y"), SubResource("Resource_4a61p"), SubResource("Resource_ofro3"), SubResource("Resource_qng81"), SubResource("Resource_n1hvl"), SubResource("Resource_07ro4"), SubResource("Resource_h261d"), SubResource("Resource_s1e60"), SubResource("Resource_cpmn8"), SubResource("Resource_qh2qc"), SubResource("Resource_6hrk3"), SubResource("Resource_m4kfk"), SubResource("Resource_wskq6"), SubResource("Resource_yk40l")])

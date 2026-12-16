@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bod7434wvr221"]
+
+[ext_resource type="Texture2D" uid="uid://cbn1m2d44jir5" path="res://graphics/pokemon/golisopod/mega/back.png" id="1_jf2bc"]
+[ext_resource type="Texture2D" uid="uid://c7ogs8l4k7ys7" path="res://graphics/pokemon/golisopod/mega/back_shiny.png" id="2_mrqi4"]
+[ext_resource type="AudioStream" uid="uid://dje14vedmuyb4" path="res://sfx/se/cries/golisopod_mega.wav" id="3_1oqpi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vk4rt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bn7c1"]
+[ext_resource type="Texture2D" uid="uid://b46n4a5ckdc85" path="res://graphics/pokemon/golisopod/mega/front.png" id="6_iigl6"]
+[ext_resource type="Texture2D" uid="uid://blkka3ky0uojm" path="res://graphics/pokemon/golisopod/mega/front_shiny.png" id="7_bgwh4"]
+[ext_resource type="Texture2D" uid="uid://xvpe43h47g8u" path="res://graphics/pokemon/golisopod/mega/icon.png" id="8_uggmt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_te8in"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_w6e2r"]
+
+[sub_resource type="Resource" id="Resource_ovjf1"]
+script = ExtResource("5_bn7c1")
+metodo = 14
+especieDestino = 1564
+item = 868
+
+[sub_resource type="Resource" id="Resource_u81q4"]
+script = ExtResource("5_bn7c1")
+metodo = 5
+especieDestino = 768
+
+[sub_resource type="Resource" id="Resource_gxc2u"]
+script = ExtResource("5_bn7c1")
+metodo = 7
+especieDestino = 768
+
+[sub_resource type="Resource" id="Resource_s2376"]
+script = ExtResource("9_te8in")
+nivel = 0
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_8q7xn"]
+script = ExtResource("9_te8in")
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_eqfna"]
+script = ExtResource("9_te8in")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_u0jfi"]
+script = ExtResource("9_te8in")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_mfkv0"]
+script = ExtResource("9_te8in")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_2pk61"]
+script = ExtResource("9_te8in")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_0pauh"]
+script = ExtResource("9_te8in")
+nivel = 4
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_oeifm"]
+script = ExtResource("9_te8in")
+nivel = 8
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_08j8u"]
+script = ExtResource("9_te8in")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_up7k8"]
+script = ExtResource("9_te8in")
+nivel = 16
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_87o1r"]
+script = ExtResource("9_te8in")
+nivel = 20
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_wjfux"]
+script = ExtResource("9_te8in")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_yklle"]
+script = ExtResource("9_te8in")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_70qho"]
+script = ExtResource("9_te8in")
+nivel = 32
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_2mhso"]
+script = ExtResource("9_te8in")
+nivel = 36
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_4uj55"]
+script = ExtResource("9_te8in")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_uagta"]
+script = ExtResource("9_te8in")
+nivel = 44
+moveID = 664
+
+[resource]
+script = ExtResource("10_w6e2r")
+id = 1564
+baseHP = 75
+baseAttack = 150
+baseDefense = 175
+baseSpeed = 40
+baseSpAttack = 70
+baseSpDefense = 120
+types = Array[int]([7, 9])
+catchRate = 45
+expYield = 186
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 9])
+abilities = Array[int]([181, 181, 181])
+categoryName = "Hard Scale"
+speciesName = "Golisopod"
+cryID = ExtResource("3_1oqpi")
+natDexNum = 768
+height = 2.3
+weight = 148.0
+description = "It uses four of its arms to fiercely
+assail its foes. Once they've been pushed
+to the brink of defeat, it finishes them
+off with the arms it kept hidden."
+bodyColor = 7
+frontNormal = ExtResource("6_iigl6")
+frontShiny = ExtResource("7_bgwh4")
+backNormal = ExtResource("1_jf2bc")
+backShiny = ExtResource("2_mrqi4")
+icon = ExtResource("8_uggmt")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_te8in")]([SubResource("Resource_s2376"), SubResource("Resource_8q7xn"), SubResource("Resource_eqfna"), SubResource("Resource_u0jfi"), SubResource("Resource_mfkv0"), SubResource("Resource_2pk61"), SubResource("Resource_0pauh"), SubResource("Resource_oeifm"), SubResource("Resource_08j8u"), SubResource("Resource_up7k8"), SubResource("Resource_87o1r"), SubResource("Resource_wjfux"), SubResource("Resource_yklle"), SubResource("Resource_70qho"), SubResource("Resource_2mhso"), SubResource("Resource_4uj55"), SubResource("Resource_uagta")])
+formSpeciesIDTable = Array[int]([768, 1564])
+formChangeTable = Array[ExtResource("5_bn7c1")]([SubResource("Resource_ovjf1"), SubResource("Resource_u81q4"), SubResource("Resource_gxc2u")])
+isMegaEvolution = true

@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bfci4d17noxq6"]
+
+[ext_resource type="Texture2D" uid="uid://cxgttxhe4jn4u" path="res://graphics/pokemon/unown/back.png" id="1_chebe"]
+[ext_resource type="Texture2D" uid="uid://bhgnevgrtgp0w" path="res://graphics/pokemon/unown/back_shiny.png" id="2_dm1g4"]
+[ext_resource type="AudioStream" uid="uid://dnxtl63xdumv7" path="res://sfx/se/cries/unown.wav" id="3_3cxc4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s4333"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4f76y"]
+[ext_resource type="Texture2D" uid="uid://cmdmu1y074owe" path="res://graphics/pokemon/unown/front.png" id="6_hxvne"]
+[ext_resource type="Texture2D" uid="uid://clyiqgdvdy37s" path="res://graphics/pokemon/unown/front_shiny.png" id="7_fqvd6"]
+[ext_resource type="Texture2D" uid="uid://k7h7tqfpwjoc" path="res://graphics/pokemon/unown/icon.png" id="8_1oufe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cuesy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rem7e"]
+
+[sub_resource type="Resource" id="Resource_edkrc"]
+script = ExtResource("9_cuesy")
+moveID = 237
+
+[resource]
+script = ExtResource("10_rem7e")
+id = 1034
+baseHP = 48
+baseAttack = 72
+baseDefense = 48
+baseSpeed = 48
+baseSpAttack = 72
+baseSpDefense = 48
+types = Array[int]([15, 15])
+catchRate = 225
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 40
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Symbol"
+speciesName = "Unown"
+cryID = ExtResource("3_3cxc4")
+natDexNum = 201
+height = 0.5
+weight = 5.0
+description = "This Pokémon is shaped like ancient text
+characters. Although research is ongoing,
+it is a mystery as to which came first,
+the ancient writings or the various Unown."
+bodyColor = 4
+frontNormal = ExtResource("6_hxvne")
+frontShiny = ExtResource("7_fqvd6")
+backNormal = ExtResource("1_chebe")
+backShiny = ExtResource("2_dm1g4")
+icon = ExtResource("8_1oufe")
+frontPicYOffset = 16
+backPicYOffset = 10
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_cuesy")]([SubResource("Resource_edkrc")])
+formSpeciesIDTable = Array[int]([201, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050])

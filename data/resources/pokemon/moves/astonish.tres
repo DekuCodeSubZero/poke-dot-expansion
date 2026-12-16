@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dx33maxdrlqq4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nch6b"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_b48fb"]
+
+[sub_resource type="Resource" id="Resource_ax2nr"]
+script = ExtResource("1_nch6b")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_b48fb")
+id = 310
+moveName = "Astonish"
+description = "An attack that may shock
+the foe into flinching."
+type = 8
+power = 30
+pp = 15
+makesContact = true
+minimizeDoubleDamage = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_nch6b")]([SubResource("Resource_ax2nr")])

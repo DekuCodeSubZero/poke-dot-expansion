@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sg538j5kencp"]
+
+[ext_resource type="Texture2D" uid="uid://ctncga1qol3if" path="res://graphics/pokemon/morpeko/back.png" id="1_ypcmg"]
+[ext_resource type="Texture2D" uid="uid://by56mbc35luvx" path="res://graphics/pokemon/morpeko/back_shiny.png" id="2_fa6ob"]
+[ext_resource type="AudioStream" uid="uid://b5u7sl0svwwib" path="res://sfx/se/cries/morpeko_full_belly.wav" id="3_qxoeo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8r136"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m8cgt"]
+[ext_resource type="Texture2D" uid="uid://yxnipqc7uf75" path="res://graphics/pokemon/morpeko/front.png" id="6_jf3m6"]
+[ext_resource type="Texture2D" uid="uid://cfocfsw6qg5lu" path="res://graphics/pokemon/morpeko/front_shiny.png" id="7_iprb4"]
+[ext_resource type="Texture2D" uid="uid://dboumbgspbj4x" path="res://graphics/pokemon/morpeko/icon.png" id="8_qtgfy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_busd0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bb7f4"]
+
+[sub_resource type="Resource" id="Resource_p4b80"]
+script = ExtResource("5_m8cgt")
+metodo = 18
+especieDestino = 1226
+ability = 258
+
+[sub_resource type="Resource" id="Resource_t5s3t"]
+script = ExtResource("5_m8cgt")
+metodo = 18
+especieDestino = 877
+ability = 258
+
+[sub_resource type="Resource" id="Resource_80256"]
+script = ExtResource("5_m8cgt")
+metodo = 9
+especieDestino = 877
+
+[sub_resource type="Resource" id="Resource_hoeb4"]
+script = ExtResource("5_m8cgt")
+metodo = 5
+especieDestino = 877
+
+[sub_resource type="Resource" id="Resource_hy0br"]
+script = ExtResource("5_m8cgt")
+metodo = 7
+especieDestino = 877
+
+[sub_resource type="Resource" id="Resource_yo7p1"]
+script = ExtResource("9_busd0")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_x2snq"]
+script = ExtResource("9_busd0")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_1dr3v"]
+script = ExtResource("9_busd0")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_wpw78"]
+script = ExtResource("9_busd0")
+nivel = 10
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_ghwuk"]
+script = ExtResource("9_busd0")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_q10mf"]
+script = ExtResource("9_busd0")
+nivel = 20
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_mu8ce"]
+script = ExtResource("9_busd0")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_78num"]
+script = ExtResource("9_busd0")
+nivel = 30
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_gfes7"]
+script = ExtResource("9_busd0")
+nivel = 35
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_n1r4f"]
+script = ExtResource("9_busd0")
+nivel = 40
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ukp03"]
+script = ExtResource("9_busd0")
+nivel = 45
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_1mq6b"]
+script = ExtResource("9_busd0")
+nivel = 50
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_2bjkr"]
+script = ExtResource("9_busd0")
+nivel = 55
+moveID = 711
+
+[sub_resource type="Resource" id="Resource_e72rf"]
+script = ExtResource("9_busd0")
+nivel = 60
+moveID = 37
+
+[resource]
+script = ExtResource("10_bb7f4")
+id = 877
+baseHP = 58
+baseAttack = 95
+baseDefense = 58
+baseSpeed = 97
+baseSpAttack = 70
+baseSpDefense = 58
+types = Array[int]([14, 18])
+catchRate = 180
+expYield = 153
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([258, 0, 0])
+categoryName = "Two-Sided"
+speciesName = "Morpeko"
+cryID = ExtResource("3_qxoeo")
+natDexNum = 877
+height = 0.3
+weight = 3.0
+description = "As it eats the seeds stored up in its
+pocket-like pouches, this Pokémon is not
+just satisfying its constant hunger. It's
+also generating electricity."
+bodyColor = 2
+frontNormal = ExtResource("6_jf3m6")
+frontShiny = ExtResource("7_iprb4")
+backNormal = ExtResource("1_ypcmg")
+backShiny = ExtResource("2_fa6ob")
+icon = ExtResource("8_qtgfy")
+frontPicYOffset = 14
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_busd0")]([SubResource("Resource_yo7p1"), SubResource("Resource_x2snq"), SubResource("Resource_1dr3v"), SubResource("Resource_wpw78"), SubResource("Resource_ghwuk"), SubResource("Resource_q10mf"), SubResource("Resource_mu8ce"), SubResource("Resource_78num"), SubResource("Resource_gfes7"), SubResource("Resource_n1r4f"), SubResource("Resource_ukp03"), SubResource("Resource_1mq6b"), SubResource("Resource_2bjkr"), SubResource("Resource_e72rf")])
+formSpeciesIDTable = Array[int]([877, 1226])
+formChangeTable = Array[ExtResource("5_m8cgt")]([SubResource("Resource_p4b80"), SubResource("Resource_t5s3t"), SubResource("Resource_80256"), SubResource("Resource_hoeb4"), SubResource("Resource_hy0br")])

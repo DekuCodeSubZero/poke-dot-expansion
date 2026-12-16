@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b01wo1wqn6pme"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_patbi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_blvfl"]
+
+[sub_resource type="Resource" id="Resource_w70ql"]
+script = ExtResource("1_patbi")
+moveEffect = 3
+chance = 10
+
+[resource]
+script = ExtResource("2_blvfl")
+id = 257
+moveName = "Heat Wave"
+description = "Exhales a hot breath on the
+foes. May inflict a burn."
+type = 11
+category = 2
+power = 95
+accuracy = 90
+target = 4
+pp = 10
+windMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_patbi")]([SubResource("Resource_w70ql")])

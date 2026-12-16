@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wa1ai4bbkm8f"]
+
+[ext_resource type="Texture2D" uid="uid://mvg6kybv2c48" path="res://graphics/pokemon/kabuto/back.png" id="1_lpasm"]
+[ext_resource type="Texture2D" uid="uid://dxrut1u5xi5t5" path="res://graphics/pokemon/kabuto/back_shiny.png" id="2_4o6c2"]
+[ext_resource type="AudioStream" uid="uid://csxmw858fx88c" path="res://sfx/se/cries/kabuto.wav" id="3_wwh2n"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ct3gw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pqa08"]
+[ext_resource type="Texture2D" uid="uid://j0n46opf83c4" path="res://graphics/pokemon/kabuto/front.png" id="6_8ifra"]
+[ext_resource type="Texture2D" uid="uid://b0ucbv1bfiki4" path="res://graphics/pokemon/kabuto/front_shiny.png" id="7_vu14b"]
+[ext_resource type="Texture2D" uid="uid://uov3w5v1mdgy" path="res://graphics/pokemon/kabuto/icon.png" id="8_1nn7t"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ccowc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_syhkv"]
+
+[sub_resource type="Resource" id="Resource_3hkjt"]
+script = ExtResource("4_ct3gw")
+metodo = 1
+param = 40
+especieDestino = 141
+
+[sub_resource type="Resource" id="Resource_i6ngu"]
+script = ExtResource("9_ccowc")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_6bvet"]
+script = ExtResource("9_ccowc")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_grg46"]
+script = ExtResource("9_ccowc")
+nivel = 5
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_5jium"]
+script = ExtResource("9_ccowc")
+nivel = 10
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_8xyf2"]
+script = ExtResource("9_ccowc")
+nivel = 15
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_4rotu"]
+script = ExtResource("9_ccowc")
+nivel = 20
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vfyc7"]
+script = ExtResource("9_ccowc")
+nivel = 25
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_l7ts8"]
+script = ExtResource("9_ccowc")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_g7hof"]
+script = ExtResource("9_ccowc")
+nivel = 35
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_2vnt4"]
+script = ExtResource("9_ccowc")
+nivel = 41
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_o3o36"]
+script = ExtResource("9_ccowc")
+nivel = 45
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_o2dkp"]
+script = ExtResource("9_ccowc")
+nivel = 50
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_tk56b"]
+script = ExtResource("9_ccowc")
+nivel = 55
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_yx8d4"]
+script = ExtResource("9_ccowc")
+nivel = 60
+moveID = 444
+
+[resource]
+script = ExtResource("10_syhkv")
+id = 140
+baseHP = 30
+baseAttack = 80
+baseDefense = 90
+baseSpeed = 55
+baseSpDefense = 45
+types = Array[int]([6, 12])
+catchRate = 45
+expYield = 71
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([33, 4, 133])
+categoryName = "Shellfish"
+speciesName = "Kabuto"
+cryID = ExtResource("3_wwh2n")
+natDexNum = 140
+height = 0.5
+weight = 11.5
+description = "It is a Pokémon that has been regenerated
+from a fossil. However, in rare cases, living
+examples have been discovered. Kabuto
+have not changed for 300 million years."
+bodyColor = 5
+frontNormal = ExtResource("6_8ifra")
+frontShiny = ExtResource("7_vu14b")
+backNormal = ExtResource("1_lpasm")
+backShiny = ExtResource("2_4o6c2")
+icon = ExtResource("8_1nn7t")
+backPicYOffset = 13
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_ccowc")]([SubResource("Resource_i6ngu"), SubResource("Resource_6bvet"), SubResource("Resource_grg46"), SubResource("Resource_5jium"), SubResource("Resource_8xyf2"), SubResource("Resource_4rotu"), SubResource("Resource_vfyc7"), SubResource("Resource_l7ts8"), SubResource("Resource_g7hof"), SubResource("Resource_2vnt4"), SubResource("Resource_o3o36"), SubResource("Resource_o2dkp"), SubResource("Resource_tk56b"), SubResource("Resource_yx8d4")])
+evolutions = Array[ExtResource("4_ct3gw")]([SubResource("Resource_3hkjt")])

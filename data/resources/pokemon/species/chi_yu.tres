@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c31leon1q4yp6"]
+
+[ext_resource type="Texture2D" uid="uid://dqens7slfub6u" path="res://graphics/pokemon/chi_yu/back.png" id="1_oif1k"]
+[ext_resource type="Texture2D" uid="uid://c5fs7vi5rl0of" path="res://graphics/pokemon/chi_yu/back_shiny.png" id="2_7gr4e"]
+[ext_resource type="AudioStream" uid="uid://dhntn0tsjqfi3" path="res://sfx/se/cries/chi_yu.wav" id="3_ruuep"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e656v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x8n74"]
+[ext_resource type="Texture2D" uid="uid://dcpqw8edtiy18" path="res://graphics/pokemon/chi_yu/front.png" id="6_k2k1v"]
+[ext_resource type="Texture2D" uid="uid://cnxt8ryjmlbjf" path="res://graphics/pokemon/chi_yu/front_shiny.png" id="7_jdvol"]
+[ext_resource type="Texture2D" uid="uid://bhpcn1fyd57r2" path="res://graphics/pokemon/chi_yu/icon.png" id="8_jl4ij"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_j4vwg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sud14"]
+
+[sub_resource type="Resource" id="Resource_2ubyr"]
+script = ExtResource("9_j4vwg")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_yq0ey"]
+script = ExtResource("9_j4vwg")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_gerp6"]
+script = ExtResource("9_j4vwg")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_wuudj"]
+script = ExtResource("9_j4vwg")
+nivel = 5
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_1upg7"]
+script = ExtResource("9_j4vwg")
+nivel = 10
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_t5oou"]
+script = ExtResource("9_j4vwg")
+nivel = 15
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_fotb7"]
+script = ExtResource("9_j4vwg")
+nivel = 20
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_8m51w"]
+script = ExtResource("9_j4vwg")
+nivel = 25
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_037l0"]
+script = ExtResource("9_j4vwg")
+nivel = 30
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_lxjb1"]
+script = ExtResource("9_j4vwg")
+nivel = 35
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_xgxwh"]
+script = ExtResource("9_j4vwg")
+nivel = 40
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_ft6ta"]
+script = ExtResource("9_j4vwg")
+nivel = 45
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_65t5l"]
+script = ExtResource("9_j4vwg")
+nivel = 50
+moveID = 803
+
+[sub_resource type="Resource" id="Resource_6lwi3"]
+script = ExtResource("9_j4vwg")
+nivel = 55
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_xrq8q"]
+script = ExtResource("9_j4vwg")
+nivel = 60
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_srtbe"]
+script = ExtResource("9_j4vwg")
+nivel = 65
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_bwqtm"]
+script = ExtResource("9_j4vwg")
+nivel = 70
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_oodr2"]
+script = ExtResource("9_j4vwg")
+nivel = 75
+moveID = 315
+
+[resource]
+script = ExtResource("10_sud14")
+id = 1397
+baseHP = 55
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 100
+baseSpAttack = 135
+baseSpDefense = 120
+types = Array[int]([18, 11])
+catchRate = 6
+expYield = 285
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([287, 0, 0])
+categoryName = "Ruinous"
+speciesName = "Chi-Yu"
+cryID = ExtResource("3_ruuep")
+natDexNum = 1397
+height = 0.4
+weight = 4.9
+description = "It controls flames burning at over
+5,400 degrees Fahrenheit. It
+casually swims through the sea of lava it
+creates by melting rock and sand."
+frontNormal = ExtResource("6_k2k1v")
+frontShiny = ExtResource("7_jdvol")
+backNormal = ExtResource("1_oif1k")
+backShiny = ExtResource("2_7gr4e")
+icon = ExtResource("8_jl4ij")
+frontPicYOffset = 10
+backPicYOffset = 14
+enemyMonElevation = 15
+levelUpLearnset = Array[ExtResource("9_j4vwg")]([SubResource("Resource_2ubyr"), SubResource("Resource_yq0ey"), SubResource("Resource_gerp6"), SubResource("Resource_wuudj"), SubResource("Resource_1upg7"), SubResource("Resource_t5oou"), SubResource("Resource_fotb7"), SubResource("Resource_8m51w"), SubResource("Resource_037l0"), SubResource("Resource_lxjb1"), SubResource("Resource_xgxwh"), SubResource("Resource_ft6ta"), SubResource("Resource_65t5l"), SubResource("Resource_6lwi3"), SubResource("Resource_xrq8q"), SubResource("Resource_srtbe"), SubResource("Resource_bwqtm"), SubResource("Resource_oodr2")])
+isSubLegendary = true

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://rll0p8vhyi4j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2t8kp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ikuue"]
+
+[sub_resource type="Resource" id="Resource_8u1e7"]
+script = ExtResource("1_2t8kp")
+moveEffect = 11
+chance = 30
+efectosAleatorios = Array[int]([2, 5, 1])
+
+[resource]
+script = ExtResource("2_ikuue")
+id = 755
+moveName = "Dire Claw"
+description = "High critical-hit ratio. May
+paralyze, poison or sleep."
+type = 4
+power = 80
+pp = 15
+makesContact = true
+slicingMove = true
+additionalEffects = Array[ExtResource("1_2t8kp")]([SubResource("Resource_8u1e7")])

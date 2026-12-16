@@ -1,0 +1,160 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lj0l60hrph8a"]
+
+[ext_resource type="Texture2D" uid="uid://ba703uk2vgabd" path="res://graphics/pokemon/wishiwashi/back.png" id="1_qr8kn"]
+[ext_resource type="Texture2D" uid="uid://doa8mgcdqdj0c" path="res://graphics/pokemon/wishiwashi/back_shiny.png" id="2_7b06g"]
+[ext_resource type="AudioStream" uid="uid://05gk0l17ltag" path="res://sfx/se/cries/wishiwashi_solo.wav" id="3_bu5ha"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qx0qe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lgmcn"]
+[ext_resource type="Texture2D" uid="uid://dx1kuqvnxeogb" path="res://graphics/pokemon/wishiwashi/front.png" id="6_qbbag"]
+[ext_resource type="Texture2D" uid="uid://w8ujyiwyf780" path="res://graphics/pokemon/wishiwashi/front_shiny.png" id="7_qk8ke"]
+[ext_resource type="Texture2D" uid="uid://qwduegi0vjsr" path="res://graphics/pokemon/wishiwashi/icon.png" id="8_b3x7d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5ew6e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kdeve"]
+
+[sub_resource type="Resource" id="Resource_6nrm4"]
+script = ExtResource("5_lgmcn")
+metodo = 12
+especieDestino = 1175
+ability = 208
+
+[sub_resource type="Resource" id="Resource_6xy6s"]
+script = ExtResource("5_lgmcn")
+metodo = 12
+especieDestino = 746
+ability = 208
+
+[sub_resource type="Resource" id="Resource_xn23v"]
+script = ExtResource("5_lgmcn")
+metodo = 11
+especieDestino = 1175
+ability = 208
+
+[sub_resource type="Resource" id="Resource_l4na7"]
+script = ExtResource("5_lgmcn")
+metodo = 11
+especieDestino = 746
+ability = 208
+
+[sub_resource type="Resource" id="Resource_q6bdg"]
+script = ExtResource("5_lgmcn")
+metodo = 9
+especieDestino = 746
+
+[sub_resource type="Resource" id="Resource_qlqjd"]
+script = ExtResource("5_lgmcn")
+metodo = 5
+especieDestino = 746
+
+[sub_resource type="Resource" id="Resource_3gbw6"]
+script = ExtResource("5_lgmcn")
+metodo = 7
+especieDestino = 746
+
+[sub_resource type="Resource" id="Resource_fo7yy"]
+script = ExtResource("9_5ew6e")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_f34qg"]
+script = ExtResource("9_5ew6e")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_1t0me"]
+script = ExtResource("9_5ew6e")
+nivel = 4
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_k5xxd"]
+script = ExtResource("9_5ew6e")
+nivel = 8
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_e00dv"]
+script = ExtResource("9_5ew6e")
+nivel = 12
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_ymmgb"]
+script = ExtResource("9_5ew6e")
+nivel = 16
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_7xwsn"]
+script = ExtResource("9_5ew6e")
+nivel = 20
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_0xsjs"]
+script = ExtResource("9_5ew6e")
+nivel = 24
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_n6pra"]
+script = ExtResource("9_5ew6e")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_rrtj4"]
+script = ExtResource("9_5ew6e")
+nivel = 32
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_3dpxv"]
+script = ExtResource("9_5ew6e")
+nivel = 36
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_8dyqs"]
+script = ExtResource("9_5ew6e")
+nivel = 40
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_4koyr"]
+script = ExtResource("9_5ew6e")
+nivel = 44
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_tl4uh"]
+script = ExtResource("9_5ew6e")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_kdeve")
+id = 746
+baseHP = 45
+baseAttack = 20
+baseDefense = 20
+baseSpeed = 40
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([12, 12])
+catchRate = 60
+expYield = 61
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([208, 0, 0])
+categoryName = "Small Fry"
+speciesName = "Wishiwashi"
+cryID = ExtResource("3_bu5ha")
+natDexNum = 746
+height = 0.2
+weight = 0.3
+description = "Individually, they're incredibly
+weak. It's by gathering up into
+schools that they're able to confront
+opponents."
+bodyColor = 1
+frontNormal = ExtResource("6_qbbag")
+frontShiny = ExtResource("7_qk8ke")
+backNormal = ExtResource("1_qr8kn")
+backShiny = ExtResource("2_7b06g")
+icon = ExtResource("8_b3x7d")
+frontPicYOffset = 20
+backPicYOffset = 18
+enemyMonElevation = 12
+levelUpLearnset = Array[ExtResource("9_5ew6e")]([SubResource("Resource_fo7yy"), SubResource("Resource_f34qg"), SubResource("Resource_1t0me"), SubResource("Resource_k5xxd"), SubResource("Resource_e00dv"), SubResource("Resource_ymmgb"), SubResource("Resource_7xwsn"), SubResource("Resource_0xsjs"), SubResource("Resource_n6pra"), SubResource("Resource_rrtj4"), SubResource("Resource_3dpxv"), SubResource("Resource_8dyqs"), SubResource("Resource_4koyr"), SubResource("Resource_tl4uh")])
+formSpeciesIDTable = Array[int]([746, 1175])
+formChangeTable = Array[ExtResource("5_lgmcn")]([SubResource("Resource_6nrm4"), SubResource("Resource_6xy6s"), SubResource("Resource_xn23v"), SubResource("Resource_l4na7"), SubResource("Resource_q6bdg"), SubResource("Resource_qlqjd"), SubResource("Resource_3gbw6")])

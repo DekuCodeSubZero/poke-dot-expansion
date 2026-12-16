@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://deubtnmwehwv3"]
+
+[ext_resource type="Texture2D" uid="uid://sf4ydh8panc0" path="res://graphics/pokemon/darkrai/back.png" id="1_ijuss"]
+[ext_resource type="Texture2D" uid="uid://bp886wcfflgrm" path="res://graphics/pokemon/darkrai/back_shiny.png" id="2_rrgot"]
+[ext_resource type="AudioStream" uid="uid://dwqjl5bu46ele" path="res://sfx/se/cries/darkrai.wav" id="3_c32h2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ydky5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k7nin"]
+[ext_resource type="Texture2D" uid="uid://bud7inu0qd678" path="res://graphics/pokemon/darkrai/front.png" id="6_50d8y"]
+[ext_resource type="Texture2D" uid="uid://dwh60dbj1lpcb" path="res://graphics/pokemon/darkrai/front_shiny.png" id="7_tqqk0"]
+[ext_resource type="Texture2D" uid="uid://dwgqw5bf7kion" path="res://graphics/pokemon/darkrai/icon.png" id="8_xkyt8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_licyp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g6jwe"]
+
+[sub_resource type="Resource" id="Resource_skxfw"]
+script = ExtResource("5_k7nin")
+metodo = 14
+especieDestino = 1551
+item = 856
+
+[sub_resource type="Resource" id="Resource_7r6pc"]
+script = ExtResource("5_k7nin")
+metodo = 5
+especieDestino = 491
+
+[sub_resource type="Resource" id="Resource_ywshl"]
+script = ExtResource("5_k7nin")
+metodo = 7
+especieDestino = 491
+
+[sub_resource type="Resource" id="Resource_shnxy"]
+script = ExtResource("9_licyp")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_dx5jq"]
+script = ExtResource("9_licyp")
+nivel = 11
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_54454"]
+script = ExtResource("9_licyp")
+nivel = 20
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_21u6i"]
+script = ExtResource("9_licyp")
+nivel = 29
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hnbko"]
+script = ExtResource("9_licyp")
+nivel = 38
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_ao5gb"]
+script = ExtResource("9_licyp")
+nivel = 47
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_p7lt2"]
+script = ExtResource("9_licyp")
+nivel = 57
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_jjxcd"]
+script = ExtResource("9_licyp")
+nivel = 66
+moveID = 464
+
+[sub_resource type="Resource" id="Resource_u6gdk"]
+script = ExtResource("9_licyp")
+nivel = 75
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_pau4a"]
+script = ExtResource("9_licyp")
+nivel = 84
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_cj0xq"]
+script = ExtResource("9_licyp")
+nivel = 93
+moveID = 399
+
+[resource]
+script = ExtResource("10_g6jwe")
+id = 491
+baseHP = 70
+baseAttack = 90
+baseDefense = 90
+baseSpeed = 125
+baseSpAttack = 135
+baseSpDefense = 90
+types = Array[int]([18, 18])
+catchRate = 3
+expYield = 300
+evYieldSpeed = 1
+evYieldSpAttack = 2
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([123, 0, 0])
+categoryName = "Pitch-Black"
+speciesName = "Darkrai"
+cryID = ExtResource("3_c32h2")
+natDexNum = 491
+height = 1.5
+weight = 50.5
+description = "It chases people and Pokémon from its
+territory by causing them to experience
+deep, nightmarish slumbers. However,
+it means no harm."
+bodyColor = 4
+frontNormal = ExtResource("6_50d8y")
+frontShiny = ExtResource("7_tqqk0")
+backNormal = ExtResource("1_ijuss")
+backShiny = ExtResource("2_rrgot")
+icon = ExtResource("8_xkyt8")
+frontPicYOffset = 3
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_licyp")]([SubResource("Resource_shnxy"), SubResource("Resource_dx5jq"), SubResource("Resource_54454"), SubResource("Resource_21u6i"), SubResource("Resource_hnbko"), SubResource("Resource_ao5gb"), SubResource("Resource_p7lt2"), SubResource("Resource_jjxcd"), SubResource("Resource_u6gdk"), SubResource("Resource_pau4a"), SubResource("Resource_cj0xq")])
+formSpeciesIDTable = Array[int]([491, 1551])
+formChangeTable = Array[ExtResource("5_k7nin")]([SubResource("Resource_skxfw"), SubResource("Resource_7r6pc"), SubResource("Resource_ywshl")])
+isMythical = true
+isFrontierBanned = true

@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://da0fj31p168nr"]
+
+[ext_resource type="Texture2D" uid="uid://ck5i1rq4wv47j" path="res://graphics/pokemon/whiscash/back.png" id="1_u3tkc"]
+[ext_resource type="Texture2D" uid="uid://bejhvjn0a0xx6" path="res://graphics/pokemon/whiscash/back_shiny.png" id="2_pvnqe"]
+[ext_resource type="AudioStream" uid="uid://dkqkfvovu66to" path="res://sfx/se/cries/whiscash.wav" id="3_ax8t1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2ooq4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ancj8"]
+[ext_resource type="Texture2D" uid="uid://lrimrmsbkv47" path="res://graphics/pokemon/whiscash/front.png" id="6_k6f2v"]
+[ext_resource type="Texture2D" uid="uid://b34vst0pmtamm" path="res://graphics/pokemon/whiscash/front_shiny.png" id="7_m7fkd"]
+[ext_resource type="Texture2D" uid="uid://cpd5c5u6r0i0d" path="res://graphics/pokemon/whiscash/icon.png" id="8_ia3cd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cyyy3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wksve"]
+
+[sub_resource type="Resource" id="Resource_17ixb"]
+script = ExtResource("9_cyyy3")
+nivel = 0
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_mgj5e"]
+script = ExtResource("9_cyyy3")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xmwsr"]
+script = ExtResource("9_cyyy3")
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_iys57"]
+script = ExtResource("9_cyyy3")
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_1hw0h"]
+script = ExtResource("9_cyyy3")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_t3x1b"]
+script = ExtResource("9_cyyy3")
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_nq333"]
+script = ExtResource("9_cyyy3")
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_kr1hv"]
+script = ExtResource("9_cyyy3")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_gkgdy"]
+script = ExtResource("9_cyyy3")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_2sm2t"]
+script = ExtResource("9_cyyy3")
+nivel = 18
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_le5su"]
+script = ExtResource("9_cyyy3")
+nivel = 24
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_o5qx0"]
+script = ExtResource("9_cyyy3")
+nivel = 33
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_tce5o"]
+script = ExtResource("9_cyyy3")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_vwoxi"]
+script = ExtResource("9_cyyy3")
+nivel = 48
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_ua54l"]
+script = ExtResource("9_cyyy3")
+nivel = 56
+moveID = 90
+
+[resource]
+script = ExtResource("10_wksve")
+id = 340
+baseHP = 110
+baseAttack = 78
+baseDefense = 73
+baseSpeed = 60
+baseSpAttack = 76
+baseSpDefense = 71
+types = Array[int]([12, 5])
+catchRate = 75
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([12, 107, 93])
+categoryName = "Whiskers"
+speciesName = "Whiscash"
+cryID = ExtResource("3_ax8t1")
+natDexNum = 340
+height = 0.9
+weight = 23.6
+description = "Mysteriously, it can foretell earthquakes.
+In the daytime, it sleeps in mud at the
+bottom of a pond. When it awakens, it
+continually feeds throughout the night."
+bodyColor = 1
+frontNormal = ExtResource("6_k6f2v")
+frontShiny = ExtResource("7_m7fkd")
+backNormal = ExtResource("1_u3tkc")
+backShiny = ExtResource("2_pvnqe")
+icon = ExtResource("8_ia3cd")
+frontPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_cyyy3")]([SubResource("Resource_17ixb"), SubResource("Resource_mgj5e"), SubResource("Resource_xmwsr"), SubResource("Resource_iys57"), SubResource("Resource_1hw0h"), SubResource("Resource_t3x1b"), SubResource("Resource_nq333"), SubResource("Resource_kr1hv"), SubResource("Resource_gkgdy"), SubResource("Resource_2sm2t"), SubResource("Resource_le5su"), SubResource("Resource_o5qx0"), SubResource("Resource_tce5o"), SubResource("Resource_vwoxi"), SubResource("Resource_ua54l")])

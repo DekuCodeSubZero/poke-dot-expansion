@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dw8d412mn23ki"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_kd4o1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_oyjoo"]
+
+[sub_resource type="Resource" id="Resource_l5lg8"]
+script = ExtResource("1_kd4o1")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_oyjoo")
+id = 128
+moveName = "Clamp"
+description = "Traps and squeezes the
+foe for 4 or 5 turns."
+type = 12
+power = 35
+accuracy = 85
+pp = 15
+makesContact = true
+ignoresKingsRock = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_kd4o1")]([SubResource("Resource_l5lg8")])

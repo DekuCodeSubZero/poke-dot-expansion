@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8qivtgt6bfvf"]
+
+[ext_resource type="Texture2D" uid="uid://bmmn3ifct0fnr" path="res://graphics/pokemon/ninetales/back.png" id="1_0rb3r"]
+[ext_resource type="Texture2D" uid="uid://h7mvucbqyw7d" path="res://graphics/pokemon/ninetales/back_shiny.png" id="2_4dwo2"]
+[ext_resource type="AudioStream" uid="uid://bs7oj6tgsch6d" path="res://sfx/se/cries/ninetales.wav" id="3_1njrd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xv7hd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v48om"]
+[ext_resource type="Texture2D" uid="uid://cecdoseh3iw0s" path="res://graphics/pokemon/ninetales/front.png" id="6_ltxmn"]
+[ext_resource type="Texture2D" uid="uid://df16qrbtt17ui" path="res://graphics/pokemon/ninetales/front_shiny.png" id="7_afoec"]
+[ext_resource type="Texture2D" uid="uid://b20gq7y4o8oxt" path="res://graphics/pokemon/ninetales/icon.png" id="8_y1wfu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_px1ya"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_do7w5"]
+
+[sub_resource type="Resource" id="Resource_ipdg2"]
+script = ExtResource("9_px1ya")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_rpo8k"]
+script = ExtResource("9_px1ya")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_u2tly"]
+script = ExtResource("9_px1ya")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_nr6w8"]
+script = ExtResource("9_px1ya")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_anx18"]
+script = ExtResource("9_px1ya")
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_xi56q"]
+script = ExtResource("9_px1ya")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_hvr7h"]
+script = ExtResource("9_px1ya")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_wg11l"]
+script = ExtResource("9_px1ya")
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_21maq"]
+script = ExtResource("9_px1ya")
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_doqxb"]
+script = ExtResource("9_px1ya")
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_13owv"]
+script = ExtResource("9_px1ya")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_c174s"]
+script = ExtResource("9_px1ya")
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_landw"]
+script = ExtResource("9_px1ya")
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_o8nml"]
+script = ExtResource("9_px1ya")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_pbt2y"]
+script = ExtResource("9_px1ya")
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_6xeox"]
+script = ExtResource("9_px1ya")
+moveID = 39
+
+[resource]
+script = ExtResource("10_do7w5")
+id = 38
+baseHP = 73
+baseAttack = 76
+baseDefense = 75
+baseSpeed = 100
+baseSpDefense = 100
+types = Array[int]([11, 11])
+catchRate = 75
+evYieldSpeed = 1
+evYieldSpDefense = 1
+itemRare = 426
+genderRatio = 191
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([18, 0, 70])
+categoryName = "Fox"
+speciesName = "Ninetales"
+cryID = ExtResource("3_1njrd")
+natDexNum = 38
+height = 1.1
+weight = 19.9
+description = "It has long been said that each of the
+nine tails embody an enchanted power.
+A long-lived Ninetales will have fur that
+shines like gold."
+bodyColor = 2
+frontNormal = ExtResource("6_ltxmn")
+frontShiny = ExtResource("7_afoec")
+backNormal = ExtResource("1_0rb3r")
+backShiny = ExtResource("2_4dwo2")
+icon = ExtResource("8_y1wfu")
+frontPicYOffset = 3
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_px1ya")]([SubResource("Resource_ipdg2"), SubResource("Resource_rpo8k"), SubResource("Resource_u2tly"), SubResource("Resource_nr6w8"), SubResource("Resource_anx18"), SubResource("Resource_xi56q"), SubResource("Resource_hvr7h"), SubResource("Resource_wg11l"), SubResource("Resource_21maq"), SubResource("Resource_doqxb"), SubResource("Resource_13owv"), SubResource("Resource_c174s"), SubResource("Resource_landw"), SubResource("Resource_o8nml"), SubResource("Resource_pbt2y"), SubResource("Resource_6xeox")])
+formSpeciesIDTable = Array[int]([38, 962])

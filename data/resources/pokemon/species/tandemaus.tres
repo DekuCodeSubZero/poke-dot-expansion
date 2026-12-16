@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddgdicge7nk32"]
+
+[ext_resource type="Texture2D" uid="uid://cbqjnlioqfofa" path="res://graphics/pokemon/tandemaus/back.png" id="1_hkapa"]
+[ext_resource type="Texture2D" uid="uid://bqoyxljmcokt0" path="res://graphics/pokemon/tandemaus/back_shiny.png" id="2_wrea7"]
+[ext_resource type="AudioStream" uid="uid://binvyewayymbl" path="res://sfx/se/cries/tandemaus.wav" id="3_flyai"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w2hyh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a5y8h"]
+[ext_resource type="Texture2D" uid="uid://c04te628tqyuh" path="res://graphics/pokemon/tandemaus/front.png" id="6_xvmid"]
+[ext_resource type="Texture2D" uid="uid://bg3nwy4pc4pfu" path="res://graphics/pokemon/tandemaus/front_shiny.png" id="7_i87qr"]
+[ext_resource type="Texture2D" uid="uid://dbdo4pwox70o1" path="res://graphics/pokemon/tandemaus/icon.png" id="8_3px4y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vg65"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_af3v8"]
+
+[sub_resource type="Resource" id="Resource_62wl7"]
+script = ExtResource("4_w2hyh")
+metodo = 6
+param = 25
+especieDestino = 1310
+
+[sub_resource type="Resource" id="Resource_sg547"]
+script = ExtResource("4_w2hyh")
+metodo = 6
+param = 25
+especieDestino = 1309
+
+[sub_resource type="Resource" id="Resource_db1oh"]
+script = ExtResource("9_8vg65")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_as82x"]
+script = ExtResource("9_8vg65")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_lot8i"]
+script = ExtResource("9_8vg65")
+nivel = 5
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_jnqyh"]
+script = ExtResource("9_8vg65")
+nivel = 8
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_odbn0"]
+script = ExtResource("9_8vg65")
+nivel = 11
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_jrmc2"]
+script = ExtResource("9_8vg65")
+nivel = 14
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_ib844"]
+script = ExtResource("9_8vg65")
+nivel = 18
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_bxdjc"]
+script = ExtResource("9_8vg65")
+nivel = 22
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_55n5t"]
+script = ExtResource("9_8vg65")
+nivel = 26
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_cnp4g"]
+script = ExtResource("9_8vg65")
+nivel = 30
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_x71yi"]
+script = ExtResource("9_8vg65")
+nivel = 33
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_kvl5u"]
+script = ExtResource("9_8vg65")
+nivel = 37
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_qryuk"]
+script = ExtResource("9_8vg65")
+nivel = 41
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_5cm4o"]
+script = ExtResource("9_8vg65")
+nivel = 46
+moveID = 788
+
+[resource]
+script = ExtResource("10_af3v8")
+id = 1308
+baseHP = 50
+baseAttack = 50
+baseDefense = 45
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 45
+types = Array[int]([1, 1])
+catchRate = 150
+expYield = 61
+evYieldSpeed = 1
+genderRatio = 255
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([50, 53, 20])
+categoryName = "Couple"
+speciesName = "Tandemaus"
+cryID = ExtResource("3_flyai")
+natDexNum = 1308
+height = 0.3
+weight = 1.8
+description = "Exhibiting great teamwork, they
+use their incisors to cut pieces out
+of any material that might be useful
+for a nest, then make off with them."
+bodyColor = 8
+frontNormal = ExtResource("6_xvmid")
+frontShiny = ExtResource("7_i87qr")
+backNormal = ExtResource("1_hkapa")
+backShiny = ExtResource("2_wrea7")
+icon = ExtResource("8_3px4y")
+frontPicYOffset = 15
+backPicYOffset = 15
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_8vg65")]([SubResource("Resource_db1oh"), SubResource("Resource_as82x"), SubResource("Resource_lot8i"), SubResource("Resource_jnqyh"), SubResource("Resource_odbn0"), SubResource("Resource_jrmc2"), SubResource("Resource_ib844"), SubResource("Resource_bxdjc"), SubResource("Resource_55n5t"), SubResource("Resource_cnp4g"), SubResource("Resource_x71yi"), SubResource("Resource_kvl5u"), SubResource("Resource_qryuk"), SubResource("Resource_5cm4o")])
+evolutions = Array[ExtResource("4_w2hyh")]([SubResource("Resource_62wl7"), SubResource("Resource_sg547")])

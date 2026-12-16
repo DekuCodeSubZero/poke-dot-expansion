@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bw7n6ca3at78x"]
+
+[ext_resource type="Texture2D" uid="uid://dshe7nx7v0eib" path="res://graphics/pokemon/reuniclus/back.png" id="1_s1b3l"]
+[ext_resource type="Texture2D" uid="uid://bb2j64aj3v4aq" path="res://graphics/pokemon/reuniclus/back_shiny.png" id="2_rew7p"]
+[ext_resource type="AudioStream" uid="uid://c7vdhpiw8xxp7" path="res://sfx/se/cries/reuniclus.wav" id="3_0b4cm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h2gk2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_808fy"]
+[ext_resource type="Texture2D" uid="uid://dxa6sf53oky13" path="res://graphics/pokemon/reuniclus/front.png" id="6_g05k0"]
+[ext_resource type="Texture2D" uid="uid://vln8a5jbhym8" path="res://graphics/pokemon/reuniclus/front_shiny.png" id="7_fj88t"]
+[ext_resource type="Texture2D" uid="uid://bf6ja8okuwavq" path="res://graphics/pokemon/reuniclus/icon.png" id="8_jlofe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jo6e1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3l3kr"]
+
+[sub_resource type="Resource" id="Resource_qwdo3"]
+script = ExtResource("9_jo6e1")
+nivel = 0
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_0sabg"]
+script = ExtResource("9_jo6e1")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_stt2l"]
+script = ExtResource("9_jo6e1")
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_emxbq"]
+script = ExtResource("9_jo6e1")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_nu17v"]
+script = ExtResource("9_jo6e1")
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_rv8ru"]
+script = ExtResource("9_jo6e1")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_x8brt"]
+script = ExtResource("9_jo6e1")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ukij6"]
+script = ExtResource("9_jo6e1")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_bod7j"]
+script = ExtResource("9_jo6e1")
+nivel = 24
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_gaboh"]
+script = ExtResource("9_jo6e1")
+nivel = 24
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_5k6wa"]
+script = ExtResource("9_jo6e1")
+nivel = 28
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_m135g"]
+script = ExtResource("9_jo6e1")
+nivel = 35
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_5l4xu"]
+script = ExtResource("9_jo6e1")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_bbsyg"]
+script = ExtResource("9_jo6e1")
+nivel = 48
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_gubue"]
+script = ExtResource("9_jo6e1")
+nivel = 56
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_6nbk6"]
+script = ExtResource("9_jo6e1")
+nivel = 64
+moveID = 472
+
+[resource]
+script = ExtResource("10_3l3kr")
+id = 579
+baseHP = 110
+baseAttack = 65
+baseDefense = 75
+baseSpeed = 30
+baseSpAttack = 125
+baseSpDefense = 85
+types = Array[int]([15, 15])
+catchRate = 50
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([142, 98, 144])
+categoryName = "Multiplying"
+speciesName = "Reuniclus"
+cryID = ExtResource("3_0b4cm")
+natDexNum = 579
+height = 1.0
+weight = 20.1
+description = "They use psychic power to control their
+arms, which are made of a special liquid.
+When Reuniclus shake hands, a network
+forms between their brains."
+bodyColor = 3
+frontNormal = ExtResource("6_g05k0")
+frontShiny = ExtResource("7_fj88t")
+backNormal = ExtResource("1_s1b3l")
+backShiny = ExtResource("2_rew7p")
+icon = ExtResource("8_jlofe")
+frontPicYOffset = 11
+backPicYOffset = 13
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_jo6e1")]([SubResource("Resource_qwdo3"), SubResource("Resource_0sabg"), SubResource("Resource_stt2l"), SubResource("Resource_emxbq"), SubResource("Resource_nu17v"), SubResource("Resource_rv8ru"), SubResource("Resource_x8brt"), SubResource("Resource_ukij6"), SubResource("Resource_bod7j"), SubResource("Resource_gaboh"), SubResource("Resource_5k6wa"), SubResource("Resource_m135g"), SubResource("Resource_5l4xu"), SubResource("Resource_bbsyg"), SubResource("Resource_gubue"), SubResource("Resource_6nbk6")])

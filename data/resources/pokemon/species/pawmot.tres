@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2yno85lofvga"]
+
+[ext_resource type="Texture2D" uid="uid://kfk3oa48ycda" path="res://graphics/pokemon/pawmot/back.png" id="1_2bemo"]
+[ext_resource type="Texture2D" uid="uid://hslrd3dbgbqx" path="res://graphics/pokemon/pawmot/back_shiny.png" id="2_vjo2v"]
+[ext_resource type="AudioStream" uid="uid://cgqbhjadggq6p" path="res://sfx/se/cries/pawmot.wav" id="3_iyiu6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6xneh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_de2ym"]
+[ext_resource type="Texture2D" uid="uid://n2wcml64afl7" path="res://graphics/pokemon/pawmot/front.png" id="6_0w7jc"]
+[ext_resource type="Texture2D" uid="uid://dsr5jcwekjgx8" path="res://graphics/pokemon/pawmot/front_shiny.png" id="7_oo7yy"]
+[ext_resource type="Texture2D" uid="uid://6vm01q6hnvv3" path="res://graphics/pokemon/pawmot/icon.png" id="8_2nt3l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0e36t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_prslb"]
+
+[sub_resource type="Resource" id="Resource_l57op"]
+script = ExtResource("9_0e36t")
+nivel = 0
+moveID = 791
+
+[sub_resource type="Resource" id="Resource_gqyjd"]
+script = ExtResource("9_0e36t")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_wv3ty"]
+script = ExtResource("9_0e36t")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_3bc13"]
+script = ExtResource("9_0e36t")
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_yr6y8"]
+script = ExtResource("9_0e36t")
+nivel = 3
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_3v4qw"]
+script = ExtResource("9_0e36t")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_36f84"]
+script = ExtResource("9_0e36t")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_os4m6"]
+script = ExtResource("9_0e36t")
+nivel = 12
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_2o1xm"]
+script = ExtResource("9_0e36t")
+nivel = 15
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_lji55"]
+script = ExtResource("9_0e36t")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sv6mp"]
+script = ExtResource("9_0e36t")
+nivel = 23
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_qoj5l"]
+script = ExtResource("9_0e36t")
+nivel = 25
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_snhch"]
+script = ExtResource("9_0e36t")
+nivel = 29
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_i8bfl"]
+script = ExtResource("9_0e36t")
+nivel = 33
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_lyx56"]
+script = ExtResource("9_0e36t")
+nivel = 39
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_y60ax"]
+script = ExtResource("9_0e36t")
+nivel = 44
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_uv8dj"]
+script = ExtResource("9_0e36t")
+nivel = 49
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_qj833"]
+script = ExtResource("9_0e36t")
+nivel = 54
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_q06cl"]
+script = ExtResource("9_0e36t")
+nivel = 60
+moveID = 818
+
+[resource]
+script = ExtResource("10_prslb")
+id = 1307
+baseHP = 70
+baseAttack = 115
+baseDefense = 70
+baseSpeed = 105
+baseSpAttack = 70
+baseSpDefense = 60
+types = Array[int]([14, 2])
+catchRate = 45
+expYield = 245
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([10, 30, 89])
+categoryName = "Hands-On"
+speciesName = "Pawmot"
+cryID = ExtResource("3_iyiu6")
+natDexNum = 1307
+height = 0.9
+weight = 41.0
+description = "This Pokémon normally is slow to
+react, but once it enters battle, it
+will strike down its enemies with
+lightning-fast movements."
+bodyColor = 2
+frontNormal = ExtResource("6_0w7jc")
+frontShiny = ExtResource("7_oo7yy")
+backNormal = ExtResource("1_2bemo")
+backShiny = ExtResource("2_vjo2v")
+icon = ExtResource("8_2nt3l")
+frontPicYOffset = 2
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_0e36t")]([SubResource("Resource_l57op"), SubResource("Resource_gqyjd"), SubResource("Resource_wv3ty"), SubResource("Resource_3bc13"), SubResource("Resource_yr6y8"), SubResource("Resource_3v4qw"), SubResource("Resource_36f84"), SubResource("Resource_os4m6"), SubResource("Resource_2o1xm"), SubResource("Resource_lji55"), SubResource("Resource_sv6mp"), SubResource("Resource_qoj5l"), SubResource("Resource_snhch"), SubResource("Resource_i8bfl"), SubResource("Resource_lyx56"), SubResource("Resource_y60ax"), SubResource("Resource_uv8dj"), SubResource("Resource_qj833"), SubResource("Resource_q06cl")])

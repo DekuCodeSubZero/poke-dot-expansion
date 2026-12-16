@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://n674ix4otv0e"]
+
+[ext_resource type="Texture2D" uid="uid://bglhl4vpcgtui" path="res://graphics/pokemon/tapu_koko/back.png" id="1_yteyp"]
+[ext_resource type="Texture2D" uid="uid://db4d5i5vf3lyv" path="res://graphics/pokemon/tapu_koko/back_shiny.png" id="2_01n1x"]
+[ext_resource type="AudioStream" uid="uid://b2q3qmdy0s8ll" path="res://sfx/se/cries/tapu_koko.wav" id="3_5bqmr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5ugm0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h5dtg"]
+[ext_resource type="Texture2D" uid="uid://bxpbhnjht3mxr" path="res://graphics/pokemon/tapu_koko/front.png" id="6_t1gqq"]
+[ext_resource type="Texture2D" uid="uid://ssy6vuqonw5n" path="res://graphics/pokemon/tapu_koko/front_shiny.png" id="7_fcvqu"]
+[ext_resource type="Texture2D" uid="uid://b736xbo1trql3" path="res://graphics/pokemon/tapu_koko/icon.png" id="8_e4stk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_71hw7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xc1wn"]
+
+[sub_resource type="Resource" id="Resource_ysnp1"]
+script = ExtResource("9_71hw7")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_7mpr8"]
+script = ExtResource("9_71hw7")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_o14c1"]
+script = ExtResource("9_71hw7")
+nivel = 5
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_nr4rr"]
+script = ExtResource("9_71hw7")
+nivel = 10
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_10asw"]
+script = ExtResource("9_71hw7")
+nivel = 15
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_ks14p"]
+script = ExtResource("9_71hw7")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_5grn2"]
+script = ExtResource("9_71hw7")
+nivel = 25
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_xraey"]
+script = ExtResource("9_71hw7")
+nivel = 30
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_i6yfw"]
+script = ExtResource("9_71hw7")
+nivel = 35
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_tykyd"]
+script = ExtResource("9_71hw7")
+nivel = 40
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_eeqs2"]
+script = ExtResource("9_71hw7")
+nivel = 45
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_ggdw2"]
+script = ExtResource("9_71hw7")
+nivel = 50
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_xqubt"]
+script = ExtResource("9_71hw7")
+nivel = 55
+moveID = 671
+
+[sub_resource type="Resource" id="Resource_utug4"]
+script = ExtResource("9_71hw7")
+nivel = 60
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_16vla"]
+script = ExtResource("9_71hw7")
+nivel = 65
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_vdsvu"]
+script = ExtResource("9_71hw7")
+nivel = 70
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_c6n0p"]
+script = ExtResource("9_71hw7")
+nivel = 75
+moveID = 604
+
+[resource]
+script = ExtResource("10_xc1wn")
+id = 785
+baseHP = 70
+baseAttack = 115
+baseDefense = 85
+baseSpeed = 130
+baseSpAttack = 95
+baseSpDefense = 75
+types = Array[int]([14, 19])
+catchRate = 3
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([226, 0, 140])
+categoryName = "Land Spirit"
+speciesName = "Tapu Koko"
+cryID = ExtResource("3_5bqmr")
+natDexNum = 785
+height = 1.8
+weight = 20.5
+description = "It confuses its enemies by flying too
+quickly for the eye to follow. It has a
+hair-trigger temper but forgets what
+made it angry an instant later."
+bodyColor = 2
+frontNormal = ExtResource("6_t1gqq")
+frontShiny = ExtResource("7_fcvqu")
+backNormal = ExtResource("1_yteyp")
+backShiny = ExtResource("2_01n1x")
+icon = ExtResource("8_e4stk")
+frontPicYOffset = 1
+backPicYOffset = 2
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_71hw7")]([SubResource("Resource_ysnp1"), SubResource("Resource_7mpr8"), SubResource("Resource_o14c1"), SubResource("Resource_nr4rr"), SubResource("Resource_10asw"), SubResource("Resource_ks14p"), SubResource("Resource_5grn2"), SubResource("Resource_xraey"), SubResource("Resource_i6yfw"), SubResource("Resource_tykyd"), SubResource("Resource_eeqs2"), SubResource("Resource_ggdw2"), SubResource("Resource_xqubt"), SubResource("Resource_utug4"), SubResource("Resource_16vla"), SubResource("Resource_vdsvu"), SubResource("Resource_c6n0p")])
+isSubLegendary = true

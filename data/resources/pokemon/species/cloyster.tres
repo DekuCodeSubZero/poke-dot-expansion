@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c06xy1j1g261i"]
+
+[ext_resource type="Texture2D" uid="uid://blyvtt23abmcy" path="res://graphics/pokemon/cloyster/back.png" id="1_hiusi"]
+[ext_resource type="Texture2D" uid="uid://c0jyjec774qtx" path="res://graphics/pokemon/cloyster/back_shiny.png" id="2_mqfhu"]
+[ext_resource type="AudioStream" uid="uid://djcw6kf8js1pl" path="res://sfx/se/cries/cloyster.wav" id="3_c3gen"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b218k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x41g5"]
+[ext_resource type="Texture2D" uid="uid://q2w8hobv15f5" path="res://graphics/pokemon/cloyster/front.png" id="6_3140p"]
+[ext_resource type="Texture2D" uid="uid://bvn50gulj4h4x" path="res://graphics/pokemon/cloyster/front_shiny.png" id="7_du1ut"]
+[ext_resource type="Texture2D" uid="uid://hbex2fywa54t" path="res://graphics/pokemon/cloyster/icon.png" id="8_5ayns"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t8ie4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qllto"]
+
+[sub_resource type="Resource" id="Resource_n5lb7"]
+script = ExtResource("9_t8ie4")
+nivel = 0
+moveID = 333
+
+[sub_resource type="Resource" id="Resource_20dfp"]
+script = ExtResource("9_t8ie4")
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_h7s1x"]
+script = ExtResource("9_t8ie4")
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_2edmp"]
+script = ExtResource("9_t8ie4")
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_njxss"]
+script = ExtResource("9_t8ie4")
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_p4hbo"]
+script = ExtResource("9_t8ie4")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ugg5q"]
+script = ExtResource("9_t8ie4")
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_4rr54"]
+script = ExtResource("9_t8ie4")
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_tylcr"]
+script = ExtResource("9_t8ie4")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_omvaj"]
+script = ExtResource("9_t8ie4")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_jcxh2"]
+script = ExtResource("9_t8ie4")
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_kbohq"]
+script = ExtResource("9_t8ie4")
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_qjwwv"]
+script = ExtResource("9_t8ie4")
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_ikk7d"]
+script = ExtResource("9_t8ie4")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_15ria"]
+script = ExtResource("9_t8ie4")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_dbske"]
+script = ExtResource("9_t8ie4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_qfqqr"]
+script = ExtResource("9_t8ie4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_dyi80"]
+script = ExtResource("9_t8ie4")
+nivel = 5
+moveID = 534
+
+[resource]
+script = ExtResource("10_qllto")
+id = 91
+baseHP = 50
+baseAttack = 95
+baseDefense = 180
+baseSpeed = 70
+baseSpAttack = 85
+types = Array[int]([12, 16])
+catchRate = 60
+evYieldDefense = 2
+itemCommon = 140
+itemRare = 141
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([75, 92, 142])
+categoryName = "Bivalve"
+speciesName = "Cloyster"
+cryID = ExtResource("3_c3gen")
+natDexNum = 91
+height = 1.5
+weight = 132.5
+description = "It swims in the sea by swallowing water,
+then jetting it out toward the rear.
+The Cloyster shoots spikes from its
+shell using the same system."
+bodyColor = 6
+frontNormal = ExtResource("6_3140p")
+frontShiny = ExtResource("7_du1ut")
+backNormal = ExtResource("1_hiusi")
+backShiny = ExtResource("2_mqfhu")
+icon = ExtResource("8_5ayns")
+levelUpLearnset = Array[ExtResource("9_t8ie4")]([SubResource("Resource_n5lb7"), SubResource("Resource_20dfp"), SubResource("Resource_h7s1x"), SubResource("Resource_2edmp"), SubResource("Resource_njxss"), SubResource("Resource_p4hbo"), SubResource("Resource_ugg5q"), SubResource("Resource_4rr54"), SubResource("Resource_tylcr"), SubResource("Resource_omvaj"), SubResource("Resource_jcxh2"), SubResource("Resource_kbohq"), SubResource("Resource_qjwwv"), SubResource("Resource_ikk7d"), SubResource("Resource_15ria"), SubResource("Resource_dbske"), SubResource("Resource_qfqqr"), SubResource("Resource_dyi80")])

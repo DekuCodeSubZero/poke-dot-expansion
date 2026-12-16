@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dh7u8vxu6cbch"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_dbi15"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0ucmh"]
+
+[sub_resource type="Resource" id="Resource_kufmq"]
+script = ExtResource("1_dbi15")
+moveEffect = 15
+stageDef = 1
+stageSpDef = 1
+
+[resource]
+script = ExtResource("2_0ucmh")
+id = 602
+moveName = "Magnetic Flux"
+description = "Raises the defenses of
+those with Plus or Minus."
+effect = 212
+type = 14
+category = 3
+accuracy = 0
+target = 8
+pp = 20
+zMoveValue = 20
+ignoresProtect = true
+snatchAffected = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_dbi15")]([SubResource("Resource_kufmq")])

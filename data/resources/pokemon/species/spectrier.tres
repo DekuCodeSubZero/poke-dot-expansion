@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bi5svc8upixga"]
+
+[ext_resource type="Texture2D" uid="uid://bnatajcq1f5vj" path="res://graphics/pokemon/spectrier/back.png" id="1_kqmby"]
+[ext_resource type="Texture2D" uid="uid://b4sjubtbhp6u6" path="res://graphics/pokemon/spectrier/back_shiny.png" id="2_87ug3"]
+[ext_resource type="AudioStream" uid="uid://bjhnfgfsnqwta" path="res://sfx/se/cries/spectrier.wav" id="3_wpyqn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2g8mp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lagj2"]
+[ext_resource type="Texture2D" uid="uid://bywi83j3puonf" path="res://graphics/pokemon/spectrier/front.png" id="6_yl67d"]
+[ext_resource type="Texture2D" uid="uid://u2ie44q3cn0g" path="res://graphics/pokemon/spectrier/front_shiny.png" id="7_s5o8g"]
+[ext_resource type="Texture2D" uid="uid://d0p30ialsjc78" path="res://graphics/pokemon/spectrier/icon.png" id="8_non2n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gbnhg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0rbuu"]
+
+[sub_resource type="Resource" id="Resource_mrfbf"]
+script = ExtResource("9_gbnhg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wglwh"]
+script = ExtResource("9_gbnhg")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_p61q1"]
+script = ExtResource("9_gbnhg")
+nivel = 6
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_pmsr2"]
+script = ExtResource("9_gbnhg")
+nivel = 12
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_1jw62"]
+script = ExtResource("9_gbnhg")
+nivel = 18
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_774fg"]
+script = ExtResource("9_gbnhg")
+nivel = 24
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_thb1a"]
+script = ExtResource("9_gbnhg")
+nivel = 30
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_2b5lc"]
+script = ExtResource("9_gbnhg")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_4kwtv"]
+script = ExtResource("9_gbnhg")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_fmmnm"]
+script = ExtResource("9_gbnhg")
+nivel = 48
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_oid7j"]
+script = ExtResource("9_gbnhg")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_w6etx"]
+script = ExtResource("9_gbnhg")
+nivel = 60
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_k1dif"]
+script = ExtResource("9_gbnhg")
+nivel = 66
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_m3cdo"]
+script = ExtResource("9_gbnhg")
+nivel = 72
+moveID = 417
+
+[resource]
+script = ExtResource("10_0rbuu")
+id = 897
+baseHP = 100
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 130
+baseSpAttack = 145
+baseSpDefense = 80
+types = Array[int]([8, 8])
+catchRate = 3
+expYield = 290
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([265, 0, 0])
+categoryName = "Swift Horse"
+speciesName = "Spectrier"
+cryID = ExtResource("3_wpyqn")
+natDexNum = 897
+height = 2.0
+weight = 44.5
+description = "It probes its surroundings with all its
+senses save one--it doesn't use its sense
+of sight. Spectrier's kicks are said to
+separate soul from body."
+bodyColor = 4
+frontNormal = ExtResource("6_yl67d")
+frontShiny = ExtResource("7_s5o8g")
+backNormal = ExtResource("1_kqmby")
+backShiny = ExtResource("2_87ug3")
+icon = ExtResource("8_non2n")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_gbnhg")]([SubResource("Resource_mrfbf"), SubResource("Resource_wglwh"), SubResource("Resource_p61q1"), SubResource("Resource_pmsr2"), SubResource("Resource_1jw62"), SubResource("Resource_774fg"), SubResource("Resource_thb1a"), SubResource("Resource_2b5lc"), SubResource("Resource_4kwtv"), SubResource("Resource_fmmnm"), SubResource("Resource_oid7j"), SubResource("Resource_w6etx"), SubResource("Resource_k1dif"), SubResource("Resource_m3cdo")])
+isSubLegendary = true

@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cvhbflnf1olg1"]
+
+[ext_resource type="Texture2D" uid="uid://dg4d271ehhpib" path="res://graphics/pokemon/espurr/back.png" id="1_4togo"]
+[ext_resource type="Texture2D" uid="uid://rp16jyph2oma" path="res://graphics/pokemon/espurr/back_shiny.png" id="2_mo5q8"]
+[ext_resource type="AudioStream" uid="uid://ceuetcsfhehr7" path="res://sfx/se/cries/espurr.wav" id="3_ls8t5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s36xt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mmik8"]
+[ext_resource type="Texture2D" uid="uid://ch7tjft7j6hr3" path="res://graphics/pokemon/espurr/front.png" id="6_ieng3"]
+[ext_resource type="Texture2D" uid="uid://c1ipfydvaber0" path="res://graphics/pokemon/espurr/front_shiny.png" id="7_u68uo"]
+[ext_resource type="Texture2D" uid="uid://blwgkpoqqqax3" path="res://graphics/pokemon/espurr/icon.png" id="8_jkl1i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lo2t0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fuxa6"]
+
+[sub_resource type="Resource" id="Resource_ctjdk"]
+script = ExtResource("4_s36xt")
+metodo = 1
+param = 25
+especieDestino = 678
+
+[sub_resource type="Resource" id="Resource_itdwn"]
+script = ExtResource("4_s36xt")
+metodo = 1
+param = 25
+especieDestino = 1155
+
+[sub_resource type="Resource" id="Resource_3j7qf"]
+script = ExtResource("9_lo2t0")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_jppb7"]
+script = ExtResource("9_lo2t0")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_iw00b"]
+script = ExtResource("9_lo2t0")
+nivel = 3
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_s8pkh"]
+script = ExtResource("9_lo2t0")
+nivel = 6
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_1dgfq"]
+script = ExtResource("9_lo2t0")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_rhxy8"]
+script = ExtResource("9_lo2t0")
+nivel = 18
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_pna4m"]
+script = ExtResource("9_lo2t0")
+nivel = 21
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_8oyvb"]
+script = ExtResource("9_lo2t0")
+nivel = 30
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_sn5or"]
+script = ExtResource("9_lo2t0")
+nivel = 30
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_1p8ec"]
+script = ExtResource("9_lo2t0")
+nivel = 33
+moveID = 473
+
+[resource]
+script = ExtResource("10_fuxa6")
+id = 677
+baseHP = 62
+baseAttack = 48
+baseDefense = 54
+baseSpeed = 68
+baseSpAttack = 63
+baseSpDefense = 60
+types = Array[int]([15, 15])
+catchRate = 190
+expYield = 71
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([51, 151, 20])
+categoryName = "Restraint"
+speciesName = "Espurr"
+cryID = ExtResource("3_ls8t5")
+natDexNum = 677
+height = 0.3
+weight = 3.5
+description = "It has enough psychic energy to blast
+everything within 300 feet of itself.
+The organ that emits its intense psychic
+power is sheltered by its ears."
+bodyColor = 7
+frontNormal = ExtResource("6_ieng3")
+frontShiny = ExtResource("7_u68uo")
+backNormal = ExtResource("1_4togo")
+backShiny = ExtResource("2_mo5q8")
+icon = ExtResource("8_jkl1i")
+frontPicYOffset = 10
+backPicYOffset = 7
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_lo2t0")]([SubResource("Resource_3j7qf"), SubResource("Resource_jppb7"), SubResource("Resource_iw00b"), SubResource("Resource_s8pkh"), SubResource("Resource_1dgfq"), SubResource("Resource_rhxy8"), SubResource("Resource_pna4m"), SubResource("Resource_8oyvb"), SubResource("Resource_sn5or"), SubResource("Resource_1p8ec")])
+evolutions = Array[ExtResource("4_s36xt")]([SubResource("Resource_ctjdk"), SubResource("Resource_itdwn")])

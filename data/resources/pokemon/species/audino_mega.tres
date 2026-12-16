@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7ewc2lu3uq6r"]
+
+[ext_resource type="Texture2D" uid="uid://4ukclohonuew" path="res://graphics/pokemon/audino/mega/back.png" id="1_aio4g"]
+[ext_resource type="Texture2D" uid="uid://vdsar1hf1p07" path="res://graphics/pokemon/audino/mega/back_shiny.png" id="2_jmndx"]
+[ext_resource type="AudioStream" uid="uid://duis38eqa2dfi" path="res://sfx/se/cries/audino_mega.wav" id="3_aulwf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_38guf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6xyfu"]
+[ext_resource type="Texture2D" uid="uid://dl8gsvspnyjqs" path="res://graphics/pokemon/audino/mega/front.png" id="6_tfv8c"]
+[ext_resource type="Texture2D" uid="uid://cbdg8rt1bonhf" path="res://graphics/pokemon/audino/mega/front_shiny.png" id="7_rjh8w"]
+[ext_resource type="Texture2D" uid="uid://cu0jwmhcccmtd" path="res://graphics/pokemon/audino/mega/icon.png" id="8_8qlxm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_466hm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cgq4y"]
+
+[sub_resource type="Resource" id="Resource_nn5de"]
+script = ExtResource("5_6xyfu")
+metodo = 14
+especieDestino = 951
+item = 337
+
+[sub_resource type="Resource" id="Resource_pryjx"]
+script = ExtResource("5_6xyfu")
+metodo = 5
+especieDestino = 531
+
+[sub_resource type="Resource" id="Resource_j3ymd"]
+script = ExtResource("5_6xyfu")
+metodo = 7
+especieDestino = 531
+
+[sub_resource type="Resource" id="Resource_kb7gh"]
+script = ExtResource("9_466hm")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_ldo5e"]
+script = ExtResource("9_466hm")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_jars6"]
+script = ExtResource("9_466hm")
+nivel = 4
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_oqg52"]
+script = ExtResource("9_466hm")
+nivel = 9
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_ea8j5"]
+script = ExtResource("9_466hm")
+nivel = 12
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ntvfv"]
+script = ExtResource("9_466hm")
+nivel = 16
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_baixq"]
+script = ExtResource("9_466hm")
+nivel = 20
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_tqiqw"]
+script = ExtResource("9_466hm")
+nivel = 24
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_wukh2"]
+script = ExtResource("9_466hm")
+nivel = 28
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_7wg7v"]
+script = ExtResource("9_466hm")
+nivel = 32
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_e3wi2"]
+script = ExtResource("9_466hm")
+nivel = 36
+moveID = 493
+
+[sub_resource type="Resource" id="Resource_m51qj"]
+script = ExtResource("9_466hm")
+nivel = 40
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_rud67"]
+script = ExtResource("9_466hm")
+nivel = 44
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_u7lwn"]
+script = ExtResource("9_466hm")
+nivel = 48
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xxuid"]
+script = ExtResource("9_466hm")
+nivel = 52
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_t2eis"]
+script = ExtResource("9_466hm")
+nivel = 56
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_72ewm"]
+script = ExtResource("9_466hm")
+nivel = 60
+moveID = 387
+
+[resource]
+script = ExtResource("10_cgq4y")
+id = 951
+baseHP = 103
+baseAttack = 60
+baseDefense = 126
+baseSpeed = 50
+baseSpAttack = 80
+baseSpDefense = 126
+types = Array[int]([1, 19])
+expYield = 425
+evYieldHP = 2
+itemCommon = 520
+itemRare = 523
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 131, 131])
+categoryName = "Hearing"
+speciesName = "Audino"
+cryID = ExtResource("3_aulwf")
+natDexNum = 531
+height = 1.5
+weight = 32.0
+description = "Mega Audino emits a soothing pulse from
+its body that reduces hostility in others.
+Anything that comes into contact with its
+second feelers will fall into a deep sleep."
+bodyColor = 8
+frontNormal = ExtResource("6_tfv8c")
+frontShiny = ExtResource("7_rjh8w")
+backNormal = ExtResource("1_aio4g")
+backShiny = ExtResource("2_jmndx")
+icon = ExtResource("8_8qlxm")
+frontPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_466hm")]([SubResource("Resource_kb7gh"), SubResource("Resource_ldo5e"), SubResource("Resource_jars6"), SubResource("Resource_oqg52"), SubResource("Resource_ea8j5"), SubResource("Resource_ntvfv"), SubResource("Resource_baixq"), SubResource("Resource_tqiqw"), SubResource("Resource_wukh2"), SubResource("Resource_7wg7v"), SubResource("Resource_e3wi2"), SubResource("Resource_m51qj"), SubResource("Resource_rud67"), SubResource("Resource_u7lwn"), SubResource("Resource_xxuid"), SubResource("Resource_t2eis"), SubResource("Resource_72ewm")])
+formSpeciesIDTable = Array[int]([531, 951])
+formChangeTable = Array[ExtResource("5_6xyfu")]([SubResource("Resource_nn5de"), SubResource("Resource_pryjx"), SubResource("Resource_j3ymd")])
+isMegaEvolution = true

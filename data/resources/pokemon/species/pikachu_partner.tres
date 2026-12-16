@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dns0lcwdgdtex"]
+
+[ext_resource type="Texture2D" uid="uid://c0wjtqmscj07e" path="res://graphics/pokemon/pikachu/partner/back.png" id="1_05jh3"]
+[ext_resource type="Texture2D" uid="uid://ce11qewir1bc3" path="res://graphics/pokemon/pikachu/partner/back_shiny.png" id="2_hjwts"]
+[ext_resource type="AudioStream" uid="uid://vet0h0u740mj" path="res://sfx/se/cries/pikachu.wav" id="3_mqtf2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_57rpk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1koqq"]
+[ext_resource type="Texture2D" uid="uid://b4p2vsowb4n35" path="res://graphics/pokemon/pikachu/partner/front.png" id="6_4ekw0"]
+[ext_resource type="Texture2D" uid="uid://e5b13c4m4gv1" path="res://graphics/pokemon/pikachu/partner/front_shiny.png" id="7_ty1kv"]
+[ext_resource type="Texture2D" uid="uid://c45r2wnmo4gbw" path="res://graphics/pokemon/pikachu/partner/icon.png" id="8_wpv71"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3vsu3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_603if"]
+
+[sub_resource type="Resource" id="Resource_lhe80"]
+script = ExtResource("9_3vsu3")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_hbfj0"]
+script = ExtResource("9_3vsu3")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_da1b5"]
+script = ExtResource("9_3vsu3")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_gh727"]
+script = ExtResource("9_3vsu3")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_58km7"]
+script = ExtResource("9_3vsu3")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_w07cj"]
+script = ExtResource("9_3vsu3")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_p3toi"]
+script = ExtResource("9_3vsu3")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_j4kl3"]
+script = ExtResource("9_3vsu3")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_3t4ru"]
+script = ExtResource("9_3vsu3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_a76vn"]
+script = ExtResource("9_3vsu3")
+nivel = 4
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_cmg3f"]
+script = ExtResource("9_3vsu3")
+nivel = 8
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_bvh3o"]
+script = ExtResource("9_3vsu3")
+nivel = 12
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_5q5ef"]
+script = ExtResource("9_3vsu3")
+nivel = 16
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_vghe2"]
+script = ExtResource("9_3vsu3")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_vargp"]
+script = ExtResource("9_3vsu3")
+nivel = 24
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_3q2r8"]
+script = ExtResource("9_3vsu3")
+nivel = 28
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_oq3vw"]
+script = ExtResource("9_3vsu3")
+nivel = 32
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_1lmug"]
+script = ExtResource("9_3vsu3")
+nivel = 36
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_dhyyr"]
+script = ExtResource("9_3vsu3")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_j60k3"]
+script = ExtResource("9_3vsu3")
+nivel = 44
+moveID = 87
+
+[resource]
+script = ExtResource("10_603if")
+id = 1021
+baseHP = 35
+baseAttack = 55
+baseDefense = 40
+baseSpeed = 90
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([14, 14])
+catchRate = 190
+evYieldSpeed = 2
+itemRare = 392
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([9, 0, 31])
+categoryName = "Mouse"
+speciesName = "Pikachu"
+cryID = ExtResource("3_mqtf2")
+natDexNum = 25
+height = 0.4
+weight = 6.0
+description = "This Pikachu wears its partner's cap, which
+is proof of the strong bond Pikachu and
+its partner formed as the two overcame
+many hardships together."
+bodyColor = 2
+frontNormal = ExtResource("6_4ekw0")
+frontShiny = ExtResource("7_ty1kv")
+backNormal = ExtResource("1_05jh3")
+backShiny = ExtResource("2_hjwts")
+icon = ExtResource("8_wpv71")
+frontPicYOffset = 9
+backPicYOffset = 4
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_3vsu3")]([SubResource("Resource_lhe80"), SubResource("Resource_hbfj0"), SubResource("Resource_da1b5"), SubResource("Resource_gh727"), SubResource("Resource_58km7"), SubResource("Resource_w07cj"), SubResource("Resource_p3toi"), SubResource("Resource_j4kl3"), SubResource("Resource_3t4ru"), SubResource("Resource_a76vn"), SubResource("Resource_cmg3f"), SubResource("Resource_bvh3o"), SubResource("Resource_5q5ef"), SubResource("Resource_vghe2"), SubResource("Resource_vargp"), SubResource("Resource_3q2r8"), SubResource("Resource_oq3vw"), SubResource("Resource_1lmug"), SubResource("Resource_dhyyr"), SubResource("Resource_j60k3")])
+formSpeciesIDTable = Array[int]([25, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1493, 1487])

@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://drialy34qgclb"]
+
+[ext_resource type="Texture2D" uid="uid://cu4fq3mutkxxb" path="res://graphics/pokemon/ponyta/galar/back.png" id="1_d3qsa"]
+[ext_resource type="Texture2D" uid="uid://b3082rob3iees" path="res://graphics/pokemon/ponyta/galar/back_shiny.png" id="2_uhybf"]
+[ext_resource type="AudioStream" uid="uid://cfu4ttvwo05r0" path="res://sfx/se/cries/ponyta.wav" id="3_eq5wv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nvtd2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_osp80"]
+[ext_resource type="Texture2D" uid="uid://bhqmwlxebxkim" path="res://graphics/pokemon/ponyta/galar/front.png" id="6_qegdb"]
+[ext_resource type="Texture2D" uid="uid://dbngq7cnxpq1b" path="res://graphics/pokemon/ponyta/galar/front_shiny.png" id="7_cmfcl"]
+[ext_resource type="Texture2D" uid="uid://13e82mripqnd" path="res://graphics/pokemon/ponyta/galar/icon.png" id="8_45k40"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xi15i"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3g2jq"]
+
+[sub_resource type="Resource" id="Resource_3b6c0"]
+script = ExtResource("4_nvtd2")
+metodo = 1
+param = 40
+especieDestino = 976
+
+[sub_resource type="Resource" id="Resource_3wmsr"]
+script = ExtResource("9_xi15i")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_lxny5"]
+script = ExtResource("9_xi15i")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6ostb"]
+script = ExtResource("9_xi15i")
+nivel = 5
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_gjxdd"]
+script = ExtResource("9_xi15i")
+nivel = 10
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_rdvvi"]
+script = ExtResource("9_xi15i")
+nivel = 15
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_kqveu"]
+script = ExtResource("9_xi15i")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_7imw2"]
+script = ExtResource("9_xi15i")
+nivel = 25
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_avvxg"]
+script = ExtResource("9_xi15i")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_crqeb"]
+script = ExtResource("9_xi15i")
+nivel = 35
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_e0h3x"]
+script = ExtResource("9_xi15i")
+nivel = 41
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_w4c52"]
+script = ExtResource("9_xi15i")
+nivel = 45
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_y6whb"]
+script = ExtResource("9_xi15i")
+nivel = 50
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_32clj"]
+script = ExtResource("9_xi15i")
+nivel = 55
+moveID = 361
+
+[resource]
+script = ExtResource("10_3g2jq")
+id = 975
+baseHP = 50
+baseAttack = 85
+baseDefense = 55
+baseSpeed = 90
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([15, 15])
+catchRate = 190
+expYield = 82
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 257, 107])
+categoryName = "Unique Horn"
+speciesName = "Ponyta"
+cryID = ExtResource("3_eq5wv")
+natDexNum = 77
+height = 0.8
+weight = 24.0
+description = "Its small horn hides a healing power.
+This Pokémon will look into your eyes and
+read the contents of your heart. If it
+finds evil there, it promptly hides away."
+bodyColor = 8
+frontNormal = ExtResource("6_qegdb")
+frontShiny = ExtResource("7_cmfcl")
+backNormal = ExtResource("1_d3qsa")
+backShiny = ExtResource("2_uhybf")
+icon = ExtResource("8_45k40")
+frontPicYOffset = 8
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_xi15i")]([SubResource("Resource_3wmsr"), SubResource("Resource_lxny5"), SubResource("Resource_6ostb"), SubResource("Resource_gjxdd"), SubResource("Resource_rdvvi"), SubResource("Resource_kqveu"), SubResource("Resource_7imw2"), SubResource("Resource_avvxg"), SubResource("Resource_crqeb"), SubResource("Resource_e0h3x"), SubResource("Resource_w4c52"), SubResource("Resource_y6whb"), SubResource("Resource_32clj")])
+evolutions = Array[ExtResource("4_nvtd2")]([SubResource("Resource_3b6c0")])
+formSpeciesIDTable = Array[int]([77, 975])
+isGalarianForm = true

@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwg8ljtecr4r8"]
+
+[ext_resource type="Texture2D" uid="uid://col23fesnmowq" path="res://graphics/pokemon/spoink/back.png" id="1_uqygw"]
+[ext_resource type="Texture2D" uid="uid://gi0vlgu6wfvk" path="res://graphics/pokemon/spoink/back_shiny.png" id="2_xtak3"]
+[ext_resource type="AudioStream" uid="uid://qovt66lcjtfa" path="res://sfx/se/cries/spoink.wav" id="3_cgwfh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ktso0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tsiv7"]
+[ext_resource type="Texture2D" uid="uid://cr58gfle8sde7" path="res://graphics/pokemon/spoink/front.png" id="6_oo6ru"]
+[ext_resource type="Texture2D" uid="uid://bs8o3ggs7e027" path="res://graphics/pokemon/spoink/front_shiny.png" id="7_i38n1"]
+[ext_resource type="Texture2D" uid="uid://dhyjdk1qtgntg" path="res://graphics/pokemon/spoink/icon.png" id="8_jdrhc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fjx1e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t4vha"]
+
+[sub_resource type="Resource" id="Resource_8eghe"]
+script = ExtResource("4_ktso0")
+metodo = 1
+param = 32
+especieDestino = 326
+
+[sub_resource type="Resource" id="Resource_w7357"]
+script = ExtResource("9_fjx1e")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_vur5s"]
+script = ExtResource("9_fjx1e")
+nivel = 7
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_2m5is"]
+script = ExtResource("9_fjx1e")
+nivel = 10
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_xju8n"]
+script = ExtResource("9_fjx1e")
+nivel = 14
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_3e71j"]
+script = ExtResource("9_fjx1e")
+nivel = 18
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_77rbw"]
+script = ExtResource("9_fjx1e")
+nivel = 22
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_3m2iq"]
+script = ExtResource("9_fjx1e")
+nivel = 29
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_8wjit"]
+script = ExtResource("9_fjx1e")
+nivel = 29
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_ypj70"]
+script = ExtResource("9_fjx1e")
+nivel = 33
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_7s4xt"]
+script = ExtResource("9_fjx1e")
+nivel = 38
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_30sf2"]
+script = ExtResource("9_fjx1e")
+nivel = 40
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_55fhf"]
+script = ExtResource("9_fjx1e")
+nivel = 44
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_808px"]
+script = ExtResource("9_fjx1e")
+nivel = 50
+moveID = 340
+
+[resource]
+script = ExtResource("10_t4vha")
+id = 325
+baseHP = 60
+baseAttack = 25
+baseDefense = 35
+baseSpeed = 60
+baseSpAttack = 70
+baseSpDefense = 80
+types = Array[int]([15, 15])
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([47, 20, 82])
+categoryName = "Bounce"
+speciesName = "Spoink"
+cryID = ExtResource("3_cgwfh")
+natDexNum = 325
+height = 0.7
+weight = 30.6
+description = "A Pokémon that manipulates psychic power
+at will. It doesn't stop bouncing even when
+it is asleep. It loves eating mushrooms
+that grow underground."
+bodyColor = 4
+frontNormal = ExtResource("6_oo6ru")
+frontShiny = ExtResource("7_i38n1")
+backNormal = ExtResource("1_uqygw")
+backShiny = ExtResource("2_xtak3")
+icon = ExtResource("8_jdrhc")
+frontPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_fjx1e")]([SubResource("Resource_w7357"), SubResource("Resource_vur5s"), SubResource("Resource_2m5is"), SubResource("Resource_xju8n"), SubResource("Resource_3e71j"), SubResource("Resource_77rbw"), SubResource("Resource_3m2iq"), SubResource("Resource_8wjit"), SubResource("Resource_ypj70"), SubResource("Resource_7s4xt"), SubResource("Resource_30sf2"), SubResource("Resource_55fhf"), SubResource("Resource_808px")])
+evolutions = Array[ExtResource("4_ktso0")]([SubResource("Resource_8eghe")])

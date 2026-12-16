@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://di2q7dsa4t2ha"]
+
+[ext_resource type="Texture2D" uid="uid://babvwxv5vb2ea" path="res://graphics/pokemon/keldeo/back.png" id="1_xdfxn"]
+[ext_resource type="Texture2D" uid="uid://6drfroo46l8s" path="res://graphics/pokemon/keldeo/back_shiny.png" id="2_eyma1"]
+[ext_resource type="AudioStream" uid="uid://b8w810fgtn3p5" path="res://sfx/se/cries/keldeo.wav" id="3_1xw7k"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yjnln"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tf5wd"]
+[ext_resource type="Texture2D" uid="uid://cfkncpnnmqrdr" path="res://graphics/pokemon/keldeo/front.png" id="6_4rj61"]
+[ext_resource type="Texture2D" uid="uid://c6lwk2efvad02" path="res://graphics/pokemon/keldeo/front_shiny.png" id="7_o8do3"]
+[ext_resource type="Texture2D" uid="uid://bfpv047f4jiep" path="res://graphics/pokemon/keldeo/icon.png" id="8_s1i0s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g0xxb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jr40n"]
+
+[sub_resource type="Resource" id="Resource_p7n0e"]
+script = ExtResource("5_tf5wd")
+metodo = 3
+especieDestino = 1106
+move = 548
+
+[sub_resource type="Resource" id="Resource_t7j8i"]
+script = ExtResource("5_tf5wd")
+metodo = 3
+especieDestino = 647
+move = 548
+
+[sub_resource type="Resource" id="Resource_uan1o"]
+script = ExtResource("9_g0xxb")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_kw2be"]
+script = ExtResource("9_g0xxb")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_blrwf"]
+script = ExtResource("9_g0xxb")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_wkl5x"]
+script = ExtResource("9_g0xxb")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_k8t18"]
+script = ExtResource("9_g0xxb")
+moveID = 548
+
+[sub_resource type="Resource" id="Resource_6inv8"]
+script = ExtResource("9_g0xxb")
+nivel = 7
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_e8lu0"]
+script = ExtResource("9_g0xxb")
+nivel = 14
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_laj6a"]
+script = ExtResource("9_g0xxb")
+nivel = 21
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_2yiay"]
+script = ExtResource("9_g0xxb")
+nivel = 28
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_j7qlo"]
+script = ExtResource("9_g0xxb")
+nivel = 35
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_6tqkw"]
+script = ExtResource("9_g0xxb")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_si2kw"]
+script = ExtResource("9_g0xxb")
+nivel = 49
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_uywuf"]
+script = ExtResource("9_g0xxb")
+nivel = 56
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_44wwt"]
+script = ExtResource("9_g0xxb")
+nivel = 63
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_mw41r"]
+script = ExtResource("9_g0xxb")
+nivel = 70
+moveID = 370
+
+[resource]
+script = ExtResource("10_jr40n")
+id = 647
+baseHP = 91
+baseAttack = 72
+baseDefense = 90
+baseSpeed = 108
+baseSpAttack = 129
+baseSpDefense = 90
+types = Array[int]([12, 2])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([154, 0, 0])
+categoryName = "Colt"
+speciesName = "Keldeo"
+cryID = ExtResource("3_1xw7k")
+natDexNum = 647
+height = 1.4
+weight = 48.5
+description = "When it is resolute, its body fills with
+power and it becomes swifter. It crosses
+the world, running over the surfaces of
+oceans and rivers."
+bodyColor = 2
+frontNormal = ExtResource("6_4rj61")
+frontShiny = ExtResource("7_o8do3")
+backNormal = ExtResource("1_xdfxn")
+backShiny = ExtResource("2_eyma1")
+icon = ExtResource("8_s1i0s")
+frontPicYOffset = 5
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_g0xxb")]([SubResource("Resource_uan1o"), SubResource("Resource_kw2be"), SubResource("Resource_blrwf"), SubResource("Resource_wkl5x"), SubResource("Resource_k8t18"), SubResource("Resource_6inv8"), SubResource("Resource_e8lu0"), SubResource("Resource_laj6a"), SubResource("Resource_2yiay"), SubResource("Resource_j7qlo"), SubResource("Resource_6tqkw"), SubResource("Resource_si2kw"), SubResource("Resource_uywuf"), SubResource("Resource_44wwt"), SubResource("Resource_mw41r")])
+formSpeciesIDTable = Array[int]([647, 1106])
+formChangeTable = Array[ExtResource("5_tf5wd")]([SubResource("Resource_p7n0e"), SubResource("Resource_t7j8i")])
+isMythical = true
+isFrontierBanned = true

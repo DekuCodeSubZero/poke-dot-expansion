@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1a3vjkoj4t4m"]
+
+[ext_resource type="Texture2D" uid="uid://sjktg0uujdbp" path="res://graphics/pokemon/iron_boulder/back.png" id="1_c2cy7"]
+[ext_resource type="Texture2D" uid="uid://dcnrkmm7sehdo" path="res://graphics/pokemon/iron_boulder/back_shiny.png" id="2_ptur5"]
+[ext_resource type="AudioStream" uid="uid://1oylq5nu1ile" path="res://sfx/se/cries/iron_boulder.wav" id="3_3rrow"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dcurw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5iaj3"]
+[ext_resource type="Texture2D" uid="uid://yjuv6dovgv3a" path="res://graphics/pokemon/iron_boulder/front.png" id="6_172bj"]
+[ext_resource type="Texture2D" uid="uid://dcrxx640yvkdr" path="res://graphics/pokemon/iron_boulder/front_shiny.png" id="7_fmc4m"]
+[ext_resource type="Texture2D" uid="uid://buymos5wuw3k1" path="res://graphics/pokemon/iron_boulder/icon.png" id="8_nqrh6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2gx7o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_15cjd"]
+
+[sub_resource type="Resource" id="Resource_ervx2"]
+script = ExtResource("9_2gx7o")
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_negp8"]
+script = ExtResource("9_2gx7o")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_wc6ab"]
+script = ExtResource("9_2gx7o")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_02qjv"]
+script = ExtResource("9_2gx7o")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_3gu23"]
+script = ExtResource("9_2gx7o")
+nivel = 7
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_a1ya3"]
+script = ExtResource("9_2gx7o")
+nivel = 14
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_yxrho"]
+script = ExtResource("9_2gx7o")
+nivel = 21
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ij3f3"]
+script = ExtResource("9_2gx7o")
+nivel = 28
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_s8wgy"]
+script = ExtResource("9_2gx7o")
+nivel = 35
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_ui572"]
+script = ExtResource("9_2gx7o")
+nivel = 42
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_obvyo"]
+script = ExtResource("9_2gx7o")
+nivel = 49
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_k44n7"]
+script = ExtResource("9_2gx7o")
+nivel = 56
+moveID = 838
+
+[sub_resource type="Resource" id="Resource_8a5iv"]
+script = ExtResource("9_2gx7o")
+nivel = 63
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_qhuki"]
+script = ExtResource("9_2gx7o")
+nivel = 70
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_q4dcc"]
+script = ExtResource("9_2gx7o")
+nivel = 77
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_7yd6y"]
+script = ExtResource("9_2gx7o")
+nivel = 84
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_ak1n2"]
+script = ExtResource("9_2gx7o")
+nivel = 91
+moveID = 416
+
+[resource]
+script = ExtResource("10_15cjd")
+id = 1429
+baseHP = 90
+baseAttack = 120
+baseDefense = 80
+baseSpeed = 124
+baseSpAttack = 68
+baseSpDefense = 108
+types = Array[int]([6, 15])
+catchRate = 10
+expYield = 295
+evYieldSpeed = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Boulder"
+cryID = ExtResource("3_3rrow")
+natDexNum = 1429
+height = 1.5
+weight = 162.5
+description = "It was named after a mysterious
+object recorded in an old book.
+Its body seems to be metallic."
+bodyColor = 7
+frontNormal = ExtResource("6_172bj")
+frontShiny = ExtResource("7_fmc4m")
+backNormal = ExtResource("1_c2cy7")
+backShiny = ExtResource("2_ptur5")
+icon = ExtResource("8_nqrh6")
+frontPicYOffset = 3
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_2gx7o")]([SubResource("Resource_ervx2"), SubResource("Resource_negp8"), SubResource("Resource_wc6ab"), SubResource("Resource_02qjv"), SubResource("Resource_3gu23"), SubResource("Resource_a1ya3"), SubResource("Resource_yxrho"), SubResource("Resource_ij3f3"), SubResource("Resource_s8wgy"), SubResource("Resource_ui572"), SubResource("Resource_obvyo"), SubResource("Resource_k44n7"), SubResource("Resource_8a5iv"), SubResource("Resource_qhuki"), SubResource("Resource_q4dcc"), SubResource("Resource_7yd6y"), SubResource("Resource_ak1n2")])
+isParadox = true

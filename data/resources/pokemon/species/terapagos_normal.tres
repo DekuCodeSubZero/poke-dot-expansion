@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfrjut7ca2yfx"]
+
+[ext_resource type="Texture2D" uid="uid://ce40jna6alu44" path="res://graphics/pokemon/terapagos/back.png" id="1_hhnj1"]
+[ext_resource type="Texture2D" uid="uid://bimj7xvtjp6k7" path="res://graphics/pokemon/terapagos/back_shiny.png" id="2_tebml"]
+[ext_resource type="AudioStream" uid="uid://btng5yjahf63n" path="res://sfx/se/cries/terapagos.wav" id="3_h6cry"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u771m"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v3tav"]
+[ext_resource type="Texture2D" uid="uid://w5grh7fp8nul" path="res://graphics/pokemon/terapagos/front.png" id="6_4bxbs"]
+[ext_resource type="Texture2D" uid="uid://ny171ew4vkcd" path="res://graphics/pokemon/terapagos/front_shiny.png" id="7_2u0pr"]
+[ext_resource type="Texture2D" uid="uid://dnk88wh0up2ul" path="res://graphics/pokemon/terapagos/icon.png" id="8_xam51"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gh3kc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u6igt"]
+
+[sub_resource type="Resource" id="Resource_hjflt"]
+script = ExtResource("5_v3tav")
+metodo = 10
+especieDestino = 1432
+ability = 307
+
+[sub_resource type="Resource" id="Resource_n0h35"]
+script = ExtResource("5_v3tav")
+metodo = 26
+especieDestino = 1433
+
+[sub_resource type="Resource" id="Resource_24nvy"]
+script = ExtResource("5_v3tav")
+metodo = 5
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_7h8ao"]
+script = ExtResource("5_v3tav")
+metodo = 7
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_dtjwu"]
+script = ExtResource("9_gh3kc")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_npavr"]
+script = ExtResource("9_gh3kc")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_v2yu8"]
+script = ExtResource("9_gh3kc")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_fhrlq"]
+script = ExtResource("9_gh3kc")
+nivel = 10
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_l6s0v"]
+script = ExtResource("9_gh3kc")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_3qv3j"]
+script = ExtResource("9_gh3kc")
+nivel = 30
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_wnjxe"]
+script = ExtResource("9_gh3kc")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_4fnmv"]
+script = ExtResource("9_gh3kc")
+nivel = 50
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_q8vvm"]
+script = ExtResource("9_gh3kc")
+nivel = 60
+moveID = 834
+
+[sub_resource type="Resource" id="Resource_fuixi"]
+script = ExtResource("9_gh3kc")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xnp0k"]
+script = ExtResource("9_gh3kc")
+nivel = 80
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_8tyv2"]
+script = ExtResource("9_gh3kc")
+nivel = 90
+moveID = 360
+
+[resource]
+script = ExtResource("10_u6igt")
+id = 1431
+baseHP = 90
+baseAttack = 65
+baseDefense = 85
+baseSpeed = 60
+baseSpAttack = 65
+baseSpDefense = 85
+types = Array[int]([1, 1])
+forceTeraType = 20
+expYield = 90
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 5
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([307, 0, 0])
+categoryName = "Tera"
+speciesName = "Terapagos"
+cryID = ExtResource("3_h6cry")
+natDexNum = 1431
+height = 0.2
+weight = 6.5
+description = "Terapagos protects itself using its
+power to transform energy into hard
+crystals. This Pokémon is the source
+of the Terastal phenomenon."
+bodyColor = 1
+frontNormal = ExtResource("6_4bxbs")
+frontShiny = ExtResource("7_2u0pr")
+backNormal = ExtResource("1_hhnj1")
+backShiny = ExtResource("2_tebml")
+icon = ExtResource("8_xam51")
+frontPicYOffset = 10
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_gh3kc")]([SubResource("Resource_dtjwu"), SubResource("Resource_npavr"), SubResource("Resource_v2yu8"), SubResource("Resource_fhrlq"), SubResource("Resource_l6s0v"), SubResource("Resource_3qv3j"), SubResource("Resource_wnjxe"), SubResource("Resource_4fnmv"), SubResource("Resource_q8vvm"), SubResource("Resource_fuixi"), SubResource("Resource_xnp0k"), SubResource("Resource_8tyv2")])
+formSpeciesIDTable = Array[int]([1431, 1432, 1433])
+formChangeTable = Array[ExtResource("5_v3tav")]([SubResource("Resource_hjflt"), SubResource("Resource_n0h35"), SubResource("Resource_24nvy"), SubResource("Resource_7h8ao")])
+isRestrictedLegendary = true
+isFrontierBanned = true

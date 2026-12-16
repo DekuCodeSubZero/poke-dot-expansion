@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3w84u0ej36eh"]
+
+[ext_resource type="Texture2D" uid="uid://c5peojc0na3i5" path="res://graphics/pokemon/kleavor/back.png" id="1_on52b"]
+[ext_resource type="Texture2D" uid="uid://jw4wyuc1vy6p" path="res://graphics/pokemon/kleavor/back_shiny.png" id="2_7awqr"]
+[ext_resource type="AudioStream" uid="uid://c768vcfknu73l" path="res://sfx/se/cries/kleavor.wav" id="3_owin1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xwwxu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_74aod"]
+[ext_resource type="Texture2D" uid="uid://4rnohxwrxkpj" path="res://graphics/pokemon/kleavor/front.png" id="6_5cjf4"]
+[ext_resource type="Texture2D" uid="uid://txeid2xhyafg" path="res://graphics/pokemon/kleavor/front_shiny.png" id="7_ktrk5"]
+[ext_resource type="Texture2D" uid="uid://di78vxr6oow6s" path="res://graphics/pokemon/kleavor/icon.png" id="8_5emfa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tjk5y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vc0e5"]
+
+[sub_resource type="Resource" id="Resource_tsd3d"]
+script = ExtResource("9_tjk5y")
+nivel = 0
+moveID = 758
+
+[sub_resource type="Resource" id="Resource_shp74"]
+script = ExtResource("9_tjk5y")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t1dee"]
+script = ExtResource("9_tjk5y")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_4lpu7"]
+script = ExtResource("9_tjk5y")
+nivel = 4
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_gja6o"]
+script = ExtResource("9_tjk5y")
+nivel = 8
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_ai7hj"]
+script = ExtResource("9_tjk5y")
+nivel = 12
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_fnktk"]
+script = ExtResource("9_tjk5y")
+nivel = 16
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_xibrf"]
+script = ExtResource("9_tjk5y")
+nivel = 20
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_d3gxb"]
+script = ExtResource("9_tjk5y")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_val44"]
+script = ExtResource("9_tjk5y")
+nivel = 28
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_wq17l"]
+script = ExtResource("9_tjk5y")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_256xo"]
+script = ExtResource("9_tjk5y")
+nivel = 36
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_xq2ar"]
+script = ExtResource("9_tjk5y")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_vjnyb"]
+script = ExtResource("9_tjk5y")
+nivel = 44
+moveID = 14
+
+[resource]
+script = ExtResource("10_vc0e5")
+id = 900
+baseHP = 70
+baseAttack = 135
+baseDefense = 95
+baseSpeed = 85
+baseSpAttack = 45
+baseSpDefense = 70
+types = Array[int]([7, 6])
+catchRate = 15
+expYield = 175
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 125, 292])
+categoryName = "Axe"
+speciesName = "Kleavor"
+cryID = ExtResource("3_owin1")
+natDexNum = 900
+height = 1.8
+weight = 89.0
+description = "A violent creature that fells trees with
+its crude axes and shields itself with hard
+stone. Should one encounter this Pokémon
+in the wild, one's only recourse is to flee."
+bodyColor = 5
+frontNormal = ExtResource("6_5cjf4")
+frontShiny = ExtResource("7_ktrk5")
+backNormal = ExtResource("1_on52b")
+backShiny = ExtResource("2_7awqr")
+icon = ExtResource("8_5emfa")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_tjk5y")]([SubResource("Resource_tsd3d"), SubResource("Resource_shp74"), SubResource("Resource_t1dee"), SubResource("Resource_4lpu7"), SubResource("Resource_gja6o"), SubResource("Resource_ai7hj"), SubResource("Resource_fnktk"), SubResource("Resource_xibrf"), SubResource("Resource_d3gxb"), SubResource("Resource_val44"), SubResource("Resource_wq17l"), SubResource("Resource_256xo"), SubResource("Resource_xq2ar"), SubResource("Resource_vjnyb")])

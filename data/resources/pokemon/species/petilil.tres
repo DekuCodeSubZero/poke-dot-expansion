@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyoju4plhgivo"]
+
+[ext_resource type="Texture2D" uid="uid://bj4ltxvd2rapk" path="res://graphics/pokemon/petilil/back.png" id="1_rn1iw"]
+[ext_resource type="Texture2D" uid="uid://ndgsw2b1280p" path="res://graphics/pokemon/petilil/back_shiny.png" id="2_efxu2"]
+[ext_resource type="AudioStream" uid="uid://dwfp8l88odtfi" path="res://sfx/se/cries/petilil.wav" id="3_ns35h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tt1ij"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q6dks"]
+[ext_resource type="Texture2D" uid="uid://csbuy5xikjpr4" path="res://graphics/pokemon/petilil/front.png" id="6_ii6sl"]
+[ext_resource type="Texture2D" uid="uid://cbttitt7hq4xq" path="res://graphics/pokemon/petilil/front_shiny.png" id="7_h4mvv"]
+[ext_resource type="Texture2D" uid="uid://b84ejubrcy8wu" path="res://graphics/pokemon/petilil/icon.png" id="8_fautw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fvvj1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ys7rx"]
+
+[sub_resource type="Resource" id="Resource_na23t"]
+script = ExtResource("4_tt1ij")
+metodo = 3
+param = 216
+especieDestino = 549
+
+[sub_resource type="Resource" id="Resource_a5dun"]
+script = ExtResource("4_tt1ij")
+metodo = 3
+param = 216
+especieDestino = 1001
+
+[sub_resource type="Resource" id="Resource_fqfcc"]
+script = ExtResource("9_fvvj1")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_h4f4o"]
+script = ExtResource("9_fvvj1")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_e8o3c"]
+script = ExtResource("9_fvvj1")
+nivel = 3
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_h3iot"]
+script = ExtResource("9_fvvj1")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_ttotw"]
+script = ExtResource("9_fvvj1")
+nivel = 9
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_10jmr"]
+script = ExtResource("9_fvvj1")
+nivel = 12
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_5i76s"]
+script = ExtResource("9_fvvj1")
+nivel = 15
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_ntd16"]
+script = ExtResource("9_fvvj1")
+nivel = 18
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_qh0sf"]
+script = ExtResource("9_fvvj1")
+nivel = 21
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_srsu7"]
+script = ExtResource("9_fvvj1")
+nivel = 24
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_3uhml"]
+script = ExtResource("9_fvvj1")
+nivel = 27
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_7amto"]
+script = ExtResource("9_fvvj1")
+nivel = 30
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_ae53s"]
+script = ExtResource("9_fvvj1")
+nivel = 33
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_0a3a4"]
+script = ExtResource("9_fvvj1")
+nivel = 36
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_bvo6e"]
+script = ExtResource("9_fvvj1")
+nivel = 39
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_8capp"]
+script = ExtResource("9_fvvj1")
+nivel = 42
+moveID = 437
+
+[resource]
+script = ExtResource("10_ys7rx")
+id = 548
+baseHP = 45
+baseAttack = 35
+baseDefense = 50
+baseSpeed = 30
+baseSpAttack = 70
+baseSpDefense = 50
+types = Array[int]([13, 13])
+catchRate = 190
+expYield = 56
+evYieldSpAttack = 1
+itemRare = 455
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 20, 102])
+categoryName = "Bulb"
+speciesName = "Petilil"
+cryID = ExtResource("3_ns35h")
+natDexNum = 548
+height = 0.5
+weight = 6.6
+description = "By pruning the leaves on its head with
+regularity, this Pokémon can be grown
+into a fine plump shape. These bitter
+leaves refresh those who eat them."
+bodyColor = 3
+frontNormal = ExtResource("6_ii6sl")
+frontShiny = ExtResource("7_h4mvv")
+backNormal = ExtResource("1_rn1iw")
+backShiny = ExtResource("2_efxu2")
+icon = ExtResource("8_fautw")
+frontPicYOffset = 12
+backPicYOffset = 9
+pokemonJumpType = 3
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_fvvj1")]([SubResource("Resource_fqfcc"), SubResource("Resource_h4f4o"), SubResource("Resource_e8o3c"), SubResource("Resource_h3iot"), SubResource("Resource_ttotw"), SubResource("Resource_10jmr"), SubResource("Resource_5i76s"), SubResource("Resource_ntd16"), SubResource("Resource_qh0sf"), SubResource("Resource_srsu7"), SubResource("Resource_3uhml"), SubResource("Resource_7amto"), SubResource("Resource_ae53s"), SubResource("Resource_0a3a4"), SubResource("Resource_bvo6e"), SubResource("Resource_8capp")])
+evolutions = Array[ExtResource("4_tt1ij")]([SubResource("Resource_na23t"), SubResource("Resource_a5dun")])

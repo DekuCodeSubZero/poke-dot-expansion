@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5udwudxcjpsf"]
+
+[ext_resource type="Texture2D" uid="uid://dssj8kr33d75l" path="res://graphics/pokemon/wobbuffet/back.png" id="1_0oc3y"]
+[ext_resource type="Texture2D" uid="uid://vxg8cptyyd7v" path="res://graphics/pokemon/wobbuffet/back_shiny.png" id="2_ifosy"]
+[ext_resource type="AudioStream" uid="uid://vu4ksqeytgec" path="res://sfx/se/cries/wobbuffet.wav" id="3_k6qrr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u6efe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0jij0"]
+[ext_resource type="Texture2D" uid="uid://c5wivqsl1qwuh" path="res://graphics/pokemon/wobbuffet/front.png" id="6_ugb5i"]
+[ext_resource type="Texture2D" uid="uid://ddq4geisqhont" path="res://graphics/pokemon/wobbuffet/front_shiny.png" id="7_vh845"]
+[ext_resource type="Texture2D" uid="uid://di0x6ormd6288" path="res://graphics/pokemon/wobbuffet/icon.png" id="8_dc2qs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_akvnb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_480w7"]
+
+[sub_resource type="Resource" id="Resource_h4i6v"]
+script = ExtResource("9_akvnb")
+nivel = 0
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_v2p6c"]
+script = ExtResource("9_akvnb")
+nivel = 0
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_ihbcq"]
+script = ExtResource("9_akvnb")
+nivel = 0
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_e03yj"]
+script = ExtResource("9_akvnb")
+nivel = 0
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_hcfk2"]
+script = ExtResource("9_akvnb")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_hrunm"]
+script = ExtResource("9_akvnb")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ptgl6"]
+script = ExtResource("9_akvnb")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_00fdn"]
+script = ExtResource("9_akvnb")
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_kup2g"]
+script = ExtResource("9_akvnb")
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_njdru"]
+script = ExtResource("9_akvnb")
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_1f7rl"]
+script = ExtResource("9_akvnb")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_p7af7"]
+script = ExtResource("9_akvnb")
+moveID = 194
+
+[resource]
+script = ExtResource("10_480w7")
+id = 202
+baseHP = 190
+baseAttack = 33
+baseDefense = 58
+baseSpeed = 33
+baseSpAttack = 33
+baseSpDefense = 58
+types = Array[int]([15, 15])
+catchRate = 45
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([23, 0, 140])
+categoryName = "Patient"
+speciesName = "Wobbuffet"
+cryID = ExtResource("3_k6qrr")
+natDexNum = 202
+height = 1.3
+weight = 28.5
+description = "Usually docile, a Wobbuffet strikes back
+ferociously if its black tail is attacked.
+It makes its lair in caves where it waits
+for nightfall."
+bodyColor = 1
+frontNormal = ExtResource("6_ugb5i")
+frontShiny = ExtResource("7_vh845")
+backNormal = ExtResource("1_0oc3y")
+backShiny = ExtResource("2_ifosy")
+icon = ExtResource("8_dc2qs")
+levelUpLearnset = Array[ExtResource("9_akvnb")]([SubResource("Resource_h4i6v"), SubResource("Resource_v2p6c"), SubResource("Resource_ihbcq"), SubResource("Resource_e03yj"), SubResource("Resource_hcfk2"), SubResource("Resource_hrunm"), SubResource("Resource_ptgl6"), SubResource("Resource_00fdn"), SubResource("Resource_kup2g"), SubResource("Resource_njdru"), SubResource("Resource_1f7rl"), SubResource("Resource_p7af7")])

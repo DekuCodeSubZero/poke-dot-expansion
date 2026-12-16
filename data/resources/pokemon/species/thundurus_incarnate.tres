@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c170hykk3wb11"]
+
+[ext_resource type="Texture2D" uid="uid://hke8w4aan6ov" path="res://graphics/pokemon/thundurus/back.png" id="1_j5syq"]
+[ext_resource type="Texture2D" uid="uid://d2ts7d46xhjb7" path="res://graphics/pokemon/thundurus/back_shiny.png" id="2_376us"]
+[ext_resource type="AudioStream" uid="uid://b1ycj4n4ofht5" path="res://sfx/se/cries/thundurus_incarnate.wav" id="3_kt1of"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bcqhy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b8w0e"]
+[ext_resource type="Texture2D" uid="uid://bcyvlpyc10dsb" path="res://graphics/pokemon/thundurus/front.png" id="6_6k18j"]
+[ext_resource type="Texture2D" uid="uid://dcrnkmeu41ud2" path="res://graphics/pokemon/thundurus/front_shiny.png" id="7_25xs6"]
+[ext_resource type="Texture2D" uid="uid://cbrxn1ru77mmb" path="res://graphics/pokemon/thundurus/icon.png" id="8_tq0ou"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5pp8v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_idl31"]
+
+[sub_resource type="Resource" id="Resource_xl8fy"]
+script = ExtResource("5_b8w0e")
+metodo = 2
+especieDestino = 1101
+item = 696
+
+[sub_resource type="Resource" id="Resource_vqwt7"]
+script = ExtResource("5_b8w0e")
+metodo = 2
+especieDestino = 642
+item = 696
+
+[sub_resource type="Resource" id="Resource_r8esh"]
+script = ExtResource("9_5pp8v")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_ja0mu"]
+script = ExtResource("9_5pp8v")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_jpn5n"]
+script = ExtResource("9_5pp8v")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_7sima"]
+script = ExtResource("9_5pp8v")
+nivel = 10
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_rr5gu"]
+script = ExtResource("9_5pp8v")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_wjgtu"]
+script = ExtResource("9_5pp8v")
+nivel = 20
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_i56dp"]
+script = ExtResource("9_5pp8v")
+nivel = 25
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_s0ypi"]
+script = ExtResource("9_5pp8v")
+nivel = 30
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_n8d0r"]
+script = ExtResource("9_5pp8v")
+nivel = 35
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_5sfcs"]
+script = ExtResource("9_5pp8v")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ilpsy"]
+script = ExtResource("9_5pp8v")
+nivel = 45
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_ydx3p"]
+script = ExtResource("9_5pp8v")
+nivel = 50
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_npv80"]
+script = ExtResource("9_5pp8v")
+nivel = 55
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_656pv"]
+script = ExtResource("9_5pp8v")
+nivel = 60
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_o4ipl"]
+script = ExtResource("9_5pp8v")
+nivel = 65
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_6xvjd"]
+script = ExtResource("9_5pp8v")
+nivel = 70
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_b0wdq"]
+script = ExtResource("9_5pp8v")
+nivel = 75
+moveID = 775
+
+[resource]
+script = ExtResource("10_idl31")
+id = 642
+baseHP = 79
+baseAttack = 115
+baseDefense = 70
+baseSpeed = 111
+baseSpAttack = 125
+baseSpDefense = 80
+types = Array[int]([14, 3])
+catchRate = 3
+evYieldAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([158, 0, 128])
+categoryName = "Bolt Strike"
+speciesName = "Thundurus"
+cryID = ExtResource("3_kt1of")
+natDexNum = 642
+height = 1.5
+weight = 61.0
+description = "The spikes on its tail discharge immense
+bolts of lightning. Countless charred
+remains mar the landscape of places
+through which Thundurus has passed."
+bodyColor = 1
+frontNormal = ExtResource("6_6k18j")
+frontShiny = ExtResource("7_25xs6")
+backNormal = ExtResource("1_j5syq")
+backShiny = ExtResource("2_376us")
+icon = ExtResource("8_tq0ou")
+frontPicYOffset = 1
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_5pp8v")]([SubResource("Resource_r8esh"), SubResource("Resource_ja0mu"), SubResource("Resource_jpn5n"), SubResource("Resource_7sima"), SubResource("Resource_rr5gu"), SubResource("Resource_wjgtu"), SubResource("Resource_i56dp"), SubResource("Resource_s0ypi"), SubResource("Resource_n8d0r"), SubResource("Resource_5sfcs"), SubResource("Resource_ilpsy"), SubResource("Resource_ydx3p"), SubResource("Resource_npv80"), SubResource("Resource_656pv"), SubResource("Resource_o4ipl"), SubResource("Resource_6xvjd"), SubResource("Resource_b0wdq")])
+formSpeciesIDTable = Array[int]([642, 1101])
+formChangeTable = Array[ExtResource("5_b8w0e")]([SubResource("Resource_xl8fy"), SubResource("Resource_vqwt7")])
+isSubLegendary = true

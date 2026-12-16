@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwh8ihgmj6i5d"]
+
+[ext_resource type="Texture2D" uid="uid://iq77fqpwwgkl" path="res://graphics/pokemon/copperajah/back.png" id="1_ghn4f"]
+[ext_resource type="Texture2D" uid="uid://ckjiih5535qah" path="res://graphics/pokemon/copperajah/back_shiny.png" id="2_oa7kj"]
+[ext_resource type="AudioStream" uid="uid://cxxbqg55wr114" path="res://sfx/se/cries/copperajah.wav" id="3_picto"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xrta3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_81xg5"]
+[ext_resource type="Texture2D" uid="uid://sfr45kwmo4y7" path="res://graphics/pokemon/copperajah/front.png" id="6_orr4d"]
+[ext_resource type="Texture2D" uid="uid://b8yk5vaudlhsa" path="res://graphics/pokemon/copperajah/front_shiny.png" id="7_eundo"]
+[ext_resource type="Texture2D" uid="uid://bvyroxt262y44" path="res://graphics/pokemon/copperajah/icon.png" id="8_bdih5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_u3el8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_058bf"]
+
+[sub_resource type="Resource" id="Resource_ugi44"]
+script = ExtResource("5_81xg5")
+metodo = 20
+especieDestino = 1519
+
+[sub_resource type="Resource" id="Resource_ladb1"]
+script = ExtResource("5_81xg5")
+metodo = 5
+especieDestino = 879
+
+[sub_resource type="Resource" id="Resource_q0dam"]
+script = ExtResource("5_81xg5")
+metodo = 7
+especieDestino = 879
+
+[sub_resource type="Resource" id="Resource_wt2tr"]
+script = ExtResource("9_u3el8")
+nivel = 0
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_na01s"]
+script = ExtResource("9_u3el8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_g55qr"]
+script = ExtResource("9_u3el8")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_d7e2d"]
+script = ExtResource("9_u3el8")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_gpejr"]
+script = ExtResource("9_u3el8")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_a3mck"]
+script = ExtResource("9_u3el8")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_jfcya"]
+script = ExtResource("9_u3el8")
+nivel = 20
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_hmcg8"]
+script = ExtResource("9_u3el8")
+nivel = 25
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vn5mx"]
+script = ExtResource("9_u3el8")
+nivel = 30
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_ov21i"]
+script = ExtResource("9_u3el8")
+nivel = 37
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_g4rfk"]
+script = ExtResource("9_u3el8")
+nivel = 44
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_cijda"]
+script = ExtResource("9_u3el8")
+nivel = 51
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_kulr7"]
+script = ExtResource("9_u3el8")
+nivel = 58
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_cyd3w"]
+script = ExtResource("9_u3el8")
+nivel = 65
+moveID = 276
+
+[resource]
+script = ExtResource("10_058bf")
+id = 879
+baseHP = 122
+baseAttack = 130
+baseDefense = 69
+baseSpeed = 30
+baseSpAttack = 80
+baseSpDefense = 69
+types = Array[int]([9, 9])
+catchRate = 90
+expYield = 175
+evYieldAttack = 2
+itemRare = 485
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([5, 10])
+abilities = Array[int]([125, 0, 134])
+categoryName = "Copperderm"
+speciesName = "Copperajah"
+cryID = ExtResource("3_picto")
+natDexNum = 879
+height = 3.0
+weight = 650.0
+description = "They came over from another region long
+ago and worked together with humans.
+Their green skin is resistant to water."
+bodyColor = 3
+frontNormal = ExtResource("6_orr4d")
+frontShiny = ExtResource("7_eundo")
+backNormal = ExtResource("1_ghn4f")
+backShiny = ExtResource("2_oa7kj")
+icon = ExtResource("8_bdih5")
+frontPicYOffset = 3
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_u3el8")]([SubResource("Resource_wt2tr"), SubResource("Resource_na01s"), SubResource("Resource_g55qr"), SubResource("Resource_d7e2d"), SubResource("Resource_gpejr"), SubResource("Resource_a3mck"), SubResource("Resource_jfcya"), SubResource("Resource_hmcg8"), SubResource("Resource_vn5mx"), SubResource("Resource_ov21i"), SubResource("Resource_g4rfk"), SubResource("Resource_cijda"), SubResource("Resource_kulr7"), SubResource("Resource_cyd3w")])
+formSpeciesIDTable = Array[int]([879, 1519])
+formChangeTable = Array[ExtResource("5_81xg5")]([SubResource("Resource_ugi44"), SubResource("Resource_ladb1"), SubResource("Resource_q0dam")])

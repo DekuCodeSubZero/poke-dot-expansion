@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://detadh1t234el"]
+
+[ext_resource type="Texture2D" uid="uid://bk6ylmg640pc6" path="res://graphics/pokemon/masquerain/back.png" id="1_xevlf"]
+[ext_resource type="Texture2D" uid="uid://cjknngl2kgf8a" path="res://graphics/pokemon/masquerain/back_shiny.png" id="2_0j3qm"]
+[ext_resource type="AudioStream" uid="uid://ct35cs4qu7uqr" path="res://sfx/se/cries/masquerain.wav" id="3_qxg6q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_l1gfi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a758q"]
+[ext_resource type="Texture2D" uid="uid://d4a0nri667kur" path="res://graphics/pokemon/masquerain/front.png" id="6_e2tsd"]
+[ext_resource type="Texture2D" uid="uid://bl7rkb7vei8gy" path="res://graphics/pokemon/masquerain/front_shiny.png" id="7_l6jtp"]
+[ext_resource type="Texture2D" uid="uid://bwomh1uf8or4l" path="res://graphics/pokemon/masquerain/icon.png" id="8_ibelb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4lave"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wxqg5"]
+
+[sub_resource type="Resource" id="Resource_f4ll5"]
+script = ExtResource("9_4lave")
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_83jxm"]
+script = ExtResource("9_4lave")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_4bfft"]
+script = ExtResource("9_4lave")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_lvbcn"]
+script = ExtResource("9_4lave")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_pjgn4"]
+script = ExtResource("9_4lave")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_s0j2r"]
+script = ExtResource("9_4lave")
+nivel = 17
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_ww4xr"]
+script = ExtResource("9_4lave")
+nivel = 22
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_pu633"]
+script = ExtResource("9_4lave")
+nivel = 22
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_1frvy"]
+script = ExtResource("9_4lave")
+nivel = 26
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_snhsq"]
+script = ExtResource("9_4lave")
+nivel = 32
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_j3avd"]
+script = ExtResource("9_4lave")
+nivel = 38
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_ffrww"]
+script = ExtResource("9_4lave")
+nivel = 44
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_502mk"]
+script = ExtResource("9_4lave")
+nivel = 52
+moveID = 483
+
+[resource]
+script = ExtResource("10_wxqg5")
+id = 284
+baseHP = 70
+baseAttack = 60
+baseDefense = 62
+baseSpDefense = 82
+types = Array[int]([7, 3])
+catchRate = 75
+expYield = 159
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+itemRare = 436
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([2, 3])
+abilities = Array[int]([22, 0, 127])
+categoryName = "Eyeball"
+speciesName = "Masquerain"
+cryID = ExtResource("3_qxg6q")
+natDexNum = 284
+height = 0.8
+weight = 3.6
+description = "It intimidates foes with the large eyelike
+patterns on its antennae. Because it can't
+fly if its wings get wet, it shelters itself
+from rain under large trees and eaves."
+bodyColor = 1
+frontNormal = ExtResource("6_e2tsd")
+frontShiny = ExtResource("7_l6jtp")
+backNormal = ExtResource("1_xevlf")
+backShiny = ExtResource("2_0j3qm")
+icon = ExtResource("8_ibelb")
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_4lave")]([SubResource("Resource_f4ll5"), SubResource("Resource_83jxm"), SubResource("Resource_4bfft"), SubResource("Resource_lvbcn"), SubResource("Resource_pjgn4"), SubResource("Resource_s0j2r"), SubResource("Resource_ww4xr"), SubResource("Resource_pu633"), SubResource("Resource_1frvy"), SubResource("Resource_snhsq"), SubResource("Resource_j3avd"), SubResource("Resource_ffrww"), SubResource("Resource_502mk")])

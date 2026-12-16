@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c2foimfqn4qp0"]
+
+[ext_resource type="Texture2D" uid="uid://872thlqmlprk" path="res://graphics/pokemon/bibarel/back.png" id="1_pbnlb"]
+[ext_resource type="Texture2D" uid="uid://dk00wtd4bif31" path="res://graphics/pokemon/bibarel/back_shiny.png" id="2_lless"]
+[ext_resource type="AudioStream" uid="uid://dk7o7p58wxsbs" path="res://sfx/se/cries/bibarel.wav" id="3_0cjg6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_idy8n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w8nf6"]
+[ext_resource type="Texture2D" uid="uid://ds5j7pax0hdqb" path="res://graphics/pokemon/bibarel/front.png" id="6_jccc1"]
+[ext_resource type="Texture2D" uid="uid://cbxkq4r3r08pn" path="res://graphics/pokemon/bibarel/front_shiny.png" id="7_8a8yn"]
+[ext_resource type="Texture2D" uid="uid://c5tgapo6f8gqg" path="res://graphics/pokemon/bibarel/icon.png" id="8_sjx31"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ftnkv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vf31r"]
+
+[sub_resource type="Resource" id="Resource_42lnd"]
+script = ExtResource("9_ftnkv")
+nivel = 0
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_21d3d"]
+script = ExtResource("9_ftnkv")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_crnvd"]
+script = ExtResource("9_ftnkv")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_wwl2m"]
+script = ExtResource("9_ftnkv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wqeky"]
+script = ExtResource("9_ftnkv")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_blgec"]
+script = ExtResource("9_ftnkv")
+nivel = 5
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_5bbaj"]
+script = ExtResource("9_ftnkv")
+nivel = 9
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_gu8nn"]
+script = ExtResource("9_ftnkv")
+nivel = 13
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_lhcai"]
+script = ExtResource("9_ftnkv")
+nivel = 18
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_gwv2l"]
+script = ExtResource("9_ftnkv")
+nivel = 23
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_yask3"]
+script = ExtResource("9_ftnkv")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ost0h"]
+script = ExtResource("9_ftnkv")
+nivel = 33
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_12rf5"]
+script = ExtResource("9_ftnkv")
+nivel = 38
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_gxanc"]
+script = ExtResource("9_ftnkv")
+nivel = 43
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_j24hh"]
+script = ExtResource("9_ftnkv")
+nivel = 48
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_c1q8i"]
+script = ExtResource("9_ftnkv")
+nivel = 53
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_53v04"]
+script = ExtResource("9_ftnkv")
+nivel = 58
+moveID = 174
+
+[resource]
+script = ExtResource("10_vf31r")
+id = 400
+baseHP = 79
+baseAttack = 85
+baseDefense = 60
+baseSpeed = 71
+baseSpAttack = 55
+baseSpDefense = 60
+types = Array[int]([1, 12])
+catchRate = 127
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([86, 109, 141])
+categoryName = "Beaver"
+speciesName = "Bibarel"
+cryID = ExtResource("3_0cjg6")
+natDexNum = 400
+height = 1.0
+weight = 31.5
+description = "It makes its nest by damming streams
+with bark and mud. A river dammed by
+Bibarel will never overflow its banks,
+which is appreciated by people nearby."
+bodyColor = 5
+frontNormal = ExtResource("6_jccc1")
+frontShiny = ExtResource("7_8a8yn")
+backNormal = ExtResource("1_pbnlb")
+backShiny = ExtResource("2_lless")
+icon = ExtResource("8_sjx31")
+frontPicYOffset = 8
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_ftnkv")]([SubResource("Resource_42lnd"), SubResource("Resource_21d3d"), SubResource("Resource_crnvd"), SubResource("Resource_wwl2m"), SubResource("Resource_wqeky"), SubResource("Resource_blgec"), SubResource("Resource_5bbaj"), SubResource("Resource_gu8nn"), SubResource("Resource_lhcai"), SubResource("Resource_gwv2l"), SubResource("Resource_yask3"), SubResource("Resource_ost0h"), SubResource("Resource_12rf5"), SubResource("Resource_gxanc"), SubResource("Resource_j24hh"), SubResource("Resource_c1q8i"), SubResource("Resource_53v04")])

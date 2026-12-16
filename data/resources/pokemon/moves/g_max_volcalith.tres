@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://j6avqsgvgknl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_u1i57"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0trb7"]
+
+[sub_resource type="Resource" id="Resource_2fv20"]
+script = ExtResource("1_u1i57")
+moveEffect = 164
+
+[resource]
+script = ExtResource("2_0trb7")
+id = 922
+moveName = "G-Max Volcalith"
+description = "G-Max Coalossal attack.
+Hurts non-Rock for 4 turns."
+effect = 255
+type = 6
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_u1i57")]([SubResource("Resource_2fv20")])

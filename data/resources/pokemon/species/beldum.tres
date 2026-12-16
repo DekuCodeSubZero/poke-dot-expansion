@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bqdjcmk20vm5q"]
+
+[ext_resource type="Texture2D" uid="uid://do5uvn3c3chhl" path="res://graphics/pokemon/beldum/back.png" id="1_v6vgn"]
+[ext_resource type="Texture2D" uid="uid://cu4p418c4lbjr" path="res://graphics/pokemon/beldum/back_shiny.png" id="2_hwxvp"]
+[ext_resource type="AudioStream" uid="uid://dlbihr3pjqshr" path="res://sfx/se/cries/beldum.wav" id="3_xudao"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1cbnx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2u8qm"]
+[ext_resource type="Texture2D" uid="uid://c00popcd3s433" path="res://graphics/pokemon/beldum/front.png" id="6_107nq"]
+[ext_resource type="Texture2D" uid="uid://dprcmidjsxg5d" path="res://graphics/pokemon/beldum/front_shiny.png" id="7_py71o"]
+[ext_resource type="Texture2D" uid="uid://dqb603vutnaf7" path="res://graphics/pokemon/beldum/icon.png" id="8_ygt5d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qmpg5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5tyyy"]
+
+[sub_resource type="Resource" id="Resource_01chk"]
+script = ExtResource("4_1cbnx")
+metodo = 1
+param = 20
+especieDestino = 375
+
+[sub_resource type="Resource" id="Resource_yfdg1"]
+script = ExtResource("9_qmpg5")
+moveID = 33
+
+[resource]
+script = ExtResource("10_5tyyy")
+id = 374
+baseHP = 40
+baseAttack = 55
+baseDefense = 80
+baseSpeed = 30
+baseSpAttack = 35
+baseSpDefense = 60
+types = Array[int]([9, 15])
+catchRate = 3
+evYieldDefense = 1
+itemRare = 441
+genderRatio = 255
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([29, 0, 135])
+categoryName = "Iron Ball"
+speciesName = "Beldum"
+cryID = ExtResource("3_xudao")
+natDexNum = 374
+height = 0.6
+weight = 95.2
+description = "When Beldum gather in a swarm, they move
+in perfect unison as if they were but one
+Pokémon. They communicate with each other
+using brain waves."
+bodyColor = 1
+frontNormal = ExtResource("6_107nq")
+frontShiny = ExtResource("7_py71o")
+backNormal = ExtResource("1_v6vgn")
+backShiny = ExtResource("2_hwxvp")
+icon = ExtResource("8_ygt5d")
+frontPicYOffset = 15
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_qmpg5")]([SubResource("Resource_yfdg1")])
+evolutions = Array[ExtResource("4_1cbnx")]([SubResource("Resource_01chk")])

@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://m4m812mj0avp"]
+
+[ext_resource type="Texture2D" uid="uid://dbv4i2b77p7ht" path="res://graphics/pokemon/hatenna/back.png" id="1_vxw56"]
+[ext_resource type="Texture2D" uid="uid://be8nj2ogvg2uk" path="res://graphics/pokemon/hatenna/back_shiny.png" id="2_ks7r3"]
+[ext_resource type="AudioStream" uid="uid://cyscmbtcckkpi" path="res://sfx/se/cries/hatenna.wav" id="3_hqw6x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jyaml"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5q644"]
+[ext_resource type="Texture2D" uid="uid://dlla6c6me2vsi" path="res://graphics/pokemon/hatenna/front.png" id="6_qo3m0"]
+[ext_resource type="Texture2D" uid="uid://co7ytnf1cy2w5" path="res://graphics/pokemon/hatenna/front_shiny.png" id="7_le18c"]
+[ext_resource type="Texture2D" uid="uid://d07oprow3a6ya" path="res://graphics/pokemon/hatenna/icon.png" id="8_4x7qi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ac2w4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_24oss"]
+
+[sub_resource type="Resource" id="Resource_8tkya"]
+script = ExtResource("4_jyaml")
+metodo = 1
+param = 32
+especieDestino = 857
+
+[sub_resource type="Resource" id="Resource_0x6sv"]
+script = ExtResource("9_ac2w4")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_vcuvb"]
+script = ExtResource("9_ac2w4")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_s13ap"]
+script = ExtResource("9_ac2w4")
+nivel = 5
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_d8w3u"]
+script = ExtResource("9_ac2w4")
+nivel = 10
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_7btgy"]
+script = ExtResource("9_ac2w4")
+nivel = 15
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_s6h5d"]
+script = ExtResource("9_ac2w4")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ky8d6"]
+script = ExtResource("9_ac2w4")
+nivel = 25
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_2cfoa"]
+script = ExtResource("9_ac2w4")
+nivel = 30
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_aamnf"]
+script = ExtResource("9_ac2w4")
+nivel = 35
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_71eh7"]
+script = ExtResource("9_ac2w4")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_cjmym"]
+script = ExtResource("9_ac2w4")
+nivel = 45
+moveID = 361
+
+[resource]
+script = ExtResource("10_24oss")
+id = 856
+baseHP = 42
+baseAttack = 30
+baseDefense = 45
+baseSpeed = 39
+baseSpAttack = 56
+baseSpDefense = 53
+types = Array[int]([15, 15])
+catchRate = 235
+expYield = 53
+evYieldSpAttack = 1
+genderRatio = 254
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 107, 156])
+categoryName = "Calm"
+speciesName = "Hatenna"
+cryID = ExtResource("3_hqw6x")
+natDexNum = 856
+height = 0.4
+weight = 3.4
+description = "Via the protrusion on its head, it senses
+other creatures' emotions. If you don't
+have a calm disposition, it will never
+warm up to you."
+bodyColor = 9
+frontNormal = ExtResource("6_qo3m0")
+frontShiny = ExtResource("7_le18c")
+backNormal = ExtResource("1_vxw56")
+backShiny = ExtResource("2_ks7r3")
+icon = ExtResource("8_4x7qi")
+frontPicYOffset = 12
+backPicYOffset = 12
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_ac2w4")]([SubResource("Resource_0x6sv"), SubResource("Resource_vcuvb"), SubResource("Resource_s13ap"), SubResource("Resource_d8w3u"), SubResource("Resource_7btgy"), SubResource("Resource_s6h5d"), SubResource("Resource_ky8d6"), SubResource("Resource_2cfoa"), SubResource("Resource_aamnf"), SubResource("Resource_71eh7"), SubResource("Resource_cjmym")])
+evolutions = Array[ExtResource("4_jyaml")]([SubResource("Resource_8tkya")])

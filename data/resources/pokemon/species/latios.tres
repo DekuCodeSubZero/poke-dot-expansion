@@ -1,0 +1,146 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://owm07keul3sf"]
+
+[ext_resource type="Texture2D" uid="uid://o6qy8xmcw0sy" path="res://graphics/pokemon/latios/back.png" id="1_vgump"]
+[ext_resource type="Texture2D" uid="uid://cayj3iqkuggau" path="res://graphics/pokemon/latios/back_shiny.png" id="2_jdnsq"]
+[ext_resource type="AudioStream" uid="uid://biliurf055bpw" path="res://sfx/se/cries/latios.wav" id="3_l350l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5f7pa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wub4w"]
+[ext_resource type="Texture2D" uid="uid://d3sbaxnrwuwbf" path="res://graphics/pokemon/latios/front.png" id="6_i1l7d"]
+[ext_resource type="Texture2D" uid="uid://egjnj8yusp2s" path="res://graphics/pokemon/latios/front_shiny.png" id="7_spkeh"]
+[ext_resource type="Texture2D" uid="uid://db71awh1imwfh" path="res://graphics/pokemon/latios/icon.png" id="8_32tqd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vg82"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b5572"]
+
+[sub_resource type="Resource" id="Resource_u2e41"]
+script = ExtResource("5_wub4w")
+metodo = 14
+especieDestino = 945
+item = 331
+
+[sub_resource type="Resource" id="Resource_llucr"]
+script = ExtResource("5_wub4w")
+metodo = 5
+especieDestino = 381
+
+[sub_resource type="Resource" id="Resource_4dc02"]
+script = ExtResource("5_wub4w")
+metodo = 7
+especieDestino = 381
+
+[sub_resource type="Resource" id="Resource_okjoh"]
+script = ExtResource("9_8vg82")
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_w4wjb"]
+script = ExtResource("9_8vg82")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_2bqkc"]
+script = ExtResource("9_8vg82")
+nivel = 5
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_dhlrh"]
+script = ExtResource("9_8vg82")
+nivel = 10
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_pijfu"]
+script = ExtResource("9_8vg82")
+nivel = 15
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_grnjk"]
+script = ExtResource("9_8vg82")
+nivel = 20
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_t27kv"]
+script = ExtResource("9_8vg82")
+nivel = 25
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_o8wd3"]
+script = ExtResource("9_8vg82")
+nivel = 30
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_1e8el"]
+script = ExtResource("9_8vg82")
+nivel = 35
+moveID = 295
+
+[sub_resource type="Resource" id="Resource_ddpty"]
+script = ExtResource("9_8vg82")
+nivel = 40
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ved85"]
+script = ExtResource("9_8vg82")
+nivel = 45
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_3q7qv"]
+script = ExtResource("9_8vg82")
+nivel = 50
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_sc2e0"]
+script = ExtResource("9_8vg82")
+nivel = 55
+moveID = 493
+
+[sub_resource type="Resource" id="Resource_pjijf"]
+script = ExtResource("9_8vg82")
+nivel = 60
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_s4gqs"]
+script = ExtResource("9_8vg82")
+nivel = 65
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_arht7"]
+script = ExtResource("9_8vg82")
+nivel = 70
+moveID = 262
+
+[resource]
+script = ExtResource("10_b5572")
+id = 381
+baseHP = 80
+baseAttack = 90
+baseDefense = 80
+baseSpeed = 110
+baseSpAttack = 130
+baseSpDefense = 110
+types = Array[int]([17, 15])
+catchRate = 3
+expYield = 300
+evYieldSpAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Eon"
+speciesName = "Latios"
+cryID = ExtResource("3_l350l")
+natDexNum = 381
+height = 2.0
+weight = 60.0
+description = "Even in hiding, it can detect the locations
+of others and sense their emotions since
+it has telepathy. Its intelligence allows
+it to understand human languages."
+bodyColor = 1
+frontNormal = ExtResource("6_i1l7d")
+frontShiny = ExtResource("7_spkeh")
+backNormal = ExtResource("1_vgump")
+backShiny = ExtResource("2_jdnsq")
+icon = ExtResource("8_32tqd")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_8vg82")]([SubResource("Resource_okjoh"), SubResource("Resource_w4wjb"), SubResource("Resource_2bqkc"), SubResource("Resource_dhlrh"), SubResource("Resource_pijfu"), SubResource("Resource_grnjk"), SubResource("Resource_t27kv"), SubResource("Resource_o8wd3"), SubResource("Resource_1e8el"), SubResource("Resource_ddpty"), SubResource("Resource_ved85"), SubResource("Resource_3q7qv"), SubResource("Resource_sc2e0"), SubResource("Resource_pjijf"), SubResource("Resource_s4gqs"), SubResource("Resource_arht7")])
+formSpeciesIDTable = Array[int]([381, 945])
+formChangeTable = Array[ExtResource("5_wub4w")]([SubResource("Resource_u2e41"), SubResource("Resource_llucr"), SubResource("Resource_4dc02")])
+isSubLegendary = true

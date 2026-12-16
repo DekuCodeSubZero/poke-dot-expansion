@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ch6v01wnddrva"]
+
+[ext_resource type="Texture2D" uid="uid://dvjdr1c6oglrx" path="res://graphics/pokemon/spiritomb/back.png" id="1_pd5hs"]
+[ext_resource type="Texture2D" uid="uid://0gbfwjmimuc7" path="res://graphics/pokemon/spiritomb/back_shiny.png" id="2_ae6t2"]
+[ext_resource type="AudioStream" uid="uid://brlqh6eo2swtv" path="res://sfx/se/cries/spiritomb.wav" id="3_e7tle"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3o778"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bt4f7"]
+[ext_resource type="Texture2D" uid="uid://yu8fi87w3lun" path="res://graphics/pokemon/spiritomb/front.png" id="6_8iifo"]
+[ext_resource type="Texture2D" uid="uid://c51vag4bwnf3x" path="res://graphics/pokemon/spiritomb/front_shiny.png" id="7_rm7lg"]
+[ext_resource type="Texture2D" uid="uid://b2atvvpw40dg0" path="res://graphics/pokemon/spiritomb/icon.png" id="8_leidp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nc3h7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lpjpm"]
+
+[sub_resource type="Resource" id="Resource_iljcm"]
+script = ExtResource("9_nc3h7")
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_7ms13"]
+script = ExtResource("9_nc3h7")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_3gss8"]
+script = ExtResource("9_nc3h7")
+nivel = 5
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_mlvq4"]
+script = ExtResource("9_nc3h7")
+nivel = 10
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_s0x0l"]
+script = ExtResource("9_nc3h7")
+nivel = 15
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_skctf"]
+script = ExtResource("9_nc3h7")
+nivel = 20
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_buo04"]
+script = ExtResource("9_nc3h7")
+nivel = 25
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_3b7kq"]
+script = ExtResource("9_nc3h7")
+nivel = 30
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_2vbbb"]
+script = ExtResource("9_nc3h7")
+nivel = 35
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_i67ti"]
+script = ExtResource("9_nc3h7")
+nivel = 40
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_oygjl"]
+script = ExtResource("9_nc3h7")
+nivel = 45
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_2mo5e"]
+script = ExtResource("9_nc3h7")
+nivel = 50
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_7pejn"]
+script = ExtResource("9_nc3h7")
+nivel = 55
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_i87p1"]
+script = ExtResource("9_nc3h7")
+nivel = 60
+moveID = 138
+
+[resource]
+script = ExtResource("10_lpjpm")
+id = 442
+baseHP = 50
+baseAttack = 92
+baseDefense = 108
+baseSpeed = 35
+baseSpAttack = 92
+baseSpDefense = 108
+types = Array[int]([8, 18])
+catchRate = 100
+evYieldDefense = 1
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([46, 0, 151])
+categoryName = "Forbidden"
+speciesName = "Spiritomb"
+cryID = ExtResource("3_e7tle")
+natDexNum = 442
+height = 1.0
+weight = 108.0
+description = "A Pokémon that was formed by 108 spirits.
+Its constant mischief and misdeeds
+resulted in it being bound to an
+Odd Keystone by a mysterious spell."
+bodyColor = 6
+frontNormal = ExtResource("6_8iifo")
+frontShiny = ExtResource("7_rm7lg")
+backNormal = ExtResource("1_pd5hs")
+backShiny = ExtResource("2_ae6t2")
+icon = ExtResource("8_leidp")
+frontPicYOffset = 6
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_nc3h7")]([SubResource("Resource_iljcm"), SubResource("Resource_7ms13"), SubResource("Resource_3gss8"), SubResource("Resource_mlvq4"), SubResource("Resource_s0x0l"), SubResource("Resource_skctf"), SubResource("Resource_buo04"), SubResource("Resource_3b7kq"), SubResource("Resource_2vbbb"), SubResource("Resource_i67ti"), SubResource("Resource_oygjl"), SubResource("Resource_2mo5e"), SubResource("Resource_7pejn"), SubResource("Resource_i87p1")])

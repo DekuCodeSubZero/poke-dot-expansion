@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://64rxpsp6xgnt"]
+
+[ext_resource type="Texture2D" uid="uid://du5sc8okstnnj" path="res://graphics/pokemon/iron_bundle/back.png" id="1_x4a5d"]
+[ext_resource type="Texture2D" uid="uid://w6ulndisyo1b" path="res://graphics/pokemon/iron_bundle/back_shiny.png" id="2_q5x7j"]
+[ext_resource type="AudioStream" uid="uid://bp0vixp1yd1ja" path="res://sfx/se/cries/iron_bundle.wav" id="3_q38m6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m86x6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_th1sl"]
+[ext_resource type="Texture2D" uid="uid://cmmxg6wf0scke" path="res://graphics/pokemon/iron_bundle/front.png" id="6_c0p0s"]
+[ext_resource type="Texture2D" uid="uid://dl5v56g5f8uxg" path="res://graphics/pokemon/iron_bundle/front_shiny.png" id="7_jx46c"]
+[ext_resource type="Texture2D" uid="uid://clbdkdrv8fw1v" path="res://graphics/pokemon/iron_bundle/icon.png" id="8_81ty3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2d82q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c07ks"]
+
+[sub_resource type="Resource" id="Resource_s288c"]
+script = ExtResource("9_2d82q")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_2tsk8"]
+script = ExtResource("9_2d82q")
+moveID = 217
+
+[sub_resource type="Resource" id="Resource_s4jbl"]
+script = ExtResource("9_2d82q")
+nivel = 7
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_4k6u0"]
+script = ExtResource("9_2d82q")
+nivel = 14
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_454w5"]
+script = ExtResource("9_2d82q")
+nivel = 21
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_g3lcg"]
+script = ExtResource("9_2d82q")
+nivel = 28
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_x52dh"]
+script = ExtResource("9_2d82q")
+nivel = 35
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_fa500"]
+script = ExtResource("9_2d82q")
+nivel = 42
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_63g6s"]
+script = ExtResource("9_2d82q")
+nivel = 49
+moveID = 740
+
+[sub_resource type="Resource" id="Resource_oa6cl"]
+script = ExtResource("9_2d82q")
+nivel = 56
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_wviln"]
+script = ExtResource("9_2d82q")
+nivel = 63
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_fhay5"]
+script = ExtResource("9_2d82q")
+nivel = 70
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_0vp8u"]
+script = ExtResource("9_2d82q")
+nivel = 77
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_akisd"]
+script = ExtResource("9_2d82q")
+nivel = 84
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_mupeg"]
+script = ExtResource("9_2d82q")
+nivel = 91
+moveID = 59
+
+[resource]
+script = ExtResource("10_c07ks")
+id = 1383
+baseHP = 56
+baseAttack = 80
+baseDefense = 114
+baseSpeed = 136
+baseSpAttack = 124
+baseSpDefense = 60
+types = Array[int]([16, 12])
+catchRate = 50
+expYield = 285
+evYieldSpeed = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Bundle"
+cryID = ExtResource("3_q38m6")
+natDexNum = 1383
+height = 0.6
+weight = 11.0
+description = "Its shape is similar to a robot
+featured in a paranormal magazine
+article. The robot was said to have been
+created by an ancient civilization."
+frontNormal = ExtResource("6_c0p0s")
+frontShiny = ExtResource("7_jx46c")
+backNormal = ExtResource("1_x4a5d")
+backShiny = ExtResource("2_q5x7j")
+icon = ExtResource("8_81ty3")
+frontPicYOffset = 8
+backPicYOffset = 6
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_2d82q")]([SubResource("Resource_s288c"), SubResource("Resource_2tsk8"), SubResource("Resource_s4jbl"), SubResource("Resource_4k6u0"), SubResource("Resource_454w5"), SubResource("Resource_g3lcg"), SubResource("Resource_x52dh"), SubResource("Resource_fa500"), SubResource("Resource_63g6s"), SubResource("Resource_oa6cl"), SubResource("Resource_wviln"), SubResource("Resource_fhay5"), SubResource("Resource_0vp8u"), SubResource("Resource_akisd"), SubResource("Resource_mupeg")])
+isParadox = true

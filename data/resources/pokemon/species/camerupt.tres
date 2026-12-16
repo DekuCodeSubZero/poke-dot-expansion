@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bbo25cwoa5jrv"]
+
+[ext_resource type="Texture2D" uid="uid://bjwob88kp8cg2" path="res://graphics/pokemon/camerupt/back.png" id="1_3601w"]
+[ext_resource type="Texture2D" uid="uid://drwxnqyl5tc3e" path="res://graphics/pokemon/camerupt/back_shiny.png" id="2_4mcxa"]
+[ext_resource type="AudioStream" uid="uid://56fv7so4uqpi" path="res://sfx/se/cries/camerupt.wav" id="3_cp2g6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1122b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_olwrk"]
+[ext_resource type="Texture2D" uid="uid://b8rruixcet36e" path="res://graphics/pokemon/camerupt/front.png" id="6_jk658"]
+[ext_resource type="Texture2D" uid="uid://psp0ujom3b7l" path="res://graphics/pokemon/camerupt/front_shiny.png" id="7_6canb"]
+[ext_resource type="Texture2D" uid="uid://c7p8hlgnjrysq" path="res://graphics/pokemon/camerupt/icon.png" id="8_msvsd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y7yid"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0xfij"]
+
+[sub_resource type="Resource" id="Resource_2kngu"]
+script = ExtResource("5_olwrk")
+metodo = 14
+especieDestino = 937
+item = 323
+
+[sub_resource type="Resource" id="Resource_xlfwj"]
+script = ExtResource("5_olwrk")
+metodo = 5
+especieDestino = 323
+
+[sub_resource type="Resource" id="Resource_gvbdj"]
+script = ExtResource("5_olwrk")
+metodo = 7
+especieDestino = 323
+
+[sub_resource type="Resource" id="Resource_mwv8j"]
+script = ExtResource("9_y7yid")
+nivel = 0
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_sosbk"]
+script = ExtResource("9_y7yid")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jem47"]
+script = ExtResource("9_y7yid")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_vufm5"]
+script = ExtResource("9_y7yid")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_kugrs"]
+script = ExtResource("9_y7yid")
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_kpvf3"]
+script = ExtResource("9_y7yid")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_nc4x5"]
+script = ExtResource("9_y7yid")
+moveID = 284
+
+[sub_resource type="Resource" id="Resource_iflmg"]
+script = ExtResource("9_y7yid")
+nivel = 12
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_c84a5"]
+script = ExtResource("9_y7yid")
+nivel = 15
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_t1jkc"]
+script = ExtResource("9_y7yid")
+nivel = 19
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_0h4x7"]
+script = ExtResource("9_y7yid")
+nivel = 22
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_qvv24"]
+script = ExtResource("9_y7yid")
+nivel = 26
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_q1st0"]
+script = ExtResource("9_y7yid")
+nivel = 29
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_5ai42"]
+script = ExtResource("9_y7yid")
+nivel = 31
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3c672"]
+script = ExtResource("9_y7yid")
+nivel = 39
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_libkb"]
+script = ExtResource("9_y7yid")
+nivel = 46
+moveID = 89
+
+[resource]
+script = ExtResource("10_0xfij")
+id = 323
+baseHP = 70
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 40
+baseSpAttack = 105
+baseSpDefense = 75
+types = Array[int]([11, 5])
+catchRate = 150
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([40, 116, 83])
+categoryName = "Eruption"
+speciesName = "Camerupt"
+cryID = ExtResource("3_cp2g6")
+natDexNum = 323
+height = 1.9
+weight = 220.0
+description = "A Pokémon that lives in the crater of
+a volcano. Every 10 years, the volcanoes
+on its back erupt violently. Research is
+under way on the cause of eruption."
+frontNormal = ExtResource("6_jk658")
+frontShiny = ExtResource("7_6canb")
+backNormal = ExtResource("1_3601w")
+backShiny = ExtResource("2_4mcxa")
+icon = ExtResource("8_msvsd")
+levelUpLearnset = Array[ExtResource("9_y7yid")]([SubResource("Resource_mwv8j"), SubResource("Resource_sosbk"), SubResource("Resource_jem47"), SubResource("Resource_vufm5"), SubResource("Resource_kugrs"), SubResource("Resource_kpvf3"), SubResource("Resource_nc4x5"), SubResource("Resource_iflmg"), SubResource("Resource_c84a5"), SubResource("Resource_t1jkc"), SubResource("Resource_0h4x7"), SubResource("Resource_qvv24"), SubResource("Resource_q1st0"), SubResource("Resource_5ai42"), SubResource("Resource_3c672"), SubResource("Resource_libkb")])
+formSpeciesIDTable = Array[int]([323, 937])
+formChangeTable = Array[ExtResource("5_olwrk")]([SubResource("Resource_2kngu"), SubResource("Resource_xlfwj"), SubResource("Resource_gvbdj")])

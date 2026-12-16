@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b8v6tp1mg0lpk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3on1s"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_luxlq"]
+
+[sub_resource type="Resource" id="Resource_n77pv"]
+script = ExtResource("1_3on1s")
+moveEffect = 16
+stageAtk = 2
+
+[resource]
+script = ExtResource("2_luxlq")
+id = 204
+moveName = "Charm"
+description = "Charms the foe and harshly
+lowers its Attack."
+effect = 2
+type = 19
+category = 3
+pp = 20
+zMoveValue = 11
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_3on1s")]([SubResource("Resource_n77pv")])

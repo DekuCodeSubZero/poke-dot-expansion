@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0vf0v8aebtx1"]
+
+[ext_resource type="Texture2D" uid="uid://5gew1vp07xbb" path="res://graphics/pokemon/heatmor/back.png" id="1_2h7k5"]
+[ext_resource type="Texture2D" uid="uid://cu2djb5bbdv61" path="res://graphics/pokemon/heatmor/back_shiny.png" id="2_4ps0y"]
+[ext_resource type="AudioStream" uid="uid://dup24gwnxv00f" path="res://sfx/se/cries/heatmor.wav" id="3_5indy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3yd7r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xbnmh"]
+[ext_resource type="Texture2D" uid="uid://fe6o5e1xsgvm" path="res://graphics/pokemon/heatmor/front.png" id="6_uq6th"]
+[ext_resource type="Texture2D" uid="uid://cgs341heb4g5v" path="res://graphics/pokemon/heatmor/front_shiny.png" id="7_fg0pa"]
+[ext_resource type="Texture2D" uid="uid://dynlxv0dtkal4" path="res://graphics/pokemon/heatmor/icon.png" id="8_7uxr3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7pfi2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_au8lf"]
+
+[sub_resource type="Resource" id="Resource_lt5ab"]
+script = ExtResource("9_7pfi2")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_fenof"]
+script = ExtResource("9_7pfi2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cl6i0"]
+script = ExtResource("9_7pfi2")
+nivel = 5
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_05t7p"]
+script = ExtResource("9_7pfi2")
+nivel = 10
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_kafbm"]
+script = ExtResource("9_7pfi2")
+nivel = 15
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_oh02o"]
+script = ExtResource("9_7pfi2")
+nivel = 20
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_7iype"]
+script = ExtResource("9_7pfi2")
+nivel = 20
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_qq748"]
+script = ExtResource("9_7pfi2")
+nivel = 20
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_ak5xt"]
+script = ExtResource("9_7pfi2")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_ke8s4"]
+script = ExtResource("9_7pfi2")
+nivel = 30
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_cbmak"]
+script = ExtResource("9_7pfi2")
+nivel = 35
+moveID = 643
+
+[sub_resource type="Resource" id="Resource_nu37f"]
+script = ExtResource("9_7pfi2")
+nivel = 40
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_y7pea"]
+script = ExtResource("9_7pfi2")
+nivel = 45
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_fvdv2"]
+script = ExtResource("9_7pfi2")
+nivel = 50
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_cw4mj"]
+script = ExtResource("9_7pfi2")
+nivel = 55
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_5ta1t"]
+script = ExtResource("9_7pfi2")
+nivel = 60
+moveID = 394
+
+[resource]
+script = ExtResource("10_au8lf")
+id = 631
+baseHP = 85
+baseAttack = 97
+baseDefense = 66
+baseSpeed = 65
+baseSpAttack = 105
+baseSpDefense = 66
+types = Array[int]([11, 11])
+catchRate = 90
+expYield = 169
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 18, 73])
+categoryName = "Anteater"
+speciesName = "Heatmor"
+cryID = ExtResource("3_5indy")
+natDexNum = 631
+height = 1.4
+weight = 58.0
+description = "It draws in air through its tail,
+transforms it into fire, and uses it like
+a tongue. They burn through Durant's steel
+bodies and consume their insides."
+frontNormal = ExtResource("6_uq6th")
+frontShiny = ExtResource("7_fg0pa")
+backNormal = ExtResource("1_2h7k5")
+backShiny = ExtResource("2_4ps0y")
+icon = ExtResource("8_7uxr3")
+frontPicYOffset = 6
+backPicYOffset = 21
+levelUpLearnset = Array[ExtResource("9_7pfi2")]([SubResource("Resource_lt5ab"), SubResource("Resource_fenof"), SubResource("Resource_cl6i0"), SubResource("Resource_05t7p"), SubResource("Resource_kafbm"), SubResource("Resource_oh02o"), SubResource("Resource_7iype"), SubResource("Resource_qq748"), SubResource("Resource_ak5xt"), SubResource("Resource_ke8s4"), SubResource("Resource_cbmak"), SubResource("Resource_nu37f"), SubResource("Resource_y7pea"), SubResource("Resource_fvdv2"), SubResource("Resource_cw4mj"), SubResource("Resource_5ta1t")])

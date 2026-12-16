@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d0e1qfjm2cncf"]
+
+[ext_resource type="Texture2D" uid="uid://clx1stf5kt5ib" path="res://graphics/pokemon/hydrapple/back.png" id="1_0mwmb"]
+[ext_resource type="Texture2D" uid="uid://d3vjegy6jsxb1" path="res://graphics/pokemon/hydrapple/back_shiny.png" id="2_4box1"]
+[ext_resource type="AudioStream" uid="uid://jbjf4qbdkpmr" path="res://sfx/se/cries/hydrapple.wav" id="3_wj8wi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qorvx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_asf4h"]
+[ext_resource type="Texture2D" uid="uid://8ov7ynj1big" path="res://graphics/pokemon/hydrapple/front.png" id="6_bne0g"]
+[ext_resource type="Texture2D" uid="uid://jq5heuuqreqt" path="res://graphics/pokemon/hydrapple/front_shiny.png" id="7_4tu5c"]
+[ext_resource type="Texture2D" uid="uid://ch8ptdwpqaopk" path="res://graphics/pokemon/hydrapple/icon.png" id="8_un2p7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uhjha"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jspm7"]
+
+[sub_resource type="Resource" id="Resource_vr8ro"]
+script = ExtResource("9_uhjha")
+nivel = 0
+moveID = 835
+
+[sub_resource type="Resource" id="Resource_lxvgo"]
+script = ExtResource("9_uhjha")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_prkui"]
+script = ExtResource("9_uhjha")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_ru5ni"]
+script = ExtResource("9_uhjha")
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_i2xnd"]
+script = ExtResource("9_uhjha")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_irta5"]
+script = ExtResource("9_uhjha")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_c2mhc"]
+script = ExtResource("9_uhjha")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_w7rmj"]
+script = ExtResource("9_uhjha")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_m1lnb"]
+script = ExtResource("9_uhjha")
+nivel = 4
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_3gxh8"]
+script = ExtResource("9_uhjha")
+nivel = 8
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_l16yw"]
+script = ExtResource("9_uhjha")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_k6we6"]
+script = ExtResource("9_uhjha")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_uph7p"]
+script = ExtResource("9_uhjha")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_yapgt"]
+script = ExtResource("9_uhjha")
+nivel = 28
+moveID = 831
+
+[sub_resource type="Resource" id="Resource_p2jtq"]
+script = ExtResource("9_uhjha")
+nivel = 32
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_qc0nl"]
+script = ExtResource("9_uhjha")
+nivel = 36
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_anho8"]
+script = ExtResource("9_uhjha")
+nivel = 40
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_7ch38"]
+script = ExtResource("9_uhjha")
+nivel = 44
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_a4yem"]
+script = ExtResource("9_uhjha")
+nivel = 54
+moveID = 438
+
+[resource]
+script = ExtResource("10_jspm7")
+id = 1426
+baseHP = 106
+baseAttack = 80
+baseDefense = 110
+baseSpeed = 44
+baseSpAttack = 120
+baseSpDefense = 80
+types = Array[int]([13, 17])
+catchRate = 10
+expYield = 270
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([306, 144, 60])
+categoryName = "Apple Hydra"
+speciesName = "Hydrapple"
+cryID = ExtResource("3_wj8wi")
+natDexNum = 1426
+height = 1.8
+weight = 93.0
+description = "These capricious syrpents have
+banded together. On the rare
+occasion that their moods align,
+their true power is unleashed."
+bodyColor = 3
+frontNormal = ExtResource("6_bne0g")
+frontShiny = ExtResource("7_4tu5c")
+backNormal = ExtResource("1_0mwmb")
+backShiny = ExtResource("2_4box1")
+icon = ExtResource("8_un2p7")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_uhjha")]([SubResource("Resource_vr8ro"), SubResource("Resource_lxvgo"), SubResource("Resource_prkui"), SubResource("Resource_ru5ni"), SubResource("Resource_i2xnd"), SubResource("Resource_irta5"), SubResource("Resource_c2mhc"), SubResource("Resource_w7rmj"), SubResource("Resource_m1lnb"), SubResource("Resource_3gxh8"), SubResource("Resource_l16yw"), SubResource("Resource_k6we6"), SubResource("Resource_uph7p"), SubResource("Resource_yapgt"), SubResource("Resource_p2jtq"), SubResource("Resource_qc0nl"), SubResource("Resource_anho8"), SubResource("Resource_7ch38"), SubResource("Resource_a4yem")])

@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8326q2u58v4o"]
+
+[ext_resource type="Texture2D" uid="uid://d1qc1xycjig46" path="res://graphics/pokemon/bronzor/back.png" id="1_wljgs"]
+[ext_resource type="Texture2D" uid="uid://ds8ji58plyvhn" path="res://graphics/pokemon/bronzor/back_shiny.png" id="2_fbkex"]
+[ext_resource type="AudioStream" uid="uid://b1ebmjgj2ul5g" path="res://sfx/se/cries/bronzor.wav" id="3_2en2a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8mu7g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2k34r"]
+[ext_resource type="Texture2D" uid="uid://ouftflfbjkgo" path="res://graphics/pokemon/bronzor/front.png" id="6_wiw67"]
+[ext_resource type="Texture2D" uid="uid://pdbugetejeai" path="res://graphics/pokemon/bronzor/front_shiny.png" id="7_jaqwe"]
+[ext_resource type="Texture2D" uid="uid://47pd8wmvob6f" path="res://graphics/pokemon/bronzor/icon.png" id="8_m5x4c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v7kmh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u5y38"]
+
+[sub_resource type="Resource" id="Resource_ox7ku"]
+script = ExtResource("4_8mu7g")
+metodo = 1
+param = 33
+especieDestino = 437
+
+[sub_resource type="Resource" id="Resource_an276"]
+script = ExtResource("9_v7kmh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4ys7r"]
+script = ExtResource("9_v7kmh")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_wab6d"]
+script = ExtResource("9_v7kmh")
+nivel = 4
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_y88ka"]
+script = ExtResource("9_v7kmh")
+nivel = 8
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_r8aor"]
+script = ExtResource("9_v7kmh")
+nivel = 12
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_sirwm"]
+script = ExtResource("9_v7kmh")
+nivel = 16
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_lixh5"]
+script = ExtResource("9_v7kmh")
+nivel = 20
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_k6drn"]
+script = ExtResource("9_v7kmh")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_tt80s"]
+script = ExtResource("9_v7kmh")
+nivel = 28
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_l4taf"]
+script = ExtResource("9_v7kmh")
+nivel = 32
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_awvyp"]
+script = ExtResource("9_v7kmh")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_w5wji"]
+script = ExtResource("9_v7kmh")
+nivel = 40
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_qjx8v"]
+script = ExtResource("9_v7kmh")
+nivel = 44
+moveID = 248
+
+[resource]
+script = ExtResource("10_u5y38")
+id = 436
+baseHP = 57
+baseAttack = 24
+baseDefense = 86
+baseSpeed = 23
+baseSpAttack = 24
+baseSpDefense = 86
+types = Array[int]([9, 15])
+evYieldDefense = 1
+itemRare = 441
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 85, 134])
+categoryName = "Bronze"
+speciesName = "Bronzor"
+cryID = ExtResource("3_2en2a")
+natDexNum = 436
+height = 0.5
+weight = 60.5
+description = "Implements shaped like it were discovered
+in ancient tombs. There are researchers
+who believe this Pokémon reflected like a
+mirror in the distant past."
+bodyColor = 3
+frontNormal = ExtResource("6_wiw67")
+frontShiny = ExtResource("7_jaqwe")
+backNormal = ExtResource("1_wljgs")
+backShiny = ExtResource("2_fbkex")
+icon = ExtResource("8_m5x4c")
+frontPicYOffset = 14
+backPicYOffset = 9
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_v7kmh")]([SubResource("Resource_an276"), SubResource("Resource_4ys7r"), SubResource("Resource_wab6d"), SubResource("Resource_y88ka"), SubResource("Resource_r8aor"), SubResource("Resource_sirwm"), SubResource("Resource_lixh5"), SubResource("Resource_k6drn"), SubResource("Resource_tt80s"), SubResource("Resource_l4taf"), SubResource("Resource_awvyp"), SubResource("Resource_w5wji"), SubResource("Resource_qjx8v")])
+evolutions = Array[ExtResource("4_8mu7g")]([SubResource("Resource_ox7ku")])

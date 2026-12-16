@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cuuofdcgnsgay"]
+
+[ext_resource type="Texture2D" uid="uid://c35xnxof1qhcm" path="res://graphics/pokemon/carkol/back.png" id="1_wkv6p"]
+[ext_resource type="Texture2D" uid="uid://b50wgefjdnrfw" path="res://graphics/pokemon/carkol/back_shiny.png" id="2_pvbqm"]
+[ext_resource type="AudioStream" uid="uid://binufl5qsws2y" path="res://sfx/se/cries/carkol.wav" id="3_ablqj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kmaxu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0u677"]
+[ext_resource type="Texture2D" uid="uid://cwn8jnsm1hdr" path="res://graphics/pokemon/carkol/front.png" id="6_hnqtm"]
+[ext_resource type="Texture2D" uid="uid://cuywsnhhdadgf" path="res://graphics/pokemon/carkol/front_shiny.png" id="7_ydurm"]
+[ext_resource type="Texture2D" uid="uid://cqttvx6idqsg5" path="res://graphics/pokemon/carkol/icon.png" id="8_wse3x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cx8v0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8tvqg"]
+
+[sub_resource type="Resource" id="Resource_nn4aq"]
+script = ExtResource("4_kmaxu")
+metodo = 1
+param = 34
+especieDestino = 839
+
+[sub_resource type="Resource" id="Resource_i1emv"]
+script = ExtResource("9_cx8v0")
+nivel = 0
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_l8hit"]
+script = ExtResource("9_cx8v0")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_33np4"]
+script = ExtResource("9_cx8v0")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_5bmoh"]
+script = ExtResource("9_cx8v0")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_plbmb"]
+script = ExtResource("9_cx8v0")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_lfy1q"]
+script = ExtResource("9_cx8v0")
+nivel = 15
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_7mwu4"]
+script = ExtResource("9_cx8v0")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_knasr"]
+script = ExtResource("9_cx8v0")
+nivel = 27
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_pujwy"]
+script = ExtResource("9_cx8v0")
+nivel = 35
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_85wnb"]
+script = ExtResource("9_cx8v0")
+nivel = 41
+moveID = 535
+
+[sub_resource type="Resource" id="Resource_2ktbl"]
+script = ExtResource("9_cx8v0")
+nivel = 48
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_u7pw5"]
+script = ExtResource("9_cx8v0")
+nivel = 55
+moveID = 444
+
+[resource]
+script = ExtResource("10_8tvqg")
+id = 838
+baseHP = 80
+baseAttack = 60
+baseDefense = 90
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 70
+types = Array[int]([6, 11])
+catchRate = 120
+expYield = 144
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([243, 49, 18])
+categoryName = "Coal"
+speciesName = "Carkol"
+cryID = ExtResource("3_ablqj")
+natDexNum = 838
+height = 1.1
+weight = 78.0
+description = "It forms coal inside its body. Coal
+dropped by this Pokémon once helped fuel
+the lives of people in the Galar region."
+bodyColor = 4
+frontNormal = ExtResource("6_hnqtm")
+frontShiny = ExtResource("7_ydurm")
+backNormal = ExtResource("1_wkv6p")
+backShiny = ExtResource("2_pvbqm")
+icon = ExtResource("8_wse3x")
+frontPicYOffset = 8
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_cx8v0")]([SubResource("Resource_i1emv"), SubResource("Resource_l8hit"), SubResource("Resource_33np4"), SubResource("Resource_5bmoh"), SubResource("Resource_plbmb"), SubResource("Resource_lfy1q"), SubResource("Resource_7mwu4"), SubResource("Resource_knasr"), SubResource("Resource_pujwy"), SubResource("Resource_85wnb"), SubResource("Resource_2ktbl"), SubResource("Resource_u7pw5")])
+evolutions = Array[ExtResource("4_kmaxu")]([SubResource("Resource_nn4aq")])

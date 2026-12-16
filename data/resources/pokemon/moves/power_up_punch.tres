@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cq1froguei016"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_x5m37"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1o2bl"]
+
+[sub_resource type="Resource" id="Resource_xw3j7"]
+script = ExtResource("1_x5m37")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_1o2bl")
+id = 612
+moveName = "Power-Up Punch"
+description = "A hard punch that raises
+the user's Attack."
+type = 2
+power = 40
+pp = 20
+makesContact = true
+punchingMove = true
+additionalEffects = Array[ExtResource("1_x5m37")]([SubResource("Resource_xw3j7")])

@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxyq5veull7rx"]
+
+[ext_resource type="Texture2D" uid="uid://jwlm1svmi4f7" path="res://graphics/pokemon/exploud/back.png" id="1_5dcp1"]
+[ext_resource type="Texture2D" uid="uid://ddf2tl4pwl3p5" path="res://graphics/pokemon/exploud/back_shiny.png" id="2_kpve7"]
+[ext_resource type="AudioStream" uid="uid://lxl5pmfbahly" path="res://sfx/se/cries/exploud.wav" id="3_4618c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2trr7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_38tww"]
+[ext_resource type="Texture2D" uid="uid://dvjwx6iu5g76v" path="res://graphics/pokemon/exploud/front.png" id="6_acfsd"]
+[ext_resource type="Texture2D" uid="uid://c5edc3feyrtgx" path="res://graphics/pokemon/exploud/front_shiny.png" id="7_tef6h"]
+[ext_resource type="Texture2D" uid="uid://ddbv0ajux6jm2" path="res://graphics/pokemon/exploud/icon.png" id="8_redw0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qih1b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_opemd"]
+
+[sub_resource type="Resource" id="Resource_qmjok"]
+script = ExtResource("9_qih1b")
+nivel = 0
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_76mlv"]
+script = ExtResource("9_qih1b")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_u4bxd"]
+script = ExtResource("9_qih1b")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_vm0sg"]
+script = ExtResource("9_qih1b")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_7dec7"]
+script = ExtResource("9_qih1b")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_s2grs"]
+script = ExtResource("9_qih1b")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_mxw65"]
+script = ExtResource("9_qih1b")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_e0lvq"]
+script = ExtResource("9_qih1b")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_aoep6"]
+script = ExtResource("9_qih1b")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_hdush"]
+script = ExtResource("9_qih1b")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_p3871"]
+script = ExtResource("9_qih1b")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_iqipi"]
+script = ExtResource("9_qih1b")
+nivel = 15
+moveID = 214
+
+[sub_resource type="Resource" id="Resource_gsbiq"]
+script = ExtResource("9_qih1b")
+nivel = 23
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_kyuka"]
+script = ExtResource("9_qih1b")
+nivel = 29
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_rruxa"]
+script = ExtResource("9_qih1b")
+nivel = 36
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_fvyxw"]
+script = ExtResource("9_qih1b")
+nivel = 45
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_cywha"]
+script = ExtResource("9_qih1b")
+nivel = 54
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_unphi"]
+script = ExtResource("9_qih1b")
+nivel = 63
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_p8i4h"]
+script = ExtResource("9_qih1b")
+nivel = 72
+moveID = 586
+
+[sub_resource type="Resource" id="Resource_1efmx"]
+script = ExtResource("9_qih1b")
+nivel = 81
+moveID = 63
+
+[resource]
+script = ExtResource("10_opemd")
+id = 295
+baseHP = 104
+baseAttack = 91
+baseDefense = 63
+baseSpeed = 68
+baseSpAttack = 91
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 245
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([43, 0, 113])
+categoryName = "Loud Noise"
+speciesName = "Exploud"
+cryID = ExtResource("3_4618c")
+natDexNum = 295
+height = 1.5
+weight = 84.0
+description = "It has sound-generating organs all over
+its body. It communicates with others by
+adjusting the tone and volume of the cries
+it emits."
+bodyColor = 1
+frontNormal = ExtResource("6_acfsd")
+frontShiny = ExtResource("7_tef6h")
+backNormal = ExtResource("1_5dcp1")
+backShiny = ExtResource("2_kpve7")
+icon = ExtResource("8_redw0")
+levelUpLearnset = Array[ExtResource("9_qih1b")]([SubResource("Resource_qmjok"), SubResource("Resource_76mlv"), SubResource("Resource_u4bxd"), SubResource("Resource_vm0sg"), SubResource("Resource_7dec7"), SubResource("Resource_s2grs"), SubResource("Resource_mxw65"), SubResource("Resource_e0lvq"), SubResource("Resource_aoep6"), SubResource("Resource_hdush"), SubResource("Resource_p3871"), SubResource("Resource_iqipi"), SubResource("Resource_gsbiq"), SubResource("Resource_kyuka"), SubResource("Resource_rruxa"), SubResource("Resource_fvyxw"), SubResource("Resource_cywha"), SubResource("Resource_unphi"), SubResource("Resource_p8i4h"), SubResource("Resource_1efmx")])

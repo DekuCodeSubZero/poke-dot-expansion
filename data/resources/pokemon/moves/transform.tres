@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c4wbtt5s04jlw"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_tkcei"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ustl2"]
+
+[sub_resource type="Resource" id="Resource_1cksr"]
+script = ExtResource("1_tkcei")
+moveEffect = 117
+
+[resource]
+script = ExtResource("2_ustl2")
+id = 144
+moveName = "Transform"
+description = "Alters the user's cells to
+become a copy of the foe."
+effect = 26
+type = 1
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 6
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+instructBanned = true
+encoreBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_tkcei")]([SubResource("Resource_1cksr")])

@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqohnlwyvkyh7"]
+
+[ext_resource type="Texture2D" uid="uid://26mpulxuve4x" path="res://graphics/pokemon/lunatone/back.png" id="1_sqwp8"]
+[ext_resource type="Texture2D" uid="uid://cctf3ppudx6xi" path="res://graphics/pokemon/lunatone/back_shiny.png" id="2_4x8ts"]
+[ext_resource type="AudioStream" uid="uid://d1qh3sxw722fd" path="res://sfx/se/cries/lunatone.wav" id="3_4n0dj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2jjqv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3cfa2"]
+[ext_resource type="Texture2D" uid="uid://crrkj51j31qi8" path="res://graphics/pokemon/lunatone/front.png" id="6_02gth"]
+[ext_resource type="Texture2D" uid="uid://cdjvks4kgbuht" path="res://graphics/pokemon/lunatone/front_shiny.png" id="7_m8fth"]
+[ext_resource type="Texture2D" uid="uid://cw3d4eqdmi2ij" path="res://graphics/pokemon/lunatone/icon.png" id="8_kn8q7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ik46c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fxi3n"]
+
+[sub_resource type="Resource" id="Resource_d1djj"]
+script = ExtResource("9_ik46c")
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_xa56w"]
+script = ExtResource("9_ik46c")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_a7ucn"]
+script = ExtResource("9_ik46c")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ql1eq"]
+script = ExtResource("9_ik46c")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_3ynsb"]
+script = ExtResource("9_ik46c")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_0n6x0"]
+script = ExtResource("9_ik46c")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_qdo8a"]
+script = ExtResource("9_ik46c")
+nivel = 5
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_vdvv8"]
+script = ExtResource("9_ik46c")
+nivel = 10
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_4gbf6"]
+script = ExtResource("9_ik46c")
+nivel = 15
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_h1khb"]
+script = ExtResource("9_ik46c")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_tra8j"]
+script = ExtResource("9_ik46c")
+nivel = 25
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_4xpjb"]
+script = ExtResource("9_ik46c")
+nivel = 30
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_irhyn"]
+script = ExtResource("9_ik46c")
+nivel = 35
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_kjaaf"]
+script = ExtResource("9_ik46c")
+nivel = 40
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_xmftf"]
+script = ExtResource("9_ik46c")
+nivel = 45
+moveID = 478
+
+[sub_resource type="Resource" id="Resource_n25vp"]
+script = ExtResource("9_ik46c")
+nivel = 50
+moveID = 153
+
+[resource]
+script = ExtResource("10_fxi3n")
+id = 337
+baseAttack = 55
+baseDefense = 65
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 85
+types = Array[int]([6, 15])
+catchRate = 45
+expYield = 161
+evYieldSpAttack = 2
+itemCommon = 143
+itemRare = 217
+genderRatio = 255
+eggCycles = 25
+growthRate = 4
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Meteorite"
+speciesName = "Lunatone"
+cryID = ExtResource("3_4n0dj")
+natDexNum = 337
+height = 1.0
+weight = 168.0
+description = "It becomes very active on the night of
+a full moon. This Pokémon was first
+discovered 40 years ago at the site of
+a meteor strike."
+bodyColor = 2
+frontNormal = ExtResource("6_02gth")
+frontShiny = ExtResource("7_m8fth")
+backNormal = ExtResource("1_sqwp8")
+backShiny = ExtResource("2_4x8ts")
+icon = ExtResource("8_kn8q7")
+frontPicYOffset = 9
+enemyMonElevation = 13
+levelUpLearnset = Array[ExtResource("9_ik46c")]([SubResource("Resource_d1djj"), SubResource("Resource_xa56w"), SubResource("Resource_a7ucn"), SubResource("Resource_ql1eq"), SubResource("Resource_3ynsb"), SubResource("Resource_0n6x0"), SubResource("Resource_qdo8a"), SubResource("Resource_vdvv8"), SubResource("Resource_4gbf6"), SubResource("Resource_h1khb"), SubResource("Resource_tra8j"), SubResource("Resource_4xpjb"), SubResource("Resource_irhyn"), SubResource("Resource_kjaaf"), SubResource("Resource_xmftf"), SubResource("Resource_n25vp")])

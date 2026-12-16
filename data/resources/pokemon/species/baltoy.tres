@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbaipbjaehrjk"]
+
+[ext_resource type="Texture2D" uid="uid://7c1u68yg0bbf" path="res://graphics/pokemon/baltoy/back.png" id="1_6d6jg"]
+[ext_resource type="Texture2D" uid="uid://cw1xsl2w5huby" path="res://graphics/pokemon/baltoy/back_shiny.png" id="2_flm2a"]
+[ext_resource type="AudioStream" uid="uid://b8t5hpt7arko3" path="res://sfx/se/cries/baltoy.wav" id="3_j64kl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lfd5v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s0p3i"]
+[ext_resource type="Texture2D" uid="uid://chquryebahpt1" path="res://graphics/pokemon/baltoy/front.png" id="6_56iw0"]
+[ext_resource type="Texture2D" uid="uid://br7yxswd3q5ux" path="res://graphics/pokemon/baltoy/front_shiny.png" id="7_h8gav"]
+[ext_resource type="Texture2D" uid="uid://dsuxeslplixd1" path="res://graphics/pokemon/baltoy/icon.png" id="8_6koyq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a72n5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vswvi"]
+
+[sub_resource type="Resource" id="Resource_32udr"]
+script = ExtResource("4_lfd5v")
+metodo = 1
+param = 36
+especieDestino = 344
+
+[sub_resource type="Resource" id="Resource_bxe6j"]
+script = ExtResource("9_a72n5")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_r3j31"]
+script = ExtResource("9_a72n5")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_ll51m"]
+script = ExtResource("9_a72n5")
+nivel = 3
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_43twf"]
+script = ExtResource("9_a72n5")
+nivel = 6
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_p3nju"]
+script = ExtResource("9_a72n5")
+nivel = 9
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_blkgv"]
+script = ExtResource("9_a72n5")
+nivel = 12
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_qrqi0"]
+script = ExtResource("9_a72n5")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_tlpei"]
+script = ExtResource("9_a72n5")
+nivel = 18
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ms6dk"]
+script = ExtResource("9_a72n5")
+nivel = 21
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_dt3mm"]
+script = ExtResource("9_a72n5")
+nivel = 24
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_764tm"]
+script = ExtResource("9_a72n5")
+nivel = 27
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_0j86b"]
+script = ExtResource("9_a72n5")
+nivel = 30
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_qxvrc"]
+script = ExtResource("9_a72n5")
+nivel = 33
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_313ie"]
+script = ExtResource("9_a72n5")
+nivel = 36
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_mhonv"]
+script = ExtResource("9_a72n5")
+nivel = 36
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_iol8e"]
+script = ExtResource("9_a72n5")
+nivel = 39
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_qokk2"]
+script = ExtResource("9_a72n5")
+nivel = 42
+moveID = 153
+
+[resource]
+script = ExtResource("10_vswvi")
+id = 343
+baseHP = 40
+baseAttack = 40
+baseDefense = 55
+baseSpeed = 55
+baseSpAttack = 40
+baseSpDefense = 70
+types = Array[int]([5, 15])
+evYieldSpDefense = 1
+itemRare = 478
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Clay Doll"
+speciesName = "Baltoy"
+cryID = ExtResource("3_j64kl")
+natDexNum = 343
+height = 0.5
+weight = 21.5
+description = "A Baltoy moves by spinning on its single
+foot. It has been depicted in murals 
+adorning the walls of a once-bustling city
+in an ancient age."
+bodyColor = 5
+frontNormal = ExtResource("6_56iw0")
+frontShiny = ExtResource("7_h8gav")
+backNormal = ExtResource("1_6d6jg")
+backShiny = ExtResource("2_flm2a")
+icon = ExtResource("8_6koyq")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_a72n5")]([SubResource("Resource_bxe6j"), SubResource("Resource_r3j31"), SubResource("Resource_ll51m"), SubResource("Resource_43twf"), SubResource("Resource_p3nju"), SubResource("Resource_blkgv"), SubResource("Resource_qrqi0"), SubResource("Resource_tlpei"), SubResource("Resource_ms6dk"), SubResource("Resource_dt3mm"), SubResource("Resource_764tm"), SubResource("Resource_0j86b"), SubResource("Resource_qxvrc"), SubResource("Resource_313ie"), SubResource("Resource_mhonv"), SubResource("Resource_iol8e"), SubResource("Resource_qokk2")])
+evolutions = Array[ExtResource("4_lfd5v")]([SubResource("Resource_32udr")])

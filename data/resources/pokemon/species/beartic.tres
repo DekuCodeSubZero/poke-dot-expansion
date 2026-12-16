@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgqhsh1nktsly"]
+
+[ext_resource type="Texture2D" uid="uid://cralyc4lrldt0" path="res://graphics/pokemon/beartic/back.png" id="1_v7k0x"]
+[ext_resource type="Texture2D" uid="uid://dp2qp4dpti7xn" path="res://graphics/pokemon/beartic/back_shiny.png" id="2_7uedm"]
+[ext_resource type="AudioStream" uid="uid://b8g860bi6lhmb" path="res://sfx/se/cries/beartic.wav" id="3_chia5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qka3x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1upmg"]
+[ext_resource type="Texture2D" uid="uid://cmk184ljm3bc6" path="res://graphics/pokemon/beartic/front.png" id="6_tihg2"]
+[ext_resource type="Texture2D" uid="uid://dv3gfpukepvn" path="res://graphics/pokemon/beartic/front_shiny.png" id="7_8mtyx"]
+[ext_resource type="Texture2D" uid="uid://bufxxlc4kf6wr" path="res://graphics/pokemon/beartic/icon.png" id="8_5ejsq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7tba0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_72s43"]
+
+[sub_resource type="Resource" id="Resource_8fypw"]
+script = ExtResource("9_7tba0")
+nivel = 0
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_qnef1"]
+script = ExtResource("9_7tba0")
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_ou4xx"]
+script = ExtResource("9_7tba0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_j8ukh"]
+script = ExtResource("9_7tba0")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_1og4p"]
+script = ExtResource("9_7tba0")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_dgbwg"]
+script = ExtResource("9_7tba0")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_18ub7"]
+script = ExtResource("9_7tba0")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_43dfn"]
+script = ExtResource("9_7tba0")
+nivel = 9
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_0h4h5"]
+script = ExtResource("9_7tba0")
+nivel = 12
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_6wiaa"]
+script = ExtResource("9_7tba0")
+nivel = 15
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_22i4s"]
+script = ExtResource("9_7tba0")
+nivel = 18
+moveID = 524
+
+[sub_resource type="Resource" id="Resource_r5g2i"]
+script = ExtResource("9_7tba0")
+nivel = 21
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_kjw5q"]
+script = ExtResource("9_7tba0")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_mhjbq"]
+script = ExtResource("9_7tba0")
+nivel = 27
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_w60wn"]
+script = ExtResource("9_7tba0")
+nivel = 30
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_qtgp4"]
+script = ExtResource("9_7tba0")
+nivel = 33
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_86fon"]
+script = ExtResource("9_7tba0")
+nivel = 36
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_5ekg4"]
+script = ExtResource("9_7tba0")
+nivel = 41
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_f43ug"]
+script = ExtResource("9_7tba0")
+nivel = 46
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_r560l"]
+script = ExtResource("9_7tba0")
+nivel = 51
+moveID = 276
+
+[resource]
+script = ExtResource("10_72s43")
+id = 614
+baseHP = 95
+baseDefense = 80
+baseSpeed = 50
+baseSpAttack = 70
+baseSpDefense = 80
+types = Array[int]([16, 16])
+catchRate = 60
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([81, 202, 33])
+categoryName = "Freezing"
+speciesName = "Beartic"
+cryID = ExtResource("3_chia5")
+natDexNum = 614
+height = 2.6
+weight = 260.0
+description = "It freezes its breath to create fangs
+and claws of ice to fight with.
+Very able in the water, it swims around
+in northern seas and catches prey."
+bodyColor = 8
+frontNormal = ExtResource("6_tihg2")
+frontShiny = ExtResource("7_8mtyx")
+backNormal = ExtResource("1_v7k0x")
+backShiny = ExtResource("2_7uedm")
+icon = ExtResource("8_5ejsq")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_7tba0")]([SubResource("Resource_8fypw"), SubResource("Resource_qnef1"), SubResource("Resource_ou4xx"), SubResource("Resource_j8ukh"), SubResource("Resource_1og4p"), SubResource("Resource_dgbwg"), SubResource("Resource_18ub7"), SubResource("Resource_43dfn"), SubResource("Resource_0h4h5"), SubResource("Resource_6wiaa"), SubResource("Resource_22i4s"), SubResource("Resource_r5g2i"), SubResource("Resource_kjw5q"), SubResource("Resource_mhjbq"), SubResource("Resource_w60wn"), SubResource("Resource_qtgp4"), SubResource("Resource_86fon"), SubResource("Resource_5ekg4"), SubResource("Resource_f43ug"), SubResource("Resource_r560l")])

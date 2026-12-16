@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://5r5dwmsn31jr"]
+
+[ext_resource type="Texture2D" uid="uid://b8mdg8qwoanx" path="res://graphics/pokemon/ferrothorn/back.png" id="1_83ya1"]
+[ext_resource type="Texture2D" uid="uid://h062q0355w8q" path="res://graphics/pokemon/ferrothorn/back_shiny.png" id="2_tlbkd"]
+[ext_resource type="AudioStream" uid="uid://bj15pmrabsdn5" path="res://sfx/se/cries/ferrothorn.wav" id="3_mjnul"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yytwk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d6c6c"]
+[ext_resource type="Texture2D" uid="uid://blr8ehgr7aq2a" path="res://graphics/pokemon/ferrothorn/front.png" id="6_7fx31"]
+[ext_resource type="Texture2D" uid="uid://b7tqtn4rf4pw8" path="res://graphics/pokemon/ferrothorn/front_shiny.png" id="7_sxorv"]
+[ext_resource type="Texture2D" uid="uid://1ruohl2nlcfc" path="res://graphics/pokemon/ferrothorn/icon.png" id="8_s8gvm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vxtdn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kwhma"]
+
+[sub_resource type="Resource" id="Resource_u2ap4"]
+script = ExtResource("9_vxtdn")
+nivel = 0
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_slnjj"]
+script = ExtResource("9_vxtdn")
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_w40og"]
+script = ExtResource("9_vxtdn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_3luon"]
+script = ExtResource("9_vxtdn")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_m2gvk"]
+script = ExtResource("9_vxtdn")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_fpte5"]
+script = ExtResource("9_vxtdn")
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_2qk3m"]
+script = ExtResource("9_vxtdn")
+nivel = 15
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_b7uu0"]
+script = ExtResource("9_vxtdn")
+nivel = 20
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_sf2n1"]
+script = ExtResource("9_vxtdn")
+nivel = 25
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_v3mrl"]
+script = ExtResource("9_vxtdn")
+nivel = 30
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_5sqp2"]
+script = ExtResource("9_vxtdn")
+nivel = 35
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_q4scf"]
+script = ExtResource("9_vxtdn")
+nivel = 43
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_jj4ky"]
+script = ExtResource("9_vxtdn")
+nivel = 49
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_iogv1"]
+script = ExtResource("9_vxtdn")
+nivel = 56
+moveID = 153
+
+[resource]
+script = ExtResource("10_kwhma")
+id = 598
+baseHP = 74
+baseAttack = 94
+baseDefense = 131
+baseSpeed = 20
+baseSpAttack = 54
+baseSpDefense = 116
+types = Array[int]([13, 9])
+catchRate = 90
+expYield = 171
+evYieldDefense = 2
+itemRare = 489
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 10])
+abilities = Array[int]([160, 0, 107])
+categoryName = "Thorn Pod"
+speciesName = "Ferrothorn"
+cryID = ExtResource("3_mjnul")
+natDexNum = 598
+height = 1.0
+weight = 110.0
+description = "It fights by swinging around its three
+spiky feelers and shooting spikes.
+A hit from these steel spikes can reduce
+a boulder to rubble."
+bodyColor = 7
+frontNormal = ExtResource("6_7fx31")
+frontShiny = ExtResource("7_sxorv")
+backNormal = ExtResource("1_83ya1")
+backShiny = ExtResource("2_tlbkd")
+icon = ExtResource("8_s8gvm")
+frontPicYOffset = 4
+backPicYOffset = 14
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_vxtdn")]([SubResource("Resource_u2ap4"), SubResource("Resource_slnjj"), SubResource("Resource_w40og"), SubResource("Resource_3luon"), SubResource("Resource_m2gvk"), SubResource("Resource_fpte5"), SubResource("Resource_2qk3m"), SubResource("Resource_b7uu0"), SubResource("Resource_sf2n1"), SubResource("Resource_v3mrl"), SubResource("Resource_5sqp2"), SubResource("Resource_q4scf"), SubResource("Resource_jj4ky"), SubResource("Resource_iogv1")])

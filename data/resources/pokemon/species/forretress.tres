@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnbu7mwt3yvf1"]
+
+[ext_resource type="Texture2D" uid="uid://brh5x7n7xpibc" path="res://graphics/pokemon/forretress/back.png" id="1_oyknx"]
+[ext_resource type="Texture2D" uid="uid://bbeemvvy11rdj" path="res://graphics/pokemon/forretress/back_shiny.png" id="2_445ea"]
+[ext_resource type="AudioStream" uid="uid://da237su3yt46e" path="res://sfx/se/cries/forretress.wav" id="3_niy41"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_in12l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_widkx"]
+[ext_resource type="Texture2D" uid="uid://yhdi71up0o5b" path="res://graphics/pokemon/forretress/front.png" id="6_t1a8s"]
+[ext_resource type="Texture2D" uid="uid://ds4xk4ioqntb8" path="res://graphics/pokemon/forretress/front_shiny.png" id="7_cdtau"]
+[ext_resource type="Texture2D" uid="uid://d0e1sj5gvxs7h" path="res://graphics/pokemon/forretress/icon.png" id="8_iflom"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_81mvg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0n61t"]
+
+[sub_resource type="Resource" id="Resource_amp4v"]
+script = ExtResource("9_81mvg")
+nivel = 0
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_wpsf2"]
+script = ExtResource("9_81mvg")
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_402ne"]
+script = ExtResource("9_81mvg")
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_q4vbx"]
+script = ExtResource("9_81mvg")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_m84pb"]
+script = ExtResource("9_81mvg")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_rkgth"]
+script = ExtResource("9_81mvg")
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_pot8l"]
+script = ExtResource("9_81mvg")
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_q3ddy"]
+script = ExtResource("9_81mvg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_km8n5"]
+script = ExtResource("9_81mvg")
+nivel = 12
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_m8gfq"]
+script = ExtResource("9_81mvg")
+nivel = 17
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_sni1d"]
+script = ExtResource("9_81mvg")
+nivel = 20
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_gsan1"]
+script = ExtResource("9_81mvg")
+nivel = 23
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_ifslv"]
+script = ExtResource("9_81mvg")
+nivel = 28
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_wvak1"]
+script = ExtResource("9_81mvg")
+nivel = 32
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_dgceh"]
+script = ExtResource("9_81mvg")
+nivel = 36
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_so3np"]
+script = ExtResource("9_81mvg")
+nivel = 42
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_7enpq"]
+script = ExtResource("9_81mvg")
+nivel = 46
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_s8ehx"]
+script = ExtResource("9_81mvg")
+nivel = 50
+moveID = 38
+
+[resource]
+script = ExtResource("10_0n61t")
+id = 205
+baseHP = 75
+baseAttack = 90
+baseDefense = 140
+baseSpeed = 40
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([7, 9])
+catchRate = 75
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([5, 0, 142])
+categoryName = "Bagworm"
+speciesName = "Forretress"
+cryID = ExtResource("3_niy41")
+natDexNum = 205
+height = 1.2
+weight = 125.8
+description = "It keeps itself inside its steel shell.
+The shell is opened when it is catching
+prey, but it is so quick that the shell's
+inside cannot be seen."
+bodyColor = 6
+frontNormal = ExtResource("6_t1a8s")
+frontShiny = ExtResource("7_cdtau")
+backNormal = ExtResource("1_oyknx")
+backShiny = ExtResource("2_445ea")
+icon = ExtResource("8_iflom")
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_81mvg")]([SubResource("Resource_amp4v"), SubResource("Resource_wpsf2"), SubResource("Resource_402ne"), SubResource("Resource_q4vbx"), SubResource("Resource_m84pb"), SubResource("Resource_rkgth"), SubResource("Resource_pot8l"), SubResource("Resource_q3ddy"), SubResource("Resource_km8n5"), SubResource("Resource_m8gfq"), SubResource("Resource_sni1d"), SubResource("Resource_gsan1"), SubResource("Resource_ifslv"), SubResource("Resource_wvak1"), SubResource("Resource_dgceh"), SubResource("Resource_so3np"), SubResource("Resource_7enpq"), SubResource("Resource_s8ehx")])

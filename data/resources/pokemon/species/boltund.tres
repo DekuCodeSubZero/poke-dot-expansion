@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfu6mx22jd5nh"]
+
+[ext_resource type="Texture2D" uid="uid://ngxsgxibydkd" path="res://graphics/pokemon/boltund/back.png" id="1_f1hcd"]
+[ext_resource type="Texture2D" uid="uid://defm4sgk6y1kt" path="res://graphics/pokemon/boltund/back_shiny.png" id="2_2wxf6"]
+[ext_resource type="AudioStream" uid="uid://03dleuqexa2c" path="res://sfx/se/cries/boltund.wav" id="3_drb4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gc2ly"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_govy3"]
+[ext_resource type="Texture2D" uid="uid://dfrvnjbb0c270" path="res://graphics/pokemon/boltund/front.png" id="6_5ag1b"]
+[ext_resource type="Texture2D" uid="uid://b5qigdgdpisuf" path="res://graphics/pokemon/boltund/front_shiny.png" id="7_cyb6q"]
+[ext_resource type="Texture2D" uid="uid://bawtmw3mo0o6e" path="res://graphics/pokemon/boltund/icon.png" id="8_ytnuh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6m7p3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t2f4p"]
+
+[sub_resource type="Resource" id="Resource_npres"]
+script = ExtResource("9_6m7p3")
+moveID = 582
+
+[sub_resource type="Resource" id="Resource_dl6wj"]
+script = ExtResource("9_6m7p3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vda4q"]
+script = ExtResource("9_6m7p3")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_qhpo8"]
+script = ExtResource("9_6m7p3")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_0f1sk"]
+script = ExtResource("9_6m7p3")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_5x8pj"]
+script = ExtResource("9_6m7p3")
+nivel = 15
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_igs8b"]
+script = ExtResource("9_6m7p3")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_8kntv"]
+script = ExtResource("9_6m7p3")
+nivel = 28
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_vw35e"]
+script = ExtResource("9_6m7p3")
+nivel = 34
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_lodm6"]
+script = ExtResource("9_6m7p3")
+nivel = 41
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_wbl1g"]
+script = ExtResource("9_6m7p3")
+nivel = 48
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_q4l7u"]
+script = ExtResource("9_6m7p3")
+nivel = 55
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_lixdi"]
+script = ExtResource("9_6m7p3")
+nivel = 62
+moveID = 604
+
+[resource]
+script = ExtResource("10_t2f4p")
+id = 836
+baseHP = 69
+baseAttack = 90
+baseDefense = 60
+baseSpeed = 121
+baseSpAttack = 90
+baseSpDefense = 60
+types = Array[int]([14, 14])
+catchRate = 45
+expYield = 172
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([173, 0, 172])
+categoryName = "Dog"
+speciesName = "Boltund"
+cryID = ExtResource("3_drb4e")
+natDexNum = 836
+height = 1.0
+weight = 34.0
+description = "This Pokémon generates electricity and
+channels it into its legs to keep them
+going strong. Boltund can run nonstop
+for three full days."
+bodyColor = 2
+frontNormal = ExtResource("6_5ag1b")
+frontShiny = ExtResource("7_cyb6q")
+backNormal = ExtResource("1_f1hcd")
+backShiny = ExtResource("2_2wxf6")
+icon = ExtResource("8_ytnuh")
+frontPicYOffset = 5
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_6m7p3")]([SubResource("Resource_npres"), SubResource("Resource_dl6wj"), SubResource("Resource_vda4q"), SubResource("Resource_qhpo8"), SubResource("Resource_0f1sk"), SubResource("Resource_5x8pj"), SubResource("Resource_igs8b"), SubResource("Resource_8kntv"), SubResource("Resource_vw35e"), SubResource("Resource_lodm6"), SubResource("Resource_wbl1g"), SubResource("Resource_q4l7u"), SubResource("Resource_lixdi")])

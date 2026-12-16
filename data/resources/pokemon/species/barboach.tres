@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dh7mm316tgv3m"]
+
+[ext_resource type="Texture2D" uid="uid://c1v74ghalu164" path="res://graphics/pokemon/barboach/back.png" id="1_ubhjx"]
+[ext_resource type="Texture2D" uid="uid://bp157kahpdq8s" path="res://graphics/pokemon/barboach/back_shiny.png" id="2_msdag"]
+[ext_resource type="AudioStream" uid="uid://c1wgab2kns8bt" path="res://sfx/se/cries/barboach.wav" id="3_8n57h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2pwvf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mvna4"]
+[ext_resource type="Texture2D" uid="uid://dkw8fo13ef06s" path="res://graphics/pokemon/barboach/front.png" id="6_vpb4e"]
+[ext_resource type="Texture2D" uid="uid://bkanfllw22b7w" path="res://graphics/pokemon/barboach/front_shiny.png" id="7_s7kn8"]
+[ext_resource type="Texture2D" uid="uid://dfp7k7ci2b8i4" path="res://graphics/pokemon/barboach/icon.png" id="8_ymw3b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hnxkg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hv5uc"]
+
+[sub_resource type="Resource" id="Resource_rjxu5"]
+script = ExtResource("4_2pwvf")
+metodo = 1
+param = 30
+especieDestino = 340
+
+[sub_resource type="Resource" id="Resource_43crb"]
+script = ExtResource("9_hnxkg")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_i470e"]
+script = ExtResource("9_hnxkg")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_1gwxt"]
+script = ExtResource("9_hnxkg")
+nivel = 6
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_p85ib"]
+script = ExtResource("9_hnxkg")
+nivel = 6
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_tmv1n"]
+script = ExtResource("9_hnxkg")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_cc3vd"]
+script = ExtResource("9_hnxkg")
+nivel = 18
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_wi8x1"]
+script = ExtResource("9_hnxkg")
+nivel = 24
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_8fdd0"]
+script = ExtResource("9_hnxkg")
+nivel = 31
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_gik6o"]
+script = ExtResource("9_hnxkg")
+nivel = 36
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_1j4me"]
+script = ExtResource("9_hnxkg")
+nivel = 42
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_vh13i"]
+script = ExtResource("9_hnxkg")
+nivel = 48
+moveID = 90
+
+[resource]
+script = ExtResource("10_hv5uc")
+id = 339
+baseHP = 50
+baseAttack = 48
+baseDefense = 43
+baseSpeed = 60
+baseSpAttack = 46
+baseSpDefense = 41
+types = Array[int]([12, 5])
+catchRate = 190
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([12, 107, 93])
+categoryName = "Whiskers"
+speciesName = "Barboach"
+cryID = ExtResource("3_8n57h")
+natDexNum = 339
+height = 0.4
+weight = 1.9
+description = "Its body is covered with a slimy film.
+The film acts as a barrier to prevent germs
+in muddy water from entering the
+Barboach's body."
+bodyColor = 7
+frontNormal = ExtResource("6_vpb4e")
+frontShiny = ExtResource("7_s7kn8")
+backNormal = ExtResource("1_ubhjx")
+backShiny = ExtResource("2_msdag")
+icon = ExtResource("8_ymw3b")
+levelUpLearnset = Array[ExtResource("9_hnxkg")]([SubResource("Resource_43crb"), SubResource("Resource_i470e"), SubResource("Resource_1gwxt"), SubResource("Resource_p85ib"), SubResource("Resource_tmv1n"), SubResource("Resource_cc3vd"), SubResource("Resource_wi8x1"), SubResource("Resource_8fdd0"), SubResource("Resource_gik6o"), SubResource("Resource_1j4me"), SubResource("Resource_vh13i")])
+evolutions = Array[ExtResource("4_2pwvf")]([SubResource("Resource_rjxu5")])

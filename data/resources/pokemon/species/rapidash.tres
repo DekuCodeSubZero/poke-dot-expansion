@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://br2xu4o5np2p3"]
+
+[ext_resource type="Texture2D" uid="uid://b07wv4e26nvnv" path="res://graphics/pokemon/rapidash/back.png" id="1_hso17"]
+[ext_resource type="Texture2D" uid="uid://c0u5uuxmwkakb" path="res://graphics/pokemon/rapidash/back_shiny.png" id="2_w6una"]
+[ext_resource type="AudioStream" uid="uid://douprgx8mkkrj" path="res://sfx/se/cries/rapidash.wav" id="3_7s1vt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_iqbmk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_44rjn"]
+[ext_resource type="Texture2D" uid="uid://cxaxob6g4mo28" path="res://graphics/pokemon/rapidash/front.png" id="6_p1ygm"]
+[ext_resource type="Texture2D" uid="uid://duokfhgple7t" path="res://graphics/pokemon/rapidash/front_shiny.png" id="7_kf41d"]
+[ext_resource type="Texture2D" uid="uid://jjup73kfnlmr" path="res://graphics/pokemon/rapidash/icon.png" id="8_cc4w4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8p3eq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0u8ne"]
+
+[sub_resource type="Resource" id="Resource_200m8"]
+script = ExtResource("9_8p3eq")
+nivel = 0
+moveID = 647
+
+[sub_resource type="Resource" id="Resource_761o6"]
+script = ExtResource("9_8p3eq")
+moveID = 647
+
+[sub_resource type="Resource" id="Resource_5dky5"]
+script = ExtResource("9_8p3eq")
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_uj4u2"]
+script = ExtResource("9_8p3eq")
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_u31tx"]
+script = ExtResource("9_8p3eq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_k8oe8"]
+script = ExtResource("9_8p3eq")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_hlk3o"]
+script = ExtResource("9_8p3eq")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_62vb5"]
+script = ExtResource("9_8p3eq")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_e4hw1"]
+script = ExtResource("9_8p3eq")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_6f0ep"]
+script = ExtResource("9_8p3eq")
+nivel = 15
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_8i52e"]
+script = ExtResource("9_8p3eq")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_oxqlg"]
+script = ExtResource("9_8p3eq")
+nivel = 25
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_1mmjx"]
+script = ExtResource("9_8p3eq")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_xls5b"]
+script = ExtResource("9_8p3eq")
+nivel = 35
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_rtlp5"]
+script = ExtResource("9_8p3eq")
+nivel = 43
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_0hs15"]
+script = ExtResource("9_8p3eq")
+nivel = 49
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_6qjh0"]
+script = ExtResource("9_8p3eq")
+nivel = 56
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_ku55k"]
+script = ExtResource("9_8p3eq")
+nivel = 63
+moveID = 394
+
+[resource]
+script = ExtResource("10_0u8ne")
+id = 78
+baseHP = 65
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 105
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([11, 11])
+catchRate = 60
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 18, 49])
+categoryName = "Fire Horse"
+speciesName = "Rapidash"
+cryID = ExtResource("3_7s1vt")
+natDexNum = 78
+height = 1.7
+weight = 95.0
+description = "It usually canters casually in the fields
+and plains. But once a Rapidash turns
+serious, its fiery manes flare and blaze
+as it gallops its way up to 150 mph."
+bodyColor = 2
+frontNormal = ExtResource("6_p1ygm")
+frontShiny = ExtResource("7_kf41d")
+backNormal = ExtResource("1_hso17")
+backShiny = ExtResource("2_w6una")
+icon = ExtResource("8_cc4w4")
+levelUpLearnset = Array[ExtResource("9_8p3eq")]([SubResource("Resource_200m8"), SubResource("Resource_761o6"), SubResource("Resource_5dky5"), SubResource("Resource_uj4u2"), SubResource("Resource_u31tx"), SubResource("Resource_k8oe8"), SubResource("Resource_hlk3o"), SubResource("Resource_62vb5"), SubResource("Resource_e4hw1"), SubResource("Resource_6f0ep"), SubResource("Resource_8i52e"), SubResource("Resource_oxqlg"), SubResource("Resource_1mmjx"), SubResource("Resource_xls5b"), SubResource("Resource_rtlp5"), SubResource("Resource_0hs15"), SubResource("Resource_6qjh0"), SubResource("Resource_ku55k")])
+formSpeciesIDTable = Array[int]([78, 976])

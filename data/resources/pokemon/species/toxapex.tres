@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://osyhmbk014am"]
+
+[ext_resource type="Texture2D" uid="uid://bs4b4w2fxggs" path="res://graphics/pokemon/toxapex/back.png" id="1_54r1y"]
+[ext_resource type="Texture2D" uid="uid://g80b16xvnu6a" path="res://graphics/pokemon/toxapex/back_shiny.png" id="2_jgibm"]
+[ext_resource type="AudioStream" uid="uid://c7huhv1q0w22o" path="res://sfx/se/cries/toxapex.wav" id="3_hgfo8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bkpve"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y8hl7"]
+[ext_resource type="Texture2D" uid="uid://bjpkmo2viesw0" path="res://graphics/pokemon/toxapex/front.png" id="6_uhloq"]
+[ext_resource type="Texture2D" uid="uid://ctwvfmhuen1do" path="res://graphics/pokemon/toxapex/front_shiny.png" id="7_arry8"]
+[ext_resource type="Texture2D" uid="uid://t6gkapjp4aal" path="res://graphics/pokemon/toxapex/icon.png" id="8_pykxo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dkj1s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o3n6r"]
+
+[sub_resource type="Resource" id="Resource_dnqoi"]
+script = ExtResource("9_dkj1s")
+nivel = 0
+moveID = 624
+
+[sub_resource type="Resource" id="Resource_10gc5"]
+script = ExtResource("9_dkj1s")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_miqvm"]
+script = ExtResource("9_dkj1s")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_f3x52"]
+script = ExtResource("9_dkj1s")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_dqos1"]
+script = ExtResource("9_dkj1s")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_ddcnd"]
+script = ExtResource("9_dkj1s")
+nivel = 15
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_85ar2"]
+script = ExtResource("9_dkj1s")
+nivel = 20
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_wqgoa"]
+script = ExtResource("9_dkj1s")
+nivel = 25
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_10o0l"]
+script = ExtResource("9_dkj1s")
+nivel = 30
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_qws3h"]
+script = ExtResource("9_dkj1s")
+nivel = 35
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_cmip5"]
+script = ExtResource("9_dkj1s")
+nivel = 42
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_c3nyo"]
+script = ExtResource("9_dkj1s")
+nivel = 49
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_ebsmx"]
+script = ExtResource("9_dkj1s")
+nivel = 56
+moveID = 92
+
+[resource]
+script = ExtResource("10_o3n6r")
+id = 748
+baseHP = 50
+baseAttack = 63
+baseDefense = 152
+baseSpeed = 35
+baseSpAttack = 53
+baseSpDefense = 142
+types = Array[int]([4, 12])
+catchRate = 75
+expYield = 173
+evYieldDefense = 2
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([196, 7, 144])
+categoryName = "Brutal Star"
+speciesName = "Toxapex"
+cryID = ExtResource("3_hgfo8")
+natDexNum = 748
+height = 0.7
+weight = 14.5
+description = "Those attacked by Toxapex's poison will
+suffer intense pain for three days and
+three nights. Post-recovery, there will be
+some aftereffects."
+bodyColor = 1
+frontNormal = ExtResource("6_uhloq")
+frontShiny = ExtResource("7_arry8")
+backNormal = ExtResource("1_54r1y")
+backShiny = ExtResource("2_jgibm")
+icon = ExtResource("8_pykxo")
+frontPicYOffset = 2
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_dkj1s")]([SubResource("Resource_dnqoi"), SubResource("Resource_10gc5"), SubResource("Resource_miqvm"), SubResource("Resource_f3x52"), SubResource("Resource_dqos1"), SubResource("Resource_ddcnd"), SubResource("Resource_85ar2"), SubResource("Resource_wqgoa"), SubResource("Resource_10o0l"), SubResource("Resource_qws3h"), SubResource("Resource_cmip5"), SubResource("Resource_c3nyo"), SubResource("Resource_ebsmx")])

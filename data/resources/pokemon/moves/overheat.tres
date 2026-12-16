@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://opp2wdug1d3s"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3stdv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_tsd4s"]
+
+[sub_resource type="Resource" id="Resource_ilcro"]
+script = ExtResource("1_3stdv")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_tsd4s")
+id = 315
+moveName = "Overheat"
+description = "Allows a full-power attack,
+but harshly lowers Sp. Atk."
+type = 11
+category = 2
+power = 130
+accuracy = 90
+makesContact = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_3stdv")]([SubResource("Resource_ilcro")])

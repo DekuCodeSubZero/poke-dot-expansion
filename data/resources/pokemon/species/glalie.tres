@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwivbrr5ojqrc"]
+
+[ext_resource type="Texture2D" uid="uid://lmhstkkser8h" path="res://graphics/pokemon/glalie/back.png" id="1_4sv23"]
+[ext_resource type="Texture2D" uid="uid://bai7cgnpbesde" path="res://graphics/pokemon/glalie/back_shiny.png" id="2_lmr3g"]
+[ext_resource type="AudioStream" uid="uid://cxdo1j4ahwnw" path="res://sfx/se/cries/glalie.wav" id="3_x51tv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7n8ou"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2t8r2"]
+[ext_resource type="Texture2D" uid="uid://cvbgfjvqr1688" path="res://graphics/pokemon/glalie/front.png" id="6_6g1aw"]
+[ext_resource type="Texture2D" uid="uid://celvihyr1pi6o" path="res://graphics/pokemon/glalie/front_shiny.png" id="7_r4fah"]
+[ext_resource type="Texture2D" uid="uid://dprir2sqxhnkf" path="res://graphics/pokemon/glalie/icon.png" id="8_k6i5e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r7wc2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_202tm"]
+
+[sub_resource type="Resource" id="Resource_fevqs"]
+script = ExtResource("5_2t8r2")
+metodo = 14
+especieDestino = 941
+item = 327
+
+[sub_resource type="Resource" id="Resource_8rt8c"]
+script = ExtResource("5_2t8r2")
+metodo = 5
+especieDestino = 362
+
+[sub_resource type="Resource" id="Resource_8l72c"]
+script = ExtResource("5_2t8r2")
+metodo = 7
+especieDestino = 362
+
+[sub_resource type="Resource" id="Resource_qieug"]
+script = ExtResource("9_r7wc2")
+nivel = 0
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_3xa5a"]
+script = ExtResource("9_r7wc2")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_usxfa"]
+script = ExtResource("9_r7wc2")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5pydi"]
+script = ExtResource("9_r7wc2")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_u47hm"]
+script = ExtResource("9_r7wc2")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_xjkmd"]
+script = ExtResource("9_r7wc2")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fl66y"]
+script = ExtResource("9_r7wc2")
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_tro6l"]
+script = ExtResource("9_r7wc2")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_imq6p"]
+script = ExtResource("9_r7wc2")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_5uxim"]
+script = ExtResource("9_r7wc2")
+nivel = 25
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_uuxny"]
+script = ExtResource("9_r7wc2")
+nivel = 30
+moveID = 524
+
+[sub_resource type="Resource" id="Resource_j07xk"]
+script = ExtResource("9_r7wc2")
+nivel = 35
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_8u7v3"]
+script = ExtResource("9_r7wc2")
+nivel = 40
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_g3te8"]
+script = ExtResource("9_r7wc2")
+nivel = 47
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_sb7id"]
+script = ExtResource("9_r7wc2")
+nivel = 54
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_w4bj7"]
+script = ExtResource("9_r7wc2")
+nivel = 61
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_xwjx1"]
+script = ExtResource("9_r7wc2")
+nivel = 68
+moveID = 59
+
+[resource]
+script = ExtResource("10_202tm")
+id = 362
+baseHP = 80
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 80
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([16, 16])
+catchRate = 75
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([39, 115, 141])
+categoryName = "Face"
+speciesName = "Glalie"
+cryID = ExtResource("3_x51tv")
+natDexNum = 362
+height = 1.5
+weight = 256.5
+description = "A Glalie has the power to instantaneously
+freeze moisture in the atmosphere.
+A dazzling cloud of diamondlike ice
+crystals forms around its body."
+bodyColor = 7
+frontNormal = ExtResource("6_6g1aw")
+frontShiny = ExtResource("7_r4fah")
+backNormal = ExtResource("1_4sv23")
+backShiny = ExtResource("2_lmr3g")
+icon = ExtResource("8_k6i5e")
+enemyMonElevation = 12
+levelUpLearnset = Array[ExtResource("9_r7wc2")]([SubResource("Resource_qieug"), SubResource("Resource_3xa5a"), SubResource("Resource_usxfa"), SubResource("Resource_5pydi"), SubResource("Resource_u47hm"), SubResource("Resource_xjkmd"), SubResource("Resource_fl66y"), SubResource("Resource_tro6l"), SubResource("Resource_imq6p"), SubResource("Resource_5uxim"), SubResource("Resource_uuxny"), SubResource("Resource_j07xk"), SubResource("Resource_8u7v3"), SubResource("Resource_g3te8"), SubResource("Resource_sb7id"), SubResource("Resource_w4bj7"), SubResource("Resource_xwjx1")])
+formSpeciesIDTable = Array[int]([362, 941])
+formChangeTable = Array[ExtResource("5_2t8r2")]([SubResource("Resource_fevqs"), SubResource("Resource_8rt8c"), SubResource("Resource_8l72c")])

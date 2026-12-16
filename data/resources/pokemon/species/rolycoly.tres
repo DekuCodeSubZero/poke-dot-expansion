@@ -1,0 +1,104 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bbfmtejtcfqr5"]
+
+[ext_resource type="Texture2D" uid="uid://caaw5isi6b2da" path="res://graphics/pokemon/rolycoly/back.png" id="1_x8iy7"]
+[ext_resource type="Texture2D" uid="uid://bp3npyofk4enk" path="res://graphics/pokemon/rolycoly/back_shiny.png" id="2_c2wkm"]
+[ext_resource type="AudioStream" uid="uid://cmac5liisk2rh" path="res://sfx/se/cries/rolycoly.wav" id="3_41vdx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yis7o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wgr6o"]
+[ext_resource type="Texture2D" uid="uid://2ovbh467nfec" path="res://graphics/pokemon/rolycoly/front.png" id="6_b8trm"]
+[ext_resource type="Texture2D" uid="uid://b2btvmbhbq3vs" path="res://graphics/pokemon/rolycoly/front_shiny.png" id="7_0gpqc"]
+[ext_resource type="Texture2D" uid="uid://cd46bvgnjvo51" path="res://graphics/pokemon/rolycoly/icon.png" id="8_1k3as"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1l3s5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_15t57"]
+
+[sub_resource type="Resource" id="Resource_thueh"]
+script = ExtResource("4_yis7o")
+metodo = 1
+param = 18
+especieDestino = 838
+
+[sub_resource type="Resource" id="Resource_08hnq"]
+script = ExtResource("9_1l3s5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_iriqa"]
+script = ExtResource("9_1l3s5")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_na8ng"]
+script = ExtResource("9_1l3s5")
+nivel = 5
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_1xac1"]
+script = ExtResource("9_1l3s5")
+nivel = 10
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_711nw"]
+script = ExtResource("9_1l3s5")
+nivel = 15
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_h4khi"]
+script = ExtResource("9_1l3s5")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_m085d"]
+script = ExtResource("9_1l3s5")
+nivel = 25
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_wef6x"]
+script = ExtResource("9_1l3s5")
+nivel = 30
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_i5pmn"]
+script = ExtResource("9_1l3s5")
+nivel = 35
+moveID = 535
+
+[sub_resource type="Resource" id="Resource_tl48t"]
+script = ExtResource("9_1l3s5")
+nivel = 40
+moveID = 350
+
+[resource]
+script = ExtResource("10_15t57")
+id = 837
+baseHP = 30
+baseAttack = 40
+baseDefense = 50
+baseSpeed = 30
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([6, 6])
+expYield = 48
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([243, 85, 18])
+categoryName = "Coal"
+speciesName = "Rolycoly"
+cryID = ExtResource("3_41vdx")
+natDexNum = 837
+height = 0.3
+weight = 12.0
+description = "Most of its body has the same composition
+as coal. Fittingly, this Pokémon was
+first discovered in coal mines about
+400 years ago."
+bodyColor = 4
+frontNormal = ExtResource("6_b8trm")
+frontShiny = ExtResource("7_0gpqc")
+backNormal = ExtResource("1_x8iy7")
+backShiny = ExtResource("2_c2wkm")
+icon = ExtResource("8_1k3as")
+frontPicYOffset = 16
+backPicYOffset = 17
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_1l3s5")]([SubResource("Resource_08hnq"), SubResource("Resource_iriqa"), SubResource("Resource_na8ng"), SubResource("Resource_1xac1"), SubResource("Resource_711nw"), SubResource("Resource_h4khi"), SubResource("Resource_m085d"), SubResource("Resource_wef6x"), SubResource("Resource_i5pmn"), SubResource("Resource_tl48t")])
+evolutions = Array[ExtResource("4_yis7o")]([SubResource("Resource_thueh")])

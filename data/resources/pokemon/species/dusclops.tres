@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdeag3raehce4"]
+
+[ext_resource type="Texture2D" uid="uid://casplkljq0542" path="res://graphics/pokemon/dusclops/back.png" id="1_njwg6"]
+[ext_resource type="Texture2D" uid="uid://c4n6i8vbtwwn3" path="res://graphics/pokemon/dusclops/back_shiny.png" id="2_mh2ft"]
+[ext_resource type="AudioStream" uid="uid://7ilntfssj5yq" path="res://sfx/se/cries/dusclops.wav" id="3_n4y2u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b2xnv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f0n3y"]
+[ext_resource type="Texture2D" uid="uid://dxsq7tb7cypt6" path="res://graphics/pokemon/dusclops/front.png" id="6_vapl0"]
+[ext_resource type="Texture2D" uid="uid://bsxvlo7v7jtc5" path="res://graphics/pokemon/dusclops/front_shiny.png" id="7_onnou"]
+[ext_resource type="Texture2D" uid="uid://c7o7v67vea4td" path="res://graphics/pokemon/dusclops/icon.png" id="8_08aay"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qc3jw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fq3nj"]
+
+[sub_resource type="Resource" id="Resource_ymr5o"]
+script = ExtResource("4_b2xnv")
+metodo = 2
+especieDestino = 477
+
+[sub_resource type="Resource" id="Resource_vjvno"]
+script = ExtResource("4_b2xnv")
+metodo = 3
+param = 233
+especieDestino = 477
+
+[sub_resource type="Resource" id="Resource_sxp2l"]
+script = ExtResource("9_qc3jw")
+nivel = 0
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_hw4qa"]
+script = ExtResource("9_qc3jw")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_3ocov"]
+script = ExtResource("9_qc3jw")
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_uv00n"]
+script = ExtResource("9_qc3jw")
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_inn2t"]
+script = ExtResource("9_qc3jw")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_4vqmw"]
+script = ExtResource("9_qc3jw")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_otugd"]
+script = ExtResource("9_qc3jw")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_hfsu5"]
+script = ExtResource("9_qc3jw")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_ayujv"]
+script = ExtResource("9_qc3jw")
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_sus56"]
+script = ExtResource("9_qc3jw")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_5sktb"]
+script = ExtResource("9_qc3jw")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_lnjmf"]
+script = ExtResource("9_qc3jw")
+nivel = 16
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_20rou"]
+script = ExtResource("9_qc3jw")
+nivel = 20
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_nqxj2"]
+script = ExtResource("9_qc3jw")
+nivel = 24
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_aursn"]
+script = ExtResource("9_qc3jw")
+nivel = 28
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_3hrdc"]
+script = ExtResource("9_qc3jw")
+nivel = 32
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_m87d2"]
+script = ExtResource("9_qc3jw")
+nivel = 36
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_2086m"]
+script = ExtResource("9_qc3jw")
+nivel = 42
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_rh54l"]
+script = ExtResource("9_qc3jw")
+nivel = 48
+moveID = 248
+
+[resource]
+script = ExtResource("10_fq3nj")
+id = 356
+baseHP = 40
+baseAttack = 70
+baseDefense = 130
+baseSpeed = 25
+baseSpAttack = 60
+baseSpDefense = 130
+types = Array[int]([8, 8])
+catchRate = 90
+evYieldDefense = 1
+itemRare = 438
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([46, 0, 119])
+categoryName = "Beckon"
+speciesName = "Dusclops"
+cryID = ExtResource("3_n4y2u")
+natDexNum = 356
+height = 1.6
+weight = 30.6
+description = "It is thought that its body is hollow with
+only a spectral ball of fire burning inside.
+However, no one has been able to
+confirm this theory as fact."
+bodyColor = 4
+frontNormal = ExtResource("6_vapl0")
+frontShiny = ExtResource("7_onnou")
+backNormal = ExtResource("1_njwg6")
+backShiny = ExtResource("2_mh2ft")
+icon = ExtResource("8_08aay")
+levelUpLearnset = Array[ExtResource("9_qc3jw")]([SubResource("Resource_sxp2l"), SubResource("Resource_hw4qa"), SubResource("Resource_3ocov"), SubResource("Resource_uv00n"), SubResource("Resource_inn2t"), SubResource("Resource_4vqmw"), SubResource("Resource_otugd"), SubResource("Resource_hfsu5"), SubResource("Resource_ayujv"), SubResource("Resource_sus56"), SubResource("Resource_5sktb"), SubResource("Resource_lnjmf"), SubResource("Resource_20rou"), SubResource("Resource_nqxj2"), SubResource("Resource_aursn"), SubResource("Resource_3hrdc"), SubResource("Resource_m87d2"), SubResource("Resource_2086m"), SubResource("Resource_rh54l")])
+evolutions = Array[ExtResource("4_b2xnv")]([SubResource("Resource_ymr5o"), SubResource("Resource_vjvno")])

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://hgqsoe7ymrtm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cjlm4"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0v8pd"]
+
+[sub_resource type="Resource" id="Resource_0x7o2"]
+script = ExtResource("1_cjlm4")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_0v8pd")
+id = 173
+moveName = "Snore"
+description = "A loud move that can be used
+only while asleep. May flinch."
+effect = 43
+type = 1
+category = 2
+power = 50
+pp = 15
+soundMove = true
+ignoresSubstitute = true
+metronomeBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_cjlm4")]([SubResource("Resource_0x7o2")])

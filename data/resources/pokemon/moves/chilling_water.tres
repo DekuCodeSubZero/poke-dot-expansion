@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ckrhc3j7nygxi"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_a8k35"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1b8xk"]
+
+[sub_resource type="Resource" id="Resource_2nai5"]
+script = ExtResource("1_a8k35")
+moveEffect = 16
+chance = 100
+stageAtk = -1
+
+[resource]
+script = ExtResource("2_1b8xk")
+id = 812
+moveName = "Chilling Water"
+description = "A shower with ice-cold water
+lowers the target's Attack."
+type = 12
+category = 2
+power = 50
+pp = 20
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_a8k35")]([SubResource("Resource_2nai5")])

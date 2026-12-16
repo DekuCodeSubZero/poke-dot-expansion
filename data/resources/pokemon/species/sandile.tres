@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8yqtl7rn55nw"]
+
+[ext_resource type="Texture2D" uid="uid://dn1cqy15olbbd" path="res://graphics/pokemon/sandile/back.png" id="1_4m74c"]
+[ext_resource type="Texture2D" uid="uid://1pae60doh5jh" path="res://graphics/pokemon/sandile/back_shiny.png" id="2_5i1ev"]
+[ext_resource type="AudioStream" uid="uid://d1nivt4bhxmxc" path="res://sfx/se/cries/sandile.wav" id="3_au5q8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yykhu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gc0yt"]
+[ext_resource type="Texture2D" uid="uid://bovrm1uco2itu" path="res://graphics/pokemon/sandile/front.png" id="6_gpxpi"]
+[ext_resource type="Texture2D" uid="uid://cnjiod7jdfvdf" path="res://graphics/pokemon/sandile/front_shiny.png" id="7_65b21"]
+[ext_resource type="Texture2D" uid="uid://6tokwv317aln" path="res://graphics/pokemon/sandile/icon.png" id="8_iqh1y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bpr25"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o6a3h"]
+
+[sub_resource type="Resource" id="Resource_wyl11"]
+script = ExtResource("4_yykhu")
+metodo = 1
+param = 29
+especieDestino = 552
+
+[sub_resource type="Resource" id="Resource_pn0ke"]
+script = ExtResource("9_bpr25")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_kvquw"]
+script = ExtResource("9_bpr25")
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_s7pxh"]
+script = ExtResource("9_bpr25")
+nivel = 3
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_qjq51"]
+script = ExtResource("9_bpr25")
+nivel = 6
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_qvoyr"]
+script = ExtResource("9_bpr25")
+nivel = 9
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_msclg"]
+script = ExtResource("9_bpr25")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_owebh"]
+script = ExtResource("9_bpr25")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_e5tfo"]
+script = ExtResource("9_bpr25")
+nivel = 18
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_kyvc8"]
+script = ExtResource("9_bpr25")
+nivel = 21
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_qohm3"]
+script = ExtResource("9_bpr25")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_vxyq3"]
+script = ExtResource("9_bpr25")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_37r7q"]
+script = ExtResource("9_bpr25")
+nivel = 30
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_ti58o"]
+script = ExtResource("9_bpr25")
+nivel = 33
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_1icuy"]
+script = ExtResource("9_bpr25")
+nivel = 36
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_yo2hq"]
+script = ExtResource("9_bpr25")
+nivel = 39
+moveID = 37
+
+[resource]
+script = ExtResource("10_o6a3h")
+id = 551
+baseHP = 50
+baseAttack = 72
+baseDefense = 35
+baseSpeed = 65
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([5, 18])
+catchRate = 180
+expYield = 58
+evYieldAttack = 1
+itemRare = 440
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 153, 83])
+categoryName = "Desert Croc"
+speciesName = "Sandile"
+cryID = ExtResource("3_au5q8")
+natDexNum = 551
+height = 0.7
+weight = 15.2
+description = "It conceals itself in the sand and
+chomps down on the legs of any prey
+that unwarily walk over it. Its favorite
+food is Trapinch."
+bodyColor = 5
+frontNormal = ExtResource("6_gpxpi")
+frontShiny = ExtResource("7_65b21")
+backNormal = ExtResource("1_4m74c")
+backShiny = ExtResource("2_5i1ev")
+icon = ExtResource("8_iqh1y")
+frontPicYOffset = 18
+backPicYOffset = 18
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_bpr25")]([SubResource("Resource_pn0ke"), SubResource("Resource_kvquw"), SubResource("Resource_s7pxh"), SubResource("Resource_qjq51"), SubResource("Resource_qvoyr"), SubResource("Resource_msclg"), SubResource("Resource_owebh"), SubResource("Resource_e5tfo"), SubResource("Resource_kyvc8"), SubResource("Resource_qohm3"), SubResource("Resource_vxyq3"), SubResource("Resource_37r7q"), SubResource("Resource_ti58o"), SubResource("Resource_1icuy"), SubResource("Resource_yo2hq")])
+evolutions = Array[ExtResource("4_yykhu")]([SubResource("Resource_wyl11")])

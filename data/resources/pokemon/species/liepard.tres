@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdn3df042gmcf"]
+
+[ext_resource type="Texture2D" uid="uid://clbjd6noex8oj" path="res://graphics/pokemon/liepard/back.png" id="1_pedp3"]
+[ext_resource type="Texture2D" uid="uid://fj4dt8pmuxys" path="res://graphics/pokemon/liepard/back_shiny.png" id="2_s3y4m"]
+[ext_resource type="AudioStream" uid="uid://kioivhdgh4a1" path="res://sfx/se/cries/liepard.wav" id="3_p1mhx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qwph1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_48eep"]
+[ext_resource type="Texture2D" uid="uid://lqfgxreajgob" path="res://graphics/pokemon/liepard/front.png" id="6_p4klv"]
+[ext_resource type="Texture2D" uid="uid://dbtucy3wc3o0y" path="res://graphics/pokemon/liepard/front_shiny.png" id="7_cuha4"]
+[ext_resource type="Texture2D" uid="uid://cs0j0m8qow6go" path="res://graphics/pokemon/liepard/icon.png" id="8_31f3n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wwwwm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x6nrf"]
+
+[sub_resource type="Resource" id="Resource_6168g"]
+script = ExtResource("9_wwwwm")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_0ugnw"]
+script = ExtResource("9_wwwwm")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_qvi2j"]
+script = ExtResource("9_wwwwm")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_vkj6w"]
+script = ExtResource("9_wwwwm")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_v5x0w"]
+script = ExtResource("9_wwwwm")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_sbly2"]
+script = ExtResource("9_wwwwm")
+nivel = 16
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_bj7kg"]
+script = ExtResource("9_wwwwm")
+nivel = 23
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_b6cxa"]
+script = ExtResource("9_wwwwm")
+nivel = 28
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_j8pdw"]
+script = ExtResource("9_wwwwm")
+nivel = 34
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hbuc1"]
+script = ExtResource("9_wwwwm")
+nivel = 40
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_ptlgi"]
+script = ExtResource("9_wwwwm")
+nivel = 46
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_vmsyi"]
+script = ExtResource("9_wwwwm")
+nivel = 52
+moveID = 583
+
+[resource]
+script = ExtResource("10_x6nrf")
+id = 510
+baseHP = 64
+baseAttack = 88
+baseDefense = 50
+baseSpeed = 106
+baseSpAttack = 88
+baseSpDefense = 50
+types = Array[int]([18, 18])
+catchRate = 90
+expYield = 156
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([7, 84, 158])
+categoryName = "Cruel"
+speciesName = "Liepard"
+cryID = ExtResource("3_p1mhx")
+natDexNum = 510
+height = 1.1
+weight = 37.5
+description = "Many Trainers are drawn to their
+beautiful form and fur. These Pokémon
+vanish and appear unexpectedly.
+They run silently in the night."
+bodyColor = 6
+frontNormal = ExtResource("6_p4klv")
+frontShiny = ExtResource("7_cuha4")
+backNormal = ExtResource("1_pedp3")
+backShiny = ExtResource("2_s3y4m")
+icon = ExtResource("8_31f3n")
+frontPicYOffset = 4
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_wwwwm")]([SubResource("Resource_6168g"), SubResource("Resource_0ugnw"), SubResource("Resource_qvi2j"), SubResource("Resource_vkj6w"), SubResource("Resource_v5x0w"), SubResource("Resource_sbly2"), SubResource("Resource_bj7kg"), SubResource("Resource_b6cxa"), SubResource("Resource_j8pdw"), SubResource("Resource_hbuc1"), SubResource("Resource_ptlgi"), SubResource("Resource_vmsyi")])

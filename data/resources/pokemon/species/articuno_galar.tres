@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cddu5dn2ru0xw"]
+
+[ext_resource type="Texture2D" uid="uid://bpiivuspdijsg" path="res://graphics/pokemon/articuno/galar/back.png" id="1_b8vyw"]
+[ext_resource type="Texture2D" uid="uid://by23h28brqvaj" path="res://graphics/pokemon/articuno/galar/back_shiny.png" id="2_l616s"]
+[ext_resource type="AudioStream" uid="uid://mj7wuv26f7qp" path="res://sfx/se/cries/articuno.wav" id="3_hsp8d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_er7xg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cq8nr"]
+[ext_resource type="Texture2D" uid="uid://ch8qc55npb7nq" path="res://graphics/pokemon/articuno/galar/front.png" id="6_qq4lg"]
+[ext_resource type="Texture2D" uid="uid://dafontejpay67" path="res://graphics/pokemon/articuno/galar/front_shiny.png" id="7_cbmt2"]
+[ext_resource type="Texture2D" uid="uid://dtmeymn2l7uri" path="res://graphics/pokemon/articuno/galar/icon.png" id="8_0om0b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0mwwc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_i8mi2"]
+
+[sub_resource type="Resource" id="Resource_bqqk8"]
+script = ExtResource("9_0mwwc")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_xqq26"]
+script = ExtResource("9_0mwwc")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_q50xx"]
+script = ExtResource("9_0mwwc")
+nivel = 10
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_agiuv"]
+script = ExtResource("9_0mwwc")
+nivel = 15
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_064jg"]
+script = ExtResource("9_0mwwc")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_g70j1"]
+script = ExtResource("9_0mwwc")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ns1os"]
+script = ExtResource("9_0mwwc")
+nivel = 30
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_700o3"]
+script = ExtResource("9_0mwwc")
+nivel = 35
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_fpqii"]
+script = ExtResource("9_0mwwc")
+nivel = 40
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_ua78f"]
+script = ExtResource("9_0mwwc")
+nivel = 45
+moveID = 749
+
+[sub_resource type="Resource" id="Resource_n7xqn"]
+script = ExtResource("9_0mwwc")
+nivel = 50
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_1h7oq"]
+script = ExtResource("9_0mwwc")
+nivel = 55
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_eix08"]
+script = ExtResource("9_0mwwc")
+nivel = 60
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_eow7t"]
+script = ExtResource("9_0mwwc")
+nivel = 65
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_4hghq"]
+script = ExtResource("9_0mwwc")
+nivel = 70
+moveID = 433
+
+[resource]
+script = ExtResource("10_i8mi2")
+id = 982
+baseHP = 90
+baseAttack = 85
+baseDefense = 85
+baseSpeed = 95
+baseSpAttack = 125
+baseSpDefense = 100
+types = Array[int]([15, 3])
+catchRate = 3
+expYield = 290
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([172, 0, 0])
+categoryName = "Cruel"
+speciesName = "Articuno"
+cryID = ExtResource("3_hsp8d")
+natDexNum = 144
+height = 1.7
+weight = 50.9
+description = "It fires beams that immobilize opponents
+as if they had been frozen solid.
+Its feather-like blades of psychic energy
+rip through thick iron sheets like paper."
+bodyColor = 6
+frontNormal = ExtResource("6_qq4lg")
+frontShiny = ExtResource("7_cbmt2")
+backNormal = ExtResource("1_b8vyw")
+backShiny = ExtResource("2_l616s")
+icon = ExtResource("8_0om0b")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_0mwwc")]([SubResource("Resource_bqqk8"), SubResource("Resource_xqq26"), SubResource("Resource_q50xx"), SubResource("Resource_agiuv"), SubResource("Resource_064jg"), SubResource("Resource_g70j1"), SubResource("Resource_ns1os"), SubResource("Resource_700o3"), SubResource("Resource_fpqii"), SubResource("Resource_ua78f"), SubResource("Resource_n7xqn"), SubResource("Resource_1h7oq"), SubResource("Resource_eix08"), SubResource("Resource_eow7t"), SubResource("Resource_4hghq")])
+formSpeciesIDTable = Array[int]([144, 982])
+isSubLegendary = true
+isGalarianForm = true

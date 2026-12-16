@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://08yadpys1vqp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_drj0x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_iop0g"]
+
+[sub_resource type="Resource" id="Resource_o24mb"]
+script = ExtResource("1_drj0x")
+moveEffect = 16
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_iop0g")
+id = 669
+moveName = "Tearful Look"
+description = "The user tears up, lowering
+Attack and Sp. Atk."
+effect = 2
+type = 1
+category = 3
+accuracy = 0
+pp = 20
+zMoveValue = 11
+ignoresProtect = true
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_drj0x")]([SubResource("Resource_o24mb")])

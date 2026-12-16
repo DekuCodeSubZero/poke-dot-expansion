@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xb16j8onkk8e"]
+
+[ext_resource type="Texture2D" uid="uid://bja481i1nnk1v" path="res://graphics/pokemon/shuckle/back.png" id="1_ap1je"]
+[ext_resource type="Texture2D" uid="uid://cp7586tlrvp35" path="res://graphics/pokemon/shuckle/back_shiny.png" id="2_jfdgb"]
+[ext_resource type="AudioStream" uid="uid://g7sdsh66p6on" path="res://sfx/se/cries/shuckle.wav" id="3_b564o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lkrwg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fl7dc"]
+[ext_resource type="Texture2D" uid="uid://d0e5hnfyd7sv6" path="res://graphics/pokemon/shuckle/front.png" id="6_jthbg"]
+[ext_resource type="Texture2D" uid="uid://coinapp7nmxhe" path="res://graphics/pokemon/shuckle/front_shiny.png" id="7_1xavn"]
+[ext_resource type="Texture2D" uid="uid://lvikjfwg8vv3" path="res://graphics/pokemon/shuckle/icon.png" id="8_55ga4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2x8j6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m8tki"]
+
+[sub_resource type="Resource" id="Resource_07xyh"]
+script = ExtResource("9_2x8j6")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_q6du2"]
+script = ExtResource("9_2x8j6")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_8lsof"]
+script = ExtResource("9_2x8j6")
+nivel = 5
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_7ag1y"]
+script = ExtResource("9_2x8j6")
+nivel = 10
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_12olw"]
+script = ExtResource("9_2x8j6")
+nivel = 15
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_r8qg3"]
+script = ExtResource("9_2x8j6")
+nivel = 20
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_fq882"]
+script = ExtResource("9_2x8j6")
+nivel = 25
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_52363"]
+script = ExtResource("9_2x8j6")
+nivel = 30
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_ts2iq"]
+script = ExtResource("9_2x8j6")
+nivel = 35
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_bq4kr"]
+script = ExtResource("9_2x8j6")
+nivel = 35
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_h5s82"]
+script = ExtResource("9_2x8j6")
+nivel = 40
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_m7av6"]
+script = ExtResource("9_2x8j6")
+nivel = 45
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_u7fpl"]
+script = ExtResource("9_2x8j6")
+nivel = 50
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_ns1wj"]
+script = ExtResource("9_2x8j6")
+nivel = 55
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_047v0"]
+script = ExtResource("9_2x8j6")
+nivel = 60
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_2evbf"]
+script = ExtResource("9_2x8j6")
+nivel = 65
+moveID = 504
+
+[resource]
+script = ExtResource("10_m8tki")
+id = 213
+baseHP = 20
+baseAttack = 10
+baseDefense = 230
+baseSpeed = 5
+baseSpAttack = 10
+baseSpDefense = 230
+types = Array[int]([7, 6])
+catchRate = 190
+evYieldDefense = 1
+evYieldSpDefense = 1
+itemCommon = 53
+itemRare = 53
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([5, 82, 126])
+categoryName = "Mold"
+speciesName = "Shuckle"
+cryID = ExtResource("3_b564o")
+natDexNum = 213
+height = 0.6
+weight = 20.5
+description = "A Shuckle hides under rocks, keeping its
+body concealed inside its shell while
+eating stored berries. The berries mix with
+its body fluids to become a juice."
+bodyColor = 2
+frontNormal = ExtResource("6_jthbg")
+frontShiny = ExtResource("7_1xavn")
+backNormal = ExtResource("1_ap1je")
+backShiny = ExtResource("2_jfdgb")
+icon = ExtResource("8_55ga4")
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_2x8j6")]([SubResource("Resource_07xyh"), SubResource("Resource_q6du2"), SubResource("Resource_8lsof"), SubResource("Resource_7ag1y"), SubResource("Resource_12olw"), SubResource("Resource_r8qg3"), SubResource("Resource_fq882"), SubResource("Resource_52363"), SubResource("Resource_ts2iq"), SubResource("Resource_bq4kr"), SubResource("Resource_h5s82"), SubResource("Resource_m7av6"), SubResource("Resource_u7fpl"), SubResource("Resource_ns1wj"), SubResource("Resource_047v0"), SubResource("Resource_2evbf")])

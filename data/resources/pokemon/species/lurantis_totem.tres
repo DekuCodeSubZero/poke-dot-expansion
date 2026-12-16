@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://5rviyhd8d5fj"]
+
+[ext_resource type="Texture2D" uid="uid://dyp7d8fmgtsmf" path="res://graphics/pokemon/lurantis/back.png" id="1_33f8k"]
+[ext_resource type="Texture2D" uid="uid://ct04ib0sm34bd" path="res://graphics/pokemon/lurantis/back_shiny.png" id="2_k4rgc"]
+[ext_resource type="AudioStream" uid="uid://frvgytm5qc5q" path="res://sfx/se/cries/lurantis.wav" id="3_bma0q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6ssca"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ndavw"]
+[ext_resource type="Texture2D" uid="uid://x84tyr25wem3" path="res://graphics/pokemon/lurantis/front.png" id="6_h75ku"]
+[ext_resource type="Texture2D" uid="uid://bqlhpdv20amv0" path="res://graphics/pokemon/lurantis/front_shiny.png" id="7_gmmb5"]
+[ext_resource type="Texture2D" uid="uid://x5rppwbskffh" path="res://graphics/pokemon/lurantis/icon.png" id="8_kij5x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rqcqk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ajqus"]
+
+[sub_resource type="Resource" id="Resource_btaoe"]
+script = ExtResource("9_rqcqk")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_7hdt1"]
+script = ExtResource("9_rqcqk")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_evy1h"]
+script = ExtResource("9_rqcqk")
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_3k7ry"]
+script = ExtResource("9_rqcqk")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_iqspb"]
+script = ExtResource("9_rqcqk")
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_21qmj"]
+script = ExtResource("9_rqcqk")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_twer0"]
+script = ExtResource("9_rqcqk")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_mbrro"]
+script = ExtResource("9_rqcqk")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_tiap7"]
+script = ExtResource("9_rqcqk")
+nivel = 20
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_pdxjq"]
+script = ExtResource("9_rqcqk")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_2fanx"]
+script = ExtResource("9_rqcqk")
+nivel = 30
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_t13jm"]
+script = ExtResource("9_rqcqk")
+nivel = 37
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_4lcgg"]
+script = ExtResource("9_rqcqk")
+nivel = 44
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_g371v"]
+script = ExtResource("9_rqcqk")
+nivel = 51
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_38n5i"]
+script = ExtResource("9_rqcqk")
+nivel = 63
+moveID = 632
+
+[resource]
+script = ExtResource("10_ajqus")
+id = 1479
+baseHP = 70
+baseAttack = 105
+baseDefense = 90
+baseSpeed = 45
+baseSpAttack = 80
+baseSpDefense = 90
+types = Array[int]([13, 13])
+catchRate = 75
+expYield = 168
+evYieldAttack = 2
+itemRare = 429
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([102, 0, 0])
+categoryName = "Bloom Sickle"
+speciesName = "Lurantis"
+cryID = ExtResource("3_bma0q")
+natDexNum = 754
+height = 1.5
+weight = 58.0
+description = "It requires a lot of effort to maintain
+Lurantis's vivid coloring, but some
+collectors enjoy this work and treat it
+as their hobby."
+bodyColor = 9
+frontNormal = ExtResource("6_h75ku")
+frontShiny = ExtResource("7_gmmb5")
+backNormal = ExtResource("1_33f8k")
+backShiny = ExtResource("2_k4rgc")
+icon = ExtResource("8_kij5x")
+frontPicYOffset = 2
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_rqcqk")]([SubResource("Resource_btaoe"), SubResource("Resource_7hdt1"), SubResource("Resource_evy1h"), SubResource("Resource_3k7ry"), SubResource("Resource_iqspb"), SubResource("Resource_21qmj"), SubResource("Resource_twer0"), SubResource("Resource_mbrro"), SubResource("Resource_tiap7"), SubResource("Resource_pdxjq"), SubResource("Resource_2fanx"), SubResource("Resource_t13jm"), SubResource("Resource_4lcgg"), SubResource("Resource_g371v"), SubResource("Resource_38n5i")])
+formSpeciesIDTable = Array[int]([754, 1479])
+isTotem = true

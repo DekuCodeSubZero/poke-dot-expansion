@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y5757fwmcaxl"]
+
+[ext_resource type="Texture2D" uid="uid://tnp6pbp8jm85" path="res://graphics/pokemon/persian/back.png" id="1_qu3sr"]
+[ext_resource type="Texture2D" uid="uid://baurel4rogi4y" path="res://graphics/pokemon/persian/back_shiny.png" id="2_ehki7"]
+[ext_resource type="AudioStream" uid="uid://cikhyjpvn20kt" path="res://sfx/se/cries/persian.wav" id="3_e8d1x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jswjs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2fnnc"]
+[ext_resource type="Texture2D" uid="uid://blehrs6bq8mcv" path="res://graphics/pokemon/persian/front.png" id="6_mbf7v"]
+[ext_resource type="Texture2D" uid="uid://if0s7jjhffb0" path="res://graphics/pokemon/persian/front_shiny.png" id="7_1y0mv"]
+[ext_resource type="Texture2D" uid="uid://1chys3ns0rj0" path="res://graphics/pokemon/persian/icon.png" id="8_8b4lv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2sr1q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bjxgd"]
+
+[sub_resource type="Resource" id="Resource_b06b6"]
+script = ExtResource("9_2sr1q")
+nivel = 0
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_udxip"]
+script = ExtResource("9_2sr1q")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_dn26d"]
+script = ExtResource("9_2sr1q")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_v4t13"]
+script = ExtResource("9_2sr1q")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_8p5hf"]
+script = ExtResource("9_2sr1q")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_5sjfg"]
+script = ExtResource("9_2sr1q")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_lrc06"]
+script = ExtResource("9_2sr1q")
+nivel = 12
+moveID = 6
+
+[sub_resource type="Resource" id="Resource_2x0g7"]
+script = ExtResource("9_2sr1q")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_d8lav"]
+script = ExtResource("9_2sr1q")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_lgcw0"]
+script = ExtResource("9_2sr1q")
+nivel = 24
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_0h1tw"]
+script = ExtResource("9_2sr1q")
+nivel = 31
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_3l5nr"]
+script = ExtResource("9_2sr1q")
+nivel = 36
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_l44xq"]
+script = ExtResource("9_2sr1q")
+nivel = 42
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_ddw0m"]
+script = ExtResource("9_2sr1q")
+nivel = 48
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_866fh"]
+script = ExtResource("9_2sr1q")
+nivel = 54
+moveID = 583
+
+[resource]
+script = ExtResource("10_bjxgd")
+id = 53
+baseHP = 65
+baseAttack = 70
+baseDefense = 60
+baseSpeed = 115
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([1, 1])
+catchRate = 90
+evYieldSpeed = 2
+itemRare = 462
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([7, 101, 127])
+categoryName = "Classy Cat"
+speciesName = "Persian"
+cryID = ExtResource("3_e8d1x")
+natDexNum = 53
+height = 1.0
+weight = 32.0
+description = "A Persian's six bold whiskers sense air
+movements to determine what is in its
+vicinity. It becomes docile if grabbed
+by the whiskers."
+bodyColor = 2
+frontNormal = ExtResource("6_mbf7v")
+frontShiny = ExtResource("7_1y0mv")
+backNormal = ExtResource("1_qu3sr")
+backShiny = ExtResource("2_ehki7")
+icon = ExtResource("8_8b4lv")
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_2sr1q")]([SubResource("Resource_b06b6"), SubResource("Resource_udxip"), SubResource("Resource_dn26d"), SubResource("Resource_v4t13"), SubResource("Resource_8p5hf"), SubResource("Resource_5sjfg"), SubResource("Resource_lrc06"), SubResource("Resource_2x0g7"), SubResource("Resource_d8lav"), SubResource("Resource_lgcw0"), SubResource("Resource_0h1tw"), SubResource("Resource_3l5nr"), SubResource("Resource_l44xq"), SubResource("Resource_ddw0m"), SubResource("Resource_866fh")])
+formSpeciesIDTable = Array[int]([53, 966])

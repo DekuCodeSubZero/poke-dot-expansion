@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bbr7ovgsamoif"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rpe54"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ubk0w"]
+
+[sub_resource type="Resource" id="Resource_dgdg8"]
+script = ExtResource("1_rpe54")
+moveEffect = 15
+chance = 10
+selfTarget = true
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_ubk0w")
+id = 232
+moveName = "Metal Claw"
+description = "A claw attack that may
+raise the user's Attack."
+type = 9
+power = 50
+accuracy = 95
+pp = 35
+makesContact = true
+slicingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_rpe54")]([SubResource("Resource_dgdg8")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://f62k233rcxwy"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_r3wn5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4uc1o"]
+
+[sub_resource type="Resource" id="Resource_am66q"]
+script = ExtResource("1_r3wn5")
+moveEffect = 47
+
+[resource]
+script = ExtResource("2_4uc1o")
+id = 685
+moveName = "Sappy Seed"
+description = "A stalk scatters seeds
+that drain HP every turn."
+type = 13
+power = 100
+accuracy = 90
+pp = 10
+magicCoatAffected = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_r3wn5")]([SubResource("Resource_am66q")])

@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3ktpc33tgldp"]
+
+[ext_resource type="Texture2D" uid="uid://brimi2164n7aa" path="res://graphics/pokemon/dugtrio/back.png" id="1_y1ytd"]
+[ext_resource type="Texture2D" uid="uid://w8io3e04bwuv" path="res://graphics/pokemon/dugtrio/back_shiny.png" id="2_p3itn"]
+[ext_resource type="AudioStream" uid="uid://bnf5lgsid8r3d" path="res://sfx/se/cries/dugtrio.wav" id="3_qfd0j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mife6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vjy1y"]
+[ext_resource type="Texture2D" uid="uid://ca3w4jna7upgh" path="res://graphics/pokemon/dugtrio/front.png" id="6_n01x6"]
+[ext_resource type="Texture2D" uid="uid://ccwid7ogol0bx" path="res://graphics/pokemon/dugtrio/front_shiny.png" id="7_5nk3h"]
+[ext_resource type="Texture2D" uid="uid://dsyw1drf67b73" path="res://graphics/pokemon/dugtrio/icon.png" id="8_onolq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q6dqe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rdtcn"]
+
+[sub_resource type="Resource" id="Resource_b7kv2"]
+script = ExtResource("9_q6dqe")
+nivel = 0
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_ribua"]
+script = ExtResource("9_q6dqe")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_y43nt"]
+script = ExtResource("9_q6dqe")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_dcqaq"]
+script = ExtResource("9_q6dqe")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_i8jpl"]
+script = ExtResource("9_q6dqe")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_ku632"]
+script = ExtResource("9_q6dqe")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_6yvxe"]
+script = ExtResource("9_q6dqe")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_r7062"]
+script = ExtResource("9_q6dqe")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_l4o1a"]
+script = ExtResource("9_q6dqe")
+nivel = 16
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_ctqd4"]
+script = ExtResource("9_q6dqe")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_c1vyx"]
+script = ExtResource("9_q6dqe")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_gqe22"]
+script = ExtResource("9_q6dqe")
+nivel = 30
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_8slpt"]
+script = ExtResource("9_q6dqe")
+nivel = 36
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_nb6so"]
+script = ExtResource("9_q6dqe")
+nivel = 42
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_b8x6v"]
+script = ExtResource("9_q6dqe")
+nivel = 48
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_xwnod"]
+script = ExtResource("9_q6dqe")
+nivel = 54
+moveID = 90
+
+[resource]
+script = ExtResource("10_rdtcn")
+id = 51
+baseHP = 35
+baseDefense = 50
+baseSpeed = 120
+baseSpDefense = 70
+types = Array[int]([5, 5])
+catchRate = 50
+expYield = 149
+evYieldSpeed = 2
+itemRare = 433
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 71, 159])
+categoryName = "Mole"
+speciesName = "Dugtrio"
+cryID = ExtResource("3_qfd0j")
+natDexNum = 51
+height = 0.7
+weight = 33.3
+description = "Because the triplets originally split from
+one body, they think exactly alike.
+They work cooperatively to burrow
+endlessly through the ground."
+bodyColor = 5
+frontNormal = ExtResource("6_n01x6")
+frontShiny = ExtResource("7_5nk3h")
+backNormal = ExtResource("1_y1ytd")
+backShiny = ExtResource("2_p3itn")
+icon = ExtResource("8_onolq")
+levelUpLearnset = Array[ExtResource("9_q6dqe")]([SubResource("Resource_b7kv2"), SubResource("Resource_ribua"), SubResource("Resource_y43nt"), SubResource("Resource_dcqaq"), SubResource("Resource_i8jpl"), SubResource("Resource_ku632"), SubResource("Resource_6yvxe"), SubResource("Resource_r7062"), SubResource("Resource_l4o1a"), SubResource("Resource_ctqd4"), SubResource("Resource_c1vyx"), SubResource("Resource_gqe22"), SubResource("Resource_8slpt"), SubResource("Resource_nb6so"), SubResource("Resource_b8x6v"), SubResource("Resource_xwnod")])
+formSpeciesIDTable = Array[int]([51, 964])
+isTelekinesisBanned = true

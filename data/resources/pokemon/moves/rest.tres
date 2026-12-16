@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bb8bwrnr66fc8"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_q1g6p"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7ai6p"]
+
+[sub_resource type="Resource" id="Resource_q8we4"]
+script = ExtResource("1_q1g6p")
+moveEffect = 116
+
+[resource]
+script = ExtResource("2_7ai6p")
+id = 156
+moveName = "Rest"
+description = "The user sleeps for 2 turns,
+restoring HP and status."
+effect = 16
+type = 15
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_q1g6p")]([SubResource("Resource_q8we4")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bbd8hqsju85xo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_clusw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_iqank"]
+
+[sub_resource type="Resource" id="Resource_12smj"]
+script = ExtResource("1_clusw")
+moveEffect = 82
+
+[resource]
+script = ExtResource("2_iqank")
+id = 281
+moveName = "Yawn"
+description = "Lulls the foe into yawning,
+then sleeping next turn."
+effect = 114
+type = 1
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 14
+magicCoatAffected = true
+validApprenticeMove = true
+nonVolatileStatus = 1
+additionalEffects = Array[ExtResource("1_clusw")]([SubResource("Resource_12smj")])

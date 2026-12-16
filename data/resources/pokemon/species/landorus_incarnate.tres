@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bvg41tkmqcb8d"]
+
+[ext_resource type="Texture2D" uid="uid://bp4sfogisk21n" path="res://graphics/pokemon/landorus/back.png" id="1_nnsog"]
+[ext_resource type="Texture2D" uid="uid://wnkwpyqg05jb" path="res://graphics/pokemon/landorus/back_shiny.png" id="2_nu6op"]
+[ext_resource type="AudioStream" uid="uid://i6t50iy5i6fg" path="res://sfx/se/cries/landorus_incarnate.wav" id="3_3r2kd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2ggxt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bqndl"]
+[ext_resource type="Texture2D" uid="uid://dt6qy1x5gjcy6" path="res://graphics/pokemon/landorus/front.png" id="6_3lmrj"]
+[ext_resource type="Texture2D" uid="uid://bn00d86iatmg6" path="res://graphics/pokemon/landorus/front_shiny.png" id="7_np8ma"]
+[ext_resource type="Texture2D" uid="uid://c2yb533ika1sf" path="res://graphics/pokemon/landorus/icon.png" id="8_f2iy8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qelqi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o3teo"]
+
+[sub_resource type="Resource" id="Resource_ayl58"]
+script = ExtResource("5_bqndl")
+metodo = 2
+especieDestino = 1102
+item = 696
+
+[sub_resource type="Resource" id="Resource_qsao6"]
+script = ExtResource("5_bqndl")
+metodo = 2
+especieDestino = 645
+item = 696
+
+[sub_resource type="Resource" id="Resource_oeo16"]
+script = ExtResource("9_qelqi")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_rkj0w"]
+script = ExtResource("9_qelqi")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_8adlo"]
+script = ExtResource("9_qelqi")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2jvji"]
+script = ExtResource("9_qelqi")
+nivel = 10
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_m1tf6"]
+script = ExtResource("9_qelqi")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_bpjc8"]
+script = ExtResource("9_qelqi")
+nivel = 20
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_8vbby"]
+script = ExtResource("9_qelqi")
+nivel = 30
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_vr36u"]
+script = ExtResource("9_qelqi")
+nivel = 35
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_b5r5d"]
+script = ExtResource("9_qelqi")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_lbqdj"]
+script = ExtResource("9_qelqi")
+nivel = 45
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_dfqp3"]
+script = ExtResource("9_qelqi")
+nivel = 50
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_s1uqq"]
+script = ExtResource("9_qelqi")
+nivel = 55
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_ng3x3"]
+script = ExtResource("9_qelqi")
+nivel = 60
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_8r17d"]
+script = ExtResource("9_qelqi")
+nivel = 65
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_h826k"]
+script = ExtResource("9_qelqi")
+nivel = 70
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_h1xea"]
+script = ExtResource("9_qelqi")
+nivel = 75
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_m2e50"]
+script = ExtResource("9_qelqi")
+nivel = 80
+moveID = 776
+
+[resource]
+script = ExtResource("10_o3teo")
+id = 645
+baseHP = 89
+baseAttack = 125
+baseDefense = 90
+baseSpeed = 101
+baseSpAttack = 115
+baseSpDefense = 80
+types = Array[int]([5, 3])
+catchRate = 3
+evYieldSpAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([159, 0, 125])
+categoryName = "Abundance"
+speciesName = "Landorus"
+cryID = ExtResource("3_3r2kd")
+natDexNum = 645
+height = 1.5
+weight = 68.0
+description = "The energy that comes pouring from its
+tail increases the nutrition in the soil,
+granting bountiful crops. It has been
+hailed as “The Guardian of the Fields.”"
+bodyColor = 5
+frontNormal = ExtResource("6_3lmrj")
+frontShiny = ExtResource("7_np8ma")
+backNormal = ExtResource("1_nnsog")
+backShiny = ExtResource("2_nu6op")
+icon = ExtResource("8_f2iy8")
+frontPicYOffset = 1
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_qelqi")]([SubResource("Resource_oeo16"), SubResource("Resource_rkj0w"), SubResource("Resource_8adlo"), SubResource("Resource_2jvji"), SubResource("Resource_m1tf6"), SubResource("Resource_bpjc8"), SubResource("Resource_8vbby"), SubResource("Resource_vr36u"), SubResource("Resource_b5r5d"), SubResource("Resource_lbqdj"), SubResource("Resource_dfqp3"), SubResource("Resource_s1uqq"), SubResource("Resource_ng3x3"), SubResource("Resource_8r17d"), SubResource("Resource_h826k"), SubResource("Resource_h1xea"), SubResource("Resource_m2e50")])
+formSpeciesIDTable = Array[int]([645, 1102])
+formChangeTable = Array[ExtResource("5_bqndl")]([SubResource("Resource_ayl58"), SubResource("Resource_qsao6")])
+isSubLegendary = true

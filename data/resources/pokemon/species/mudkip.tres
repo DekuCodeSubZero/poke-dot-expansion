@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sftid56o8yub"]
+
+[ext_resource type="Texture2D" uid="uid://wr8b7m8q6ko5" path="res://graphics/pokemon/mudkip/back.png" id="1_rbqc8"]
+[ext_resource type="Texture2D" uid="uid://d1d7y0ghhl2k8" path="res://graphics/pokemon/mudkip/back_shiny.png" id="2_wq5oe"]
+[ext_resource type="AudioStream" uid="uid://pahf66305cy1" path="res://sfx/se/cries/mudkip.wav" id="3_wwmrt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_os360"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0s575"]
+[ext_resource type="Texture2D" uid="uid://dgafiwwqhkib7" path="res://graphics/pokemon/mudkip/front.png" id="6_vbt80"]
+[ext_resource type="Texture2D" uid="uid://b6k3djwr6kvmq" path="res://graphics/pokemon/mudkip/front_shiny.png" id="7_jgoiv"]
+[ext_resource type="Texture2D" uid="uid://bwy3ckwvon0t7" path="res://graphics/pokemon/mudkip/icon.png" id="8_elm84"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2buj4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jmvmf"]
+
+[sub_resource type="Resource" id="Resource_nclr1"]
+script = ExtResource("4_os360")
+metodo = 1
+param = 16
+especieDestino = 259
+
+[sub_resource type="Resource" id="Resource_7gp1l"]
+script = ExtResource("9_2buj4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0itcc"]
+script = ExtResource("9_2buj4")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ivxtm"]
+script = ExtResource("9_2buj4")
+nivel = 3
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_dumnd"]
+script = ExtResource("9_2buj4")
+nivel = 6
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_87jh1"]
+script = ExtResource("9_2buj4")
+nivel = 9
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_cdj4d"]
+script = ExtResource("9_2buj4")
+nivel = 12
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_tqk3q"]
+script = ExtResource("9_2buj4")
+nivel = 15
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_r2wk4"]
+script = ExtResource("9_2buj4")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_1afmq"]
+script = ExtResource("9_2buj4")
+nivel = 21
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_13y67"]
+script = ExtResource("9_2buj4")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ly71e"]
+script = ExtResource("9_2buj4")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_uws8c"]
+script = ExtResource("9_2buj4")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_2u275"]
+script = ExtResource("9_2buj4")
+nivel = 33
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_422v7"]
+script = ExtResource("9_2buj4")
+nivel = 36
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_mqovm"]
+script = ExtResource("9_2buj4")
+nivel = 39
+moveID = 56
+
+[resource]
+script = ExtResource("10_jmvmf")
+id = 258
+baseHP = 50
+baseAttack = 70
+baseDefense = 50
+baseSpeed = 40
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 6])
+categoryName = "Mud Fish"
+speciesName = "Mudkip"
+cryID = ExtResource("3_wwmrt")
+natDexNum = 258
+height = 0.4
+weight = 7.6
+description = "On land, it can powerfully lift large
+boulders by planting its four feet and
+heaving. It sleeps by burying itself in soil
+at the water's edge."
+bodyColor = 1
+frontNormal = ExtResource("6_vbt80")
+frontShiny = ExtResource("7_jgoiv")
+backNormal = ExtResource("1_rbqc8")
+backShiny = ExtResource("2_wq5oe")
+icon = ExtResource("8_elm84")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_2buj4")]([SubResource("Resource_7gp1l"), SubResource("Resource_0itcc"), SubResource("Resource_ivxtm"), SubResource("Resource_dumnd"), SubResource("Resource_87jh1"), SubResource("Resource_cdj4d"), SubResource("Resource_tqk3q"), SubResource("Resource_r2wk4"), SubResource("Resource_1afmq"), SubResource("Resource_13y67"), SubResource("Resource_ly71e"), SubResource("Resource_uws8c"), SubResource("Resource_2u275"), SubResource("Resource_422v7"), SubResource("Resource_mqovm")])
+evolutions = Array[ExtResource("4_os360")]([SubResource("Resource_nclr1")])

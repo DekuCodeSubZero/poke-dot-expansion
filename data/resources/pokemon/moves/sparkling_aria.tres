@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://jq6dbdl3inpd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l2t2k"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_12g1n"]
+
+[sub_resource type="Resource" id="Resource_6e1f2"]
+script = ExtResource("1_l2t2k")
+moveEffect = 24
+sheerForceOverride = true
+
+[resource]
+script = ExtResource("2_12g1n")
+id = 627
+moveName = "Sparkling Aria"
+description = "Sings with bubbles. Cures
+burns on contact."
+type = 12
+category = 2
+power = 90
+target = 6
+pp = 10
+soundMove = true
+ignoresSubstitute = true
+argStatus = 3
+additionalEffects = Array[ExtResource("1_l2t2k")]([SubResource("Resource_6e1f2")])

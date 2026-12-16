@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cyugnc3fmu1jx"]
+
+[ext_resource type="Texture2D" uid="uid://dg3l3bfqwxs6j" path="res://graphics/pokemon/glimmora/back.png" id="1_824v3"]
+[ext_resource type="Texture2D" uid="uid://dako5y7ca613u" path="res://graphics/pokemon/glimmora/back_shiny.png" id="2_43qlq"]
+[ext_resource type="AudioStream" uid="uid://ddwtxci4y8bcy" path="res://sfx/se/cries/glimmora.wav" id="3_s8nbm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_48b1u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wov0j"]
+[ext_resource type="Texture2D" uid="uid://cjeq8w6ksqq0m" path="res://graphics/pokemon/glimmora/front.png" id="6_hi750"]
+[ext_resource type="Texture2D" uid="uid://dho7l1lnxx1p0" path="res://graphics/pokemon/glimmora/front_shiny.png" id="7_d6mg1"]
+[ext_resource type="Texture2D" uid="uid://cir3hwfwbkn5j" path="res://graphics/pokemon/glimmora/icon.png" id="8_apnql"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uslhi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eeotp"]
+
+[sub_resource type="Resource" id="Resource_kinjn"]
+script = ExtResource("5_wov0j")
+metodo = 14
+especieDestino = 1572
+item = 873
+
+[sub_resource type="Resource" id="Resource_5o0hp"]
+script = ExtResource("5_wov0j")
+metodo = 5
+especieDestino = 1359
+
+[sub_resource type="Resource" id="Resource_bbwm6"]
+script = ExtResource("5_wov0j")
+metodo = 7
+especieDestino = 1359
+
+[sub_resource type="Resource" id="Resource_aydfd"]
+script = ExtResource("9_uslhi")
+nivel = 0
+moveID = 794
+
+[sub_resource type="Resource" id="Resource_1ybm5"]
+script = ExtResource("9_uslhi")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_twclu"]
+script = ExtResource("9_uslhi")
+moveID = 596
+
+[sub_resource type="Resource" id="Resource_egmwd"]
+script = ExtResource("9_uslhi")
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_2ybfy"]
+script = ExtResource("9_uslhi")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_q0lwu"]
+script = ExtResource("9_uslhi")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_fb7kl"]
+script = ExtResource("9_uslhi")
+nivel = 7
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_w5b4d"]
+script = ExtResource("9_uslhi")
+nivel = 11
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_48ngp"]
+script = ExtResource("9_uslhi")
+nivel = 15
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_fnu4c"]
+script = ExtResource("9_uslhi")
+nivel = 18
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_70hpo"]
+script = ExtResource("9_uslhi")
+nivel = 22
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_lik6w"]
+script = ExtResource("9_uslhi")
+nivel = 26
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_f20fx"]
+script = ExtResource("9_uslhi")
+nivel = 29
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_b5kfs"]
+script = ExtResource("9_uslhi")
+nivel = 33
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_xpwjr"]
+script = ExtResource("9_uslhi")
+nivel = 39
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_8t8gb"]
+script = ExtResource("9_uslhi")
+nivel = 44
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_3pdt2"]
+script = ExtResource("9_uslhi")
+nivel = 50
+moveID = 482
+
+[resource]
+script = ExtResource("10_eeotp")
+id = 1359
+baseHP = 83
+baseAttack = 55
+baseDefense = 90
+baseSpeed = 86
+baseSpAttack = 130
+baseSpDefense = 81
+types = Array[int]([6, 4])
+catchRate = 25
+expYield = 184
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 30
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([295, 0, 212])
+categoryName = "Ore"
+speciesName = "Glimmora"
+cryID = ExtResource("3_s8nbm")
+natDexNum = 1359
+height = 1.5
+weight = 45.0
+description = "Glimmora's petals are made of
+crystallized poison energy. It has
+recently become evident that these
+petals resemble Tera Jewels."
+bodyColor = 1
+frontNormal = ExtResource("6_hi750")
+frontShiny = ExtResource("7_d6mg1")
+backNormal = ExtResource("1_824v3")
+backShiny = ExtResource("2_43qlq")
+icon = ExtResource("8_apnql")
+frontPicYOffset = 2
+backPicYOffset = 11
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_uslhi")]([SubResource("Resource_aydfd"), SubResource("Resource_1ybm5"), SubResource("Resource_twclu"), SubResource("Resource_egmwd"), SubResource("Resource_2ybfy"), SubResource("Resource_q0lwu"), SubResource("Resource_fb7kl"), SubResource("Resource_w5b4d"), SubResource("Resource_48ngp"), SubResource("Resource_fnu4c"), SubResource("Resource_70hpo"), SubResource("Resource_lik6w"), SubResource("Resource_f20fx"), SubResource("Resource_b5kfs"), SubResource("Resource_xpwjr"), SubResource("Resource_8t8gb"), SubResource("Resource_3pdt2")])
+formSpeciesIDTable = Array[int]([1359, 1572])
+formChangeTable = Array[ExtResource("5_wov0j")]([SubResource("Resource_kinjn"), SubResource("Resource_5o0hp"), SubResource("Resource_bbwm6")])

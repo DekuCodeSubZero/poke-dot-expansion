@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://t5rwjbchtc4q"]
+
+[ext_resource type="Texture2D" uid="uid://cufpj460oob1f" path="res://graphics/pokemon/heatran/back.png" id="1_nndue"]
+[ext_resource type="Texture2D" uid="uid://de2cyx3d1lq8k" path="res://graphics/pokemon/heatran/back_shiny.png" id="2_2euur"]
+[ext_resource type="AudioStream" uid="uid://cejo734ybk7mx" path="res://sfx/se/cries/heatran.wav" id="3_sbbel"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pn0rd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cpptv"]
+[ext_resource type="Texture2D" uid="uid://b0s5tdv2xc8ub" path="res://graphics/pokemon/heatran/front.png" id="6_lwsqj"]
+[ext_resource type="Texture2D" uid="uid://ce0m385yn4g26" path="res://graphics/pokemon/heatran/front_shiny.png" id="7_mpcdv"]
+[ext_resource type="Texture2D" uid="uid://bs2adwhmlhade" path="res://graphics/pokemon/heatran/icon.png" id="8_6md0g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nm1hl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qr2vo"]
+
+[sub_resource type="Resource" id="Resource_t2a0p"]
+script = ExtResource("5_cpptv")
+metodo = 14
+especieDestino = 1550
+item = 855
+
+[sub_resource type="Resource" id="Resource_idny2"]
+script = ExtResource("5_cpptv")
+metodo = 5
+especieDestino = 485
+
+[sub_resource type="Resource" id="Resource_5c1um"]
+script = ExtResource("5_cpptv")
+metodo = 7
+especieDestino = 485
+
+[sub_resource type="Resource" id="Resource_mlo3f"]
+script = ExtResource("9_nm1hl")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hclnm"]
+script = ExtResource("9_nm1hl")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_v3e1p"]
+script = ExtResource("9_nm1hl")
+nivel = 6
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_r7xua"]
+script = ExtResource("9_nm1hl")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_1prwc"]
+script = ExtResource("9_nm1hl")
+nivel = 18
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_6mmij"]
+script = ExtResource("9_nm1hl")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_v812y"]
+script = ExtResource("9_nm1hl")
+nivel = 30
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_xmj3v"]
+script = ExtResource("9_nm1hl")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ydrho"]
+script = ExtResource("9_nm1hl")
+nivel = 42
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_1gpic"]
+script = ExtResource("9_nm1hl")
+nivel = 48
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_miacu"]
+script = ExtResource("9_nm1hl")
+nivel = 54
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_u5h8g"]
+script = ExtResource("9_nm1hl")
+nivel = 60
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_c6p35"]
+script = ExtResource("9_nm1hl")
+nivel = 66
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_so71o"]
+script = ExtResource("9_nm1hl")
+nivel = 72
+moveID = 463
+
+[resource]
+script = ExtResource("10_qr2vo")
+id = 485
+baseHP = 91
+baseAttack = 90
+baseDefense = 106
+baseSpeed = 77
+baseSpAttack = 130
+baseSpDefense = 106
+types = Array[int]([11, 9])
+catchRate = 3
+expYield = 300
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 10
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([18, 0, 49])
+categoryName = "Lava Dome"
+speciesName = "Heatran"
+cryID = ExtResource("3_sbbel")
+natDexNum = 485
+height = 1.7
+weight = 430.0
+description = "Boiling blood, like magma, circulates
+through its body. It dwells in volcanic
+caves, using its cross-shaped feet
+to crawl on ceilings and walls."
+bodyColor = 5
+frontNormal = ExtResource("6_lwsqj")
+frontShiny = ExtResource("7_mpcdv")
+backNormal = ExtResource("1_nndue")
+backShiny = ExtResource("2_2euur")
+icon = ExtResource("8_6md0g")
+frontPicYOffset = 5
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_nm1hl")]([SubResource("Resource_mlo3f"), SubResource("Resource_hclnm"), SubResource("Resource_v3e1p"), SubResource("Resource_r7xua"), SubResource("Resource_1prwc"), SubResource("Resource_6mmij"), SubResource("Resource_v812y"), SubResource("Resource_xmj3v"), SubResource("Resource_ydrho"), SubResource("Resource_1gpic"), SubResource("Resource_miacu"), SubResource("Resource_u5h8g"), SubResource("Resource_c6p35"), SubResource("Resource_so71o")])
+formSpeciesIDTable = Array[int]([485, 1550])
+formChangeTable = Array[ExtResource("5_cpptv")]([SubResource("Resource_t2a0p"), SubResource("Resource_idny2"), SubResource("Resource_5c1um")])
+isSubLegendary = true

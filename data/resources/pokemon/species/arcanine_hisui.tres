@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnw242gwtgiba"]
+
+[ext_resource type="Texture2D" uid="uid://wfvidm78xh55" path="res://graphics/pokemon/arcanine/hisui/back.png" id="1_dbqml"]
+[ext_resource type="Texture2D" uid="uid://7hbatg5l6fe8" path="res://graphics/pokemon/arcanine/hisui/back_shiny.png" id="2_igbxq"]
+[ext_resource type="AudioStream" uid="uid://b4q3544o5v7w5" path="res://sfx/se/cries/arcanine.wav" id="3_11bkw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3l2w7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c8qkn"]
+[ext_resource type="Texture2D" uid="uid://cnr1dirayaw3x" path="res://graphics/pokemon/arcanine/hisui/front.png" id="6_4kqci"]
+[ext_resource type="Texture2D" uid="uid://daqp2xlqa8hy6" path="res://graphics/pokemon/arcanine/hisui/front_shiny.png" id="7_46kqm"]
+[ext_resource type="Texture2D" uid="uid://dibd24qxdsdgm" path="res://graphics/pokemon/arcanine/hisui/icon.png" id="8_kxxre"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fwmr1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_77rrm"]
+
+[sub_resource type="Resource" id="Resource_b831b"]
+script = ExtResource("9_fwmr1")
+nivel = 0
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_vigx5"]
+script = ExtResource("9_fwmr1")
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_x4isk"]
+script = ExtResource("9_fwmr1")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_p4gnl"]
+script = ExtResource("9_fwmr1")
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_jop0g"]
+script = ExtResource("9_fwmr1")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_tg5rd"]
+script = ExtResource("9_fwmr1")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_gkvio"]
+script = ExtResource("9_fwmr1")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_d7bgy"]
+script = ExtResource("9_fwmr1")
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_dryq7"]
+script = ExtResource("9_fwmr1")
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_8ehqe"]
+script = ExtResource("9_fwmr1")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_4yuvp"]
+script = ExtResource("9_fwmr1")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_2x4sq"]
+script = ExtResource("9_fwmr1")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_xukwh"]
+script = ExtResource("9_fwmr1")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_fg8jm"]
+script = ExtResource("9_fwmr1")
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_tshwl"]
+script = ExtResource("9_fwmr1")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_0bahc"]
+script = ExtResource("9_fwmr1")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_43bll"]
+script = ExtResource("9_fwmr1")
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_ljdlg"]
+script = ExtResource("9_fwmr1")
+nivel = 5
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_xcvxu"]
+script = ExtResource("9_fwmr1")
+nivel = 64
+moveID = 761
+
+[resource]
+script = ExtResource("10_77rrm")
+id = 994
+baseHP = 95
+baseAttack = 115
+baseDefense = 80
+baseSpeed = 90
+baseSpAttack = 95
+baseSpDefense = 80
+types = Array[int]([11, 6])
+catchRate = 75
+expYield = 194
+evYieldAttack = 2
+genderRatio = 63
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 18, 69])
+categoryName = "Legendary"
+speciesName = "Arcanine"
+cryID = ExtResource("3_11bkw")
+natDexNum = 59
+height = 2.0
+weight = 168.0
+description = "Snaps at its foes with fangs cloaked in
+blazing flame. Despite its bulk, it deftly
+feints every which way, leading opponents
+on a deceptively merry chase."
+bodyColor = 5
+frontNormal = ExtResource("6_4kqci")
+frontShiny = ExtResource("7_46kqm")
+backNormal = ExtResource("1_dbqml")
+backShiny = ExtResource("2_igbxq")
+icon = ExtResource("8_kxxre")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_fwmr1")]([SubResource("Resource_b831b"), SubResource("Resource_vigx5"), SubResource("Resource_x4isk"), SubResource("Resource_p4gnl"), SubResource("Resource_jop0g"), SubResource("Resource_tg5rd"), SubResource("Resource_gkvio"), SubResource("Resource_d7bgy"), SubResource("Resource_dryq7"), SubResource("Resource_8ehqe"), SubResource("Resource_4yuvp"), SubResource("Resource_2x4sq"), SubResource("Resource_xukwh"), SubResource("Resource_fg8jm"), SubResource("Resource_tshwl"), SubResource("Resource_0bahc"), SubResource("Resource_43bll"), SubResource("Resource_ljdlg"), SubResource("Resource_xcvxu")])
+formSpeciesIDTable = Array[int]([59, 994])
+isHisuianForm = true

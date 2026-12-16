@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b77i3jm1b0hjo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_b6lf5"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_rws4p"]
+
+[sub_resource type="Resource" id="Resource_abkds"]
+script = ExtResource("1_b6lf5")
+moveEffect = 174
+selfTarget = true
+preAttackEffect = true
+
+[resource]
+script = ExtResource("2_rws4p")
+id = 251
+moveName = "Beat Up"
+description = "Summons party Pokémon to
+join in the attack."
+effect = 89
+type = 18
+power = 1
+pp = 10
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_b6lf5")]([SubResource("Resource_abkds")])

@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnpi84pqtgeu8"]
+
+[ext_resource type="Texture2D" uid="uid://0c5wbol8cu1n" path="res://graphics/pokemon/ho_oh/back.png" id="1_0k2a0"]
+[ext_resource type="Texture2D" uid="uid://cgmvx877mldc5" path="res://graphics/pokemon/ho_oh/back_shiny.png" id="2_dkt42"]
+[ext_resource type="AudioStream" uid="uid://c3mxhqfhfgeau" path="res://sfx/se/cries/ho_oh.wav" id="3_me3og"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0041y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1vqx1"]
+[ext_resource type="Texture2D" uid="uid://6ro8g66x4kgm" path="res://graphics/pokemon/ho_oh/front.png" id="6_bsvq0"]
+[ext_resource type="Texture2D" uid="uid://c41l7x6qopnon" path="res://graphics/pokemon/ho_oh/front_shiny.png" id="7_r2uu0"]
+[ext_resource type="Texture2D" uid="uid://crf3knwytde15" path="res://graphics/pokemon/ho_oh/icon.png" id="8_hlp1l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jf5ek"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bb4cu"]
+
+[sub_resource type="Resource" id="Resource_w47vt"]
+script = ExtResource("9_jf5ek")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_oacf0"]
+script = ExtResource("9_jf5ek")
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_0y6ty"]
+script = ExtResource("9_jf5ek")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_savut"]
+script = ExtResource("9_jf5ek")
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_10g0a"]
+script = ExtResource("9_jf5ek")
+nivel = 9
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_4kq26"]
+script = ExtResource("9_jf5ek")
+nivel = 18
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_585ln"]
+script = ExtResource("9_jf5ek")
+nivel = 27
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_ojw5o"]
+script = ExtResource("9_jf5ek")
+nivel = 36
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_2we6p"]
+script = ExtResource("9_jf5ek")
+nivel = 45
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_pdkqg"]
+script = ExtResource("9_jf5ek")
+nivel = 54
+moveID = 221
+
+[sub_resource type="Resource" id="Resource_1lcrq"]
+script = ExtResource("9_jf5ek")
+nivel = 63
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_wysf5"]
+script = ExtResource("9_jf5ek")
+nivel = 72
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_p8ko6"]
+script = ExtResource("9_jf5ek")
+nivel = 81
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_sd8bt"]
+script = ExtResource("9_jf5ek")
+nivel = 90
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_21vm0"]
+script = ExtResource("9_jf5ek")
+nivel = 99
+moveID = 315
+
+[resource]
+script = ExtResource("10_bb4cu")
+id = 250
+baseHP = 106
+baseAttack = 130
+baseDefense = 90
+baseSpeed = 90
+baseSpAttack = 110
+baseSpDefense = 154
+types = Array[int]([11, 3])
+catchRate = 3
+expYield = 340
+evYieldSpDefense = 3
+itemCommon = 54
+itemRare = 54
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 144])
+categoryName = "Rainbow"
+speciesName = "Ho-Oh"
+cryID = ExtResource("3_me3og")
+natDexNum = 250
+height = 3.8
+weight = 199.0
+description = "Its feathers--which glow in seven colors
+depending on the angle at which they are
+struck by light--are thought to bring joy.
+It is said to live at the foot of a rainbow."
+frontNormal = ExtResource("6_bsvq0")
+frontShiny = ExtResource("7_r2uu0")
+backNormal = ExtResource("1_0k2a0")
+backShiny = ExtResource("2_dkt42")
+icon = ExtResource("8_hlp1l")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_jf5ek")]([SubResource("Resource_w47vt"), SubResource("Resource_oacf0"), SubResource("Resource_0y6ty"), SubResource("Resource_savut"), SubResource("Resource_10g0a"), SubResource("Resource_4kq26"), SubResource("Resource_585ln"), SubResource("Resource_ojw5o"), SubResource("Resource_2we6p"), SubResource("Resource_pdkqg"), SubResource("Resource_1lcrq"), SubResource("Resource_wysf5"), SubResource("Resource_p8ko6"), SubResource("Resource_sd8bt"), SubResource("Resource_21vm0")])
+isRestrictedLegendary = true
+isFrontierBanned = true

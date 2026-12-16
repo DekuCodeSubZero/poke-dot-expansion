@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://beta87ovu8njk"]
+
+[ext_resource type="Texture2D" uid="uid://cqxpvpj0mjbah" path="res://graphics/pokemon/toedscool/back.png" id="1_xq8p0"]
+[ext_resource type="Texture2D" uid="uid://8a3h827ehbns" path="res://graphics/pokemon/toedscool/back_shiny.png" id="2_p8m0p"]
+[ext_resource type="AudioStream" uid="uid://cskxhpq26q854" path="res://sfx/se/cries/toedscool.wav" id="3_d3wn8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bywox"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p1etm"]
+[ext_resource type="Texture2D" uid="uid://bt1np1hj8cc7c" path="res://graphics/pokemon/toedscool/front.png" id="6_7hch2"]
+[ext_resource type="Texture2D" uid="uid://c3h6jgm1cdyt5" path="res://graphics/pokemon/toedscool/front_shiny.png" id="7_38ujw"]
+[ext_resource type="Texture2D" uid="uid://1vxqlcguu8uo" path="res://graphics/pokemon/toedscool/icon.png" id="8_tnrmy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qojbc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x7bep"]
+
+[sub_resource type="Resource" id="Resource_3hy4i"]
+script = ExtResource("4_bywox")
+metodo = 1
+param = 30
+especieDestino = 1337
+
+[sub_resource type="Resource" id="Resource_dfck5"]
+script = ExtResource("9_qojbc")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_p440b"]
+script = ExtResource("9_qojbc")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_bdqf3"]
+script = ExtResource("9_qojbc")
+nivel = 4
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_xvf6c"]
+script = ExtResource("9_qojbc")
+nivel = 8
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_k0yt7"]
+script = ExtResource("9_qojbc")
+nivel = 8
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_ktcgi"]
+script = ExtResource("9_qojbc")
+nivel = 12
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_yilsp"]
+script = ExtResource("9_qojbc")
+nivel = 15
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_357cu"]
+script = ExtResource("9_qojbc")
+nivel = 16
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_e63nq"]
+script = ExtResource("9_qojbc")
+nivel = 20
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ew4b8"]
+script = ExtResource("9_qojbc")
+nivel = 24
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_2se47"]
+script = ExtResource("9_qojbc")
+nivel = 28
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_g2vty"]
+script = ExtResource("9_qojbc")
+nivel = 32
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_2y052"]
+script = ExtResource("9_qojbc")
+nivel = 36
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_6wfjr"]
+script = ExtResource("9_qojbc")
+nivel = 40
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_el65y"]
+script = ExtResource("9_qojbc")
+nivel = 44
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_mudd8"]
+script = ExtResource("9_qojbc")
+nivel = 48
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_tq04e"]
+script = ExtResource("9_qojbc")
+nivel = 52
+moveID = 438
+
+[resource]
+script = ExtResource("10_x7bep")
+id = 1336
+baseHP = 40
+baseAttack = 40
+baseDefense = 35
+baseSpeed = 70
+baseSpAttack = 50
+baseSpDefense = 100
+types = Array[int]([5, 13])
+catchRate = 190
+expYield = 67
+evYieldSpDefense = 1
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([298, 0, 0])
+categoryName = "Woodear"
+speciesName = "Toedscool"
+cryID = ExtResource("3_d3wn8")
+natDexNum = 1336
+height = 0.9
+weight = 33.0
+description = "Though it looks like Tentacool,
+Toedscool is a completely different
+species. Its legs may be thin, but it
+can run at a speed of 30 mph."
+bodyColor = 2
+frontNormal = ExtResource("6_7hch2")
+frontShiny = ExtResource("7_38ujw")
+backNormal = ExtResource("1_xq8p0")
+backShiny = ExtResource("2_p8m0p")
+icon = ExtResource("8_tnrmy")
+frontPicYOffset = 3
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_qojbc")]([SubResource("Resource_dfck5"), SubResource("Resource_p440b"), SubResource("Resource_bdqf3"), SubResource("Resource_xvf6c"), SubResource("Resource_k0yt7"), SubResource("Resource_ktcgi"), SubResource("Resource_yilsp"), SubResource("Resource_357cu"), SubResource("Resource_e63nq"), SubResource("Resource_ew4b8"), SubResource("Resource_2se47"), SubResource("Resource_g2vty"), SubResource("Resource_2y052"), SubResource("Resource_6wfjr"), SubResource("Resource_el65y"), SubResource("Resource_mudd8"), SubResource("Resource_tq04e")])
+evolutions = Array[ExtResource("4_bywox")]([SubResource("Resource_3hy4i")])

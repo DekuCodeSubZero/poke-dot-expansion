@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://lc633ne1chb4"]
+
+[ext_resource type="Texture2D" uid="uid://dr4otp1eb76q5" path="res://graphics/pokemon/decidueye/hisui/back.png" id="1_xwekh"]
+[ext_resource type="Texture2D" uid="uid://c4ryl23qwj8rc" path="res://graphics/pokemon/decidueye/hisui/back_shiny.png" id="2_ahlp7"]
+[ext_resource type="AudioStream" uid="uid://e5jqcrbijywx" path="res://sfx/se/cries/decidueye.wav" id="3_fdjtv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3ftxl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m4bih"]
+[ext_resource type="Texture2D" uid="uid://cnlyatiur47ko" path="res://graphics/pokemon/decidueye/hisui/front.png" id="6_ssqjp"]
+[ext_resource type="Texture2D" uid="uid://cttfsipgup60r" path="res://graphics/pokemon/decidueye/hisui/front_shiny.png" id="7_txjib"]
+[ext_resource type="Texture2D" uid="uid://b622lxr6cuhou" path="res://graphics/pokemon/decidueye/hisui/icon.png" id="8_kc1rd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nnm0n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l6tms"]
+
+[sub_resource type="Resource" id="Resource_kmhjs"]
+script = ExtResource("9_nnm0n")
+nivel = 0
+moveID = 771
+
+[sub_resource type="Resource" id="Resource_mpbq0"]
+script = ExtResource("9_nnm0n")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_oqij7"]
+script = ExtResource("9_nnm0n")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4b1ye"]
+script = ExtResource("9_nnm0n")
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_kqn67"]
+script = ExtResource("9_nnm0n")
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_c5rpv"]
+script = ExtResource("9_nnm0n")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_4jhrc"]
+script = ExtResource("9_nnm0n")
+nivel = 9
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_oijxh"]
+script = ExtResource("9_nnm0n")
+nivel = 12
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_fncoq"]
+script = ExtResource("9_nnm0n")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_t5ct4"]
+script = ExtResource("9_nnm0n")
+nivel = 20
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_3va82"]
+script = ExtResource("9_nnm0n")
+nivel = 25
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_ehk5o"]
+script = ExtResource("9_nnm0n")
+nivel = 30
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_bj6ih"]
+script = ExtResource("9_nnm0n")
+nivel = 37
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_3i8si"]
+script = ExtResource("9_nnm0n")
+nivel = 44
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_ya78k"]
+script = ExtResource("9_nnm0n")
+nivel = 51
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_staqn"]
+script = ExtResource("9_nnm0n")
+nivel = 58
+moveID = 413
+
+[resource]
+script = ExtResource("10_l6tms")
+id = 1008
+baseHP = 88
+baseAttack = 112
+baseDefense = 80
+baseSpeed = 60
+baseSpAttack = 95
+baseSpDefense = 95
+types = Array[int]([13, 2])
+catchRate = 45
+expYield = 265
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([65, 0, 113])
+categoryName = "Arrow Quill"
+speciesName = "Decidueye"
+cryID = ExtResource("3_fdjtv")
+natDexNum = 724
+height = 1.6
+weight = 37.0
+description = "The air stored inside the rachises
+of Decidueye's feathers insulates
+the Pokémon against Hisui's extreme
+cold."
+bodyColor = 5
+frontNormal = ExtResource("6_ssqjp")
+frontShiny = ExtResource("7_txjib")
+backNormal = ExtResource("1_xwekh")
+backShiny = ExtResource("2_ahlp7")
+icon = ExtResource("8_kc1rd")
+levelUpLearnset = Array[ExtResource("9_nnm0n")]([SubResource("Resource_kmhjs"), SubResource("Resource_mpbq0"), SubResource("Resource_oqij7"), SubResource("Resource_4b1ye"), SubResource("Resource_kqn67"), SubResource("Resource_c5rpv"), SubResource("Resource_4jhrc"), SubResource("Resource_oijxh"), SubResource("Resource_fncoq"), SubResource("Resource_t5ct4"), SubResource("Resource_3va82"), SubResource("Resource_ehk5o"), SubResource("Resource_bj6ih"), SubResource("Resource_3i8si"), SubResource("Resource_ya78k"), SubResource("Resource_staqn")])
+formSpeciesIDTable = Array[int]([724, 1008])
+isHisuianForm = true

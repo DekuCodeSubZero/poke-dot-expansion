@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d0kqmgbdgmyx2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_atjbt"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ggy7b"]
+
+[sub_resource type="Resource" id="Resource_a4rhf"]
+script = ExtResource("1_atjbt")
+moveEffect = 3
+chance = 10
+
+[sub_resource type="Resource" id="Resource_eryr3"]
+script = ExtResource("1_atjbt")
+moveEffect = 9
+chance = 10
+
+[resource]
+script = ExtResource("2_ggy7b")
+id = 424
+moveName = "Fire Fang"
+description = "May cause flinching or
+leave the foe with a burn."
+type = 11
+power = 65
+accuracy = 95
+pp = 15
+makesContact = true
+bitingMove = true
+additionalEffects = Array[ExtResource("1_atjbt")]([SubResource("Resource_a4rhf"), SubResource("Resource_eryr3")])

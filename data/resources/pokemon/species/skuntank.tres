@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b10y5xi0p3x0"]
+
+[ext_resource type="Texture2D" uid="uid://bl3kbf01krolh" path="res://graphics/pokemon/skuntank/back.png" id="1_7juxj"]
+[ext_resource type="Texture2D" uid="uid://vjs1srquvw7h" path="res://graphics/pokemon/skuntank/back_shiny.png" id="2_nqg7y"]
+[ext_resource type="AudioStream" uid="uid://c8dymy0nbafe1" path="res://sfx/se/cries/skuntank.wav" id="3_wmvhm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mi3m3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bw6b1"]
+[ext_resource type="Texture2D" uid="uid://bc0mgdw304jr4" path="res://graphics/pokemon/skuntank/front.png" id="6_jm2u2"]
+[ext_resource type="Texture2D" uid="uid://3f834jb7nng0" path="res://graphics/pokemon/skuntank/front_shiny.png" id="7_d3ljq"]
+[ext_resource type="Texture2D" uid="uid://xxdi1wq0ydp5" path="res://graphics/pokemon/skuntank/icon.png" id="8_nmalg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1ti24"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xs1nl"]
+
+[sub_resource type="Resource" id="Resource_ciwho"]
+script = ExtResource("9_1ti24")
+nivel = 0
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_gixmf"]
+script = ExtResource("9_1ti24")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_wpyjb"]
+script = ExtResource("9_1ti24")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_r76xv"]
+script = ExtResource("9_1ti24")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_8yno4"]
+script = ExtResource("9_1ti24")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_m7ogm"]
+script = ExtResource("9_1ti24")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_mkq85"]
+script = ExtResource("9_1ti24")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_wmkhv"]
+script = ExtResource("9_1ti24")
+nivel = 18
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_jkk8e"]
+script = ExtResource("9_1ti24")
+nivel = 21
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_2vmmf"]
+script = ExtResource("9_1ti24")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_2m433"]
+script = ExtResource("9_1ti24")
+nivel = 27
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_qjjlv"]
+script = ExtResource("9_1ti24")
+nivel = 30
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_wqjix"]
+script = ExtResource("9_1ti24")
+nivel = 33
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_wo8hm"]
+script = ExtResource("9_1ti24")
+nivel = 38
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_4prp0"]
+script = ExtResource("9_1ti24")
+nivel = 43
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_v22j8"]
+script = ExtResource("9_1ti24")
+nivel = 48
+moveID = 153
+
+[resource]
+script = ExtResource("10_xs1nl")
+id = 435
+baseHP = 103
+baseAttack = 93
+baseDefense = 67
+baseSpeed = 84
+baseSpAttack = 71
+baseSpDefense = 61
+types = Array[int]([4, 18])
+catchRate = 60
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([1, 106, 51])
+categoryName = "Skunk"
+speciesName = "Skuntank"
+cryID = ExtResource("3_wmvhm")
+natDexNum = 435
+height = 1.0
+weight = 38.0
+description = "It attacks by spraying a horribly smelly
+fluid from the tip of its tail. The fluid
+smells worse the longer it is allowed
+to fester."
+bodyColor = 6
+frontNormal = ExtResource("6_jm2u2")
+frontShiny = ExtResource("7_d3ljq")
+backNormal = ExtResource("1_7juxj")
+backShiny = ExtResource("2_nqg7y")
+icon = ExtResource("8_nmalg")
+frontPicYOffset = 7
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_1ti24")]([SubResource("Resource_ciwho"), SubResource("Resource_gixmf"), SubResource("Resource_wpyjb"), SubResource("Resource_r76xv"), SubResource("Resource_8yno4"), SubResource("Resource_m7ogm"), SubResource("Resource_mkq85"), SubResource("Resource_wmkhv"), SubResource("Resource_jkk8e"), SubResource("Resource_2vmmf"), SubResource("Resource_2m433"), SubResource("Resource_qjjlv"), SubResource("Resource_wqjix"), SubResource("Resource_wo8hm"), SubResource("Resource_4prp0"), SubResource("Resource_v22j8")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://xodbeit74e7c"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0v8hk"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qfy3r"]
+
+[sub_resource type="Resource" id="Resource_p6ojs"]
+script = ExtResource("1_0v8hk")
+moveEffect = 8
+chance = 100
+onlyIfTargetRaisedStats = true
+
+[resource]
+script = ExtResource("2_qfy3r")
+id = 842
+moveName = "Alluring Voice"
+description = "Confuses foe if its stats
+were raised this turn."
+type = 19
+category = 2
+power = 80
+pp = 10
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_0v8hk")]([SubResource("Resource_p6ojs")])

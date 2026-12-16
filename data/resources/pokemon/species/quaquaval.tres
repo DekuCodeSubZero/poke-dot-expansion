@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4nn5dgpg2hoe"]
+
+[ext_resource type="Texture2D" uid="uid://sd5ps7kwxplq" path="res://graphics/pokemon/quaquaval/back.png" id="1_83x4l"]
+[ext_resource type="Texture2D" uid="uid://d3hjqft8ddwrs" path="res://graphics/pokemon/quaquaval/back_shiny.png" id="2_6vbrv"]
+[ext_resource type="AudioStream" uid="uid://bdly025it6757" path="res://sfx/se/cries/quaquaval.wav" id="3_51bly"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vakwx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l5ks7"]
+[ext_resource type="Texture2D" uid="uid://bowr1f6lm08o8" path="res://graphics/pokemon/quaquaval/front.png" id="6_k8ht3"]
+[ext_resource type="Texture2D" uid="uid://cwanhuihispi3" path="res://graphics/pokemon/quaquaval/front_shiny.png" id="7_8hucr"]
+[ext_resource type="Texture2D" uid="uid://b2t8n47t2myh5" path="res://graphics/pokemon/quaquaval/icon.png" id="8_3t7w1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_boxji"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ufpyh"]
+
+[sub_resource type="Resource" id="Resource_lupsw"]
+script = ExtResource("9_boxji")
+nivel = 0
+moveID = 800
+
+[sub_resource type="Resource" id="Resource_ewweg"]
+script = ExtResource("9_boxji")
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_feb8b"]
+script = ExtResource("9_boxji")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_r810f"]
+script = ExtResource("9_boxji")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_puvc4"]
+script = ExtResource("9_boxji")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_h4m87"]
+script = ExtResource("9_boxji")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_5yj58"]
+script = ExtResource("9_boxji")
+nivel = 7
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_unt6s"]
+script = ExtResource("9_boxji")
+nivel = 10
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_oq7i8"]
+script = ExtResource("9_boxji")
+nivel = 13
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_mja0m"]
+script = ExtResource("9_boxji")
+nivel = 17
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_j22po"]
+script = ExtResource("9_boxji")
+nivel = 17
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_fjr7x"]
+script = ExtResource("9_boxji")
+nivel = 21
+moveID = 821
+
+[sub_resource type="Resource" id="Resource_8ghjg"]
+script = ExtResource("9_boxji")
+nivel = 27
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_k1c6b"]
+script = ExtResource("9_boxji")
+nivel = 32
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_6vjet"]
+script = ExtResource("9_boxji")
+nivel = 38
+moveID = 25
+
+[sub_resource type="Resource" id="Resource_7qelr"]
+script = ExtResource("9_boxji")
+nivel = 43
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_ehbjn"]
+script = ExtResource("9_boxji")
+nivel = 47
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_ee8xe"]
+script = ExtResource("9_boxji")
+nivel = 52
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_21hlt"]
+script = ExtResource("9_boxji")
+nivel = 58
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_j3qrx"]
+script = ExtResource("9_boxji")
+nivel = 64
+moveID = 762
+
+[resource]
+script = ExtResource("10_ufpyh")
+id = 1297
+baseHP = 85
+baseAttack = 120
+baseDefense = 80
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 75
+types = Array[int]([12, 2])
+catchRate = 45
+expYield = 265
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([4, 2])
+abilities = Array[int]([67, 0, 153])
+categoryName = "Dancer"
+speciesName = "Quaquaval"
+cryID = ExtResource("3_51bly")
+natDexNum = 1297
+height = 1.8
+weight = 61.9
+description = "A single kick from a Quaquaval can
+send a truck rolling. This Pokémon
+uses its powerful legs to perform
+striking dances from far-off lands."
+bodyColor = 1
+frontNormal = ExtResource("6_k8ht3")
+frontShiny = ExtResource("7_8hucr")
+backNormal = ExtResource("1_83x4l")
+backShiny = ExtResource("2_6vbrv")
+icon = ExtResource("8_3t7w1")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_boxji")]([SubResource("Resource_lupsw"), SubResource("Resource_ewweg"), SubResource("Resource_feb8b"), SubResource("Resource_r810f"), SubResource("Resource_puvc4"), SubResource("Resource_h4m87"), SubResource("Resource_5yj58"), SubResource("Resource_unt6s"), SubResource("Resource_oq7i8"), SubResource("Resource_mja0m"), SubResource("Resource_j22po"), SubResource("Resource_fjr7x"), SubResource("Resource_8ghjg"), SubResource("Resource_k1c6b"), SubResource("Resource_6vjet"), SubResource("Resource_7qelr"), SubResource("Resource_ehbjn"), SubResource("Resource_ee8xe"), SubResource("Resource_21hlt"), SubResource("Resource_j3qrx")])

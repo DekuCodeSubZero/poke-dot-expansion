@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddwiqfeovwqc8"]
+
+[ext_resource type="Texture2D" uid="uid://ctwxujt4aeej7" path="res://graphics/pokemon/mankey/back.png" id="1_x7ujo"]
+[ext_resource type="Texture2D" uid="uid://obmeo6qccvpu" path="res://graphics/pokemon/mankey/back_shiny.png" id="2_j57ni"]
+[ext_resource type="AudioStream" uid="uid://grb18mffywi2" path="res://sfx/se/cries/mankey.wav" id="3_tmnx5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dacn1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nxl6l"]
+[ext_resource type="Texture2D" uid="uid://csvs1tfxwbc82" path="res://graphics/pokemon/mankey/front.png" id="6_thw2d"]
+[ext_resource type="Texture2D" uid="uid://cuopvpsdpo153" path="res://graphics/pokemon/mankey/front_shiny.png" id="7_3chrr"]
+[ext_resource type="Texture2D" uid="uid://1y1iaffotfuv" path="res://graphics/pokemon/mankey/icon.png" id="8_jkqp0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_74s0p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_geukh"]
+
+[sub_resource type="Resource" id="Resource_rf2eb"]
+script = ExtResource("4_dacn1")
+metodo = 1
+param = 28
+especieDestino = 57
+
+[sub_resource type="Resource" id="Resource_518jd"]
+script = ExtResource("9_74s0p")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_bulxc"]
+script = ExtResource("9_74s0p")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_56ivg"]
+script = ExtResource("9_74s0p")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_prvo6"]
+script = ExtResource("9_74s0p")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_h4od2"]
+script = ExtResource("9_74s0p")
+nivel = 5
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_kuo3o"]
+script = ExtResource("9_74s0p")
+nivel = 8
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_phyjw"]
+script = ExtResource("9_74s0p")
+nivel = 12
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_v3ccx"]
+script = ExtResource("9_74s0p")
+nivel = 17
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_qvtyb"]
+script = ExtResource("9_74s0p")
+nivel = 22
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_ssbgp"]
+script = ExtResource("9_74s0p")
+nivel = 26
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_scqti"]
+script = ExtResource("9_74s0p")
+nivel = 29
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_hxfte"]
+script = ExtResource("9_74s0p")
+nivel = 33
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_v2ek4"]
+script = ExtResource("9_74s0p")
+nivel = 36
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_eam6b"]
+script = ExtResource("9_74s0p")
+nivel = 40
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_2j3e2"]
+script = ExtResource("9_74s0p")
+nivel = 44
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_tu1oe"]
+script = ExtResource("9_74s0p")
+nivel = 48
+moveID = 515
+
+[resource]
+script = ExtResource("10_geukh")
+id = 56
+baseHP = 40
+baseAttack = 80
+baseDefense = 35
+baseSpeed = 70
+baseSpAttack = 35
+types = Array[int]([2, 2])
+catchRate = 190
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([72, 83, 128])
+categoryName = "Pig Monkey"
+speciesName = "Mankey"
+cryID = ExtResource("3_tmnx5")
+natDexNum = 56
+height = 0.5
+weight = 28.0
+description = "When it starts shaking and its nasal
+breathing turns rough, it's a sure sign
+of anger. However, since this happens
+instantly, there is no time to flee."
+bodyColor = 5
+frontNormal = ExtResource("6_thw2d")
+frontShiny = ExtResource("7_3chrr")
+backNormal = ExtResource("1_x7ujo")
+backShiny = ExtResource("2_j57ni")
+icon = ExtResource("8_jkqp0")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_74s0p")]([SubResource("Resource_518jd"), SubResource("Resource_bulxc"), SubResource("Resource_56ivg"), SubResource("Resource_prvo6"), SubResource("Resource_h4od2"), SubResource("Resource_kuo3o"), SubResource("Resource_phyjw"), SubResource("Resource_v3ccx"), SubResource("Resource_qvtyb"), SubResource("Resource_ssbgp"), SubResource("Resource_scqti"), SubResource("Resource_hxfte"), SubResource("Resource_v2ek4"), SubResource("Resource_eam6b"), SubResource("Resource_2j3e2"), SubResource("Resource_tu1oe")])
+evolutions = Array[ExtResource("4_dacn1")]([SubResource("Resource_rf2eb")])

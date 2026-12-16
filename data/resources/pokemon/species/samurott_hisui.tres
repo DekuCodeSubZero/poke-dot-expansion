@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cx3ecfj2sy3u2"]
+
+[ext_resource type="Texture2D" uid="uid://dwo4myjn44m8q" path="res://graphics/pokemon/samurott/hisui/back.png" id="1_fvyh5"]
+[ext_resource type="Texture2D" uid="uid://bg782oh1bfyei" path="res://graphics/pokemon/samurott/hisui/back_shiny.png" id="2_oidv7"]
+[ext_resource type="AudioStream" uid="uid://cf2p17u8h4f7v" path="res://sfx/se/cries/samurott.wav" id="3_cawwq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mghoy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dfjfs"]
+[ext_resource type="Texture2D" uid="uid://4u12wjw6xwaq" path="res://graphics/pokemon/samurott/hisui/front.png" id="6_saq16"]
+[ext_resource type="Texture2D" uid="uid://dxdyieqx1iba5" path="res://graphics/pokemon/samurott/hisui/front_shiny.png" id="7_3f453"]
+[ext_resource type="Texture2D" uid="uid://bjjhjlf2dcp4l" path="res://graphics/pokemon/samurott/hisui/icon.png" id="8_gwr76"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5646w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lxvdb"]
+
+[sub_resource type="Resource" id="Resource_mbvgg"]
+script = ExtResource("9_5646w")
+nivel = 0
+moveID = 773
+
+[sub_resource type="Resource" id="Resource_4ao0j"]
+script = ExtResource("9_5646w")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_3p3y3"]
+script = ExtResource("9_5646w")
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_0er88"]
+script = ExtResource("9_5646w")
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_vawrq"]
+script = ExtResource("9_5646w")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ijxts"]
+script = ExtResource("9_5646w")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cmivw"]
+script = ExtResource("9_5646w")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_j7ubd"]
+script = ExtResource("9_5646w")
+nivel = 13
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_4p4t8"]
+script = ExtResource("9_5646w")
+nivel = 18
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_dg4bx"]
+script = ExtResource("9_5646w")
+nivel = 21
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_ckg4q"]
+script = ExtResource("9_5646w")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_0ghhb"]
+script = ExtResource("9_5646w")
+nivel = 29
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_ba51i"]
+script = ExtResource("9_5646w")
+nivel = 34
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_2kccs"]
+script = ExtResource("9_5646w")
+nivel = 39
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_q4l0k"]
+script = ExtResource("9_5646w")
+nivel = 46
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_n1el1"]
+script = ExtResource("9_5646w")
+nivel = 51
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_bo3sq"]
+script = ExtResource("9_5646w")
+nivel = 58
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_e6wo7"]
+script = ExtResource("9_5646w")
+nivel = 63
+moveID = 56
+
+[resource]
+script = ExtResource("10_lxvdb")
+id = 1000
+baseHP = 90
+baseAttack = 108
+baseDefense = 80
+baseSpeed = 85
+baseSpAttack = 100
+baseSpDefense = 65
+types = Array[int]([12, 18])
+catchRate = 45
+expYield = 264
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([67, 0, 292])
+categoryName = "Formidable"
+speciesName = "Samurott"
+cryID = ExtResource("3_cawwq")
+natDexNum = 503
+height = 1.5
+weight = 58.2
+description = "Hard of heart and deft of blade,
+this rare form of Samurott is a
+product of the Pokémon's evolution in the
+region of Hisui."
+bodyColor = 1
+frontNormal = ExtResource("6_saq16")
+frontShiny = ExtResource("7_3f453")
+backNormal = ExtResource("1_fvyh5")
+backShiny = ExtResource("2_oidv7")
+icon = ExtResource("8_gwr76")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_5646w")]([SubResource("Resource_mbvgg"), SubResource("Resource_4ao0j"), SubResource("Resource_3p3y3"), SubResource("Resource_0er88"), SubResource("Resource_vawrq"), SubResource("Resource_ijxts"), SubResource("Resource_cmivw"), SubResource("Resource_j7ubd"), SubResource("Resource_4p4t8"), SubResource("Resource_dg4bx"), SubResource("Resource_ckg4q"), SubResource("Resource_0ghhb"), SubResource("Resource_ba51i"), SubResource("Resource_2kccs"), SubResource("Resource_q4l0k"), SubResource("Resource_n1el1"), SubResource("Resource_bo3sq"), SubResource("Resource_e6wo7")])
+formSpeciesIDTable = Array[int]([503, 1000])
+isHisuianForm = true

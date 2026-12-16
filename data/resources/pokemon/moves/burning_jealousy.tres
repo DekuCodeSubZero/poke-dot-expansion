@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dxwdmrcc1ipt4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_upl5i"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_klxsk"]
+
+[sub_resource type="Resource" id="Resource_ab2e2"]
+script = ExtResource("1_upl5i")
+moveEffect = 3
+chance = 100
+onlyIfTargetRaisedStats = true
+
+[resource]
+script = ExtResource("2_klxsk")
+id = 735
+moveName = "Burning Jealousy"
+description = "Foes that have stats upped
+during the turn get burned."
+type = 11
+category = 2
+power = 70
+target = 4
+additionalEffects = Array[ExtResource("1_upl5i")]([SubResource("Resource_ab2e2")])

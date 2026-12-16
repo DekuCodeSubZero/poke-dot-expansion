@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ib7prhvsydcb"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wwbal"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bw4jg"]
+
+[sub_resource type="Resource" id="Resource_mbufv"]
+script = ExtResource("1_wwbal")
+moveEffect = 24
+
+[resource]
+script = ExtResource("2_bw4jg")
+id = 265
+moveName = "Smelling Salts"
+description = "Powerful against a paralyzed
+foe, but also heals it."
+effect = 100
+type = 1
+power = 70
+pp = 10
+makesContact = true
+validApprenticeMove = true
+argStatus = 5
+additionalEffects = Array[ExtResource("1_wwbal")]([SubResource("Resource_mbufv")])

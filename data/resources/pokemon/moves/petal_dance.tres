@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://rx5o3e0vytnd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_tvay7"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1mixq"]
+
+[sub_resource type="Resource" id="Resource_2er55"]
+script = ExtResource("1_tvay7")
+moveEffect = 25
+selfTarget = true
+
+[resource]
+script = ExtResource("2_1mixq")
+id = 80
+moveName = "Petal Dance"
+description = "A rampage of 2 to 3 turns
+that confuses the user."
+type = 13
+category = 2
+power = 120
+target = 3
+pp = 10
+makesContact = true
+danceMove = true
+instructBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_tvay7")]([SubResource("Resource_2er55")])

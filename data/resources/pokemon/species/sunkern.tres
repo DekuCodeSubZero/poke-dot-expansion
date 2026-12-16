@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fiyqoytwmuot"]
+
+[ext_resource type="Texture2D" uid="uid://l6bl7yv2enje" path="res://graphics/pokemon/sunkern/back.png" id="1_m62k1"]
+[ext_resource type="Texture2D" uid="uid://b8obbvlk2gqvw" path="res://graphics/pokemon/sunkern/back_shiny.png" id="2_743du"]
+[ext_resource type="AudioStream" uid="uid://l1duui7qlwet" path="res://sfx/se/cries/sunkern.wav" id="3_ijpgn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ep2ui"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_066x8"]
+[ext_resource type="Texture2D" uid="uid://s88ke3tj4ilw" path="res://graphics/pokemon/sunkern/front.png" id="6_qlhpi"]
+[ext_resource type="Texture2D" uid="uid://b4j82e7lxn344" path="res://graphics/pokemon/sunkern/front_shiny.png" id="7_3i05j"]
+[ext_resource type="Texture2D" uid="uid://7ppjho6hv340" path="res://graphics/pokemon/sunkern/icon.png" id="8_vhrkr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ojxic"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ics8r"]
+
+[sub_resource type="Resource" id="Resource_j52l1"]
+script = ExtResource("4_ep2ui")
+metodo = 3
+param = 216
+especieDestino = 192
+
+[sub_resource type="Resource" id="Resource_cnfsl"]
+script = ExtResource("9_ojxic")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jt3vm"]
+script = ExtResource("9_ojxic")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_2qar4"]
+script = ExtResource("9_ojxic")
+nivel = 7
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_8jrdr"]
+script = ExtResource("9_ojxic")
+nivel = 10
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_whsah"]
+script = ExtResource("9_ojxic")
+nivel = 16
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_1dpbp"]
+script = ExtResource("9_ojxic")
+nivel = 19
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_n7ps3"]
+script = ExtResource("9_ojxic")
+nivel = 22
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_2ohvy"]
+script = ExtResource("9_ojxic")
+nivel = 25
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_dac54"]
+script = ExtResource("9_ojxic")
+nivel = 28
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_8tu65"]
+script = ExtResource("9_ojxic")
+nivel = 31
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_wesoe"]
+script = ExtResource("9_ojxic")
+nivel = 34
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_o3t3j"]
+script = ExtResource("9_ojxic")
+nivel = 36
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_tp8ft"]
+script = ExtResource("9_ojxic")
+nivel = 39
+moveID = 402
+
+[resource]
+script = ExtResource("10_ics8r")
+id = 191
+baseHP = 30
+baseAttack = 30
+baseDefense = 30
+baseSpeed = 30
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([13, 13])
+catchRate = 235
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 94, 48])
+categoryName = "Seed"
+speciesName = "Sunkern"
+cryID = ExtResource("3_ijpgn")
+natDexNum = 191
+height = 0.3
+weight = 1.8
+description = "Sunkern try to minimize movement to
+conserve the nutrients they have stored
+in their bodies for evolution. They will
+not eat, subsisting only on morning dew."
+bodyColor = 2
+frontNormal = ExtResource("6_qlhpi")
+frontShiny = ExtResource("7_3i05j")
+backNormal = ExtResource("1_m62k1")
+backShiny = ExtResource("2_743du")
+icon = ExtResource("8_vhrkr")
+backPicYOffset = 10
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ojxic")]([SubResource("Resource_cnfsl"), SubResource("Resource_jt3vm"), SubResource("Resource_2qar4"), SubResource("Resource_8jrdr"), SubResource("Resource_whsah"), SubResource("Resource_1dpbp"), SubResource("Resource_n7ps3"), SubResource("Resource_2ohvy"), SubResource("Resource_dac54"), SubResource("Resource_8tu65"), SubResource("Resource_wesoe"), SubResource("Resource_o3t3j"), SubResource("Resource_tp8ft")])
+evolutions = Array[ExtResource("4_ep2ui")]([SubResource("Resource_j52l1")])

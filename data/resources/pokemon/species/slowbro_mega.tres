@@ -1,0 +1,158 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bjafefvpgto04"]
+
+[ext_resource type="Texture2D" uid="uid://dom0bc8hd4w2y" path="res://graphics/pokemon/slowbro/mega/back.png" id="1_e4msp"]
+[ext_resource type="Texture2D" uid="uid://2ip0mstc72pj" path="res://graphics/pokemon/slowbro/mega/back_shiny.png" id="2_j7do1"]
+[ext_resource type="AudioStream" uid="uid://cusogfarp81w4" path="res://sfx/se/cries/slowbro_mega.wav" id="3_yqv2e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_41ql5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_orvhn"]
+[ext_resource type="Texture2D" uid="uid://bjmtpy1rygnje" path="res://graphics/pokemon/slowbro/mega/front.png" id="6_vdti6"]
+[ext_resource type="Texture2D" uid="uid://cys3x0jhict25" path="res://graphics/pokemon/slowbro/mega/front_shiny.png" id="7_4y1pn"]
+[ext_resource type="Texture2D" uid="uid://bew1u7ax7fm6p" path="res://graphics/pokemon/slowbro/mega/icon.png" id="8_a72q6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pwl52"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l3ped"]
+
+[sub_resource type="Resource" id="Resource_tia3f"]
+script = ExtResource("5_orvhn")
+metodo = 14
+especieDestino = 913
+item = 299
+
+[sub_resource type="Resource" id="Resource_f5g6j"]
+script = ExtResource("5_orvhn")
+metodo = 5
+especieDestino = 80
+
+[sub_resource type="Resource" id="Resource_60yp2"]
+script = ExtResource("5_orvhn")
+metodo = 7
+especieDestino = 80
+
+[sub_resource type="Resource" id="Resource_g0316"]
+script = ExtResource("9_pwl52")
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_777xu"]
+script = ExtResource("9_pwl52")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_mkybc"]
+script = ExtResource("9_pwl52")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_6r2r0"]
+script = ExtResource("9_pwl52")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_jfm3f"]
+script = ExtResource("9_pwl52")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_4hwl3"]
+script = ExtResource("9_pwl52")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_rry75"]
+script = ExtResource("9_pwl52")
+nivel = 9
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_y1gnl"]
+script = ExtResource("9_pwl52")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_nc080"]
+script = ExtResource("9_pwl52")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_wow8f"]
+script = ExtResource("9_pwl52")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_nh1sa"]
+script = ExtResource("9_pwl52")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_fikwh"]
+script = ExtResource("9_pwl52")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_wo16r"]
+script = ExtResource("9_pwl52")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_fxhiq"]
+script = ExtResource("9_pwl52")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_242bu"]
+script = ExtResource("9_pwl52")
+nivel = 33
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_sf6h5"]
+script = ExtResource("9_pwl52")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_3tcgs"]
+script = ExtResource("9_pwl52")
+nivel = 41
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_5pn4s"]
+script = ExtResource("9_pwl52")
+nivel = 46
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_hmqgi"]
+script = ExtResource("9_pwl52")
+nivel = 51
+moveID = 505
+
+[resource]
+script = ExtResource("10_l3ped")
+id = 913
+baseHP = 95
+baseAttack = 75
+baseDefense = 180
+baseSpeed = 30
+baseSpAttack = 130
+baseSpDefense = 80
+types = Array[int]([12, 15])
+catchRate = 75
+expYield = 207
+evYieldDefense = 2
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([75, 75, 75])
+categoryName = "Hermit Crab"
+speciesName = "Slowbro"
+cryID = ExtResource("3_yqv2e")
+natDexNum = 80
+height = 2.0
+weight = 120.0
+description = "When bathed in the energy of Mega
+Evolution, Shellder converts into
+impregnable armor. There is virtually no
+change in Slowpoke."
+bodyColor = 9
+frontNormal = ExtResource("6_vdti6")
+frontShiny = ExtResource("7_4y1pn")
+backNormal = ExtResource("1_e4msp")
+backShiny = ExtResource("2_j7do1")
+icon = ExtResource("8_a72q6")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_pwl52")]([SubResource("Resource_g0316"), SubResource("Resource_777xu"), SubResource("Resource_mkybc"), SubResource("Resource_6r2r0"), SubResource("Resource_jfm3f"), SubResource("Resource_4hwl3"), SubResource("Resource_rry75"), SubResource("Resource_y1gnl"), SubResource("Resource_nc080"), SubResource("Resource_wow8f"), SubResource("Resource_nh1sa"), SubResource("Resource_fikwh"), SubResource("Resource_wo16r"), SubResource("Resource_fxhiq"), SubResource("Resource_242bu"), SubResource("Resource_sf6h5"), SubResource("Resource_3tcgs"), SubResource("Resource_5pn4s"), SubResource("Resource_hmqgi")])
+formSpeciesIDTable = Array[int]([80, 913, 978])
+formChangeTable = Array[ExtResource("5_orvhn")]([SubResource("Resource_tia3f"), SubResource("Resource_f5g6j"), SubResource("Resource_60yp2")])
+isMegaEvolution = true

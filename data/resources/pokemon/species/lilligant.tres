@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2fd7a6hqxnjv"]
+
+[ext_resource type="Texture2D" uid="uid://cyfdmyxq0pgvb" path="res://graphics/pokemon/lilligant/back.png" id="1_ddocl"]
+[ext_resource type="Texture2D" uid="uid://cmsc1qgbuxhw6" path="res://graphics/pokemon/lilligant/back_shiny.png" id="2_iq7ap"]
+[ext_resource type="AudioStream" uid="uid://bdha4xgbmguhb" path="res://sfx/se/cries/lilligant.wav" id="3_q13x6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5cxds"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2htfe"]
+[ext_resource type="Texture2D" uid="uid://c7pbh0gy8qlpo" path="res://graphics/pokemon/lilligant/front.png" id="6_un6qt"]
+[ext_resource type="Texture2D" uid="uid://cnpom1pgeauyw" path="res://graphics/pokemon/lilligant/front_shiny.png" id="7_g484e"]
+[ext_resource type="Texture2D" uid="uid://dtfxrwdle7mwr" path="res://graphics/pokemon/lilligant/icon.png" id="8_8scjw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_py5br"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nlw5h"]
+
+[sub_resource type="Resource" id="Resource_daost"]
+script = ExtResource("9_py5br")
+nivel = 0
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_toqun"]
+script = ExtResource("9_py5br")
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_rufbq"]
+script = ExtResource("9_py5br")
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_jnf02"]
+script = ExtResource("9_py5br")
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_1pb8t"]
+script = ExtResource("9_py5br")
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_kycit"]
+script = ExtResource("9_py5br")
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_c1pyn"]
+script = ExtResource("9_py5br")
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_wpqvm"]
+script = ExtResource("9_py5br")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_887ah"]
+script = ExtResource("9_py5br")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_7bvwn"]
+script = ExtResource("9_py5br")
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_1vseh"]
+script = ExtResource("9_py5br")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_8vtox"]
+script = ExtResource("9_py5br")
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_4oxxl"]
+script = ExtResource("9_py5br")
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_md1ft"]
+script = ExtResource("9_py5br")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_sqmdi"]
+script = ExtResource("9_py5br")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_ltfv4"]
+script = ExtResource("9_py5br")
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_ljbtd"]
+script = ExtResource("9_py5br")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_m7d1v"]
+script = ExtResource("9_py5br")
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_akwp2"]
+script = ExtResource("9_py5br")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_tywn4"]
+script = ExtResource("9_py5br")
+nivel = 5
+moveID = 345
+
+[resource]
+script = ExtResource("10_nlw5h")
+id = 549
+baseHP = 70
+baseAttack = 60
+baseDefense = 75
+baseSpeed = 90
+baseSpAttack = 110
+baseSpDefense = 75
+types = Array[int]([13, 13])
+catchRate = 75
+expYield = 168
+evYieldSpAttack = 2
+itemRare = 455
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 20, 102])
+categoryName = "Flowering"
+speciesName = "Lilligant"
+cryID = ExtResource("3_q13x6")
+natDexNum = 549
+height = 1.1
+weight = 16.3
+description = "Even veteran Trainers face a challenge
+in getting its beautiful flower to bloom.
+It withers away if a trainer does not
+take good care of it."
+bodyColor = 3
+frontNormal = ExtResource("6_un6qt")
+frontShiny = ExtResource("7_g484e")
+backNormal = ExtResource("1_ddocl")
+backShiny = ExtResource("2_iq7ap")
+icon = ExtResource("8_8scjw")
+frontPicYOffset = 1
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_py5br")]([SubResource("Resource_daost"), SubResource("Resource_toqun"), SubResource("Resource_rufbq"), SubResource("Resource_jnf02"), SubResource("Resource_1pb8t"), SubResource("Resource_kycit"), SubResource("Resource_c1pyn"), SubResource("Resource_wpqvm"), SubResource("Resource_887ah"), SubResource("Resource_7bvwn"), SubResource("Resource_1vseh"), SubResource("Resource_8vtox"), SubResource("Resource_4oxxl"), SubResource("Resource_md1ft"), SubResource("Resource_sqmdi"), SubResource("Resource_ltfv4"), SubResource("Resource_ljbtd"), SubResource("Resource_m7d1v"), SubResource("Resource_akwp2"), SubResource("Resource_tywn4")])
+formSpeciesIDTable = Array[int]([549, 1001])

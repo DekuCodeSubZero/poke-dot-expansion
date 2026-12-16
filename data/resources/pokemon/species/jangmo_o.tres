@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cx6g66vkqfi8o"]
+
+[ext_resource type="Texture2D" uid="uid://dtri4pg30q5py" path="res://graphics/pokemon/jangmo_o/back.png" id="1_mv482"]
+[ext_resource type="Texture2D" uid="uid://b1in0enve16ri" path="res://graphics/pokemon/jangmo_o/back_shiny.png" id="2_kkva2"]
+[ext_resource type="AudioStream" uid="uid://bncwutgsx6lav" path="res://sfx/se/cries/jangmo_o.wav" id="3_8hfqh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m2s0m"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ab26m"]
+[ext_resource type="Texture2D" uid="uid://ye55aqsndf6w" path="res://graphics/pokemon/jangmo_o/front.png" id="6_lk7rs"]
+[ext_resource type="Texture2D" uid="uid://c1fsiv2txsd50" path="res://graphics/pokemon/jangmo_o/front_shiny.png" id="7_11abm"]
+[ext_resource type="Texture2D" uid="uid://d3qx4o6heaklk" path="res://graphics/pokemon/jangmo_o/icon.png" id="8_a6vsy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kldg5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jdpek"]
+
+[sub_resource type="Resource" id="Resource_axr81"]
+script = ExtResource("4_m2s0m")
+metodo = 1
+param = 35
+especieDestino = 783
+
+[sub_resource type="Resource" id="Resource_qljv6"]
+script = ExtResource("9_kldg5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bjffa"]
+script = ExtResource("9_kldg5")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ary0o"]
+script = ExtResource("9_kldg5")
+nivel = 4
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_al5fs"]
+script = ExtResource("9_kldg5")
+nivel = 8
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_81aha"]
+script = ExtResource("9_kldg5")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_obnre"]
+script = ExtResource("9_kldg5")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_emxed"]
+script = ExtResource("9_kldg5")
+nivel = 20
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_iinmi"]
+script = ExtResource("9_kldg5")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_r8hri"]
+script = ExtResource("9_kldg5")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_5kr6m"]
+script = ExtResource("9_kldg5")
+nivel = 32
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_440i0"]
+script = ExtResource("9_kldg5")
+nivel = 36
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_ndx7c"]
+script = ExtResource("9_kldg5")
+nivel = 40
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_shxbc"]
+script = ExtResource("9_kldg5")
+nivel = 44
+moveID = 200
+
+[resource]
+script = ExtResource("10_jdpek")
+id = 782
+baseHP = 45
+baseAttack = 55
+baseDefense = 65
+baseSpeed = 45
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([17, 17])
+catchRate = 45
+expYield = 60
+evYieldDefense = 1
+itemRare = 492
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([171, 43, 142])
+categoryName = "Scaly"
+speciesName = "Jangmo-o"
+cryID = ExtResource("3_8hfqh")
+natDexNum = 782
+height = 0.6
+weight = 29.7
+description = "It expresses its feelings by smacking its
+scales. Metallic sounds echo through the
+tall mountains where Jangmo-o live. They
+grow little by little battling one another."
+bodyColor = 7
+frontNormal = ExtResource("6_lk7rs")
+frontShiny = ExtResource("7_11abm")
+backNormal = ExtResource("1_mv482")
+backShiny = ExtResource("2_kkva2")
+icon = ExtResource("8_a6vsy")
+frontPicYOffset = 9
+backPicYOffset = 5
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_kldg5")]([SubResource("Resource_qljv6"), SubResource("Resource_bjffa"), SubResource("Resource_ary0o"), SubResource("Resource_al5fs"), SubResource("Resource_81aha"), SubResource("Resource_obnre"), SubResource("Resource_emxed"), SubResource("Resource_iinmi"), SubResource("Resource_r8hri"), SubResource("Resource_5kr6m"), SubResource("Resource_440i0"), SubResource("Resource_ndx7c"), SubResource("Resource_shxbc")])
+evolutions = Array[ExtResource("4_m2s0m")]([SubResource("Resource_axr81")])

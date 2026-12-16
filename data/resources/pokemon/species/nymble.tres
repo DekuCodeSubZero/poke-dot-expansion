@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://clq2u3m8do8lf"]
+
+[ext_resource type="Texture2D" uid="uid://heigf7esf0i3" path="res://graphics/pokemon/nymble/back.png" id="1_brcsq"]
+[ext_resource type="Texture2D" uid="uid://ct82avu774pw5" path="res://graphics/pokemon/nymble/back_shiny.png" id="2_6qk6s"]
+[ext_resource type="AudioStream" uid="uid://dj04vve62f8jh" path="res://sfx/se/cries/nymble.wav" id="3_h0qqe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w1d44"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8fwiw"]
+[ext_resource type="Texture2D" uid="uid://dqmy88da37p5o" path="res://graphics/pokemon/nymble/front.png" id="6_5n215"]
+[ext_resource type="Texture2D" uid="uid://5bwjjh3w3re" path="res://graphics/pokemon/nymble/front_shiny.png" id="7_311wf"]
+[ext_resource type="Texture2D" uid="uid://dqvwfbmhy02e6" path="res://graphics/pokemon/nymble/icon.png" id="8_dudqv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2hegn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jhfdf"]
+
+[sub_resource type="Resource" id="Resource_qlgol"]
+script = ExtResource("4_w1d44")
+metodo = 1
+param = 24
+especieDestino = 1304
+
+[sub_resource type="Resource" id="Resource_wtbja"]
+script = ExtResource("9_2hegn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_veud2"]
+script = ExtResource("9_2hegn")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_7g80j"]
+script = ExtResource("9_2hegn")
+nivel = 4
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_31flg"]
+script = ExtResource("9_2hegn")
+nivel = 6
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fs0d8"]
+script = ExtResource("9_2hegn")
+nivel = 9
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ov4kp"]
+script = ExtResource("9_2hegn")
+nivel = 11
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_dxekx"]
+script = ExtResource("9_2hegn")
+nivel = 14
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_8monk"]
+script = ExtResource("9_2hegn")
+nivel = 18
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_rrmnu"]
+script = ExtResource("9_2hegn")
+nivel = 22
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_00edl"]
+script = ExtResource("9_2hegn")
+nivel = 26
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_6vpwh"]
+script = ExtResource("9_2hegn")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_njdhr"]
+script = ExtResource("9_2hegn")
+nivel = 38
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_4kv0q"]
+script = ExtResource("9_2hegn")
+nivel = 41
+moveID = 623
+
+[resource]
+script = ExtResource("10_jhfdf")
+id = 1303
+baseHP = 33
+baseAttack = 46
+baseDefense = 40
+baseSpeed = 45
+baseSpAttack = 21
+baseSpDefense = 25
+types = Array[int]([7, 7])
+catchRate = 190
+expYield = 42
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+friendship = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 110])
+categoryName = "Grasshopper"
+speciesName = "Nymble"
+cryID = ExtResource("3_h0qqe")
+natDexNum = 1303
+height = 0.2
+weight = 1.0
+description = "It has its third set of legs folded
+up. When it's in a tough spot, this
+Pokémon jumps over 30 feet using the
+strength of its legs."
+bodyColor = 7
+frontNormal = ExtResource("6_5n215")
+frontShiny = ExtResource("7_311wf")
+backNormal = ExtResource("1_brcsq")
+backShiny = ExtResource("2_6qk6s")
+icon = ExtResource("8_dudqv")
+frontPicYOffset = 8
+backPicYOffset = 14
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_2hegn")]([SubResource("Resource_wtbja"), SubResource("Resource_veud2"), SubResource("Resource_7g80j"), SubResource("Resource_31flg"), SubResource("Resource_fs0d8"), SubResource("Resource_ov4kp"), SubResource("Resource_dxekx"), SubResource("Resource_8monk"), SubResource("Resource_rrmnu"), SubResource("Resource_00edl"), SubResource("Resource_6vpwh"), SubResource("Resource_njdhr"), SubResource("Resource_4kv0q")])
+evolutions = Array[ExtResource("4_w1d44")]([SubResource("Resource_qlgol")])

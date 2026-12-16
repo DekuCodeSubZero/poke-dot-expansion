@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://y3mcgh83nnwn"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_yvr5t"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kxppc"]
+
+[sub_resource type="Resource" id="Resource_07f35"]
+script = ExtResource("1_yvr5t")
+moveEffect = 5
+
+[resource]
+script = ExtResource("2_kxppc")
+id = 86
+moveName = "Thunder Wave"
+description = "A weak jolt of electricity
+that paralyzes the foe."
+effect = 6
+type = 14
+category = 3
+accuracy = 90
+pp = 20
+zMoveValue = 20
+magicCoatAffected = true
+validApprenticeMove = true
+nonVolatileStatus = 5
+additionalEffects = Array[ExtResource("1_yvr5t")]([SubResource("Resource_07f35")])

@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://biu86h4u24oc2"]
+
+[ext_resource type="Texture2D" uid="uid://ml8anqfaj37a" path="res://graphics/pokemon/serperior/back.png" id="1_oetck"]
+[ext_resource type="Texture2D" uid="uid://bgn63rkspwyl8" path="res://graphics/pokemon/serperior/back_shiny.png" id="2_uedua"]
+[ext_resource type="AudioStream" uid="uid://dfxyuk1qtqsmr" path="res://sfx/se/cries/serperior.wav" id="3_70fnd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b481o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f6obv"]
+[ext_resource type="Texture2D" uid="uid://ckp7gtidnhvbd" path="res://graphics/pokemon/serperior/front.png" id="6_nk3bo"]
+[ext_resource type="Texture2D" uid="uid://dcx3qun2dadst" path="res://graphics/pokemon/serperior/front_shiny.png" id="7_apbuv"]
+[ext_resource type="Texture2D" uid="uid://cqa6wdlp72fk5" path="res://graphics/pokemon/serperior/icon.png" id="8_d82a1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s08h1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0x6jc"]
+
+[sub_resource type="Resource" id="Resource_0odap"]
+script = ExtResource("9_s08h1")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_xj7af"]
+script = ExtResource("9_s08h1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_weaeq"]
+script = ExtResource("9_s08h1")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_gcye5"]
+script = ExtResource("9_s08h1")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_biemj"]
+script = ExtResource("9_s08h1")
+nivel = 13
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_4sfi8"]
+script = ExtResource("9_s08h1")
+nivel = 16
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_paij7"]
+script = ExtResource("9_s08h1")
+nivel = 20
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_okpat"]
+script = ExtResource("9_s08h1")
+nivel = 24
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_0c6c0"]
+script = ExtResource("9_s08h1")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_b2fdx"]
+script = ExtResource("9_s08h1")
+nivel = 32
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_dpb6n"]
+script = ExtResource("9_s08h1")
+nivel = 38
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_8e2dy"]
+script = ExtResource("9_s08h1")
+nivel = 44
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_0puca"]
+script = ExtResource("9_s08h1")
+nivel = 50
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_mh7is"]
+script = ExtResource("9_s08h1")
+nivel = 56
+moveID = 437
+
+[resource]
+script = ExtResource("10_0x6jc")
+id = 497
+baseHP = 75
+baseAttack = 75
+baseDefense = 95
+baseSpeed = 113
+baseSpAttack = 75
+baseSpDefense = 95
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 126])
+categoryName = "Regal"
+speciesName = "Serperior"
+cryID = ExtResource("3_70fnd")
+natDexNum = 497
+height = 3.3
+weight = 63.0
+description = "They raise their heads to intimidate foes,
+but only give it their all when fighting
+powerful opponents who are not fazed
+by the glare from its noble eyes."
+bodyColor = 3
+frontNormal = ExtResource("6_nk3bo")
+frontShiny = ExtResource("7_apbuv")
+backNormal = ExtResource("1_oetck")
+backShiny = ExtResource("2_uedua")
+icon = ExtResource("8_d82a1")
+frontPicYOffset = 4
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_s08h1")]([SubResource("Resource_0odap"), SubResource("Resource_xj7af"), SubResource("Resource_weaeq"), SubResource("Resource_gcye5"), SubResource("Resource_biemj"), SubResource("Resource_4sfi8"), SubResource("Resource_paij7"), SubResource("Resource_okpat"), SubResource("Resource_0c6c0"), SubResource("Resource_b2fdx"), SubResource("Resource_dpb6n"), SubResource("Resource_8e2dy"), SubResource("Resource_0puca"), SubResource("Resource_mh7is")])

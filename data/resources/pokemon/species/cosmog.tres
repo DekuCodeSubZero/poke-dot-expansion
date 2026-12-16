@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://4a411yoha1lu"]
+
+[ext_resource type="Texture2D" uid="uid://cubjqka25v0ff" path="res://graphics/pokemon/cosmog/back.png" id="1_ypn31"]
+[ext_resource type="Texture2D" uid="uid://w355f7baqpvf" path="res://graphics/pokemon/cosmog/back_shiny.png" id="2_e8dlh"]
+[ext_resource type="AudioStream" uid="uid://b5ie8puscw3we" path="res://sfx/se/cries/cosmog.wav" id="3_8lfrk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m05gk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p31l3"]
+[ext_resource type="Texture2D" uid="uid://cejqa4fo14y4a" path="res://graphics/pokemon/cosmog/front.png" id="6_f71p5"]
+[ext_resource type="Texture2D" uid="uid://ckg5y1je486yd" path="res://graphics/pokemon/cosmog/front_shiny.png" id="7_j1osl"]
+[ext_resource type="Texture2D" uid="uid://drutpc5dd541d" path="res://graphics/pokemon/cosmog/icon.png" id="8_1iirq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2n4xw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_obc0f"]
+
+[sub_resource type="Resource" id="Resource_s3hfv"]
+script = ExtResource("4_m05gk")
+metodo = 1
+param = 43
+especieDestino = 790
+
+[sub_resource type="Resource" id="Resource_hnsju"]
+script = ExtResource("9_2n4xw")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_ypu0u"]
+script = ExtResource("9_2n4xw")
+moveID = 100
+
+[resource]
+script = ExtResource("10_obc0f")
+id = 789
+baseHP = 43
+baseAttack = 29
+baseDefense = 31
+baseSpeed = 37
+baseSpAttack = 29
+baseSpDefense = 31
+types = Array[int]([15, 15])
+catchRate = 3
+expYield = 40
+evYieldHP = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([109, 0, 0])
+categoryName = "Nebula"
+speciesName = "Cosmog"
+cryID = ExtResource("3_8lfrk")
+natDexNum = 789
+height = 0.2
+weight = 0.1
+description = "In ages past, it was called the child of
+the stars. It's said to be a Pokémon from
+another world, but no specific details
+are known."
+bodyColor = 1
+frontNormal = ExtResource("6_f71p5")
+frontShiny = ExtResource("7_j1osl")
+backNormal = ExtResource("1_ypn31")
+backShiny = ExtResource("2_e8dlh")
+icon = ExtResource("8_1iirq")
+frontPicYOffset = 10
+backPicYOffset = 10
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_2n4xw")]([SubResource("Resource_hnsju"), SubResource("Resource_ypu0u")])
+evolutions = Array[ExtResource("4_m05gk")]([SubResource("Resource_s3hfv")])
+isRestrictedLegendary = true
+isFrontierBanned = true

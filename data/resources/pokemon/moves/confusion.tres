@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://djxqbg2v6jy71"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_lb5yl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_m07i0"]
+
+[sub_resource type="Resource" id="Resource_e8ypl"]
+script = ExtResource("1_lb5yl")
+moveEffect = 8
+chance = 10
+
+[resource]
+script = ExtResource("2_m07i0")
+id = 93
+moveName = "Confusion"
+description = "A psychic attack that may
+cause confusion."
+type = 15
+category = 2
+power = 50
+pp = 25
+additionalEffects = Array[ExtResource("1_lb5yl")]([SubResource("Resource_e8ypl")])

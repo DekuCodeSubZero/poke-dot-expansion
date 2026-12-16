@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://801o4dyt2nlr"]
+
+[ext_resource type="Texture2D" uid="uid://db5b7e441yx86" path="res://graphics/pokemon/palpitoad/back.png" id="1_wa0i3"]
+[ext_resource type="Texture2D" uid="uid://cqhyg6e6bnmfd" path="res://graphics/pokemon/palpitoad/back_shiny.png" id="2_uoxig"]
+[ext_resource type="AudioStream" uid="uid://bmhlcv8xu36hr" path="res://sfx/se/cries/palpitoad.wav" id="3_7fxgq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lbtf3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ohsnn"]
+[ext_resource type="Texture2D" uid="uid://dvw57b73a48wh" path="res://graphics/pokemon/palpitoad/front.png" id="6_e47e7"]
+[ext_resource type="Texture2D" uid="uid://dm5eiinmxryn0" path="res://graphics/pokemon/palpitoad/front_shiny.png" id="7_cr2jn"]
+[ext_resource type="Texture2D" uid="uid://dlfxsbw3wk18q" path="res://graphics/pokemon/palpitoad/icon.png" id="8_r67x7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_178hc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ba3b5"]
+
+[sub_resource type="Resource" id="Resource_0tw3u"]
+script = ExtResource("4_lbtf3")
+metodo = 1
+param = 36
+especieDestino = 537
+
+[sub_resource type="Resource" id="Resource_ux3m5"]
+script = ExtResource("9_178hc")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_6051t"]
+script = ExtResource("9_178hc")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_wxb6b"]
+script = ExtResource("9_178hc")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_xxkl8"]
+script = ExtResource("9_178hc")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_t0k7h"]
+script = ExtResource("9_178hc")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_sxslr"]
+script = ExtResource("9_178hc")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_j6isv"]
+script = ExtResource("9_178hc")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_nl54v"]
+script = ExtResource("9_178hc")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_5ren3"]
+script = ExtResource("9_178hc")
+nivel = 30
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_twgtw"]
+script = ExtResource("9_178hc")
+nivel = 37
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_vu5eg"]
+script = ExtResource("9_178hc")
+nivel = 42
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_5rqs4"]
+script = ExtResource("9_178hc")
+nivel = 48
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_xvxi7"]
+script = ExtResource("9_178hc")
+nivel = 54
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_3q0kb"]
+script = ExtResource("9_178hc")
+nivel = 60
+moveID = 56
+
+[resource]
+script = ExtResource("10_ba3b5")
+id = 536
+baseHP = 75
+baseAttack = 65
+baseDefense = 55
+baseSpeed = 69
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([12, 5])
+catchRate = 120
+expYield = 134
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([33, 93, 11])
+categoryName = "Vibration"
+speciesName = "Palpitoad"
+cryID = ExtResource("3_7fxgq")
+natDexNum = 536
+height = 0.8
+weight = 17.0
+description = "It lives in the water and on land.
+When they vibrate the bumps on their
+heads, they can make waves in water
+or earthquake-like vibrations on land."
+bodyColor = 1
+frontNormal = ExtResource("6_e47e7")
+frontShiny = ExtResource("7_cr2jn")
+backNormal = ExtResource("1_wa0i3")
+backShiny = ExtResource("2_uoxig")
+icon = ExtResource("8_r67x7")
+frontPicYOffset = 11
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_178hc")]([SubResource("Resource_ux3m5"), SubResource("Resource_6051t"), SubResource("Resource_wxb6b"), SubResource("Resource_xxkl8"), SubResource("Resource_t0k7h"), SubResource("Resource_sxslr"), SubResource("Resource_j6isv"), SubResource("Resource_nl54v"), SubResource("Resource_5ren3"), SubResource("Resource_twgtw"), SubResource("Resource_vu5eg"), SubResource("Resource_5rqs4"), SubResource("Resource_xvxi7"), SubResource("Resource_3q0kb")])
+evolutions = Array[ExtResource("4_lbtf3")]([SubResource("Resource_0tw3u")])

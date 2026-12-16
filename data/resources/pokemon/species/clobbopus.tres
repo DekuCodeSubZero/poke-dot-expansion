@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://chmtofxpnl1ax"]
+
+[ext_resource type="Texture2D" uid="uid://kou57kito8q0" path="res://graphics/pokemon/clobbopus/back.png" id="1_a0oer"]
+[ext_resource type="Texture2D" uid="uid://bu0cfgcrbxyq5" path="res://graphics/pokemon/clobbopus/back_shiny.png" id="2_pnanm"]
+[ext_resource type="AudioStream" uid="uid://c6iutivk1t27o" path="res://sfx/se/cries/clobbopus.wav" id="3_y0gwk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yag6j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3kk8x"]
+[ext_resource type="Texture2D" uid="uid://dx28214wn6rsm" path="res://graphics/pokemon/clobbopus/front.png" id="6_itst0"]
+[ext_resource type="Texture2D" uid="uid://cxyouibvab0ij" path="res://graphics/pokemon/clobbopus/front_shiny.png" id="7_iwp27"]
+[ext_resource type="Texture2D" uid="uid://dlk8fbayndghb" path="res://graphics/pokemon/clobbopus/icon.png" id="8_miql6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_coy6x"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_78vlw"]
+
+[sub_resource type="Resource" id="Resource_23v6t"]
+script = ExtResource("4_yag6j")
+metodo = 1
+especieDestino = 853
+
+[sub_resource type="Resource" id="Resource_l2ayl"]
+script = ExtResource("9_coy6x")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_al22c"]
+script = ExtResource("9_coy6x")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_emwkv"]
+script = ExtResource("9_coy6x")
+nivel = 5
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_2tw5a"]
+script = ExtResource("9_coy6x")
+nivel = 10
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_gxaw8"]
+script = ExtResource("9_coy6x")
+nivel = 15
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_aa6gc"]
+script = ExtResource("9_coy6x")
+nivel = 20
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_lhq1c"]
+script = ExtResource("9_coy6x")
+nivel = 25
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_fqrgj"]
+script = ExtResource("9_coy6x")
+nivel = 30
+moveID = 66
+
+[sub_resource type="Resource" id="Resource_wdya6"]
+script = ExtResource("9_coy6x")
+nivel = 35
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_uymdc"]
+script = ExtResource("9_coy6x")
+nivel = 40
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_s3hm6"]
+script = ExtResource("9_coy6x")
+nivel = 45
+moveID = 276
+
+[resource]
+script = ExtResource("10_78vlw")
+id = 852
+baseHP = 50
+baseAttack = 68
+baseDefense = 60
+baseSpeed = 32
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([2, 2])
+catchRate = 180
+expYield = 62
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([2, 8])
+abilities = Array[int]([7, 0, 101])
+categoryName = "Tantrum"
+speciesName = "Clobbopus"
+cryID = ExtResource("3_y0gwk")
+natDexNum = 852
+height = 0.6
+weight = 4.0
+description = "It's very curious, but its means of
+investigating things is to try to punch
+them with its tentacles. The search for
+food is what brings it onto land."
+bodyColor = 5
+frontNormal = ExtResource("6_itst0")
+frontShiny = ExtResource("7_iwp27")
+backNormal = ExtResource("1_a0oer")
+backShiny = ExtResource("2_pnanm")
+icon = ExtResource("8_miql6")
+frontPicYOffset = 15
+backPicYOffset = 14
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_coy6x")]([SubResource("Resource_l2ayl"), SubResource("Resource_al22c"), SubResource("Resource_emwkv"), SubResource("Resource_2tw5a"), SubResource("Resource_gxaw8"), SubResource("Resource_aa6gc"), SubResource("Resource_lhq1c"), SubResource("Resource_fqrgj"), SubResource("Resource_wdya6"), SubResource("Resource_uymdc"), SubResource("Resource_s3hm6")])
+evolutions = Array[ExtResource("4_yag6j")]([SubResource("Resource_23v6t")])

@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://h2f4gnagwa2x"]
+
+[ext_resource type="Texture2D" uid="uid://csofekq4rg0it" path="res://graphics/pokemon/unfezant/back.png" id="1_6wrmf"]
+[ext_resource type="Texture2D" uid="uid://dwegdal5adnfh" path="res://graphics/pokemon/unfezant/back_shiny.png" id="2_tb1aw"]
+[ext_resource type="AudioStream" uid="uid://crckg4dylvqor" path="res://sfx/se/cries/unfezant.wav" id="3_r30hx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v8463"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fphby"]
+[ext_resource type="Texture2D" uid="uid://d2uood7ia8v23" path="res://graphics/pokemon/unfezant/front.png" id="6_6nh0a"]
+[ext_resource type="Texture2D" uid="uid://gs5akntfjo7p" path="res://graphics/pokemon/unfezant/front_shiny.png" id="7_trdoi"]
+[ext_resource type="Texture2D" uid="uid://b81f0k0f4fdu4" path="res://graphics/pokemon/unfezant/icon.png" id="8_25phj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3lfpv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ulxb7"]
+
+[sub_resource type="Resource" id="Resource_qmq50"]
+script = ExtResource("9_3lfpv")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_02a26"]
+script = ExtResource("9_3lfpv")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ni3dp"]
+script = ExtResource("9_3lfpv")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_86ad3"]
+script = ExtResource("9_3lfpv")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_s4xbr"]
+script = ExtResource("9_3lfpv")
+nivel = 12
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_aw1oj"]
+script = ExtResource("9_3lfpv")
+nivel = 16
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_n6l65"]
+script = ExtResource("9_3lfpv")
+nivel = 20
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_wrm26"]
+script = ExtResource("9_3lfpv")
+nivel = 26
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_ka3st"]
+script = ExtResource("9_3lfpv")
+nivel = 36
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_73oq6"]
+script = ExtResource("9_3lfpv")
+nivel = 42
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_1rw7o"]
+script = ExtResource("9_3lfpv")
+nivel = 50
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_xvme1"]
+script = ExtResource("9_3lfpv")
+nivel = 58
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_t1668"]
+script = ExtResource("9_3lfpv")
+nivel = 66
+moveID = 143
+
+[resource]
+script = ExtResource("10_ulxb7")
+id = 521
+baseHP = 80
+baseDefense = 80
+baseSpeed = 93
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([1, 3])
+catchRate = 45
+expYield = 244
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 105, 79])
+categoryName = "Proud"
+speciesName = "Unfezant"
+cryID = ExtResource("3_r30hx")
+natDexNum = 521
+height = 1.2
+weight = 29.0
+description = "Males have plumage on their heads.
+The females' flying abilities surpass
+those of the males. They will only let
+themselves feel close to their Trainers."
+bodyColor = 7
+frontNormal = ExtResource("6_6nh0a")
+frontShiny = ExtResource("7_trdoi")
+backNormal = ExtResource("1_6wrmf")
+backShiny = ExtResource("2_tb1aw")
+icon = ExtResource("8_25phj")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_3lfpv")]([SubResource("Resource_qmq50"), SubResource("Resource_02a26"), SubResource("Resource_ni3dp"), SubResource("Resource_86ad3"), SubResource("Resource_s4xbr"), SubResource("Resource_aw1oj"), SubResource("Resource_n6l65"), SubResource("Resource_wrm26"), SubResource("Resource_ka3st"), SubResource("Resource_73oq6"), SubResource("Resource_1rw7o"), SubResource("Resource_xvme1"), SubResource("Resource_t1668")])

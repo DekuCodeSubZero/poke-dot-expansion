@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://heqaym3niojp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_sg6jf"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r7g31"]
+
+[sub_resource type="Resource" id="Resource_y8h2c"]
+script = ExtResource("1_sg6jf")
+moveEffect = 15
+stageSpDef = 1
+
+[resource]
+script = ExtResource("2_r7g31")
+id = 597
+moveName = "Aromatic Mist"
+description = "Raises the Sp. Def of a
+partner Pokémon."
+effect = 2
+type = 19
+category = 3
+accuracy = 0
+target = 8
+pp = 20
+zMoveValue = 21
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_sg6jf")]([SubResource("Resource_y8h2c")])

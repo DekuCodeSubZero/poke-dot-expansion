@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cacygah2353wm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bm6jn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kcmxl"]
+
+[sub_resource type="Resource" id="Resource_liq1c"]
+script = ExtResource("1_bm6jn")
+moveEffect = 15
+stageDef = 2
+
+[resource]
+script = ExtResource("2_kcmxl")
+id = 770
+moveName = "Shelter"
+description = "The user hardens their skin,
+sharply raising its Defense."
+effect = 2
+type = 9
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_bm6jn")]([SubResource("Resource_liq1c")])

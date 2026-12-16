@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dlw603jfngvpm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wss45"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6m8rw"]
+
+[sub_resource type="Resource" id="Resource_8x46j"]
+script = ExtResource("1_wss45")
+moveEffect = 15
+chance = 10
+selfTarget = true
+stageDef = 1
+
+[resource]
+script = ExtResource("2_6m8rw")
+id = 211
+moveName = "Steel Wing"
+description = "Strikes the foe with hard
+wings. May raise Defense."
+type = 9
+power = 70
+pp = 25
+makesContact = true
+ignoresKingsRock = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_wss45")]([SubResource("Resource_8x46j")])

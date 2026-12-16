@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dus5ohfyc0f2o"]
+
+[ext_resource type="Texture2D" uid="uid://1vuq4ntdmdrx" path="res://graphics/pokemon/moltres/back.png" id="1_xrm2s"]
+[ext_resource type="Texture2D" uid="uid://cfyyr4hjp7r4q" path="res://graphics/pokemon/moltres/back_shiny.png" id="2_favuf"]
+[ext_resource type="AudioStream" uid="uid://oa6ce66hoq6f" path="res://sfx/se/cries/moltres.wav" id="3_8psms"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ayrql"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ggguf"]
+[ext_resource type="Texture2D" uid="uid://cwqqqceihwqp" path="res://graphics/pokemon/moltres/front.png" id="6_l7l5c"]
+[ext_resource type="Texture2D" uid="uid://bpcg18us67twr" path="res://graphics/pokemon/moltres/front_shiny.png" id="7_tjyvs"]
+[ext_resource type="Texture2D" uid="uid://h744i14ihj4h" path="res://graphics/pokemon/moltres/icon.png" id="8_kkxev"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2dyid"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vvkan"]
+
+[sub_resource type="Resource" id="Resource_u5tr5"]
+script = ExtResource("9_2dyid")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_bkm4w"]
+script = ExtResource("9_2dyid")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ey8du"]
+script = ExtResource("9_2dyid")
+nivel = 5
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_hmo8u"]
+script = ExtResource("9_2dyid")
+nivel = 10
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_88uam"]
+script = ExtResource("9_2dyid")
+nivel = 15
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_7pxd1"]
+script = ExtResource("9_2dyid")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_a1rp3"]
+script = ExtResource("9_2dyid")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_hrdhs"]
+script = ExtResource("9_2dyid")
+nivel = 30
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_co1ms"]
+script = ExtResource("9_2dyid")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_1f5eh"]
+script = ExtResource("9_2dyid")
+nivel = 40
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_5tmtn"]
+script = ExtResource("9_2dyid")
+nivel = 45
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_l16rr"]
+script = ExtResource("9_2dyid")
+nivel = 50
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_4sr3i"]
+script = ExtResource("9_2dyid")
+nivel = 55
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_cbmhc"]
+script = ExtResource("9_2dyid")
+nivel = 60
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_8dbmj"]
+script = ExtResource("9_2dyid")
+nivel = 65
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_dln35"]
+script = ExtResource("9_2dyid")
+nivel = 70
+moveID = 143
+
+[resource]
+script = ExtResource("10_vvkan")
+id = 146
+baseHP = 90
+baseAttack = 100
+baseDefense = 90
+baseSpeed = 90
+baseSpAttack = 125
+types = Array[int]([11, 3])
+catchRate = 3
+expYield = 290
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 49])
+categoryName = "Flame"
+speciesName = "Moltres"
+cryID = ExtResource("3_8psms")
+natDexNum = 146
+height = 2.0
+weight = 60.0
+description = "Moltres is a legendary bird Pokémon
+that can control fire. If injured, it is said
+to dip its body in the molten magma of
+a volcano to burn and heal itself."
+bodyColor = 2
+frontNormal = ExtResource("6_l7l5c")
+frontShiny = ExtResource("7_tjyvs")
+backNormal = ExtResource("1_xrm2s")
+backShiny = ExtResource("2_favuf")
+icon = ExtResource("8_kkxev")
+levelUpLearnset = Array[ExtResource("9_2dyid")]([SubResource("Resource_u5tr5"), SubResource("Resource_bkm4w"), SubResource("Resource_ey8du"), SubResource("Resource_hmo8u"), SubResource("Resource_88uam"), SubResource("Resource_7pxd1"), SubResource("Resource_a1rp3"), SubResource("Resource_hrdhs"), SubResource("Resource_co1ms"), SubResource("Resource_1f5eh"), SubResource("Resource_5tmtn"), SubResource("Resource_l16rr"), SubResource("Resource_4sr3i"), SubResource("Resource_cbmhc"), SubResource("Resource_8dbmj"), SubResource("Resource_dln35")])
+formSpeciesIDTable = Array[int]([146, 984])
+isSubLegendary = true

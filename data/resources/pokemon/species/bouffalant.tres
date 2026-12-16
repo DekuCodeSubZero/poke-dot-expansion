@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dtwbpe8nlf5l7"]
+
+[ext_resource type="Texture2D" uid="uid://c4w357ul5ci6w" path="res://graphics/pokemon/bouffalant/back.png" id="1_u8u4q"]
+[ext_resource type="Texture2D" uid="uid://crk730n6u6kev" path="res://graphics/pokemon/bouffalant/back_shiny.png" id="2_phfii"]
+[ext_resource type="AudioStream" uid="uid://b3gpyrsk2vxa5" path="res://sfx/se/cries/bouffalant.wav" id="3_ai5da"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n1fbg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ye4hd"]
+[ext_resource type="Texture2D" uid="uid://cy272s2etnfqb" path="res://graphics/pokemon/bouffalant/front.png" id="6_rkja7"]
+[ext_resource type="Texture2D" uid="uid://k04uh6qeaeg" path="res://graphics/pokemon/bouffalant/front_shiny.png" id="7_x3t2n"]
+[ext_resource type="Texture2D" uid="uid://bcbotgy0y153s" path="res://graphics/pokemon/bouffalant/icon.png" id="8_2rfv2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fan8q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k1tdt"]
+
+[sub_resource type="Resource" id="Resource_ebub7"]
+script = ExtResource("9_fan8q")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wpcht"]
+script = ExtResource("9_fan8q")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_l0130"]
+script = ExtResource("9_fan8q")
+nivel = 5
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_6n3l1"]
+script = ExtResource("9_fan8q")
+nivel = 10
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_22siu"]
+script = ExtResource("9_fan8q")
+nivel = 15
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_ofpfe"]
+script = ExtResource("9_fan8q")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_3pgb4"]
+script = ExtResource("9_fan8q")
+nivel = 25
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_0jkrr"]
+script = ExtResource("9_fan8q")
+nivel = 30
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_x01c4"]
+script = ExtResource("9_fan8q")
+nivel = 35
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_1up3l"]
+script = ExtResource("9_fan8q")
+nivel = 40
+moveID = 543
+
+[sub_resource type="Resource" id="Resource_xp8vc"]
+script = ExtResource("9_fan8q")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_lyxtu"]
+script = ExtResource("9_fan8q")
+nivel = 50
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_1fkcg"]
+script = ExtResource("9_fan8q")
+nivel = 55
+moveID = 416
+
+[resource]
+script = ExtResource("10_k1tdt")
+id = 626
+baseHP = 95
+baseAttack = 110
+baseDefense = 95
+baseSpeed = 55
+baseSpAttack = 40
+baseSpDefense = 95
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 172
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([120, 157, 43])
+categoryName = "Bash Buffalo"
+speciesName = "Bouffalant"
+cryID = ExtResource("3_ai5da")
+natDexNum = 626
+height = 1.6
+weight = 94.6
+description = "Their fluffy fur absorbs damage, even
+if they strike foes with a fierce headbutt.
+Their headbutts have enough destructive
+force to derail a train."
+bodyColor = 5
+frontNormal = ExtResource("6_rkja7")
+frontShiny = ExtResource("7_x3t2n")
+backNormal = ExtResource("1_u8u4q")
+backShiny = ExtResource("2_phfii")
+icon = ExtResource("8_2rfv2")
+frontPicYOffset = 4
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_fan8q")]([SubResource("Resource_ebub7"), SubResource("Resource_wpcht"), SubResource("Resource_l0130"), SubResource("Resource_6n3l1"), SubResource("Resource_22siu"), SubResource("Resource_ofpfe"), SubResource("Resource_3pgb4"), SubResource("Resource_0jkrr"), SubResource("Resource_x01c4"), SubResource("Resource_1up3l"), SubResource("Resource_xp8vc"), SubResource("Resource_lyxtu"), SubResource("Resource_1fkcg")])

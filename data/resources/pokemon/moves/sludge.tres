@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b2ncio4ds1vyi"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_sml75"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_tm30d"]
+
+[sub_resource type="Resource" id="Resource_16qgf"]
+script = ExtResource("1_sml75")
+moveEffect = 2
+chance = 30
+
+[resource]
+script = ExtResource("2_tm30d")
+id = 124
+moveName = "Sludge"
+description = "Sludge is hurled to inflict
+damage. May also poison."
+type = 4
+category = 2
+power = 65
+pp = 20
+additionalEffects = Array[ExtResource("1_sml75")]([SubResource("Resource_16qgf")])

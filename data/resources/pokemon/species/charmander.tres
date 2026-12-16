@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cexcd481fodkn"]
+
+[ext_resource type="Texture2D" uid="uid://c00jsm1duquxf" path="res://graphics/pokemon/charmander/back.png" id="1_76u6c"]
+[ext_resource type="Texture2D" uid="uid://dprpeykcm8m30" path="res://graphics/pokemon/charmander/back_shiny.png" id="2_fvejo"]
+[ext_resource type="AudioStream" uid="uid://dxprpsrm2dqio" path="res://sfx/se/cries/charmander.wav" id="3_a4q4q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vv8rt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wa2y0"]
+[ext_resource type="Texture2D" uid="uid://bh0u23ql1aohb" path="res://graphics/pokemon/charmander/front.png" id="6_gk628"]
+[ext_resource type="Texture2D" uid="uid://bun1jfrpf0vv3" path="res://graphics/pokemon/charmander/front_shiny.png" id="7_sjmcu"]
+[ext_resource type="Texture2D" uid="uid://jnrpnmi08vub" path="res://graphics/pokemon/charmander/icon.png" id="8_ko6qi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ugtrt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k44ba"]
+
+[sub_resource type="Resource" id="Resource_depxf"]
+script = ExtResource("4_vv8rt")
+metodo = 1
+param = 16
+especieDestino = 5
+
+[sub_resource type="Resource" id="Resource_utovf"]
+script = ExtResource("9_ugtrt")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_h647r"]
+script = ExtResource("9_ugtrt")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_jc7ec"]
+script = ExtResource("9_ugtrt")
+nivel = 4
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_vbrj8"]
+script = ExtResource("9_ugtrt")
+nivel = 8
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_65ulf"]
+script = ExtResource("9_ugtrt")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_hrjtj"]
+script = ExtResource("9_ugtrt")
+nivel = 17
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_67upw"]
+script = ExtResource("9_ugtrt")
+nivel = 20
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_4hmh6"]
+script = ExtResource("9_ugtrt")
+nivel = 24
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_khqp4"]
+script = ExtResource("9_ugtrt")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qsvw8"]
+script = ExtResource("9_ugtrt")
+nivel = 32
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_ca6pg"]
+script = ExtResource("9_ugtrt")
+nivel = 36
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_yj0wd"]
+script = ExtResource("9_ugtrt")
+nivel = 40
+moveID = 394
+
+[resource]
+script = ExtResource("10_k44ba")
+id = 4
+baseHP = 39
+baseAttack = 52
+baseDefense = 43
+baseSpeed = 65
+baseSpDefense = 50
+types = Array[int]([11, 11])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([66, 0, 94])
+categoryName = "Lizard"
+speciesName = "Charmander"
+cryID = ExtResource("3_a4q4q")
+natDexNum = 4
+height = 0.6
+weight = 8.5
+description = "The flame that burns at the tip of its
+tail is an indication of its emotions.
+The flame wavers when Charmander is
+happy, and blazes when it is enraged."
+frontNormal = ExtResource("6_gk628")
+frontShiny = ExtResource("7_sjmcu")
+backNormal = ExtResource("1_76u6c")
+backShiny = ExtResource("2_fvejo")
+icon = ExtResource("8_ko6qi")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_ugtrt")]([SubResource("Resource_utovf"), SubResource("Resource_h647r"), SubResource("Resource_jc7ec"), SubResource("Resource_vbrj8"), SubResource("Resource_65ulf"), SubResource("Resource_hrjtj"), SubResource("Resource_67upw"), SubResource("Resource_4hmh6"), SubResource("Resource_khqp4"), SubResource("Resource_qsvw8"), SubResource("Resource_ca6pg"), SubResource("Resource_yj0wd")])
+evolutions = Array[ExtResource("4_vv8rt")]([SubResource("Resource_depxf")])

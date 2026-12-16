@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d1ete3yh5q3t"]
+
+[ext_resource type="Texture2D" uid="uid://dhk4rxq7qlfn8" path="res://graphics/pokemon/yanma/back.png" id="1_pdtn3"]
+[ext_resource type="Texture2D" uid="uid://bhj55xkykhske" path="res://graphics/pokemon/yanma/back_shiny.png" id="2_bw1dm"]
+[ext_resource type="AudioStream" uid="uid://dbe40eyh8nus5" path="res://sfx/se/cries/yanma.wav" id="3_x5gfd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dnd2n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_406ng"]
+[ext_resource type="Texture2D" uid="uid://v488fypjvce3" path="res://graphics/pokemon/yanma/front.png" id="6_1nxhk"]
+[ext_resource type="Texture2D" uid="uid://dfr77x4vv1184" path="res://graphics/pokemon/yanma/front_shiny.png" id="7_u6qfr"]
+[ext_resource type="Texture2D" uid="uid://c3x76en6axgiu" path="res://graphics/pokemon/yanma/icon.png" id="8_bgyqi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vpsvq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eaf50"]
+
+[sub_resource type="Resource" id="Resource_i3038"]
+script = ExtResource("4_dnd2n")
+metodo = 1
+especieDestino = 469
+
+[sub_resource type="Resource" id="Resource_k6agi"]
+script = ExtResource("9_vpsvq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1ihu6"]
+script = ExtResource("9_vpsvq")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_f5w4p"]
+script = ExtResource("9_vpsvq")
+nivel = 11
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_oeto6"]
+script = ExtResource("9_vpsvq")
+nivel = 14
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_fbxar"]
+script = ExtResource("9_vpsvq")
+nivel = 17
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_1ugoh"]
+script = ExtResource("9_vpsvq")
+nivel = 22
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_f4va2"]
+script = ExtResource("9_vpsvq")
+nivel = 27
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_y1x3u"]
+script = ExtResource("9_vpsvq")
+nivel = 30
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_2qxxp"]
+script = ExtResource("9_vpsvq")
+nivel = 33
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_k5ilp"]
+script = ExtResource("9_vpsvq")
+nivel = 38
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_7mpgj"]
+script = ExtResource("9_vpsvq")
+nivel = 43
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_g065b"]
+script = ExtResource("9_vpsvq")
+nivel = 46
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_xj73a"]
+script = ExtResource("9_vpsvq")
+nivel = 49
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_y4765"]
+script = ExtResource("9_vpsvq")
+nivel = 54
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_68kug"]
+script = ExtResource("9_vpsvq")
+nivel = 57
+moveID = 405
+
+[resource]
+script = ExtResource("10_eaf50")
+id = 193
+baseHP = 65
+baseAttack = 65
+baseDefense = 45
+baseSpeed = 95
+baseSpAttack = 75
+baseSpDefense = 45
+types = Array[int]([7, 3])
+catchRate = 75
+itemRare = 474
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([3, 14, 119])
+categoryName = "Clear Wing"
+speciesName = "Yanma"
+cryID = ExtResource("3_x5gfd")
+natDexNum = 193
+height = 1.2
+weight = 38.0
+description = "It can see 360 degrees without moving
+its eyes. It is a great flier capable of
+making sudden stops and turning midair to
+quickly chase down targeted prey."
+frontNormal = ExtResource("6_1nxhk")
+frontShiny = ExtResource("7_u6qfr")
+backNormal = ExtResource("1_pdtn3")
+backShiny = ExtResource("2_bw1dm")
+icon = ExtResource("8_bgyqi")
+levelUpLearnset = Array[ExtResource("9_vpsvq")]([SubResource("Resource_k6agi"), SubResource("Resource_1ihu6"), SubResource("Resource_f5w4p"), SubResource("Resource_oeto6"), SubResource("Resource_fbxar"), SubResource("Resource_1ugoh"), SubResource("Resource_f4va2"), SubResource("Resource_y1x3u"), SubResource("Resource_2qxxp"), SubResource("Resource_k5ilp"), SubResource("Resource_7mpgj"), SubResource("Resource_g065b"), SubResource("Resource_xj73a"), SubResource("Resource_y4765"), SubResource("Resource_68kug")])
+evolutions = Array[ExtResource("4_dnd2n")]([SubResource("Resource_i3038")])

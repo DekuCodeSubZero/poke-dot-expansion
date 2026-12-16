@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://8gv4tlvojpae"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ld7jo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0s48k"]
+
+[sub_resource type="Resource" id="Resource_gks84"]
+script = ExtResource("1_ld7jo")
+moveEffect = 171
+
+[resource]
+script = ExtResource("2_0s48k")
+id = 916
+moveName = "G-Max Drum Solo"
+description = "G-Max Rillaboom attack.
+Ignores target's Ability."
+effect = 255
+type = 13
+power = 10
+accuracy = 0
+pp = 10
+ignoresTargetAbility = true
+additionalEffects = Array[ExtResource("1_ld7jo")]([SubResource("Resource_gks84")])

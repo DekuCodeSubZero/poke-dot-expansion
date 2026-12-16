@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://clma0e3b2fawp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_j2w5a"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_1rvkk"]
+
+[sub_resource type="Resource" id="Resource_juopg"]
+script = ExtResource("1_j2w5a")
+moveEffect = 8
+
+[resource]
+script = ExtResource("2_1rvkk")
+id = 48
+moveName = "Supersonic"
+description = "Emits bizarre sound waves
+that confuse the foe."
+effect = 25
+type = 1
+category = 3
+accuracy = 55
+pp = 20
+zMoveValue = 14
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_j2w5a")]([SubResource("Resource_juopg")])

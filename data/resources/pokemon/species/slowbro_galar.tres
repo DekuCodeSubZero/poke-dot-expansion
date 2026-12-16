@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddiaqjmvpgj7e"]
+
+[ext_resource type="Texture2D" uid="uid://xanljtguy4b3" path="res://graphics/pokemon/slowbro/galar/back.png" id="1_m7kgd"]
+[ext_resource type="Texture2D" uid="uid://vrfyhi1ki3or" path="res://graphics/pokemon/slowbro/galar/back_shiny.png" id="2_pmey7"]
+[ext_resource type="AudioStream" uid="uid://bx5q5p8mrv6ea" path="res://sfx/se/cries/slowbro.wav" id="3_lxyo0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5nxr6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_erefq"]
+[ext_resource type="Texture2D" uid="uid://crpy4rkafdh73" path="res://graphics/pokemon/slowbro/galar/front.png" id="6_dyfei"]
+[ext_resource type="Texture2D" uid="uid://bdoniv3q5x8cr" path="res://graphics/pokemon/slowbro/galar/front_shiny.png" id="7_4m1mo"]
+[ext_resource type="Texture2D" uid="uid://bwjc835lkh6us" path="res://graphics/pokemon/slowbro/galar/icon.png" id="8_4eaju"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sld4l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_43l58"]
+
+[sub_resource type="Resource" id="Resource_f3kwh"]
+script = ExtResource("9_sld4l")
+nivel = 0
+moveID = 729
+
+[sub_resource type="Resource" id="Resource_0tfdu"]
+script = ExtResource("9_sld4l")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0x6cr"]
+script = ExtResource("9_sld4l")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_7ud1m"]
+script = ExtResource("9_sld4l")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_w2dv4"]
+script = ExtResource("9_sld4l")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_37olw"]
+script = ExtResource("9_sld4l")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_7lmr5"]
+script = ExtResource("9_sld4l")
+nivel = 9
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_114y7"]
+script = ExtResource("9_sld4l")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_xsygk"]
+script = ExtResource("9_sld4l")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_dc4j2"]
+script = ExtResource("9_sld4l")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_fl11l"]
+script = ExtResource("9_sld4l")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_nmt43"]
+script = ExtResource("9_sld4l")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_hfb6a"]
+script = ExtResource("9_sld4l")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_wxx3w"]
+script = ExtResource("9_sld4l")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_e8ag2"]
+script = ExtResource("9_sld4l")
+nivel = 33
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_l8qjl"]
+script = ExtResource("9_sld4l")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_ibyc8"]
+script = ExtResource("9_sld4l")
+nivel = 39
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_c62na"]
+script = ExtResource("9_sld4l")
+nivel = 42
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_2exc6"]
+script = ExtResource("9_sld4l")
+nivel = 45
+moveID = 505
+
+[resource]
+script = ExtResource("10_43l58")
+id = 978
+baseHP = 95
+baseAttack = 100
+baseDefense = 95
+baseSpeed = 30
+baseSpAttack = 100
+baseSpDefense = 70
+types = Array[int]([4, 15])
+catchRate = 75
+expYield = 172
+evYieldAttack = 2
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([259, 20, 144])
+categoryName = "Hermit Crab"
+speciesName = "Slowbro"
+cryID = ExtResource("3_lxyo0")
+natDexNum = 80
+height = 1.6
+weight = 70.5
+description = "A Shellder bite set off a chemical reaction
+with the spices inside Slowbro's body,
+causing Slowbro to become a
+Poison-type Pokémon."
+bodyColor = 9
+frontNormal = ExtResource("6_dyfei")
+frontShiny = ExtResource("7_4m1mo")
+backNormal = ExtResource("1_m7kgd")
+backShiny = ExtResource("2_pmey7")
+icon = ExtResource("8_4eaju")
+frontPicYOffset = 4
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_sld4l")]([SubResource("Resource_f3kwh"), SubResource("Resource_0tfdu"), SubResource("Resource_0x6cr"), SubResource("Resource_7ud1m"), SubResource("Resource_w2dv4"), SubResource("Resource_37olw"), SubResource("Resource_7lmr5"), SubResource("Resource_114y7"), SubResource("Resource_xsygk"), SubResource("Resource_dc4j2"), SubResource("Resource_fl11l"), SubResource("Resource_nmt43"), SubResource("Resource_hfb6a"), SubResource("Resource_wxx3w"), SubResource("Resource_e8ag2"), SubResource("Resource_l8qjl"), SubResource("Resource_ibyc8"), SubResource("Resource_c62na"), SubResource("Resource_2exc6")])
+formSpeciesIDTable = Array[int]([80, 913, 978])
+isGalarianForm = true

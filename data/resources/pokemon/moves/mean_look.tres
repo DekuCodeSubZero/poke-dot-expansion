@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bbt1pvy40dohg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nm7pn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_exyx8"]
+
+[sub_resource type="Resource" id="Resource_gphvn"]
+script = ExtResource("1_nm7pn")
+moveEffect = 74
+
+[resource]
+script = ExtResource("2_exyx8")
+id = 212
+moveName = "Mean Look"
+description = "Fixes the foe with a mean
+look that prevents escape."
+effect = 54
+type = 1
+category = 3
+accuracy = 0
+zMoveValue = 20
+ignoresProtect = true
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_nm7pn")]([SubResource("Resource_gphvn")])

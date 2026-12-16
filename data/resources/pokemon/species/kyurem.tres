@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dqqgmy2cfvb8a"]
+
+[ext_resource type="Texture2D" uid="uid://cht513h5c3gob" path="res://graphics/pokemon/kyurem/back.png" id="1_80tex"]
+[ext_resource type="Texture2D" uid="uid://bunkr1yi158s7" path="res://graphics/pokemon/kyurem/back_shiny.png" id="2_jk233"]
+[ext_resource type="AudioStream" uid="uid://dlmn3866yn4ya" path="res://sfx/se/cries/kyurem.wav" id="3_yof71"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_77scf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iorgd"]
+[ext_resource type="Texture2D" uid="uid://drvos0bdgr7n8" path="res://graphics/pokemon/kyurem/front.png" id="6_7ki0l"]
+[ext_resource type="Texture2D" uid="uid://dxblau2caexuy" path="res://graphics/pokemon/kyurem/front_shiny.png" id="7_j0iax"]
+[ext_resource type="Texture2D" uid="uid://dh4xasv2hchoj" path="res://graphics/pokemon/kyurem/icon.png" id="8_nh52p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6w4oq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o8c85"]
+
+[sub_resource type="Resource" id="Resource_vlvhj"]
+script = ExtResource("9_6w4oq")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_0ghkm"]
+script = ExtResource("9_6w4oq")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_nqdfv"]
+script = ExtResource("9_6w4oq")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_qjftc"]
+script = ExtResource("9_6w4oq")
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_6w6ih"]
+script = ExtResource("9_6w4oq")
+nivel = 8
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_jxffs"]
+script = ExtResource("9_6w4oq")
+nivel = 16
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_fx4wc"]
+script = ExtResource("9_6w4oq")
+nivel = 24
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_h18ts"]
+script = ExtResource("9_6w4oq")
+nivel = 32
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_2b8gn"]
+script = ExtResource("9_6w4oq")
+nivel = 40
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_bc14c"]
+script = ExtResource("9_6w4oq")
+nivel = 48
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qfmwu"]
+script = ExtResource("9_6w4oq")
+nivel = 56
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_ooe6q"]
+script = ExtResource("9_6w4oq")
+nivel = 64
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_6dbso"]
+script = ExtResource("9_6w4oq")
+nivel = 72
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_vajh0"]
+script = ExtResource("9_6w4oq")
+nivel = 80
+moveID = 549
+
+[sub_resource type="Resource" id="Resource_ymaqq"]
+script = ExtResource("9_6w4oq")
+nivel = 88
+moveID = 329
+
+[resource]
+script = ExtResource("10_o8c85")
+id = 646
+baseHP = 125
+baseAttack = 130
+baseDefense = 90
+baseSpeed = 95
+baseSpAttack = 130
+baseSpDefense = 90
+types = Array[int]([17, 16])
+catchRate = 3
+evYieldHP = 1
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 0])
+categoryName = "Boundary"
+speciesName = "Kyurem"
+cryID = ExtResource("3_yof71")
+natDexNum = 646
+height = 3.0
+weight = 325.0
+description = "This legendary ice Pokémon waits for a
+hero to fill in the missing parts of its
+body with truth or ideals. Its body became
+frozen when its energy leaked out."
+bodyColor = 7
+frontNormal = ExtResource("6_7ki0l")
+frontShiny = ExtResource("7_j0iax")
+backNormal = ExtResource("1_80tex")
+backShiny = ExtResource("2_jk233")
+icon = ExtResource("8_nh52p")
+frontPicYOffset = 6
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_6w4oq")]([SubResource("Resource_vlvhj"), SubResource("Resource_0ghkm"), SubResource("Resource_nqdfv"), SubResource("Resource_qjftc"), SubResource("Resource_6w6ih"), SubResource("Resource_jxffs"), SubResource("Resource_fx4wc"), SubResource("Resource_h18ts"), SubResource("Resource_2b8gn"), SubResource("Resource_bc14c"), SubResource("Resource_qfmwu"), SubResource("Resource_ooe6q"), SubResource("Resource_6dbso"), SubResource("Resource_vajh0"), SubResource("Resource_ymaqq")])
+formSpeciesIDTable = Array[int]([646, 1104, 1105])
+isRestrictedLegendary = true
+isFrontierBanned = true

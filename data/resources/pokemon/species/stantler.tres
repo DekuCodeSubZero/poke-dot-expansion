@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvlmwx2qg0n7e"]
+
+[ext_resource type="Texture2D" uid="uid://dt18k36o7ykfd" path="res://graphics/pokemon/stantler/back.png" id="1_xu71a"]
+[ext_resource type="Texture2D" uid="uid://bhwms8nfxbund" path="res://graphics/pokemon/stantler/back_shiny.png" id="2_yvaxo"]
+[ext_resource type="AudioStream" uid="uid://plq8rfh7qfql" path="res://sfx/se/cries/stantler.wav" id="3_l3rri"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jqydi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_36ag6"]
+[ext_resource type="Texture2D" uid="uid://bn238y2s5gjaq" path="res://graphics/pokemon/stantler/front.png" id="6_0oxvt"]
+[ext_resource type="Texture2D" uid="uid://c8tefd04mb8ad" path="res://graphics/pokemon/stantler/front_shiny.png" id="7_p36sn"]
+[ext_resource type="Texture2D" uid="uid://cajuisjfkfeal" path="res://graphics/pokemon/stantler/icon.png" id="8_3mgen"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a60du"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sg0en"]
+
+[sub_resource type="Resource" id="Resource_laogo"]
+script = ExtResource("4_jqydi")
+metodo = 1
+especieDestino = 899
+
+[sub_resource type="Resource" id="Resource_jkj8d"]
+script = ExtResource("9_a60du")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_88jn2"]
+script = ExtResource("9_a60du")
+nivel = 3
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vqm1e"]
+script = ExtResource("9_a60du")
+nivel = 7
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ltyc8"]
+script = ExtResource("9_a60du")
+nivel = 10
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_l5ys3"]
+script = ExtResource("9_a60du")
+nivel = 13
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_qkcce"]
+script = ExtResource("9_a60du")
+nivel = 16
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_6kbc1"]
+script = ExtResource("9_a60du")
+nivel = 21
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ynvqg"]
+script = ExtResource("9_a60du")
+nivel = 23
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_6llvm"]
+script = ExtResource("9_a60du")
+nivel = 27
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_p8yrf"]
+script = ExtResource("9_a60du")
+nivel = 32
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_ea0yu"]
+script = ExtResource("9_a60du")
+nivel = 37
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_bfhab"]
+script = ExtResource("9_a60du")
+nivel = 49
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_v4thp"]
+script = ExtResource("9_a60du")
+nivel = 55
+moveID = 38
+
+[resource]
+script = ExtResource("10_sg0en")
+id = 234
+baseHP = 73
+baseAttack = 95
+baseDefense = 62
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 65
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 119, 157])
+categoryName = "Big Horn"
+speciesName = "Stantler"
+cryID = ExtResource("3_l3rri")
+natDexNum = 234
+height = 1.4
+weight = 71.2
+description = "Stantler's magnificent antlers were
+once traded at high prices as works of art.
+As a result, this Pokémon was hunted
+close to extinction."
+bodyColor = 5
+frontNormal = ExtResource("6_0oxvt")
+frontShiny = ExtResource("7_p36sn")
+backNormal = ExtResource("1_xu71a")
+backShiny = ExtResource("2_yvaxo")
+icon = ExtResource("8_3mgen")
+levelUpLearnset = Array[ExtResource("9_a60du")]([SubResource("Resource_jkj8d"), SubResource("Resource_88jn2"), SubResource("Resource_vqm1e"), SubResource("Resource_ltyc8"), SubResource("Resource_l5ys3"), SubResource("Resource_qkcce"), SubResource("Resource_6kbc1"), SubResource("Resource_ynvqg"), SubResource("Resource_6llvm"), SubResource("Resource_p8yrf"), SubResource("Resource_ea0yu"), SubResource("Resource_bfhab"), SubResource("Resource_v4thp")])
+evolutions = Array[ExtResource("4_jqydi")]([SubResource("Resource_laogo")])

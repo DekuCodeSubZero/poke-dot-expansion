@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcl54sd2biubu"]
+
+[ext_resource type="Texture2D" uid="uid://buleqmu3md0qg" path="res://graphics/pokemon/wartortle/back.png" id="1_expkx"]
+[ext_resource type="Texture2D" uid="uid://bjpeopxcfb8x" path="res://graphics/pokemon/wartortle/back_shiny.png" id="2_74lrr"]
+[ext_resource type="AudioStream" uid="uid://ubbo18r6dkfh" path="res://sfx/se/cries/wartortle.wav" id="3_xkao3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_57rqj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8t3h5"]
+[ext_resource type="Texture2D" uid="uid://bpoyrj2l80bs4" path="res://graphics/pokemon/wartortle/front.png" id="6_4niuu"]
+[ext_resource type="Texture2D" uid="uid://duvyncc2yiwnr" path="res://graphics/pokemon/wartortle/front_shiny.png" id="7_7cukh"]
+[ext_resource type="Texture2D" uid="uid://bfnku8fekc4m4" path="res://graphics/pokemon/wartortle/icon.png" id="8_kekmn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wvns7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bvx8w"]
+
+[sub_resource type="Resource" id="Resource_vmx25"]
+script = ExtResource("4_57rqj")
+metodo = 1
+param = 36
+especieDestino = 9
+
+[sub_resource type="Resource" id="Resource_svgwm"]
+script = ExtResource("9_wvns7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x3lyr"]
+script = ExtResource("9_wvns7")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_8p5gj"]
+script = ExtResource("9_wvns7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_3t0ob"]
+script = ExtResource("9_wvns7")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_6w6kb"]
+script = ExtResource("9_wvns7")
+nivel = 9
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_prmq1"]
+script = ExtResource("9_wvns7")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_rrvso"]
+script = ExtResource("9_wvns7")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_kg6wd"]
+script = ExtResource("9_wvns7")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_lcdds"]
+script = ExtResource("9_wvns7")
+nivel = 25
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_fgykt"]
+script = ExtResource("9_wvns7")
+nivel = 30
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_qhg4d"]
+script = ExtResource("9_wvns7")
+nivel = 35
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_vuyfn"]
+script = ExtResource("9_wvns7")
+nivel = 40
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_jseki"]
+script = ExtResource("9_wvns7")
+nivel = 45
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_87ufs"]
+script = ExtResource("9_wvns7")
+nivel = 50
+moveID = 762
+
+[resource]
+script = ExtResource("10_bvx8w")
+id = 8
+baseHP = 59
+baseAttack = 63
+baseDefense = 80
+baseSpeed = 58
+baseSpAttack = 65
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldDefense = 1
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 44])
+categoryName = "Turtle"
+speciesName = "Wartortle"
+cryID = ExtResource("3_xkao3")
+natDexNum = 8
+height = 1.0
+weight = 22.5
+description = "Its large tail is covered with rich, thick
+fur that deepens in color with age.
+The scratches on its shell are evidence
+of this Pokémon's toughness in battle."
+bodyColor = 1
+frontNormal = ExtResource("6_4niuu")
+frontShiny = ExtResource("7_7cukh")
+backNormal = ExtResource("1_expkx")
+backShiny = ExtResource("2_74lrr")
+icon = ExtResource("8_kekmn")
+levelUpLearnset = Array[ExtResource("9_wvns7")]([SubResource("Resource_svgwm"), SubResource("Resource_x3lyr"), SubResource("Resource_8p5gj"), SubResource("Resource_3t0ob"), SubResource("Resource_6w6kb"), SubResource("Resource_prmq1"), SubResource("Resource_rrvso"), SubResource("Resource_kg6wd"), SubResource("Resource_lcdds"), SubResource("Resource_fgykt"), SubResource("Resource_qhg4d"), SubResource("Resource_vuyfn"), SubResource("Resource_jseki"), SubResource("Resource_87ufs")])
+evolutions = Array[ExtResource("4_57rqj")]([SubResource("Resource_vmx25")])

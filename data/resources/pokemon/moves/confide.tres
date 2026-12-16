@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://casnjliev4tpx"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ulo51"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_q504k"]
+
+[sub_resource type="Resource" id="Resource_2gnja"]
+script = ExtResource("1_ulo51")
+moveEffect = 16
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_q504k")
+id = 590
+moveName = "Confide"
+description = "Shares a secret with the
+foe, lowering Sp. Atk."
+effect = 2
+type = 1
+category = 3
+accuracy = 0
+pp = 20
+zMoveValue = 20
+ignoresProtect = true
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_ulo51")]([SubResource("Resource_2gnja")])

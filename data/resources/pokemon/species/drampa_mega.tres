@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbaj4uqu0dvgd"]
+
+[ext_resource type="Texture2D" uid="uid://ffub1na76c48" path="res://graphics/pokemon/drampa/mega/back.png" id="1_bmtei"]
+[ext_resource type="Texture2D" uid="uid://dn8vfs3tb1fxq" path="res://graphics/pokemon/drampa/mega/back_shiny.png" id="2_wdbvp"]
+[ext_resource type="AudioStream" uid="uid://b0lg7mguecktt" path="res://sfx/se/cries/drampa_mega.wav" id="3_qka2f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4y7rl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5bw1y"]
+[ext_resource type="Texture2D" uid="uid://klbcu5e01qpg" path="res://graphics/pokemon/drampa/mega/front.png" id="6_k41sx"]
+[ext_resource type="Texture2D" uid="uid://cwipsqdh3ria0" path="res://graphics/pokemon/drampa/mega/front_shiny.png" id="7_aeiko"]
+[ext_resource type="Texture2D" uid="uid://iwwriafnd7us" path="res://graphics/pokemon/drampa/mega/icon.png" id="8_x3awh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yub62"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_50ckg"]
+
+[sub_resource type="Resource" id="Resource_jtr6e"]
+script = ExtResource("5_5bw1y")
+metodo = 14
+especieDestino = 1548
+item = 853
+
+[sub_resource type="Resource" id="Resource_nwsdm"]
+script = ExtResource("5_5bw1y")
+metodo = 5
+especieDestino = 780
+
+[sub_resource type="Resource" id="Resource_bs43k"]
+script = ExtResource("5_5bw1y")
+metodo = 7
+especieDestino = 780
+
+[sub_resource type="Resource" id="Resource_4xsk6"]
+script = ExtResource("9_yub62")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_cjt14"]
+script = ExtResource("9_yub62")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_d2vid"]
+script = ExtResource("9_yub62")
+nivel = 5
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_sa7f5"]
+script = ExtResource("9_yub62")
+nivel = 10
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_yd0oc"]
+script = ExtResource("9_yub62")
+nivel = 15
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_alp2d"]
+script = ExtResource("9_yub62")
+nivel = 20
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_5ovy6"]
+script = ExtResource("9_yub62")
+nivel = 25
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_b7cix"]
+script = ExtResource("9_yub62")
+nivel = 30
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_o8e6g"]
+script = ExtResource("9_yub62")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_soh0h"]
+script = ExtResource("9_yub62")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ig6sj"]
+script = ExtResource("9_yub62")
+nivel = 45
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_143ue"]
+script = ExtResource("9_yub62")
+nivel = 50
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_rw8nv"]
+script = ExtResource("9_yub62")
+nivel = 55
+moveID = 200
+
+[resource]
+script = ExtResource("10_50ckg")
+id = 1548
+baseHP = 78
+baseAttack = 85
+baseDefense = 110
+baseSpeed = 36
+baseSpAttack = 160
+baseSpDefense = 116
+types = Array[int]([1, 17])
+catchRate = 70
+expYield = 170
+evYieldSpAttack = 2
+itemRare = 521
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([201, 201, 201])
+categoryName = "Imposing"
+speciesName = "Drampa"
+cryID = ExtResource("3_qka2f")
+natDexNum = 780
+height = 0.3
+weight = 240.5
+description = "Drampa's cells have been
+invigorated, allowing it to regain
+its youth. It manipulates the
+atmosphere to summon storms."
+bodyColor = 4
+frontNormal = ExtResource("6_k41sx")
+frontShiny = ExtResource("7_aeiko")
+backNormal = ExtResource("1_bmtei")
+backShiny = ExtResource("2_wdbvp")
+icon = ExtResource("8_x3awh")
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_yub62")]([SubResource("Resource_4xsk6"), SubResource("Resource_cjt14"), SubResource("Resource_d2vid"), SubResource("Resource_sa7f5"), SubResource("Resource_yd0oc"), SubResource("Resource_alp2d"), SubResource("Resource_5ovy6"), SubResource("Resource_b7cix"), SubResource("Resource_o8e6g"), SubResource("Resource_soh0h"), SubResource("Resource_ig6sj"), SubResource("Resource_143ue"), SubResource("Resource_rw8nv")])
+formSpeciesIDTable = Array[int]([780, 1548])
+formChangeTable = Array[ExtResource("5_5bw1y")]([SubResource("Resource_jtr6e"), SubResource("Resource_nwsdm"), SubResource("Resource_bs43k")])
+isMegaEvolution = true

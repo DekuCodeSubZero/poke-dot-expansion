@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cgvhpc3pnrs56"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_motxp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r0j75"]
+
+[sub_resource type="Resource" id="Resource_w1dq1"]
+script = ExtResource("1_motxp")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_r0j75")
+id = 35
+moveName = "Wrap"
+description = "Wraps and squeezes the foe
+ times with vines, etc."
+type = 1
+power = 15
+accuracy = 90
+pp = 20
+makesContact = true
+ignoresKingsRock = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_motxp")]([SubResource("Resource_w1dq1")])

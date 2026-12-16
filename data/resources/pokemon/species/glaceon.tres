@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ctmobmdjdchld"]
+
+[ext_resource type="Texture2D" uid="uid://cihh7btwjo4ly" path="res://graphics/pokemon/glaceon/back.png" id="1_o8b7p"]
+[ext_resource type="Texture2D" uid="uid://bhiix587twq6w" path="res://graphics/pokemon/glaceon/back_shiny.png" id="2_kep0v"]
+[ext_resource type="AudioStream" uid="uid://bg862xnr5iiys" path="res://sfx/se/cries/glaceon.wav" id="3_0p5k0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gunde"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_htmxl"]
+[ext_resource type="Texture2D" uid="uid://mdpdhubnp80j" path="res://graphics/pokemon/glaceon/front.png" id="6_yexye"]
+[ext_resource type="Texture2D" uid="uid://cs5ou0q12wuen" path="res://graphics/pokemon/glaceon/front_shiny.png" id="7_lp1vd"]
+[ext_resource type="Texture2D" uid="uid://2vclb5mcr88x" path="res://graphics/pokemon/glaceon/icon.png" id="8_btkid"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bbik0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nuh4d"]
+
+[sub_resource type="Resource" id="Resource_4dnq1"]
+script = ExtResource("9_bbik0")
+nivel = 0
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_8eg4h"]
+script = ExtResource("9_bbik0")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_4fnku"]
+script = ExtResource("9_bbik0")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_xq368"]
+script = ExtResource("9_bbik0")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_uj6f7"]
+script = ExtResource("9_bbik0")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_t4ox0"]
+script = ExtResource("9_bbik0")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_sg4ty"]
+script = ExtResource("9_bbik0")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_kabq5"]
+script = ExtResource("9_bbik0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_arkyw"]
+script = ExtResource("9_bbik0")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_xrtxh"]
+script = ExtResource("9_bbik0")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_tly8p"]
+script = ExtResource("9_bbik0")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_qwr0x"]
+script = ExtResource("9_bbik0")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_sdj71"]
+script = ExtResource("9_bbik0")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_1ewau"]
+script = ExtResource("9_bbik0")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_u210c"]
+script = ExtResource("9_bbik0")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_4rh6q"]
+script = ExtResource("9_bbik0")
+nivel = 20
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_jo3qt"]
+script = ExtResource("9_bbik0")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_2f7si"]
+script = ExtResource("9_bbik0")
+nivel = 30
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_ylyqd"]
+script = ExtResource("9_bbik0")
+nivel = 35
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_fpuob"]
+script = ExtResource("9_bbik0")
+nivel = 40
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_ybo4r"]
+script = ExtResource("9_bbik0")
+nivel = 45
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_j4fk0"]
+script = ExtResource("9_bbik0")
+nivel = 50
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_2r8bn"]
+script = ExtResource("9_bbik0")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_nuh4d")
+id = 471
+baseHP = 65
+baseAttack = 60
+baseDefense = 110
+baseSpeed = 65
+baseSpAttack = 130
+baseSpDefense = 95
+types = Array[int]([16, 16])
+catchRate = 45
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 35
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([81, 81, 115])
+categoryName = "Fresh Snow"
+speciesName = "Glaceon"
+cryID = ExtResource("3_0p5k0")
+natDexNum = 471
+height = 0.8
+weight = 25.9
+description = "It can control its body temperature
+at will. This enables it to freeze the
+moisture in the atmosphere, creating
+flurries of diamond dust."
+bodyColor = 1
+frontNormal = ExtResource("6_yexye")
+frontShiny = ExtResource("7_lp1vd")
+backNormal = ExtResource("1_o8b7p")
+backShiny = ExtResource("2_kep0v")
+icon = ExtResource("8_btkid")
+frontPicYOffset = 10
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_bbik0")]([SubResource("Resource_4dnq1"), SubResource("Resource_8eg4h"), SubResource("Resource_4fnku"), SubResource("Resource_xq368"), SubResource("Resource_uj6f7"), SubResource("Resource_t4ox0"), SubResource("Resource_sg4ty"), SubResource("Resource_kabq5"), SubResource("Resource_arkyw"), SubResource("Resource_xrtxh"), SubResource("Resource_tly8p"), SubResource("Resource_qwr0x"), SubResource("Resource_sdj71"), SubResource("Resource_1ewau"), SubResource("Resource_u210c"), SubResource("Resource_4rh6q"), SubResource("Resource_jo3qt"), SubResource("Resource_2f7si"), SubResource("Resource_ylyqd"), SubResource("Resource_fpuob"), SubResource("Resource_ybo4r"), SubResource("Resource_j4fk0"), SubResource("Resource_2r8bn")])

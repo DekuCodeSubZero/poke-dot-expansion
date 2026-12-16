@@ -1,0 +1,66 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bswec8n4sra2k"]
+
+[ext_resource type="Texture2D" uid="uid://wyc1136bxarq" path="res://graphics/pokemon/simisage/back.png" id="1_1x5hs"]
+[ext_resource type="Texture2D" uid="uid://bepeluunuw3ra" path="res://graphics/pokemon/simisage/back_shiny.png" id="2_w8fxy"]
+[ext_resource type="AudioStream" uid="uid://tyybuuhlfd4c" path="res://sfx/se/cries/simisage.wav" id="3_8r84c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aeuql"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tdlg6"]
+[ext_resource type="Texture2D" uid="uid://dasypkkssg6p7" path="res://graphics/pokemon/simisage/front.png" id="6_30xg6"]
+[ext_resource type="Texture2D" uid="uid://clpb2v8yvfm5t" path="res://graphics/pokemon/simisage/front_shiny.png" id="7_w88kn"]
+[ext_resource type="Texture2D" uid="uid://b1aaxf5ui2asg" path="res://graphics/pokemon/simisage/icon.png" id="8_w3we5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_853fl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dfunw"]
+
+[sub_resource type="Resource" id="Resource_4t1u4"]
+script = ExtResource("9_853fl")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_oeea2"]
+script = ExtResource("9_853fl")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_nsi52"]
+script = ExtResource("9_853fl")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_xvoor"]
+script = ExtResource("9_853fl")
+moveID = 402
+
+[resource]
+script = ExtResource("10_dfunw")
+id = 512
+baseHP = 75
+baseAttack = 98
+baseDefense = 63
+baseSpeed = 101
+baseSpAttack = 98
+baseSpDefense = 63
+types = Array[int]([13, 13])
+catchRate = 75
+expYield = 174
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 0, 65])
+categoryName = "Thorn Monkey"
+speciesName = "Simisage"
+cryID = ExtResource("3_8r84c")
+natDexNum = 512
+height = 1.1
+weight = 30.5
+description = "Ill tempered, it attacks enemies by
+swinging its barbed tail around wildly.
+The leaf growing on its head is
+very bitter."
+bodyColor = 3
+frontNormal = ExtResource("6_30xg6")
+frontShiny = ExtResource("7_w88kn")
+backNormal = ExtResource("1_1x5hs")
+backShiny = ExtResource("2_w8fxy")
+icon = ExtResource("8_w3we5")
+frontPicYOffset = 1
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_853fl")]([SubResource("Resource_4t1u4"), SubResource("Resource_oeea2"), SubResource("Resource_nsi52"), SubResource("Resource_xvoor")])

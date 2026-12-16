@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcr4qsmq8wk7n"]
+
+[ext_resource type="Texture2D" uid="uid://b8oa0clt1bjjx" path="res://graphics/pokemon/dewpider/back.png" id="1_3dh38"]
+[ext_resource type="Texture2D" uid="uid://dk4o1ndqjmfli" path="res://graphics/pokemon/dewpider/back_shiny.png" id="2_xf4ub"]
+[ext_resource type="AudioStream" uid="uid://cilf6mleokb6d" path="res://sfx/se/cries/dewpider.wav" id="3_mavus"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qu7sa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ikgi4"]
+[ext_resource type="Texture2D" uid="uid://xkdi24eufbdk" path="res://graphics/pokemon/dewpider/front.png" id="6_uinet"]
+[ext_resource type="Texture2D" uid="uid://dnllfmyilu2ws" path="res://graphics/pokemon/dewpider/front_shiny.png" id="7_t0sio"]
+[ext_resource type="Texture2D" uid="uid://2sqjatcljp5h" path="res://graphics/pokemon/dewpider/icon.png" id="8_ruj4g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6yr13"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ob6yx"]
+
+[sub_resource type="Resource" id="Resource_d2f8i"]
+script = ExtResource("4_qu7sa")
+metodo = 1
+param = 22
+especieDestino = 752
+
+[sub_resource type="Resource" id="Resource_0pkyc"]
+script = ExtResource("4_qu7sa")
+especieDestino = 1485
+
+[sub_resource type="Resource" id="Resource_b8vs2"]
+script = ExtResource("9_6yr13")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7vq6x"]
+script = ExtResource("9_6yr13")
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_omyny"]
+script = ExtResource("9_6yr13")
+nivel = 4
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_nbg3g"]
+script = ExtResource("9_6yr13")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ppevw"]
+script = ExtResource("9_6yr13")
+nivel = 12
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_00kvw"]
+script = ExtResource("9_6yr13")
+nivel = 16
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_vembb"]
+script = ExtResource("9_6yr13")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_7ghyh"]
+script = ExtResource("9_6yr13")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_47iwa"]
+script = ExtResource("9_6yr13")
+nivel = 28
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_werm4"]
+script = ExtResource("9_6yr13")
+nivel = 32
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_vpvnl"]
+script = ExtResource("9_6yr13")
+nivel = 36
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_o24i4"]
+script = ExtResource("9_6yr13")
+nivel = 40
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_m0x5x"]
+script = ExtResource("9_6yr13")
+nivel = 44
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_xan2x"]
+script = ExtResource("9_6yr13")
+nivel = 48
+moveID = 243
+
+[resource]
+script = ExtResource("10_ob6yx")
+id = 751
+baseHP = 38
+baseAttack = 40
+baseDefense = 52
+baseSpeed = 27
+baseSpAttack = 40
+baseSpDefense = 72
+types = Array[int]([12, 7])
+catchRate = 200
+expYield = 54
+evYieldSpDefense = 1
+itemRare = 427
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([2, 3])
+abilities = Array[int]([199, 0, 11])
+categoryName = "Water Bubble"
+speciesName = "Dewpider"
+cryID = ExtResource("3_mavus")
+natDexNum = 751
+height = 0.3
+weight = 4.0
+description = "It crawls onto the land in search of food.
+When it comes across enemies or potential
+prey, this Pokémon smashes its
+water-bubble-covered head into them."
+bodyColor = 3
+frontNormal = ExtResource("6_uinet")
+frontShiny = ExtResource("7_t0sio")
+backNormal = ExtResource("1_3dh38")
+backShiny = ExtResource("2_xf4ub")
+icon = ExtResource("8_ruj4g")
+frontPicYOffset = 13
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_6yr13")]([SubResource("Resource_b8vs2"), SubResource("Resource_7vq6x"), SubResource("Resource_omyny"), SubResource("Resource_nbg3g"), SubResource("Resource_ppevw"), SubResource("Resource_00kvw"), SubResource("Resource_vembb"), SubResource("Resource_7ghyh"), SubResource("Resource_47iwa"), SubResource("Resource_werm4"), SubResource("Resource_vpvnl"), SubResource("Resource_o24i4"), SubResource("Resource_m0x5x"), SubResource("Resource_xan2x")])
+evolutions = Array[ExtResource("4_qu7sa")]([SubResource("Resource_d2f8i"), SubResource("Resource_0pkyc")])

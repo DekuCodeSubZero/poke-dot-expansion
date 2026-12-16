@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b038x3v4un1w0"]
+
+[ext_resource type="Texture2D" uid="uid://dey813a5ewhtb" path="res://graphics/pokemon/swoobat/back.png" id="1_g8ero"]
+[ext_resource type="Texture2D" uid="uid://d0juakodnifki" path="res://graphics/pokemon/swoobat/back_shiny.png" id="2_xnl73"]
+[ext_resource type="AudioStream" uid="uid://bx18yvpdg3yi" path="res://sfx/se/cries/swoobat.wav" id="3_jaghx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_62s60"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_61e1i"]
+[ext_resource type="Texture2D" uid="uid://ewpr7obqvq68" path="res://graphics/pokemon/swoobat/front.png" id="6_cj7jl"]
+[ext_resource type="Texture2D" uid="uid://cq6k61ok0afho" path="res://graphics/pokemon/swoobat/front_shiny.png" id="7_fn61b"]
+[ext_resource type="Texture2D" uid="uid://olbvhgkb2sbr" path="res://graphics/pokemon/swoobat/icon.png" id="8_mnibw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_61nku"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s52j6"]
+
+[sub_resource type="Resource" id="Resource_r1h8v"]
+script = ExtResource("9_61nku")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_dg4ye"]
+script = ExtResource("9_61nku")
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_eq84e"]
+script = ExtResource("9_61nku")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_2w8fm"]
+script = ExtResource("9_61nku")
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_s04vv"]
+script = ExtResource("9_61nku")
+nivel = 15
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_ub8w1"]
+script = ExtResource("9_61nku")
+nivel = 20
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_ajrh3"]
+script = ExtResource("9_61nku")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_puasi"]
+script = ExtResource("9_61nku")
+nivel = 30
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_484s5"]
+script = ExtResource("9_61nku")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_8uy4m"]
+script = ExtResource("9_61nku")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_ywnfd"]
+script = ExtResource("9_61nku")
+nivel = 45
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_lwv5a"]
+script = ExtResource("9_61nku")
+nivel = 50
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_hdwj7"]
+script = ExtResource("9_61nku")
+nivel = 55
+moveID = 493
+
+[resource]
+script = ExtResource("10_s52j6")
+id = 528
+baseHP = 67
+baseAttack = 57
+baseDefense = 55
+baseSpeed = 114
+baseSpAttack = 77
+baseSpDefense = 55
+types = Array[int]([15, 3])
+catchRate = 45
+expYield = 149
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 4])
+abilities = Array[int]([109, 103, 86])
+categoryName = "Courting"
+speciesName = "Swoobat"
+cryID = ExtResource("3_jaghx")
+natDexNum = 528
+height = 0.9
+weight = 10.5
+description = "Anyone who comes into contact with
+the ultrasonic waves emitted by a
+courting male experiences a positive
+mood shift."
+bodyColor = 1
+frontNormal = ExtResource("6_cj7jl")
+frontShiny = ExtResource("7_fn61b")
+backNormal = ExtResource("1_g8ero")
+backShiny = ExtResource("2_xnl73")
+icon = ExtResource("8_mnibw")
+frontPicYOffset = 4
+backPicYOffset = 7
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_61nku")]([SubResource("Resource_r1h8v"), SubResource("Resource_dg4ye"), SubResource("Resource_eq84e"), SubResource("Resource_2w8fm"), SubResource("Resource_s04vv"), SubResource("Resource_ub8w1"), SubResource("Resource_ajrh3"), SubResource("Resource_puasi"), SubResource("Resource_484s5"), SubResource("Resource_8uy4m"), SubResource("Resource_ywnfd"), SubResource("Resource_lwv5a"), SubResource("Resource_hdwj7")])

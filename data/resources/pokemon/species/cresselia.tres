@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://brgldplaysroh"]
+
+[ext_resource type="Texture2D" uid="uid://ovneok5ugsuj" path="res://graphics/pokemon/cresselia/back.png" id="1_5682j"]
+[ext_resource type="Texture2D" uid="uid://nkae64clu31o" path="res://graphics/pokemon/cresselia/back_shiny.png" id="2_qwq71"]
+[ext_resource type="AudioStream" uid="uid://dgwwbyn0yvxdj" path="res://sfx/se/cries/cresselia.wav" id="3_253p2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xr6wo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1yc34"]
+[ext_resource type="Texture2D" uid="uid://dybvhqxj72fgb" path="res://graphics/pokemon/cresselia/front.png" id="6_uyblm"]
+[ext_resource type="Texture2D" uid="uid://bf1uma0gx0yyn" path="res://graphics/pokemon/cresselia/front_shiny.png" id="7_s3gni"]
+[ext_resource type="Texture2D" uid="uid://dafapybpwtkvq" path="res://graphics/pokemon/cresselia/icon.png" id="8_qna73"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lospc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6wmlv"]
+
+[sub_resource type="Resource" id="Resource_jixib"]
+script = ExtResource("9_lospc")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_7rftk"]
+script = ExtResource("9_lospc")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_c5o6f"]
+script = ExtResource("9_lospc")
+nivel = 6
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_we8k4"]
+script = ExtResource("9_lospc")
+nivel = 12
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_yq1pm"]
+script = ExtResource("9_lospc")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_kh0pe"]
+script = ExtResource("9_lospc")
+nivel = 24
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_fs4t0"]
+script = ExtResource("9_lospc")
+nivel = 30
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_kdy6e"]
+script = ExtResource("9_lospc")
+nivel = 36
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_yhs5y"]
+script = ExtResource("9_lospc")
+nivel = 42
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_ngpay"]
+script = ExtResource("9_lospc")
+nivel = 48
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_vdrqe"]
+script = ExtResource("9_lospc")
+nivel = 54
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_bun0x"]
+script = ExtResource("9_lospc")
+nivel = 60
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_cm56b"]
+script = ExtResource("9_lospc")
+nivel = 66
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_757bk"]
+script = ExtResource("9_lospc")
+nivel = 72
+moveID = 461
+
+[sub_resource type="Resource" id="Resource_8286k"]
+script = ExtResource("9_lospc")
+nivel = 72
+moveID = 777
+
+[resource]
+script = ExtResource("10_6wmlv")
+id = 488
+baseHP = 120
+baseAttack = 70
+baseSpeed = 85
+baseSpAttack = 75
+types = Array[int]([15, 15])
+catchRate = 3
+expYield = 290
+evYieldSpDefense = 3
+genderRatio = 254
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Lunar"
+speciesName = "Cresselia"
+cryID = ExtResource("3_253p2")
+natDexNum = 488
+height = 1.5
+weight = 85.6
+description = "Those who sleep holding one of
+Cresselia's feathers are assured of
+joyful dreams. It is said to represent
+the crescent moon."
+bodyColor = 2
+frontNormal = ExtResource("6_uyblm")
+frontShiny = ExtResource("7_s3gni")
+backNormal = ExtResource("1_5682j")
+backShiny = ExtResource("2_qwq71")
+icon = ExtResource("8_qna73")
+frontPicYOffset = 2
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_lospc")]([SubResource("Resource_jixib"), SubResource("Resource_7rftk"), SubResource("Resource_c5o6f"), SubResource("Resource_we8k4"), SubResource("Resource_yq1pm"), SubResource("Resource_kh0pe"), SubResource("Resource_fs4t0"), SubResource("Resource_kdy6e"), SubResource("Resource_yhs5y"), SubResource("Resource_ngpay"), SubResource("Resource_vdrqe"), SubResource("Resource_bun0x"), SubResource("Resource_cm56b"), SubResource("Resource_757bk"), SubResource("Resource_8286k")])
+isSubLegendary = true

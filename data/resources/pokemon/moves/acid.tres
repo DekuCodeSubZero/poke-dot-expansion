@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bohuxb874ipmq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ha6yx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_md1yj"]
+
+[sub_resource type="Resource" id="Resource_dyafs"]
+script = ExtResource("1_ha6yx")
+moveEffect = 16
+chance = 10
+stageDef = -1
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_md1yj")
+id = 51
+moveName = "Acid"
+description = "Sprays a hide-melting acid.
+May lower Sp. Def."
+type = 4
+category = 2
+power = 40
+target = 4
+pp = 30
+additionalEffects = Array[ExtResource("1_ha6yx")]([SubResource("Resource_dyafs")])

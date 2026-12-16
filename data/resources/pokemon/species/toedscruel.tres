@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cylybgbeqmyur"]
+
+[ext_resource type="Texture2D" uid="uid://cnvbn0ti4thi5" path="res://graphics/pokemon/toedscruel/back.png" id="1_kjmc1"]
+[ext_resource type="Texture2D" uid="uid://bbqn37rvt4mh" path="res://graphics/pokemon/toedscruel/back_shiny.png" id="2_lwowi"]
+[ext_resource type="AudioStream" uid="uid://d1mud4g4b4vso" path="res://sfx/se/cries/toedscruel.wav" id="3_evnvw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_egv6v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qqtol"]
+[ext_resource type="Texture2D" uid="uid://dm3hurlu8n8by" path="res://graphics/pokemon/toedscruel/front.png" id="6_mq6c4"]
+[ext_resource type="Texture2D" uid="uid://bha1dkfksarvx" path="res://graphics/pokemon/toedscruel/front_shiny.png" id="7_d57r1"]
+[ext_resource type="Texture2D" uid="uid://c5rrsgtcvk7dl" path="res://graphics/pokemon/toedscruel/icon.png" id="8_yucve"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vmcoo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fwpnd"]
+
+[sub_resource type="Resource" id="Resource_2cpnl"]
+script = ExtResource("9_vmcoo")
+moveID = 513
+
+[sub_resource type="Resource" id="Resource_g6p7j"]
+script = ExtResource("9_vmcoo")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_wkcib"]
+script = ExtResource("9_vmcoo")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_83l0v"]
+script = ExtResource("9_vmcoo")
+nivel = 4
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_jwimq"]
+script = ExtResource("9_vmcoo")
+nivel = 8
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_bo4pm"]
+script = ExtResource("9_vmcoo")
+nivel = 8
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_4dv4x"]
+script = ExtResource("9_vmcoo")
+nivel = 12
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_0qhce"]
+script = ExtResource("9_vmcoo")
+nivel = 15
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_y4i34"]
+script = ExtResource("9_vmcoo")
+nivel = 16
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_jev4k"]
+script = ExtResource("9_vmcoo")
+nivel = 20
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ovqgp"]
+script = ExtResource("9_vmcoo")
+nivel = 24
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_4n3lh"]
+script = ExtResource("9_vmcoo")
+nivel = 28
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_v284c"]
+script = ExtResource("9_vmcoo")
+nivel = 34
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_u1jeg"]
+script = ExtResource("9_vmcoo")
+nivel = 40
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_eaiyy"]
+script = ExtResource("9_vmcoo")
+nivel = 44
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_n4d10"]
+script = ExtResource("9_vmcoo")
+nivel = 48
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_gox0g"]
+script = ExtResource("9_vmcoo")
+nivel = 54
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_b0b2d"]
+script = ExtResource("9_vmcoo")
+nivel = 58
+moveID = 438
+
+[resource]
+script = ExtResource("10_fwpnd")
+id = 1337
+baseHP = 80
+baseAttack = 70
+baseDefense = 65
+baseSpeed = 100
+baseSpAttack = 80
+baseSpDefense = 120
+types = Array[int]([5, 13])
+catchRate = 90
+expYield = 180
+evYieldSpDefense = 2
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([298, 0, 0])
+categoryName = "Woodear"
+speciesName = "Toedscruel"
+cryID = ExtResource("3_evnvw")
+natDexNum = 1337
+height = 1.9
+weight = 58.0
+description = "These Pokémon gather into groups
+and form colonies deep within
+forests. They absolutely hate it when
+strangers approach."
+bodyColor = 4
+frontNormal = ExtResource("6_mq6c4")
+frontShiny = ExtResource("7_d57r1")
+backNormal = ExtResource("1_kjmc1")
+backShiny = ExtResource("2_lwowi")
+icon = ExtResource("8_yucve")
+frontPicYOffset = 2
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_vmcoo")]([SubResource("Resource_2cpnl"), SubResource("Resource_g6p7j"), SubResource("Resource_wkcib"), SubResource("Resource_83l0v"), SubResource("Resource_jwimq"), SubResource("Resource_bo4pm"), SubResource("Resource_4dv4x"), SubResource("Resource_0qhce"), SubResource("Resource_y4i34"), SubResource("Resource_jev4k"), SubResource("Resource_ovqgp"), SubResource("Resource_4n3lh"), SubResource("Resource_v284c"), SubResource("Resource_u1jeg"), SubResource("Resource_eaiyy"), SubResource("Resource_n4d10"), SubResource("Resource_gox0g"), SubResource("Resource_b0b2d")])

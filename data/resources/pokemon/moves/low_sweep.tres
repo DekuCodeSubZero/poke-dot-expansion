@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cobkqxndfiy0j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jcag1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7050i"]
+
+[sub_resource type="Resource" id="Resource_3vggi"]
+script = ExtResource("1_jcag1")
+moveEffect = 16
+chance = 100
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_7050i")
+id = 490
+moveName = "Low Sweep"
+description = "Attacks the foe's legs
+lowering its Speed."
+type = 2
+power = 65
+pp = 20
+makesContact = true
+additionalEffects = Array[ExtResource("1_jcag1")]([SubResource("Resource_3vggi")])

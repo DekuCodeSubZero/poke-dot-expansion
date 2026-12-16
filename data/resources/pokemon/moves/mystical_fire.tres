@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://27jxt81wuvto"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_80v75"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xg8hc"]
+
+[sub_resource type="Resource" id="Resource_pgmob"]
+script = ExtResource("1_80v75")
+moveEffect = 16
+chance = 100
+stageSpAtk = -1
+
+[resource]
+script = ExtResource("2_xg8hc")
+id = 595
+moveName = "Mystical Fire"
+description = "Breathes a special, hot
+fire. Lowers Sp. Atk."
+type = 11
+category = 2
+power = 75
+pp = 10
+additionalEffects = Array[ExtResource("1_80v75")]([SubResource("Resource_pgmob")])

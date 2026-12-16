@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ch6v2f2rocwwn"]
+
+[ext_resource type="Texture2D" uid="uid://sm5ljrql6rdy" path="res://graphics/pokemon/shaymin/back.png" id="1_hvbuc"]
+[ext_resource type="Texture2D" uid="uid://brxljreo3fktb" path="res://graphics/pokemon/shaymin/back_shiny.png" id="2_mlm0h"]
+[ext_resource type="AudioStream" uid="uid://ctbnu8n8dd0pf" path="res://sfx/se/cries/shaymin_land.wav" id="3_7mp28"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4weri"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jl10y"]
+[ext_resource type="Texture2D" uid="uid://bjr0o5y2sne4r" path="res://graphics/pokemon/shaymin/front.png" id="6_w7ykv"]
+[ext_resource type="Texture2D" uid="uid://n0otsptb4kin" path="res://graphics/pokemon/shaymin/front_shiny.png" id="7_g230k"]
+[ext_resource type="Texture2D" uid="uid://t0d3t3wpspb3" path="res://graphics/pokemon/shaymin/icon.png" id="8_dlxfo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k1id8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hkls6"]
+
+[sub_resource type="Resource" id="Resource_7vjdl"]
+script = ExtResource("5_jl10y")
+metodo = 2
+especieDestino = 1072
+item = 695
+
+[sub_resource type="Resource" id="Resource_uekn1"]
+script = ExtResource("5_jl10y")
+metodo = 4
+especieDestino = 492
+
+[sub_resource type="Resource" id="Resource_dkobw"]
+script = ExtResource("5_jl10y")
+metodo = 21
+especieDestino = 492
+
+[sub_resource type="Resource" id="Resource_7eq3c"]
+script = ExtResource("5_jl10y")
+metodo = 23
+especieDestino = 492
+
+[sub_resource type="Resource" id="Resource_5m3ry"]
+script = ExtResource("9_k1id8")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_8g0a1"]
+script = ExtResource("9_k1id8")
+nivel = 10
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_as7vq"]
+script = ExtResource("9_k1id8")
+nivel = 19
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_3eb6i"]
+script = ExtResource("9_k1id8")
+nivel = 28
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_lodfm"]
+script = ExtResource("9_k1id8")
+nivel = 37
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_pbtoh"]
+script = ExtResource("9_k1id8")
+nivel = 46
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_52yfo"]
+script = ExtResource("9_k1id8")
+nivel = 55
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_urkky"]
+script = ExtResource("9_k1id8")
+nivel = 64
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_dfjnx"]
+script = ExtResource("9_k1id8")
+nivel = 73
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_i5f8o"]
+script = ExtResource("9_k1id8")
+nivel = 82
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_3lkcv"]
+script = ExtResource("9_k1id8")
+nivel = 91
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_t7gbm"]
+script = ExtResource("9_k1id8")
+nivel = 100
+moveID = 465
+
+[resource]
+script = ExtResource("10_hkls6")
+id = 492
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldHP = 3
+itemCommon = 522
+itemRare = 522
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([30, 0, 0])
+categoryName = "Gratitude"
+speciesName = "Shaymin"
+cryID = ExtResource("3_7mp28")
+natDexNum = 492
+height = 0.2
+weight = 2.1
+description = "The flowers all over its body bloom if it is
+lovingly hugged and senses gratitude. It
+dissolves toxins in the air to transform
+ruined land into a lush field of flowers."
+bodyColor = 3
+frontNormal = ExtResource("6_w7ykv")
+frontShiny = ExtResource("7_g230k")
+backNormal = ExtResource("1_hvbuc")
+backShiny = ExtResource("2_mlm0h")
+icon = ExtResource("8_dlxfo")
+frontPicYOffset = 16
+backPicYOffset = 15
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_k1id8")]([SubResource("Resource_5m3ry"), SubResource("Resource_8g0a1"), SubResource("Resource_as7vq"), SubResource("Resource_3eb6i"), SubResource("Resource_lodfm"), SubResource("Resource_pbtoh"), SubResource("Resource_52yfo"), SubResource("Resource_urkky"), SubResource("Resource_dfjnx"), SubResource("Resource_i5f8o"), SubResource("Resource_3lkcv"), SubResource("Resource_t7gbm")])
+formSpeciesIDTable = Array[int]([492, 1072])
+formChangeTable = Array[ExtResource("5_jl10y")]([SubResource("Resource_7vjdl"), SubResource("Resource_uekn1"), SubResource("Resource_dkobw"), SubResource("Resource_7eq3c")])
+isMythical = true
+isFrontierBanned = true

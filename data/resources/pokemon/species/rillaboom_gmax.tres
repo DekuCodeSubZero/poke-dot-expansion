@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7vq8w2jggn5b"]
+
+[ext_resource type="Texture2D" uid="uid://d1dxu8gytrpa" path="res://graphics/pokemon/rillaboom/gmax/back.png" id="1_g487g"]
+[ext_resource type="Texture2D" uid="uid://caaphs1scm4mp" path="res://graphics/pokemon/rillaboom/gmax/back_shiny.png" id="2_v026g"]
+[ext_resource type="AudioStream" uid="uid://wfd6b3fql7dx" path="res://sfx/se/cries/rillaboom.wav" id="3_m7t5w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qlj8e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bag8c"]
+[ext_resource type="Texture2D" uid="uid://cwpmqh36mcrlg" path="res://graphics/pokemon/rillaboom/gmax/front.png" id="6_p12vr"]
+[ext_resource type="Texture2D" uid="uid://bmgp84jfql4ar" path="res://graphics/pokemon/rillaboom/gmax/front_shiny.png" id="7_855id"]
+[ext_resource type="Texture2D" uid="uid://cfbc80mdv0jfb" path="res://graphics/pokemon/rillaboom/gmax/icon.png" id="8_f061l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qlvte"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6dodl"]
+
+[sub_resource type="Resource" id="Resource_t7w52"]
+script = ExtResource("5_bag8c")
+metodo = 20
+especieDestino = 1503
+
+[sub_resource type="Resource" id="Resource_pigoe"]
+script = ExtResource("5_bag8c")
+metodo = 5
+especieDestino = 812
+
+[sub_resource type="Resource" id="Resource_qtjq3"]
+script = ExtResource("5_bag8c")
+metodo = 7
+especieDestino = 812
+
+[sub_resource type="Resource" id="Resource_vm8ie"]
+script = ExtResource("9_qlvte")
+nivel = 0
+moveID = 706
+
+[sub_resource type="Resource" id="Resource_tvwe1"]
+script = ExtResource("9_qlvte")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_2lw55"]
+script = ExtResource("9_qlvte")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_cecmf"]
+script = ExtResource("9_qlvte")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_qbgd6"]
+script = ExtResource("9_qlvte")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_vcui5"]
+script = ExtResource("9_qlvte")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_fpx2g"]
+script = ExtResource("9_qlvte")
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_7uckg"]
+script = ExtResource("9_qlvte")
+moveID = 713
+
+[sub_resource type="Resource" id="Resource_336uy"]
+script = ExtResource("9_qlvte")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_7hk31"]
+script = ExtResource("9_qlvte")
+nivel = 19
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_6huey"]
+script = ExtResource("9_qlvte")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_hlob6"]
+script = ExtResource("9_qlvte")
+nivel = 30
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_ish1y"]
+script = ExtResource("9_qlvte")
+nivel = 38
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_kbodo"]
+script = ExtResource("9_qlvte")
+nivel = 46
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_etu18"]
+script = ExtResource("9_qlvte")
+nivel = 54
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_sf0dh"]
+script = ExtResource("9_qlvte")
+nivel = 62
+moveID = 586
+
+[resource]
+script = ExtResource("10_6dodl")
+id = 1503
+baseHP = 100
+baseAttack = 125
+baseDefense = 90
+baseSpeed = 85
+baseSpAttack = 60
+baseSpDefense = 70
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 265
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 229])
+categoryName = "Drummer"
+speciesName = "Rillaboom"
+cryID = ExtResource("3_m7t5w")
+natDexNum = 812
+height = 28.0
+description = "Rillaboom has become one with its
+forest of drums and continues to lay
+down beats that shake all of Galar."
+bodyColor = 3
+frontNormal = ExtResource("6_p12vr")
+frontShiny = ExtResource("7_855id")
+backNormal = ExtResource("1_g487g")
+backShiny = ExtResource("2_v026g")
+icon = ExtResource("8_f061l")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_qlvte")]([SubResource("Resource_vm8ie"), SubResource("Resource_tvwe1"), SubResource("Resource_2lw55"), SubResource("Resource_cecmf"), SubResource("Resource_qbgd6"), SubResource("Resource_vcui5"), SubResource("Resource_fpx2g"), SubResource("Resource_7uckg"), SubResource("Resource_336uy"), SubResource("Resource_7hk31"), SubResource("Resource_6huey"), SubResource("Resource_hlob6"), SubResource("Resource_ish1y"), SubResource("Resource_kbodo"), SubResource("Resource_etu18"), SubResource("Resource_sf0dh")])
+formSpeciesIDTable = Array[int]([812, 1503])
+formChangeTable = Array[ExtResource("5_bag8c")]([SubResource("Resource_t7w52"), SubResource("Resource_pigoe"), SubResource("Resource_qtjq3")])
+isGigantamax = true

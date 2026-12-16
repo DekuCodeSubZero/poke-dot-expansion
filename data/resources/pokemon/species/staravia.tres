@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3qxt7i4l7sjb"]
+
+[ext_resource type="Texture2D" uid="uid://dsecgn6qtjxec" path="res://graphics/pokemon/staravia/back.png" id="1_ysey3"]
+[ext_resource type="Texture2D" uid="uid://bvcexx3lkdnf" path="res://graphics/pokemon/staravia/back_shiny.png" id="2_v0h77"]
+[ext_resource type="AudioStream" uid="uid://b1sjdy67qy68q" path="res://sfx/se/cries/staravia.wav" id="3_pxw8q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2dyl0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fmmdn"]
+[ext_resource type="Texture2D" uid="uid://cekusovy1idf5" path="res://graphics/pokemon/staravia/front.png" id="6_uaplh"]
+[ext_resource type="Texture2D" uid="uid://6psg7u4spm0e" path="res://graphics/pokemon/staravia/front_shiny.png" id="7_hq7rb"]
+[ext_resource type="Texture2D" uid="uid://b52414r15l60q" path="res://graphics/pokemon/staravia/icon.png" id="8_gu4s5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5mbgv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f1wxi"]
+
+[sub_resource type="Resource" id="Resource_b4ydq"]
+script = ExtResource("4_2dyl0")
+metodo = 1
+param = 34
+especieDestino = 398
+
+[sub_resource type="Resource" id="Resource_vx26r"]
+script = ExtResource("9_5mbgv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4ey7v"]
+script = ExtResource("9_5mbgv")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_wh2qr"]
+script = ExtResource("9_5mbgv")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_8uqwn"]
+script = ExtResource("9_5mbgv")
+nivel = 9
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_t5ahu"]
+script = ExtResource("9_5mbgv")
+nivel = 13
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_02f5h"]
+script = ExtResource("9_5mbgv")
+nivel = 18
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_kvm7t"]
+script = ExtResource("9_5mbgv")
+nivel = 23
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_pfkot"]
+script = ExtResource("9_5mbgv")
+nivel = 28
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_oyyhn"]
+script = ExtResource("9_5mbgv")
+nivel = 33
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_m7qfr"]
+script = ExtResource("9_5mbgv")
+nivel = 38
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_us2jn"]
+script = ExtResource("9_5mbgv")
+nivel = 43
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_2jy0f"]
+script = ExtResource("9_5mbgv")
+nivel = 48
+moveID = 515
+
+[resource]
+script = ExtResource("10_f1wxi")
+id = 397
+baseHP = 55
+baseAttack = 75
+baseDefense = 50
+baseSpeed = 80
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([1, 3])
+catchRate = 120
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([22, 0, 120])
+categoryName = "Starling"
+speciesName = "Staravia"
+cryID = ExtResource("3_pxw8q")
+natDexNum = 397
+height = 0.6
+weight = 15.5
+description = "Recognizing their own weakness, they
+maintain huge flocks. Fierce scuffles
+break out between various flocks.
+When alone, a Staravia cries noisily."
+bodyColor = 5
+frontNormal = ExtResource("6_uaplh")
+frontShiny = ExtResource("7_hq7rb")
+backNormal = ExtResource("1_ysey3")
+backShiny = ExtResource("2_v0h77")
+icon = ExtResource("8_gu4s5")
+frontPicYOffset = 8
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_5mbgv")]([SubResource("Resource_vx26r"), SubResource("Resource_4ey7v"), SubResource("Resource_wh2qr"), SubResource("Resource_8uqwn"), SubResource("Resource_t5ahu"), SubResource("Resource_02f5h"), SubResource("Resource_kvm7t"), SubResource("Resource_pfkot"), SubResource("Resource_oyyhn"), SubResource("Resource_m7qfr"), SubResource("Resource_us2jn"), SubResource("Resource_2jy0f")])
+evolutions = Array[ExtResource("4_2dyl0")]([SubResource("Resource_b4ydq")])

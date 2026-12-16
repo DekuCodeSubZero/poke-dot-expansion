@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cunenwtnkgm4j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4wbjc"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bnffb"]
+
+[sub_resource type="Resource" id="Resource_nt8aa"]
+script = ExtResource("1_4wbjc")
+moveEffect = 128
+
+[resource]
+script = ExtResource("2_bnffb")
+id = 227
+moveName = "Encore"
+description = "Makes the foe repeat its
+last move over 3 turns."
+effect = 41
+type = 1
+category = 3
+zMoveValue = 14
+magicCoatAffected = true
+ignoresSubstitute = true
+encoreBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_4wbjc")]([SubResource("Resource_nt8aa")])

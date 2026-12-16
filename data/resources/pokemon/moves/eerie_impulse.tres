@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b0nsjer5tg0h5"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_atlb4"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jxd80"]
+
+[sub_resource type="Resource" id="Resource_b4u3v"]
+script = ExtResource("1_atlb4")
+moveEffect = 16
+stageSpAtk = 2
+
+[resource]
+script = ExtResource("2_jxd80")
+id = 598
+moveName = "Eerie Impulse"
+description = "Exposes the foe to a pulse
+that harshly cuts Sp. Atk."
+effect = 2
+type = 14
+category = 3
+pp = 15
+zMoveValue = 20
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_atlb4")]([SubResource("Resource_b4u3v")])

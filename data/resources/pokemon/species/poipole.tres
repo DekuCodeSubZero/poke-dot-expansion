@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c7qx3ao1q85le"]
+
+[ext_resource type="Texture2D" uid="uid://benxmu6p20fsq" path="res://graphics/pokemon/poipole/back.png" id="1_ctxo6"]
+[ext_resource type="Texture2D" uid="uid://da23fna8i20gh" path="res://graphics/pokemon/poipole/back_shiny.png" id="2_o4myt"]
+[ext_resource type="AudioStream" uid="uid://m6tgwrl43jk5" path="res://sfx/se/cries/poipole.wav" id="3_ts8m3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_42hbj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3wph7"]
+[ext_resource type="Texture2D" uid="uid://b2y3cp0pm7hns" path="res://graphics/pokemon/poipole/front.png" id="6_fywxm"]
+[ext_resource type="Texture2D" uid="uid://53p750ajtast" path="res://graphics/pokemon/poipole/front_shiny.png" id="7_styok"]
+[ext_resource type="Texture2D" uid="uid://bent5naa7fbvv" path="res://graphics/pokemon/poipole/icon.png" id="8_olihe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g2w3a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_12356"]
+
+[sub_resource type="Resource" id="Resource_de7i6"]
+script = ExtResource("4_42hbj")
+metodo = 1
+especieDestino = 804
+
+[sub_resource type="Resource" id="Resource_rcv3m"]
+script = ExtResource("9_g2w3a")
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_7jbac"]
+script = ExtResource("9_g2w3a")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_pjcmp"]
+script = ExtResource("9_g2w3a")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4a64d"]
+script = ExtResource("9_g2w3a")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_3c6l8"]
+script = ExtResource("9_g2w3a")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_csv7e"]
+script = ExtResource("9_g2w3a")
+nivel = 7
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_e1tka"]
+script = ExtResource("9_g2w3a")
+nivel = 14
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_dccs6"]
+script = ExtResource("9_g2w3a")
+nivel = 21
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_g663m"]
+script = ExtResource("9_g2w3a")
+nivel = 28
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_l85ug"]
+script = ExtResource("9_g2w3a")
+nivel = 35
+moveID = 599
+
+[sub_resource type="Resource" id="Resource_qg5ur"]
+script = ExtResource("9_g2w3a")
+nivel = 42
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_6fla1"]
+script = ExtResource("9_g2w3a")
+nivel = 49
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_eg018"]
+script = ExtResource("9_g2w3a")
+nivel = 56
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_5h0xg"]
+script = ExtResource("9_g2w3a")
+nivel = 63
+moveID = 92
+
+[resource]
+script = ExtResource("10_12356")
+id = 803
+baseHP = 67
+baseAttack = 73
+baseDefense = 67
+baseSpeed = 73
+baseSpAttack = 73
+baseSpDefense = 67
+types = Array[int]([4, 4])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Poison Pin"
+speciesName = "Poipole"
+cryID = ExtResource("3_ts8m3")
+natDexNum = 803
+height = 0.6
+weight = 1.8
+description = "This Ultra Beast is well enough
+liked to be chosen as a
+first partner in its own world."
+bodyColor = 6
+frontNormal = ExtResource("6_fywxm")
+frontShiny = ExtResource("7_styok")
+backNormal = ExtResource("1_ctxo6")
+backShiny = ExtResource("2_o4myt")
+icon = ExtResource("8_olihe")
+frontPicYOffset = 8
+backPicYOffset = 6
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_g2w3a")]([SubResource("Resource_rcv3m"), SubResource("Resource_7jbac"), SubResource("Resource_pjcmp"), SubResource("Resource_4a64d"), SubResource("Resource_3c6l8"), SubResource("Resource_csv7e"), SubResource("Resource_e1tka"), SubResource("Resource_dccs6"), SubResource("Resource_g663m"), SubResource("Resource_l85ug"), SubResource("Resource_qg5ur"), SubResource("Resource_6fla1"), SubResource("Resource_eg018"), SubResource("Resource_5h0xg")])
+evolutions = Array[ExtResource("4_42hbj")]([SubResource("Resource_de7i6")])
+isUltraBeast = true

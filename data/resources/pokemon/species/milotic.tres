@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cp27mgb0xuduo"]
+
+[ext_resource type="Texture2D" uid="uid://cwjoerdqiycpt" path="res://graphics/pokemon/milotic/back.png" id="1_k4nhk"]
+[ext_resource type="Texture2D" uid="uid://cdtfbo7kapfyc" path="res://graphics/pokemon/milotic/back_shiny.png" id="2_71dtw"]
+[ext_resource type="AudioStream" uid="uid://dk1lkkoga1ix2" path="res://sfx/se/cries/milotic.wav" id="3_t1aea"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m6wij"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x2tkk"]
+[ext_resource type="Texture2D" uid="uid://d22r8wo3mq57v" path="res://graphics/pokemon/milotic/front.png" id="6_maxoq"]
+[ext_resource type="Texture2D" uid="uid://b8pmmyraor1i1" path="res://graphics/pokemon/milotic/front_shiny.png" id="7_mkalf"]
+[ext_resource type="Texture2D" uid="uid://bplm0qedinie0" path="res://graphics/pokemon/milotic/icon.png" id="8_6npkv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_aeq7c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_amao8"]
+
+[sub_resource type="Resource" id="Resource_lv12s"]
+script = ExtResource("9_aeq7c")
+nivel = 0
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_pti5m"]
+script = ExtResource("9_aeq7c")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_8fpy4"]
+script = ExtResource("9_aeq7c")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_fl1ol"]
+script = ExtResource("9_aeq7c")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_bplfr"]
+script = ExtResource("9_aeq7c")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_8hitj"]
+script = ExtResource("9_aeq7c")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_jh6ic"]
+script = ExtResource("9_aeq7c")
+nivel = 4
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_7pu3u"]
+script = ExtResource("9_aeq7c")
+nivel = 8
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_mi3n4"]
+script = ExtResource("9_aeq7c")
+nivel = 12
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_m3pao"]
+script = ExtResource("9_aeq7c")
+nivel = 16
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_6f31l"]
+script = ExtResource("9_aeq7c")
+nivel = 20
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_gvlhn"]
+script = ExtResource("9_aeq7c")
+nivel = 24
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_p2lub"]
+script = ExtResource("9_aeq7c")
+nivel = 28
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_1fl00"]
+script = ExtResource("9_aeq7c")
+nivel = 32
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_txhem"]
+script = ExtResource("9_aeq7c")
+nivel = 36
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_cmfwo"]
+script = ExtResource("9_aeq7c")
+nivel = 40
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_201jk"]
+script = ExtResource("9_aeq7c")
+nivel = 44
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_s2da3"]
+script = ExtResource("9_aeq7c")
+nivel = 48
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_cbn0y"]
+script = ExtResource("9_aeq7c")
+nivel = 52
+moveID = 56
+
+[resource]
+script = ExtResource("10_amao8")
+id = 350
+baseHP = 95
+baseAttack = 60
+baseDefense = 79
+baseSpeed = 81
+baseSpAttack = 100
+baseSpDefense = 125
+types = Array[int]([12, 12])
+catchRate = 60
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([63, 172, 56])
+categoryName = "Tender"
+speciesName = "Milotic"
+cryID = ExtResource("3_t1aea")
+natDexNum = 350
+height = 6.2
+weight = 162.0
+description = "It is said to live at the bottom of
+large lakes. Considered to be the most
+beautiful of all Pokémon, it has been
+depicted in paintings and statues."
+bodyColor = 9
+frontNormal = ExtResource("6_maxoq")
+frontShiny = ExtResource("7_mkalf")
+backNormal = ExtResource("1_k4nhk")
+backShiny = ExtResource("2_71dtw")
+icon = ExtResource("8_6npkv")
+levelUpLearnset = Array[ExtResource("9_aeq7c")]([SubResource("Resource_lv12s"), SubResource("Resource_pti5m"), SubResource("Resource_8fpy4"), SubResource("Resource_fl1ol"), SubResource("Resource_bplfr"), SubResource("Resource_8hitj"), SubResource("Resource_jh6ic"), SubResource("Resource_7pu3u"), SubResource("Resource_mi3n4"), SubResource("Resource_m3pao"), SubResource("Resource_6f31l"), SubResource("Resource_gvlhn"), SubResource("Resource_p2lub"), SubResource("Resource_1fl00"), SubResource("Resource_txhem"), SubResource("Resource_cmfwo"), SubResource("Resource_201jk"), SubResource("Resource_s2da3"), SubResource("Resource_cbn0y")])

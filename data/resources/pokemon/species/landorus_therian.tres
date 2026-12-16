@@ -1,0 +1,146 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hfaluh1lxy8j"]
+
+[ext_resource type="Texture2D" uid="uid://byuw4lq2ohxen" path="res://graphics/pokemon/landorus/therian/back.png" id="1_wgvl5"]
+[ext_resource type="Texture2D" uid="uid://cxbkpni5g0buv" path="res://graphics/pokemon/landorus/therian/back_shiny.png" id="2_bxesd"]
+[ext_resource type="AudioStream" uid="uid://gdbk6241m2k5" path="res://sfx/se/cries/landorus_therian.wav" id="3_dhth1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g24lj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nfh4r"]
+[ext_resource type="Texture2D" uid="uid://b7y7rcrh3vrst" path="res://graphics/pokemon/landorus/therian/front.png" id="6_n5f0q"]
+[ext_resource type="Texture2D" uid="uid://d1afpgrxu4vg" path="res://graphics/pokemon/landorus/therian/front_shiny.png" id="7_drw8h"]
+[ext_resource type="Texture2D" uid="uid://hxtlpf86u7he" path="res://graphics/pokemon/landorus/therian/icon.png" id="8_3ooih"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x2jnv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dy55w"]
+
+[sub_resource type="Resource" id="Resource_ayl58"]
+script = ExtResource("5_nfh4r")
+metodo = 2
+especieDestino = 1102
+item = 696
+
+[sub_resource type="Resource" id="Resource_qsao6"]
+script = ExtResource("5_nfh4r")
+metodo = 2
+especieDestino = 645
+item = 696
+
+[sub_resource type="Resource" id="Resource_oeo16"]
+script = ExtResource("9_x2jnv")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_rkj0w"]
+script = ExtResource("9_x2jnv")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_8adlo"]
+script = ExtResource("9_x2jnv")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2jvji"]
+script = ExtResource("9_x2jnv")
+nivel = 10
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_m1tf6"]
+script = ExtResource("9_x2jnv")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_bpjc8"]
+script = ExtResource("9_x2jnv")
+nivel = 20
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_8vbby"]
+script = ExtResource("9_x2jnv")
+nivel = 30
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_vr36u"]
+script = ExtResource("9_x2jnv")
+nivel = 35
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_b5r5d"]
+script = ExtResource("9_x2jnv")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_lbqdj"]
+script = ExtResource("9_x2jnv")
+nivel = 45
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_dfqp3"]
+script = ExtResource("9_x2jnv")
+nivel = 50
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_s1uqq"]
+script = ExtResource("9_x2jnv")
+nivel = 55
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_ng3x3"]
+script = ExtResource("9_x2jnv")
+nivel = 60
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_8r17d"]
+script = ExtResource("9_x2jnv")
+nivel = 65
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_h826k"]
+script = ExtResource("9_x2jnv")
+nivel = 70
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_h1xea"]
+script = ExtResource("9_x2jnv")
+nivel = 75
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_m2e50"]
+script = ExtResource("9_x2jnv")
+nivel = 80
+moveID = 776
+
+[resource]
+script = ExtResource("10_dy55w")
+id = 1102
+baseHP = 89
+baseAttack = 145
+baseDefense = 90
+baseSpeed = 91
+baseSpAttack = 105
+baseSpDefense = 80
+types = Array[int]([5, 3])
+catchRate = 3
+evYieldAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([22, 0, 0])
+categoryName = "Abundance"
+speciesName = "Landorus"
+cryID = ExtResource("3_dhth1")
+natDexNum = 645
+height = 1.3
+weight = 68.0
+description = "Landorus soars through the sky in
+this form, bestowing plentiful
+harvests upon the land and earning the
+people's reverence."
+bodyColor = 5
+frontNormal = ExtResource("6_n5f0q")
+frontShiny = ExtResource("7_drw8h")
+backNormal = ExtResource("1_wgvl5")
+backShiny = ExtResource("2_bxesd")
+icon = ExtResource("8_3ooih")
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_x2jnv")]([SubResource("Resource_oeo16"), SubResource("Resource_rkj0w"), SubResource("Resource_8adlo"), SubResource("Resource_2jvji"), SubResource("Resource_m1tf6"), SubResource("Resource_bpjc8"), SubResource("Resource_8vbby"), SubResource("Resource_vr36u"), SubResource("Resource_b5r5d"), SubResource("Resource_lbqdj"), SubResource("Resource_dfqp3"), SubResource("Resource_s1uqq"), SubResource("Resource_ng3x3"), SubResource("Resource_8r17d"), SubResource("Resource_h826k"), SubResource("Resource_h1xea"), SubResource("Resource_m2e50")])
+formSpeciesIDTable = Array[int]([645, 1102])
+formChangeTable = Array[ExtResource("5_nfh4r")]([SubResource("Resource_ayl58"), SubResource("Resource_qsao6")])
+isSubLegendary = true

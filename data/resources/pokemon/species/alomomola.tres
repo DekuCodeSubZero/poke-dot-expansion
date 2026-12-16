@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ccm1p6j4hlcst"]
+
+[ext_resource type="Texture2D" uid="uid://dn68u14cn4fa2" path="res://graphics/pokemon/alomomola/back.png" id="1_mewul"]
+[ext_resource type="Texture2D" uid="uid://dduhb2l1pvtkq" path="res://graphics/pokemon/alomomola/back_shiny.png" id="2_5wxod"]
+[ext_resource type="AudioStream" uid="uid://cyryl3jrx5uc4" path="res://sfx/se/cries/alomomola.wav" id="3_jr0y7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xh4qq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n12h2"]
+[ext_resource type="Texture2D" uid="uid://bgtao2ml2th6t" path="res://graphics/pokemon/alomomola/front.png" id="6_uqu50"]
+[ext_resource type="Texture2D" uid="uid://dod6d0fy40aqr" path="res://graphics/pokemon/alomomola/front_shiny.png" id="7_1igwk"]
+[ext_resource type="Texture2D" uid="uid://btcat8qqt1g6u" path="res://graphics/pokemon/alomomola/icon.png" id="8_75ok6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vrj44"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_53ewi"]
+
+[sub_resource type="Resource" id="Resource_owaqu"]
+script = ExtResource("9_vrj44")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_va58x"]
+script = ExtResource("9_vrj44")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_4g8ql"]
+script = ExtResource("9_vrj44")
+nivel = 5
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_lpvgx"]
+script = ExtResource("9_vrj44")
+nivel = 9
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_ax7oh"]
+script = ExtResource("9_vrj44")
+nivel = 13
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_fwdkd"]
+script = ExtResource("9_vrj44")
+nivel = 13
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_kg0de"]
+script = ExtResource("9_vrj44")
+nivel = 21
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_uuvfc"]
+script = ExtResource("9_vrj44")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_iesvm"]
+script = ExtResource("9_vrj44")
+nivel = 29
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_3vw33"]
+script = ExtResource("9_vrj44")
+nivel = 33
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_cssvj"]
+script = ExtResource("9_vrj44")
+nivel = 37
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_2rwhl"]
+script = ExtResource("9_vrj44")
+nivel = 41
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_3bhm8"]
+script = ExtResource("9_vrj44")
+nivel = 45
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_3154o"]
+script = ExtResource("9_vrj44")
+nivel = 49
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_emhmh"]
+script = ExtResource("9_vrj44")
+nivel = 55
+moveID = 56
+
+[resource]
+script = ExtResource("10_53ewi")
+id = 594
+baseHP = 165
+baseAttack = 75
+baseDefense = 80
+baseSpeed = 65
+baseSpAttack = 40
+baseSpDefense = 45
+types = Array[int]([12, 12])
+catchRate = 75
+expYield = 165
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 40
+growthRate = 4
+eggGroups = Array[int]([2, 12])
+abilities = Array[int]([131, 93, 144])
+categoryName = "Caring"
+speciesName = "Alomomola"
+cryID = ExtResource("3_jr0y7")
+natDexNum = 594
+height = 1.2
+weight = 31.6
+description = "When they find a wounded Pokémon,
+they embrace it and bring it to shore.
+The special membrane enveloping
+Alomomola has the ability to heal wounds."
+bodyColor = 9
+frontNormal = ExtResource("6_uqu50")
+frontShiny = ExtResource("7_1igwk")
+backNormal = ExtResource("1_mewul")
+backShiny = ExtResource("2_5wxod")
+icon = ExtResource("8_75ok6")
+levelUpLearnset = Array[ExtResource("9_vrj44")]([SubResource("Resource_owaqu"), SubResource("Resource_va58x"), SubResource("Resource_4g8ql"), SubResource("Resource_lpvgx"), SubResource("Resource_ax7oh"), SubResource("Resource_fwdkd"), SubResource("Resource_kg0de"), SubResource("Resource_uuvfc"), SubResource("Resource_iesvm"), SubResource("Resource_3vw33"), SubResource("Resource_cssvj"), SubResource("Resource_2rwhl"), SubResource("Resource_3bhm8"), SubResource("Resource_3154o"), SubResource("Resource_emhmh")])

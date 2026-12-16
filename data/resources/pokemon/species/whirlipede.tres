@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnv3romoqim0b"]
+
+[ext_resource type="Texture2D" uid="uid://dh1tmmp2ip3jd" path="res://graphics/pokemon/whirlipede/back.png" id="1_2j7ji"]
+[ext_resource type="Texture2D" uid="uid://dp8cmrrfrw3pv" path="res://graphics/pokemon/whirlipede/back_shiny.png" id="2_gcj0l"]
+[ext_resource type="AudioStream" uid="uid://cngwsju8nrpuf" path="res://sfx/se/cries/whirlipede.wav" id="3_5s4tk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4i57g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t11ot"]
+[ext_resource type="Texture2D" uid="uid://cyimva2vogwd0" path="res://graphics/pokemon/whirlipede/front.png" id="6_vhdur"]
+[ext_resource type="Texture2D" uid="uid://bsrvknyveatan" path="res://graphics/pokemon/whirlipede/front_shiny.png" id="7_0h0nk"]
+[ext_resource type="Texture2D" uid="uid://kyqu1jxesrrq" path="res://graphics/pokemon/whirlipede/icon.png" id="8_um43e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c7isr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_krp8r"]
+
+[sub_resource type="Resource" id="Resource_a1yo7"]
+script = ExtResource("4_4i57g")
+metodo = 1
+param = 30
+especieDestino = 545
+
+[sub_resource type="Resource" id="Resource_ktta0"]
+script = ExtResource("9_c7isr")
+nivel = 0
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_01klh"]
+script = ExtResource("9_c7isr")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_x12qt"]
+script = ExtResource("9_c7isr")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_w8aqf"]
+script = ExtResource("9_c7isr")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_eolk5"]
+script = ExtResource("9_c7isr")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_g7yjm"]
+script = ExtResource("9_c7isr")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_b1s8c"]
+script = ExtResource("9_c7isr")
+nivel = 12
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_ljrvh"]
+script = ExtResource("9_c7isr")
+nivel = 16
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ab3xp"]
+script = ExtResource("9_c7isr")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_o8dg8"]
+script = ExtResource("9_c7isr")
+nivel = 26
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_gawo8"]
+script = ExtResource("9_c7isr")
+nivel = 32
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ekj5s"]
+script = ExtResource("9_c7isr")
+nivel = 38
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_nyoy1"]
+script = ExtResource("9_c7isr")
+nivel = 44
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_mt1gm"]
+script = ExtResource("9_c7isr")
+nivel = 50
+moveID = 599
+
+[sub_resource type="Resource" id="Resource_8ma2o"]
+script = ExtResource("9_c7isr")
+nivel = 56
+moveID = 38
+
+[resource]
+script = ExtResource("10_krp8r")
+id = 544
+baseHP = 40
+baseAttack = 55
+baseDefense = 99
+baseSpeed = 47
+baseSpAttack = 40
+baseSpDefense = 79
+types = Array[int]([7, 4])
+catchRate = 120
+expYield = 126
+evYieldDefense = 2
+itemRare = 432
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([38, 68, 3])
+categoryName = "Curlipede"
+speciesName = "Whirlipede"
+cryID = ExtResource("3_5s4tk")
+natDexNum = 544
+height = 1.2
+weight = 58.5
+description = "Storing energy for evolution, it sits.
+But when attacked, it spins its body at
+high speed like a wheel and then
+crashes furiously into its opponent."
+bodyColor = 7
+frontNormal = ExtResource("6_vhdur")
+frontShiny = ExtResource("7_0h0nk")
+backNormal = ExtResource("1_2j7ji")
+backShiny = ExtResource("2_gcj0l")
+icon = ExtResource("8_um43e")
+frontPicYOffset = 13
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_c7isr")]([SubResource("Resource_ktta0"), SubResource("Resource_01klh"), SubResource("Resource_x12qt"), SubResource("Resource_w8aqf"), SubResource("Resource_eolk5"), SubResource("Resource_g7yjm"), SubResource("Resource_b1s8c"), SubResource("Resource_ljrvh"), SubResource("Resource_ab3xp"), SubResource("Resource_o8dg8"), SubResource("Resource_gawo8"), SubResource("Resource_ekj5s"), SubResource("Resource_nyoy1"), SubResource("Resource_mt1gm"), SubResource("Resource_8ma2o")])
+evolutions = Array[ExtResource("4_4i57g")]([SubResource("Resource_a1yo7")])

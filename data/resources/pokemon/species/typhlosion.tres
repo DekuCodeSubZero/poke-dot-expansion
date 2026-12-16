@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cofr1vyhxseyi"]
+
+[ext_resource type="Texture2D" uid="uid://b8of14btv13jq" path="res://graphics/pokemon/typhlosion/back.png" id="1_rdmry"]
+[ext_resource type="Texture2D" uid="uid://cgd1aeta76775" path="res://graphics/pokemon/typhlosion/back_shiny.png" id="2_um5f2"]
+[ext_resource type="AudioStream" uid="uid://dyb2einscimto" path="res://sfx/se/cries/typhlosion.wav" id="3_2rc62"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_26jy4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kngjg"]
+[ext_resource type="Texture2D" uid="uid://dueto6qaphpd2" path="res://graphics/pokemon/typhlosion/front.png" id="6_ruw34"]
+[ext_resource type="Texture2D" uid="uid://6fp2mwpnu3vf" path="res://graphics/pokemon/typhlosion/front_shiny.png" id="7_5p03b"]
+[ext_resource type="Texture2D" uid="uid://b41tgnps351rp" path="res://graphics/pokemon/typhlosion/icon.png" id="8_wveks"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tqhc5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_411yp"]
+
+[sub_resource type="Resource" id="Resource_u02xy"]
+script = ExtResource("9_tqhc5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_myjo5"]
+script = ExtResource("9_tqhc5")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xvt7x"]
+script = ExtResource("9_tqhc5")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_1m22d"]
+script = ExtResource("9_tqhc5")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_0u6l0"]
+script = ExtResource("9_tqhc5")
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_aa8f0"]
+script = ExtResource("9_tqhc5")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_03q25"]
+script = ExtResource("9_tqhc5")
+moveID = 284
+
+[sub_resource type="Resource" id="Resource_oigcp"]
+script = ExtResource("9_tqhc5")
+nivel = 13
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_cpt4r"]
+script = ExtResource("9_tqhc5")
+nivel = 20
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_pg7w8"]
+script = ExtResource("9_tqhc5")
+nivel = 24
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_5hsdr"]
+script = ExtResource("9_tqhc5")
+nivel = 31
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_b851k"]
+script = ExtResource("9_tqhc5")
+nivel = 35
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_10vu3"]
+script = ExtResource("9_tqhc5")
+nivel = 43
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_xkdoh"]
+script = ExtResource("9_tqhc5")
+nivel = 48
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_rfdoc"]
+script = ExtResource("9_tqhc5")
+nivel = 56
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_q5jib"]
+script = ExtResource("9_tqhc5")
+nivel = 61
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_lhf0r"]
+script = ExtResource("9_tqhc5")
+nivel = 74
+moveID = 315
+
+[resource]
+script = ExtResource("10_411yp")
+id = 157
+baseHP = 78
+baseAttack = 84
+baseDefense = 78
+baseSpeed = 100
+baseSpAttack = 109
+baseSpDefense = 85
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 267
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 18])
+categoryName = "Volcano"
+speciesName = "Typhlosion"
+cryID = ExtResource("3_2rc62")
+natDexNum = 157
+height = 1.7
+weight = 79.5
+description = "It can hide behind a shimmering heat haze
+that it creates using its intense flames.
+Typhlosion create blazing explosive
+blasts that burn everything to cinders."
+bodyColor = 2
+frontNormal = ExtResource("6_ruw34")
+frontShiny = ExtResource("7_5p03b")
+backNormal = ExtResource("1_rdmry")
+backShiny = ExtResource("2_um5f2")
+icon = ExtResource("8_wveks")
+levelUpLearnset = Array[ExtResource("9_tqhc5")]([SubResource("Resource_u02xy"), SubResource("Resource_myjo5"), SubResource("Resource_xvt7x"), SubResource("Resource_1m22d"), SubResource("Resource_0u6l0"), SubResource("Resource_aa8f0"), SubResource("Resource_03q25"), SubResource("Resource_oigcp"), SubResource("Resource_cpt4r"), SubResource("Resource_pg7w8"), SubResource("Resource_5hsdr"), SubResource("Resource_b851k"), SubResource("Resource_10vu3"), SubResource("Resource_xkdoh"), SubResource("Resource_rfdoc"), SubResource("Resource_q5jib"), SubResource("Resource_lhf0r")])
+formSpeciesIDTable = Array[int]([157, 997])

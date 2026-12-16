@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ygurhl3r10a2"]
+
+[ext_resource type="Texture2D" uid="uid://go5ll6xwsei3" path="res://graphics/pokemon/vikavolt/back.png" id="1_fesn2"]
+[ext_resource type="Texture2D" uid="uid://bg2dvt2hefv88" path="res://graphics/pokemon/vikavolt/back_shiny.png" id="2_2lown"]
+[ext_resource type="AudioStream" uid="uid://dql20nqjrd3ph" path="res://sfx/se/cries/vikavolt.wav" id="3_ycihb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h2etf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1mb78"]
+[ext_resource type="Texture2D" uid="uid://d4hjbfoavp5v1" path="res://graphics/pokemon/vikavolt/front.png" id="6_2xyjp"]
+[ext_resource type="Texture2D" uid="uid://dobirjrb3pkex" path="res://graphics/pokemon/vikavolt/front_shiny.png" id="7_5xrqp"]
+[ext_resource type="Texture2D" uid="uid://c0fmpihlcu4b4" path="res://graphics/pokemon/vikavolt/icon.png" id="8_410af"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rptig"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qw0dg"]
+
+[sub_resource type="Resource" id="Resource_b4ot1"]
+script = ExtResource("9_rptig")
+nivel = 0
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_2uoiv"]
+script = ExtResource("9_rptig")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_q6mic"]
+script = ExtResource("9_rptig")
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_vk354"]
+script = ExtResource("9_rptig")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_yx45w"]
+script = ExtResource("9_rptig")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vsgsm"]
+script = ExtResource("9_rptig")
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_36jtd"]
+script = ExtResource("9_rptig")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_yp23p"]
+script = ExtResource("9_rptig")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_ri861"]
+script = ExtResource("9_rptig")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_krvjr"]
+script = ExtResource("9_rptig")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_qb0x5"]
+script = ExtResource("9_rptig")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_hirk2"]
+script = ExtResource("9_rptig")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_w0wfd"]
+script = ExtResource("9_rptig")
+nivel = 23
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_fldw3"]
+script = ExtResource("9_rptig")
+nivel = 29
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_40swc"]
+script = ExtResource("9_rptig")
+nivel = 36
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_nvdms"]
+script = ExtResource("9_rptig")
+nivel = 43
+moveID = 12
+
+[sub_resource type="Resource" id="Resource_l44pf"]
+script = ExtResource("9_rptig")
+nivel = 50
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_xhol0"]
+script = ExtResource("9_rptig")
+nivel = 57
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_d0acd"]
+script = ExtResource("9_rptig")
+nivel = 64
+moveID = 192
+
+[resource]
+script = ExtResource("10_qw0dg")
+id = 738
+baseHP = 77
+baseAttack = 70
+baseDefense = 90
+baseSpeed = 43
+baseSpAttack = 145
+baseSpDefense = 75
+types = Array[int]([7, 14])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Stag Beetle"
+speciesName = "Vikavolt"
+cryID = ExtResource("3_ycihb")
+natDexNum = 738
+height = 1.5
+weight = 45.0
+description = "It concentrates electrical energy within
+its large jaws and uses it to zap its foes.
+It overwhelms bird Pokémon with shocking
+beams of electrical energy."
+bodyColor = 1
+frontNormal = ExtResource("6_2xyjp")
+frontShiny = ExtResource("7_5xrqp")
+backNormal = ExtResource("1_fesn2")
+backShiny = ExtResource("2_2lown")
+icon = ExtResource("8_410af")
+frontPicYOffset = 3
+backPicYOffset = 7
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_rptig")]([SubResource("Resource_b4ot1"), SubResource("Resource_2uoiv"), SubResource("Resource_q6mic"), SubResource("Resource_vk354"), SubResource("Resource_yx45w"), SubResource("Resource_vsgsm"), SubResource("Resource_36jtd"), SubResource("Resource_yp23p"), SubResource("Resource_ri861"), SubResource("Resource_krvjr"), SubResource("Resource_qb0x5"), SubResource("Resource_hirk2"), SubResource("Resource_w0wfd"), SubResource("Resource_fldw3"), SubResource("Resource_40swc"), SubResource("Resource_nvdms"), SubResource("Resource_l44pf"), SubResource("Resource_xhol0"), SubResource("Resource_d0acd")])
+formSpeciesIDTable = Array[int]([738, 1478])

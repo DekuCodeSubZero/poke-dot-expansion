@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://davl0fdnw461j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_k3spy"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_v1b02"]
+
+[sub_resource type="Resource" id="Resource_yel0c"]
+script = ExtResource("1_k3spy")
+moveEffect = 15
+stageEvasion = 2
+
+[resource]
+script = ExtResource("2_v1b02")
+id = 107
+moveName = "Minimize"
+description = "Minimizes the user's size
+to sharply raise evasion."
+effect = 4
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_k3spy")]([SubResource("Resource_yel0c")])

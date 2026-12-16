@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdjh1hm52oxhb"]
+
+[ext_resource type="Texture2D" uid="uid://c1cy6p1ugf4x5" path="res://graphics/pokemon/avalugg/back.png" id="1_upncg"]
+[ext_resource type="Texture2D" uid="uid://cymdj6k1k40t1" path="res://graphics/pokemon/avalugg/back_shiny.png" id="2_6brqt"]
+[ext_resource type="AudioStream" uid="uid://d3iccbjnqjq61" path="res://sfx/se/cries/avalugg.wav" id="3_6ung2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ho1db"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gtrav"]
+[ext_resource type="Texture2D" uid="uid://boq6gw1intoqr" path="res://graphics/pokemon/avalugg/front.png" id="6_qs1r8"]
+[ext_resource type="Texture2D" uid="uid://bb1rkw3kqxr36" path="res://graphics/pokemon/avalugg/front_shiny.png" id="7_1n11o"]
+[ext_resource type="Texture2D" uid="uid://j02df262wap3" path="res://graphics/pokemon/avalugg/icon.png" id="8_0x7wu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_aoja3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c5wko"]
+
+[sub_resource type="Resource" id="Resource_k0qfs"]
+script = ExtResource("9_aoja3")
+nivel = 0
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_cefup"]
+script = ExtResource("9_aoja3")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_18gei"]
+script = ExtResource("9_aoja3")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_rxifq"]
+script = ExtResource("9_aoja3")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_50kaf"]
+script = ExtResource("9_aoja3")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ac5q0"]
+script = ExtResource("9_aoja3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_7adya"]
+script = ExtResource("9_aoja3")
+nivel = 9
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_k16bh"]
+script = ExtResource("9_aoja3")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_hfjsu"]
+script = ExtResource("9_aoja3")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_w7mr5"]
+script = ExtResource("9_aoja3")
+nivel = 18
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_bl6ft"]
+script = ExtResource("9_aoja3")
+nivel = 21
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_0ksyj"]
+script = ExtResource("9_aoja3")
+nivel = 24
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_3sfff"]
+script = ExtResource("9_aoja3")
+nivel = 27
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_wmqde"]
+script = ExtResource("9_aoja3")
+nivel = 30
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_paoko"]
+script = ExtResource("9_aoja3")
+nivel = 33
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_fgotg"]
+script = ExtResource("9_aoja3")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_7r6vl"]
+script = ExtResource("9_aoja3")
+nivel = 41
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_bjhdt"]
+script = ExtResource("9_aoja3")
+nivel = 46
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_qeby2"]
+script = ExtResource("9_aoja3")
+nivel = 51
+moveID = 556
+
+[resource]
+script = ExtResource("10_c5wko")
+id = 713
+baseHP = 95
+baseAttack = 117
+baseDefense = 184
+baseSpeed = 28
+baseSpAttack = 44
+baseSpDefense = 46
+types = Array[int]([16, 16])
+catchRate = 55
+expYield = 180
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([20, 115, 5])
+categoryName = "Iceberg"
+speciesName = "Avalugg"
+cryID = ExtResource("3_6ung2")
+natDexNum = 713
+height = 2.0
+weight = 505.0
+description = "The way several Bergmite huddle on its
+back make it look like an aircraft carrier
+made of ice. Its cumbersome frame crushes
+anything that stands in its way."
+bodyColor = 1
+frontNormal = ExtResource("6_qs1r8")
+frontShiny = ExtResource("7_1n11o")
+backNormal = ExtResource("1_upncg")
+backShiny = ExtResource("2_6brqt")
+icon = ExtResource("8_0x7wu")
+frontPicYOffset = 4
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_aoja3")]([SubResource("Resource_k0qfs"), SubResource("Resource_cefup"), SubResource("Resource_18gei"), SubResource("Resource_rxifq"), SubResource("Resource_50kaf"), SubResource("Resource_ac5q0"), SubResource("Resource_7adya"), SubResource("Resource_k16bh"), SubResource("Resource_hfjsu"), SubResource("Resource_w7mr5"), SubResource("Resource_bl6ft"), SubResource("Resource_0ksyj"), SubResource("Resource_3sfff"), SubResource("Resource_wmqde"), SubResource("Resource_paoko"), SubResource("Resource_fgotg"), SubResource("Resource_7r6vl"), SubResource("Resource_bjhdt"), SubResource("Resource_qeby2")])
+formSpeciesIDTable = Array[int]([713, 1007])

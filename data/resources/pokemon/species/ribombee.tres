@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bb57qewm1mqwk"]
+
+[ext_resource type="Texture2D" uid="uid://duobqv22m1dup" path="res://graphics/pokemon/ribombee/back.png" id="1_i87fr"]
+[ext_resource type="Texture2D" uid="uid://rnx8nhm0vw6l" path="res://graphics/pokemon/ribombee/back_shiny.png" id="2_egn5s"]
+[ext_resource type="AudioStream" uid="uid://1pgaajqgdebo" path="res://sfx/se/cries/ribombee.wav" id="3_0cp08"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x23bp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iw2r1"]
+[ext_resource type="Texture2D" uid="uid://fcfxru5843os" path="res://graphics/pokemon/ribombee/front.png" id="6_4lubg"]
+[ext_resource type="Texture2D" uid="uid://cjjryluup5odu" path="res://graphics/pokemon/ribombee/front_shiny.png" id="7_m3m5d"]
+[ext_resource type="Texture2D" uid="uid://buhyj01rhj2iu" path="res://graphics/pokemon/ribombee/icon.png" id="8_dkgqk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rlu65"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o1d6e"]
+
+[sub_resource type="Resource" id="Resource_guot0"]
+script = ExtResource("9_rlu65")
+nivel = 0
+moveID = 639
+
+[sub_resource type="Resource" id="Resource_5ele7"]
+script = ExtResource("9_rlu65")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_4k5ii"]
+script = ExtResource("9_rlu65")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_xkli7"]
+script = ExtResource("9_rlu65")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_g1a66"]
+script = ExtResource("9_rlu65")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_ivver"]
+script = ExtResource("9_rlu65")
+nivel = 18
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_y1qi7"]
+script = ExtResource("9_rlu65")
+nivel = 24
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_mj5sj"]
+script = ExtResource("9_rlu65")
+nivel = 32
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_gic5b"]
+script = ExtResource("9_rlu65")
+nivel = 40
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_kf0tf"]
+script = ExtResource("9_rlu65")
+nivel = 48
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_iww5a"]
+script = ExtResource("9_rlu65")
+nivel = 56
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_omfqv"]
+script = ExtResource("9_rlu65")
+nivel = 64
+moveID = 483
+
+[resource]
+script = ExtResource("10_o1d6e")
+id = 743
+baseHP = 60
+baseAttack = 55
+baseDefense = 60
+baseSpeed = 124
+baseSpAttack = 95
+baseSpDefense = 70
+types = Array[int]([7, 19])
+catchRate = 75
+expYield = 162
+evYieldSpeed = 2
+itemCommon = 153
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 6])
+abilities = Array[int]([118, 19, 175])
+categoryName = "Bee Fly"
+speciesName = "Ribombee"
+cryID = ExtResource("3_0cp08")
+natDexNum = 743
+height = 0.2
+weight = 0.5
+description = "Ribombee rolls up pollen into puffs.
+It makes many different varieties, some
+used as food and others used in battle.
+They are sometimes sold as supplements."
+bodyColor = 2
+frontNormal = ExtResource("6_4lubg")
+frontShiny = ExtResource("7_m3m5d")
+backNormal = ExtResource("1_i87fr")
+backShiny = ExtResource("2_egn5s")
+icon = ExtResource("8_dkgqk")
+frontPicYOffset = 5
+backPicYOffset = 11
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_rlu65")]([SubResource("Resource_guot0"), SubResource("Resource_5ele7"), SubResource("Resource_4k5ii"), SubResource("Resource_xkli7"), SubResource("Resource_g1a66"), SubResource("Resource_ivver"), SubResource("Resource_y1qi7"), SubResource("Resource_mj5sj"), SubResource("Resource_gic5b"), SubResource("Resource_kf0tf"), SubResource("Resource_iww5a"), SubResource("Resource_omfqv")])
+formSpeciesIDTable = Array[int]([743, 1484])

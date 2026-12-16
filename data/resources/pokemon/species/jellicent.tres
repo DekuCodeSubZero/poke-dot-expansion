@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwde1dh7xd80t"]
+
+[ext_resource type="Texture2D" uid="uid://benpbqq664vcv" path="res://graphics/pokemon/jellicent/back.png" id="1_5xiri"]
+[ext_resource type="Texture2D" uid="uid://bhcv5qlyqofxd" path="res://graphics/pokemon/jellicent/back_shiny.png" id="2_2jo1p"]
+[ext_resource type="AudioStream" uid="uid://bh2oikiwjt5rj" path="res://sfx/se/cries/jellicent.wav" id="3_17x5n"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a2ytt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2yqas"]
+[ext_resource type="Texture2D" uid="uid://tlw1xtyuykri" path="res://graphics/pokemon/jellicent/front.png" id="6_rqfig"]
+[ext_resource type="Texture2D" uid="uid://mjnny30rvymr" path="res://graphics/pokemon/jellicent/front_shiny.png" id="7_0rksp"]
+[ext_resource type="Texture2D" uid="uid://bxbv7o53rfgco" path="res://graphics/pokemon/jellicent/icon.png" id="8_poirj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k3v1m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_67ln0"]
+
+[sub_resource type="Resource" id="Resource_ko0dm"]
+script = ExtResource("9_k3v1m")
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_e0mb6"]
+script = ExtResource("9_k3v1m")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_vmphd"]
+script = ExtResource("9_k3v1m")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ue1ka"]
+script = ExtResource("9_k3v1m")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_3r3pu"]
+script = ExtResource("9_k3v1m")
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_udrvd"]
+script = ExtResource("9_k3v1m")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_sa7qi"]
+script = ExtResource("9_k3v1m")
+nivel = 16
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_qkkhu"]
+script = ExtResource("9_k3v1m")
+nivel = 20
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_xm3jt"]
+script = ExtResource("9_k3v1m")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_7klhg"]
+script = ExtResource("9_k3v1m")
+nivel = 28
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_imbyx"]
+script = ExtResource("9_k3v1m")
+nivel = 32
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_bpbgw"]
+script = ExtResource("9_k3v1m")
+nivel = 36
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_t50p2"]
+script = ExtResource("9_k3v1m")
+nivel = 43
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_n1mur"]
+script = ExtResource("9_k3v1m")
+nivel = 48
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_8d42q"]
+script = ExtResource("9_k3v1m")
+nivel = 54
+moveID = 323
+
+[resource]
+script = ExtResource("10_67ln0")
+id = 593
+baseHP = 100
+baseAttack = 60
+baseDefense = 70
+baseSpeed = 60
+baseSpAttack = 85
+baseSpDefense = 105
+types = Array[int]([12, 8])
+catchRate = 60
+expYield = 168
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([11, 130, 6])
+categoryName = "Floating"
+speciesName = "Jellicent"
+cryID = ExtResource("3_17x5n")
+natDexNum = 593
+height = 2.2
+weight = 135.0
+description = "They propel themselves by expelling
+absorbed seawater from their bodies.
+It's said there's a castle of ships
+Jellicent have sunk on the seafloor."
+bodyColor = 8
+frontNormal = ExtResource("6_rqfig")
+frontShiny = ExtResource("7_0rksp")
+backNormal = ExtResource("1_5xiri")
+backShiny = ExtResource("2_2jo1p")
+icon = ExtResource("8_poirj")
+frontPicYOffset = 3
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_k3v1m")]([SubResource("Resource_ko0dm"), SubResource("Resource_e0mb6"), SubResource("Resource_vmphd"), SubResource("Resource_ue1ka"), SubResource("Resource_3r3pu"), SubResource("Resource_udrvd"), SubResource("Resource_sa7qi"), SubResource("Resource_qkkhu"), SubResource("Resource_xm3jt"), SubResource("Resource_7klhg"), SubResource("Resource_imbyx"), SubResource("Resource_bpbgw"), SubResource("Resource_t50p2"), SubResource("Resource_n1mur"), SubResource("Resource_8d42q")])

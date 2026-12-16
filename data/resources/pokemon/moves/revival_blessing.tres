@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dvptdraxg71tq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3qolu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vutne"]
+
+[sub_resource type="Resource" id="Resource_76n1q"]
+script = ExtResource("1_3qolu")
+moveEffect = 144
+
+[resource]
+script = ExtResource("2_vutne")
+id = 791
+moveName = "Revival Blessing"
+description = "Revives a fainted party
+member and heals half its HP."
+effect = 249
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 1
+ignoresProtect = true
+healingMove = true
+mirrorMoveBanned = true
+metronomeBanned = true
+sketchBanned = true
+additionalEffects = Array[ExtResource("1_3qolu")]([SubResource("Resource_76n1q")])

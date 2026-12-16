@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dqphl1tmcdhkg"]
+
+[ext_resource type="Texture2D" uid="uid://d2b0gvg43ksbk" path="res://graphics/pokemon/quaxly/back.png" id="1_3txhl"]
+[ext_resource type="Texture2D" uid="uid://bmwp5imbsxip7" path="res://graphics/pokemon/quaxly/back_shiny.png" id="2_1rhys"]
+[ext_resource type="AudioStream" uid="uid://dxyjombc4tmkr" path="res://sfx/se/cries/quaxly.wav" id="3_fnv67"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hcdmf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a1aa5"]
+[ext_resource type="Texture2D" uid="uid://dffo3w8juc2n7" path="res://graphics/pokemon/quaxly/front.png" id="6_88r4g"]
+[ext_resource type="Texture2D" uid="uid://cj6ytjqierale" path="res://graphics/pokemon/quaxly/front_shiny.png" id="7_47fr5"]
+[ext_resource type="Texture2D" uid="uid://chmwbdbjdb5yr" path="res://graphics/pokemon/quaxly/icon.png" id="8_7wqqp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6lyv0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ae4nc"]
+
+[sub_resource type="Resource" id="Resource_jqbty"]
+script = ExtResource("4_hcdmf")
+metodo = 1
+param = 16
+especieDestino = 1296
+
+[sub_resource type="Resource" id="Resource_yjypi"]
+script = ExtResource("9_6lyv0")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_opo4h"]
+script = ExtResource("9_6lyv0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_r0wtp"]
+script = ExtResource("9_6lyv0")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_g8jqt"]
+script = ExtResource("9_6lyv0")
+nivel = 7
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_pfwpl"]
+script = ExtResource("9_6lyv0")
+nivel = 10
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_glbf8"]
+script = ExtResource("9_6lyv0")
+nivel = 13
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_uuole"]
+script = ExtResource("9_6lyv0")
+nivel = 17
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_3wd82"]
+script = ExtResource("9_6lyv0")
+nivel = 21
+moveID = 821
+
+[sub_resource type="Resource" id="Resource_4uha3"]
+script = ExtResource("9_6lyv0")
+nivel = 24
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_u07rp"]
+script = ExtResource("9_6lyv0")
+nivel = 28
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_c2brh"]
+script = ExtResource("9_6lyv0")
+nivel = 31
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_ji75p"]
+script = ExtResource("9_6lyv0")
+nivel = 35
+moveID = 664
+
+[resource]
+script = ExtResource("10_ae4nc")
+id = 1295
+baseHP = 55
+baseAttack = 65
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 45
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 62
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([4, 2])
+abilities = Array[int]([67, 0, 153])
+categoryName = "Duckling"
+speciesName = "Quaxly"
+cryID = ExtResource("3_fnv67")
+natDexNum = 1295
+height = 0.5
+weight = 6.1
+description = "Its strong legs let it easily swim
+around in even fast-flowing rivers.
+It likes to keep things tidy and is
+prone to overthinking things."
+bodyColor = 8
+frontNormal = ExtResource("6_88r4g")
+frontShiny = ExtResource("7_47fr5")
+backNormal = ExtResource("1_3txhl")
+backShiny = ExtResource("2_1rhys")
+icon = ExtResource("8_7wqqp")
+frontPicYOffset = 10
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_6lyv0")]([SubResource("Resource_yjypi"), SubResource("Resource_opo4h"), SubResource("Resource_r0wtp"), SubResource("Resource_g8jqt"), SubResource("Resource_pfwpl"), SubResource("Resource_glbf8"), SubResource("Resource_uuole"), SubResource("Resource_3wd82"), SubResource("Resource_4uha3"), SubResource("Resource_u07rp"), SubResource("Resource_c2brh"), SubResource("Resource_ji75p")])
+evolutions = Array[ExtResource("4_hcdmf")]([SubResource("Resource_jqbty")])

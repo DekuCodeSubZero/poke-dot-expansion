@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6a52tyr500x0"]
+
+[ext_resource type="Texture2D" uid="uid://dahscorm3aut1" path="res://graphics/pokemon/conkeldurr/back.png" id="1_7fff3"]
+[ext_resource type="Texture2D" uid="uid://8m23goew8olw" path="res://graphics/pokemon/conkeldurr/back_shiny.png" id="2_8vb81"]
+[ext_resource type="AudioStream" uid="uid://cfcq7ymcrxp7" path="res://sfx/se/cries/conkeldurr.wav" id="3_0tu1w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ac4aq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bjohr"]
+[ext_resource type="Texture2D" uid="uid://ckbjgrqyjedgo" path="res://graphics/pokemon/conkeldurr/front.png" id="6_hc4kp"]
+[ext_resource type="Texture2D" uid="uid://bje7lh15mjj6p" path="res://graphics/pokemon/conkeldurr/front_shiny.png" id="7_x6c21"]
+[ext_resource type="Texture2D" uid="uid://u58652jmfbeb" path="res://graphics/pokemon/conkeldurr/icon.png" id="8_nv3gj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tyjit"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y2g1f"]
+
+[sub_resource type="Resource" id="Resource_x3142"]
+script = ExtResource("9_tyjit")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_vu5ig"]
+script = ExtResource("9_tyjit")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_34xj8"]
+script = ExtResource("9_tyjit")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_6d306"]
+script = ExtResource("9_tyjit")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_dbb8j"]
+script = ExtResource("9_tyjit")
+nivel = 12
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_84a7p"]
+script = ExtResource("9_tyjit")
+nivel = 16
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_2s1ql"]
+script = ExtResource("9_tyjit")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_clf0g"]
+script = ExtResource("9_tyjit")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_25e1f"]
+script = ExtResource("9_tyjit")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_23g7q"]
+script = ExtResource("9_tyjit")
+nivel = 36
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_fajoy"]
+script = ExtResource("9_tyjit")
+nivel = 42
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_cijlj"]
+script = ExtResource("9_tyjit")
+nivel = 48
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_l156t"]
+script = ExtResource("9_tyjit")
+nivel = 54
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_3o4wq"]
+script = ExtResource("9_tyjit")
+nivel = 60
+moveID = 264
+
+[resource]
+script = ExtResource("10_y2g1f")
+id = 534
+baseHP = 105
+baseAttack = 140
+baseDefense = 95
+baseSpeed = 45
+baseSpAttack = 55
+baseSpDefense = 65
+types = Array[int]([2, 2])
+catchRate = 45
+evYieldAttack = 3
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 125, 89])
+categoryName = "Muscular"
+speciesName = "Conkeldurr"
+cryID = ExtResource("3_0tu1w")
+natDexNum = 534
+height = 1.4
+weight = 87.0
+description = "They use concrete pillars as walking
+canes. Rather than rely solely on force,
+they master moves that utilize the
+centrifugal force of spinning concrete."
+bodyColor = 5
+frontNormal = ExtResource("6_hc4kp")
+frontShiny = ExtResource("7_x6c21")
+backNormal = ExtResource("1_7fff3")
+backShiny = ExtResource("2_8vb81")
+icon = ExtResource("8_nv3gj")
+frontPicYOffset = 6
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_tyjit")]([SubResource("Resource_x3142"), SubResource("Resource_vu5ig"), SubResource("Resource_34xj8"), SubResource("Resource_6d306"), SubResource("Resource_dbb8j"), SubResource("Resource_84a7p"), SubResource("Resource_2s1ql"), SubResource("Resource_clf0g"), SubResource("Resource_25e1f"), SubResource("Resource_23g7q"), SubResource("Resource_fajoy"), SubResource("Resource_cijlj"), SubResource("Resource_l156t"), SubResource("Resource_3o4wq")])

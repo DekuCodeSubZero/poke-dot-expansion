@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bk6iju3t7fegm"]
+
+[ext_resource type="Texture2D" uid="uid://b47h2v5obgr1k" path="res://graphics/pokemon/venipede/back.png" id="1_wmvkq"]
+[ext_resource type="Texture2D" uid="uid://dwh54gdgxcvu4" path="res://graphics/pokemon/venipede/back_shiny.png" id="2_5iham"]
+[ext_resource type="AudioStream" uid="uid://k4pd4hgpslh4" path="res://sfx/se/cries/venipede.wav" id="3_xrd5p"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jrg3q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vxu26"]
+[ext_resource type="Texture2D" uid="uid://dm6nt0pbw3yjn" path="res://graphics/pokemon/venipede/front.png" id="6_wbp6t"]
+[ext_resource type="Texture2D" uid="uid://g8is7pes23nd" path="res://graphics/pokemon/venipede/front_shiny.png" id="7_dn5iu"]
+[ext_resource type="Texture2D" uid="uid://dcidisct17brs" path="res://graphics/pokemon/venipede/icon.png" id="8_ss0uq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bmr5s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7wbg3"]
+
+[sub_resource type="Resource" id="Resource_yfm67"]
+script = ExtResource("4_jrg3q")
+metodo = 1
+param = 22
+especieDestino = 544
+
+[sub_resource type="Resource" id="Resource_kuhyn"]
+script = ExtResource("9_bmr5s")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_i85sj"]
+script = ExtResource("9_bmr5s")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_ebilx"]
+script = ExtResource("9_bmr5s")
+nivel = 4
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_yibqv"]
+script = ExtResource("9_bmr5s")
+nivel = 8
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_eo4ra"]
+script = ExtResource("9_bmr5s")
+nivel = 12
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_8g01t"]
+script = ExtResource("9_bmr5s")
+nivel = 16
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_jpgpi"]
+script = ExtResource("9_bmr5s")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_5f3gr"]
+script = ExtResource("9_bmr5s")
+nivel = 24
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_0brpo"]
+script = ExtResource("9_bmr5s")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_moiwr"]
+script = ExtResource("9_bmr5s")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_0djjb"]
+script = ExtResource("9_bmr5s")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_t5a1u"]
+script = ExtResource("9_bmr5s")
+nivel = 40
+moveID = 599
+
+[sub_resource type="Resource" id="Resource_pmaex"]
+script = ExtResource("9_bmr5s")
+nivel = 44
+moveID = 38
+
+[resource]
+script = ExtResource("10_7wbg3")
+id = 543
+baseHP = 30
+baseAttack = 45
+baseDefense = 59
+baseSpeed = 57
+baseSpAttack = 30
+baseSpDefense = 39
+types = Array[int]([7, 4])
+expYield = 52
+evYieldDefense = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([38, 68, 3])
+categoryName = "Centipede"
+speciesName = "Venipede"
+cryID = ExtResource("3_xrd5p")
+natDexNum = 543
+height = 0.4
+weight = 5.3
+description = "Using the feelers on its head and tail,
+it picks up vibrations in the air to
+determine its prey's location and state.
+It is brutally aggressive."
+frontNormal = ExtResource("6_wbp6t")
+frontShiny = ExtResource("7_dn5iu")
+backNormal = ExtResource("1_wmvkq")
+backShiny = ExtResource("2_5iham")
+icon = ExtResource("8_ss0uq")
+frontPicYOffset = 16
+backPicYOffset = 14
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_bmr5s")]([SubResource("Resource_kuhyn"), SubResource("Resource_i85sj"), SubResource("Resource_ebilx"), SubResource("Resource_yibqv"), SubResource("Resource_eo4ra"), SubResource("Resource_8g01t"), SubResource("Resource_jpgpi"), SubResource("Resource_5f3gr"), SubResource("Resource_0brpo"), SubResource("Resource_moiwr"), SubResource("Resource_0djjb"), SubResource("Resource_t5a1u"), SubResource("Resource_pmaex")])
+evolutions = Array[ExtResource("4_jrg3q")]([SubResource("Resource_yfm67")])

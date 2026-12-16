@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bp5ac8qdyf0q0"]
+
+[ext_resource type="Texture2D" uid="uid://c1pvugqcwhu7p" path="res://graphics/pokemon/blacephalon/back.png" id="1_xi1gv"]
+[ext_resource type="Texture2D" uid="uid://by56c3yh47xjc" path="res://graphics/pokemon/blacephalon/back_shiny.png" id="2_dkb7u"]
+[ext_resource type="AudioStream" uid="uid://biwgbt03wi2cu" path="res://sfx/se/cries/blacephalon.wav" id="3_1pr78"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i3n4b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1rkjg"]
+[ext_resource type="Texture2D" uid="uid://d4hurr2qbd13h" path="res://graphics/pokemon/blacephalon/front.png" id="6_5y7fb"]
+[ext_resource type="Texture2D" uid="uid://brlpsqcak7rlu" path="res://graphics/pokemon/blacephalon/front_shiny.png" id="7_eod7l"]
+[ext_resource type="Texture2D" uid="uid://co53mywk0kll5" path="res://graphics/pokemon/blacephalon/icon.png" id="8_xb87s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ble4y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_teurh"]
+
+[sub_resource type="Resource" id="Resource_26y2r"]
+script = ExtResource("9_ble4y")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_luqai"]
+script = ExtResource("9_ble4y")
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_0opbp"]
+script = ExtResource("9_ble4y")
+nivel = 5
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_5jnst"]
+script = ExtResource("9_ble4y")
+nivel = 10
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_c754y"]
+script = ExtResource("9_ble4y")
+nivel = 15
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_t2yea"]
+script = ExtResource("9_ble4y")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_acxqo"]
+script = ExtResource("9_ble4y")
+nivel = 25
+moveID = 277
+
+[sub_resource type="Resource" id="Resource_ka18y"]
+script = ExtResource("9_ble4y")
+nivel = 30
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_vscjp"]
+script = ExtResource("9_ble4y")
+nivel = 35
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_0v4ex"]
+script = ExtResource("9_ble4y")
+nivel = 40
+moveID = 595
+
+[sub_resource type="Resource" id="Resource_64ijp"]
+script = ExtResource("9_ble4y")
+nivel = 45
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_scc36"]
+script = ExtResource("9_ble4y")
+nivel = 50
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_e7807"]
+script = ExtResource("9_ble4y")
+nivel = 55
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_aqosu"]
+script = ExtResource("9_ble4y")
+nivel = 60
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_tjrnr"]
+script = ExtResource("9_ble4y")
+nivel = 65
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_vlvv3"]
+script = ExtResource("9_ble4y")
+nivel = 70
+moveID = 673
+
+[resource]
+script = ExtResource("10_teurh")
+id = 806
+baseHP = 53
+baseAttack = 127
+baseDefense = 53
+baseSpeed = 107
+baseSpAttack = 151
+baseSpDefense = 79
+types = Array[int]([11, 8])
+catchRate = 30
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Fireworks"
+speciesName = "Blacephalon"
+cryID = ExtResource("3_1pr78")
+natDexNum = 806
+height = 1.8
+weight = 13.0
+description = "It slithers toward people and explode
+its head without warning. It is
+one kind of Ultra Beast."
+bodyColor = 8
+frontNormal = ExtResource("6_5y7fb")
+frontShiny = ExtResource("7_eod7l")
+backNormal = ExtResource("1_xi1gv")
+backShiny = ExtResource("2_dkb7u")
+icon = ExtResource("8_xb87s")
+frontPicYOffset = 1
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_ble4y")]([SubResource("Resource_26y2r"), SubResource("Resource_luqai"), SubResource("Resource_0opbp"), SubResource("Resource_5jnst"), SubResource("Resource_c754y"), SubResource("Resource_t2yea"), SubResource("Resource_acxqo"), SubResource("Resource_ka18y"), SubResource("Resource_vscjp"), SubResource("Resource_0v4ex"), SubResource("Resource_64ijp"), SubResource("Resource_scc36"), SubResource("Resource_e7807"), SubResource("Resource_aqosu"), SubResource("Resource_tjrnr"), SubResource("Resource_vlvv3")])
+isUltraBeast = true

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://nt6tvl40gsud"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1eyxw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_n8cac"]
+
+[sub_resource type="Resource" id="Resource_5uxie"]
+script = ExtResource("1_1eyxw")
+moveEffect = 8
+onSide = true
+
+[sub_resource type="Resource" id="Resource_6jtpp"]
+script = ExtResource("1_1eyxw")
+moveEffect = 13
+
+[resource]
+script = ExtResource("2_n8cac")
+id = 907
+moveName = "G-Max Gold Rush"
+description = "G-Max Meowth attack.
+Confuses opponents."
+effect = 255
+type = 1
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_1eyxw")]([SubResource("Resource_5uxie"), SubResource("Resource_6jtpp")])

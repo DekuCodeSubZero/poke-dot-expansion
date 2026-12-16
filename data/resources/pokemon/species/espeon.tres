@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://capt23c5wghk2"]
+
+[ext_resource type="Texture2D" uid="uid://dicl8vjcu3oyx" path="res://graphics/pokemon/espeon/back.png" id="1_x6rk1"]
+[ext_resource type="Texture2D" uid="uid://csammrrpp10np" path="res://graphics/pokemon/espeon/back_shiny.png" id="2_baalg"]
+[ext_resource type="AudioStream" uid="uid://bjxp33bhn2qes" path="res://sfx/se/cries/espeon.wav" id="3_cdu54"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_echkh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6gx25"]
+[ext_resource type="Texture2D" uid="uid://c6k0y8arfsi1u" path="res://graphics/pokemon/espeon/front.png" id="6_maqby"]
+[ext_resource type="Texture2D" uid="uid://bnmycgortnekb" path="res://graphics/pokemon/espeon/front_shiny.png" id="7_arjos"]
+[ext_resource type="Texture2D" uid="uid://bu8p2f5vvgyi3" path="res://graphics/pokemon/espeon/icon.png" id="8_p3l8n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8nwq1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xafos"]
+
+[sub_resource type="Resource" id="Resource_jh458"]
+script = ExtResource("9_8nwq1")
+nivel = 0
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_5a0dw"]
+script = ExtResource("9_8nwq1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_8ul5a"]
+script = ExtResource("9_8nwq1")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_12yhb"]
+script = ExtResource("9_8nwq1")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_0lbwj"]
+script = ExtResource("9_8nwq1")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_20e0a"]
+script = ExtResource("9_8nwq1")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_qqlkv"]
+script = ExtResource("9_8nwq1")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_iuxl1"]
+script = ExtResource("9_8nwq1")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_p177p"]
+script = ExtResource("9_8nwq1")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_c1gar"]
+script = ExtResource("9_8nwq1")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_kw7t2"]
+script = ExtResource("9_8nwq1")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_go1x2"]
+script = ExtResource("9_8nwq1")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_eqy4b"]
+script = ExtResource("9_8nwq1")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_2iqh3"]
+script = ExtResource("9_8nwq1")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jnpth"]
+script = ExtResource("9_8nwq1")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_sypyl"]
+script = ExtResource("9_8nwq1")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_mm8d1"]
+script = ExtResource("9_8nwq1")
+nivel = 25
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_nppb1"]
+script = ExtResource("9_8nwq1")
+nivel = 30
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_xkci8"]
+script = ExtResource("9_8nwq1")
+nivel = 35
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_0hprq"]
+script = ExtResource("9_8nwq1")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_iajm6"]
+script = ExtResource("9_8nwq1")
+nivel = 45
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_kw3vw"]
+script = ExtResource("9_8nwq1")
+nivel = 50
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_p2eja"]
+script = ExtResource("9_8nwq1")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_xafos")
+id = 196
+baseHP = 65
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 110
+baseSpAttack = 130
+baseSpDefense = 95
+types = Array[int]([15, 15])
+catchRate = 45
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([28, 28, 156])
+categoryName = "Sun"
+speciesName = "Espeon"
+cryID = ExtResource("3_cdu54")
+natDexNum = 196
+height = 0.9
+weight = 26.5
+description = "An Espeon is extremely loyal to any
+Trainer it considers to be worthy. It is
+said to have developed precognitive
+powers to protect its Trainer from harm."
+bodyColor = 6
+frontNormal = ExtResource("6_maqby")
+frontShiny = ExtResource("7_arjos")
+backNormal = ExtResource("1_x6rk1")
+backShiny = ExtResource("2_baalg")
+icon = ExtResource("8_p3l8n")
+levelUpLearnset = Array[ExtResource("9_8nwq1")]([SubResource("Resource_jh458"), SubResource("Resource_5a0dw"), SubResource("Resource_8ul5a"), SubResource("Resource_12yhb"), SubResource("Resource_0lbwj"), SubResource("Resource_20e0a"), SubResource("Resource_qqlkv"), SubResource("Resource_iuxl1"), SubResource("Resource_p177p"), SubResource("Resource_c1gar"), SubResource("Resource_kw7t2"), SubResource("Resource_go1x2"), SubResource("Resource_eqy4b"), SubResource("Resource_2iqh3"), SubResource("Resource_jnpth"), SubResource("Resource_sypyl"), SubResource("Resource_mm8d1"), SubResource("Resource_nppb1"), SubResource("Resource_xkci8"), SubResource("Resource_0hprq"), SubResource("Resource_iajm6"), SubResource("Resource_kw3vw"), SubResource("Resource_p2eja")])

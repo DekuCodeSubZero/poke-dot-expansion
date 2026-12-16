@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b57skmea4ddjv"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_401mk"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_u0sby"]
+
+[sub_resource type="Resource" id="Resource_tvwue"]
+script = ExtResource("1_401mk")
+moveEffect = 107
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_u0sby")
+id = 355
+moveName = "Roost"
+description = "Restores the user's HP by
+half of its max HP."
+effect = 149
+type = 3
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_401mk")]([SubResource("Resource_tvwue")])

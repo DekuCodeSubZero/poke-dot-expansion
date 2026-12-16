@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bm3kc2fxhr370"]
+
+[ext_resource type="Texture2D" uid="uid://d2uqkiwnd8f8j" path="res://graphics/pokemon/lanturn/back.png" id="1_wctyj"]
+[ext_resource type="Texture2D" uid="uid://ewj5jylupebg" path="res://graphics/pokemon/lanturn/back_shiny.png" id="2_2syde"]
+[ext_resource type="AudioStream" uid="uid://viix123fr2c6" path="res://sfx/se/cries/lanturn.wav" id="3_mls7e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qlwdp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8ot34"]
+[ext_resource type="Texture2D" uid="uid://c4x7ho4x7nr7y" path="res://graphics/pokemon/lanturn/front.png" id="6_cm7w2"]
+[ext_resource type="Texture2D" uid="uid://uagenahiaisf" path="res://graphics/pokemon/lanturn/front_shiny.png" id="7_dn5oo"]
+[ext_resource type="Texture2D" uid="uid://b0otj1f2memru" path="res://graphics/pokemon/lanturn/icon.png" id="8_we8d3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gxyeh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_twsop"]
+
+[sub_resource type="Resource" id="Resource_15nn6"]
+script = ExtResource("9_gxyeh")
+nivel = 0
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_cl4rs"]
+script = ExtResource("9_gxyeh")
+nivel = 0
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_jcmaw"]
+script = ExtResource("9_gxyeh")
+nivel = 0
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_3ysdo"]
+script = ExtResource("9_gxyeh")
+moveID = 598
+
+[sub_resource type="Resource" id="Resource_08jrr"]
+script = ExtResource("9_gxyeh")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_nsl3i"]
+script = ExtResource("9_gxyeh")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_3ekf4"]
+script = ExtResource("9_gxyeh")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_kc7in"]
+script = ExtResource("9_gxyeh")
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_wxn12"]
+script = ExtResource("9_gxyeh")
+nivel = 12
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_xik5e"]
+script = ExtResource("9_gxyeh")
+nivel = 16
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_fwq23"]
+script = ExtResource("9_gxyeh")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_mb8xs"]
+script = ExtResource("9_gxyeh")
+nivel = 24
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_rqqmj"]
+script = ExtResource("9_gxyeh")
+nivel = 30
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_h30uu"]
+script = ExtResource("9_gxyeh")
+nivel = 36
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_6vdft"]
+script = ExtResource("9_gxyeh")
+nivel = 42
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_fwgws"]
+script = ExtResource("9_gxyeh")
+nivel = 48
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_46j3k"]
+script = ExtResource("9_gxyeh")
+nivel = 54
+moveID = 56
+
+[resource]
+script = ExtResource("10_twsop")
+id = 171
+baseHP = 125
+baseAttack = 58
+baseDefense = 58
+baseSpeed = 67
+baseSpAttack = 76
+baseSpDefense = 76
+types = Array[int]([12, 14])
+catchRate = 75
+evYieldHP = 2
+itemRare = 398
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([10, 35, 11])
+categoryName = "Light"
+speciesName = "Lanturn"
+cryID = ExtResource("3_mls7e")
+natDexNum = 171
+height = 1.2
+weight = 22.5
+description = "The light-emitting orbs on its back are
+very bright. They are formed from a part of
+its dorsal fin. This Pokémon illuminates
+the inky darkness of deep seas."
+bodyColor = 1
+frontNormal = ExtResource("6_cm7w2")
+frontShiny = ExtResource("7_dn5oo")
+backNormal = ExtResource("1_wctyj")
+backShiny = ExtResource("2_2syde")
+icon = ExtResource("8_we8d3")
+frontPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_gxyeh")]([SubResource("Resource_15nn6"), SubResource("Resource_cl4rs"), SubResource("Resource_jcmaw"), SubResource("Resource_3ysdo"), SubResource("Resource_08jrr"), SubResource("Resource_nsl3i"), SubResource("Resource_3ekf4"), SubResource("Resource_kc7in"), SubResource("Resource_wxn12"), SubResource("Resource_xik5e"), SubResource("Resource_fwq23"), SubResource("Resource_mb8xs"), SubResource("Resource_rqqmj"), SubResource("Resource_h30uu"), SubResource("Resource_6vdft"), SubResource("Resource_fwgws"), SubResource("Resource_46j3k")])

@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxcibv3eyj5x2"]
+
+[ext_resource type="Texture2D" uid="uid://4ehde2ifqrv6" path="res://graphics/pokemon/ledyba/back.png" id="1_v403x"]
+[ext_resource type="Texture2D" uid="uid://b4mjjrlfnlbvu" path="res://graphics/pokemon/ledyba/back_shiny.png" id="2_djqux"]
+[ext_resource type="AudioStream" uid="uid://cxm2tq21gfyyc" path="res://sfx/se/cries/ledyba.wav" id="3_qvwrr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b6mwu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6n8ux"]
+[ext_resource type="Texture2D" uid="uid://o3lrtclhrd5e" path="res://graphics/pokemon/ledyba/front.png" id="6_jetju"]
+[ext_resource type="Texture2D" uid="uid://d4k583phf25ri" path="res://graphics/pokemon/ledyba/front_shiny.png" id="7_u4mu3"]
+[ext_resource type="Texture2D" uid="uid://cjd3hgn2ocag6" path="res://graphics/pokemon/ledyba/icon.png" id="8_y71sl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rq30b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wibk1"]
+
+[sub_resource type="Resource" id="Resource_ujpdv"]
+script = ExtResource("4_b6mwu")
+metodo = 1
+param = 18
+especieDestino = 166
+
+[sub_resource type="Resource" id="Resource_vlbrb"]
+script = ExtResource("9_rq30b")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_xj23x"]
+script = ExtResource("9_rq30b")
+nivel = 5
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_bvhei"]
+script = ExtResource("9_rq30b")
+nivel = 8
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_2k4rq"]
+script = ExtResource("9_rq30b")
+nivel = 12
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_aiox2"]
+script = ExtResource("9_rq30b")
+nivel = 12
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_lba62"]
+script = ExtResource("9_rq30b")
+nivel = 12
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_80ol1"]
+script = ExtResource("9_rq30b")
+nivel = 15
+moveID = 183
+
+[sub_resource type="Resource" id="Resource_28y2s"]
+script = ExtResource("9_rq30b")
+nivel = 19
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_qys0q"]
+script = ExtResource("9_rq30b")
+nivel = 22
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_mwj00"]
+script = ExtResource("9_rq30b")
+nivel = 26
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_ye3v5"]
+script = ExtResource("9_rq30b")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_vnmo1"]
+script = ExtResource("9_rq30b")
+nivel = 33
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_snmjb"]
+script = ExtResource("9_rq30b")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_mmphs"]
+script = ExtResource("9_rq30b")
+nivel = 40
+moveID = 38
+
+[resource]
+script = ExtResource("10_wibk1")
+id = 165
+baseHP = 40
+baseAttack = 20
+baseDefense = 30
+baseSpeed = 55
+baseSpAttack = 40
+baseSpDefense = 80
+types = Array[int]([7, 3])
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 48, 155])
+categoryName = "Five Star"
+speciesName = "Ledyba"
+cryID = ExtResource("3_qvwrr")
+natDexNum = 165
+height = 1.0
+weight = 10.8
+description = "Ledyba communicate using a fluid that
+they secrete from where the legs join the
+body. They are said to convey feelings to
+others by altering the fluid's scent."
+frontNormal = ExtResource("6_jetju")
+frontShiny = ExtResource("7_u4mu3")
+backNormal = ExtResource("1_v403x")
+backShiny = ExtResource("2_djqux")
+icon = ExtResource("8_y71sl")
+levelUpLearnset = Array[ExtResource("9_rq30b")]([SubResource("Resource_vlbrb"), SubResource("Resource_xj23x"), SubResource("Resource_bvhei"), SubResource("Resource_2k4rq"), SubResource("Resource_aiox2"), SubResource("Resource_lba62"), SubResource("Resource_80ol1"), SubResource("Resource_28y2s"), SubResource("Resource_qys0q"), SubResource("Resource_mwj00"), SubResource("Resource_ye3v5"), SubResource("Resource_vnmo1"), SubResource("Resource_snmjb"), SubResource("Resource_mmphs")])
+evolutions = Array[ExtResource("4_b6mwu")]([SubResource("Resource_ujpdv")])

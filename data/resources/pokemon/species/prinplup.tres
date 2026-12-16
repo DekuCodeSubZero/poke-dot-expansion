@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxyhgi4faolyp"]
+
+[ext_resource type="Texture2D" uid="uid://dlfgtjph7q18r" path="res://graphics/pokemon/prinplup/back.png" id="1_doeks"]
+[ext_resource type="Texture2D" uid="uid://dw1mtynmnuvce" path="res://graphics/pokemon/prinplup/back_shiny.png" id="2_wwmd6"]
+[ext_resource type="AudioStream" uid="uid://cmj1t15hm5tv6" path="res://sfx/se/cries/prinplup.wav" id="3_raqu7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_63gc8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sskpl"]
+[ext_resource type="Texture2D" uid="uid://56d424smodd8" path="res://graphics/pokemon/prinplup/front.png" id="6_awelp"]
+[ext_resource type="Texture2D" uid="uid://db158uhisp0ol" path="res://graphics/pokemon/prinplup/front_shiny.png" id="7_0ykka"]
+[ext_resource type="Texture2D" uid="uid://b0unb3yhgc87e" path="res://graphics/pokemon/prinplup/icon.png" id="8_ywq1r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ubbyk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_e2rpf"]
+
+[sub_resource type="Resource" id="Resource_dn3di"]
+script = ExtResource("4_63gc8")
+metodo = 1
+param = 36
+especieDestino = 395
+
+[sub_resource type="Resource" id="Resource_ey434"]
+script = ExtResource("9_ubbyk")
+nivel = 0
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_r1bik"]
+script = ExtResource("9_ubbyk")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_iivws"]
+script = ExtResource("9_ubbyk")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_hqrx1"]
+script = ExtResource("9_ubbyk")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_451ae"]
+script = ExtResource("9_ubbyk")
+nivel = 15
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_ktcws"]
+script = ExtResource("9_ubbyk")
+nivel = 19
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_2l221"]
+script = ExtResource("9_ubbyk")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_n4cvm"]
+script = ExtResource("9_ubbyk")
+nivel = 28
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_rm6s3"]
+script = ExtResource("9_ubbyk")
+nivel = 33
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_22lmi"]
+script = ExtResource("9_ubbyk")
+nivel = 37
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_xqwxk"]
+script = ExtResource("9_ubbyk")
+nivel = 42
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_u70o8"]
+script = ExtResource("9_ubbyk")
+nivel = 46
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_cihai"]
+script = ExtResource("9_ubbyk")
+nivel = 50
+moveID = 56
+
+[resource]
+script = ExtResource("10_e2rpf")
+id = 394
+baseHP = 64
+baseAttack = 66
+baseDefense = 68
+baseSpeed = 50
+baseSpAttack = 81
+baseSpDefense = 76
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 172])
+categoryName = "Penguin"
+speciesName = "Prinplup"
+cryID = ExtResource("3_raqu7")
+natDexNum = 394
+height = 0.8
+weight = 23.0
+description = "Because every Prinplup considers itself
+to be the most important, they can never
+form a group. It searches for prey in
+icy seas."
+bodyColor = 1
+frontNormal = ExtResource("6_awelp")
+frontShiny = ExtResource("7_0ykka")
+backNormal = ExtResource("1_doeks")
+backShiny = ExtResource("2_wwmd6")
+icon = ExtResource("8_ywq1r")
+frontPicYOffset = 7
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_ubbyk")]([SubResource("Resource_ey434"), SubResource("Resource_r1bik"), SubResource("Resource_iivws"), SubResource("Resource_hqrx1"), SubResource("Resource_451ae"), SubResource("Resource_ktcws"), SubResource("Resource_2l221"), SubResource("Resource_n4cvm"), SubResource("Resource_rm6s3"), SubResource("Resource_22lmi"), SubResource("Resource_xqwxk"), SubResource("Resource_u70o8"), SubResource("Resource_cihai")])
+evolutions = Array[ExtResource("4_63gc8")]([SubResource("Resource_dn3di")])

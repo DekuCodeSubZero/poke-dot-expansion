@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://blr6yost56wev"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0lpqu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6dhih"]
+
+[sub_resource type="Resource" id="Resource_g6j4o"]
+script = ExtResource("1_0lpqu")
+moveEffect = 2
+chance = 50
+
+[resource]
+script = ExtResource("2_6dhih")
+id = 767
+moveName = "Barb Barrage"
+description = "Can poison on impact. Powers
+up against a poisoned foe."
+effect = 100
+type = 4
+power = 60
+pp = 10
+argStatus = 2
+additionalEffects = Array[ExtResource("1_0lpqu")]([SubResource("Resource_g6j4o")])

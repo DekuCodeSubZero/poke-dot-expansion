@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wwwymspegaiu"]
+
+[ext_resource type="Texture2D" uid="uid://bfxif6etvtg71" path="res://graphics/pokemon/misdreavus/back.png" id="1_q134g"]
+[ext_resource type="Texture2D" uid="uid://dgvx6p1qrixwt" path="res://graphics/pokemon/misdreavus/back_shiny.png" id="2_ilgmr"]
+[ext_resource type="AudioStream" uid="uid://mfk2yf7cfij8" path="res://sfx/se/cries/misdreavus.wav" id="3_8rb21"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7gbmg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6ry1v"]
+[ext_resource type="Texture2D" uid="uid://g48q8pjsfhis" path="res://graphics/pokemon/misdreavus/front.png" id="6_1k2h4"]
+[ext_resource type="Texture2D" uid="uid://cp4b2plnuxa4h" path="res://graphics/pokemon/misdreavus/front_shiny.png" id="7_dokrb"]
+[ext_resource type="Texture2D" uid="uid://cdeti65erwmth" path="res://graphics/pokemon/misdreavus/icon.png" id="8_brryk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pewpi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kj824"]
+
+[sub_resource type="Resource" id="Resource_yo2sm"]
+script = ExtResource("4_7gbmg")
+metodo = 3
+param = 219
+especieDestino = 429
+
+[sub_resource type="Resource" id="Resource_1bknd"]
+script = ExtResource("9_pewpi")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pxbfd"]
+script = ExtResource("9_pewpi")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_bn468"]
+script = ExtResource("9_pewpi")
+nivel = 10
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_oalib"]
+script = ExtResource("9_pewpi")
+nivel = 14
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_2uq6t"]
+script = ExtResource("9_pewpi")
+nivel = 19
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_e6ua5"]
+script = ExtResource("9_pewpi")
+nivel = 23
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_tf4x5"]
+script = ExtResource("9_pewpi")
+nivel = 28
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_oph33"]
+script = ExtResource("9_pewpi")
+nivel = 32
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_dborv"]
+script = ExtResource("9_pewpi")
+nivel = 37
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_sgrdh"]
+script = ExtResource("9_pewpi")
+nivel = 41
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_fdtmn"]
+script = ExtResource("9_pewpi")
+nivel = 46
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_0nv0d"]
+script = ExtResource("9_pewpi")
+nivel = 50
+moveID = 408
+
+[resource]
+script = ExtResource("10_kj824")
+id = 200
+baseHP = 60
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 85
+types = Array[int]([8, 8])
+catchRate = 45
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Screech"
+speciesName = "Misdreavus"
+cryID = ExtResource("3_8rb21")
+natDexNum = 200
+height = 0.7
+weight = 1.0
+description = "A Misdreavus frightens people with a
+creepy, sobbing cry. It apparently uses
+its red spheres to absorb the fear of foes
+as its nutrition."
+bodyColor = 7
+frontNormal = ExtResource("6_1k2h4")
+frontShiny = ExtResource("7_dokrb")
+backNormal = ExtResource("1_q134g")
+backShiny = ExtResource("2_ilgmr")
+icon = ExtResource("8_brryk")
+levelUpLearnset = Array[ExtResource("9_pewpi")]([SubResource("Resource_1bknd"), SubResource("Resource_pxbfd"), SubResource("Resource_bn468"), SubResource("Resource_oalib"), SubResource("Resource_2uq6t"), SubResource("Resource_e6ua5"), SubResource("Resource_tf4x5"), SubResource("Resource_oph33"), SubResource("Resource_dborv"), SubResource("Resource_sgrdh"), SubResource("Resource_fdtmn"), SubResource("Resource_0nv0d")])
+evolutions = Array[ExtResource("4_7gbmg")]([SubResource("Resource_yo2sm")])

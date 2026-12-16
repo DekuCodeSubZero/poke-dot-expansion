@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://nt2f177s0dc1"]
+
+[ext_resource type="Texture2D" uid="uid://bqs8loffpu2l" path="res://graphics/pokemon/torkoal/back.png" id="1_ocon3"]
+[ext_resource type="Texture2D" uid="uid://beyyixc4yn3rv" path="res://graphics/pokemon/torkoal/back_shiny.png" id="2_nfgtm"]
+[ext_resource type="AudioStream" uid="uid://b3gc5qv8f0nvx" path="res://sfx/se/cries/torkoal.wav" id="3_3li7x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_00kji"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qor4d"]
+[ext_resource type="Texture2D" uid="uid://rltge5m84tv8" path="res://graphics/pokemon/torkoal/front.png" id="6_1ergg"]
+[ext_resource type="Texture2D" uid="uid://bllvsxhp82fsl" path="res://graphics/pokemon/torkoal/front_shiny.png" id="7_63lge"]
+[ext_resource type="Texture2D" uid="uid://da2x4rsiqxhhp" path="res://graphics/pokemon/torkoal/icon.png" id="8_f1kbf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eb8ge"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yjhs5"]
+
+[sub_resource type="Resource" id="Resource_1lxmn"]
+script = ExtResource("9_eb8ge")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_4pfwu"]
+script = ExtResource("9_eb8ge")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_d5ico"]
+script = ExtResource("9_eb8ge")
+nivel = 4
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_kyxwf"]
+script = ExtResource("9_eb8ge")
+nivel = 8
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_h2e1x"]
+script = ExtResource("9_eb8ge")
+nivel = 12
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_3n7k2"]
+script = ExtResource("9_eb8ge")
+nivel = 16
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_bij0k"]
+script = ExtResource("9_eb8ge")
+nivel = 20
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_c85c8"]
+script = ExtResource("9_eb8ge")
+nivel = 24
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_pi8ex"]
+script = ExtResource("9_eb8ge")
+nivel = 28
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_q0g7x"]
+script = ExtResource("9_eb8ge")
+nivel = 32
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_gwwck"]
+script = ExtResource("9_eb8ge")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_730te"]
+script = ExtResource("9_eb8ge")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_y24t4"]
+script = ExtResource("9_eb8ge")
+nivel = 44
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_jinxk"]
+script = ExtResource("9_eb8ge")
+nivel = 48
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_whssr"]
+script = ExtResource("9_eb8ge")
+nivel = 52
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_cctph"]
+script = ExtResource("9_eb8ge")
+nivel = 56
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_gbo3w"]
+script = ExtResource("9_eb8ge")
+nivel = 60
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_t67uf"]
+script = ExtResource("9_eb8ge")
+nivel = 64
+moveID = 284
+
+[resource]
+script = ExtResource("10_yjhs5")
+id = 324
+baseHP = 70
+baseAttack = 85
+baseDefense = 140
+baseSpeed = 20
+baseSpAttack = 85
+baseSpDefense = 70
+types = Array[int]([11, 11])
+catchRate = 90
+evYieldDefense = 2
+itemRare = 426
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([73, 70, 75])
+categoryName = "Coal"
+speciesName = "Torkoal"
+cryID = ExtResource("3_3li7x")
+natDexNum = 324
+height = 0.5
+weight = 80.4
+description = "It battles using energy it gets from
+burning coal. When loosing smoke from its
+nostrils, it lets off a sound that is
+similar to a locomotive's horn."
+bodyColor = 5
+frontNormal = ExtResource("6_1ergg")
+frontShiny = ExtResource("7_63lge")
+backNormal = ExtResource("1_ocon3")
+backShiny = ExtResource("2_nfgtm")
+icon = ExtResource("8_f1kbf")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_eb8ge")]([SubResource("Resource_1lxmn"), SubResource("Resource_4pfwu"), SubResource("Resource_d5ico"), SubResource("Resource_kyxwf"), SubResource("Resource_h2e1x"), SubResource("Resource_3n7k2"), SubResource("Resource_bij0k"), SubResource("Resource_c85c8"), SubResource("Resource_pi8ex"), SubResource("Resource_q0g7x"), SubResource("Resource_gwwck"), SubResource("Resource_730te"), SubResource("Resource_y24t4"), SubResource("Resource_jinxk"), SubResource("Resource_whssr"), SubResource("Resource_cctph"), SubResource("Resource_gbo3w"), SubResource("Resource_t67uf")])

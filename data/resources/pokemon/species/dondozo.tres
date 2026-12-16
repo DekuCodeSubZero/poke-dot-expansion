@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmcdsql28onqg"]
+
+[ext_resource type="Texture2D" uid="uid://blsx8753tuc3d" path="res://graphics/pokemon/dondozo/back.png" id="1_c60nc"]
+[ext_resource type="Texture2D" uid="uid://c4h75lb0ylcgh" path="res://graphics/pokemon/dondozo/back_shiny.png" id="2_m3yt5"]
+[ext_resource type="AudioStream" uid="uid://dxqfqvqertl4l" path="res://sfx/se/cries/dondozo.wav" id="3_4v6k6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_otl8e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nohuv"]
+[ext_resource type="Texture2D" uid="uid://87mrjosvw4f6" path="res://graphics/pokemon/dondozo/front.png" id="6_t5t3c"]
+[ext_resource type="Texture2D" uid="uid://bthr5nq523e35" path="res://graphics/pokemon/dondozo/front_shiny.png" id="7_xxvfa"]
+[ext_resource type="Texture2D" uid="uid://bd5hwngfi3kiy" path="res://graphics/pokemon/dondozo/icon.png" id="8_mtsce"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8a12k"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t17aw"]
+
+[sub_resource type="Resource" id="Resource_pqhkr"]
+script = ExtResource("9_8a12k")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vc5k1"]
+script = ExtResource("9_8a12k")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_kfjyt"]
+script = ExtResource("9_8a12k")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_e4px1"]
+script = ExtResource("9_8a12k")
+nivel = 5
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_du08l"]
+script = ExtResource("9_8a12k")
+nivel = 10
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_bf1lt"]
+script = ExtResource("9_8a12k")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_tl5ai"]
+script = ExtResource("9_8a12k")
+nivel = 15
+moveID = 214
+
+[sub_resource type="Resource" id="Resource_0wyny"]
+script = ExtResource("9_8a12k")
+nivel = 20
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_e2r1k"]
+script = ExtResource("9_8a12k")
+nivel = 25
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_cdgw4"]
+script = ExtResource("9_8a12k")
+nivel = 30
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_1nt0e"]
+script = ExtResource("9_8a12k")
+nivel = 35
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_tlf67"]
+script = ExtResource("9_8a12k")
+nivel = 40
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_fau0l"]
+script = ExtResource("9_8a12k")
+nivel = 45
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_icskd"]
+script = ExtResource("9_8a12k")
+nivel = 50
+moveID = 784
+
+[sub_resource type="Resource" id="Resource_va7nr"]
+script = ExtResource("9_8a12k")
+nivel = 55
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_yt6pn"]
+script = ExtResource("9_8a12k")
+nivel = 60
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ipjr0"]
+script = ExtResource("9_8a12k")
+nivel = 65
+moveID = 762
+
+[resource]
+script = ExtResource("10_t17aw")
+id = 1366
+baseHP = 150
+baseAttack = 100
+baseDefense = 115
+baseSpeed = 35
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([12, 12])
+catchRate = 25
+expYield = 265
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([109, 12, 41])
+categoryName = "Big Catfish"
+speciesName = "Dondozo"
+cryID = ExtResource("3_4v6k6")
+natDexNum = 1366
+height = 12.0
+weight = 220.0
+description = "It treats Tatsugiri like its boss
+and follows it loyally. Though
+powerful, Dondozo is apparently not very
+smart."
+bodyColor = 1
+frontNormal = ExtResource("6_t5t3c")
+frontShiny = ExtResource("7_xxvfa")
+backNormal = ExtResource("1_c60nc")
+backShiny = ExtResource("2_m3yt5")
+icon = ExtResource("8_mtsce")
+frontPicYOffset = 4
+backPicYOffset = 11
+enemyMonElevation = 1
+levelUpLearnset = Array[ExtResource("9_8a12k")]([SubResource("Resource_pqhkr"), SubResource("Resource_vc5k1"), SubResource("Resource_kfjyt"), SubResource("Resource_e4px1"), SubResource("Resource_du08l"), SubResource("Resource_bf1lt"), SubResource("Resource_tl5ai"), SubResource("Resource_0wyny"), SubResource("Resource_e2r1k"), SubResource("Resource_cdgw4"), SubResource("Resource_1nt0e"), SubResource("Resource_tlf67"), SubResource("Resource_fau0l"), SubResource("Resource_icskd"), SubResource("Resource_va7nr"), SubResource("Resource_yt6pn"), SubResource("Resource_ipjr0")])

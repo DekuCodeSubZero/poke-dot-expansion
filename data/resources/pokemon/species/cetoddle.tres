@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfxxxwclktd1y"]
+
+[ext_resource type="Texture2D" uid="uid://cte2r5jhydbtm" path="res://graphics/pokemon/cetoddle/back.png" id="1_f8s1p"]
+[ext_resource type="Texture2D" uid="uid://4c6mvt3fnckj" path="res://graphics/pokemon/cetoddle/back_shiny.png" id="2_wnria"]
+[ext_resource type="AudioStream" uid="uid://cf6yh70lj5my8" path="res://sfx/se/cries/cetoddle.wav" id="3_ijkgv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3rs7w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pw0yu"]
+[ext_resource type="Texture2D" uid="uid://b1e3m82eb2xf4" path="res://graphics/pokemon/cetoddle/front.png" id="6_6ixnf"]
+[ext_resource type="Texture2D" uid="uid://hkp02j7sd28r" path="res://graphics/pokemon/cetoddle/front_shiny.png" id="7_1wyaq"]
+[ext_resource type="Texture2D" uid="uid://cl6b6oaepip8d" path="res://graphics/pokemon/cetoddle/icon.png" id="8_ekxlt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x3vx6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7h806"]
+
+[sub_resource type="Resource" id="Resource_pm2qe"]
+script = ExtResource("4_3rs7w")
+metodo = 3
+param = 215
+especieDestino = 1364
+
+[sub_resource type="Resource" id="Resource_scu52"]
+script = ExtResource("9_x3vx6")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_gf5vf"]
+script = ExtResource("9_x3vx6")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_e6bmh"]
+script = ExtResource("9_x3vx6")
+nivel = 6
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_uejpf"]
+script = ExtResource("9_x3vx6")
+nivel = 9
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_lr6mw"]
+script = ExtResource("9_x3vx6")
+nivel = 12
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_0j0vx"]
+script = ExtResource("9_x3vx6")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_du1cb"]
+script = ExtResource("9_x3vx6")
+nivel = 19
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ue3sb"]
+script = ExtResource("9_x3vx6")
+nivel = 25
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_xawpf"]
+script = ExtResource("9_x3vx6")
+nivel = 27
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_cm7db"]
+script = ExtResource("9_x3vx6")
+nivel = 31
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_yj03e"]
+script = ExtResource("9_x3vx6")
+nivel = 36
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_lel7q"]
+script = ExtResource("9_x3vx6")
+nivel = 40
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_vxk31"]
+script = ExtResource("9_x3vx6")
+nivel = 44
+moveID = 789
+
+[sub_resource type="Resource" id="Resource_ckdxd"]
+script = ExtResource("9_x3vx6")
+nivel = 49
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_a75i0"]
+script = ExtResource("9_x3vx6")
+nivel = 53
+moveID = 59
+
+[resource]
+script = ExtResource("10_7h806")
+id = 1363
+baseHP = 108
+baseAttack = 68
+baseDefense = 45
+baseSpeed = 43
+baseSpAttack = 30
+baseSpDefense = 40
+types = Array[int]([16, 16])
+catchRate = 150
+expYield = 67
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([47, 81, 125])
+categoryName = "Terra Whale"
+speciesName = "Cetoddle"
+cryID = ExtResource("3_ijkgv")
+natDexNum = 1363
+height = 1.2
+weight = 45.0
+description = "This species left the ocean and
+began living on land a very long time
+ago. It seems to be closely related
+to Wailmer."
+bodyColor = 8
+frontNormal = ExtResource("6_6ixnf")
+frontShiny = ExtResource("7_1wyaq")
+backNormal = ExtResource("1_f8s1p")
+backShiny = ExtResource("2_wnria")
+icon = ExtResource("8_ekxlt")
+frontPicYOffset = 14
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_x3vx6")]([SubResource("Resource_scu52"), SubResource("Resource_gf5vf"), SubResource("Resource_e6bmh"), SubResource("Resource_uejpf"), SubResource("Resource_lr6mw"), SubResource("Resource_0j0vx"), SubResource("Resource_du1cb"), SubResource("Resource_ue3sb"), SubResource("Resource_xawpf"), SubResource("Resource_cm7db"), SubResource("Resource_yj03e"), SubResource("Resource_lel7q"), SubResource("Resource_vxk31"), SubResource("Resource_ckdxd"), SubResource("Resource_a75i0")])
+evolutions = Array[ExtResource("4_3rs7w")]([SubResource("Resource_pm2qe")])

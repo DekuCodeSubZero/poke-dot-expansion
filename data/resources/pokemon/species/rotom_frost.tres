@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsnqcwak4nyrn"]
+
+[ext_resource type="Texture2D" uid="uid://cuck78gdamuij" path="res://graphics/pokemon/rotom/frost/back.png" id="1_rohpx"]
+[ext_resource type="Texture2D" uid="uid://clvxibb22y0n5" path="res://graphics/pokemon/rotom/frost/back_shiny.png" id="2_5yn8r"]
+[ext_resource type="AudioStream" uid="uid://dl3hw7amaq78a" path="res://sfx/se/cries/rotom.wav" id="3_mcelq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_l7x7r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wx5ib"]
+[ext_resource type="Texture2D" uid="uid://3m2uodunwfqu" path="res://graphics/pokemon/rotom/frost/front.png" id="6_o33tc"]
+[ext_resource type="Texture2D" uid="uid://dwyiu7air32j0" path="res://graphics/pokemon/rotom/frost/front_shiny.png" id="7_yckxb"]
+[ext_resource type="Texture2D" uid="uid://bkovfv844xj71" path="res://graphics/pokemon/rotom/frost/icon.png" id="8_g3vqe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d4c6v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4uemx"]
+
+[sub_resource type="Resource" id="Resource_o4ftf"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 479
+item = 694
+
+[sub_resource type="Resource" id="Resource_vr2ar"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 1064
+item = 694
+
+[sub_resource type="Resource" id="Resource_f13ut"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 1065
+item = 694
+
+[sub_resource type="Resource" id="Resource_7w7we"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 1066
+item = 694
+
+[sub_resource type="Resource" id="Resource_a0bru"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 1067
+item = 694
+
+[sub_resource type="Resource" id="Resource_s4xen"]
+script = ExtResource("5_wx5ib")
+metodo = 22
+especieDestino = 1068
+item = 694
+
+[sub_resource type="Resource" id="Resource_hbke6"]
+script = ExtResource("9_d4c6v")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_bqybk"]
+script = ExtResource("9_d4c6v")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_dqwti"]
+script = ExtResource("9_d4c6v")
+nivel = 5
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_d716q"]
+script = ExtResource("9_d4c6v")
+nivel = 10
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_bulai"]
+script = ExtResource("9_d4c6v")
+nivel = 15
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_wtvhb"]
+script = ExtResource("9_d4c6v")
+nivel = 20
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_n4tnl"]
+script = ExtResource("9_d4c6v")
+nivel = 25
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_55xc3"]
+script = ExtResource("9_d4c6v")
+nivel = 30
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_mai5h"]
+script = ExtResource("9_d4c6v")
+nivel = 35
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_2lqqi"]
+script = ExtResource("9_d4c6v")
+nivel = 40
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_4yreh"]
+script = ExtResource("9_d4c6v")
+nivel = 45
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_m42pd"]
+script = ExtResource("9_d4c6v")
+nivel = 50
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_x56jq"]
+script = ExtResource("9_d4c6v")
+nivel = 55
+moveID = 253
+
+[resource]
+script = ExtResource("10_4uemx")
+id = 1066
+baseHP = 50
+baseAttack = 65
+baseDefense = 107
+baseSpeed = 86
+baseSpAttack = 105
+baseSpDefense = 107
+types = Array[int]([14, 16])
+catchRate = 45
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Plasma"
+speciesName = "Rotom"
+cryID = ExtResource("3_mcelq")
+natDexNum = 479
+height = 0.3
+weight = 0.3
+description = "In this form, Rotom likes to play freezing
+cold pranks. You may find it's turned the
+bath you just filled to solid ice!
+It battles by spewing cold air."
+frontNormal = ExtResource("6_o33tc")
+frontShiny = ExtResource("7_yckxb")
+backNormal = ExtResource("1_rohpx")
+backShiny = ExtResource("2_5yn8r")
+icon = ExtResource("8_g3vqe")
+frontPicYOffset = 4
+backPicYOffset = 7
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_d4c6v")]([SubResource("Resource_hbke6"), SubResource("Resource_bqybk"), SubResource("Resource_dqwti"), SubResource("Resource_d716q"), SubResource("Resource_bulai"), SubResource("Resource_wtvhb"), SubResource("Resource_n4tnl"), SubResource("Resource_55xc3"), SubResource("Resource_mai5h"), SubResource("Resource_2lqqi"), SubResource("Resource_4yreh"), SubResource("Resource_m42pd"), SubResource("Resource_x56jq")])
+formSpeciesIDTable = Array[int]([479, 1064, 1065, 1066, 1067, 1068])
+formChangeTable = Array[ExtResource("5_wx5ib")]([SubResource("Resource_o4ftf"), SubResource("Resource_vr2ar"), SubResource("Resource_f13ut"), SubResource("Resource_7w7we"), SubResource("Resource_a0bru"), SubResource("Resource_s4xen")])

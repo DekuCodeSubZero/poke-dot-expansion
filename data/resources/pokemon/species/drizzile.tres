@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cp6pi0wqlqi4p"]
+
+[ext_resource type="Texture2D" uid="uid://c72xn0ilhpsbu" path="res://graphics/pokemon/drizzile/back.png" id="1_khxe4"]
+[ext_resource type="Texture2D" uid="uid://d088pb0ro00l" path="res://graphics/pokemon/drizzile/back_shiny.png" id="2_57btb"]
+[ext_resource type="AudioStream" uid="uid://dmg83av75mhmd" path="res://sfx/se/cries/drizzile.wav" id="3_lyxv4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ww76e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nhv2r"]
+[ext_resource type="Texture2D" uid="uid://edf0epggj53" path="res://graphics/pokemon/drizzile/front.png" id="6_4xus2"]
+[ext_resource type="Texture2D" uid="uid://b6ysbgfr1q8fv" path="res://graphics/pokemon/drizzile/front_shiny.png" id="7_klspd"]
+[ext_resource type="Texture2D" uid="uid://drq38jjl5dtxd" path="res://graphics/pokemon/drizzile/icon.png" id="8_yj1h1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_efxad"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6e2wy"]
+
+[sub_resource type="Resource" id="Resource_togsl"]
+script = ExtResource("4_ww76e")
+metodo = 1
+param = 35
+especieDestino = 818
+
+[sub_resource type="Resource" id="Resource_ebjne"]
+script = ExtResource("9_efxad")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_5ifv2"]
+script = ExtResource("9_efxad")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_dt3kd"]
+script = ExtResource("9_efxad")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_foc4k"]
+script = ExtResource("9_efxad")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_lavro"]
+script = ExtResource("9_efxad")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_p5dr1"]
+script = ExtResource("9_efxad")
+nivel = 19
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_534l4"]
+script = ExtResource("9_efxad")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_s1g0p"]
+script = ExtResource("9_efxad")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_q8htv"]
+script = ExtResource("9_efxad")
+nivel = 36
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_x1vdf"]
+script = ExtResource("9_efxad")
+nivel = 42
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_l7vf8"]
+script = ExtResource("9_efxad")
+nivel = 48
+moveID = 240
+
+[resource]
+script = ExtResource("10_6e2wy")
+id = 817
+baseHP = 65
+baseAttack = 60
+baseDefense = 55
+baseSpeed = 90
+baseSpAttack = 95
+baseSpDefense = 55
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 147
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 97])
+categoryName = "Water Lizard"
+speciesName = "Drizzile"
+cryID = ExtResource("3_lyxv4")
+natDexNum = 817
+height = 0.7
+weight = 11.5
+description = "A clever combatant, this Pokémon battles
+using water balloons created with
+moisture secreted from its palms."
+bodyColor = 1
+frontNormal = ExtResource("6_4xus2")
+frontShiny = ExtResource("7_klspd")
+backNormal = ExtResource("1_khxe4")
+backShiny = ExtResource("2_57btb")
+icon = ExtResource("8_yj1h1")
+frontPicYOffset = 9
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_efxad")]([SubResource("Resource_ebjne"), SubResource("Resource_5ifv2"), SubResource("Resource_dt3kd"), SubResource("Resource_foc4k"), SubResource("Resource_lavro"), SubResource("Resource_p5dr1"), SubResource("Resource_534l4"), SubResource("Resource_s1g0p"), SubResource("Resource_q8htv"), SubResource("Resource_x1vdf"), SubResource("Resource_l7vf8")])
+evolutions = Array[ExtResource("4_ww76e")]([SubResource("Resource_togsl")])

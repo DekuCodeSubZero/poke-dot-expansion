@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ctp5q0wupevyq"]
+
+[ext_resource type="Texture2D" uid="uid://s1tpqxn6q84v" path="res://graphics/pokemon/vanilluxe/back.png" id="1_7aywe"]
+[ext_resource type="Texture2D" uid="uid://ctisjxq0e3gxt" path="res://graphics/pokemon/vanilluxe/back_shiny.png" id="2_55wxp"]
+[ext_resource type="AudioStream" uid="uid://b6n2hvhln1i7s" path="res://sfx/se/cries/vanilluxe.wav" id="3_ykrhn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tbxxa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p0ina"]
+[ext_resource type="Texture2D" uid="uid://bohbxaoqnpdyr" path="res://graphics/pokemon/vanilluxe/front.png" id="6_0upff"]
+[ext_resource type="Texture2D" uid="uid://d3f6m5qwxexak" path="res://graphics/pokemon/vanilluxe/front_shiny.png" id="7_6hp84"]
+[ext_resource type="Texture2D" uid="uid://b16664v4w07d6" path="res://graphics/pokemon/vanilluxe/icon.png" id="8_n5ihi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1oex7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kv34w"]
+
+[sub_resource type="Resource" id="Resource_hpe1p"]
+script = ExtResource("9_1oex7")
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_xv030"]
+script = ExtResource("9_1oex7")
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_k3eoc"]
+script = ExtResource("9_1oex7")
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_3wbou"]
+script = ExtResource("9_1oex7")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_4l1bl"]
+script = ExtResource("9_1oex7")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_e08yf"]
+script = ExtResource("9_1oex7")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_avmae"]
+script = ExtResource("9_1oex7")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_plc7x"]
+script = ExtResource("9_1oex7")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_5s70d"]
+script = ExtResource("9_1oex7")
+nivel = 16
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_o3iwd"]
+script = ExtResource("9_1oex7")
+nivel = 20
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_r16pl"]
+script = ExtResource("9_1oex7")
+nivel = 24
+moveID = 333
+
+[sub_resource type="Resource" id="Resource_uy8ao"]
+script = ExtResource("9_1oex7")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_418kd"]
+script = ExtResource("9_1oex7")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_011n4"]
+script = ExtResource("9_1oex7")
+nivel = 38
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_eojpk"]
+script = ExtResource("9_1oex7")
+nivel = 44
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_l8ckw"]
+script = ExtResource("9_1oex7")
+nivel = 52
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_ua0db"]
+script = ExtResource("9_1oex7")
+nivel = 60
+moveID = 329
+
+[resource]
+script = ExtResource("10_kv34w")
+id = 584
+baseHP = 71
+baseAttack = 95
+baseDefense = 85
+baseSpeed = 79
+baseSpAttack = 110
+baseSpDefense = 95
+types = Array[int]([16, 16])
+catchRate = 45
+evYieldSpAttack = 3
+itemCommon = 430
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([115, 117, 133])
+categoryName = "Snowstorm"
+speciesName = "Vanilluxe"
+cryID = ExtResource("3_ykrhn")
+natDexNum = 584
+height = 1.3
+weight = 57.5
+description = "Each of its two heads has a brain, and
+when they are in agreement, it attacks
+its enemies by exhaling a violent blizzard.
+It makes snow clouds inside its body."
+bodyColor = 8
+frontNormal = ExtResource("6_0upff")
+frontShiny = ExtResource("7_6hp84")
+backNormal = ExtResource("1_7aywe")
+backShiny = ExtResource("2_55wxp")
+icon = ExtResource("8_n5ihi")
+frontPicYOffset = 4
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_1oex7")]([SubResource("Resource_hpe1p"), SubResource("Resource_xv030"), SubResource("Resource_k3eoc"), SubResource("Resource_3wbou"), SubResource("Resource_4l1bl"), SubResource("Resource_e08yf"), SubResource("Resource_avmae"), SubResource("Resource_plc7x"), SubResource("Resource_5s70d"), SubResource("Resource_o3iwd"), SubResource("Resource_r16pl"), SubResource("Resource_uy8ao"), SubResource("Resource_418kd"), SubResource("Resource_011n4"), SubResource("Resource_eojpk"), SubResource("Resource_l8ckw"), SubResource("Resource_ua0db")])

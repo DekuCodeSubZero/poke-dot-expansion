@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bhbopn2l1dqfo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nkmfm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xo11t"]
+
+[sub_resource type="Resource" id="Resource_xd2bj"]
+script = ExtResource("1_nkmfm")
+moveEffect = 57
+
+[resource]
+script = ExtResource("2_xo11t")
+id = 219
+moveName = "Safeguard"
+description = "Protects allies from status
+problems for 5 turns."
+effect = 71
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 25
+zMoveValue = 14
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_nkmfm")]([SubResource("Resource_xd2bj")])

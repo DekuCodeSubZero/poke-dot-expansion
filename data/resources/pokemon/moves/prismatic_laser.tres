@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://csgor2k4skrwd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_mu3b1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_h1b27"]
+
+[sub_resource type="Resource" id="Resource_6rxj4"]
+script = ExtResource("1_mu3b1")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_h1b27")
+id = 665
+moveName = "Prismatic Laser"
+description = "A high power laser that
+forces recharge next turn."
+type = 15
+category = 2
+power = 160
+pp = 10
+additionalEffects = Array[ExtResource("1_mu3b1")]([SubResource("Resource_6rxj4")])

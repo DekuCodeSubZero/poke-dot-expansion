@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://l2jrkc22hoy"]
+
+[ext_resource type="Texture2D" uid="uid://cgfh6boeeuvty" path="res://graphics/pokemon/raichu/alola/back.png" id="1_yxgre"]
+[ext_resource type="Texture2D" uid="uid://3qo6t1f1ah8f" path="res://graphics/pokemon/raichu/alola/back_shiny.png" id="2_e60l6"]
+[ext_resource type="AudioStream" uid="uid://dy5ccpolyixgq" path="res://sfx/se/cries/raichu.wav" id="3_cxfj4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7pskr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fxuoa"]
+[ext_resource type="Texture2D" uid="uid://dsouy5dmh0v0q" path="res://graphics/pokemon/raichu/alola/front.png" id="6_mcoos"]
+[ext_resource type="Texture2D" uid="uid://csxd5rdwdf4ie" path="res://graphics/pokemon/raichu/alola/front_shiny.png" id="7_l4gkl"]
+[ext_resource type="Texture2D" uid="uid://88icm1hmkwn8" path="res://graphics/pokemon/raichu/alola/icon.png" id="8_vcvd3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jia5v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lowuj"]
+
+[sub_resource type="Resource" id="Resource_e5n2b"]
+script = ExtResource("9_jia5v")
+nivel = 0
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_shds3"]
+script = ExtResource("9_jia5v")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_0o0vy"]
+script = ExtResource("9_jia5v")
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_w5mm7"]
+script = ExtResource("9_jia5v")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_l3bd8"]
+script = ExtResource("9_jia5v")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_jmjwr"]
+script = ExtResource("9_jia5v")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_ibk67"]
+script = ExtResource("9_jia5v")
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_jo571"]
+script = ExtResource("9_jia5v")
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_mkiab"]
+script = ExtResource("9_jia5v")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_s1yth"]
+script = ExtResource("9_jia5v")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_bwjn6"]
+script = ExtResource("9_jia5v")
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ubvui"]
+script = ExtResource("9_jia5v")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_jbb4r"]
+script = ExtResource("9_jia5v")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_axonm"]
+script = ExtResource("9_jia5v")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_spc7a"]
+script = ExtResource("9_jia5v")
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_viyhl"]
+script = ExtResource("9_jia5v")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_84ids"]
+script = ExtResource("9_jia5v")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_sml2y"]
+script = ExtResource("9_jia5v")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_3d4tc"]
+script = ExtResource("9_jia5v")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_6iden"]
+script = ExtResource("9_jia5v")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_6xw3u"]
+script = ExtResource("9_jia5v")
+nivel = 5
+moveID = 85
+
+[resource]
+script = ExtResource("10_lowuj")
+id = 958
+baseHP = 60
+baseAttack = 85
+baseDefense = 50
+baseSpeed = 110
+baseSpAttack = 95
+baseSpDefense = 85
+types = Array[int]([14, 15])
+catchRate = 75
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([207, 0, 0])
+categoryName = "Mouse"
+speciesName = "Raichu"
+cryID = ExtResource("3_cxfj4")
+natDexNum = 26
+height = 0.7
+weight = 21.0
+description = "It uses psychokinesis to control
+electricity. It focuses psychic energy
+into its tail and rides it like it's surfing.
+Another name for this Pokémon is 'hodad'."
+bodyColor = 5
+frontNormal = ExtResource("6_mcoos")
+frontShiny = ExtResource("7_l4gkl")
+backNormal = ExtResource("1_yxgre")
+backShiny = ExtResource("2_e60l6")
+icon = ExtResource("8_vcvd3")
+backPicYOffset = 6
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_jia5v")]([SubResource("Resource_e5n2b"), SubResource("Resource_shds3"), SubResource("Resource_0o0vy"), SubResource("Resource_w5mm7"), SubResource("Resource_l3bd8"), SubResource("Resource_jmjwr"), SubResource("Resource_ibk67"), SubResource("Resource_jo571"), SubResource("Resource_mkiab"), SubResource("Resource_s1yth"), SubResource("Resource_bwjn6"), SubResource("Resource_ubvui"), SubResource("Resource_jbb4r"), SubResource("Resource_axonm"), SubResource("Resource_spc7a"), SubResource("Resource_viyhl"), SubResource("Resource_84ids"), SubResource("Resource_sml2y"), SubResource("Resource_3d4tc"), SubResource("Resource_6iden"), SubResource("Resource_6xw3u")])
+formSpeciesIDTable = Array[int]([26, 958, 1553, 1554])
+isAlolanForm = true

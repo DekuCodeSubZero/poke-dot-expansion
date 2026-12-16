@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dr3jmevvaqygt"]
+
+[ext_resource type="Texture2D" uid="uid://dhkj4lqggsfu4" path="res://graphics/pokemon/bellsprout/back.png" id="1_k06ew"]
+[ext_resource type="Texture2D" uid="uid://daw4ksqyi5yel" path="res://graphics/pokemon/bellsprout/back_shiny.png" id="2_ir4tp"]
+[ext_resource type="AudioStream" uid="uid://bwoejuss4ktd0" path="res://sfx/se/cries/bellsprout.wav" id="3_u4er7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b8m8w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6p0a5"]
+[ext_resource type="Texture2D" uid="uid://tpf6keydrjkt" path="res://graphics/pokemon/bellsprout/front.png" id="6_k3q8t"]
+[ext_resource type="Texture2D" uid="uid://dy7g3lhxqymwe" path="res://graphics/pokemon/bellsprout/front_shiny.png" id="7_d3mso"]
+[ext_resource type="Texture2D" uid="uid://c1kgydhjjun27" path="res://graphics/pokemon/bellsprout/icon.png" id="8_56ve8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0k5tl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3xsy3"]
+
+[sub_resource type="Resource" id="Resource_2e1p2"]
+script = ExtResource("4_b8m8w")
+metodo = 1
+param = 21
+especieDestino = 70
+
+[sub_resource type="Resource" id="Resource_xli6n"]
+script = ExtResource("9_0k5tl")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_f2l63"]
+script = ExtResource("9_0k5tl")
+nivel = 7
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_lgvty"]
+script = ExtResource("9_0k5tl")
+nivel = 11
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_iiocw"]
+script = ExtResource("9_0k5tl")
+nivel = 13
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_lehvf"]
+script = ExtResource("9_0k5tl")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_ygjwv"]
+script = ExtResource("9_0k5tl")
+nivel = 17
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_xxiqr"]
+script = ExtResource("9_0k5tl")
+nivel = 23
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_i0i52"]
+script = ExtResource("9_0k5tl")
+nivel = 27
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_b0vhh"]
+script = ExtResource("9_0k5tl")
+nivel = 29
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_6caa8"]
+script = ExtResource("9_0k5tl")
+nivel = 35
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_ov3km"]
+script = ExtResource("9_0k5tl")
+nivel = 39
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_14fm7"]
+script = ExtResource("9_0k5tl")
+nivel = 41
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_gjoda"]
+script = ExtResource("9_0k5tl")
+nivel = 47
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_ue8u6"]
+script = ExtResource("9_0k5tl")
+nivel = 52
+moveID = 438
+
+[resource]
+script = ExtResource("10_3xsy3")
+id = 69
+baseHP = 50
+baseAttack = 75
+baseDefense = 35
+baseSpeed = 40
+baseSpAttack = 70
+types = Array[int]([13, 4])
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 82])
+categoryName = "Flower"
+speciesName = "Bellsprout"
+cryID = ExtResource("3_u4er7")
+natDexNum = 69
+height = 0.7
+weight = 4.0
+description = "A Bellsprout's thin and flexible body lets
+it bend and sway to avoid any attack,
+however strong it may be. From its mouth,
+it leaks a fluid that melts even iron."
+bodyColor = 3
+frontNormal = ExtResource("6_k3q8t")
+frontShiny = ExtResource("7_d3mso")
+backNormal = ExtResource("1_k06ew")
+backShiny = ExtResource("2_ir4tp")
+icon = ExtResource("8_56ve8")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_0k5tl")]([SubResource("Resource_xli6n"), SubResource("Resource_f2l63"), SubResource("Resource_lgvty"), SubResource("Resource_iiocw"), SubResource("Resource_lehvf"), SubResource("Resource_ygjwv"), SubResource("Resource_xxiqr"), SubResource("Resource_i0i52"), SubResource("Resource_b0vhh"), SubResource("Resource_6caa8"), SubResource("Resource_ov3km"), SubResource("Resource_14fm7"), SubResource("Resource_gjoda"), SubResource("Resource_ue8u6")])
+evolutions = Array[ExtResource("4_b8m8w")]([SubResource("Resource_2e1p2")])

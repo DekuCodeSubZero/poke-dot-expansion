@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcxtuuevsuu2i"]
+
+[ext_resource type="Texture2D" uid="uid://bjycs5ytm7pak" path="res://graphics/pokemon/weavile/back.png" id="1_tm3bo"]
+[ext_resource type="Texture2D" uid="uid://ba6j2pttlgw7d" path="res://graphics/pokemon/weavile/back_shiny.png" id="2_7k8xt"]
+[ext_resource type="AudioStream" uid="uid://by6tapm3firbe" path="res://sfx/se/cries/weavile.wav" id="3_k3i0f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f0gti"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l06dm"]
+[ext_resource type="Texture2D" uid="uid://cuvj3a0qye3wg" path="res://graphics/pokemon/weavile/front.png" id="6_pc0r1"]
+[ext_resource type="Texture2D" uid="uid://dut3u8hvgmugn" path="res://graphics/pokemon/weavile/front_shiny.png" id="7_beuye"]
+[ext_resource type="Texture2D" uid="uid://dnq5411fe5ifl" path="res://graphics/pokemon/weavile/icon.png" id="8_k7biu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_605ju"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8ae2y"]
+
+[sub_resource type="Resource" id="Resource_vmffe"]
+script = ExtResource("9_605ju")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_jbhxk"]
+script = ExtResource("9_605ju")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_yxcit"]
+script = ExtResource("9_605ju")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_5qohl"]
+script = ExtResource("9_605ju")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_gu1av"]
+script = ExtResource("9_605ju")
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ggurd"]
+script = ExtResource("9_605ju")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_jf6rx"]
+script = ExtResource("9_605ju")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_j7ppm"]
+script = ExtResource("9_605ju")
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_pru7o"]
+script = ExtResource("9_605ju")
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_eopxr"]
+script = ExtResource("9_605ju")
+nivel = 18
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_26gxc"]
+script = ExtResource("9_605ju")
+nivel = 24
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_u33iq"]
+script = ExtResource("9_605ju")
+nivel = 30
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_pfssb"]
+script = ExtResource("9_605ju")
+nivel = 36
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_uic4c"]
+script = ExtResource("9_605ju")
+nivel = 42
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_7205l"]
+script = ExtResource("9_605ju")
+nivel = 48
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_mj7rv"]
+script = ExtResource("9_605ju")
+nivel = 54
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_78u5b"]
+script = ExtResource("9_605ju")
+nivel = 60
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_bnww1"]
+script = ExtResource("9_605ju")
+nivel = 66
+moveID = 399
+
+[resource]
+script = ExtResource("10_8ae2y")
+id = 461
+baseHP = 70
+baseAttack = 120
+baseDefense = 65
+baseSpeed = 125
+baseSpAttack = 45
+baseSpDefense = 85
+types = Array[int]([18, 16])
+catchRate = 45
+evYieldAttack = 1
+evYieldSpeed = 1
+itemRare = 462
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([46, 0, 124])
+categoryName = "Sharp Claw"
+speciesName = "Weavile"
+cryID = ExtResource("3_k3i0f")
+natDexNum = 461
+height = 1.1
+weight = 34.0
+description = "They travel in groups of four or five,
+leaving signs for one another on trees
+and rocks. They bring down their prey
+with coordinated attacks."
+bodyColor = 4
+frontNormal = ExtResource("6_pc0r1")
+frontShiny = ExtResource("7_beuye")
+backNormal = ExtResource("1_tm3bo")
+backShiny = ExtResource("2_7k8xt")
+icon = ExtResource("8_k7biu")
+frontPicYOffset = 4
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_605ju")]([SubResource("Resource_vmffe"), SubResource("Resource_jbhxk"), SubResource("Resource_yxcit"), SubResource("Resource_5qohl"), SubResource("Resource_gu1av"), SubResource("Resource_ggurd"), SubResource("Resource_jf6rx"), SubResource("Resource_j7ppm"), SubResource("Resource_pru7o"), SubResource("Resource_eopxr"), SubResource("Resource_26gxc"), SubResource("Resource_u33iq"), SubResource("Resource_pfssb"), SubResource("Resource_uic4c"), SubResource("Resource_7205l"), SubResource("Resource_mj7rv"), SubResource("Resource_78u5b"), SubResource("Resource_bnww1")])

@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0yatnhpyfs0c"]
+
+[ext_resource type="Texture2D" uid="uid://nk3bfpeuhdu2" path="res://graphics/pokemon/cubone/back.png" id="1_j2ios"]
+[ext_resource type="Texture2D" uid="uid://cuuh2cycr1tv4" path="res://graphics/pokemon/cubone/back_shiny.png" id="2_5clai"]
+[ext_resource type="AudioStream" uid="uid://cakbx13csr02r" path="res://sfx/se/cries/cubone.wav" id="3_js0mc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ul2m0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qo7y1"]
+[ext_resource type="Texture2D" uid="uid://y4ma0q36vfk5" path="res://graphics/pokemon/cubone/front.png" id="6_3fun6"]
+[ext_resource type="Texture2D" uid="uid://xdi0cfsc5qx3" path="res://graphics/pokemon/cubone/front_shiny.png" id="7_v4vlx"]
+[ext_resource type="Texture2D" uid="uid://jgk4bh0xr0hs" path="res://graphics/pokemon/cubone/icon.png" id="8_c6aem"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gfmsw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3avni"]
+
+[sub_resource type="Resource" id="Resource_t6jfk"]
+script = ExtResource("4_ul2m0")
+metodo = 1
+param = 28
+especieDestino = 105
+
+[sub_resource type="Resource" id="Resource_yb6ob"]
+script = ExtResource("4_ul2m0")
+metodo = 1
+param = 28
+especieDestino = 973
+
+[sub_resource type="Resource" id="Resource_8gyiq"]
+script = ExtResource("4_ul2m0")
+especieDestino = 1483
+
+[sub_resource type="Resource" id="Resource_vmhtq"]
+script = ExtResource("9_gfmsw")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_p4swl"]
+script = ExtResource("9_gfmsw")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_1edbp"]
+script = ExtResource("9_gfmsw")
+nivel = 4
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_t57aa"]
+script = ExtResource("9_gfmsw")
+nivel = 8
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_4qu7h"]
+script = ExtResource("9_gfmsw")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_kq12a"]
+script = ExtResource("9_gfmsw")
+nivel = 16
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_4ymap"]
+script = ExtResource("9_gfmsw")
+nivel = 20
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_rcxpq"]
+script = ExtResource("9_gfmsw")
+nivel = 24
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_7dw5e"]
+script = ExtResource("9_gfmsw")
+nivel = 29
+moveID = 198
+
+[sub_resource type="Resource" id="Resource_op0p5"]
+script = ExtResource("9_gfmsw")
+nivel = 32
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_gu5k6"]
+script = ExtResource("9_gfmsw")
+nivel = 36
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_pp7jv"]
+script = ExtResource("9_gfmsw")
+nivel = 40
+moveID = 155
+
+[sub_resource type="Resource" id="Resource_og03h"]
+script = ExtResource("9_gfmsw")
+nivel = 44
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_pbn3j"]
+script = ExtResource("9_gfmsw")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_3avni")
+id = 104
+baseHP = 50
+baseAttack = 50
+baseDefense = 95
+baseSpeed = 35
+baseSpAttack = 40
+types = Array[int]([5, 5])
+catchRate = 190
+evYieldDefense = 1
+itemRare = 394
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([69, 31, 4])
+categoryName = "Lonely"
+speciesName = "Cubone"
+cryID = ExtResource("3_js0mc")
+natDexNum = 104
+height = 0.4
+weight = 6.5
+description = "It pines for the mother it will never see
+again. Seeing a likeness of its mother in
+the full moon, it cries. The stains on the
+skull it wears are from its tears."
+bodyColor = 5
+frontNormal = ExtResource("6_3fun6")
+frontShiny = ExtResource("7_v4vlx")
+backNormal = ExtResource("1_j2ios")
+backShiny = ExtResource("2_5clai")
+icon = ExtResource("8_c6aem")
+backPicYOffset = 10
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_gfmsw")]([SubResource("Resource_vmhtq"), SubResource("Resource_p4swl"), SubResource("Resource_1edbp"), SubResource("Resource_t57aa"), SubResource("Resource_4qu7h"), SubResource("Resource_kq12a"), SubResource("Resource_4ymap"), SubResource("Resource_rcxpq"), SubResource("Resource_7dw5e"), SubResource("Resource_op0p5"), SubResource("Resource_gu5k6"), SubResource("Resource_pp7jv"), SubResource("Resource_og03h"), SubResource("Resource_pbn3j")])
+evolutions = Array[ExtResource("4_ul2m0")]([SubResource("Resource_t6jfk"), SubResource("Resource_yb6ob"), SubResource("Resource_8gyiq")])

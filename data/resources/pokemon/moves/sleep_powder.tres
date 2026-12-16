@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://2wfrl3nmxlog"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_63oef"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0aabi"]
+
+[sub_resource type="Resource" id="Resource_mqrd1"]
+script = ExtResource("1_63oef")
+moveEffect = 1
+
+[resource]
+script = ExtResource("2_0aabi")
+id = 79
+moveName = "Sleep Powder"
+description = "Scatters a powder that
+causes the foe to sleep."
+effect = 6
+type = 13
+category = 3
+accuracy = 75
+pp = 15
+zMoveValue = 14
+magicCoatAffected = true
+powderMove = true
+validApprenticeMove = true
+nonVolatileStatus = 1
+additionalEffects = Array[ExtResource("1_63oef")]([SubResource("Resource_mqrd1")])

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d2d5ft824hr02"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_f1b8x"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_w063f"]
+
+[sub_resource type="Resource" id="Resource_1tqxw"]
+script = ExtResource("1_f1b8x")
+moveEffect = 163
+selfTarget = true
+
+[resource]
+script = ExtResource("2_w063f")
+id = 356
+moveName = "Gravity"
+description = "Gravity is intensified
+negating levitation."
+effect = 150
+type = 15
+category = 3
+accuracy = 0
+target = 9
+zMoveValue = 17
+ignoresProtect = true
+mirrorMoveBanned = true
+skyBattleBanned = true
+additionalEffects = Array[ExtResource("1_f1b8x")]([SubResource("Resource_1tqxw")])

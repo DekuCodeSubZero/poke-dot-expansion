@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddqf1qoll6n2i"]
+
+[ext_resource type="Texture2D" uid="uid://x7lj2dk0phsh" path="res://graphics/pokemon/golurk/mega/back.png" id="1_2hke1"]
+[ext_resource type="Texture2D" uid="uid://otwl8sjt54t0" path="res://graphics/pokemon/golurk/mega/back_shiny.png" id="2_4jei3"]
+[ext_resource type="AudioStream" uid="uid://42ew47pdnjrv" path="res://sfx/se/cries/golurk_mega.wav" id="3_nysem"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2n6nq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kru1o"]
+[ext_resource type="Texture2D" uid="uid://c6m4wjgfggxld" path="res://graphics/pokemon/golurk/mega/front.png" id="6_rjjuc"]
+[ext_resource type="Texture2D" uid="uid://hghlcwo4o71b" path="res://graphics/pokemon/golurk/mega/front_shiny.png" id="7_fhdc8"]
+[ext_resource type="Texture2D" uid="uid://dsmduylnamsor" path="res://graphics/pokemon/golurk/mega/icon.png" id="8_6d8ej"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oqdv5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yhepn"]
+
+[sub_resource type="Resource" id="Resource_qlumf"]
+script = ExtResource("5_kru1o")
+metodo = 14
+especieDestino = 1560
+item = 865
+
+[sub_resource type="Resource" id="Resource_8o8wd"]
+script = ExtResource("5_kru1o")
+metodo = 5
+especieDestino = 623
+
+[sub_resource type="Resource" id="Resource_yjnfg"]
+script = ExtResource("5_kru1o")
+metodo = 7
+especieDestino = 623
+
+[sub_resource type="Resource" id="Resource_orcuk"]
+script = ExtResource("9_oqdv5")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_1ny3o"]
+script = ExtResource("9_oqdv5")
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_najtx"]
+script = ExtResource("9_oqdv5")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_vhi8r"]
+script = ExtResource("9_oqdv5")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_18ftc"]
+script = ExtResource("9_oqdv5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_gnquf"]
+script = ExtResource("9_oqdv5")
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_ta6rp"]
+script = ExtResource("9_oqdv5")
+nivel = 12
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_pl4ob"]
+script = ExtResource("9_oqdv5")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_o36tk"]
+script = ExtResource("9_oqdv5")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_hpbo8"]
+script = ExtResource("9_oqdv5")
+nivel = 24
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_h44gg"]
+script = ExtResource("9_oqdv5")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_y3u5d"]
+script = ExtResource("9_oqdv5")
+nivel = 32
+moveID = 5
+
+[sub_resource type="Resource" id="Resource_whfcp"]
+script = ExtResource("9_oqdv5")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_el71r"]
+script = ExtResource("9_oqdv5")
+nivel = 40
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_2hf23"]
+script = ExtResource("9_oqdv5")
+nivel = 46
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_q8tgv"]
+script = ExtResource("9_oqdv5")
+nivel = 52
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_ya3oj"]
+script = ExtResource("9_oqdv5")
+nivel = 58
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_0l3sh"]
+script = ExtResource("9_oqdv5")
+nivel = 64
+moveID = 223
+
+[resource]
+script = ExtResource("10_yhepn")
+id = 1560
+baseHP = 89
+baseAttack = 159
+baseDefense = 105
+baseSpeed = 55
+baseSpAttack = 70
+baseSpDefense = 105
+types = Array[int]([5, 8])
+catchRate = 90
+expYield = 169
+evYieldAttack = 2
+itemRare = 478
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([260, 260, 260])
+categoryName = "Automaton"
+speciesName = "Golurk"
+cryID = ExtResource("3_nysem")
+natDexNum = 623
+height = 4.0
+weight = 330.0
+description = "The energy within Golurk has been
+stimulated by Mega Evolution.
+The Pokémon could explode at any moment."
+bodyColor = 3
+frontNormal = ExtResource("6_rjjuc")
+frontShiny = ExtResource("7_fhdc8")
+backNormal = ExtResource("1_2hke1")
+backShiny = ExtResource("2_4jei3")
+icon = ExtResource("8_6d8ej")
+levelUpLearnset = Array[ExtResource("9_oqdv5")]([SubResource("Resource_orcuk"), SubResource("Resource_1ny3o"), SubResource("Resource_najtx"), SubResource("Resource_vhi8r"), SubResource("Resource_18ftc"), SubResource("Resource_gnquf"), SubResource("Resource_ta6rp"), SubResource("Resource_pl4ob"), SubResource("Resource_o36tk"), SubResource("Resource_hpbo8"), SubResource("Resource_h44gg"), SubResource("Resource_y3u5d"), SubResource("Resource_whfcp"), SubResource("Resource_el71r"), SubResource("Resource_2hf23"), SubResource("Resource_q8tgv"), SubResource("Resource_ya3oj"), SubResource("Resource_0l3sh")])
+formSpeciesIDTable = Array[int]([623, 1560])
+formChangeTable = Array[ExtResource("5_kru1o")]([SubResource("Resource_qlumf"), SubResource("Resource_8o8wd"), SubResource("Resource_yjnfg")])
+isMegaEvolution = true

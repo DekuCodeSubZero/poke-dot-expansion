@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://68omji1onhyd"]
+
+[ext_resource type="Texture2D" uid="uid://bs2fwbiuv2kv2" path="res://graphics/pokemon/wyrdeer/back.png" id="1_ju7c6"]
+[ext_resource type="Texture2D" uid="uid://d1dsoi5qxesfw" path="res://graphics/pokemon/wyrdeer/back_shiny.png" id="2_5pjbp"]
+[ext_resource type="AudioStream" uid="uid://ckic1g4xbfg1d" path="res://sfx/se/cries/wyrdeer.wav" id="3_eyevx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n8ikb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p51ax"]
+[ext_resource type="Texture2D" uid="uid://bq4ds105jht0v" path="res://graphics/pokemon/wyrdeer/front.png" id="6_2tyu2"]
+[ext_resource type="Texture2D" uid="uid://c8u3kpubmvetc" path="res://graphics/pokemon/wyrdeer/front_shiny.png" id="7_1hgwe"]
+[ext_resource type="Texture2D" uid="uid://cq7m2vus3kce2" path="res://graphics/pokemon/wyrdeer/icon.png" id="8_2x7ul"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8lfbm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3p2hv"]
+
+[sub_resource type="Resource" id="Resource_00432"]
+script = ExtResource("9_8lfbm")
+nivel = 0
+moveID = 756
+
+[sub_resource type="Resource" id="Resource_ofi5s"]
+script = ExtResource("9_8lfbm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_pk2vb"]
+script = ExtResource("9_8lfbm")
+nivel = 3
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2gt2m"]
+script = ExtResource("9_8lfbm")
+nivel = 7
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_426cs"]
+script = ExtResource("9_8lfbm")
+nivel = 10
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_6jlhp"]
+script = ExtResource("9_8lfbm")
+nivel = 13
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_jo801"]
+script = ExtResource("9_8lfbm")
+nivel = 16
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_0r0fa"]
+script = ExtResource("9_8lfbm")
+nivel = 21
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_qf3p8"]
+script = ExtResource("9_8lfbm")
+nivel = 23
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ethh5"]
+script = ExtResource("9_8lfbm")
+nivel = 27
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_axd4n"]
+script = ExtResource("9_8lfbm")
+nivel = 32
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_hdetp"]
+script = ExtResource("9_8lfbm")
+nivel = 37
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_o2fm4"]
+script = ExtResource("9_8lfbm")
+nivel = 49
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_c4qoc"]
+script = ExtResource("9_8lfbm")
+nivel = 55
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_n6owx"]
+script = ExtResource("9_8lfbm")
+nivel = 62
+moveID = 224
+
+[resource]
+script = ExtResource("10_3p2hv")
+id = 899
+baseHP = 103
+baseAttack = 105
+baseDefense = 72
+baseSpeed = 65
+baseSpAttack = 105
+baseSpDefense = 75
+types = Array[int]([1, 15])
+catchRate = 45
+expYield = 263
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 119, 157])
+categoryName = "Big Horn"
+speciesName = "Wyrdeer"
+cryID = ExtResource("3_eyevx")
+natDexNum = 899
+height = 1.8
+weight = 95.1
+description = "The black orbs shine with an uncanny light
+when it is erecting invisible barriers.
+The fur shed from its beard retains heat
+and is useful for winter clothing."
+bodyColor = 7
+frontNormal = ExtResource("6_2tyu2")
+frontShiny = ExtResource("7_1hgwe")
+backNormal = ExtResource("1_ju7c6")
+backShiny = ExtResource("2_5pjbp")
+icon = ExtResource("8_2x7ul")
+levelUpLearnset = Array[ExtResource("9_8lfbm")]([SubResource("Resource_00432"), SubResource("Resource_ofi5s"), SubResource("Resource_pk2vb"), SubResource("Resource_2gt2m"), SubResource("Resource_426cs"), SubResource("Resource_6jlhp"), SubResource("Resource_jo801"), SubResource("Resource_0r0fa"), SubResource("Resource_qf3p8"), SubResource("Resource_ethh5"), SubResource("Resource_axd4n"), SubResource("Resource_hdetp"), SubResource("Resource_o2fm4"), SubResource("Resource_c4qoc"), SubResource("Resource_n6owx")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cpw40ail6t41t"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4vlim"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_u3d2h"]
+
+[sub_resource type="Resource" id="Resource_3gfyn"]
+script = ExtResource("1_4vlim")
+moveEffect = 10
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_u3d2h")
+id = 570
+moveName = "Parabolic Charge"
+description = "Damages all others and
+restores by half of it."
+type = 14
+category = 2
+power = 65
+target = 6
+pp = 20
+healingMove = true
+additionalEffects = Array[ExtResource("1_4vlim")]([SubResource("Resource_3gfyn")])

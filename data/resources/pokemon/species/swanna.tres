@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://gpqhhnliatmn"]
+
+[ext_resource type="Texture2D" uid="uid://bhiixnqgcpofd" path="res://graphics/pokemon/swanna/back.png" id="1_gc0cb"]
+[ext_resource type="Texture2D" uid="uid://8hqruymkawqm" path="res://graphics/pokemon/swanna/back_shiny.png" id="2_mptml"]
+[ext_resource type="AudioStream" uid="uid://b48b5fxuhheyf" path="res://sfx/se/cries/swanna.wav" id="3_vlg0c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_evwj1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dkwmq"]
+[ext_resource type="Texture2D" uid="uid://b4jqxqgjaklx6" path="res://graphics/pokemon/swanna/front.png" id="6_vkddq"]
+[ext_resource type="Texture2D" uid="uid://hn7hpnmx18x2" path="res://graphics/pokemon/swanna/front_shiny.png" id="7_fl6f1"]
+[ext_resource type="Texture2D" uid="uid://cr46t7tn7lwj2" path="res://graphics/pokemon/swanna/icon.png" id="8_vci24"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ddo87"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ore5l"]
+
+[sub_resource type="Resource" id="Resource_bp04a"]
+script = ExtResource("9_ddo87")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_lbrsr"]
+script = ExtResource("9_ddo87")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ff7jk"]
+script = ExtResource("9_ddo87")
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_u63hm"]
+script = ExtResource("9_ddo87")
+nivel = 13
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_i25sm"]
+script = ExtResource("9_ddo87")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_yy4av"]
+script = ExtResource("9_ddo87")
+nivel = 19
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_c68x2"]
+script = ExtResource("9_ddo87")
+nivel = 21
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_gfa1e"]
+script = ExtResource("9_ddo87")
+nivel = 24
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_4n7t5"]
+script = ExtResource("9_ddo87")
+nivel = 27
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_hc62q"]
+script = ExtResource("9_ddo87")
+nivel = 30
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_hr4sc"]
+script = ExtResource("9_ddo87")
+nivel = 34
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_8wa73"]
+script = ExtResource("9_ddo87")
+nivel = 40
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_f13m1"]
+script = ExtResource("9_ddo87")
+nivel = 47
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_xahxs"]
+script = ExtResource("9_ddo87")
+nivel = 55
+moveID = 542
+
+[resource]
+script = ExtResource("10_ore5l")
+id = 581
+baseHP = 75
+baseAttack = 87
+baseDefense = 63
+baseSpeed = 98
+baseSpAttack = 87
+baseSpDefense = 63
+types = Array[int]([12, 3])
+catchRate = 45
+expYield = 166
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([51, 145, 93])
+categoryName = "White Bird"
+speciesName = "Swanna"
+cryID = ExtResource("3_vlg0c")
+natDexNum = 581
+height = 1.3
+weight = 24.2
+description = "Despite their elegant appearance, they
+can flap their wings strongly and fly for
+thousands of miles. The one in the middle
+is the leader of the flock."
+bodyColor = 8
+frontNormal = ExtResource("6_vkddq")
+frontShiny = ExtResource("7_fl6f1")
+backNormal = ExtResource("1_gc0cb")
+backShiny = ExtResource("2_mptml")
+icon = ExtResource("8_vci24")
+frontPicYOffset = 2
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_ddo87")]([SubResource("Resource_bp04a"), SubResource("Resource_lbrsr"), SubResource("Resource_ff7jk"), SubResource("Resource_u63hm"), SubResource("Resource_i25sm"), SubResource("Resource_yy4av"), SubResource("Resource_c68x2"), SubResource("Resource_gfa1e"), SubResource("Resource_4n7t5"), SubResource("Resource_hc62q"), SubResource("Resource_hr4sc"), SubResource("Resource_8wa73"), SubResource("Resource_f13m1"), SubResource("Resource_xahxs")])

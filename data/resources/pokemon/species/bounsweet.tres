@@ -1,0 +1,102 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b4diyed8k70hk"]
+
+[ext_resource type="Texture2D" uid="uid://bvu75dwx3ha4e" path="res://graphics/pokemon/bounsweet/back.png" id="1_wo2db"]
+[ext_resource type="Texture2D" uid="uid://dlv16peb1i3sw" path="res://graphics/pokemon/bounsweet/back_shiny.png" id="2_wyhl4"]
+[ext_resource type="AudioStream" uid="uid://csoohje4k43xl" path="res://sfx/se/cries/bounsweet.wav" id="3_beudu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hlyla"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8muqs"]
+[ext_resource type="Texture2D" uid="uid://bvcq328hwpxum" path="res://graphics/pokemon/bounsweet/front.png" id="6_8c3ff"]
+[ext_resource type="Texture2D" uid="uid://be7blvv47nq7r" path="res://graphics/pokemon/bounsweet/front_shiny.png" id="7_a5hy8"]
+[ext_resource type="Texture2D" uid="uid://lfb526wrydc7" path="res://graphics/pokemon/bounsweet/icon.png" id="8_t4tp7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_snkdg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_le50t"]
+
+[sub_resource type="Resource" id="Resource_b260c"]
+script = ExtResource("4_hlyla")
+metodo = 1
+param = 18
+especieDestino = 762
+
+[sub_resource type="Resource" id="Resource_7tpbk"]
+script = ExtResource("9_snkdg")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_kmiv5"]
+script = ExtResource("9_snkdg")
+nivel = 4
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_qsne8"]
+script = ExtResource("9_snkdg")
+nivel = 8
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_i2fel"]
+script = ExtResource("9_snkdg")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_tg2ci"]
+script = ExtResource("9_snkdg")
+nivel = 16
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_483e3"]
+script = ExtResource("9_snkdg")
+nivel = 20
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_v32om"]
+script = ExtResource("9_snkdg")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_wsvkm"]
+script = ExtResource("9_snkdg")
+nivel = 28
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_ntpw3"]
+script = ExtResource("9_snkdg")
+nivel = 32
+moveID = 597
+
+[resource]
+script = ExtResource("10_le50t")
+id = 761
+baseHP = 42
+baseAttack = 30
+baseDefense = 38
+baseSpeed = 32
+baseSpAttack = 30
+baseSpDefense = 38
+types = Array[int]([13, 13])
+catchRate = 235
+expYield = 42
+evYieldHP = 1
+itemRare = 454
+genderRatio = 254
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([102, 12, 175])
+categoryName = "Fruit"
+speciesName = "Bounsweet"
+cryID = ExtResource("3_beudu")
+natDexNum = 761
+height = 0.3
+weight = 3.2
+description = "A delectable aroma pours from its body. 
+Bounsweet's sweat can be watered down
+into a juice with just the right amount
+of sweetness."
+bodyColor = 6
+frontNormal = ExtResource("6_8c3ff")
+frontShiny = ExtResource("7_a5hy8")
+backNormal = ExtResource("1_wo2db")
+backShiny = ExtResource("2_wyhl4")
+icon = ExtResource("8_t4tp7")
+frontPicYOffset = 16
+backPicYOffset = 14
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_snkdg")]([SubResource("Resource_7tpbk"), SubResource("Resource_kmiv5"), SubResource("Resource_qsne8"), SubResource("Resource_i2fel"), SubResource("Resource_tg2ci"), SubResource("Resource_483e3"), SubResource("Resource_v32om"), SubResource("Resource_wsvkm"), SubResource("Resource_ntpw3")])
+evolutions = Array[ExtResource("4_hlyla")]([SubResource("Resource_b260c")])

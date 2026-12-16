@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cb30kbojpd53k"]
+
+[ext_resource type="Texture2D" uid="uid://djhtpv8uyn0x0" path="res://graphics/pokemon/passimian/back.png" id="1_85o8l"]
+[ext_resource type="Texture2D" uid="uid://bnsskxmpu41f2" path="res://graphics/pokemon/passimian/back_shiny.png" id="2_84lds"]
+[ext_resource type="AudioStream" uid="uid://yoc4pc2i625d" path="res://sfx/se/cries/passimian.wav" id="3_kgau2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gll4y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y3et4"]
+[ext_resource type="Texture2D" uid="uid://dxtgohkxev1rn" path="res://graphics/pokemon/passimian/front.png" id="6_ylsc5"]
+[ext_resource type="Texture2D" uid="uid://c2qgva708w2xx" path="res://graphics/pokemon/passimian/front_shiny.png" id="7_imqy8"]
+[ext_resource type="Texture2D" uid="uid://wob6ff40e3or" path="res://graphics/pokemon/passimian/icon.png" id="8_vofpo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jo18b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4yob8"]
+
+[sub_resource type="Resource" id="Resource_ydkgn"]
+script = ExtResource("9_jo18b")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_spfag"]
+script = ExtResource("9_jo18b")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4uwdp"]
+script = ExtResource("9_jo18b")
+nivel = 5
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_r8pl8"]
+script = ExtResource("9_jo18b")
+nivel = 10
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_t7oeb"]
+script = ExtResource("9_jo18b")
+nivel = 15
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_q7wrj"]
+script = ExtResource("9_jo18b")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_5aab2"]
+script = ExtResource("9_jo18b")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_hs1pb"]
+script = ExtResource("9_jo18b")
+nivel = 30
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_e587f"]
+script = ExtResource("9_jo18b")
+nivel = 35
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_yncfh"]
+script = ExtResource("9_jo18b")
+nivel = 40
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_0gtix"]
+script = ExtResource("9_jo18b")
+nivel = 45
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_uml54"]
+script = ExtResource("9_jo18b")
+nivel = 50
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_3xxuq"]
+script = ExtResource("9_jo18b")
+nivel = 55
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_0omhc"]
+script = ExtResource("9_jo18b")
+nivel = 60
+moveID = 416
+
+[resource]
+script = ExtResource("10_4yob8")
+id = 766
+baseHP = 100
+baseAttack = 120
+baseDefense = 90
+baseSpeed = 80
+baseSpAttack = 40
+baseSpDefense = 60
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 172
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([222, 0, 128])
+categoryName = "Teamwork"
+speciesName = "Passimian"
+cryID = ExtResource("3_kgau2")
+natDexNum = 766
+height = 2.0
+weight = 82.8
+description = "They battle with hard berries for weapons.
+They form groups of about 20 individuals.
+Their techniques are passed from the boss
+to the group, generation upon generation."
+bodyColor = 8
+frontNormal = ExtResource("6_ylsc5")
+frontShiny = ExtResource("7_imqy8")
+backNormal = ExtResource("1_85o8l")
+backShiny = ExtResource("2_84lds")
+icon = ExtResource("8_vofpo")
+frontPicYOffset = 2
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_jo18b")]([SubResource("Resource_ydkgn"), SubResource("Resource_spfag"), SubResource("Resource_4uwdp"), SubResource("Resource_r8pl8"), SubResource("Resource_t7oeb"), SubResource("Resource_q7wrj"), SubResource("Resource_5aab2"), SubResource("Resource_hs1pb"), SubResource("Resource_e587f"), SubResource("Resource_yncfh"), SubResource("Resource_0gtix"), SubResource("Resource_uml54"), SubResource("Resource_3xxuq"), SubResource("Resource_0omhc")])

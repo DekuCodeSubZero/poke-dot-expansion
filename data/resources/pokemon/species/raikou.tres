@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xupnrkvk2pih"]
+
+[ext_resource type="Texture2D" uid="uid://b2ogbh70vm6dm" path="res://graphics/pokemon/raikou/back.png" id="1_62w08"]
+[ext_resource type="Texture2D" uid="uid://cqylyjbpalptb" path="res://graphics/pokemon/raikou/back_shiny.png" id="2_2nk0b"]
+[ext_resource type="AudioStream" uid="uid://28bcdrvjokss" path="res://sfx/se/cries/raikou.wav" id="3_4u6qq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wsrkd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cg2x2"]
+[ext_resource type="Texture2D" uid="uid://d3qbopb2d0fui" path="res://graphics/pokemon/raikou/front.png" id="6_m118r"]
+[ext_resource type="Texture2D" uid="uid://bcwnmn78ddb4q" path="res://graphics/pokemon/raikou/front_shiny.png" id="7_fpvc2"]
+[ext_resource type="Texture2D" uid="uid://dm1yiedjs68lh" path="res://graphics/pokemon/raikou/icon.png" id="8_shchk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gjtsh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0pi2b"]
+
+[sub_resource type="Resource" id="Resource_p6vxs"]
+script = ExtResource("9_gjtsh")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_btfyj"]
+script = ExtResource("9_gjtsh")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_2y7r2"]
+script = ExtResource("9_gjtsh")
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_340m4"]
+script = ExtResource("9_gjtsh")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_2ybrd"]
+script = ExtResource("9_gjtsh")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_nofvk"]
+script = ExtResource("9_gjtsh")
+nivel = 6
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_u2h6e"]
+script = ExtResource("9_gjtsh")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_temte"]
+script = ExtResource("9_gjtsh")
+nivel = 18
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_ql1jh"]
+script = ExtResource("9_gjtsh")
+nivel = 24
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_4urej"]
+script = ExtResource("9_gjtsh")
+nivel = 30
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_2x0jd"]
+script = ExtResource("9_gjtsh")
+nivel = 36
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_ttt1d"]
+script = ExtResource("9_gjtsh")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_iq31x"]
+script = ExtResource("9_gjtsh")
+nivel = 48
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_b0p5a"]
+script = ExtResource("9_gjtsh")
+nivel = 54
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_0odjx"]
+script = ExtResource("9_gjtsh")
+nivel = 60
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_jx71o"]
+script = ExtResource("9_gjtsh")
+nivel = 66
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_vyi3m"]
+script = ExtResource("9_gjtsh")
+nivel = 72
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_bc5b6"]
+script = ExtResource("9_gjtsh")
+nivel = 78
+moveID = 192
+
+[resource]
+script = ExtResource("10_0pi2b")
+id = 243
+baseHP = 90
+baseAttack = 85
+baseDefense = 75
+baseSpeed = 115
+baseSpAttack = 115
+baseSpDefense = 100
+types = Array[int]([14, 14])
+catchRate = 3
+expYield = 290
+evYieldSpeed = 2
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 39])
+categoryName = "Thunder"
+speciesName = "Raikou"
+cryID = ExtResource("3_4u6qq")
+natDexNum = 243
+height = 1.9
+weight = 178.0
+description = "Raikou embodies the speed of lightning.
+Its roars send shock waves shuddering
+through the air and ground as if
+lightning bolts were crashing down."
+bodyColor = 2
+frontNormal = ExtResource("6_m118r")
+frontShiny = ExtResource("7_fpvc2")
+backNormal = ExtResource("1_62w08")
+backShiny = ExtResource("2_2nk0b")
+icon = ExtResource("8_shchk")
+levelUpLearnset = Array[ExtResource("9_gjtsh")]([SubResource("Resource_p6vxs"), SubResource("Resource_btfyj"), SubResource("Resource_2y7r2"), SubResource("Resource_340m4"), SubResource("Resource_2ybrd"), SubResource("Resource_nofvk"), SubResource("Resource_u2h6e"), SubResource("Resource_temte"), SubResource("Resource_ql1jh"), SubResource("Resource_4urej"), SubResource("Resource_2x0jd"), SubResource("Resource_ttt1d"), SubResource("Resource_iq31x"), SubResource("Resource_b0p5a"), SubResource("Resource_0odjx"), SubResource("Resource_jx71o"), SubResource("Resource_vyi3m"), SubResource("Resource_bc5b6")])
+isSubLegendary = true

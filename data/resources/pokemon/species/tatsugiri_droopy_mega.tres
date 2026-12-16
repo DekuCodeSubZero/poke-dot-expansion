@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwfga2bg2ahf8"]
+
+[ext_resource type="Texture2D" uid="uid://do0ni8jkww6dp" path="res://graphics/pokemon/tatsugiri/back.png" id="1_61d2n"]
+[ext_resource type="Texture2D" uid="uid://nfgiikw8hk48" path="res://graphics/pokemon/tatsugiri/back_shiny.png" id="2_f3e3b"]
+[ext_resource type="AudioStream" uid="uid://bumwla7qlgyhs" path="res://sfx/se/cries/tatsugiri_mega.wav" id="3_o2hc4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p808v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u3y2p"]
+[ext_resource type="Texture2D" uid="uid://bn0di7yqyu7p3" path="res://graphics/pokemon/tatsugiri/front.png" id="6_l7isk"]
+[ext_resource type="Texture2D" uid="uid://74ufch706s2c" path="res://graphics/pokemon/tatsugiri/front_shiny.png" id="7_xoun0"]
+[ext_resource type="Texture2D" uid="uid://b1wfy8c5pobe8" path="res://graphics/pokemon/tatsugiri/icon.png" id="8_podgp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jd0mi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u3aty"]
+
+[sub_resource type="Resource" id="Resource_1fru1"]
+script = ExtResource("5_u3y2p")
+metodo = 14
+especieDestino = 1570
+item = 872
+
+[sub_resource type="Resource" id="Resource_qkf1h"]
+script = ExtResource("5_u3y2p")
+metodo = 5
+especieDestino = 1368
+
+[sub_resource type="Resource" id="Resource_cjin3"]
+script = ExtResource("5_u3y2p")
+metodo = 7
+especieDestino = 1368
+
+[sub_resource type="Resource" id="Resource_gyi2h"]
+script = ExtResource("9_jd0mi")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_v67gw"]
+script = ExtResource("9_jd0mi")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_jed6a"]
+script = ExtResource("9_jd0mi")
+nivel = 6
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ixx36"]
+script = ExtResource("9_jd0mi")
+nivel = 12
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_xy0sr"]
+script = ExtResource("9_jd0mi")
+nivel = 17
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_t6sss"]
+script = ExtResource("9_jd0mi")
+nivel = 23
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_a6vch"]
+script = ExtResource("9_jd0mi")
+nivel = 28
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_8ynob"]
+script = ExtResource("9_jd0mi")
+nivel = 34
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_dtnkj"]
+script = ExtResource("9_jd0mi")
+nivel = 39
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_vg5xj"]
+script = ExtResource("9_jd0mi")
+nivel = 43
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_7xpge"]
+script = ExtResource("9_jd0mi")
+nivel = 47
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_e8guo"]
+script = ExtResource("9_jd0mi")
+nivel = 52
+moveID = 406
+
+[resource]
+script = ExtResource("10_u3aty")
+id = 1570
+baseHP = 68
+baseAttack = 65
+baseDefense = 90
+baseSpeed = 92
+baseSpAttack = 135
+baseSpDefense = 125
+types = Array[int]([17, 12])
+catchRate = 100
+expYield = 166
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 35
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([320, 320, 320])
+categoryName = "Mimicry"
+speciesName = "Tatsugiri"
+cryID = ExtResource("3_o2hc4")
+natDexNum = 1367
+height = 0.6
+weight = 24.0
+description = "It solidifies the energy of Mega Evolution,
+building up an overflowing pile to launch
+as projectiles. These projectiles explode
+on contact."
+bodyColor = 9
+frontNormal = ExtResource("6_l7isk")
+frontShiny = ExtResource("7_xoun0")
+backNormal = ExtResource("1_61d2n")
+backShiny = ExtResource("2_f3e3b")
+icon = ExtResource("8_podgp")
+frontPicYOffset = 11
+backPicYOffset = 17
+levelUpLearnset = Array[ExtResource("9_jd0mi")]([SubResource("Resource_gyi2h"), SubResource("Resource_v67gw"), SubResource("Resource_jed6a"), SubResource("Resource_ixx36"), SubResource("Resource_xy0sr"), SubResource("Resource_t6sss"), SubResource("Resource_a6vch"), SubResource("Resource_8ynob"), SubResource("Resource_dtnkj"), SubResource("Resource_vg5xj"), SubResource("Resource_7xpge"), SubResource("Resource_e8guo")])
+formSpeciesIDTable = Array[int]([1367, 1368, 1369, 1569, 1570, 1571])
+formChangeTable = Array[ExtResource("5_u3y2p")]([SubResource("Resource_1fru1"), SubResource("Resource_qkf1h"), SubResource("Resource_cjin3")])
+isMegaEvolution = true

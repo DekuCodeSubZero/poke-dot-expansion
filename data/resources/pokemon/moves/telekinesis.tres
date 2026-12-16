@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b82fpmorplwl4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s7fq3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_p5qn4"]
+
+[sub_resource type="Resource" id="Resource_w0vni"]
+script = ExtResource("1_s7fq3")
+moveEffect = 98
+
+[resource]
+script = ExtResource("2_p5qn4")
+id = 477
+moveName = "Telekinesis"
+description = "Makes the foe float. It is
+easier to hit for 3 turns."
+effect = 162
+type = 15
+category = 3
+accuracy = 0
+pp = 15
+zMoveValue = 17
+magicCoatAffected = true
+gravityBanned = true
+additionalEffects = Array[ExtResource("1_s7fq3")]([SubResource("Resource_w0vni")])

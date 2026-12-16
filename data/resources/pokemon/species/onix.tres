@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2me3k8ibakun"]
+
+[ext_resource type="Texture2D" uid="uid://cwr1e6dns0btx" path="res://graphics/pokemon/onix/back.png" id="1_sdg52"]
+[ext_resource type="Texture2D" uid="uid://dxqbf7fm4t6kl" path="res://graphics/pokemon/onix/back_shiny.png" id="2_x4p2x"]
+[ext_resource type="AudioStream" uid="uid://cfq56privqiqu" path="res://sfx/se/cries/onix.wav" id="3_4qpu4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5y8jh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vdwpg"]
+[ext_resource type="Texture2D" uid="uid://diwvkfjjw6biq" path="res://graphics/pokemon/onix/front.png" id="6_7usbx"]
+[ext_resource type="Texture2D" uid="uid://yxj1h6j3giw3" path="res://graphics/pokemon/onix/front_shiny.png" id="7_jhy2s"]
+[ext_resource type="Texture2D" uid="uid://e6250j8br8of" path="res://graphics/pokemon/onix/icon.png" id="8_kvl5i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_trrus"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_td2pq"]
+
+[sub_resource type="Resource" id="Resource_idirj"]
+script = ExtResource("4_5y8jh")
+metodo = 2
+especieDestino = 208
+
+[sub_resource type="Resource" id="Resource_uyr1l"]
+script = ExtResource("4_5y8jh")
+metodo = 3
+param = 441
+especieDestino = 208
+
+[sub_resource type="Resource" id="Resource_mpfju"]
+script = ExtResource("9_trrus")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4s63m"]
+script = ExtResource("9_trrus")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ifikl"]
+script = ExtResource("9_trrus")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_dcnwo"]
+script = ExtResource("9_trrus")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_na4jd"]
+script = ExtResource("9_trrus")
+nivel = 4
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_ri421"]
+script = ExtResource("9_trrus")
+nivel = 8
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_034ej"]
+script = ExtResource("9_trrus")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_hwsfj"]
+script = ExtResource("9_trrus")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_b0nwd"]
+script = ExtResource("9_trrus")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_alk51"]
+script = ExtResource("9_trrus")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_lraf5"]
+script = ExtResource("9_trrus")
+nivel = 28
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_kny11"]
+script = ExtResource("9_trrus")
+nivel = 32
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_ik3xd"]
+script = ExtResource("9_trrus")
+nivel = 36
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_80nh7"]
+script = ExtResource("9_trrus")
+nivel = 40
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_x06jk"]
+script = ExtResource("9_trrus")
+nivel = 44
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_5cj5t"]
+script = ExtResource("9_trrus")
+nivel = 48
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_7ijkq"]
+script = ExtResource("9_trrus")
+nivel = 52
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_lnr8g"]
+script = ExtResource("9_trrus")
+nivel = 56
+moveID = 38
+
+[resource]
+script = ExtResource("10_td2pq")
+id = 95
+baseHP = 35
+baseAttack = 45
+baseDefense = 160
+baseSpeed = 70
+baseSpAttack = 30
+types = Array[int]([6, 5])
+catchRate = 45
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([69, 5, 133])
+categoryName = "Rock Snake"
+speciesName = "Onix"
+cryID = ExtResource("3_4qpu4")
+natDexNum = 95
+height = 8.8
+weight = 210.0
+description = "There is a magnet in its brain that
+prevents an Onix from losing direction
+while tunneling. As it grows older, its body
+becomes steadily rounder and smoother."
+bodyColor = 7
+frontNormal = ExtResource("6_7usbx")
+frontShiny = ExtResource("7_jhy2s")
+backNormal = ExtResource("1_sdg52")
+backShiny = ExtResource("2_x4p2x")
+icon = ExtResource("8_kvl5i")
+levelUpLearnset = Array[ExtResource("9_trrus")]([SubResource("Resource_mpfju"), SubResource("Resource_4s63m"), SubResource("Resource_ifikl"), SubResource("Resource_dcnwo"), SubResource("Resource_na4jd"), SubResource("Resource_ri421"), SubResource("Resource_034ej"), SubResource("Resource_hwsfj"), SubResource("Resource_b0nwd"), SubResource("Resource_alk51"), SubResource("Resource_lraf5"), SubResource("Resource_kny11"), SubResource("Resource_ik3xd"), SubResource("Resource_80nh7"), SubResource("Resource_x06jk"), SubResource("Resource_5cj5t"), SubResource("Resource_7ijkq"), SubResource("Resource_lnr8g")])
+evolutions = Array[ExtResource("4_5y8jh")]([SubResource("Resource_idirj"), SubResource("Resource_uyr1l")])

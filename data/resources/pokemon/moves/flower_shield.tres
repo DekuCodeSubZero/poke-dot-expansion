@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b45wpggd10kdj"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4fgm3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lppl8"]
+
+[sub_resource type="Resource" id="Resource_rw1df"]
+script = ExtResource("1_4fgm3")
+moveEffect = 15
+stageDef = 1
+
+[resource]
+script = ExtResource("2_lppl8")
+id = 579
+moveName = "Flower Shield"
+description = "Raises the Defense of
+Grass-type Pokémon."
+effect = 199
+type = 19
+category = 3
+accuracy = 0
+target = 9
+pp = 10
+zMoveValue = 11
+ignoresProtect = true
+mirrorMoveBanned = true
+argType = 13
+additionalEffects = Array[ExtResource("1_4fgm3")]([SubResource("Resource_rw1df")])

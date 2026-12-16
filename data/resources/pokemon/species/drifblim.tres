@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cr73wm1ww5peh"]
+
+[ext_resource type="Texture2D" uid="uid://mwow47ga0xjl" path="res://graphics/pokemon/drifblim/back.png" id="1_uenys"]
+[ext_resource type="Texture2D" uid="uid://cs62hn7pkysvs" path="res://graphics/pokemon/drifblim/back_shiny.png" id="2_kdh0o"]
+[ext_resource type="AudioStream" uid="uid://c73oilc8kwwlv" path="res://sfx/se/cries/drifblim.wav" id="3_oru2l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gra0n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rcto0"]
+[ext_resource type="Texture2D" uid="uid://6kn5fxtedan1" path="res://graphics/pokemon/drifblim/front.png" id="6_l5bna"]
+[ext_resource type="Texture2D" uid="uid://c0tlo16aame5d" path="res://graphics/pokemon/drifblim/front_shiny.png" id="7_wss5p"]
+[ext_resource type="Texture2D" uid="uid://31b28ioxn18g" path="res://graphics/pokemon/drifblim/icon.png" id="8_eyoec"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6kwt1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dugcj"]
+
+[sub_resource type="Resource" id="Resource_12nsa"]
+script = ExtResource("9_6kwt1")
+nivel = 0
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_bbxe0"]
+script = ExtResource("9_6kwt1")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_prtav"]
+script = ExtResource("9_6kwt1")
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_dx2g7"]
+script = ExtResource("9_6kwt1")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_03wl3"]
+script = ExtResource("9_6kwt1")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_nqc8e"]
+script = ExtResource("9_6kwt1")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_wcyat"]
+script = ExtResource("9_6kwt1")
+nivel = 12
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_w35tn"]
+script = ExtResource("9_6kwt1")
+nivel = 16
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_a7xoj"]
+script = ExtResource("9_6kwt1")
+nivel = 20
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_2b3er"]
+script = ExtResource("9_6kwt1")
+nivel = 24
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_1vbrk"]
+script = ExtResource("9_6kwt1")
+nivel = 24
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_jpujs"]
+script = ExtResource("9_6kwt1")
+nivel = 24
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_gsph2"]
+script = ExtResource("9_6kwt1")
+nivel = 31
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_ea3m5"]
+script = ExtResource("9_6kwt1")
+nivel = 36
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_6y5ij"]
+script = ExtResource("9_6kwt1")
+nivel = 42
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_nfv3r"]
+script = ExtResource("9_6kwt1")
+nivel = 48
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_5fd5c"]
+script = ExtResource("9_6kwt1")
+nivel = 54
+moveID = 153
+
+[resource]
+script = ExtResource("10_dugcj")
+id = 426
+baseHP = 150
+baseAttack = 80
+baseDefense = 44
+baseSpeed = 80
+baseSpAttack = 90
+baseSpDefense = 54
+types = Array[int]([8, 3])
+catchRate = 60
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 30
+growthRate = 2
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([106, 84, 138])
+categoryName = "Blimp"
+speciesName = "Drifblim"
+cryID = ExtResource("3_oru2l")
+natDexNum = 426
+height = 1.2
+weight = 15.0
+description = "Even while under careful observation,
+large flocks of Drifblim flying at dusk
+will inexplicably disappear from view.
+No one knows where they go."
+bodyColor = 6
+frontNormal = ExtResource("6_l5bna")
+frontShiny = ExtResource("7_wss5p")
+backNormal = ExtResource("1_uenys")
+backShiny = ExtResource("2_kdh0o")
+icon = ExtResource("8_eyoec")
+frontPicYOffset = 7
+backPicYOffset = 6
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_6kwt1")]([SubResource("Resource_12nsa"), SubResource("Resource_bbxe0"), SubResource("Resource_prtav"), SubResource("Resource_dx2g7"), SubResource("Resource_03wl3"), SubResource("Resource_nqc8e"), SubResource("Resource_wcyat"), SubResource("Resource_w35tn"), SubResource("Resource_a7xoj"), SubResource("Resource_2b3er"), SubResource("Resource_1vbrk"), SubResource("Resource_jpujs"), SubResource("Resource_gsph2"), SubResource("Resource_ea3m5"), SubResource("Resource_6y5ij"), SubResource("Resource_nfv3r"), SubResource("Resource_5fd5c")])

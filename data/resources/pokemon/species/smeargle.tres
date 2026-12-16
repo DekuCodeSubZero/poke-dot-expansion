@@ -1,0 +1,97 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxrj8gk12vw48"]
+
+[ext_resource type="Texture2D" uid="uid://bqyp1asnxdq6k" path="res://graphics/pokemon/smeargle/back.png" id="1_tkm7j"]
+[ext_resource type="Texture2D" uid="uid://ch8rwunuiejvy" path="res://graphics/pokemon/smeargle/back_shiny.png" id="2_vsp8j"]
+[ext_resource type="AudioStream" uid="uid://b4mtldjl7h4dv" path="res://sfx/se/cries/smeargle.wav" id="3_1qd16"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mqy1n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h00wi"]
+[ext_resource type="Texture2D" uid="uid://b0ou4w8d62anq" path="res://graphics/pokemon/smeargle/front.png" id="6_74cqu"]
+[ext_resource type="Texture2D" uid="uid://cixb53k8osh0r" path="res://graphics/pokemon/smeargle/front_shiny.png" id="7_4vifa"]
+[ext_resource type="Texture2D" uid="uid://coxe8utlubgtf" path="res://graphics/pokemon/smeargle/icon.png" id="8_quinj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xkgx6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j7381"]
+
+[sub_resource type="Resource" id="Resource_tmm4l"]
+script = ExtResource("9_xkgx6")
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_5531v"]
+script = ExtResource("9_xkgx6")
+nivel = 11
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_174dg"]
+script = ExtResource("9_xkgx6")
+nivel = 21
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_wk436"]
+script = ExtResource("9_xkgx6")
+nivel = 31
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_2rk5r"]
+script = ExtResource("9_xkgx6")
+nivel = 41
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_g15ss"]
+script = ExtResource("9_xkgx6")
+nivel = 51
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_ilq2h"]
+script = ExtResource("9_xkgx6")
+nivel = 61
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_cr7ra"]
+script = ExtResource("9_xkgx6")
+nivel = 71
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_tdqpn"]
+script = ExtResource("9_xkgx6")
+nivel = 81
+moveID = 166
+
+[sub_resource type="Resource" id="Resource_q68sp"]
+script = ExtResource("9_xkgx6")
+nivel = 91
+moveID = 166
+
+[resource]
+script = ExtResource("10_j7381")
+id = 235
+baseHP = 55
+baseAttack = 20
+baseDefense = 35
+baseSpeed = 75
+baseSpAttack = 20
+baseSpDefense = 45
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([20, 101, 141])
+categoryName = "Painter"
+speciesName = "Smeargle"
+cryID = ExtResource("3_1qd16")
+natDexNum = 235
+height = 1.2
+weight = 58.0
+description = "A Smeargle marks its territory using a
+fluid that leaks out from the tip of its
+tail. About 5,000 different marks left by
+this Pokémon have been found."
+bodyColor = 8
+frontNormal = ExtResource("6_74cqu")
+frontShiny = ExtResource("7_4vifa")
+backNormal = ExtResource("1_tkm7j")
+backShiny = ExtResource("2_vsp8j")
+icon = ExtResource("8_quinj")
+frontPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_xkgx6")]([SubResource("Resource_tmm4l"), SubResource("Resource_5531v"), SubResource("Resource_174dg"), SubResource("Resource_wk436"), SubResource("Resource_2rk5r"), SubResource("Resource_g15ss"), SubResource("Resource_ilq2h"), SubResource("Resource_cr7ra"), SubResource("Resource_tdqpn"), SubResource("Resource_q68sp")])

@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://vypoyyl0fro1"]
+
+[ext_resource type="Texture2D" uid="uid://cjcglfxn2gylm" path="res://graphics/pokemon/loudred/back.png" id="1_057ix"]
+[ext_resource type="Texture2D" uid="uid://ci36385kv46f8" path="res://graphics/pokemon/loudred/back_shiny.png" id="2_ksfee"]
+[ext_resource type="AudioStream" uid="uid://4tdrudlcswib" path="res://sfx/se/cries/loudred.wav" id="3_0okqd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_y25py"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7tbvt"]
+[ext_resource type="Texture2D" uid="uid://i2tuk2nfydjd" path="res://graphics/pokemon/loudred/front.png" id="6_b26n2"]
+[ext_resource type="Texture2D" uid="uid://wkc4gsq413do" path="res://graphics/pokemon/loudred/front_shiny.png" id="7_6fjb7"]
+[ext_resource type="Texture2D" uid="uid://dd4vu04682uc6" path="res://graphics/pokemon/loudred/icon.png" id="8_vxx3k"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8js7r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0yaaa"]
+
+[sub_resource type="Resource" id="Resource_vrcsd"]
+script = ExtResource("4_y25py")
+metodo = 1
+param = 40
+especieDestino = 295
+
+[sub_resource type="Resource" id="Resource_8u5pf"]
+script = ExtResource("9_8js7r")
+nivel = 0
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_k2n14"]
+script = ExtResource("9_8js7r")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_u85ni"]
+script = ExtResource("9_8js7r")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ek4n3"]
+script = ExtResource("9_8js7r")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_gwcyl"]
+script = ExtResource("9_8js7r")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_n5mcv"]
+script = ExtResource("9_8js7r")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_qf7kr"]
+script = ExtResource("9_8js7r")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_4v3vb"]
+script = ExtResource("9_8js7r")
+nivel = 15
+moveID = 214
+
+[sub_resource type="Resource" id="Resource_bld0y"]
+script = ExtResource("9_8js7r")
+nivel = 23
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_tap0v"]
+script = ExtResource("9_8js7r")
+nivel = 29
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_wxx04"]
+script = ExtResource("9_8js7r")
+nivel = 36
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_rx6n3"]
+script = ExtResource("9_8js7r")
+nivel = 43
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_bbhm1"]
+script = ExtResource("9_8js7r")
+nivel = 50
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_wgm6b"]
+script = ExtResource("9_8js7r")
+nivel = 57
+moveID = 304
+
+[resource]
+script = ExtResource("10_0yaaa")
+id = 294
+baseHP = 84
+baseAttack = 71
+baseDefense = 43
+baseSpeed = 48
+baseSpAttack = 71
+baseSpDefense = 43
+types = Array[int]([1, 1])
+catchRate = 120
+expYield = 126
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([43, 0, 113])
+categoryName = "Big Voice"
+speciesName = "Loudred"
+cryID = ExtResource("3_0okqd")
+natDexNum = 294
+height = 1.0
+weight = 40.5
+description = "It positions the round speakers on its
+head to assail foes with ultrasonic waves
+at massive volume. It builds power by
+stomping the ground."
+bodyColor = 1
+frontNormal = ExtResource("6_b26n2")
+frontShiny = ExtResource("7_6fjb7")
+backNormal = ExtResource("1_057ix")
+backShiny = ExtResource("2_ksfee")
+icon = ExtResource("8_vxx3k")
+frontPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_8js7r")]([SubResource("Resource_8u5pf"), SubResource("Resource_k2n14"), SubResource("Resource_u85ni"), SubResource("Resource_ek4n3"), SubResource("Resource_gwcyl"), SubResource("Resource_n5mcv"), SubResource("Resource_qf7kr"), SubResource("Resource_4v3vb"), SubResource("Resource_bld0y"), SubResource("Resource_tap0v"), SubResource("Resource_wxx04"), SubResource("Resource_rx6n3"), SubResource("Resource_bbhm1"), SubResource("Resource_wgm6b")])
+evolutions = Array[ExtResource("4_y25py")]([SubResource("Resource_vrcsd")])

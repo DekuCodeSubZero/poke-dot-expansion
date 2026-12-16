@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfygqd8o2wawp"]
+
+[ext_resource type="Texture2D" uid="uid://bsklnx1wlslec" path="res://graphics/pokemon/shelgon/back.png" id="1_8wf6n"]
+[ext_resource type="Texture2D" uid="uid://do7eiyx5v5sih" path="res://graphics/pokemon/shelgon/back_shiny.png" id="2_uvr1i"]
+[ext_resource type="AudioStream" uid="uid://brw017cys5chb" path="res://sfx/se/cries/shelgon.wav" id="3_drwmi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f10bi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k65rb"]
+[ext_resource type="Texture2D" uid="uid://culnksse14n7q" path="res://graphics/pokemon/shelgon/front.png" id="6_f0us4"]
+[ext_resource type="Texture2D" uid="uid://bkxvqwrpopuc2" path="res://graphics/pokemon/shelgon/front_shiny.png" id="7_lrpya"]
+[ext_resource type="Texture2D" uid="uid://linj1cq0nfql" path="res://graphics/pokemon/shelgon/icon.png" id="8_1riyb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kt5u0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bko5i"]
+
+[sub_resource type="Resource" id="Resource_0f3df"]
+script = ExtResource("4_f10bi")
+metodo = 1
+param = 50
+especieDestino = 373
+
+[sub_resource type="Resource" id="Resource_xbytd"]
+script = ExtResource("9_kt5u0")
+nivel = 0
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_r55nf"]
+script = ExtResource("9_kt5u0")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_aqnnp"]
+script = ExtResource("9_kt5u0")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_yxicm"]
+script = ExtResource("9_kt5u0")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_53aby"]
+script = ExtResource("9_kt5u0")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_aqg8q"]
+script = ExtResource("9_kt5u0")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_r2m7c"]
+script = ExtResource("9_kt5u0")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_sbm6m"]
+script = ExtResource("9_kt5u0")
+nivel = 25
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_s7yqy"]
+script = ExtResource("9_kt5u0")
+nivel = 33
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_3rrus"]
+script = ExtResource("9_kt5u0")
+nivel = 39
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_qlkq3"]
+script = ExtResource("9_kt5u0")
+nivel = 46
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_cu14u"]
+script = ExtResource("9_kt5u0")
+nivel = 53
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_grh77"]
+script = ExtResource("9_kt5u0")
+nivel = 60
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_gy3mq"]
+script = ExtResource("9_kt5u0")
+nivel = 67
+moveID = 38
+
+[resource]
+script = ExtResource("10_bko5i")
+id = 372
+baseHP = 65
+baseAttack = 95
+baseDefense = 100
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 50
+types = Array[int]([17, 17])
+catchRate = 45
+evYieldDefense = 2
+itemRare = 439
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([69, 0, 142])
+categoryName = "Endurance"
+speciesName = "Shelgon"
+cryID = ExtResource("3_drwmi")
+natDexNum = 372
+height = 1.1
+weight = 110.5
+description = "It hardly eats while it awaits evolution.
+It becomes hardier by enduring hunger.
+Its shell peels off the instant it begins
+to evolve."
+bodyColor = 8
+frontNormal = ExtResource("6_f0us4")
+frontShiny = ExtResource("7_lrpya")
+backNormal = ExtResource("1_8wf6n")
+backShiny = ExtResource("2_uvr1i")
+icon = ExtResource("8_1riyb")
+frontPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_kt5u0")]([SubResource("Resource_xbytd"), SubResource("Resource_r55nf"), SubResource("Resource_aqnnp"), SubResource("Resource_yxicm"), SubResource("Resource_53aby"), SubResource("Resource_aqg8q"), SubResource("Resource_r2m7c"), SubResource("Resource_sbm6m"), SubResource("Resource_s7yqy"), SubResource("Resource_3rrus"), SubResource("Resource_qlkq3"), SubResource("Resource_cu14u"), SubResource("Resource_grh77"), SubResource("Resource_gy3mq")])
+evolutions = Array[ExtResource("4_f10bi")]([SubResource("Resource_0f3df")])

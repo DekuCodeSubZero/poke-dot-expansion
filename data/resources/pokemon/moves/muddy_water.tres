@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cyelex6rn6fb"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cqsvm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_2fa6u"]
+
+[sub_resource type="Resource" id="Resource_doy36"]
+script = ExtResource("1_cqsvm")
+moveEffect = 16
+chance = 30
+stageAccuracy = -1
+
+[resource]
+script = ExtResource("2_2fa6u")
+id = 330
+moveName = "Muddy Water"
+description = "Attacks with muddy water.
+May lower accuracy."
+type = 12
+category = 2
+power = 90
+accuracy = 85
+target = 4
+pp = 10
+skyBattleBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_cqsvm")]([SubResource("Resource_doy36")])

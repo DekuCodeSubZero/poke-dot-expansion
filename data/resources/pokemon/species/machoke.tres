@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3722wahlqgal"]
+
+[ext_resource type="Texture2D" uid="uid://ecs0xqdbl451" path="res://graphics/pokemon/machoke/back.png" id="1_y81vh"]
+[ext_resource type="Texture2D" uid="uid://bdb0ioevtjjut" path="res://graphics/pokemon/machoke/back_shiny.png" id="2_mb3uj"]
+[ext_resource type="AudioStream" uid="uid://dgeecmp6mxjfc" path="res://sfx/se/cries/machoke.wav" id="3_3v76j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_75ins"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lgron"]
+[ext_resource type="Texture2D" uid="uid://771ej44qtffe" path="res://graphics/pokemon/machoke/front.png" id="6_ps7ok"]
+[ext_resource type="Texture2D" uid="uid://swnc10iwh6vy" path="res://graphics/pokemon/machoke/front_shiny.png" id="7_kd2hl"]
+[ext_resource type="Texture2D" uid="uid://b5f5vfbd6ry28" path="res://graphics/pokemon/machoke/icon.png" id="8_insxj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sd13l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wsc2f"]
+
+[sub_resource type="Resource" id="Resource_hlpxa"]
+script = ExtResource("4_75ins")
+metodo = 2
+especieDestino = 68
+
+[sub_resource type="Resource" id="Resource_ic72i"]
+script = ExtResource("4_75ins")
+metodo = 3
+param = 796
+especieDestino = 68
+
+[sub_resource type="Resource" id="Resource_hmn1g"]
+script = ExtResource("9_sd13l")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_6haue"]
+script = ExtResource("9_sd13l")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ahbkx"]
+script = ExtResource("9_sd13l")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_uwau3"]
+script = ExtResource("9_sd13l")
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_3wfje"]
+script = ExtResource("9_sd13l")
+nivel = 12
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_edlai"]
+script = ExtResource("9_sd13l")
+nivel = 16
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_05pfj"]
+script = ExtResource("9_sd13l")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1dg2w"]
+script = ExtResource("9_sd13l")
+nivel = 24
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_kmcp8"]
+script = ExtResource("9_sd13l")
+nivel = 31
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_el6ja"]
+script = ExtResource("9_sd13l")
+nivel = 36
+moveID = 530
+
+[sub_resource type="Resource" id="Resource_1370u"]
+script = ExtResource("9_sd13l")
+nivel = 42
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_xpwob"]
+script = ExtResource("9_sd13l")
+nivel = 48
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_3w5iy"]
+script = ExtResource("9_sd13l")
+nivel = 54
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_t4j8v"]
+script = ExtResource("9_sd13l")
+nivel = 60
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_ahim4"]
+script = ExtResource("9_sd13l")
+nivel = 66
+moveID = 38
+
+[resource]
+script = ExtResource("10_wsc2f")
+id = 67
+baseHP = 80
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 45
+baseSpAttack = 50
+types = Array[int]([2, 2])
+catchRate = 90
+evYieldAttack = 2
+itemRare = 469
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 99, 80])
+categoryName = "Superpower"
+speciesName = "Machoke"
+cryID = ExtResource("3_3v76j")
+natDexNum = 67
+height = 1.5
+weight = 70.5
+description = "A belt is worn by a Machoke to keep its
+overwhelming power under control.
+Because it is so dangerous, no one has
+ever removed the belt."
+bodyColor = 7
+frontNormal = ExtResource("6_ps7ok")
+frontShiny = ExtResource("7_kd2hl")
+backNormal = ExtResource("1_y81vh")
+backShiny = ExtResource("2_mb3uj")
+icon = ExtResource("8_insxj")
+levelUpLearnset = Array[ExtResource("9_sd13l")]([SubResource("Resource_hmn1g"), SubResource("Resource_6haue"), SubResource("Resource_ahbkx"), SubResource("Resource_uwau3"), SubResource("Resource_3wfje"), SubResource("Resource_edlai"), SubResource("Resource_05pfj"), SubResource("Resource_1dg2w"), SubResource("Resource_kmcp8"), SubResource("Resource_el6ja"), SubResource("Resource_1370u"), SubResource("Resource_xpwob"), SubResource("Resource_3w5iy"), SubResource("Resource_t4j8v"), SubResource("Resource_ahim4")])
+evolutions = Array[ExtResource("4_75ins")]([SubResource("Resource_hlpxa"), SubResource("Resource_ic72i")])

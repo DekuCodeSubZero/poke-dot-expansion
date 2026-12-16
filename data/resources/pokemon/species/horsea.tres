@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3aeud3jmuxhq"]
+
+[ext_resource type="Texture2D" uid="uid://dv7qlnv6d2b1q" path="res://graphics/pokemon/horsea/back.png" id="1_unyvv"]
+[ext_resource type="Texture2D" uid="uid://clutp3wbng75i" path="res://graphics/pokemon/horsea/back_shiny.png" id="2_3ecil"]
+[ext_resource type="AudioStream" uid="uid://cy0golkpr6fw" path="res://sfx/se/cries/horsea.wav" id="3_0js5g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vomuy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kiyd8"]
+[ext_resource type="Texture2D" uid="uid://beo1q12424mln" path="res://graphics/pokemon/horsea/front.png" id="6_c1d5n"]
+[ext_resource type="Texture2D" uid="uid://d37dirboxg1kh" path="res://graphics/pokemon/horsea/front_shiny.png" id="7_a2d3c"]
+[ext_resource type="Texture2D" uid="uid://yiq1omirljwt" path="res://graphics/pokemon/horsea/icon.png" id="8_k76sd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q3etc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g13j3"]
+
+[sub_resource type="Resource" id="Resource_uywgp"]
+script = ExtResource("4_vomuy")
+metodo = 1
+param = 32
+especieDestino = 117
+
+[sub_resource type="Resource" id="Resource_vajci"]
+script = ExtResource("9_q3etc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hfgly"]
+script = ExtResource("9_q3etc")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_o3ph7"]
+script = ExtResource("9_q3etc")
+nivel = 5
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_npxe6"]
+script = ExtResource("9_q3etc")
+nivel = 10
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_mcd8d"]
+script = ExtResource("9_q3etc")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_0aiyi"]
+script = ExtResource("9_q3etc")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_05iix"]
+script = ExtResource("9_q3etc")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_t651t"]
+script = ExtResource("9_q3etc")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_wvuhm"]
+script = ExtResource("9_q3etc")
+nivel = 35
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_vsnik"]
+script = ExtResource("9_q3etc")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_sbkin"]
+script = ExtResource("9_q3etc")
+nivel = 45
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_gdp6h"]
+script = ExtResource("9_q3etc")
+nivel = 50
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_fajt0"]
+script = ExtResource("9_q3etc")
+nivel = 55
+moveID = 240
+
+[resource]
+script = ExtResource("10_g13j3")
+id = 116
+baseHP = 30
+baseAttack = 40
+baseDefense = 70
+baseSpeed = 60
+baseSpAttack = 70
+types = Array[int]([12, 12])
+catchRate = 225
+evYieldSpAttack = 1
+itemRare = 227
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([33, 97, 6])
+categoryName = "Dragon"
+speciesName = "Horsea"
+cryID = ExtResource("3_0js5g")
+natDexNum = 116
+height = 0.4
+weight = 8.0
+description = "By cleverly flicking the fins on its back
+side to side, it moves in any direction
+while facing forward. It spits ink to
+escape if it senses danger."
+bodyColor = 1
+frontNormal = ExtResource("6_c1d5n")
+frontShiny = ExtResource("7_a2d3c")
+backNormal = ExtResource("1_unyvv")
+backShiny = ExtResource("2_3ecil")
+icon = ExtResource("8_k76sd")
+levelUpLearnset = Array[ExtResource("9_q3etc")]([SubResource("Resource_vajci"), SubResource("Resource_hfgly"), SubResource("Resource_o3ph7"), SubResource("Resource_npxe6"), SubResource("Resource_mcd8d"), SubResource("Resource_0aiyi"), SubResource("Resource_05iix"), SubResource("Resource_t651t"), SubResource("Resource_wvuhm"), SubResource("Resource_vsnik"), SubResource("Resource_sbkin"), SubResource("Resource_gdp6h"), SubResource("Resource_fajt0")])
+evolutions = Array[ExtResource("4_vomuy")]([SubResource("Resource_uywgp")])

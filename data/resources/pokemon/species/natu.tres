@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://g0fvfx15krwr"]
+
+[ext_resource type="Texture2D" uid="uid://bjvh4yx3pamp1" path="res://graphics/pokemon/natu/back.png" id="1_u3xnv"]
+[ext_resource type="Texture2D" uid="uid://dk2ugsvm6av5k" path="res://graphics/pokemon/natu/back_shiny.png" id="2_x3uy8"]
+[ext_resource type="AudioStream" uid="uid://b7s3j4kr2ulpw" path="res://sfx/se/cries/natu.wav" id="3_r6m1s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7emb4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fahod"]
+[ext_resource type="Texture2D" uid="uid://bw6hegbbt5edf" path="res://graphics/pokemon/natu/front.png" id="6_bmcfr"]
+[ext_resource type="Texture2D" uid="uid://bn83t7wnc7w4i" path="res://graphics/pokemon/natu/front_shiny.png" id="7_ody6o"]
+[ext_resource type="Texture2D" uid="uid://d1bhec1rtn2xo" path="res://graphics/pokemon/natu/icon.png" id="8_nycy5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_517bc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_a2eb0"]
+
+[sub_resource type="Resource" id="Resource_op6g0"]
+script = ExtResource("4_7emb4")
+metodo = 1
+param = 25
+especieDestino = 178
+
+[sub_resource type="Resource" id="Resource_iedo4"]
+script = ExtResource("9_517bc")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_0y4m2"]
+script = ExtResource("9_517bc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_dtx50"]
+script = ExtResource("9_517bc")
+nivel = 5
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_akdco"]
+script = ExtResource("9_517bc")
+nivel = 10
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_5pnus"]
+script = ExtResource("9_517bc")
+nivel = 15
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_uxb0c"]
+script = ExtResource("9_517bc")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_fw1a2"]
+script = ExtResource("9_517bc")
+nivel = 26
+moveID = 375
+
+[sub_resource type="Resource" id="Resource_mjtof"]
+script = ExtResource("9_517bc")
+nivel = 30
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_q2sig"]
+script = ExtResource("9_517bc")
+nivel = 35
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_3canr"]
+script = ExtResource("9_517bc")
+nivel = 35
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_0edxu"]
+script = ExtResource("9_517bc")
+nivel = 40
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_7mnwm"]
+script = ExtResource("9_517bc")
+nivel = 45
+moveID = 248
+
+[resource]
+script = ExtResource("10_a2eb0")
+id = 177
+baseHP = 40
+baseAttack = 50
+baseDefense = 45
+baseSpeed = 70
+baseSpAttack = 70
+baseSpDefense = 45
+types = Array[int]([15, 3])
+catchRate = 190
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([28, 48, 156])
+categoryName = "Tiny Bird"
+speciesName = "Natu"
+cryID = ExtResource("3_r6m1s")
+natDexNum = 177
+height = 0.2
+weight = 2.0
+description = "It runs up short trees that grow on the
+savanna to peck at new shoots.
+A Natu's eyes look as if they are
+always observing something."
+bodyColor = 3
+frontNormal = ExtResource("6_bmcfr")
+frontShiny = ExtResource("7_ody6o")
+backNormal = ExtResource("1_u3xnv")
+backShiny = ExtResource("2_x3uy8")
+icon = ExtResource("8_nycy5")
+levelUpLearnset = Array[ExtResource("9_517bc")]([SubResource("Resource_iedo4"), SubResource("Resource_0y4m2"), SubResource("Resource_dtx50"), SubResource("Resource_akdco"), SubResource("Resource_5pnus"), SubResource("Resource_uxb0c"), SubResource("Resource_fw1a2"), SubResource("Resource_mjtof"), SubResource("Resource_q2sig"), SubResource("Resource_3canr"), SubResource("Resource_0edxu"), SubResource("Resource_7mnwm")])
+evolutions = Array[ExtResource("4_7emb4")]([SubResource("Resource_op6g0")])

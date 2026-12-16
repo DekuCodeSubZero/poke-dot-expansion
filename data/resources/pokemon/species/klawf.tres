@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cetjplo7owkc5"]
+
+[ext_resource type="Texture2D" uid="uid://ciiwikg3v0yii" path="res://graphics/pokemon/klawf/back.png" id="1_jgufa"]
+[ext_resource type="Texture2D" uid="uid://bmyvtavp2q2ek" path="res://graphics/pokemon/klawf/back_shiny.png" id="2_3a7ko"]
+[ext_resource type="AudioStream" uid="uid://cn5bgvdb3olv4" path="res://sfx/se/cries/klawf.wav" id="3_ol7fx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mefx5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lvm4x"]
+[ext_resource type="Texture2D" uid="uid://drlqiybxdbjo5" path="res://graphics/pokemon/klawf/front.png" id="6_si6p5"]
+[ext_resource type="Texture2D" uid="uid://blikk1k0pytk3" path="res://graphics/pokemon/klawf/front_shiny.png" id="7_njeff"]
+[ext_resource type="Texture2D" uid="uid://0xd1guc78opa" path="res://graphics/pokemon/klawf/icon.png" id="8_20lde"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a3hk0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8h3ne"]
+
+[sub_resource type="Resource" id="Resource_ujcvd"]
+script = ExtResource("9_a3hk0")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_prreb"]
+script = ExtResource("9_a3hk0")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_srtsf"]
+script = ExtResource("9_a3hk0")
+nivel = 6
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_qw06r"]
+script = ExtResource("9_a3hk0")
+nivel = 9
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_hspnr"]
+script = ExtResource("9_a3hk0")
+nivel = 13
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_xhohp"]
+script = ExtResource("9_a3hk0")
+nivel = 17
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_ox4um"]
+script = ExtResource("9_a3hk0")
+nivel = 21
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_k8h1o"]
+script = ExtResource("9_a3hk0")
+nivel = 24
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_arfrf"]
+script = ExtResource("9_a3hk0")
+nivel = 29
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_bgyp3"]
+script = ExtResource("9_a3hk0")
+nivel = 33
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_vb562"]
+script = ExtResource("9_a3hk0")
+nivel = 37
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_jxpdk"]
+script = ExtResource("9_a3hk0")
+nivel = 42
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_cpwce"]
+script = ExtResource("9_a3hk0")
+nivel = 47
+moveID = 630
+
+[sub_resource type="Resource" id="Resource_rxt2b"]
+script = ExtResource("9_a3hk0")
+nivel = 51
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_dqivb"]
+script = ExtResource("9_a3hk0")
+nivel = 56
+moveID = 12
+
+[resource]
+script = ExtResource("10_8h3ne")
+id = 1338
+baseHP = 70
+baseAttack = 100
+baseDefense = 115
+baseSpeed = 75
+baseSpAttack = 35
+baseSpDefense = 55
+types = Array[int]([6, 6])
+catchRate = 120
+expYield = 158
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([271, 75, 144])
+categoryName = "Ambush"
+speciesName = "Klawf"
+cryID = ExtResource("3_ol7fx")
+natDexNum = 1338
+height = 1.3
+weight = 79.0
+description = "Klawf hangs upside-down from
+cliffs, waiting for prey. But Klawf can't
+remain in this position for long
+because its blood rushes to its head."
+frontNormal = ExtResource("6_si6p5")
+frontShiny = ExtResource("7_njeff")
+backNormal = ExtResource("1_jgufa")
+backShiny = ExtResource("2_3a7ko")
+icon = ExtResource("8_20lde")
+frontPicYOffset = 14
+backPicYOffset = 20
+levelUpLearnset = Array[ExtResource("9_a3hk0")]([SubResource("Resource_ujcvd"), SubResource("Resource_prreb"), SubResource("Resource_srtsf"), SubResource("Resource_qw06r"), SubResource("Resource_hspnr"), SubResource("Resource_xhohp"), SubResource("Resource_ox4um"), SubResource("Resource_k8h1o"), SubResource("Resource_arfrf"), SubResource("Resource_bgyp3"), SubResource("Resource_vb562"), SubResource("Resource_jxpdk"), SubResource("Resource_cpwce"), SubResource("Resource_rxt2b"), SubResource("Resource_dqivb")])

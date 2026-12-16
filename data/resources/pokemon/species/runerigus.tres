@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d1yutplkccvw6"]
+
+[ext_resource type="Texture2D" uid="uid://co3rnobqfy8hs" path="res://graphics/pokemon/runerigus/back.png" id="1_fji0b"]
+[ext_resource type="Texture2D" uid="uid://dgbg7stajdbbl" path="res://graphics/pokemon/runerigus/back_shiny.png" id="2_qapfr"]
+[ext_resource type="AudioStream" uid="uid://ct73iucyhg5uk" path="res://sfx/se/cries/runerigus.wav" id="3_t1w8b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ntv4s"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wdhrs"]
+[ext_resource type="Texture2D" uid="uid://cus07fviywnf8" path="res://graphics/pokemon/runerigus/front.png" id="6_a5q8w"]
+[ext_resource type="Texture2D" uid="uid://wecjq3nw44ra" path="res://graphics/pokemon/runerigus/front_shiny.png" id="7_6nkol"]
+[ext_resource type="Texture2D" uid="uid://dy53n2nspne7" path="res://graphics/pokemon/runerigus/icon.png" id="8_poswb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7ukp7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tdwv5"]
+
+[sub_resource type="Resource" id="Resource_cwwc4"]
+script = ExtResource("9_7ukp7")
+nivel = 0
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_hn787"]
+script = ExtResource("9_7ukp7")
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_wevgl"]
+script = ExtResource("9_7ukp7")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_irsl3"]
+script = ExtResource("9_7ukp7")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_2pk0o"]
+script = ExtResource("9_7ukp7")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_333mb"]
+script = ExtResource("9_7ukp7")
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_dyyr3"]
+script = ExtResource("9_7ukp7")
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_lwrsb"]
+script = ExtResource("9_7ukp7")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_nkngi"]
+script = ExtResource("9_7ukp7")
+nivel = 16
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_u72yu"]
+script = ExtResource("9_7ukp7")
+nivel = 20
+moveID = 578
+
+[sub_resource type="Resource" id="Resource_igsrs"]
+script = ExtResource("9_7ukp7")
+nivel = 24
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_t4nik"]
+script = ExtResource("9_7ukp7")
+nivel = 28
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_7u3i1"]
+script = ExtResource("9_7ukp7")
+nivel = 32
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_q7tss"]
+script = ExtResource("9_7ukp7")
+nivel = 38
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_41vq3"]
+script = ExtResource("9_7ukp7")
+nivel = 44
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_bq2k0"]
+script = ExtResource("9_7ukp7")
+nivel = 50
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_5rpx3"]
+script = ExtResource("9_7ukp7")
+nivel = 56
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_23hqv"]
+script = ExtResource("9_7ukp7")
+nivel = 56
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_pwsdl"]
+script = ExtResource("9_7ukp7")
+nivel = 62
+moveID = 194
+
+[resource]
+script = ExtResource("10_tdwv5")
+id = 867
+baseHP = 58
+baseAttack = 95
+baseDefense = 145
+baseSpeed = 30
+baseSpAttack = 50
+baseSpDefense = 105
+types = Array[int]([5, 8])
+catchRate = 90
+expYield = 169
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([254, 0, 0])
+categoryName = "Grudge"
+speciesName = "Runerigus"
+cryID = ExtResource("3_t1w8b")
+natDexNum = 867
+height = 1.6
+weight = 66.6
+description = "A powerful curse was woven into an ancient
+painting. After absorbing the spirit of
+a Yamask, the painting began to move."
+bodyColor = 7
+frontNormal = ExtResource("6_a5q8w")
+frontShiny = ExtResource("7_6nkol")
+backNormal = ExtResource("1_fji0b")
+backShiny = ExtResource("2_qapfr")
+icon = ExtResource("8_poswb")
+frontPicYOffset = 2
+backPicYOffset = 9
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_7ukp7")]([SubResource("Resource_cwwc4"), SubResource("Resource_hn787"), SubResource("Resource_wevgl"), SubResource("Resource_irsl3"), SubResource("Resource_2pk0o"), SubResource("Resource_333mb"), SubResource("Resource_dyyr3"), SubResource("Resource_lwrsb"), SubResource("Resource_nkngi"), SubResource("Resource_u72yu"), SubResource("Resource_igsrs"), SubResource("Resource_t4nik"), SubResource("Resource_7u3i1"), SubResource("Resource_q7tss"), SubResource("Resource_41vq3"), SubResource("Resource_bq2k0"), SubResource("Resource_5rpx3"), SubResource("Resource_23hqv"), SubResource("Resource_pwsdl")])

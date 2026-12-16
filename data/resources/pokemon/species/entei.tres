@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://n3ruafmyqbbo"]
+
+[ext_resource type="Texture2D" uid="uid://703hevebufyy" path="res://graphics/pokemon/entei/back.png" id="1_742je"]
+[ext_resource type="Texture2D" uid="uid://b2hlsiwmucuaf" path="res://graphics/pokemon/entei/back_shiny.png" id="2_wkxuk"]
+[ext_resource type="AudioStream" uid="uid://bccf4t61c5c5j" path="res://sfx/se/cries/entei.wav" id="3_qxxty"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mx5yq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_42li0"]
+[ext_resource type="Texture2D" uid="uid://o2ex66q45w4p" path="res://graphics/pokemon/entei/front.png" id="6_8syj2"]
+[ext_resource type="Texture2D" uid="uid://t0wda6m3hq14" path="res://graphics/pokemon/entei/front_shiny.png" id="7_hlver"]
+[ext_resource type="Texture2D" uid="uid://c3manhotg3jrk" path="res://graphics/pokemon/entei/icon.png" id="8_8whdh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k86uq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rw0v6"]
+
+[sub_resource type="Resource" id="Resource_or0f3"]
+script = ExtResource("9_k86uq")
+moveID = 221
+
+[sub_resource type="Resource" id="Resource_4uou0"]
+script = ExtResource("9_k86uq")
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_uo5s3"]
+script = ExtResource("9_k86uq")
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_2bu5u"]
+script = ExtResource("9_k86uq")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_u3f5o"]
+script = ExtResource("9_k86uq")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_2g2a3"]
+script = ExtResource("9_k86uq")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_brssi"]
+script = ExtResource("9_k86uq")
+nivel = 6
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_vpofd"]
+script = ExtResource("9_k86uq")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_y686v"]
+script = ExtResource("9_k86uq")
+nivel = 18
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_2mc4j"]
+script = ExtResource("9_k86uq")
+nivel = 24
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_w2lyx"]
+script = ExtResource("9_k86uq")
+nivel = 30
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_phgbl"]
+script = ExtResource("9_k86uq")
+nivel = 36
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_k71sd"]
+script = ExtResource("9_k86uq")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_hfm0b"]
+script = ExtResource("9_k86uq")
+nivel = 48
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_j4bbr"]
+script = ExtResource("9_k86uq")
+nivel = 54
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_yta44"]
+script = ExtResource("9_k86uq")
+nivel = 60
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_kmgdc"]
+script = ExtResource("9_k86uq")
+nivel = 66
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_pbmp5"]
+script = ExtResource("9_k86uq")
+nivel = 72
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_2e3a6"]
+script = ExtResource("9_k86uq")
+nivel = 78
+moveID = 284
+
+[resource]
+script = ExtResource("10_rw0v6")
+id = 244
+baseHP = 115
+baseAttack = 115
+baseDefense = 85
+baseSpeed = 100
+baseSpAttack = 90
+baseSpDefense = 75
+types = Array[int]([11, 11])
+catchRate = 3
+expYield = 290
+evYieldHP = 1
+evYieldAttack = 2
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 39])
+categoryName = "Volcano"
+speciesName = "Entei"
+cryID = ExtResource("3_qxxty")
+natDexNum = 244
+height = 2.1
+weight = 198.0
+description = "Entei embodies the passion of magma.
+It is thought to have been born in the
+eruption of a volcano. It blasts fire that
+consumes all that it touches."
+bodyColor = 5
+frontNormal = ExtResource("6_8syj2")
+frontShiny = ExtResource("7_hlver")
+backNormal = ExtResource("1_742je")
+backShiny = ExtResource("2_wkxuk")
+icon = ExtResource("8_8whdh")
+levelUpLearnset = Array[ExtResource("9_k86uq")]([SubResource("Resource_or0f3"), SubResource("Resource_4uou0"), SubResource("Resource_uo5s3"), SubResource("Resource_2bu5u"), SubResource("Resource_u3f5o"), SubResource("Resource_2g2a3"), SubResource("Resource_brssi"), SubResource("Resource_vpofd"), SubResource("Resource_y686v"), SubResource("Resource_2mc4j"), SubResource("Resource_w2lyx"), SubResource("Resource_phgbl"), SubResource("Resource_k71sd"), SubResource("Resource_hfm0b"), SubResource("Resource_j4bbr"), SubResource("Resource_yta44"), SubResource("Resource_kmgdc"), SubResource("Resource_pbmp5"), SubResource("Resource_2e3a6")])
+isSubLegendary = true

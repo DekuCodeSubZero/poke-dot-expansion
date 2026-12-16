@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dx8uhj71i8kut"]
+
+[ext_resource type="Texture2D" uid="uid://3qgvujkr62cm" path="res://graphics/pokemon/goodra/hisui/back.png" id="1_lsm7i"]
+[ext_resource type="Texture2D" uid="uid://bjc0npsle10so" path="res://graphics/pokemon/goodra/hisui/back_shiny.png" id="2_1dv3n"]
+[ext_resource type="AudioStream" uid="uid://n2rbocm0uevu" path="res://sfx/se/cries/goodra.wav" id="3_fqp6e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qnt3r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8qpt1"]
+[ext_resource type="Texture2D" uid="uid://dvl5hf1xvwxn4" path="res://graphics/pokemon/goodra/hisui/front.png" id="6_wqhwy"]
+[ext_resource type="Texture2D" uid="uid://dlxb7nuidij06" path="res://graphics/pokemon/goodra/hisui/front_shiny.png" id="7_mos7e"]
+[ext_resource type="Texture2D" uid="uid://cf34mstgvdejs" path="res://graphics/pokemon/goodra/hisui/icon.png" id="8_exnjh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wxuf8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_l537t"]
+
+[sub_resource type="Resource" id="Resource_3fp0j"]
+script = ExtResource("9_wxuf8")
+nivel = 0
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_e8bng"]
+script = ExtResource("9_wxuf8")
+moveID = 770
+
+[sub_resource type="Resource" id="Resource_psywm"]
+script = ExtResource("9_wxuf8")
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_vr1kt"]
+script = ExtResource("9_wxuf8")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_p25qk"]
+script = ExtResource("9_wxuf8")
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_fh4ry"]
+script = ExtResource("9_wxuf8")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_eo6l7"]
+script = ExtResource("9_wxuf8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_3bxxx"]
+script = ExtResource("9_wxuf8")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_38nft"]
+script = ExtResource("9_wxuf8")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ug44u"]
+script = ExtResource("9_wxuf8")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_f7i0x"]
+script = ExtResource("9_wxuf8")
+nivel = 20
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_04qxj"]
+script = ExtResource("9_wxuf8")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_q40d5"]
+script = ExtResource("9_wxuf8")
+nivel = 30
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_sadvh"]
+script = ExtResource("9_wxuf8")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_07jlq"]
+script = ExtResource("9_wxuf8")
+nivel = 43
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_lr4is"]
+script = ExtResource("9_wxuf8")
+nivel = 49
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_ht2np"]
+script = ExtResource("9_wxuf8")
+nivel = 49
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_okx23"]
+script = ExtResource("9_wxuf8")
+nivel = 58
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_8wldr"]
+script = ExtResource("9_wxuf8")
+nivel = 67
+moveID = 484
+
+[resource]
+script = ExtResource("10_l537t")
+id = 1006
+baseHP = 80
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 60
+baseSpAttack = 110
+baseSpDefense = 150
+types = Array[int]([17, 9])
+catchRate = 45
+expYield = 300
+evYieldSpDefense = 3
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([157, 75, 183])
+categoryName = "Shell Bunker"
+speciesName = "Goodra"
+cryID = ExtResource("3_fqp6e")
+natDexNum = 706
+height = 1.7
+weight = 334.1
+description = "It loathes solitude and is extremely
+clingy--it will fume and run riot if
+those dearest to it ever leave its
+side."
+bodyColor = 6
+frontNormal = ExtResource("6_wqhwy")
+frontShiny = ExtResource("7_mos7e")
+backNormal = ExtResource("1_lsm7i")
+backShiny = ExtResource("2_1dv3n")
+icon = ExtResource("8_exnjh")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_wxuf8")]([SubResource("Resource_3fp0j"), SubResource("Resource_e8bng"), SubResource("Resource_psywm"), SubResource("Resource_vr1kt"), SubResource("Resource_p25qk"), SubResource("Resource_fh4ry"), SubResource("Resource_eo6l7"), SubResource("Resource_3bxxx"), SubResource("Resource_38nft"), SubResource("Resource_ug44u"), SubResource("Resource_f7i0x"), SubResource("Resource_04qxj"), SubResource("Resource_q40d5"), SubResource("Resource_sadvh"), SubResource("Resource_07jlq"), SubResource("Resource_lr4is"), SubResource("Resource_ht2np"), SubResource("Resource_okx23"), SubResource("Resource_8wldr")])
+formSpeciesIDTable = Array[int]([706, 1006])
+isHisuianForm = true

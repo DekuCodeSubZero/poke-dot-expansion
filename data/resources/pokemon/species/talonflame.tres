@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cvi1i0x7iydpb"]
+
+[ext_resource type="Texture2D" uid="uid://cib4jwiw5gkle" path="res://graphics/pokemon/talonflame/back.png" id="1_jpb66"]
+[ext_resource type="Texture2D" uid="uid://bu62iscckpg4f" path="res://graphics/pokemon/talonflame/back_shiny.png" id="2_pot8l"]
+[ext_resource type="AudioStream" uid="uid://ck45unibbj1px" path="res://sfx/se/cries/talonflame.wav" id="3_7gv44"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tpes1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ryomf"]
+[ext_resource type="Texture2D" uid="uid://hd364q0wnx3f" path="res://graphics/pokemon/talonflame/front.png" id="6_0j5fy"]
+[ext_resource type="Texture2D" uid="uid://do46rms5cn7ry" path="res://graphics/pokemon/talonflame/front_shiny.png" id="7_4cw22"]
+[ext_resource type="Texture2D" uid="uid://cgtdkwgf7ipmp" path="res://graphics/pokemon/talonflame/icon.png" id="8_6046t"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wenxf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6dujn"]
+
+[sub_resource type="Resource" id="Resource_wyp6i"]
+script = ExtResource("9_wenxf")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_3n8rm"]
+script = ExtResource("9_wenxf")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_xfy3a"]
+script = ExtResource("9_wenxf")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_4hsv7"]
+script = ExtResource("9_wenxf")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_bq7sk"]
+script = ExtResource("9_wenxf")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_xlu8n"]
+script = ExtResource("9_wenxf")
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_2aed8"]
+script = ExtResource("9_wenxf")
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_vmt8q"]
+script = ExtResource("9_wenxf")
+nivel = 15
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_8peyv"]
+script = ExtResource("9_wenxf")
+nivel = 22
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_imyt5"]
+script = ExtResource("9_wenxf")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_2oj11"]
+script = ExtResource("9_wenxf")
+nivel = 38
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_bec3w"]
+script = ExtResource("9_wenxf")
+nivel = 47
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_tjtpy"]
+script = ExtResource("9_wenxf")
+nivel = 56
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_a5mmw"]
+script = ExtResource("9_wenxf")
+nivel = 65
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_vgs8b"]
+script = ExtResource("9_wenxf")
+nivel = 74
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_86e6t"]
+script = ExtResource("9_wenxf")
+nivel = 83
+moveID = 413
+
+[resource]
+script = ExtResource("10_6dujn")
+id = 663
+baseHP = 78
+baseAttack = 81
+baseDefense = 71
+baseSpeed = 126
+baseSpAttack = 74
+baseSpDefense = 69
+types = Array[int]([11, 3])
+catchRate = 45
+expYield = 175
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([49, 0, 177])
+categoryName = "Scorching"
+speciesName = "Talonflame"
+cryID = ExtResource("3_7gv44")
+natDexNum = 663
+height = 1.2
+weight = 24.5
+description = "In the fever of an exciting battle, it
+showers embers from the gaps between its
+feathers and takes to the air. It finishes
+its prey off with a colossal kick."
+frontNormal = ExtResource("6_0j5fy")
+frontShiny = ExtResource("7_4cw22")
+backNormal = ExtResource("1_jpb66")
+backShiny = ExtResource("2_pot8l")
+icon = ExtResource("8_6046t")
+frontPicYOffset = 1
+backPicYOffset = 5
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_wenxf")]([SubResource("Resource_wyp6i"), SubResource("Resource_3n8rm"), SubResource("Resource_xfy3a"), SubResource("Resource_4hsv7"), SubResource("Resource_bq7sk"), SubResource("Resource_xlu8n"), SubResource("Resource_2aed8"), SubResource("Resource_vmt8q"), SubResource("Resource_8peyv"), SubResource("Resource_imyt5"), SubResource("Resource_2oj11"), SubResource("Resource_bec3w"), SubResource("Resource_tjtpy"), SubResource("Resource_a5mmw"), SubResource("Resource_vgs8b"), SubResource("Resource_86e6t")])

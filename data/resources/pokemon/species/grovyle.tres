@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cu07e1fr0qac"]
+
+[ext_resource type="Texture2D" uid="uid://dwhsp6rikrj3g" path="res://graphics/pokemon/grovyle/back.png" id="1_xorlr"]
+[ext_resource type="Texture2D" uid="uid://d0585jqfbevy8" path="res://graphics/pokemon/grovyle/back_shiny.png" id="2_wxmey"]
+[ext_resource type="AudioStream" uid="uid://bxu26ogf2q4c3" path="res://sfx/se/cries/grovyle.wav" id="3_171q6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wyhwu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ccvpu"]
+[ext_resource type="Texture2D" uid="uid://cbohyum835kx4" path="res://graphics/pokemon/grovyle/front.png" id="6_jcw66"]
+[ext_resource type="Texture2D" uid="uid://b7tbjvrj1lpjk" path="res://graphics/pokemon/grovyle/front_shiny.png" id="7_sh0j4"]
+[ext_resource type="Texture2D" uid="uid://q6eqr4n58pix" path="res://graphics/pokemon/grovyle/icon.png" id="8_gsw3k"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lm2vg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2sjw6"]
+
+[sub_resource type="Resource" id="Resource_rajod"]
+script = ExtResource("4_wyhwu")
+metodo = 1
+param = 36
+especieDestino = 254
+
+[sub_resource type="Resource" id="Resource_5mjfw"]
+script = ExtResource("9_lm2vg")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_h8q3i"]
+script = ExtResource("9_lm2vg")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_7w40x"]
+script = ExtResource("9_lm2vg")
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_dbrx6"]
+script = ExtResource("9_lm2vg")
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_gokou"]
+script = ExtResource("9_lm2vg")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_02xse"]
+script = ExtResource("9_lm2vg")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_if250"]
+script = ExtResource("9_lm2vg")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_op3fa"]
+script = ExtResource("9_lm2vg")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_ywp5j"]
+script = ExtResource("9_lm2vg")
+nivel = 9
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_vblca"]
+script = ExtResource("9_lm2vg")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_dlgc6"]
+script = ExtResource("9_lm2vg")
+nivel = 15
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_8oiba"]
+script = ExtResource("9_lm2vg")
+nivel = 20
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_3vdnv"]
+script = ExtResource("9_lm2vg")
+nivel = 25
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_74uo6"]
+script = ExtResource("9_lm2vg")
+nivel = 30
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_s7087"]
+script = ExtResource("9_lm2vg")
+nivel = 35
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_1fwg2"]
+script = ExtResource("9_lm2vg")
+nivel = 40
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_v1vyl"]
+script = ExtResource("9_lm2vg")
+nivel = 45
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_d7wm5"]
+script = ExtResource("9_lm2vg")
+nivel = 50
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_r5fmx"]
+script = ExtResource("9_lm2vg")
+nivel = 55
+moveID = 437
+
+[resource]
+script = ExtResource("10_2sjw6")
+id = 253
+baseHP = 50
+baseAttack = 65
+baseDefense = 45
+baseSpeed = 95
+baseSpAttack = 85
+baseSpDefense = 65
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([65, 0, 84])
+categoryName = "Wood Gecko"
+speciesName = "Grovyle"
+cryID = ExtResource("3_171q6")
+natDexNum = 253
+height = 0.9
+weight = 21.6
+description = "Leaves grow out of this Pokémon's body.
+They help obscure a Grovyle from the eyes
+of its enemies while it is in a thickly
+overgrown forest."
+bodyColor = 3
+frontNormal = ExtResource("6_jcw66")
+frontShiny = ExtResource("7_sh0j4")
+backNormal = ExtResource("1_xorlr")
+backShiny = ExtResource("2_wxmey")
+icon = ExtResource("8_gsw3k")
+levelUpLearnset = Array[ExtResource("9_lm2vg")]([SubResource("Resource_5mjfw"), SubResource("Resource_h8q3i"), SubResource("Resource_7w40x"), SubResource("Resource_dbrx6"), SubResource("Resource_gokou"), SubResource("Resource_02xse"), SubResource("Resource_if250"), SubResource("Resource_op3fa"), SubResource("Resource_ywp5j"), SubResource("Resource_vblca"), SubResource("Resource_dlgc6"), SubResource("Resource_8oiba"), SubResource("Resource_3vdnv"), SubResource("Resource_74uo6"), SubResource("Resource_s7087"), SubResource("Resource_1fwg2"), SubResource("Resource_v1vyl"), SubResource("Resource_d7wm5"), SubResource("Resource_r5fmx")])
+evolutions = Array[ExtResource("4_wyhwu")]([SubResource("Resource_rajod")])

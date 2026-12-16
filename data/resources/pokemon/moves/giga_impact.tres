@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bikxue68exxfa"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_dv733"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0huev"]
+
+[sub_resource type="Resource" id="Resource_rdvtx"]
+script = ExtResource("1_dv733")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_0huev")
+id = 416
+moveName = "Giga Impact"
+description = "Powerful, but leaves the
+user immobile the next turn."
+type = 1
+power = 150
+accuracy = 90
+makesContact = true
+additionalEffects = Array[ExtResource("1_dv733")]([SubResource("Resource_rdvtx")])

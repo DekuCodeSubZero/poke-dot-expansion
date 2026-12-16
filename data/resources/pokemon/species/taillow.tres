@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cmui2q8omrarb"]
+
+[ext_resource type="Texture2D" uid="uid://b7gvotl0e84qd" path="res://graphics/pokemon/taillow/back.png" id="1_qwpdi"]
+[ext_resource type="Texture2D" uid="uid://c222ucf0hu1ee" path="res://graphics/pokemon/taillow/back_shiny.png" id="2_t7eap"]
+[ext_resource type="AudioStream" uid="uid://c2vy17pop2w5v" path="res://sfx/se/cries/taillow.wav" id="3_4x81g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o3i2b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_udyxj"]
+[ext_resource type="Texture2D" uid="uid://c2ghmsm157kf3" path="res://graphics/pokemon/taillow/front.png" id="6_f51nu"]
+[ext_resource type="Texture2D" uid="uid://4dyugvy0cbk2" path="res://graphics/pokemon/taillow/front_shiny.png" id="7_pcqun"]
+[ext_resource type="Texture2D" uid="uid://dsgyq2mirfjtl" path="res://graphics/pokemon/taillow/icon.png" id="8_txkn3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3lk85"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_32dj3"]
+
+[sub_resource type="Resource" id="Resource_by0s1"]
+script = ExtResource("4_o3i2b")
+metodo = 1
+param = 22
+especieDestino = 277
+
+[sub_resource type="Resource" id="Resource_r0v3t"]
+script = ExtResource("9_3lk85")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_0y45j"]
+script = ExtResource("9_3lk85")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5admp"]
+script = ExtResource("9_3lk85")
+nivel = 5
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ui7wq"]
+script = ExtResource("9_3lk85")
+nivel = 9
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_vqw4g"]
+script = ExtResource("9_3lk85")
+nivel = 13
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_q3kif"]
+script = ExtResource("9_3lk85")
+nivel = 17
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_0rpkq"]
+script = ExtResource("9_3lk85")
+nivel = 21
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_qmo8b"]
+script = ExtResource("9_3lk85")
+nivel = 25
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_gjqv1"]
+script = ExtResource("9_3lk85")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_p4qc2"]
+script = ExtResource("9_3lk85")
+nivel = 33
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_iu4xu"]
+script = ExtResource("9_3lk85")
+nivel = 37
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_1diej"]
+script = ExtResource("9_3lk85")
+nivel = 41
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_3l53w"]
+script = ExtResource("9_3lk85")
+nivel = 45
+moveID = 179
+
+[resource]
+script = ExtResource("10_32dj3")
+id = 276
+baseHP = 40
+baseAttack = 55
+baseDefense = 30
+baseSpeed = 85
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([1, 3])
+catchRate = 200
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([62, 0, 113])
+categoryName = "Tiny Swallow"
+speciesName = "Taillow"
+cryID = ExtResource("3_4x81g")
+natDexNum = 276
+height = 0.3
+weight = 2.3
+description = "Although it is small, it is very courageous.
+It will take on a larger Skarmory on an
+equal footing. However, its will weakens if
+it becomes hungry."
+bodyColor = 1
+frontNormal = ExtResource("6_f51nu")
+frontShiny = ExtResource("7_pcqun")
+backNormal = ExtResource("1_qwpdi")
+backShiny = ExtResource("2_t7eap")
+icon = ExtResource("8_txkn3")
+levelUpLearnset = Array[ExtResource("9_3lk85")]([SubResource("Resource_r0v3t"), SubResource("Resource_0y45j"), SubResource("Resource_5admp"), SubResource("Resource_ui7wq"), SubResource("Resource_vqw4g"), SubResource("Resource_q3kif"), SubResource("Resource_0rpkq"), SubResource("Resource_qmo8b"), SubResource("Resource_gjqv1"), SubResource("Resource_p4qc2"), SubResource("Resource_iu4xu"), SubResource("Resource_1diej"), SubResource("Resource_3l53w")])
+evolutions = Array[ExtResource("4_o3i2b")]([SubResource("Resource_by0s1")])

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bh58difrgic46"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_w6upp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_gci0v"]
+
+[sub_resource type="Resource" id="Resource_1xrd6"]
+script = ExtResource("1_w6upp")
+moveEffect = 90
+
+[resource]
+script = ExtResource("2_gci0v")
+id = 380
+moveName = "Gastro Acid"
+description = "Stomach acid suppresses
+the foe's Ability."
+effect = 160
+type = 4
+category = 3
+pp = 10
+zMoveValue = 14
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_w6upp")]([SubResource("Resource_1xrd6")])

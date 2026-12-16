@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b5dwx7sj4y5em"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_7hl1o"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_kqks3"]
+
+[sub_resource type="Resource" id="Resource_04mxd"]
+script = ExtResource("1_7hl1o")
+moveEffect = 16
+stageDef = 2
+
+[resource]
+script = ExtResource("2_kqks3")
+id = 103
+moveName = "Screech"
+description = "Emits a screech to harshly
+lower the foe's Defense."
+effect = 2
+type = 1
+category = 3
+pp = 40
+zMoveValue = 8
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_7hl1o")]([SubResource("Resource_04mxd")])

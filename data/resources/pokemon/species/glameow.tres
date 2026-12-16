@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://co1hhhhupi4oc"]
+
+[ext_resource type="Texture2D" uid="uid://cues7i7fg6qmd" path="res://graphics/pokemon/glameow/back.png" id="1_vsng7"]
+[ext_resource type="Texture2D" uid="uid://dfdr6gyya15tc" path="res://graphics/pokemon/glameow/back_shiny.png" id="2_0nf3f"]
+[ext_resource type="AudioStream" uid="uid://chf4ryfbxdyeu" path="res://sfx/se/cries/glameow.wav" id="3_fxnel"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f8cig"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7o4ku"]
+[ext_resource type="Texture2D" uid="uid://b0rfd4k14dp2d" path="res://graphics/pokemon/glameow/front.png" id="6_2myl8"]
+[ext_resource type="Texture2D" uid="uid://8th8rvg4t2co" path="res://graphics/pokemon/glameow/front_shiny.png" id="7_wcomh"]
+[ext_resource type="Texture2D" uid="uid://dj53vwycpfjsh" path="res://graphics/pokemon/glameow/icon.png" id="8_r2r66"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_edcky"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5scct"]
+
+[sub_resource type="Resource" id="Resource_dflxh"]
+script = ExtResource("4_f8cig")
+metodo = 1
+param = 38
+especieDestino = 432
+
+[sub_resource type="Resource" id="Resource_v486m"]
+script = ExtResource("9_edcky")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_bllne"]
+script = ExtResource("9_edcky")
+nivel = 5
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_783oe"]
+script = ExtResource("9_edcky")
+nivel = 8
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_qoahu"]
+script = ExtResource("9_edcky")
+nivel = 13
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_cwfyk"]
+script = ExtResource("9_edcky")
+nivel = 17
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_vkm1a"]
+script = ExtResource("9_edcky")
+nivel = 20
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_0ay7v"]
+script = ExtResource("9_edcky")
+nivel = 25
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_wuyj5"]
+script = ExtResource("9_edcky")
+nivel = 29
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_mbgml"]
+script = ExtResource("9_edcky")
+nivel = 32
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_ew2kv"]
+script = ExtResource("9_edcky")
+nivel = 37
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_ehb57"]
+script = ExtResource("9_edcky")
+nivel = 41
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_jkjlp"]
+script = ExtResource("9_edcky")
+nivel = 44
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_rcyav"]
+script = ExtResource("9_edcky")
+nivel = 48
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_yea7u"]
+script = ExtResource("9_edcky")
+nivel = 50
+moveID = 583
+
+[resource]
+script = ExtResource("10_5scct")
+id = 431
+baseHP = 49
+baseAttack = 55
+baseDefense = 42
+baseSpeed = 85
+baseSpAttack = 42
+baseSpDefense = 37
+types = Array[int]([1, 1])
+catchRate = 190
+evYieldSpeed = 1
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([7, 20, 51])
+categoryName = "Catty"
+speciesName = "Glameow"
+cryID = ExtResource("3_fxnel")
+natDexNum = 431
+height = 0.5
+weight = 3.9
+description = "It is a very fickle Pokémon, which is 
+very popular among some. It claws its
+Trainer's nose if it isn't fed and
+purrs when affectionate."
+bodyColor = 7
+frontNormal = ExtResource("6_2myl8")
+frontShiny = ExtResource("7_wcomh")
+backNormal = ExtResource("1_vsng7")
+backShiny = ExtResource("2_0nf3f")
+icon = ExtResource("8_r2r66")
+frontPicYOffset = 8
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_edcky")]([SubResource("Resource_v486m"), SubResource("Resource_bllne"), SubResource("Resource_783oe"), SubResource("Resource_qoahu"), SubResource("Resource_cwfyk"), SubResource("Resource_vkm1a"), SubResource("Resource_0ay7v"), SubResource("Resource_wuyj5"), SubResource("Resource_mbgml"), SubResource("Resource_ew2kv"), SubResource("Resource_ehb57"), SubResource("Resource_jkjlp"), SubResource("Resource_rcyav"), SubResource("Resource_yea7u")])
+evolutions = Array[ExtResource("4_f8cig")]([SubResource("Resource_dflxh")])

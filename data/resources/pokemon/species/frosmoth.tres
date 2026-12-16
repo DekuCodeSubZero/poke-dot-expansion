@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dy0wrbbmhymcg"]
+
+[ext_resource type="Texture2D" uid="uid://nfkgobyfqn26" path="res://graphics/pokemon/frosmoth/back.png" id="1_ku8yc"]
+[ext_resource type="Texture2D" uid="uid://dib1jm0iqkrgr" path="res://graphics/pokemon/frosmoth/back_shiny.png" id="2_yihxl"]
+[ext_resource type="AudioStream" uid="uid://cu03htkyhmtf1" path="res://sfx/se/cries/frosmoth.wav" id="3_k4o5h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a65on"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mserx"]
+[ext_resource type="Texture2D" uid="uid://ch37u1526ay" path="res://graphics/pokemon/frosmoth/front.png" id="6_rrto5"]
+[ext_resource type="Texture2D" uid="uid://crg6lox23b7c5" path="res://graphics/pokemon/frosmoth/front_shiny.png" id="7_juqrp"]
+[ext_resource type="Texture2D" uid="uid://dr58y1vpulpn" path="res://graphics/pokemon/frosmoth/icon.png" id="8_hvepe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8q66j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sf6sq"]
+
+[sub_resource type="Resource" id="Resource_ikqtt"]
+script = ExtResource("9_8q66j")
+nivel = 0
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_nkslm"]
+script = ExtResource("9_8q66j")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_etg3h"]
+script = ExtResource("9_8q66j")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_kq4gf"]
+script = ExtResource("9_8q66j")
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_08k0b"]
+script = ExtResource("9_8q66j")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_i86ni"]
+script = ExtResource("9_8q66j")
+nivel = 4
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_umdeq"]
+script = ExtResource("9_8q66j")
+nivel = 8
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_qcush"]
+script = ExtResource("9_8q66j")
+nivel = 12
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_piy2c"]
+script = ExtResource("9_8q66j")
+nivel = 16
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_ltem4"]
+script = ExtResource("9_8q66j")
+nivel = 21
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_gpslk"]
+script = ExtResource("9_8q66j")
+nivel = 24
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_sm35r"]
+script = ExtResource("9_8q66j")
+nivel = 28
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_y30xd"]
+script = ExtResource("9_8q66j")
+nivel = 32
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_oxpkr"]
+script = ExtResource("9_8q66j")
+nivel = 36
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_sw8f8"]
+script = ExtResource("9_8q66j")
+nivel = 40
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_bw0be"]
+script = ExtResource("9_8q66j")
+nivel = 44
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_h5jfb"]
+script = ExtResource("9_8q66j")
+nivel = 48
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_sv0tn"]
+script = ExtResource("9_8q66j")
+nivel = 52
+moveID = 483
+
+[resource]
+script = ExtResource("10_sf6sq")
+id = 873
+baseHP = 70
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 65
+baseSpAttack = 125
+baseSpDefense = 90
+types = Array[int]([16, 7])
+catchRate = 75
+expYield = 166
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 0, 246])
+categoryName = "Frost Moth"
+speciesName = "Frosmoth"
+cryID = ExtResource("3_k4o5h")
+natDexNum = 873
+height = 1.3
+weight = 42.0
+description = "Icy scales fall from its wings like snow
+as it flies over fields and mountains.
+The temperature of its wings is less than
+-290 degrees Fahrenheit."
+bodyColor = 8
+frontNormal = ExtResource("6_rrto5")
+frontShiny = ExtResource("7_juqrp")
+backNormal = ExtResource("1_ku8yc")
+backShiny = ExtResource("2_yihxl")
+icon = ExtResource("8_hvepe")
+frontPicYOffset = 5
+backPicYOffset = 3
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_8q66j")]([SubResource("Resource_ikqtt"), SubResource("Resource_nkslm"), SubResource("Resource_etg3h"), SubResource("Resource_kq4gf"), SubResource("Resource_08k0b"), SubResource("Resource_i86ni"), SubResource("Resource_umdeq"), SubResource("Resource_qcush"), SubResource("Resource_piy2c"), SubResource("Resource_ltem4"), SubResource("Resource_gpslk"), SubResource("Resource_sm35r"), SubResource("Resource_y30xd"), SubResource("Resource_oxpkr"), SubResource("Resource_sw8f8"), SubResource("Resource_bw0be"), SubResource("Resource_h5jfb"), SubResource("Resource_sv0tn")])

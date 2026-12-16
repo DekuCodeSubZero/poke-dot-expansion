@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://db6s115u0r38j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_xdrl3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6h7rc"]
+
+[sub_resource type="Resource" id="Resource_43h2h"]
+script = ExtResource("1_xdrl3")
+moveEffect = 1
+
+[resource]
+script = ExtResource("2_6h7rc")
+id = 320
+moveName = "Grass Whistle"
+description = "Lulls the foe into sleep
+with a pleasant melody."
+effect = 6
+type = 13
+category = 3
+accuracy = 55
+pp = 15
+zMoveValue = 14
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+validApprenticeMove = true
+nonVolatileStatus = 1
+additionalEffects = Array[ExtResource("1_xdrl3")]([SubResource("Resource_43h2h")])

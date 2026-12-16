@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://blqlkk1iwp4xa"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l07ct"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_wmo4v"]
+
+[sub_resource type="Resource" id="Resource_nkwwd"]
+script = ExtResource("1_l07ct")
+moveEffect = 2
+chance = 20
+
+[resource]
+script = ExtResource("2_wmo4v")
+id = 729
+moveName = "Shell Side Arm"
+description = "Deals better of physical and
+special damage. May poison."
+effect = 268
+type = 4
+category = 2
+power = 90
+pp = 10
+additionalEffects = Array[ExtResource("1_l07ct")]([SubResource("Resource_nkwwd")])

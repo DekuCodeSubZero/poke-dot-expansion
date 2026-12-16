@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bk5x7ickc2ity"]
+
+[ext_resource type="Texture2D" uid="uid://mv7l3pn0b1dc" path="res://graphics/pokemon/vanillite/back.png" id="1_2f1ir"]
+[ext_resource type="Texture2D" uid="uid://c7mi0rhmw3h2b" path="res://graphics/pokemon/vanillite/back_shiny.png" id="2_j0ie7"]
+[ext_resource type="AudioStream" uid="uid://b7vdygtm2fd0f" path="res://sfx/se/cries/vanillite.wav" id="3_x8ci1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xisjb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_unnnr"]
+[ext_resource type="Texture2D" uid="uid://bhtsxg2e2p61a" path="res://graphics/pokemon/vanillite/front.png" id="6_ee8ag"]
+[ext_resource type="Texture2D" uid="uid://b5cafmrcmmcqh" path="res://graphics/pokemon/vanillite/front_shiny.png" id="7_xiv1a"]
+[ext_resource type="Texture2D" uid="uid://c4d5i7vmcqn6n" path="res://graphics/pokemon/vanillite/icon.png" id="8_s5jpg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fdpqx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3q1ai"]
+
+[sub_resource type="Resource" id="Resource_gvc64"]
+script = ExtResource("4_xisjb")
+metodo = 1
+param = 35
+especieDestino = 583
+
+[sub_resource type="Resource" id="Resource_1ylnc"]
+script = ExtResource("9_fdpqx")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ouuok"]
+script = ExtResource("9_fdpqx")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_6acuy"]
+script = ExtResource("9_fdpqx")
+nivel = 4
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_vrn50"]
+script = ExtResource("9_fdpqx")
+nivel = 8
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_2qn47"]
+script = ExtResource("9_fdpqx")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_2k5nn"]
+script = ExtResource("9_fdpqx")
+nivel = 16
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_neqqr"]
+script = ExtResource("9_fdpqx")
+nivel = 20
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_1hiww"]
+script = ExtResource("9_fdpqx")
+nivel = 24
+moveID = 333
+
+[sub_resource type="Resource" id="Resource_u4auj"]
+script = ExtResource("9_fdpqx")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_aok3k"]
+script = ExtResource("9_fdpqx")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_bfej3"]
+script = ExtResource("9_fdpqx")
+nivel = 36
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_3spw0"]
+script = ExtResource("9_fdpqx")
+nivel = 40
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_f1a7p"]
+script = ExtResource("9_fdpqx")
+nivel = 44
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_d3gyh"]
+script = ExtResource("9_fdpqx")
+nivel = 48
+moveID = 329
+
+[resource]
+script = ExtResource("10_3q1ai")
+id = 582
+baseHP = 36
+baseAttack = 50
+baseDefense = 50
+baseSpeed = 44
+baseSpAttack = 65
+baseSpDefense = 60
+types = Array[int]([16, 16])
+expYield = 61
+evYieldSpAttack = 1
+itemRare = 430
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([115, 81, 133])
+categoryName = "Fresh Snow"
+speciesName = "Vanillite"
+cryID = ExtResource("3_x8ci1")
+natDexNum = 582
+height = 0.4
+weight = 5.7
+description = "The temperature of their breath is -58ºF.
+They create snow crystals and make snow
+fall in the areas around them. Vanillite is
+treasured by households in warm regions."
+bodyColor = 8
+frontNormal = ExtResource("6_ee8ag")
+frontShiny = ExtResource("7_xiv1a")
+backNormal = ExtResource("1_2f1ir")
+backShiny = ExtResource("2_j0ie7")
+icon = ExtResource("8_s5jpg")
+frontPicYOffset = 14
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_fdpqx")]([SubResource("Resource_1ylnc"), SubResource("Resource_ouuok"), SubResource("Resource_6acuy"), SubResource("Resource_vrn50"), SubResource("Resource_2qn47"), SubResource("Resource_2k5nn"), SubResource("Resource_neqqr"), SubResource("Resource_1hiww"), SubResource("Resource_u4auj"), SubResource("Resource_aok3k"), SubResource("Resource_bfej3"), SubResource("Resource_3spw0"), SubResource("Resource_f1a7p"), SubResource("Resource_d3gyh")])
+evolutions = Array[ExtResource("4_xisjb")]([SubResource("Resource_gvc64")])

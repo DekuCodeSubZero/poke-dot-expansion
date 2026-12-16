@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cv125sgw6cgq6"]
+
+[ext_resource type="Texture2D" uid="uid://d2ragb4d5n34v" path="res://graphics/pokemon/dudunsparce/three_segment/back.png" id="1_y6h3y"]
+[ext_resource type="Texture2D" uid="uid://dfl2f4ashhdbs" path="res://graphics/pokemon/dudunsparce/three_segment/back_shiny.png" id="2_hq12x"]
+[ext_resource type="AudioStream" uid="uid://yqhlopj8w3k5" path="res://sfx/se/cries/dudunsparce.wav" id="3_6ck6o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jp88o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y127y"]
+[ext_resource type="Texture2D" uid="uid://dw2e38tq7k0da" path="res://graphics/pokemon/dudunsparce/three_segment/front.png" id="6_ex61s"]
+[ext_resource type="Texture2D" uid="uid://jpe412j1niru" path="res://graphics/pokemon/dudunsparce/three_segment/front_shiny.png" id="7_f1tow"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_yy6iy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="9_s8yjn"]
+
+[sub_resource type="Resource" id="Resource_7f7wh"]
+script = ExtResource("8_yy6iy")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_8c0oq"]
+script = ExtResource("8_yy6iy")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_tlg4p"]
+script = ExtResource("8_yy6iy")
+nivel = 4
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_xchov"]
+script = ExtResource("8_yy6iy")
+nivel = 8
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_gfs8u"]
+script = ExtResource("8_yy6iy")
+nivel = 12
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_w54d1"]
+script = ExtResource("8_yy6iy")
+nivel = 16
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_aqnqe"]
+script = ExtResource("8_yy6iy")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_h11qr"]
+script = ExtResource("8_yy6iy")
+nivel = 24
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_3pua1"]
+script = ExtResource("8_yy6iy")
+nivel = 28
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_qj5pk"]
+script = ExtResource("8_yy6iy")
+nivel = 32
+moveID = 813
+
+[sub_resource type="Resource" id="Resource_310si"]
+script = ExtResource("8_yy6iy")
+nivel = 36
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_34ss6"]
+script = ExtResource("8_yy6iy")
+nivel = 40
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_tbbr0"]
+script = ExtResource("8_yy6iy")
+nivel = 44
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_2xf3p"]
+script = ExtResource("8_yy6iy")
+nivel = 48
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_6c5lr"]
+script = ExtResource("8_yy6iy")
+nivel = 52
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_adn4i"]
+script = ExtResource("8_yy6iy")
+nivel = 56
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_27ika"]
+script = ExtResource("8_yy6iy")
+nivel = 62
+moveID = 586
+
+[resource]
+script = ExtResource("9_s8yjn")
+id = 1374
+baseHP = 125
+baseAttack = 100
+baseDefense = 80
+baseSpeed = 55
+baseSpAttack = 85
+baseSpDefense = 75
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 182
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([32, 50, 155])
+categoryName = "Land Snake"
+speciesName = "Dudunsparce"
+cryID = ExtResource("3_6ck6o")
+natDexNum = 1373
+height = 4.5
+weight = 47.4
+description = "A recent study uncovered that the
+number of segments a Dudunsparce's
+body has is determined by the
+Pokémon's genes."
+bodyColor = 2
+frontNormal = ExtResource("6_ex61s")
+frontShiny = ExtResource("7_f1tow")
+backNormal = ExtResource("1_y6h3y")
+backShiny = ExtResource("2_hq12x")
+frontPicYOffset = 10
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("8_yy6iy")]([SubResource("Resource_7f7wh"), SubResource("Resource_8c0oq"), SubResource("Resource_tlg4p"), SubResource("Resource_xchov"), SubResource("Resource_gfs8u"), SubResource("Resource_w54d1"), SubResource("Resource_aqnqe"), SubResource("Resource_h11qr"), SubResource("Resource_3pua1"), SubResource("Resource_qj5pk"), SubResource("Resource_310si"), SubResource("Resource_34ss6"), SubResource("Resource_tbbr0"), SubResource("Resource_2xf3p"), SubResource("Resource_6c5lr"), SubResource("Resource_adn4i"), SubResource("Resource_27ika")])
+formSpeciesIDTable = Array[int]([1373, 1374])

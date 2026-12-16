@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b3tfinp1h2c62"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5u8qa"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r3juy"]
+
+[sub_resource type="Resource" id="Resource_x52tm"]
+script = ExtResource("1_5u8qa")
+moveEffect = 42
+selfTarget = true
+
+[resource]
+script = ExtResource("2_r3juy")
+id = 779
+moveName = "Tera Blast"
+description = "If the user's Terastallized,
+it hits with its Tera type."
+effect = 266
+type = 1
+category = 2
+power = 80
+pp = 10
+forcePressure = true
+additionalEffects = Array[ExtResource("1_5u8qa")]([SubResource("Resource_x52tm")])

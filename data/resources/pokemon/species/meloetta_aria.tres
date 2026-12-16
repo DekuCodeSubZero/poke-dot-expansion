@@ -1,0 +1,157 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://m46letuimgu6"]
+
+[ext_resource type="Texture2D" uid="uid://4f0c3xyujosm" path="res://graphics/pokemon/meloetta/back.png" id="1_kqk5i"]
+[ext_resource type="Texture2D" uid="uid://p4kq0k8dvfh3" path="res://graphics/pokemon/meloetta/back_shiny.png" id="2_dbk8u"]
+[ext_resource type="AudioStream" uid="uid://corgaxvo1b0rx" path="res://sfx/se/cries/meloetta.wav" id="3_3yu6w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ijx12"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ebtfm"]
+[ext_resource type="Texture2D" uid="uid://cfaxi1c7x4xcq" path="res://graphics/pokemon/meloetta/front.png" id="6_hhw58"]
+[ext_resource type="Texture2D" uid="uid://bl6bf3ndlf7hx" path="res://graphics/pokemon/meloetta/front_shiny.png" id="7_wxh55"]
+[ext_resource type="Texture2D" uid="uid://4xwhsukv4v6v" path="res://graphics/pokemon/meloetta/icon.png" id="8_qyqsp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x238d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bwd3q"]
+
+[sub_resource type="Resource" id="Resource_n5lqu"]
+script = ExtResource("5_ebtfm")
+metodo = 29
+especieDestino = 1107
+move = 547
+
+[sub_resource type="Resource" id="Resource_tsl0h"]
+script = ExtResource("5_ebtfm")
+metodo = 29
+especieDestino = 648
+move = 547
+
+[sub_resource type="Resource" id="Resource_nbalb"]
+script = ExtResource("5_ebtfm")
+metodo = 9
+especieDestino = 648
+
+[sub_resource type="Resource" id="Resource_q3lpr"]
+script = ExtResource("5_ebtfm")
+metodo = 5
+especieDestino = 648
+
+[sub_resource type="Resource" id="Resource_p8ot7"]
+script = ExtResource("5_ebtfm")
+metodo = 7
+especieDestino = 648
+
+[sub_resource type="Resource" id="Resource_lybrc"]
+script = ExtResource("9_x238d")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_pkgi7"]
+script = ExtResource("9_x238d")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_3f403"]
+script = ExtResource("9_x238d")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jcwls"]
+script = ExtResource("9_x238d")
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_ctnoe"]
+script = ExtResource("9_x238d")
+nivel = 21
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_xg5mk"]
+script = ExtResource("9_x238d")
+nivel = 26
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_1ahnq"]
+script = ExtResource("9_x238d")
+nivel = 31
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_5apya"]
+script = ExtResource("9_x238d")
+nivel = 36
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_txkma"]
+script = ExtResource("9_x238d")
+nivel = 43
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_o7ffx"]
+script = ExtResource("9_x238d")
+nivel = 50
+moveID = 547
+
+[sub_resource type="Resource" id="Resource_q34ns"]
+script = ExtResource("9_x238d")
+nivel = 57
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_mv72m"]
+script = ExtResource("9_x238d")
+nivel = 64
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_3jgrb"]
+script = ExtResource("9_x238d")
+nivel = 71
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_e5odo"]
+script = ExtResource("9_x238d")
+nivel = 78
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_a3gek"]
+script = ExtResource("9_x238d")
+nivel = 85
+moveID = 195
+
+[resource]
+script = ExtResource("10_bwd3q")
+id = 648
+baseHP = 100
+baseAttack = 77
+baseDefense = 77
+baseSpeed = 90
+baseSpAttack = 128
+baseSpDefense = 128
+types = Array[int]([1, 15])
+catchRate = 3
+evYieldSpeed = 1
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+itemCommon = 144
+itemRare = 144
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([32, 0, 0])
+categoryName = "Melody"
+speciesName = "Meloetta"
+cryID = ExtResource("3_3yu6w")
+natDexNum = 648
+height = 0.6
+weight = 6.5
+description = "The melodies sung by Meloetta have the
+power to make Pokémon that hear them
+happy or sad. Many famous songs have been
+inspired by the tunes that Meloetta plays."
+bodyColor = 8
+frontNormal = ExtResource("6_hhw58")
+frontShiny = ExtResource("7_wxh55")
+backNormal = ExtResource("1_kqk5i")
+backShiny = ExtResource("2_dbk8u")
+icon = ExtResource("8_qyqsp")
+frontPicYOffset = 9
+backPicYOffset = 7
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_x238d")]([SubResource("Resource_lybrc"), SubResource("Resource_pkgi7"), SubResource("Resource_3f403"), SubResource("Resource_jcwls"), SubResource("Resource_ctnoe"), SubResource("Resource_xg5mk"), SubResource("Resource_1ahnq"), SubResource("Resource_5apya"), SubResource("Resource_txkma"), SubResource("Resource_o7ffx"), SubResource("Resource_q34ns"), SubResource("Resource_mv72m"), SubResource("Resource_3jgrb"), SubResource("Resource_e5odo"), SubResource("Resource_a3gek")])
+formSpeciesIDTable = Array[int]([648, 1107])
+formChangeTable = Array[ExtResource("5_ebtfm")]([SubResource("Resource_n5lqu"), SubResource("Resource_tsl0h"), SubResource("Resource_nbalb"), SubResource("Resource_q3lpr"), SubResource("Resource_p8ot7")])
+isMythical = true
+isFrontierBanned = true

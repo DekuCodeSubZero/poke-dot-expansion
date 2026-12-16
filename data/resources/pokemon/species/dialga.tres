@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://drnd4vn00xk5f"]
+
+[ext_resource type="Texture2D" uid="uid://bpu7b8gy4l1yv" path="res://graphics/pokemon/dialga/back.png" id="1_p8jnt"]
+[ext_resource type="Texture2D" uid="uid://b712cj7lgbcae" path="res://graphics/pokemon/dialga/back_shiny.png" id="2_ov3tb"]
+[ext_resource type="AudioStream" uid="uid://cs6obre8y8m8y" path="res://sfx/se/cries/dialga.wav" id="3_6poi2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_khbvb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_plxj0"]
+[ext_resource type="Texture2D" uid="uid://87wsyldnmgeu" path="res://graphics/pokemon/dialga/front.png" id="6_7hmuj"]
+[ext_resource type="Texture2D" uid="uid://5rk8keq1eq3c" path="res://graphics/pokemon/dialga/front_shiny.png" id="7_kcjof"]
+[ext_resource type="Texture2D" uid="uid://2qwu0512cfuf" path="res://graphics/pokemon/dialga/icon.png" id="8_mo06d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8u16o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6tdjp"]
+
+[sub_resource type="Resource" id="Resource_62epd"]
+script = ExtResource("5_plxj0")
+metodo = 1
+especieDestino = 483
+
+[sub_resource type="Resource" id="Resource_jcd5k"]
+script = ExtResource("5_plxj0")
+metodo = 1
+especieDestino = 1069
+item = 792
+
+[sub_resource type="Resource" id="Resource_u1k5m"]
+script = ExtResource("9_8u16o")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_42h15"]
+script = ExtResource("9_8u16o")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_y8q3m"]
+script = ExtResource("9_8u16o")
+nivel = 8
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_670dy"]
+script = ExtResource("9_8u16o")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_2oiqr"]
+script = ExtResource("9_8u16o")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_bqfov"]
+script = ExtResource("9_8u16o")
+nivel = 32
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_t78fo"]
+script = ExtResource("9_8u16o")
+nivel = 40
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_11xmh"]
+script = ExtResource("9_8u16o")
+nivel = 48
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_8ovpq"]
+script = ExtResource("9_8u16o")
+nivel = 56
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_mj4f3"]
+script = ExtResource("9_8u16o")
+nivel = 64
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_c3jq7"]
+script = ExtResource("9_8u16o")
+nivel = 72
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_0y8be"]
+script = ExtResource("9_8u16o")
+nivel = 80
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_qydrr"]
+script = ExtResource("9_8u16o")
+nivel = 88
+moveID = 459
+
+[resource]
+script = ExtResource("10_6tdjp")
+id = 483
+baseHP = 100
+baseAttack = 120
+baseDefense = 120
+baseSpeed = 90
+baseSpAttack = 150
+baseSpDefense = 100
+types = Array[int]([9, 17])
+catchRate = 3
+expYield = 340
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 140])
+categoryName = "Temporal"
+speciesName = "Dialga"
+cryID = ExtResource("3_6poi2")
+natDexNum = 483
+height = 5.4
+weight = 683.0
+description = "A Pokémon spoken of in legend.
+It completely controls the flow of time.
+It uses its power to travel at will
+through the past and future."
+bodyColor = 8
+frontNormal = ExtResource("6_7hmuj")
+frontShiny = ExtResource("7_kcjof")
+backNormal = ExtResource("1_p8jnt")
+backShiny = ExtResource("2_ov3tb")
+icon = ExtResource("8_mo06d")
+levelUpLearnset = Array[ExtResource("9_8u16o")]([SubResource("Resource_u1k5m"), SubResource("Resource_42h15"), SubResource("Resource_y8q3m"), SubResource("Resource_670dy"), SubResource("Resource_2oiqr"), SubResource("Resource_bqfov"), SubResource("Resource_t78fo"), SubResource("Resource_11xmh"), SubResource("Resource_8ovpq"), SubResource("Resource_mj4f3"), SubResource("Resource_c3jq7"), SubResource("Resource_0y8be"), SubResource("Resource_qydrr")])
+formSpeciesIDTable = Array[int]([483, 1069])
+formChangeTable = Array[ExtResource("5_plxj0")]([SubResource("Resource_62epd"), SubResource("Resource_jcd5k")])
+isRestrictedLegendary = true
+isFrontierBanned = true

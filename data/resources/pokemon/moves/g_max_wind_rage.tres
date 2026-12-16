@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cy7k8jm5ml3r0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gltd3"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0tj4t"]
+
+[sub_resource type="Resource" id="Resource_odflo"]
+script = ExtResource("1_gltd3")
+moveEffect = 162
+
+[resource]
+script = ExtResource("2_0tj4t")
+id = 919
+moveName = "G-Max Wind Rage"
+description = "G-Max Corviknight attack.
+Removes foe's walls of light."
+effect = 255
+type = 3
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_gltd3")]([SubResource("Resource_odflo")])

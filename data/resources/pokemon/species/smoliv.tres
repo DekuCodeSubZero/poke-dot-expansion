@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dio0ohvw23ae6"]
+
+[ext_resource type="Texture2D" uid="uid://n5p68dvo1th6" path="res://graphics/pokemon/smoliv/back.png" id="1_o8ihl"]
+[ext_resource type="Texture2D" uid="uid://ded8p5kbvkxqt" path="res://graphics/pokemon/smoliv/back_shiny.png" id="2_lr3r2"]
+[ext_resource type="AudioStream" uid="uid://qo66j1sx6j1" path="res://sfx/se/cries/smoliv.wav" id="3_0ela8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nkkej"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lal7t"]
+[ext_resource type="Texture2D" uid="uid://c547655o4c5q4" path="res://graphics/pokemon/smoliv/front.png" id="6_1ucgm"]
+[ext_resource type="Texture2D" uid="uid://b6lsa4j6628d0" path="res://graphics/pokemon/smoliv/front_shiny.png" id="7_ru7r7"]
+[ext_resource type="Texture2D" uid="uid://c5tnahr7sqvpv" path="res://graphics/pokemon/smoliv/icon.png" id="8_xili8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7ndkv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kujeg"]
+
+[sub_resource type="Resource" id="Resource_sk7fj"]
+script = ExtResource("4_nkkej")
+metodo = 1
+param = 25
+especieDestino = 1314
+
+[sub_resource type="Resource" id="Resource_j5fey"]
+script = ExtResource("9_7ndkv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2h652"]
+script = ExtResource("9_7ndkv")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_jkbdb"]
+script = ExtResource("9_7ndkv")
+nivel = 5
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_6mjw8"]
+script = ExtResource("9_7ndkv")
+nivel = 7
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_rvtxh"]
+script = ExtResource("9_7ndkv")
+nivel = 10
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_bbljg"]
+script = ExtResource("9_7ndkv")
+nivel = 13
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_esmws"]
+script = ExtResource("9_7ndkv")
+nivel = 16
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_vyrgi"]
+script = ExtResource("9_7ndkv")
+nivel = 20
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_d84ac"]
+script = ExtResource("9_7ndkv")
+nivel = 23
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_hrmvg"]
+script = ExtResource("9_7ndkv")
+nivel = 27
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_gnb4q"]
+script = ExtResource("9_7ndkv")
+nivel = 30
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_dr54a"]
+script = ExtResource("9_7ndkv")
+nivel = 34
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_6vfv2"]
+script = ExtResource("9_7ndkv")
+nivel = 38
+moveID = 733
+
+[resource]
+script = ExtResource("10_kujeg")
+id = 1313
+baseHP = 41
+baseAttack = 35
+baseDefense = 45
+baseSpeed = 30
+baseSpAttack = 58
+baseSpDefense = 51
+types = Array[int]([13, 1])
+expYield = 52
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([48, 0, 139])
+categoryName = "Olive"
+speciesName = "Smoliv"
+cryID = ExtResource("3_0ela8")
+natDexNum = 1313
+height = 0.3
+weight = 6.5
+description = "This Pokémon converts nutrients
+into oil, which it stores in the fruit
+on its head. It can easily go a whole
+week without eating or drinking."
+bodyColor = 3
+frontNormal = ExtResource("6_1ucgm")
+frontShiny = ExtResource("7_ru7r7")
+backNormal = ExtResource("1_o8ihl")
+backShiny = ExtResource("2_lr3r2")
+icon = ExtResource("8_xili8")
+frontPicYOffset = 13
+backPicYOffset = 13
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_7ndkv")]([SubResource("Resource_j5fey"), SubResource("Resource_2h652"), SubResource("Resource_jkbdb"), SubResource("Resource_6mjw8"), SubResource("Resource_rvtxh"), SubResource("Resource_bbljg"), SubResource("Resource_esmws"), SubResource("Resource_vyrgi"), SubResource("Resource_d84ac"), SubResource("Resource_hrmvg"), SubResource("Resource_gnb4q"), SubResource("Resource_dr54a"), SubResource("Resource_6vfv2")])
+evolutions = Array[ExtResource("4_nkkej")]([SubResource("Resource_sk7fj")])

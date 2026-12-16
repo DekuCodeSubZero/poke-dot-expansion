@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjmcovjidpcgh"]
+
+[ext_resource type="Texture2D" uid="uid://bv8uqqrvqly03" path="res://graphics/pokemon/mew/back.png" id="1_1g728"]
+[ext_resource type="Texture2D" uid="uid://c6h6cae3a25pm" path="res://graphics/pokemon/mew/back_shiny.png" id="2_413j7"]
+[ext_resource type="AudioStream" uid="uid://chfu3hy4mqwe1" path="res://sfx/se/cries/mew.wav" id="3_8iu3r"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8bwc6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_asiqb"]
+[ext_resource type="Texture2D" uid="uid://csjo2sxapauca" path="res://graphics/pokemon/mew/front.png" id="6_7tw44"]
+[ext_resource type="Texture2D" uid="uid://bbrujlnbh3ib1" path="res://graphics/pokemon/mew/front_shiny.png" id="7_loeh2"]
+[ext_resource type="Texture2D" uid="uid://c22vbayy4odqm" path="res://graphics/pokemon/mew/icon.png" id="8_w0hg0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qffid"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wfq0k"]
+
+[sub_resource type="Resource" id="Resource_h5iyx"]
+script = ExtResource("9_qffid")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_g6bco"]
+script = ExtResource("9_qffid")
+moveID = 513
+
+[sub_resource type="Resource" id="Resource_jh5pd"]
+script = ExtResource("9_qffid")
+nivel = 10
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_3j3bh"]
+script = ExtResource("9_qffid")
+nivel = 20
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_fcask"]
+script = ExtResource("9_qffid")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_igsbb"]
+script = ExtResource("9_qffid")
+nivel = 40
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_nueks"]
+script = ExtResource("9_qffid")
+nivel = 50
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_qfywk"]
+script = ExtResource("9_qffid")
+nivel = 60
+moveID = 118
+
+[sub_resource type="Resource" id="Resource_secam"]
+script = ExtResource("9_qffid")
+nivel = 70
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_af4tt"]
+script = ExtResource("9_qffid")
+nivel = 80
+moveID = 144
+
+[sub_resource type="Resource" id="Resource_js8pk"]
+script = ExtResource("9_qffid")
+nivel = 90
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_sjoj7"]
+script = ExtResource("9_qffid")
+nivel = 100
+moveID = 94
+
+[resource]
+script = ExtResource("10_wfq0k")
+id = 151
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([15, 15])
+catchRate = 45
+expYield = 300
+evYieldHP = 3
+itemCommon = 522
+itemRare = 522
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([28, 0, 0])
+categoryName = "New Species"
+speciesName = "Mew"
+cryID = ExtResource("3_8iu3r")
+natDexNum = 151
+height = 0.4
+weight = 4.0
+description = "A Mew is said to possess the genes of all
+Pokémon. It is capable of making itself
+invisible at will, so it entirely avoids
+notice even if it approaches people."
+bodyColor = 9
+frontNormal = ExtResource("6_7tw44")
+frontShiny = ExtResource("7_loeh2")
+backNormal = ExtResource("1_1g728")
+backShiny = ExtResource("2_413j7")
+icon = ExtResource("8_w0hg0")
+levelUpLearnset = Array[ExtResource("9_qffid")]([SubResource("Resource_h5iyx"), SubResource("Resource_g6bco"), SubResource("Resource_jh5pd"), SubResource("Resource_3j3bh"), SubResource("Resource_fcask"), SubResource("Resource_igsbb"), SubResource("Resource_nueks"), SubResource("Resource_qfywk"), SubResource("Resource_secam"), SubResource("Resource_af4tt"), SubResource("Resource_js8pk"), SubResource("Resource_sjoj7")])
+isMythical = true
+isFrontierBanned = true

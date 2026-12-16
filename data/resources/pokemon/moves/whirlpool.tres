@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ceypun7yjampe"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_33a2b"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_47rak"]
+
+[sub_resource type="Resource" id="Resource_25dqt"]
+script = ExtResource("1_33a2b")
+moveEffect = 14
+
+[resource]
+script = ExtResource("2_47rak")
+id = 250
+moveName = "Whirlpool"
+description = "Traps and hurts the foe in
+a whirlpool for 4 or 5 turns."
+type = 12
+category = 2
+power = 35
+accuracy = 85
+pp = 15
+ignoresKingsRock = true
+damagesUnderwater = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_33a2b")]([SubResource("Resource_25dqt")])

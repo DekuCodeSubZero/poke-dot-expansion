@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://pr81sg3oqgyk"]
+
+[ext_resource type="Texture2D" uid="uid://6h04ojes53my" path="res://graphics/pokemon/cetitan/back.png" id="1_gafop"]
+[ext_resource type="Texture2D" uid="uid://cd3s7sjtyfoiy" path="res://graphics/pokemon/cetitan/back_shiny.png" id="2_0xn00"]
+[ext_resource type="AudioStream" uid="uid://yal8qvkuli0n" path="res://sfx/se/cries/cetitan.wav" id="3_46jd8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ftj0a"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_13xe5"]
+[ext_resource type="Texture2D" uid="uid://bcsfm1o51a5uo" path="res://graphics/pokemon/cetitan/front.png" id="6_3lp5s"]
+[ext_resource type="Texture2D" uid="uid://b20jipwy5tlns" path="res://graphics/pokemon/cetitan/front_shiny.png" id="7_eeula"]
+[ext_resource type="Texture2D" uid="uid://choe2drci2jje" path="res://graphics/pokemon/cetitan/icon.png" id="8_vl4jb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eq7ti"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_f0l2w"]
+
+[sub_resource type="Resource" id="Resource_fh1wd"]
+script = ExtResource("9_eq7ti")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_d0fad"]
+script = ExtResource("9_eq7ti")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_adp5f"]
+script = ExtResource("9_eq7ti")
+nivel = 6
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_rdgda"]
+script = ExtResource("9_eq7ti")
+nivel = 9
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_m1q1o"]
+script = ExtResource("9_eq7ti")
+nivel = 12
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_lym4w"]
+script = ExtResource("9_eq7ti")
+nivel = 15
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_87r6h"]
+script = ExtResource("9_eq7ti")
+nivel = 19
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ef4a5"]
+script = ExtResource("9_eq7ti")
+nivel = 25
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_0o1w1"]
+script = ExtResource("9_eq7ti")
+nivel = 27
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_f34bd"]
+script = ExtResource("9_eq7ti")
+nivel = 31
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_e2rx2"]
+script = ExtResource("9_eq7ti")
+nivel = 36
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_trm26"]
+script = ExtResource("9_eq7ti")
+nivel = 40
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_o3dc7"]
+script = ExtResource("9_eq7ti")
+nivel = 44
+moveID = 789
+
+[sub_resource type="Resource" id="Resource_2lpj3"]
+script = ExtResource("9_eq7ti")
+nivel = 49
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_yhqg4"]
+script = ExtResource("9_eq7ti")
+nivel = 53
+moveID = 59
+
+[resource]
+script = ExtResource("10_f0l2w")
+id = 1364
+baseHP = 170
+baseAttack = 113
+baseDefense = 65
+baseSpeed = 73
+baseSpAttack = 45
+baseSpDefense = 55
+types = Array[int]([16, 16])
+catchRate = 50
+expYield = 182
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([47, 202, 125])
+categoryName = "Terra Whale"
+speciesName = "Cetitan"
+cryID = ExtResource("3_46jd8")
+natDexNum = 1364
+height = 4.5
+weight = 700.0
+description = "Ice energy builds up in the horn on
+its upper jaw, causing the horn to
+reach cryogenic temperatures that
+freeze its surroundings."
+bodyColor = 8
+frontNormal = ExtResource("6_3lp5s")
+frontShiny = ExtResource("7_eeula")
+backNormal = ExtResource("1_gafop")
+backShiny = ExtResource("2_0xn00")
+icon = ExtResource("8_vl4jb")
+frontPicYOffset = 3
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_eq7ti")]([SubResource("Resource_fh1wd"), SubResource("Resource_d0fad"), SubResource("Resource_adp5f"), SubResource("Resource_rdgda"), SubResource("Resource_m1q1o"), SubResource("Resource_lym4w"), SubResource("Resource_87r6h"), SubResource("Resource_ef4a5"), SubResource("Resource_0o1w1"), SubResource("Resource_f34bd"), SubResource("Resource_e2rx2"), SubResource("Resource_trm26"), SubResource("Resource_o3dc7"), SubResource("Resource_2lpj3"), SubResource("Resource_yhqg4")])

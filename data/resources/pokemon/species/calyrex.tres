@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fi15xo5xidi5"]
+
+[ext_resource type="Texture2D" uid="uid://6qptqdw5i8ln" path="res://graphics/pokemon/calyrex/back.png" id="1_l7cdm"]
+[ext_resource type="Texture2D" uid="uid://b4y46s2fsd3j" path="res://graphics/pokemon/calyrex/back_shiny.png" id="2_c4h82"]
+[ext_resource type="AudioStream" uid="uid://b4v7wpga1ixge" path="res://sfx/se/cries/calyrex.wav" id="3_pah16"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ixc06"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f7dci"]
+[ext_resource type="Texture2D" uid="uid://dcsav05qe1j0w" path="res://graphics/pokemon/calyrex/front.png" id="6_ijhk6"]
+[ext_resource type="Texture2D" uid="uid://btownh8mykhfb" path="res://graphics/pokemon/calyrex/front_shiny.png" id="7_0olpn"]
+[ext_resource type="Texture2D" uid="uid://bp8ilk58pf77e" path="res://graphics/pokemon/calyrex/icon.png" id="8_ipwlx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rfauk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_np5rv"]
+
+[sub_resource type="Resource" id="Resource_tdsdk"]
+script = ExtResource("9_rfauk")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_8ubwb"]
+script = ExtResource("9_rfauk")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_ulq8x"]
+script = ExtResource("9_rfauk")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_4xlwo"]
+script = ExtResource("9_rfauk")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_uogto"]
+script = ExtResource("9_rfauk")
+nivel = 8
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_7fmia"]
+script = ExtResource("9_rfauk")
+nivel = 16
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_va0qo"]
+script = ExtResource("9_rfauk")
+nivel = 24
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_ue37o"]
+script = ExtResource("9_rfauk")
+nivel = 32
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_n4thw"]
+script = ExtResource("9_rfauk")
+nivel = 40
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_3lb32"]
+script = ExtResource("9_rfauk")
+nivel = 40
+moveID = 641
+
+[sub_resource type="Resource" id="Resource_2pu53"]
+script = ExtResource("9_rfauk")
+nivel = 48
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_s0iix"]
+script = ExtResource("9_rfauk")
+nivel = 56
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_wr35p"]
+script = ExtResource("9_rfauk")
+nivel = 64
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_bfkfd"]
+script = ExtResource("9_rfauk")
+nivel = 72
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_ff63u"]
+script = ExtResource("9_rfauk")
+nivel = 80
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_3q82e"]
+script = ExtResource("9_rfauk")
+nivel = 88
+moveID = 248
+
+[resource]
+script = ExtResource("10_np5rv")
+id = 898
+baseHP = 100
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 80
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([15, 13])
+catchRate = 3
+expYield = 250
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([127, 0, 0])
+categoryName = "King"
+speciesName = "Calyrex"
+cryID = ExtResource("3_pah16")
+natDexNum = 898
+height = 1.1
+weight = 7.7
+description = "Calyrex is a merciful Pokémon, capable of
+providing healing and blessings. It
+reigned over the Galar region in times
+of yore."
+bodyColor = 3
+frontNormal = ExtResource("6_ijhk6")
+frontShiny = ExtResource("7_0olpn")
+backNormal = ExtResource("1_l7cdm")
+backShiny = ExtResource("2_c4h82")
+icon = ExtResource("8_ipwlx")
+frontPicYOffset = 2
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_rfauk")]([SubResource("Resource_tdsdk"), SubResource("Resource_8ubwb"), SubResource("Resource_ulq8x"), SubResource("Resource_4xlwo"), SubResource("Resource_uogto"), SubResource("Resource_7fmia"), SubResource("Resource_va0qo"), SubResource("Resource_ue37o"), SubResource("Resource_n4thw"), SubResource("Resource_3lb32"), SubResource("Resource_2pu53"), SubResource("Resource_s0iix"), SubResource("Resource_wr35p"), SubResource("Resource_bfkfd"), SubResource("Resource_ff63u"), SubResource("Resource_3q82e")])
+formSpeciesIDTable = Array[int]([898, 1232, 1233])
+isRestrictedLegendary = true
+isFrontierBanned = true

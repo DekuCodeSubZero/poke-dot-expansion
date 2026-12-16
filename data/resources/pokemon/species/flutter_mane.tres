@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b40hxtyeyypeq"]
+
+[ext_resource type="Texture2D" uid="uid://b1yhq0uvtkegk" path="res://graphics/pokemon/flutter_mane/back.png" id="1_4v4fb"]
+[ext_resource type="Texture2D" uid="uid://bevpugmajrudw" path="res://graphics/pokemon/flutter_mane/back_shiny.png" id="2_54a4b"]
+[ext_resource type="AudioStream" uid="uid://c2h24jc4exvo5" path="res://sfx/se/cries/flutter_mane.wav" id="3_76ja2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ho0o2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n6dt4"]
+[ext_resource type="Texture2D" uid="uid://b2o8a4wfyujdy" path="res://graphics/pokemon/flutter_mane/front.png" id="6_4vguj"]
+[ext_resource type="Texture2D" uid="uid://3ngl4rbc80fy" path="res://graphics/pokemon/flutter_mane/front_shiny.png" id="7_8joxm"]
+[ext_resource type="Texture2D" uid="uid://bo4r8tlxb8i64" path="res://graphics/pokemon/flutter_mane/icon.png" id="8_4ajxo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e6en0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8wink"]
+
+[sub_resource type="Resource" id="Resource_iq04m"]
+script = ExtResource("9_e6en0")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_ae3yf"]
+script = ExtResource("9_e6en0")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_dc50b"]
+script = ExtResource("9_e6en0")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_yt0m8"]
+script = ExtResource("9_e6en0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_h4fur"]
+script = ExtResource("9_e6en0")
+nivel = 7
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_77682"]
+script = ExtResource("9_e6en0")
+nivel = 14
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_3uy65"]
+script = ExtResource("9_e6en0")
+nivel = 21
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_hncmk"]
+script = ExtResource("9_e6en0")
+nivel = 28
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_8ce2g"]
+script = ExtResource("9_e6en0")
+nivel = 35
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_d0isk"]
+script = ExtResource("9_e6en0")
+nivel = 42
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_oxd26"]
+script = ExtResource("9_e6en0")
+nivel = 49
+moveID = 595
+
+[sub_resource type="Resource" id="Resource_y0ady"]
+script = ExtResource("9_e6en0")
+nivel = 56
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_uqf42"]
+script = ExtResource("9_e6en0")
+nivel = 63
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_djpin"]
+script = ExtResource("9_e6en0")
+nivel = 70
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_2bmoo"]
+script = ExtResource("9_e6en0")
+nivel = 77
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_06bbr"]
+script = ExtResource("9_e6en0")
+nivel = 84
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_f446u"]
+script = ExtResource("9_e6en0")
+nivel = 91
+moveID = 195
+
+[resource]
+script = ExtResource("10_8wink")
+id = 1379
+baseHP = 55
+baseAttack = 55
+baseDefense = 55
+baseSpeed = 135
+baseSpAttack = 135
+baseSpDefense = 135
+types = Array[int]([8, 19])
+catchRate = 30
+expYield = 285
+evYieldSpeed = 1
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Flutter Mane"
+cryID = ExtResource("3_76ja2")
+natDexNum = 1379
+height = 1.4
+weight = 4.0
+description = "It has similar features to a
+ghostly pterosaur that was covered in a
+paranormal magazine, but the two
+have little else in common."
+bodyColor = 7
+frontNormal = ExtResource("6_4vguj")
+frontShiny = ExtResource("7_8joxm")
+backNormal = ExtResource("1_4v4fb")
+backShiny = ExtResource("2_54a4b")
+icon = ExtResource("8_4ajxo")
+frontPicYOffset = 8
+backPicYOffset = 1
+enemyMonElevation = 18
+levelUpLearnset = Array[ExtResource("9_e6en0")]([SubResource("Resource_iq04m"), SubResource("Resource_ae3yf"), SubResource("Resource_dc50b"), SubResource("Resource_yt0m8"), SubResource("Resource_h4fur"), SubResource("Resource_77682"), SubResource("Resource_3uy65"), SubResource("Resource_hncmk"), SubResource("Resource_8ce2g"), SubResource("Resource_d0isk"), SubResource("Resource_oxd26"), SubResource("Resource_y0ady"), SubResource("Resource_uqf42"), SubResource("Resource_djpin"), SubResource("Resource_2bmoo"), SubResource("Resource_06bbr"), SubResource("Resource_f446u")])
+isParadox = true

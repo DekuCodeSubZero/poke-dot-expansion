@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fokxtgyc30c8"]
+
+[ext_resource type="Texture2D" uid="uid://bx1jgp5qhdgmv" path="res://graphics/pokemon/absol/back.png" id="1_ftlqu"]
+[ext_resource type="Texture2D" uid="uid://tkmba7dk3igq" path="res://graphics/pokemon/absol/back_shiny.png" id="2_jpcvn"]
+[ext_resource type="AudioStream" uid="uid://dpvxidqq1mfjd" path="res://sfx/se/cries/absol.wav" id="3_sl1k0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_prwog"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k45pg"]
+[ext_resource type="Texture2D" uid="uid://k2twihnt86am" path="res://graphics/pokemon/absol/front.png" id="6_qwi2w"]
+[ext_resource type="Texture2D" uid="uid://cb45ocp4r1pa6" path="res://graphics/pokemon/absol/front_shiny.png" id="7_6rine"]
+[ext_resource type="Texture2D" uid="uid://bnts71hl5xj51" path="res://graphics/pokemon/absol/icon.png" id="8_lgo7a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4ynge"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8fged"]
+
+[sub_resource type="Resource" id="Resource_y2rmn"]
+script = ExtResource("5_k45pg")
+metodo = 14
+especieDestino = 940
+item = 326
+
+[sub_resource type="Resource" id="Resource_wh0vq"]
+script = ExtResource("5_k45pg")
+metodo = 14
+especieDestino = 1556
+item = 861
+
+[sub_resource type="Resource" id="Resource_chpv3"]
+script = ExtResource("5_k45pg")
+metodo = 5
+especieDestino = 359
+
+[sub_resource type="Resource" id="Resource_fcbno"]
+script = ExtResource("5_k45pg")
+metodo = 7
+especieDestino = 359
+
+[sub_resource type="Resource" id="Resource_vs3yh"]
+script = ExtResource("9_4ynge")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_wfup5"]
+script = ExtResource("9_4ynge")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5y32f"]
+script = ExtResource("9_4ynge")
+nivel = 5
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_wb7c1"]
+script = ExtResource("9_4ynge")
+nivel = 10
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_gi2ot"]
+script = ExtResource("9_4ynge")
+nivel = 15
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_f787y"]
+script = ExtResource("9_4ynge")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_qfr4a"]
+script = ExtResource("9_4ynge")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_qpn1u"]
+script = ExtResource("9_4ynge")
+nivel = 30
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_uj6uk"]
+script = ExtResource("9_4ynge")
+nivel = 35
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_tcg2l"]
+script = ExtResource("9_4ynge")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hq5mq"]
+script = ExtResource("9_4ynge")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_ltjyc"]
+script = ExtResource("9_4ynge")
+nivel = 50
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_bdhk5"]
+script = ExtResource("9_4ynge")
+nivel = 55
+moveID = 195
+
+[resource]
+script = ExtResource("10_8fged")
+id = 359
+baseHP = 65
+baseAttack = 130
+baseDefense = 60
+baseSpeed = 75
+baseSpAttack = 75
+baseSpDefense = 60
+types = Array[int]([18, 18])
+catchRate = 30
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([46, 105, 154])
+categoryName = "Disaster"
+speciesName = "Absol"
+cryID = ExtResource("3_sl1k0")
+natDexNum = 359
+height = 1.2
+weight = 47.0
+description = "It sharply senses even subtle changes in
+the sky and the land to predict natural
+disasters. It is a long-lived Pokémon that
+has a life-span of 100 years."
+bodyColor = 8
+frontNormal = ExtResource("6_qwi2w")
+frontShiny = ExtResource("7_6rine")
+backNormal = ExtResource("1_ftlqu")
+backShiny = ExtResource("2_jpcvn")
+icon = ExtResource("8_lgo7a")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_4ynge")]([SubResource("Resource_vs3yh"), SubResource("Resource_wfup5"), SubResource("Resource_5y32f"), SubResource("Resource_wb7c1"), SubResource("Resource_gi2ot"), SubResource("Resource_f787y"), SubResource("Resource_qfr4a"), SubResource("Resource_qpn1u"), SubResource("Resource_uj6uk"), SubResource("Resource_tcg2l"), SubResource("Resource_hq5mq"), SubResource("Resource_ltjyc"), SubResource("Resource_bdhk5")])
+formSpeciesIDTable = Array[int]([359, 940, 1556])
+formChangeTable = Array[ExtResource("5_k45pg")]([SubResource("Resource_y2rmn"), SubResource("Resource_wh0vq"), SubResource("Resource_chpv3"), SubResource("Resource_fcbno")])

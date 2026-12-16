@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2nw72wu8clvq"]
+
+[ext_resource type="Texture2D" uid="uid://clepvqhioopal" path="res://graphics/pokemon/gigalith/back.png" id="1_fgo2c"]
+[ext_resource type="Texture2D" uid="uid://pichs7o0w7ke" path="res://graphics/pokemon/gigalith/back_shiny.png" id="2_gnlpu"]
+[ext_resource type="AudioStream" uid="uid://cp6dhq80dbkmk" path="res://sfx/se/cries/gigalith.wav" id="3_fr3h0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ikuck"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xlcoi"]
+[ext_resource type="Texture2D" uid="uid://chkdugf4f3qfi" path="res://graphics/pokemon/gigalith/front.png" id="6_gs3qq"]
+[ext_resource type="Texture2D" uid="uid://cjllgcuf8q2gl" path="res://graphics/pokemon/gigalith/front_shiny.png" id="7_bblai"]
+[ext_resource type="Texture2D" uid="uid://05ovajxcqpnc" path="res://graphics/pokemon/gigalith/icon.png" id="8_q6hy2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_km65w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_iuvai"]
+
+[sub_resource type="Resource" id="Resource_ibahe"]
+script = ExtResource("9_km65w")
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_qtrck"]
+script = ExtResource("9_km65w")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_iqsy2"]
+script = ExtResource("9_km65w")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_o7u8y"]
+script = ExtResource("9_km65w")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_t0qfl"]
+script = ExtResource("9_km65w")
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_3w0iw"]
+script = ExtResource("9_km65w")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_uj48e"]
+script = ExtResource("9_km65w")
+nivel = 16
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_vq1i1"]
+script = ExtResource("9_km65w")
+nivel = 20
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_rslm0"]
+script = ExtResource("9_km65w")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_ynr81"]
+script = ExtResource("9_km65w")
+nivel = 30
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_ify6m"]
+script = ExtResource("9_km65w")
+nivel = 36
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_yplym"]
+script = ExtResource("9_km65w")
+nivel = 42
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_jswc3"]
+script = ExtResource("9_km65w")
+nivel = 48
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_ryupl"]
+script = ExtResource("9_km65w")
+nivel = 54
+moveID = 153
+
+[resource]
+script = ExtResource("10_iuvai")
+id = 526
+baseHP = 85
+baseAttack = 135
+baseDefense = 130
+baseSpeed = 25
+baseSpAttack = 60
+types = Array[int]([6, 6])
+catchRate = 45
+expYield = 258
+evYieldAttack = 3
+itemCommon = 245
+itemRare = 437
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 45, 159])
+categoryName = "Compressed"
+speciesName = "Gigalith"
+cryID = ExtResource("3_fr3h0")
+natDexNum = 526
+height = 1.7
+weight = 260.0
+description = "The blasts of energy it makes from
+sunbeams have terrifying power.
+However, it's not able to fire its blasts
+at night or on rainy days."
+bodyColor = 1
+frontNormal = ExtResource("6_gs3qq")
+frontShiny = ExtResource("7_bblai")
+backNormal = ExtResource("1_fgo2c")
+backShiny = ExtResource("2_gnlpu")
+icon = ExtResource("8_q6hy2")
+frontPicYOffset = 1
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_km65w")]([SubResource("Resource_ibahe"), SubResource("Resource_qtrck"), SubResource("Resource_iqsy2"), SubResource("Resource_o7u8y"), SubResource("Resource_t0qfl"), SubResource("Resource_3w0iw"), SubResource("Resource_uj48e"), SubResource("Resource_vq1i1"), SubResource("Resource_rslm0"), SubResource("Resource_ynr81"), SubResource("Resource_ify6m"), SubResource("Resource_yplym"), SubResource("Resource_jswc3"), SubResource("Resource_ryupl")])

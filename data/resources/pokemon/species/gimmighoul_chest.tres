@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfbnri3hawwwc"]
+
+[ext_resource type="Texture2D" uid="uid://i0nnv5vn0v6p" path="res://graphics/pokemon/gimmighoul/back.png" id="1_pkyey"]
+[ext_resource type="Texture2D" uid="uid://it50cqhhuxrt" path="res://graphics/pokemon/gimmighoul/back_shiny.png" id="2_8mt8r"]
+[ext_resource type="AudioStream" uid="uid://bqhq8o7vdsxug" path="res://sfx/se/cries/gimmighoul_chest.wav" id="3_d7w20"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_33vve"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0qlpq"]
+[ext_resource type="Texture2D" uid="uid://dwv4nurq6y1sk" path="res://graphics/pokemon/gimmighoul/front.png" id="6_2gumw"]
+[ext_resource type="Texture2D" uid="uid://dymkhxnstytv0" path="res://graphics/pokemon/gimmighoul/front_shiny.png" id="7_l3wq7"]
+[ext_resource type="Texture2D" uid="uid://waknuve7usja" path="res://graphics/pokemon/gimmighoul/icon.png" id="8_ih6xw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a2wb4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7th0q"]
+
+[sub_resource type="Resource" id="Resource_7dqmj"]
+script = ExtResource("4_33vve")
+metodo = 1
+especieDestino = 1393
+
+[sub_resource type="Resource" id="Resource_8sgqf"]
+script = ExtResource("9_a2wb4")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_vcqgm"]
+script = ExtResource("9_a2wb4")
+moveID = 33
+
+[resource]
+script = ExtResource("10_7th0q")
+id = 1391
+baseHP = 45
+baseAttack = 30
+baseDefense = 70
+baseSpeed = 10
+baseSpAttack = 75
+baseSpDefense = 70
+types = Array[int]([8, 8])
+catchRate = 45
+expYield = 60
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 50
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([155, 0, 0])
+categoryName = "Coin Chest"
+speciesName = "Gimmighoul"
+cryID = ExtResource("3_d7w20")
+natDexNum = 1391
+height = 0.3
+weight = 5.0
+description = "It lives inside an old treasure
+chest. Sometimes it gets left in shop
+corners since no one realizes it's
+actually a Pokémon."
+frontNormal = ExtResource("6_2gumw")
+frontShiny = ExtResource("7_l3wq7")
+backNormal = ExtResource("1_pkyey")
+backShiny = ExtResource("2_8mt8r")
+icon = ExtResource("8_ih6xw")
+frontPicYOffset = 4
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_a2wb4")]([SubResource("Resource_8sgqf"), SubResource("Resource_vcqgm")])
+evolutions = Array[ExtResource("4_33vve")]([SubResource("Resource_7dqmj")])
+formSpeciesIDTable = Array[int]([1391, 1392])

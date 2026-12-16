@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c2c4jd1226n3h"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6sluo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_arolt"]
+
+[sub_resource type="Resource" id="Resource_5f76c"]
+script = ExtResource("1_6sluo")
+moveEffect = 93
+selfTarget = true
+
+[resource]
+script = ExtResource("2_arolt")
+id = 272
+moveName = "Role Play"
+description = "Mimics the target and
+copies its Ability."
+effect = 107
+type = 15
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 14
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_6sluo")]([SubResource("Resource_5f76c")])

@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b68ae4ks2yaly"]
+
+[ext_resource type="Texture2D" uid="uid://c01k11vvw1yhc" path="res://graphics/pokemon/koraidon/back.png" id="1_n8y01"]
+[ext_resource type="Texture2D" uid="uid://cox4byjldfleu" path="res://graphics/pokemon/koraidon/back_shiny.png" id="2_56i14"]
+[ext_resource type="AudioStream" uid="uid://dm2j144bw1147" path="res://sfx/se/cries/koraidon.wav" id="3_cmh77"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cemmn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m8nhv"]
+[ext_resource type="Texture2D" uid="uid://cxuytd8uvtar3" path="res://graphics/pokemon/koraidon/front.png" id="6_6afg6"]
+[ext_resource type="Texture2D" uid="uid://dg5wp71x61qxl" path="res://graphics/pokemon/koraidon/front_shiny.png" id="7_l66xw"]
+[ext_resource type="Texture2D" uid="uid://j547pr24ntpd" path="res://graphics/pokemon/koraidon/icon.png" id="8_glnvw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x08v7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_syv13"]
+
+[sub_resource type="Resource" id="Resource_pxsba"]
+script = ExtResource("9_x08v7")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_tugj3"]
+script = ExtResource("9_x08v7")
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_1bf77"]
+script = ExtResource("9_x08v7")
+nivel = 7
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_42864"]
+script = ExtResource("9_x08v7")
+nivel = 14
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ph6ou"]
+script = ExtResource("9_x08v7")
+nivel = 21
+moveID = 409
+
+[sub_resource type="Resource" id="Resource_a3j61"]
+script = ExtResource("9_x08v7")
+nivel = 28
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_43tph"]
+script = ExtResource("9_x08v7")
+nivel = 35
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_l0q3k"]
+script = ExtResource("9_x08v7")
+nivel = 42
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_0ecj3"]
+script = ExtResource("9_x08v7")
+nivel = 49
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_gglbs"]
+script = ExtResource("9_x08v7")
+nivel = 56
+moveID = 804
+
+[sub_resource type="Resource" id="Resource_rl01e"]
+script = ExtResource("9_x08v7")
+nivel = 63
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_rn7nu"]
+script = ExtResource("9_x08v7")
+nivel = 70
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_5vhlc"]
+script = ExtResource("9_x08v7")
+nivel = 77
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_5jn4u"]
+script = ExtResource("9_x08v7")
+nivel = 84
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_58i2x"]
+script = ExtResource("9_x08v7")
+nivel = 91
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_6lx63"]
+script = ExtResource("9_x08v7")
+nivel = 98
+moveID = 416
+
+[resource]
+script = ExtResource("10_syv13")
+id = 1400
+baseHP = 100
+baseAttack = 135
+baseDefense = 115
+baseSpeed = 135
+baseSpAttack = 85
+baseSpDefense = 100
+types = Array[int]([2, 17])
+catchRate = 3
+expYield = 335
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([288, 0, 0])
+categoryName = "Paradox"
+speciesName = "Koraidon"
+cryID = ExtResource("3_cmh77")
+natDexNum = 1400
+height = 2.5
+weight = 303.0
+description = "This Pokémon resembles Cyclizar,
+but it is far burlier and more
+ferocious. Nothing is known about its
+ecology or other features."
+frontNormal = ExtResource("6_6afg6")
+frontShiny = ExtResource("7_l66xw")
+backNormal = ExtResource("1_n8y01")
+backShiny = ExtResource("2_56i14")
+icon = ExtResource("8_glnvw")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_x08v7")]([SubResource("Resource_pxsba"), SubResource("Resource_tugj3"), SubResource("Resource_1bf77"), SubResource("Resource_42864"), SubResource("Resource_ph6ou"), SubResource("Resource_a3j61"), SubResource("Resource_43tph"), SubResource("Resource_l0q3k"), SubResource("Resource_0ecj3"), SubResource("Resource_gglbs"), SubResource("Resource_rl01e"), SubResource("Resource_rn7nu"), SubResource("Resource_5vhlc"), SubResource("Resource_5jn4u"), SubResource("Resource_58i2x"), SubResource("Resource_6lx63")])
+isRestrictedLegendary = true
+isFrontierBanned = true

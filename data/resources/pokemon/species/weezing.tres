@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0innthxddfkl"]
+
+[ext_resource type="Texture2D" uid="uid://d2idn8wyxpxcv" path="res://graphics/pokemon/weezing/back.png" id="1_oim8p"]
+[ext_resource type="Texture2D" uid="uid://dokrexm5qcn3" path="res://graphics/pokemon/weezing/back_shiny.png" id="2_ugxtb"]
+[ext_resource type="AudioStream" uid="uid://d4ib086bkqanr" path="res://sfx/se/cries/weezing.wav" id="3_csn3f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hm2n5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nixhc"]
+[ext_resource type="Texture2D" uid="uid://m04saktpuj5f" path="res://graphics/pokemon/weezing/front.png" id="6_gnba2"]
+[ext_resource type="Texture2D" uid="uid://ee0cgadm3fnb" path="res://graphics/pokemon/weezing/front_shiny.png" id="7_lpm2i"]
+[ext_resource type="Texture2D" uid="uid://dudtwb8rf27pi" path="res://graphics/pokemon/weezing/icon.png" id="8_bfydu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_btvun"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fhg68"]
+
+[sub_resource type="Resource" id="Resource_qen6h"]
+script = ExtResource("9_btvun")
+nivel = 0
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_2j3on"]
+script = ExtResource("9_btvun")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_u1pjk"]
+script = ExtResource("9_btvun")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_3d4om"]
+script = ExtResource("9_btvun")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_mba5n"]
+script = ExtResource("9_btvun")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_264me"]
+script = ExtResource("9_btvun")
+moveID = 257
+
+[sub_resource type="Resource" id="Resource_hxkvg"]
+script = ExtResource("9_btvun")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_1ilin"]
+script = ExtResource("9_btvun")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_fbsrv"]
+script = ExtResource("9_btvun")
+nivel = 20
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_imjhk"]
+script = ExtResource("9_btvun")
+nivel = 24
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_hk35d"]
+script = ExtResource("9_btvun")
+nivel = 28
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_m11y2"]
+script = ExtResource("9_btvun")
+nivel = 32
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_5wavn"]
+script = ExtResource("9_btvun")
+nivel = 38
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_356wh"]
+script = ExtResource("9_btvun")
+nivel = 44
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_nb65o"]
+script = ExtResource("9_btvun")
+nivel = 50
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_67kpr"]
+script = ExtResource("9_btvun")
+nivel = 56
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_1rx6y"]
+script = ExtResource("9_btvun")
+nivel = 62
+moveID = 194
+
+[resource]
+script = ExtResource("10_fhg68")
+id = 110
+baseHP = 65
+baseAttack = 90
+baseDefense = 120
+baseSpeed = 60
+baseSpAttack = 85
+types = Array[int]([4, 4])
+catchRate = 60
+evYieldDefense = 2
+itemRare = 468
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 256, 1])
+categoryName = "Poison Gas"
+speciesName = "Weezing"
+cryID = ExtResource("3_csn3f")
+natDexNum = 110
+height = 1.2
+weight = 9.5
+description = "By diluting its toxic gases with a special
+process, the highest grade of perfume can
+be extracted. To Weezing, gases emanating
+from garbage are the ultimate feast."
+bodyColor = 6
+frontNormal = ExtResource("6_gnba2")
+frontShiny = ExtResource("7_lpm2i")
+backNormal = ExtResource("1_oim8p")
+backShiny = ExtResource("2_ugxtb")
+icon = ExtResource("8_bfydu")
+levelUpLearnset = Array[ExtResource("9_btvun")]([SubResource("Resource_qen6h"), SubResource("Resource_2j3on"), SubResource("Resource_u1pjk"), SubResource("Resource_3d4om"), SubResource("Resource_mba5n"), SubResource("Resource_264me"), SubResource("Resource_hxkvg"), SubResource("Resource_1ilin"), SubResource("Resource_fbsrv"), SubResource("Resource_imjhk"), SubResource("Resource_hk35d"), SubResource("Resource_m11y2"), SubResource("Resource_5wavn"), SubResource("Resource_356wh"), SubResource("Resource_nb65o"), SubResource("Resource_67kpr"), SubResource("Resource_1rx6y")])
+formSpeciesIDTable = Array[int]([110, 980])

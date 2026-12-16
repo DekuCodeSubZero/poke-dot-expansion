@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwylxo810ejeg"]
+
+[ext_resource type="Texture2D" uid="uid://b6ccu2aviqvp5" path="res://graphics/pokemon/garganacl/back.png" id="1_6esm1"]
+[ext_resource type="Texture2D" uid="uid://b282y7xtemg8j" path="res://graphics/pokemon/garganacl/back_shiny.png" id="2_2oubm"]
+[ext_resource type="AudioStream" uid="uid://cojblhj5akx7o" path="res://sfx/se/cries/garganacl.wav" id="3_4vl6e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u6maa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ehujh"]
+[ext_resource type="Texture2D" uid="uid://clb5fxloi7qpv" path="res://graphics/pokemon/garganacl/front.png" id="6_2qvmf"]
+[ext_resource type="Texture2D" uid="uid://bssxx228a4twv" path="res://graphics/pokemon/garganacl/front_shiny.png" id="7_0j8bx"]
+[ext_resource type="Texture2D" uid="uid://cxx0msrrvge25" path="res://graphics/pokemon/garganacl/icon.png" id="8_e4hev"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_muov4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h6arx"]
+
+[sub_resource type="Resource" id="Resource_dolha"]
+script = ExtResource("9_muov4")
+nivel = 0
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_6w2ie"]
+script = ExtResource("9_muov4")
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_86i35"]
+script = ExtResource("9_muov4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_rjl56"]
+script = ExtResource("9_muov4")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_0lvtx"]
+script = ExtResource("9_muov4")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_77roy"]
+script = ExtResource("9_muov4")
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_urxy1"]
+script = ExtResource("9_muov4")
+nivel = 5
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_a4vjs"]
+script = ExtResource("9_muov4")
+nivel = 7
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_c8ws4"]
+script = ExtResource("9_muov4")
+nivel = 10
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_4x8tp"]
+script = ExtResource("9_muov4")
+nivel = 13
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_r6k57"]
+script = ExtResource("9_muov4")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_j1s17"]
+script = ExtResource("9_muov4")
+nivel = 24
+moveID = 792
+
+[sub_resource type="Resource" id="Resource_i5d7k"]
+script = ExtResource("9_muov4")
+nivel = 30
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_wgrck"]
+script = ExtResource("9_muov4")
+nivel = 34
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_h378y"]
+script = ExtResource("9_muov4")
+nivel = 40
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_010d7"]
+script = ExtResource("9_muov4")
+nivel = 44
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_kj7vf"]
+script = ExtResource("9_muov4")
+nivel = 49
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_7c1ve"]
+script = ExtResource("9_muov4")
+nivel = 54
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_0p02u"]
+script = ExtResource("9_muov4")
+nivel = 60
+moveID = 153
+
+[resource]
+script = ExtResource("10_h6arx")
+id = 1322
+baseHP = 100
+baseAttack = 100
+baseDefense = 130
+baseSpeed = 35
+baseSpAttack = 45
+baseSpDefense = 90
+types = Array[int]([6, 6])
+catchRate = 45
+expYield = 250
+evYieldDefense = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([272, 5, 29])
+categoryName = "Rock Salt"
+speciesName = "Garganacl"
+cryID = ExtResource("3_4vl6e")
+natDexNum = 1322
+height = 2.3
+weight = 240.0
+description = "Garganacl will rub its fingertips
+together and sprinkle injured
+Pokémon with salt. Even severe wounds will
+promptly heal afterward."
+bodyColor = 5
+frontNormal = ExtResource("6_2qvmf")
+frontShiny = ExtResource("7_0j8bx")
+backNormal = ExtResource("1_6esm1")
+backShiny = ExtResource("2_2oubm")
+icon = ExtResource("8_e4hev")
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_muov4")]([SubResource("Resource_dolha"), SubResource("Resource_6w2ie"), SubResource("Resource_86i35"), SubResource("Resource_rjl56"), SubResource("Resource_0lvtx"), SubResource("Resource_77roy"), SubResource("Resource_urxy1"), SubResource("Resource_a4vjs"), SubResource("Resource_c8ws4"), SubResource("Resource_4x8tp"), SubResource("Resource_r6k57"), SubResource("Resource_j1s17"), SubResource("Resource_i5d7k"), SubResource("Resource_wgrck"), SubResource("Resource_h378y"), SubResource("Resource_010d7"), SubResource("Resource_kj7vf"), SubResource("Resource_7c1ve"), SubResource("Resource_0p02u")])

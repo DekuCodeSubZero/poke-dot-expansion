@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://3upk3obqsnm"]
+
+[ext_resource type="Texture2D" uid="uid://dvtu5aesfqd8l" path="res://graphics/pokemon/lileep/back.png" id="1_xgiw8"]
+[ext_resource type="Texture2D" uid="uid://cu1jhfkqs6cld" path="res://graphics/pokemon/lileep/back_shiny.png" id="2_5fk5j"]
+[ext_resource type="AudioStream" uid="uid://b83k3x14142n0" path="res://sfx/se/cries/lileep.wav" id="3_2gqvd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1hdn5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_74tma"]
+[ext_resource type="Texture2D" uid="uid://cogx51fy8mrp" path="res://graphics/pokemon/lileep/front.png" id="6_yyq25"]
+[ext_resource type="Texture2D" uid="uid://cb1oa85nhlnuv" path="res://graphics/pokemon/lileep/front_shiny.png" id="7_ryr77"]
+[ext_resource type="Texture2D" uid="uid://bfkq7v7ph5gym" path="res://graphics/pokemon/lileep/icon.png" id="8_1g0g8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tkmj5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0sx0j"]
+
+[sub_resource type="Resource" id="Resource_5fuko"]
+script = ExtResource("4_1hdn5")
+metodo = 1
+param = 40
+especieDestino = 346
+
+[sub_resource type="Resource" id="Resource_ttjf2"]
+script = ExtResource("9_tkmj5")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_fnry6"]
+script = ExtResource("9_tkmj5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_1hkfc"]
+script = ExtResource("9_tkmj5")
+nivel = 4
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_ygbcv"]
+script = ExtResource("9_tkmj5")
+nivel = 8
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ujgrt"]
+script = ExtResource("9_tkmj5")
+nivel = 12
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_ia0ej"]
+script = ExtResource("9_tkmj5")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_rmwcc"]
+script = ExtResource("9_tkmj5")
+nivel = 20
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_o00pj"]
+script = ExtResource("9_tkmj5")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_pu1fk"]
+script = ExtResource("9_tkmj5")
+nivel = 28
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_5hke6"]
+script = ExtResource("9_tkmj5")
+nivel = 32
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_cupqi"]
+script = ExtResource("9_tkmj5")
+nivel = 36
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_gwead"]
+script = ExtResource("9_tkmj5")
+nivel = 41
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_jgopn"]
+script = ExtResource("9_tkmj5")
+nivel = 41
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_mjp0p"]
+script = ExtResource("9_tkmj5")
+nivel = 41
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_cp4j7"]
+script = ExtResource("9_tkmj5")
+nivel = 44
+moveID = 412
+
+[resource]
+script = ExtResource("10_0sx0j")
+id = 345
+baseHP = 66
+baseAttack = 41
+baseDefense = 77
+baseSpeed = 23
+baseSpAttack = 61
+baseSpDefense = 87
+types = Array[int]([6, 13])
+catchRate = 45
+expYield = 71
+evYieldSpDefense = 1
+itemRare = 491
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([21, 0, 114])
+categoryName = "Sea Lily"
+speciesName = "Lileep"
+cryID = ExtResource("3_2gqvd")
+natDexNum = 345
+height = 1.0
+weight = 23.8
+description = "It disguises itself as seaweed by making
+its tentacles sway. Unsuspecting prey
+that come too close are swallowed whole.
+It became extinct 100 million years ago."
+bodyColor = 6
+frontNormal = ExtResource("6_yyq25")
+frontShiny = ExtResource("7_ryr77")
+backNormal = ExtResource("1_xgiw8")
+backShiny = ExtResource("2_5fk5j")
+icon = ExtResource("8_1g0g8")
+frontPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_tkmj5")]([SubResource("Resource_ttjf2"), SubResource("Resource_fnry6"), SubResource("Resource_1hkfc"), SubResource("Resource_ygbcv"), SubResource("Resource_ujgrt"), SubResource("Resource_ia0ej"), SubResource("Resource_rmwcc"), SubResource("Resource_o00pj"), SubResource("Resource_pu1fk"), SubResource("Resource_5hke6"), SubResource("Resource_cupqi"), SubResource("Resource_gwead"), SubResource("Resource_jgopn"), SubResource("Resource_mjp0p"), SubResource("Resource_cp4j7")])
+evolutions = Array[ExtResource("4_1hdn5")]([SubResource("Resource_5fuko")])

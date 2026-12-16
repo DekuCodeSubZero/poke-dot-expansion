@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://mdmjfhu40omg"]
+
+[ext_resource type="Texture2D" uid="uid://cb48wrspuleqn" path="res://graphics/pokemon/toxicroak/back.png" id="1_5tujf"]
+[ext_resource type="Texture2D" uid="uid://ck2tqgj11wg1h" path="res://graphics/pokemon/toxicroak/back_shiny.png" id="2_g23x2"]
+[ext_resource type="AudioStream" uid="uid://dq8phj7sbu2fa" path="res://sfx/se/cries/toxicroak.wav" id="3_wj05h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_84yiw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x3qfl"]
+[ext_resource type="Texture2D" uid="uid://sexyxtmbm33t" path="res://graphics/pokemon/toxicroak/front.png" id="6_ybqtp"]
+[ext_resource type="Texture2D" uid="uid://bevqf1fugaga8" path="res://graphics/pokemon/toxicroak/front_shiny.png" id="7_xp8eb"]
+[ext_resource type="Texture2D" uid="uid://d21whdynanoao" path="res://graphics/pokemon/toxicroak/icon.png" id="8_84bsi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h4tm2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u88gv"]
+
+[sub_resource type="Resource" id="Resource_w8wpr"]
+script = ExtResource("9_h4tm2")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_22axh"]
+script = ExtResource("9_h4tm2")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_gcvg7"]
+script = ExtResource("9_h4tm2")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_0l6w1"]
+script = ExtResource("9_h4tm2")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_h4xgv"]
+script = ExtResource("9_h4tm2")
+nivel = 12
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_sjetk"]
+script = ExtResource("9_h4tm2")
+nivel = 16
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_fpgpf"]
+script = ExtResource("9_h4tm2")
+nivel = 20
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_5b5oy"]
+script = ExtResource("9_h4tm2")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_71gv6"]
+script = ExtResource("9_h4tm2")
+nivel = 28
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_55q40"]
+script = ExtResource("9_h4tm2")
+nivel = 32
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_0xt1t"]
+script = ExtResource("9_h4tm2")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_whqpa"]
+script = ExtResource("9_h4tm2")
+nivel = 42
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_bb0gv"]
+script = ExtResource("9_h4tm2")
+nivel = 48
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_0su3j"]
+script = ExtResource("9_h4tm2")
+nivel = 54
+moveID = 562
+
+[resource]
+script = ExtResource("10_u88gv")
+id = 454
+baseHP = 83
+baseAttack = 106
+baseDefense = 65
+baseSpeed = 85
+baseSpAttack = 86
+baseSpDefense = 65
+types = Array[int]([4, 2])
+catchRate = 75
+evYieldAttack = 2
+itemRare = 487
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([107, 87, 143])
+categoryName = "Toxic Mouth"
+speciesName = "Toxicroak"
+cryID = ExtResource("3_wj05h")
+natDexNum = 454
+height = 1.3
+weight = 44.4
+description = "Swaying and dodging the attacks
+of its foes, it weaves its flexible body
+in close, then lunges out with its
+poisonous claws."
+bodyColor = 1
+frontNormal = ExtResource("6_ybqtp")
+frontShiny = ExtResource("7_xp8eb")
+backNormal = ExtResource("1_5tujf")
+backShiny = ExtResource("2_g23x2")
+icon = ExtResource("8_84bsi")
+frontPicYOffset = 5
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_h4tm2")]([SubResource("Resource_w8wpr"), SubResource("Resource_22axh"), SubResource("Resource_gcvg7"), SubResource("Resource_0l6w1"), SubResource("Resource_h4xgv"), SubResource("Resource_sjetk"), SubResource("Resource_fpgpf"), SubResource("Resource_5b5oy"), SubResource("Resource_71gv6"), SubResource("Resource_55q40"), SubResource("Resource_0xt1t"), SubResource("Resource_whqpa"), SubResource("Resource_bb0gv"), SubResource("Resource_0su3j")])

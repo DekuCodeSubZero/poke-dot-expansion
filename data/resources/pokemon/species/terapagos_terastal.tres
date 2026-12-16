@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b1p8d541oopkf"]
+
+[ext_resource type="Texture2D" uid="uid://bm8xnk1b8kjtt" path="res://graphics/pokemon/terapagos/terastal/back.png" id="1_pk0lq"]
+[ext_resource type="Texture2D" uid="uid://dvgm52040ew8p" path="res://graphics/pokemon/terapagos/terastal/back_shiny.png" id="2_swbm1"]
+[ext_resource type="AudioStream" uid="uid://btng5yjahf63n" path="res://sfx/se/cries/terapagos.wav" id="3_pw1ln"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ragq8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y17yl"]
+[ext_resource type="Texture2D" uid="uid://dwll5g170fi46" path="res://graphics/pokemon/terapagos/terastal/front.png" id="6_sgb1x"]
+[ext_resource type="Texture2D" uid="uid://c7v0wrh43vonn" path="res://graphics/pokemon/terapagos/terastal/front_shiny.png" id="7_j4whs"]
+[ext_resource type="Texture2D" uid="uid://cuggivjn8kgra" path="res://graphics/pokemon/terapagos/terastal/icon.png" id="8_ejm31"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_smybi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0ajrq"]
+
+[sub_resource type="Resource" id="Resource_hjflt"]
+script = ExtResource("5_y17yl")
+metodo = 10
+especieDestino = 1432
+ability = 307
+
+[sub_resource type="Resource" id="Resource_n0h35"]
+script = ExtResource("5_y17yl")
+metodo = 26
+especieDestino = 1433
+
+[sub_resource type="Resource" id="Resource_24nvy"]
+script = ExtResource("5_y17yl")
+metodo = 5
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_7h8ao"]
+script = ExtResource("5_y17yl")
+metodo = 7
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_dtjwu"]
+script = ExtResource("9_smybi")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_npavr"]
+script = ExtResource("9_smybi")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_v2yu8"]
+script = ExtResource("9_smybi")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_fhrlq"]
+script = ExtResource("9_smybi")
+nivel = 10
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_l6s0v"]
+script = ExtResource("9_smybi")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_3qv3j"]
+script = ExtResource("9_smybi")
+nivel = 30
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_wnjxe"]
+script = ExtResource("9_smybi")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_4fnmv"]
+script = ExtResource("9_smybi")
+nivel = 50
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_q8vvm"]
+script = ExtResource("9_smybi")
+nivel = 60
+moveID = 834
+
+[sub_resource type="Resource" id="Resource_fuixi"]
+script = ExtResource("9_smybi")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xnp0k"]
+script = ExtResource("9_smybi")
+nivel = 80
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_8tyv2"]
+script = ExtResource("9_smybi")
+nivel = 90
+moveID = 360
+
+[resource]
+script = ExtResource("10_0ajrq")
+id = 1432
+baseHP = 95
+baseAttack = 95
+baseDefense = 110
+baseSpeed = 85
+baseSpAttack = 105
+baseSpDefense = 110
+types = Array[int]([1, 1])
+forceTeraType = 20
+expYield = 120
+evYieldDefense = 2
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 5
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([308, 0, 0])
+categoryName = "Tera"
+speciesName = "Terapagos"
+cryID = ExtResource("3_pw1ln")
+natDexNum = 1431
+height = 0.3
+weight = 16.0
+description = "The shell is made of crystallized
+Terastal energy. When struck by a move,
+this shell absorbs the move's energy
+and transfers it to Terapagos."
+bodyColor = 1
+frontNormal = ExtResource("6_sgb1x")
+frontShiny = ExtResource("7_j4whs")
+backNormal = ExtResource("1_pk0lq")
+backShiny = ExtResource("2_swbm1")
+icon = ExtResource("8_ejm31")
+frontPicYOffset = 8
+backPicYOffset = 11
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_smybi")]([SubResource("Resource_dtjwu"), SubResource("Resource_npavr"), SubResource("Resource_v2yu8"), SubResource("Resource_fhrlq"), SubResource("Resource_l6s0v"), SubResource("Resource_3qv3j"), SubResource("Resource_wnjxe"), SubResource("Resource_4fnmv"), SubResource("Resource_q8vvm"), SubResource("Resource_fuixi"), SubResource("Resource_xnp0k"), SubResource("Resource_8tyv2")])
+formSpeciesIDTable = Array[int]([1431, 1432, 1433])
+formChangeTable = Array[ExtResource("5_y17yl")]([SubResource("Resource_hjflt"), SubResource("Resource_n0h35"), SubResource("Resource_24nvy"), SubResource("Resource_7h8ao")])
+isRestrictedLegendary = true
+isFrontierBanned = true

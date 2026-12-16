@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c51omhv5fpwke"]
+
+[ext_resource type="Texture2D" uid="uid://bmeovbwi1afjo" path="res://graphics/pokemon/ralts/back.png" id="1_tv7ie"]
+[ext_resource type="Texture2D" uid="uid://j47vlokk0by5" path="res://graphics/pokemon/ralts/back_shiny.png" id="2_18qig"]
+[ext_resource type="AudioStream" uid="uid://d30nvjudjdjss" path="res://sfx/se/cries/ralts.wav" id="3_s11rt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qijeq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rc7p"]
+[ext_resource type="Texture2D" uid="uid://d1xdhgjpw4xg1" path="res://graphics/pokemon/ralts/front.png" id="6_0ijcm"]
+[ext_resource type="Texture2D" uid="uid://d2f1i6aw8hkku" path="res://graphics/pokemon/ralts/front_shiny.png" id="7_kneax"]
+[ext_resource type="Texture2D" uid="uid://bdpcsgj0gt8vw" path="res://graphics/pokemon/ralts/icon.png" id="8_ikmwi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xv8po"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ktdcr"]
+
+[sub_resource type="Resource" id="Resource_hspbq"]
+script = ExtResource("4_qijeq")
+metodo = 1
+param = 20
+especieDestino = 281
+
+[sub_resource type="Resource" id="Resource_64sk4"]
+script = ExtResource("9_xv8po")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gat2r"]
+script = ExtResource("9_xv8po")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_jh3uy"]
+script = ExtResource("9_xv8po")
+nivel = 3
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_mmy0r"]
+script = ExtResource("9_xv8po")
+nivel = 6
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_7sewh"]
+script = ExtResource("9_xv8po")
+nivel = 9
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_ylafo"]
+script = ExtResource("9_xv8po")
+nivel = 12
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_5y4yl"]
+script = ExtResource("9_xv8po")
+nivel = 15
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_rhq34"]
+script = ExtResource("9_xv8po")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_qyn8n"]
+script = ExtResource("9_xv8po")
+nivel = 21
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_gfmqx"]
+script = ExtResource("9_xv8po")
+nivel = 24
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_kdw14"]
+script = ExtResource("9_xv8po")
+nivel = 27
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_20drv"]
+script = ExtResource("9_xv8po")
+nivel = 30
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_xfiku"]
+script = ExtResource("9_xv8po")
+nivel = 33
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_neeyg"]
+script = ExtResource("9_xv8po")
+nivel = 36
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_h64v6"]
+script = ExtResource("9_xv8po")
+nivel = 39
+moveID = 248
+
+[resource]
+script = ExtResource("10_ktdcr")
+id = 280
+baseHP = 28
+baseAttack = 25
+baseDefense = 25
+baseSpeed = 40
+baseSpAttack = 45
+baseSpDefense = 35
+types = Array[int]([15, 15])
+catchRate = 235
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([28, 36, 140])
+categoryName = "Feeling"
+speciesName = "Ralts"
+cryID = ExtResource("3_s11rt")
+natDexNum = 280
+height = 0.4
+weight = 6.6
+description = "A Ralts has the power to sense the
+emotions of people and Pokémon with the
+horns on its head. It takes cover if it
+senses any hostility."
+bodyColor = 8
+frontNormal = ExtResource("6_0ijcm")
+frontShiny = ExtResource("7_kneax")
+backNormal = ExtResource("1_tv7ie")
+backShiny = ExtResource("2_18qig")
+icon = ExtResource("8_ikmwi")
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_xv8po")]([SubResource("Resource_64sk4"), SubResource("Resource_gat2r"), SubResource("Resource_jh3uy"), SubResource("Resource_mmy0r"), SubResource("Resource_7sewh"), SubResource("Resource_ylafo"), SubResource("Resource_5y4yl"), SubResource("Resource_rhq34"), SubResource("Resource_qyn8n"), SubResource("Resource_gfmqx"), SubResource("Resource_kdw14"), SubResource("Resource_20drv"), SubResource("Resource_xfiku"), SubResource("Resource_neeyg"), SubResource("Resource_h64v6")])
+evolutions = Array[ExtResource("4_qijeq")]([SubResource("Resource_hspbq")])

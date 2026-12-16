@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d4hfltebuaje4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gbit1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_m3rpo"]
+
+[sub_resource type="Resource" id="Resource_g4wwn"]
+script = ExtResource("1_gbit1")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_m3rpo")
+id = 434
+moveName = "Draco Meteor"
+description = "Summons comets from the sky,
+but harshly lowers Sp. Atk."
+type = 17
+category = 2
+power = 130
+accuracy = 90
+additionalEffects = Array[ExtResource("1_gbit1")]([SubResource("Resource_g4wwn")])

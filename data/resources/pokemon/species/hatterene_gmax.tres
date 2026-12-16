@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmg8a13mpje0b"]
+
+[ext_resource type="Texture2D" uid="uid://1yu45boyr6w3" path="res://graphics/pokemon/hatterene/gmax/back.png" id="1_1mg8b"]
+[ext_resource type="Texture2D" uid="uid://cbqp27qee1sxg" path="res://graphics/pokemon/hatterene/gmax/back_shiny.png" id="2_0fubb"]
+[ext_resource type="AudioStream" uid="uid://bavs0nls0gdko" path="res://sfx/se/cries/hatterene.wav" id="3_wdyji"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2oe7r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sm643"]
+[ext_resource type="Texture2D" uid="uid://bwurabyc8uyb" path="res://graphics/pokemon/hatterene/gmax/front.png" id="6_mysdr"]
+[ext_resource type="Texture2D" uid="uid://cacdxahg4hpc8" path="res://graphics/pokemon/hatterene/gmax/front_shiny.png" id="7_s58yb"]
+[ext_resource type="Texture2D" uid="uid://172w5r4yapl3" path="res://graphics/pokemon/hatterene/gmax/icon.png" id="8_17540"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dgfw3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pd3q3"]
+
+[sub_resource type="Resource" id="Resource_wa4oo"]
+script = ExtResource("5_sm643")
+metodo = 20
+especieDestino = 1516
+
+[sub_resource type="Resource" id="Resource_p0m4b"]
+script = ExtResource("5_sm643")
+metodo = 5
+especieDestino = 858
+
+[sub_resource type="Resource" id="Resource_k5gnv"]
+script = ExtResource("5_sm643")
+metodo = 7
+especieDestino = 858
+
+[sub_resource type="Resource" id="Resource_sr2ci"]
+script = ExtResource("9_dgfw3")
+nivel = 0
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_k2jhp"]
+script = ExtResource("9_dgfw3")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_qba84"]
+script = ExtResource("9_dgfw3")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_78ehx"]
+script = ExtResource("9_dgfw3")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_tsrkw"]
+script = ExtResource("9_dgfw3")
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_7m5ur"]
+script = ExtResource("9_dgfw3")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_5q4tu"]
+script = ExtResource("9_dgfw3")
+nivel = 15
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_rpjnc"]
+script = ExtResource("9_dgfw3")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_urrgh"]
+script = ExtResource("9_dgfw3")
+nivel = 25
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_qq0p3"]
+script = ExtResource("9_dgfw3")
+nivel = 30
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_b77x8"]
+script = ExtResource("9_dgfw3")
+nivel = 37
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_8hk6e"]
+script = ExtResource("9_dgfw3")
+nivel = 46
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_uh6vq"]
+script = ExtResource("9_dgfw3")
+nivel = 55
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_uvwds"]
+script = ExtResource("9_dgfw3")
+nivel = 64
+moveID = 696
+
+[resource]
+script = ExtResource("10_pd3q3")
+id = 1516
+baseHP = 57
+baseAttack = 90
+baseDefense = 95
+baseSpeed = 29
+baseSpAttack = 136
+baseSpDefense = 103
+types = Array[int]([15, 19])
+catchRate = 45
+expYield = 255
+evYieldSpAttack = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 107, 156])
+categoryName = "Silent"
+speciesName = "Hatterene"
+cryID = ExtResource("3_wdyji")
+natDexNum = 858
+height = 26.0
+description = "This Pokémon can read the
+emotions of creatures over 30 miles away.
+The minute it senses hostility, it
+goes on the attack."
+bodyColor = 9
+frontNormal = ExtResource("6_mysdr")
+frontShiny = ExtResource("7_s58yb")
+backNormal = ExtResource("1_1mg8b")
+backShiny = ExtResource("2_0fubb")
+icon = ExtResource("8_17540")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_dgfw3")]([SubResource("Resource_sr2ci"), SubResource("Resource_k2jhp"), SubResource("Resource_qba84"), SubResource("Resource_78ehx"), SubResource("Resource_tsrkw"), SubResource("Resource_7m5ur"), SubResource("Resource_5q4tu"), SubResource("Resource_rpjnc"), SubResource("Resource_urrgh"), SubResource("Resource_qq0p3"), SubResource("Resource_b77x8"), SubResource("Resource_8hk6e"), SubResource("Resource_uh6vq"), SubResource("Resource_uvwds")])
+formSpeciesIDTable = Array[int]([858, 1516])
+formChangeTable = Array[ExtResource("5_sm643")]([SubResource("Resource_wa4oo"), SubResource("Resource_p0m4b"), SubResource("Resource_k5gnv")])
+isGigantamax = true

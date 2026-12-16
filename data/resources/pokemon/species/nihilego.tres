@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsef54m7vkly6"]
+
+[ext_resource type="Texture2D" uid="uid://cwgl20jkblatq" path="res://graphics/pokemon/nihilego/back.png" id="1_qcekf"]
+[ext_resource type="Texture2D" uid="uid://dgawvm5xim3o0" path="res://graphics/pokemon/nihilego/back_shiny.png" id="2_0idyn"]
+[ext_resource type="AudioStream" uid="uid://utxnxu05l8dd" path="res://sfx/se/cries/nihilego.wav" id="3_2osl1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4i0k4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0ssaf"]
+[ext_resource type="Texture2D" uid="uid://bfleh5bbsv2s5" path="res://graphics/pokemon/nihilego/front.png" id="6_558es"]
+[ext_resource type="Texture2D" uid="uid://cstfa7xl2lvv0" path="res://graphics/pokemon/nihilego/front_shiny.png" id="7_r24lp"]
+[ext_resource type="Texture2D" uid="uid://bttv4f05votqw" path="res://graphics/pokemon/nihilego/icon.png" id="8_occax"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xk5km"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lelv6"]
+
+[sub_resource type="Resource" id="Resource_4p0vg"]
+script = ExtResource("9_xk5km")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_2aci6"]
+script = ExtResource("9_xk5km")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_om3jw"]
+script = ExtResource("9_xk5km")
+nivel = 5
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_p2gh7"]
+script = ExtResource("9_xk5km")
+nivel = 10
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_ypgng"]
+script = ExtResource("9_xk5km")
+nivel = 15
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_vjjcd"]
+script = ExtResource("9_xk5km")
+nivel = 20
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_3vwi8"]
+script = ExtResource("9_xk5km")
+nivel = 25
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_pisga"]
+script = ExtResource("9_xk5km")
+nivel = 25
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_mo1wj"]
+script = ExtResource("9_xk5km")
+nivel = 30
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_30ty2"]
+script = ExtResource("9_xk5km")
+nivel = 35
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_awoyh"]
+script = ExtResource("9_xk5km")
+nivel = 40
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_bv8mr"]
+script = ExtResource("9_xk5km")
+nivel = 45
+moveID = 599
+
+[sub_resource type="Resource" id="Resource_dd4h1"]
+script = ExtResource("9_xk5km")
+nivel = 50
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_j3iy2"]
+script = ExtResource("9_xk5km")
+nivel = 55
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_o24t3"]
+script = ExtResource("9_xk5km")
+nivel = 60
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_mw6jm"]
+script = ExtResource("9_xk5km")
+nivel = 65
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_ivtry"]
+script = ExtResource("9_xk5km")
+nivel = 70
+moveID = 457
+
+[resource]
+script = ExtResource("10_lelv6")
+id = 793
+baseHP = 109
+baseAttack = 53
+baseDefense = 47
+baseSpeed = 103
+baseSpAttack = 127
+baseSpDefense = 131
+types = Array[int]([6, 4])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Parasite"
+speciesName = "Nihilego"
+cryID = ExtResource("3_2osl1")
+natDexNum = 793
+height = 1.2
+weight = 55.5
+description = "One of several mysterious Ultra Beasts.
+It's unclear whether or not this Pokémon
+is sentient, but sometimes it can be
+observed behaving like a young girl."
+bodyColor = 8
+frontNormal = ExtResource("6_558es")
+frontShiny = ExtResource("7_r24lp")
+backNormal = ExtResource("1_qcekf")
+backShiny = ExtResource("2_0idyn")
+icon = ExtResource("8_occax")
+frontPicYOffset = 3
+backPicYOffset = 9
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_xk5km")]([SubResource("Resource_4p0vg"), SubResource("Resource_2aci6"), SubResource("Resource_om3jw"), SubResource("Resource_p2gh7"), SubResource("Resource_ypgng"), SubResource("Resource_vjjcd"), SubResource("Resource_3vwi8"), SubResource("Resource_pisga"), SubResource("Resource_mo1wj"), SubResource("Resource_30ty2"), SubResource("Resource_awoyh"), SubResource("Resource_bv8mr"), SubResource("Resource_dd4h1"), SubResource("Resource_j3iy2"), SubResource("Resource_o24t3"), SubResource("Resource_mw6jm"), SubResource("Resource_ivtry")])
+isUltraBeast = true

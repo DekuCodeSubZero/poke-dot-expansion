@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://p4mvugguiqp5"]
+
+[ext_resource type="Texture2D" uid="uid://do4qu5n25bohl" path="res://graphics/pokemon/jynx/back.png" id="1_0ca6a"]
+[ext_resource type="Texture2D" uid="uid://b8h00ah25dv1l" path="res://graphics/pokemon/jynx/back_shiny.png" id="2_4uelh"]
+[ext_resource type="AudioStream" uid="uid://dqamm8f8p4tl4" path="res://sfx/se/cries/jynx.wav" id="3_fjs2w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xy0q5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wenm1"]
+[ext_resource type="Texture2D" uid="uid://ri1k3tav38p5" path="res://graphics/pokemon/jynx/front.png" id="6_6w2cj"]
+[ext_resource type="Texture2D" uid="uid://dewisawhqjspe" path="res://graphics/pokemon/jynx/front_shiny.png" id="7_0na1h"]
+[ext_resource type="Texture2D" uid="uid://bytvwi21yvy0i" path="res://graphics/pokemon/jynx/icon.png" id="8_6tmyv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a1cjv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ceev5"]
+
+[sub_resource type="Resource" id="Resource_x6y8t"]
+script = ExtResource("9_a1cjv")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_vew8n"]
+script = ExtResource("9_a1cjv")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_32cf3"]
+script = ExtResource("9_a1cjv")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_j5eyg"]
+script = ExtResource("9_a1cjv")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_lp85k"]
+script = ExtResource("9_a1cjv")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_qq5n7"]
+script = ExtResource("9_a1cjv")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_iwv06"]
+script = ExtResource("9_a1cjv")
+nivel = 16
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_4rwmg"]
+script = ExtResource("9_a1cjv")
+nivel = 20
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_xpqpc"]
+script = ExtResource("9_a1cjv")
+nivel = 24
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_872sr"]
+script = ExtResource("9_a1cjv")
+nivel = 28
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_smicc"]
+script = ExtResource("9_a1cjv")
+nivel = 34
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_vevgy"]
+script = ExtResource("9_a1cjv")
+nivel = 40
+moveID = 142
+
+[sub_resource type="Resource" id="Resource_1mc67"]
+script = ExtResource("9_a1cjv")
+nivel = 46
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_qvmj6"]
+script = ExtResource("9_a1cjv")
+nivel = 52
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_l02vp"]
+script = ExtResource("9_a1cjv")
+nivel = 58
+moveID = 59
+
+[resource]
+script = ExtResource("10_ceev5")
+id = 124
+baseHP = 65
+baseAttack = 50
+baseDefense = 35
+baseSpeed = 95
+baseSpDefense = 95
+types = Array[int]([16, 15])
+catchRate = 45
+evYieldSpAttack = 2
+genderRatio = 254
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([12, 108, 87])
+categoryName = "Human Shape"
+speciesName = "Jynx"
+cryID = ExtResource("3_fjs2w")
+natDexNum = 124
+height = 1.4
+weight = 40.6
+description = "A Jynx sashays rhythmically as if it were
+dancing. Its motions are so bouncingly
+alluring, people seeing it are compelled to
+shake their hips without noticing."
+frontNormal = ExtResource("6_6w2cj")
+frontShiny = ExtResource("7_0na1h")
+backNormal = ExtResource("1_0ca6a")
+backShiny = ExtResource("2_4uelh")
+icon = ExtResource("8_6tmyv")
+levelUpLearnset = Array[ExtResource("9_a1cjv")]([SubResource("Resource_x6y8t"), SubResource("Resource_vew8n"), SubResource("Resource_32cf3"), SubResource("Resource_j5eyg"), SubResource("Resource_lp85k"), SubResource("Resource_qq5n7"), SubResource("Resource_iwv06"), SubResource("Resource_4rwmg"), SubResource("Resource_xpqpc"), SubResource("Resource_872sr"), SubResource("Resource_smicc"), SubResource("Resource_vevgy"), SubResource("Resource_1mc67"), SubResource("Resource_qvmj6"), SubResource("Resource_l02vp")])

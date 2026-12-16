@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://03f3x02q16kn"]
+
+[ext_resource type="Texture2D" uid="uid://b1wglkncded2p" path="res://graphics/pokemon/ledian/back.png" id="1_3ckg2"]
+[ext_resource type="Texture2D" uid="uid://d3c4iujwtltvp" path="res://graphics/pokemon/ledian/back_shiny.png" id="2_x7rdg"]
+[ext_resource type="AudioStream" uid="uid://du0imlqqpxn41" path="res://sfx/se/cries/ledian.wav" id="3_5hsd6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e7gmq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gnbk7"]
+[ext_resource type="Texture2D" uid="uid://b6ftle0xyn8ds" path="res://graphics/pokemon/ledian/front.png" id="6_vsjvs"]
+[ext_resource type="Texture2D" uid="uid://dqn2ljwhr4bkb" path="res://graphics/pokemon/ledian/front_shiny.png" id="7_j1kq4"]
+[ext_resource type="Texture2D" uid="uid://cfr7f5j7rt676" path="res://graphics/pokemon/ledian/icon.png" id="8_npcif"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v80cf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1kixr"]
+
+[sub_resource type="Resource" id="Resource_sca0g"]
+script = ExtResource("9_v80cf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bteji"]
+script = ExtResource("9_v80cf")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_mwye0"]
+script = ExtResource("9_v80cf")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_ksxuu"]
+script = ExtResource("9_v80cf")
+nivel = 5
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_iqm4c"]
+script = ExtResource("9_v80cf")
+nivel = 8
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_cgawh"]
+script = ExtResource("9_v80cf")
+nivel = 12
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_3u45x"]
+script = ExtResource("9_v80cf")
+nivel = 12
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_32f6c"]
+script = ExtResource("9_v80cf")
+nivel = 12
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_tjot4"]
+script = ExtResource("9_v80cf")
+nivel = 15
+moveID = 183
+
+[sub_resource type="Resource" id="Resource_6c14y"]
+script = ExtResource("9_v80cf")
+nivel = 20
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_a84s1"]
+script = ExtResource("9_v80cf")
+nivel = 24
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_sm4ct"]
+script = ExtResource("9_v80cf")
+nivel = 29
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_k1b2u"]
+script = ExtResource("9_v80cf")
+nivel = 33
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_q12u5"]
+script = ExtResource("9_v80cf")
+nivel = 38
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_3y3ag"]
+script = ExtResource("9_v80cf")
+nivel = 42
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_0giea"]
+script = ExtResource("9_v80cf")
+nivel = 47
+moveID = 38
+
+[resource]
+script = ExtResource("10_1kixr")
+id = 166
+baseHP = 55
+baseAttack = 35
+baseDefense = 50
+baseSpeed = 85
+baseSpAttack = 55
+baseSpDefense = 110
+types = Array[int]([7, 3])
+catchRate = 90
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 48, 89])
+categoryName = "Five Star"
+speciesName = "Ledian"
+cryID = ExtResource("3_5hsd6")
+natDexNum = 166
+height = 1.4
+weight = 35.6
+description = "It is said that in lands with clean air,
+where the stars fill the sky, there live
+many Ledian. For good reason, they use
+the light of the stars as energy."
+frontNormal = ExtResource("6_vsjvs")
+frontShiny = ExtResource("7_j1kq4")
+backNormal = ExtResource("1_3ckg2")
+backShiny = ExtResource("2_x7rdg")
+icon = ExtResource("8_npcif")
+levelUpLearnset = Array[ExtResource("9_v80cf")]([SubResource("Resource_sca0g"), SubResource("Resource_bteji"), SubResource("Resource_mwye0"), SubResource("Resource_ksxuu"), SubResource("Resource_iqm4c"), SubResource("Resource_cgawh"), SubResource("Resource_3u45x"), SubResource("Resource_32f6c"), SubResource("Resource_tjot4"), SubResource("Resource_6c14y"), SubResource("Resource_a84s1"), SubResource("Resource_sm4ct"), SubResource("Resource_k1b2u"), SubResource("Resource_q12u5"), SubResource("Resource_3y3ag"), SubResource("Resource_0giea")])

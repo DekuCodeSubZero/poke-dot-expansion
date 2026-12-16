@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://du7gevc8ek0jn"]
+
+[ext_resource type="Texture2D" uid="uid://c8uvguxoxt1nh" path="res://graphics/pokemon/zorua/hisui/back.png" id="1_l4adp"]
+[ext_resource type="Texture2D" uid="uid://bnq2k8rgeppfv" path="res://graphics/pokemon/zorua/hisui/back_shiny.png" id="2_keivf"]
+[ext_resource type="AudioStream" uid="uid://cai1fwmbar1pu" path="res://sfx/se/cries/zorua.wav" id="3_ujpid"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oouec"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tehi4"]
+[ext_resource type="Texture2D" uid="uid://ggbpn07serxv" path="res://graphics/pokemon/zorua/hisui/front.png" id="6_8rh8b"]
+[ext_resource type="Texture2D" uid="uid://gl5372vlg55l" path="res://graphics/pokemon/zorua/hisui/front_shiny.png" id="7_8qljm"]
+[ext_resource type="Texture2D" uid="uid://berl24x2e52wj" path="res://graphics/pokemon/zorua/hisui/icon.png" id="8_dmths"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r7548"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8or34"]
+
+[sub_resource type="Resource" id="Resource_p871u"]
+script = ExtResource("4_oouec")
+metodo = 1
+param = 30
+especieDestino = 1003
+
+[sub_resource type="Resource" id="Resource_drmy8"]
+script = ExtResource("9_r7548")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_hmo74"]
+script = ExtResource("9_r7548")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_xl3mu"]
+script = ExtResource("9_r7548")
+nivel = 4
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_mu0e3"]
+script = ExtResource("9_r7548")
+nivel = 8
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_1ss81"]
+script = ExtResource("9_r7548")
+nivel = 12
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_5nel3"]
+script = ExtResource("9_r7548")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_ef0jf"]
+script = ExtResource("9_r7548")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_jm1jw"]
+script = ExtResource("9_r7548")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_nhh6t"]
+script = ExtResource("9_r7548")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_jhb21"]
+script = ExtResource("9_r7548")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_lc887"]
+script = ExtResource("9_r7548")
+nivel = 40
+moveID = 769
+
+[sub_resource type="Resource" id="Resource_ja575"]
+script = ExtResource("9_r7548")
+nivel = 44
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_lw2sn"]
+script = ExtResource("9_r7548")
+nivel = 48
+moveID = 492
+
+[resource]
+script = ExtResource("10_8or34")
+id = 1002
+baseHP = 35
+baseAttack = 60
+baseDefense = 40
+baseSpeed = 70
+baseSpAttack = 85
+baseSpDefense = 40
+types = Array[int]([1, 8])
+catchRate = 75
+expYield = 66
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 25
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([149, 0, 0])
+categoryName = "Spiteful Fox"
+speciesName = "Zorua"
+cryID = ExtResource("3_ujpid")
+natDexNum = 570
+height = 0.7
+weight = 12.5
+description = "Derives power from resentment,
+which rises as energy atop its head and
+takes on the forms of foes. In this
+way, Zorua vents lingering malice."
+bodyColor = 7
+frontNormal = ExtResource("6_8rh8b")
+frontShiny = ExtResource("7_8qljm")
+backNormal = ExtResource("1_l4adp")
+backShiny = ExtResource("2_keivf")
+icon = ExtResource("8_dmths")
+frontPicYOffset = 1
+backPicYOffset = 1
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_r7548")]([SubResource("Resource_drmy8"), SubResource("Resource_hmo74"), SubResource("Resource_xl3mu"), SubResource("Resource_mu0e3"), SubResource("Resource_1ss81"), SubResource("Resource_5nel3"), SubResource("Resource_ef0jf"), SubResource("Resource_jm1jw"), SubResource("Resource_nhh6t"), SubResource("Resource_jhb21"), SubResource("Resource_lc887"), SubResource("Resource_ja575"), SubResource("Resource_lw2sn")])
+evolutions = Array[ExtResource("4_oouec")]([SubResource("Resource_p871u")])
+formSpeciesIDTable = Array[int]([570, 1002])
+isHisuianForm = true

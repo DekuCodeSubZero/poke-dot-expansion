@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3iqfsbrq8x1o"]
+
+[ext_resource type="Texture2D" uid="uid://brh4rc11c7uvh" path="res://graphics/pokemon/falinks/back.png" id="1_58c2x"]
+[ext_resource type="Texture2D" uid="uid://bho6xbqtc737f" path="res://graphics/pokemon/falinks/back_shiny.png" id="2_u1ip6"]
+[ext_resource type="AudioStream" uid="uid://cq54pnfg7lwkx" path="res://sfx/se/cries/falinks.wav" id="3_p0yia"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dkycr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_035p2"]
+[ext_resource type="Texture2D" uid="uid://nbombuvqhuge" path="res://graphics/pokemon/falinks/front.png" id="6_cv5nw"]
+[ext_resource type="Texture2D" uid="uid://7j03csktdtq7" path="res://graphics/pokemon/falinks/front_shiny.png" id="7_wnvpn"]
+[ext_resource type="Texture2D" uid="uid://b8tsalbdgmplh" path="res://graphics/pokemon/falinks/icon.png" id="8_i8yee"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2x8nu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x3lf8"]
+
+[sub_resource type="Resource" id="Resource_cniri"]
+script = ExtResource("5_035p2")
+metodo = 14
+especieDestino = 1549
+item = 854
+
+[sub_resource type="Resource" id="Resource_mufga"]
+script = ExtResource("5_035p2")
+metodo = 5
+especieDestino = 870
+
+[sub_resource type="Resource" id="Resource_amgmc"]
+script = ExtResource("5_035p2")
+metodo = 7
+especieDestino = 870
+
+[sub_resource type="Resource" id="Resource_223so"]
+script = ExtResource("9_2x8nu")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sqjod"]
+script = ExtResource("9_2x8nu")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_7kh2g"]
+script = ExtResource("9_2x8nu")
+nivel = 5
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_spise"]
+script = ExtResource("9_2x8nu")
+nivel = 10
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_7t1an"]
+script = ExtResource("9_2x8nu")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_1xqnb"]
+script = ExtResource("9_2x8nu")
+nivel = 20
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_77wd7"]
+script = ExtResource("9_2x8nu")
+nivel = 25
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_aksiq"]
+script = ExtResource("9_2x8nu")
+nivel = 30
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_1e08p"]
+script = ExtResource("9_2x8nu")
+nivel = 35
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_dccwc"]
+script = ExtResource("9_2x8nu")
+nivel = 40
+moveID = 694
+
+[sub_resource type="Resource" id="Resource_rsrbd"]
+script = ExtResource("9_2x8nu")
+nivel = 45
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_hlqvw"]
+script = ExtResource("9_2x8nu")
+nivel = 50
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_tlhkn"]
+script = ExtResource("9_2x8nu")
+nivel = 55
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_akfpl"]
+script = ExtResource("9_2x8nu")
+nivel = 60
+moveID = 68
+
+[resource]
+script = ExtResource("10_x3lf8")
+id = 870
+baseHP = 65
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 75
+baseSpAttack = 70
+baseSpDefense = 60
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 165
+evYieldAttack = 2
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([4, 0, 128])
+categoryName = "Formation"
+speciesName = "Falinks"
+cryID = ExtResource("3_p0yia")
+natDexNum = 870
+height = 3.0
+weight = 62.0
+description = "Five of them are troopers, and one is the
+brass. The brass's orders are absolute."
+bodyColor = 2
+frontNormal = ExtResource("6_cv5nw")
+frontShiny = ExtResource("7_wnvpn")
+backNormal = ExtResource("1_58c2x")
+backShiny = ExtResource("2_u1ip6")
+icon = ExtResource("8_i8yee")
+frontPicYOffset = 8
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_2x8nu")]([SubResource("Resource_223so"), SubResource("Resource_sqjod"), SubResource("Resource_7kh2g"), SubResource("Resource_spise"), SubResource("Resource_7t1an"), SubResource("Resource_1xqnb"), SubResource("Resource_77wd7"), SubResource("Resource_aksiq"), SubResource("Resource_1e08p"), SubResource("Resource_dccwc"), SubResource("Resource_rsrbd"), SubResource("Resource_hlqvw"), SubResource("Resource_tlhkn"), SubResource("Resource_akfpl")])
+formSpeciesIDTable = Array[int]([870, 1549])
+formChangeTable = Array[ExtResource("5_035p2")]([SubResource("Resource_cniri"), SubResource("Resource_mufga"), SubResource("Resource_amgmc")])

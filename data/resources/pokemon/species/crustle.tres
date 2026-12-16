@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4p2sxxo60kuh"]
+
+[ext_resource type="Texture2D" uid="uid://claaeooitlxwu" path="res://graphics/pokemon/crustle/back.png" id="1_bagio"]
+[ext_resource type="Texture2D" uid="uid://cjlokvyxr0bii" path="res://graphics/pokemon/crustle/back_shiny.png" id="2_1s2s0"]
+[ext_resource type="AudioStream" uid="uid://6n1ge8a8obpb" path="res://sfx/se/cries/crustle.wav" id="3_qityk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_di733"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m5j3p"]
+[ext_resource type="Texture2D" uid="uid://c1yc1bcs2d1bu" path="res://graphics/pokemon/crustle/front.png" id="6_d0jes"]
+[ext_resource type="Texture2D" uid="uid://bbaihb1yrshtg" path="res://graphics/pokemon/crustle/front_shiny.png" id="7_et05r"]
+[ext_resource type="Texture2D" uid="uid://dl3l1ombm8d1f" path="res://graphics/pokemon/crustle/icon.png" id="8_hwfe6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3uy5j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ogmb2"]
+
+[sub_resource type="Resource" id="Resource_q4wmy"]
+script = ExtResource("9_3uy5j")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_3vtc3"]
+script = ExtResource("9_3uy5j")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_bs7ia"]
+script = ExtResource("9_3uy5j")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_342op"]
+script = ExtResource("9_3uy5j")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_fe7c3"]
+script = ExtResource("9_3uy5j")
+nivel = 12
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_4yluu"]
+script = ExtResource("9_3uy5j")
+nivel = 16
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_exgrb"]
+script = ExtResource("9_3uy5j")
+nivel = 20
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_0f10q"]
+script = ExtResource("9_3uy5j")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_khckb"]
+script = ExtResource("9_3uy5j")
+nivel = 28
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_0icti"]
+script = ExtResource("9_3uy5j")
+nivel = 32
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_4jy4u"]
+script = ExtResource("9_3uy5j")
+nivel = 38
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_6qm4i"]
+script = ExtResource("9_3uy5j")
+nivel = 44
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_c38ho"]
+script = ExtResource("9_3uy5j")
+nivel = 50
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_31jww"]
+script = ExtResource("9_3uy5j")
+nivel = 56
+moveID = 439
+
+[resource]
+script = ExtResource("10_ogmb2")
+id = 558
+baseHP = 70
+baseDefense = 125
+baseSpeed = 45
+baseSpAttack = 65
+baseSpDefense = 75
+types = Array[int]([7, 6])
+catchRate = 75
+evYieldDefense = 2
+itemRare = 437
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 10])
+abilities = Array[int]([5, 75, 133])
+categoryName = "Stone Home"
+speciesName = "Crustle"
+cryID = ExtResource("3_qityk")
+natDexNum = 558
+height = 1.4
+weight = 200.0
+description = "Competing for territory, Crustle fight
+viciously. The one whose boulder is
+broken is the loser of the battle and
+begins to weaken."
+frontNormal = ExtResource("6_d0jes")
+frontShiny = ExtResource("7_et05r")
+backNormal = ExtResource("1_bagio")
+backShiny = ExtResource("2_1s2s0")
+icon = ExtResource("8_hwfe6")
+frontPicYOffset = 2
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_3uy5j")]([SubResource("Resource_q4wmy"), SubResource("Resource_3vtc3"), SubResource("Resource_bs7ia"), SubResource("Resource_342op"), SubResource("Resource_fe7c3"), SubResource("Resource_4yluu"), SubResource("Resource_exgrb"), SubResource("Resource_0f10q"), SubResource("Resource_khckb"), SubResource("Resource_0icti"), SubResource("Resource_4jy4u"), SubResource("Resource_6qm4i"), SubResource("Resource_c38ho"), SubResource("Resource_31jww")])

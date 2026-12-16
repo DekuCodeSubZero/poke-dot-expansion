@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cmbylmdsv23yu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qmk1r"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bcbtg"]
+
+[sub_resource type="Resource" id="Resource_js6pm"]
+script = ExtResource("1_qmk1r")
+moveEffect = 16
+selfTarget = true
+stageDef = -1
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_bcbtg")
+id = 370
+moveName = "Close Combat"
+description = "Fights up close. This lowers
+the user's defensive stats."
+type = 2
+power = 120
+makesContact = true
+additionalEffects = Array[ExtResource("1_qmk1r")]([SubResource("Resource_js6pm")])

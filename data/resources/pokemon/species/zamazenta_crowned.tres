@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvj0f2cma81cn"]
+
+[ext_resource type="Texture2D" uid="uid://c377hnkl4s7ig" path="res://graphics/pokemon/zamazenta/back.png" id="1_etrne"]
+[ext_resource type="Texture2D" uid="uid://bxqnrnwinggs1" path="res://graphics/pokemon/zamazenta/back_shiny.png" id="2_nfcvy"]
+[ext_resource type="AudioStream" uid="uid://cqsd2yufcshfv" path="res://sfx/se/cries/zamazenta_crowned.wav" id="3_gj27u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_go8vt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5bhqv"]
+[ext_resource type="Texture2D" uid="uid://xicysh6nf015" path="res://graphics/pokemon/zamazenta/front.png" id="6_q8ymj"]
+[ext_resource type="Texture2D" uid="uid://buwfh0bv40nwu" path="res://graphics/pokemon/zamazenta/front_shiny.png" id="7_dbibi"]
+[ext_resource type="Texture2D" uid="uid://cdag3b576lsj0" path="res://graphics/pokemon/zamazenta/icon.png" id="8_82wen"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xfl1q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_i78kk"]
+
+[sub_resource type="Resource" id="Resource_5vh8r"]
+script = ExtResource("5_5bhqv")
+metodo = 6
+especieDestino = 1228
+item = 289
+move = 442
+moveNuevo = 710
+
+[sub_resource type="Resource" id="Resource_80k6q"]
+script = ExtResource("5_5bhqv")
+metodo = 7
+especieDestino = 889
+item = 289
+move = 710
+moveNuevo = 442
+
+[sub_resource type="Resource" id="Resource_kejid"]
+script = ExtResource("9_xfl1q")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_mlnrd"]
+script = ExtResource("9_xfl1q")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_dp6yk"]
+script = ExtResource("9_xfl1q")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_3ec8w"]
+script = ExtResource("9_xfl1q")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_0wn1b"]
+script = ExtResource("9_xfl1q")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_cnog8"]
+script = ExtResource("9_xfl1q")
+nivel = 11
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_1t2ks"]
+script = ExtResource("9_xfl1q")
+nivel = 22
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vld1q"]
+script = ExtResource("9_xfl1q")
+nivel = 33
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_gfrxr"]
+script = ExtResource("9_xfl1q")
+nivel = 44
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_i2gf0"]
+script = ExtResource("9_xfl1q")
+nivel = 55
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_kmd7i"]
+script = ExtResource("9_xfl1q")
+nivel = 66
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_iwxsf"]
+script = ExtResource("9_xfl1q")
+nivel = 77
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_hpkfv"]
+script = ExtResource("9_xfl1q")
+nivel = 88
+moveID = 416
+
+[resource]
+script = ExtResource("10_i78kk")
+id = 1228
+baseHP = 92
+baseSpeed = 128
+baseSpAttack = 80
+types = Array[int]([2, 9])
+catchRate = 10
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([235, 0, 0])
+categoryName = "Warrior"
+speciesName = "Zamazenta"
+cryID = ExtResource("3_gj27u")
+natDexNum = 889
+height = 2.9
+weight = 785.0
+description = "Its ability to deflect any attack
+led to it being known as the Fighting
+Master's Shield. It was feared and
+respected by all."
+frontNormal = ExtResource("6_q8ymj")
+frontShiny = ExtResource("7_dbibi")
+backNormal = ExtResource("1_etrne")
+backShiny = ExtResource("2_nfcvy")
+icon = ExtResource("8_82wen")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_xfl1q")]([SubResource("Resource_kejid"), SubResource("Resource_mlnrd"), SubResource("Resource_dp6yk"), SubResource("Resource_3ec8w"), SubResource("Resource_0wn1b"), SubResource("Resource_cnog8"), SubResource("Resource_1t2ks"), SubResource("Resource_vld1q"), SubResource("Resource_gfrxr"), SubResource("Resource_i2gf0"), SubResource("Resource_kmd7i"), SubResource("Resource_iwxsf"), SubResource("Resource_hpkfv")])
+formSpeciesIDTable = Array[int]([889, 1228])
+formChangeTable = Array[ExtResource("5_5bhqv")]([SubResource("Resource_5vh8r"), SubResource("Resource_80k6q")])
+isRestrictedLegendary = true
+isFrontierBanned = true
+isDynamaxBanned = true

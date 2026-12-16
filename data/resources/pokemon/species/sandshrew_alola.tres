@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdmgi8077k0o7"]
+
+[ext_resource type="Texture2D" uid="uid://85vx5q25hoy1" path="res://graphics/pokemon/sandshrew/alola/back.png" id="1_08eur"]
+[ext_resource type="Texture2D" uid="uid://i3a0tpxowrx" path="res://graphics/pokemon/sandshrew/alola/back_shiny.png" id="2_mroec"]
+[ext_resource type="AudioStream" uid="uid://dcb3kli0ck6kx" path="res://sfx/se/cries/sandshrew.wav" id="3_cmfkp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_50pwv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_85d8r"]
+[ext_resource type="Texture2D" uid="uid://i3r5xcybyo1s" path="res://graphics/pokemon/sandshrew/alola/front.png" id="6_lulb7"]
+[ext_resource type="Texture2D" uid="uid://752yvgkffoxc" path="res://graphics/pokemon/sandshrew/alola/front_shiny.png" id="7_2p0a7"]
+[ext_resource type="Texture2D" uid="uid://bfgryxfa4mdvr" path="res://graphics/pokemon/sandshrew/alola/icon.png" id="8_15iud"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k1dvg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bou01"]
+
+[sub_resource type="Resource" id="Resource_s0v1w"]
+script = ExtResource("4_50pwv")
+metodo = 3
+param = 215
+especieDestino = 960
+
+[sub_resource type="Resource" id="Resource_2poww"]
+script = ExtResource("9_k1dvg")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_0ntlv"]
+script = ExtResource("9_k1dvg")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_h835d"]
+script = ExtResource("9_k1dvg")
+nivel = 3
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_oo4l6"]
+script = ExtResource("9_k1dvg")
+nivel = 6
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_pn638"]
+script = ExtResource("9_k1dvg")
+nivel = 9
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_o2scw"]
+script = ExtResource("9_k1dvg")
+nivel = 12
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_nsgly"]
+script = ExtResource("9_k1dvg")
+nivel = 15
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_2bskh"]
+script = ExtResource("9_k1dvg")
+nivel = 18
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_mkofj"]
+script = ExtResource("9_k1dvg")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_500ht"]
+script = ExtResource("9_k1dvg")
+nivel = 24
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_0nvue"]
+script = ExtResource("9_k1dvg")
+nivel = 27
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vb187"]
+script = ExtResource("9_k1dvg")
+nivel = 30
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_ndmdf"]
+script = ExtResource("9_k1dvg")
+nivel = 33
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_vofxm"]
+script = ExtResource("9_k1dvg")
+nivel = 36
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_x1sbp"]
+script = ExtResource("9_k1dvg")
+nivel = 39
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_hvehp"]
+script = ExtResource("9_k1dvg")
+nivel = 42
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_yrl68"]
+script = ExtResource("9_k1dvg")
+nivel = 45
+moveID = 59
+
+[resource]
+script = ExtResource("10_bou01")
+id = 959
+baseHP = 50
+baseAttack = 75
+baseDefense = 90
+baseSpeed = 40
+baseSpAttack = 10
+baseSpDefense = 35
+types = Array[int]([16, 9])
+expYield = 60
+evYieldDefense = 1
+itemRare = 488
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([81, 0, 202])
+categoryName = "Mouse"
+speciesName = "Sandshrew"
+cryID = ExtResource("3_cmfkp")
+natDexNum = 27
+height = 0.7
+weight = 40.0
+description = "Life on mountains covered with deep snow
+has granted this Pokémon a body of ice
+that's as hard as steel.
+Predators go after its soft belly."
+bodyColor = 1
+frontNormal = ExtResource("6_lulb7")
+frontShiny = ExtResource("7_2p0a7")
+backNormal = ExtResource("1_08eur")
+backShiny = ExtResource("2_mroec")
+icon = ExtResource("8_15iud")
+frontPicYOffset = 13
+backPicYOffset = 13
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_k1dvg")]([SubResource("Resource_2poww"), SubResource("Resource_0ntlv"), SubResource("Resource_h835d"), SubResource("Resource_oo4l6"), SubResource("Resource_pn638"), SubResource("Resource_o2scw"), SubResource("Resource_nsgly"), SubResource("Resource_2bskh"), SubResource("Resource_mkofj"), SubResource("Resource_500ht"), SubResource("Resource_0nvue"), SubResource("Resource_vb187"), SubResource("Resource_ndmdf"), SubResource("Resource_vofxm"), SubResource("Resource_x1sbp"), SubResource("Resource_hvehp"), SubResource("Resource_yrl68")])
+evolutions = Array[ExtResource("4_50pwv")]([SubResource("Resource_s0v1w")])
+formSpeciesIDTable = Array[int]([27, 959])
+isAlolanForm = true

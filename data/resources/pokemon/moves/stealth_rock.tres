@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d8w8yi8upwi3"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_v4f0y"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_3m1fn"]
+
+[sub_resource type="Resource" id="Resource_r2kwp"]
+script = ExtResource("1_v4f0y")
+moveEffect = 168
+
+[resource]
+script = ExtResource("2_3m1fn")
+id = 446
+moveName = "Stealth Rock"
+description = "Sets floating stones that
+hurt a foe switching in."
+effect = 161
+type = 6
+category = 3
+accuracy = 0
+target = 7
+pp = 20
+zMoveValue = 11
+ignoresProtect = true
+magicCoatAffected = true
+forcePressure = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_v4f0y")]([SubResource("Resource_r2kwp")])

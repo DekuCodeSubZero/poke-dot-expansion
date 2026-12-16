@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dbmfh27rj1avg"]
+
+[ext_resource type="Texture2D" uid="uid://dq3hyoerexybq" path="res://graphics/pokemon/hakamo_o/back.png" id="1_l33ib"]
+[ext_resource type="Texture2D" uid="uid://dnnqx6r2vfuxk" path="res://graphics/pokemon/hakamo_o/back_shiny.png" id="2_s0ft7"]
+[ext_resource type="AudioStream" uid="uid://dwkwslsul0kqr" path="res://sfx/se/cries/hakamo_o.wav" id="3_6o6cs"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aoq8c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mc8rd"]
+[ext_resource type="Texture2D" uid="uid://iwr88w4ecjt0" path="res://graphics/pokemon/hakamo_o/front.png" id="6_ss0gu"]
+[ext_resource type="Texture2D" uid="uid://s6s03rktsg13" path="res://graphics/pokemon/hakamo_o/front_shiny.png" id="7_rcwqu"]
+[ext_resource type="Texture2D" uid="uid://cweffepw4nlvh" path="res://graphics/pokemon/hakamo_o/icon.png" id="8_t4e7j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d32oh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bo5op"]
+
+[sub_resource type="Resource" id="Resource_0o6tn"]
+script = ExtResource("4_aoq8c")
+metodo = 1
+param = 45
+especieDestino = 784
+
+[sub_resource type="Resource" id="Resource_36aen"]
+script = ExtResource("4_aoq8c")
+especieDestino = 1482
+
+[sub_resource type="Resource" id="Resource_4wnib"]
+script = ExtResource("9_d32oh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qagqg"]
+script = ExtResource("9_d32oh")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_apeoo"]
+script = ExtResource("9_d32oh")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_ayrdf"]
+script = ExtResource("9_d32oh")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_xu1kt"]
+script = ExtResource("9_d32oh")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qxhh7"]
+script = ExtResource("9_d32oh")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_0y4eq"]
+script = ExtResource("9_d32oh")
+nivel = 20
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_ej5df"]
+script = ExtResource("9_d32oh")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_1f7bu"]
+script = ExtResource("9_d32oh")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_hjtfd"]
+script = ExtResource("9_d32oh")
+nivel = 32
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_xw216"]
+script = ExtResource("9_d32oh")
+nivel = 38
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_o850n"]
+script = ExtResource("9_d32oh")
+nivel = 44
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_ebe5l"]
+script = ExtResource("9_d32oh")
+nivel = 50
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_mt34e"]
+script = ExtResource("9_d32oh")
+nivel = 56
+moveID = 370
+
+[resource]
+script = ExtResource("10_bo5op")
+id = 783
+baseHP = 55
+baseAttack = 75
+baseDefense = 90
+baseSpeed = 65
+baseSpAttack = 65
+baseSpDefense = 70
+types = Array[int]([17, 2])
+catchRate = 45
+expYield = 147
+evYieldDefense = 2
+itemRare = 492
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([171, 43, 142])
+categoryName = "Scaly"
+speciesName = "Hakamo-o"
+cryID = ExtResource("3_6o6cs")
+natDexNum = 783
+height = 1.2
+weight = 47.0
+description = "It sheds and regrows its scales on a
+continuous basis. The scales become
+harder each time they're regrown. Its
+scaly punches tear its foes to shreds."
+bodyColor = 7
+frontNormal = ExtResource("6_ss0gu")
+frontShiny = ExtResource("7_rcwqu")
+backNormal = ExtResource("1_l33ib")
+backShiny = ExtResource("2_s0ft7")
+icon = ExtResource("8_t4e7j")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_d32oh")]([SubResource("Resource_4wnib"), SubResource("Resource_qagqg"), SubResource("Resource_apeoo"), SubResource("Resource_ayrdf"), SubResource("Resource_xu1kt"), SubResource("Resource_qxhh7"), SubResource("Resource_0y4eq"), SubResource("Resource_ej5df"), SubResource("Resource_1f7bu"), SubResource("Resource_hjtfd"), SubResource("Resource_xw216"), SubResource("Resource_o850n"), SubResource("Resource_ebe5l"), SubResource("Resource_mt34e")])
+evolutions = Array[ExtResource("4_aoq8c")]([SubResource("Resource_0o6tn"), SubResource("Resource_36aen")])

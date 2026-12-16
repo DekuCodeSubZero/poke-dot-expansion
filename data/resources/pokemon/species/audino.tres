@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c40oa4i27jk3n"]
+
+[ext_resource type="Texture2D" uid="uid://b7knv41m33fji" path="res://graphics/pokemon/audino/back.png" id="1_6ehnq"]
+[ext_resource type="Texture2D" uid="uid://cglc75h75en1n" path="res://graphics/pokemon/audino/back_shiny.png" id="2_5vqtx"]
+[ext_resource type="AudioStream" uid="uid://brg5fkdntybyv" path="res://sfx/se/cries/audino.wav" id="3_qrw5f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d0a0q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vtq4h"]
+[ext_resource type="Texture2D" uid="uid://d2xuqm4an36pb" path="res://graphics/pokemon/audino/front.png" id="6_r1g1u"]
+[ext_resource type="Texture2D" uid="uid://b0pbbjgn8hxwh" path="res://graphics/pokemon/audino/front_shiny.png" id="7_s2llt"]
+[ext_resource type="Texture2D" uid="uid://cxcnyeycthc8g" path="res://graphics/pokemon/audino/icon.png" id="8_cgxnq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f3grv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_e6lsq"]
+
+[sub_resource type="Resource" id="Resource_nn5de"]
+script = ExtResource("5_vtq4h")
+metodo = 14
+especieDestino = 951
+item = 337
+
+[sub_resource type="Resource" id="Resource_pryjx"]
+script = ExtResource("5_vtq4h")
+metodo = 5
+especieDestino = 531
+
+[sub_resource type="Resource" id="Resource_j3ymd"]
+script = ExtResource("5_vtq4h")
+metodo = 7
+especieDestino = 531
+
+[sub_resource type="Resource" id="Resource_kb7gh"]
+script = ExtResource("9_f3grv")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_ldo5e"]
+script = ExtResource("9_f3grv")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_jars6"]
+script = ExtResource("9_f3grv")
+nivel = 4
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_oqg52"]
+script = ExtResource("9_f3grv")
+nivel = 9
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_ea8j5"]
+script = ExtResource("9_f3grv")
+nivel = 12
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ntvfv"]
+script = ExtResource("9_f3grv")
+nivel = 16
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_baixq"]
+script = ExtResource("9_f3grv")
+nivel = 20
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_tqiqw"]
+script = ExtResource("9_f3grv")
+nivel = 24
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_wukh2"]
+script = ExtResource("9_f3grv")
+nivel = 28
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_7wg7v"]
+script = ExtResource("9_f3grv")
+nivel = 32
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_e3wi2"]
+script = ExtResource("9_f3grv")
+nivel = 36
+moveID = 493
+
+[sub_resource type="Resource" id="Resource_m51qj"]
+script = ExtResource("9_f3grv")
+nivel = 40
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_rud67"]
+script = ExtResource("9_f3grv")
+nivel = 44
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_u7lwn"]
+script = ExtResource("9_f3grv")
+nivel = 48
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xxuid"]
+script = ExtResource("9_f3grv")
+nivel = 52
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_t2eis"]
+script = ExtResource("9_f3grv")
+nivel = 56
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_72ewm"]
+script = ExtResource("9_f3grv")
+nivel = 60
+moveID = 387
+
+[resource]
+script = ExtResource("10_e6lsq")
+id = 531
+baseHP = 103
+baseAttack = 60
+baseDefense = 86
+baseSpeed = 50
+baseSpAttack = 60
+baseSpDefense = 86
+types = Array[int]([1, 1])
+expYield = 390
+evYieldHP = 2
+itemCommon = 520
+itemRare = 523
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 144, 103])
+categoryName = "Hearing"
+speciesName = "Audino"
+cryID = ExtResource("3_qrw5f")
+natDexNum = 531
+height = 1.1
+weight = 31.0
+description = "Its auditory sense is astounding.
+Using the feelers on its ears, it can tell
+how someone is feeling or when an egg
+might hatch."
+bodyColor = 9
+frontNormal = ExtResource("6_r1g1u")
+frontShiny = ExtResource("7_s2llt")
+backNormal = ExtResource("1_6ehnq")
+backShiny = ExtResource("2_5vqtx")
+icon = ExtResource("8_cgxnq")
+frontPicYOffset = 8
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_f3grv")]([SubResource("Resource_kb7gh"), SubResource("Resource_ldo5e"), SubResource("Resource_jars6"), SubResource("Resource_oqg52"), SubResource("Resource_ea8j5"), SubResource("Resource_ntvfv"), SubResource("Resource_baixq"), SubResource("Resource_tqiqw"), SubResource("Resource_wukh2"), SubResource("Resource_7wg7v"), SubResource("Resource_e3wi2"), SubResource("Resource_m51qj"), SubResource("Resource_rud67"), SubResource("Resource_u7lwn"), SubResource("Resource_xxuid"), SubResource("Resource_t2eis"), SubResource("Resource_72ewm")])
+formSpeciesIDTable = Array[int]([531, 951])
+formChangeTable = Array[ExtResource("5_vtq4h")]([SubResource("Resource_nn5de"), SubResource("Resource_pryjx"), SubResource("Resource_j3ymd")])

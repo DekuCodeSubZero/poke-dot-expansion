@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c16i7fj6mbe4t"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_74iuo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4k5cy"]
+
+[sub_resource type="Resource" id="Resource_fsxpg"]
+script = ExtResource("1_74iuo")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_4k5cy")
+id = 883
+moveName = "Max Guard"
+description = "Evades attack, but may fail
+if used in succession."
+effect = 59
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+priority = 4
+protectMethod = 8
+additionalEffects = Array[ExtResource("1_74iuo")]([SubResource("Resource_fsxpg")])

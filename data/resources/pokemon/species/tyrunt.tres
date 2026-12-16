@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bqrp6gbtvpqai"]
+
+[ext_resource type="Texture2D" uid="uid://cl8j8nsixtdw5" path="res://graphics/pokemon/tyrunt/back.png" id="1_mg2u7"]
+[ext_resource type="Texture2D" uid="uid://bhiaugi8yfbht" path="res://graphics/pokemon/tyrunt/back_shiny.png" id="2_07fa5"]
+[ext_resource type="AudioStream" uid="uid://bpffnxfldebow" path="res://sfx/se/cries/tyrunt.wav" id="3_p354s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nuybk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4xpnk"]
+[ext_resource type="Texture2D" uid="uid://kktajkigig3l" path="res://graphics/pokemon/tyrunt/front.png" id="6_fg2xj"]
+[ext_resource type="Texture2D" uid="uid://bu1e6pwvdcmpj" path="res://graphics/pokemon/tyrunt/front_shiny.png" id="7_h0t20"]
+[ext_resource type="Texture2D" uid="uid://vj1r02fesxok" path="res://graphics/pokemon/tyrunt/icon.png" id="8_suall"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7hkjk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ksg7l"]
+
+[sub_resource type="Resource" id="Resource_oso4r"]
+script = ExtResource("4_nuybk")
+metodo = 1
+param = 39
+especieDestino = 697
+
+[sub_resource type="Resource" id="Resource_pftgc"]
+script = ExtResource("9_7hkjk")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wnu0v"]
+script = ExtResource("9_7hkjk")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_266t3"]
+script = ExtResource("9_7hkjk")
+nivel = 4
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_ahgj0"]
+script = ExtResource("9_7hkjk")
+nivel = 8
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_u00f6"]
+script = ExtResource("9_7hkjk")
+nivel = 12
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_imidi"]
+script = ExtResource("9_7hkjk")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_8ifqn"]
+script = ExtResource("9_7hkjk")
+nivel = 20
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_uicks"]
+script = ExtResource("9_7hkjk")
+nivel = 24
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_c5pv4"]
+script = ExtResource("9_7hkjk")
+nivel = 28
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_rrsa6"]
+script = ExtResource("9_7hkjk")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_daha7"]
+script = ExtResource("9_7hkjk")
+nivel = 36
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_eo01q"]
+script = ExtResource("9_7hkjk")
+nivel = 40
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_cruqp"]
+script = ExtResource("9_7hkjk")
+nivel = 44
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_6nmiw"]
+script = ExtResource("9_7hkjk")
+nivel = 48
+moveID = 32
+
+[resource]
+script = ExtResource("10_ksg7l")
+id = 696
+baseHP = 58
+baseAttack = 89
+baseDefense = 77
+baseSpeed = 48
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([6, 17])
+catchRate = 45
+expYield = 72
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([173, 0, 5])
+categoryName = "Royal Heir"
+speciesName = "Tyrunt"
+cryID = ExtResource("3_p354s")
+natDexNum = 696
+height = 0.8
+weight = 26.0
+description = "Its immense jaws have enough destructive
+force that it can chew up a car. If
+something happens that it doesn't like,
+it throws a tantrum and runs wild."
+bodyColor = 5
+frontNormal = ExtResource("6_fg2xj")
+frontShiny = ExtResource("7_h0t20")
+backNormal = ExtResource("1_mg2u7")
+backShiny = ExtResource("2_07fa5")
+icon = ExtResource("8_suall")
+frontPicYOffset = 11
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_7hkjk")]([SubResource("Resource_pftgc"), SubResource("Resource_wnu0v"), SubResource("Resource_266t3"), SubResource("Resource_ahgj0"), SubResource("Resource_u00f6"), SubResource("Resource_imidi"), SubResource("Resource_8ifqn"), SubResource("Resource_uicks"), SubResource("Resource_c5pv4"), SubResource("Resource_rrsa6"), SubResource("Resource_daha7"), SubResource("Resource_eo01q"), SubResource("Resource_cruqp"), SubResource("Resource_6nmiw")])
+evolutions = Array[ExtResource("4_nuybk")]([SubResource("Resource_oso4r")])

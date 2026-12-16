@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://pq2toi43e7ax"]
+
+[ext_resource type="Texture2D" uid="uid://b4lshe7n1ja0l" path="res://graphics/pokemon/shroodle/back.png" id="1_ksxip"]
+[ext_resource type="Texture2D" uid="uid://d3qd5wlqu41dq" path="res://graphics/pokemon/shroodle/back_shiny.png" id="2_qtxf0"]
+[ext_resource type="AudioStream" uid="uid://bgedcviwa8r3y" path="res://sfx/se/cries/shroodle.wav" id="3_gm8eb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sv61r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b6tjk"]
+[ext_resource type="Texture2D" uid="uid://jcl51yihjsnt" path="res://graphics/pokemon/shroodle/front.png" id="6_pbkf8"]
+[ext_resource type="Texture2D" uid="uid://sshhig35fcqu" path="res://graphics/pokemon/shroodle/front_shiny.png" id="7_o2f10"]
+[ext_resource type="Texture2D" uid="uid://rrlt66fcd641" path="res://graphics/pokemon/shroodle/icon.png" id="8_hl148"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1dbtu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_31wy0"]
+
+[sub_resource type="Resource" id="Resource_m6di4"]
+script = ExtResource("4_sv61r")
+metodo = 1
+param = 28
+especieDestino = 1333
+
+[sub_resource type="Resource" id="Resource_eyjy1"]
+script = ExtResource("9_1dbtu")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_h42j5"]
+script = ExtResource("9_1dbtu")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_jaro6"]
+script = ExtResource("9_1dbtu")
+nivel = 5
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_k40q2"]
+script = ExtResource("9_1dbtu")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_htscx"]
+script = ExtResource("9_1dbtu")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_kxfkv"]
+script = ExtResource("9_1dbtu")
+nivel = 11
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_u2mk6"]
+script = ExtResource("9_1dbtu")
+nivel = 14
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_fv5v8"]
+script = ExtResource("9_1dbtu")
+nivel = 18
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_273q4"]
+script = ExtResource("9_1dbtu")
+nivel = 21
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_2nqxm"]
+script = ExtResource("9_1dbtu")
+nivel = 25
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_6he0t"]
+script = ExtResource("9_1dbtu")
+nivel = 29
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_5w5h2"]
+script = ExtResource("9_1dbtu")
+nivel = 33
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_8t7vg"]
+script = ExtResource("9_1dbtu")
+nivel = 36
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_v43h5"]
+script = ExtResource("9_1dbtu")
+nivel = 40
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_mnm71"]
+script = ExtResource("9_1dbtu")
+nivel = 45
+moveID = 441
+
+[resource]
+script = ExtResource("10_31wy0")
+id = 1332
+baseHP = 40
+baseAttack = 65
+baseDefense = 35
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 35
+types = Array[int]([4, 1])
+catchRate = 190
+expYield = 58
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([84, 124, 158])
+categoryName = "Toxic Mouse"
+speciesName = "Shroodle"
+cryID = ExtResource("3_gm8eb")
+natDexNum = 1332
+height = 0.2
+weight = 0.7
+description = "To keep enemies away from its
+territory, it paints markings around its
+nest using a poisonous liquid that
+has an acrid odor."
+bodyColor = 7
+frontNormal = ExtResource("6_pbkf8")
+frontShiny = ExtResource("7_o2f10")
+backNormal = ExtResource("1_ksxip")
+backShiny = ExtResource("2_qtxf0")
+icon = ExtResource("8_hl148")
+frontPicYOffset = 17
+backPicYOffset = 16
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_1dbtu")]([SubResource("Resource_eyjy1"), SubResource("Resource_h42j5"), SubResource("Resource_jaro6"), SubResource("Resource_k40q2"), SubResource("Resource_htscx"), SubResource("Resource_kxfkv"), SubResource("Resource_u2mk6"), SubResource("Resource_fv5v8"), SubResource("Resource_273q4"), SubResource("Resource_2nqxm"), SubResource("Resource_6he0t"), SubResource("Resource_5w5h2"), SubResource("Resource_8t7vg"), SubResource("Resource_v43h5"), SubResource("Resource_mnm71")])
+evolutions = Array[ExtResource("4_sv61r")]([SubResource("Resource_m6di4")])

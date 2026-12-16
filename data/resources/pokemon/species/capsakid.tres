@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://65p8mg4nlb37"]
+
+[ext_resource type="Texture2D" uid="uid://27rdtpnnhrfy" path="res://graphics/pokemon/capsakid/back.png" id="1_mx28d"]
+[ext_resource type="Texture2D" uid="uid://b6cx4r7010uhw" path="res://graphics/pokemon/capsakid/back_shiny.png" id="2_h1ei6"]
+[ext_resource type="AudioStream" uid="uid://c7wf48qaqt5vi" path="res://sfx/se/cries/capsakid.wav" id="3_cyq48"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n1720"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hv0j8"]
+[ext_resource type="Texture2D" uid="uid://d30jlwjghdene" path="res://graphics/pokemon/capsakid/front.png" id="6_xl36d"]
+[ext_resource type="Texture2D" uid="uid://vvke1ia5agl5" path="res://graphics/pokemon/capsakid/front_shiny.png" id="7_8xq7b"]
+[ext_resource type="Texture2D" uid="uid://pf02tjgc02hh" path="res://graphics/pokemon/capsakid/icon.png" id="8_q4sgk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s1paj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_70p5d"]
+
+[sub_resource type="Resource" id="Resource_jcij1"]
+script = ExtResource("4_n1720")
+metodo = 3
+param = 211
+especieDestino = 1340
+
+[sub_resource type="Resource" id="Resource_nw3hf"]
+script = ExtResource("9_s1paj")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_wnohu"]
+script = ExtResource("9_s1paj")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_ho3lw"]
+script = ExtResource("9_s1paj")
+nivel = 4
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_ha4vu"]
+script = ExtResource("9_s1paj")
+nivel = 10
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_lo3y0"]
+script = ExtResource("9_s1paj")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_4kta4"]
+script = ExtResource("9_s1paj")
+nivel = 17
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_i2fh5"]
+script = ExtResource("9_s1paj")
+nivel = 21
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_1xb0j"]
+script = ExtResource("9_s1paj")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_sfpd8"]
+script = ExtResource("9_s1paj")
+nivel = 28
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ufiib"]
+script = ExtResource("9_s1paj")
+nivel = 38
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_nfktk"]
+script = ExtResource("9_s1paj")
+nivel = 44
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_8gorg"]
+script = ExtResource("9_s1paj")
+nivel = 48
+moveID = 76
+
+[resource]
+script = ExtResource("10_70p5d")
+id = 1339
+baseHP = 50
+baseAttack = 62
+baseDefense = 40
+baseSpeed = 50
+baseSpAttack = 62
+baseSpDefense = 40
+types = Array[int]([13, 13])
+catchRate = 190
+expYield = 61
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 15, 103])
+categoryName = "Spicy Pepper"
+speciesName = "Capsakid"
+cryID = ExtResource("3_cyq48")
+natDexNum = 1339
+height = 0.3
+weight = 3.0
+description = "The more sunlight this Pokémon
+bathes in, the more spicy chemicals are
+produced by its body, and thus the
+spicier its moves become."
+bodyColor = 3
+frontNormal = ExtResource("6_xl36d")
+frontShiny = ExtResource("7_8xq7b")
+backNormal = ExtResource("1_mx28d")
+backShiny = ExtResource("2_h1ei6")
+icon = ExtResource("8_q4sgk")
+frontPicYOffset = 13
+backPicYOffset = 12
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_s1paj")]([SubResource("Resource_nw3hf"), SubResource("Resource_wnohu"), SubResource("Resource_ho3lw"), SubResource("Resource_ha4vu"), SubResource("Resource_lo3y0"), SubResource("Resource_4kta4"), SubResource("Resource_i2fh5"), SubResource("Resource_1xb0j"), SubResource("Resource_sfpd8"), SubResource("Resource_ufiib"), SubResource("Resource_nfktk"), SubResource("Resource_8gorg")])
+evolutions = Array[ExtResource("4_n1720")]([SubResource("Resource_jcij1")])

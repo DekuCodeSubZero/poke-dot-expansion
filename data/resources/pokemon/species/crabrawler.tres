@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpnwiimf2rrg4"]
+
+[ext_resource type="Texture2D" uid="uid://1u1phdsq83nw" path="res://graphics/pokemon/crabrawler/back.png" id="1_kdocv"]
+[ext_resource type="Texture2D" uid="uid://3kx5hctomyy1" path="res://graphics/pokemon/crabrawler/back_shiny.png" id="2_prqeg"]
+[ext_resource type="AudioStream" uid="uid://icg13lauosun" path="res://sfx/se/cries/crabrawler.wav" id="3_c884t"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3dxpg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5rq70"]
+[ext_resource type="Texture2D" uid="uid://dhqptuspbrpbu" path="res://graphics/pokemon/crabrawler/front.png" id="6_6gigq"]
+[ext_resource type="Texture2D" uid="uid://ctvi541ehe0fl" path="res://graphics/pokemon/crabrawler/front_shiny.png" id="7_jkpds"]
+[ext_resource type="Texture2D" uid="uid://cyc50w100ogm1" path="res://graphics/pokemon/crabrawler/icon.png" id="8_1i88f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uj27w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5i0k6"]
+
+[sub_resource type="Resource" id="Resource_6jou2"]
+script = ExtResource("4_3dxpg")
+metodo = 1
+especieDestino = 740
+
+[sub_resource type="Resource" id="Resource_xex5k"]
+script = ExtResource("4_3dxpg")
+metodo = 3
+param = 215
+especieDestino = 740
+
+[sub_resource type="Resource" id="Resource_l4n60"]
+script = ExtResource("9_uj27w")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_0nq7l"]
+script = ExtResource("9_uj27w")
+nivel = 5
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_6fiib"]
+script = ExtResource("9_uj27w")
+nivel = 9
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_x7kef"]
+script = ExtResource("9_uj27w")
+nivel = 13
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_x0jp3"]
+script = ExtResource("9_uj27w")
+nivel = 17
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_rg81q"]
+script = ExtResource("9_uj27w")
+nivel = 22
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_costp"]
+script = ExtResource("9_uj27w")
+nivel = 25
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_61lqd"]
+script = ExtResource("9_uj27w")
+nivel = 29
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_t0riw"]
+script = ExtResource("9_uj27w")
+nivel = 33
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_tfw7y"]
+script = ExtResource("9_uj27w")
+nivel = 37
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_0vm4p"]
+script = ExtResource("9_uj27w")
+nivel = 42
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_vxl2p"]
+script = ExtResource("9_uj27w")
+nivel = 45
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_dr0ff"]
+script = ExtResource("9_uj27w")
+nivel = 49
+moveID = 370
+
+[resource]
+script = ExtResource("10_5i0k6")
+id = 739
+baseHP = 47
+baseAttack = 82
+baseDefense = 57
+baseSpeed = 63
+baseSpAttack = 42
+baseSpDefense = 47
+types = Array[int]([2, 2])
+catchRate = 225
+expYield = 68
+evYieldAttack = 1
+itemRare = 518
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([52, 89, 83])
+categoryName = "Boxing"
+speciesName = "Crabrawler"
+cryID = ExtResource("3_c884t")
+natDexNum = 739
+height = 0.6
+weight = 7.0
+description = "While guarding its weak points with its
+pincers, it looks for an opening and
+unleashes punches. When it loses, it
+foams at the mouth and faints."
+bodyColor = 6
+frontNormal = ExtResource("6_6gigq")
+frontShiny = ExtResource("7_jkpds")
+backNormal = ExtResource("1_kdocv")
+backShiny = ExtResource("2_prqeg")
+icon = ExtResource("8_1i88f")
+frontPicYOffset = 7
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_uj27w")]([SubResource("Resource_l4n60"), SubResource("Resource_0nq7l"), SubResource("Resource_6fiib"), SubResource("Resource_x7kef"), SubResource("Resource_x0jp3"), SubResource("Resource_rg81q"), SubResource("Resource_costp"), SubResource("Resource_61lqd"), SubResource("Resource_t0riw"), SubResource("Resource_tfw7y"), SubResource("Resource_0vm4p"), SubResource("Resource_vxl2p"), SubResource("Resource_dr0ff")])
+evolutions = Array[ExtResource("4_3dxpg")]([SubResource("Resource_6jou2"), SubResource("Resource_xex5k")])

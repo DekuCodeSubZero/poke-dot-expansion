@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5dlierb0ex03"]
+
+[ext_resource type="Texture2D" uid="uid://dwasydhtjesi5" path="res://graphics/pokemon/grafaiai/back.png" id="1_02dcp"]
+[ext_resource type="Texture2D" uid="uid://dcxd6r3ggdfsj" path="res://graphics/pokemon/grafaiai/back_shiny.png" id="2_e0ivw"]
+[ext_resource type="AudioStream" uid="uid://cob7oxko1f82w" path="res://sfx/se/cries/grafaiai.wav" id="3_mi8f8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cv1ux"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vjehq"]
+[ext_resource type="Texture2D" uid="uid://61cdu4oq3qd7" path="res://graphics/pokemon/grafaiai/front.png" id="6_nuotf"]
+[ext_resource type="Texture2D" uid="uid://b4lpnnrdasvlv" path="res://graphics/pokemon/grafaiai/front_shiny.png" id="7_apono"]
+[ext_resource type="Texture2D" uid="uid://blex5vk40ckke" path="res://graphics/pokemon/grafaiai/icon.png" id="8_qd0s7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wktnf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vopwg"]
+
+[sub_resource type="Resource" id="Resource_5ttk7"]
+script = ExtResource("9_wktnf")
+nivel = 0
+moveID = 795
+
+[sub_resource type="Resource" id="Resource_sn2wq"]
+script = ExtResource("9_wktnf")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_0wu4k"]
+script = ExtResource("9_wktnf")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_r8nba"]
+script = ExtResource("9_wktnf")
+nivel = 5
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_eldk5"]
+script = ExtResource("9_wktnf")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_i2adb"]
+script = ExtResource("9_wktnf")
+nivel = 11
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_nqy3u"]
+script = ExtResource("9_wktnf")
+nivel = 14
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_x60te"]
+script = ExtResource("9_wktnf")
+nivel = 18
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_051ng"]
+script = ExtResource("9_wktnf")
+nivel = 21
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_yhkgq"]
+script = ExtResource("9_wktnf")
+nivel = 25
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_lt13q"]
+script = ExtResource("9_wktnf")
+nivel = 33
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_b5o1r"]
+script = ExtResource("9_wktnf")
+nivel = 37
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_403j0"]
+script = ExtResource("9_wktnf")
+nivel = 40
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_88e5c"]
+script = ExtResource("9_wktnf")
+nivel = 45
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_pm54x"]
+script = ExtResource("9_wktnf")
+nivel = 51
+moveID = 441
+
+[resource]
+script = ExtResource("10_vopwg")
+id = 1333
+baseHP = 63
+baseAttack = 95
+baseDefense = 65
+baseSpeed = 110
+baseSpAttack = 80
+baseSpDefense = 72
+types = Array[int]([4, 1])
+catchRate = 90
+expYield = 170
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([84, 143, 158])
+categoryName = "Toxic Monkey"
+speciesName = "Grafaiai"
+cryID = ExtResource("3_mi8f8")
+natDexNum = 1333
+height = 0.7
+weight = 27.2
+description = "Each Grafaiai paints its own
+individual pattern, and it will paint that
+same pattern over and over again
+throughout its life."
+bodyColor = 7
+frontNormal = ExtResource("6_nuotf")
+frontShiny = ExtResource("7_apono")
+backNormal = ExtResource("1_02dcp")
+backShiny = ExtResource("2_e0ivw")
+icon = ExtResource("8_qd0s7")
+frontPicYOffset = 9
+backPicYOffset = 12
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_wktnf")]([SubResource("Resource_5ttk7"), SubResource("Resource_sn2wq"), SubResource("Resource_0wu4k"), SubResource("Resource_r8nba"), SubResource("Resource_eldk5"), SubResource("Resource_i2adb"), SubResource("Resource_nqy3u"), SubResource("Resource_x60te"), SubResource("Resource_051ng"), SubResource("Resource_yhkgq"), SubResource("Resource_lt13q"), SubResource("Resource_b5o1r"), SubResource("Resource_403j0"), SubResource("Resource_88e5c"), SubResource("Resource_pm54x")])

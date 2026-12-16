@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://casvkph1ecxo1"]
+
+[ext_resource type="Texture2D" uid="uid://dnbt736px0xr3" path="res://graphics/pokemon/ekans/back.png" id="1_y37wg"]
+[ext_resource type="Texture2D" uid="uid://u52ccw13po4y" path="res://graphics/pokemon/ekans/back_shiny.png" id="2_ircdn"]
+[ext_resource type="AudioStream" uid="uid://3ek1r12nmm8b" path="res://sfx/se/cries/ekans.wav" id="3_jm0hk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jm1pk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ubc8s"]
+[ext_resource type="Texture2D" uid="uid://cekuie6rsegd8" path="res://graphics/pokemon/ekans/front.png" id="6_xu4mp"]
+[ext_resource type="Texture2D" uid="uid://chra8us5g84cm" path="res://graphics/pokemon/ekans/front_shiny.png" id="7_60rqc"]
+[ext_resource type="Texture2D" uid="uid://bmrsvn8eooyn8" path="res://graphics/pokemon/ekans/icon.png" id="8_inot4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rxjmd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_autsm"]
+
+[sub_resource type="Resource" id="Resource_n3awo"]
+script = ExtResource("4_jm1pk")
+metodo = 1
+param = 22
+especieDestino = 24
+
+[sub_resource type="Resource" id="Resource_jkuno"]
+script = ExtResource("9_rxjmd")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_s4lrd"]
+script = ExtResource("9_rxjmd")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t3fs6"]
+script = ExtResource("9_rxjmd")
+nivel = 4
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_tucp1"]
+script = ExtResource("9_rxjmd")
+nivel = 9
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_o5hc7"]
+script = ExtResource("9_rxjmd")
+nivel = 12
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_x2mq8"]
+script = ExtResource("9_rxjmd")
+nivel = 17
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_l7itf"]
+script = ExtResource("9_rxjmd")
+nivel = 20
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_n1cev"]
+script = ExtResource("9_rxjmd")
+nivel = 25
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_ecj8t"]
+script = ExtResource("9_rxjmd")
+nivel = 25
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_58vfn"]
+script = ExtResource("9_rxjmd")
+nivel = 25
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_1ucpk"]
+script = ExtResource("9_rxjmd")
+nivel = 28
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_0n4my"]
+script = ExtResource("9_rxjmd")
+nivel = 33
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_ghbnh"]
+script = ExtResource("9_rxjmd")
+nivel = 36
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_g7m75"]
+script = ExtResource("9_rxjmd")
+nivel = 38
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_20gs2"]
+script = ExtResource("9_rxjmd")
+nivel = 41
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_0ync3"]
+script = ExtResource("9_rxjmd")
+nivel = 44
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_dwpa2"]
+script = ExtResource("9_rxjmd")
+nivel = 49
+moveID = 441
+
+[resource]
+script = ExtResource("10_autsm")
+id = 23
+baseHP = 35
+baseAttack = 60
+baseDefense = 44
+baseSpeed = 55
+baseSpAttack = 40
+types = Array[int]([4, 4])
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([22, 61, 127])
+categoryName = "Snake"
+speciesName = "Ekans"
+cryID = ExtResource("3_jm0hk")
+natDexNum = 23
+height = 2.0
+weight = 6.9
+description = "An Ekans curls itself up in a spiral while
+it rests. This position allows it to quickly
+respond to an enemy from any direction
+with a threat from its upraised head."
+bodyColor = 6
+frontNormal = ExtResource("6_xu4mp")
+frontShiny = ExtResource("7_60rqc")
+backNormal = ExtResource("1_y37wg")
+backShiny = ExtResource("2_ircdn")
+icon = ExtResource("8_inot4")
+levelUpLearnset = Array[ExtResource("9_rxjmd")]([SubResource("Resource_jkuno"), SubResource("Resource_s4lrd"), SubResource("Resource_t3fs6"), SubResource("Resource_tucp1"), SubResource("Resource_o5hc7"), SubResource("Resource_x2mq8"), SubResource("Resource_l7itf"), SubResource("Resource_n1cev"), SubResource("Resource_ecj8t"), SubResource("Resource_58vfn"), SubResource("Resource_1ucpk"), SubResource("Resource_0n4my"), SubResource("Resource_ghbnh"), SubResource("Resource_g7m75"), SubResource("Resource_20gs2"), SubResource("Resource_0ync3"), SubResource("Resource_dwpa2")])
+evolutions = Array[ExtResource("4_jm1pk")]([SubResource("Resource_n3awo")])

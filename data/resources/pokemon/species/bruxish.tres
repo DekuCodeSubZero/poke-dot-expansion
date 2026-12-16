@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sin5j05yusbr"]
+
+[ext_resource type="Texture2D" uid="uid://bnnsd5kx6413p" path="res://graphics/pokemon/bruxish/back.png" id="1_5cjvu"]
+[ext_resource type="Texture2D" uid="uid://jnnveookq3b2" path="res://graphics/pokemon/bruxish/back_shiny.png" id="2_dvo27"]
+[ext_resource type="AudioStream" uid="uid://cociq4y3prkae" path="res://sfx/se/cries/bruxish.wav" id="3_w7731"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgat8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h7iwp"]
+[ext_resource type="Texture2D" uid="uid://cmhsbbu7346mu" path="res://graphics/pokemon/bruxish/front.png" id="6_atnql"]
+[ext_resource type="Texture2D" uid="uid://c0ub4l8wu7lfh" path="res://graphics/pokemon/bruxish/front_shiny.png" id="7_s13yv"]
+[ext_resource type="Texture2D" uid="uid://b2quo1la3xmaf" path="res://graphics/pokemon/bruxish/icon.png" id="8_a7i7c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i67oe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tasg5"]
+
+[sub_resource type="Resource" id="Resource_a5shn"]
+script = ExtResource("9_i67oe")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_bdkyg"]
+script = ExtResource("9_i67oe")
+nivel = 4
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_pdyds"]
+script = ExtResource("9_i67oe")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_267gf"]
+script = ExtResource("9_i67oe")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_vnvob"]
+script = ExtResource("9_i67oe")
+nivel = 17
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_blrro"]
+script = ExtResource("9_i67oe")
+nivel = 20
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_u66l5"]
+script = ExtResource("9_i67oe")
+nivel = 25
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_234jm"]
+script = ExtResource("9_i67oe")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0y08c"]
+script = ExtResource("9_i67oe")
+nivel = 33
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_twgm4"]
+script = ExtResource("9_i67oe")
+nivel = 36
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_fjl83"]
+script = ExtResource("9_i67oe")
+nivel = 41
+moveID = 660
+
+[sub_resource type="Resource" id="Resource_rugax"]
+script = ExtResource("9_i67oe")
+nivel = 44
+moveID = 762
+
+[resource]
+script = ExtResource("10_tasg5")
+id = 779
+baseHP = 68
+baseAttack = 105
+baseDefense = 70
+baseSpeed = 92
+baseSpAttack = 70
+baseSpDefense = 70
+types = Array[int]([12, 15])
+catchRate = 80
+expYield = 166
+evYieldAttack = 2
+itemRare = 493
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([219, 173, 147])
+categoryName = "Gnash Teeth"
+speciesName = "Bruxish"
+cryID = ExtResource("3_w7731")
+natDexNum = 779
+height = 0.9
+weight = 19.0
+description = "It stuns its prey with its psychic powers
+and then grinds them to mush with its
+strong teeth. Even Shellder's shell is no
+match for it."
+bodyColor = 9
+frontNormal = ExtResource("6_atnql")
+frontShiny = ExtResource("7_s13yv")
+backNormal = ExtResource("1_5cjvu")
+backShiny = ExtResource("2_dvo27")
+icon = ExtResource("8_a7i7c")
+frontPicYOffset = 15
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_i67oe")]([SubResource("Resource_a5shn"), SubResource("Resource_bdkyg"), SubResource("Resource_pdyds"), SubResource("Resource_267gf"), SubResource("Resource_vnvob"), SubResource("Resource_blrro"), SubResource("Resource_u66l5"), SubResource("Resource_234jm"), SubResource("Resource_0y08c"), SubResource("Resource_twgm4"), SubResource("Resource_fjl83"), SubResource("Resource_rugax")])

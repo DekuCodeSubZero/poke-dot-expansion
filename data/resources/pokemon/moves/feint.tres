@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://pg0r5qyyg2o4"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_m13b1"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5em6g"]
+
+[sub_resource type="Resource" id="Resource_q6blx"]
+script = ExtResource("1_m13b1")
+moveEffect = 28
+
+[resource]
+script = ExtResource("2_5em6g")
+id = 364
+moveName = "Feint"
+description = "Hits a protecting foe
+and lifts those effects."
+type = 1
+power = 30
+pp = 10
+priority = 2
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+additionalEffects = Array[ExtResource("1_m13b1")]([SubResource("Resource_q6blx")])

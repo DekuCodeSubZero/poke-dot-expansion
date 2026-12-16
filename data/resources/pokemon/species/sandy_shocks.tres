@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ciauay12t61wf"]
+
+[ext_resource type="Texture2D" uid="uid://bs3kru3p4qljp" path="res://graphics/pokemon/sandy_shocks/back.png" id="1_x4b0o"]
+[ext_resource type="Texture2D" uid="uid://ddw2njxc8a62f" path="res://graphics/pokemon/sandy_shocks/back_shiny.png" id="2_wjf8u"]
+[ext_resource type="AudioStream" uid="uid://dngoi2ndjfbq1" path="res://sfx/se/cries/sandy_shocks.wav" id="3_80pyg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_viven"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0qr81"]
+[ext_resource type="Texture2D" uid="uid://b34s68ekr4m6g" path="res://graphics/pokemon/sandy_shocks/front.png" id="6_upoy0"]
+[ext_resource type="Texture2D" uid="uid://bb03ydh5djb7m" path="res://graphics/pokemon/sandy_shocks/front_shiny.png" id="7_nlj6p"]
+[ext_resource type="Texture2D" uid="uid://d1hdc4xvaa4jq" path="res://graphics/pokemon/sandy_shocks/icon.png" id="8_62045"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ea7y6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3h2ma"]
+
+[sub_resource type="Resource" id="Resource_yvo02"]
+script = ExtResource("9_ea7y6")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_pve1p"]
+script = ExtResource("9_ea7y6")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_dquyh"]
+script = ExtResource("9_ea7y6")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_05boi"]
+script = ExtResource("9_ea7y6")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_blgw8"]
+script = ExtResource("9_ea7y6")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_w1ofp"]
+script = ExtResource("9_ea7y6")
+nivel = 7
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_q17v4"]
+script = ExtResource("9_ea7y6")
+nivel = 14
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_pi65s"]
+script = ExtResource("9_ea7y6")
+nivel = 21
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_2pncc"]
+script = ExtResource("9_ea7y6")
+nivel = 28
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_qpha8"]
+script = ExtResource("9_ea7y6")
+nivel = 35
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_lh6c1"]
+script = ExtResource("9_ea7y6")
+nivel = 42
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_g0blb"]
+script = ExtResource("9_ea7y6")
+nivel = 49
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_1tg1n"]
+script = ExtResource("9_ea7y6")
+nivel = 56
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_5tr4j"]
+script = ExtResource("9_ea7y6")
+nivel = 63
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_2y7xu"]
+script = ExtResource("9_ea7y6")
+nivel = 70
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_8ardi"]
+script = ExtResource("9_ea7y6")
+nivel = 77
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_s31p2"]
+script = ExtResource("9_ea7y6")
+nivel = 84
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_brmc7"]
+script = ExtResource("9_ea7y6")
+nivel = 91
+moveID = 602
+
+[resource]
+script = ExtResource("10_3h2ma")
+id = 1381
+baseHP = 85
+baseAttack = 81
+baseDefense = 97
+baseSpeed = 101
+baseSpAttack = 121
+baseSpDefense = 85
+types = Array[int]([14, 5])
+catchRate = 30
+expYield = 285
+evYieldSpAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Sandy Shocks"
+cryID = ExtResource("3_80pyg")
+natDexNum = 1381
+height = 2.3
+weight = 60.0
+description = "It slightly resembles a Magneton
+that lived for 10,000 years and was
+featured in an article in a
+paranormal magazine."
+bodyColor = 7
+frontNormal = ExtResource("6_upoy0")
+frontShiny = ExtResource("7_nlj6p")
+backNormal = ExtResource("1_x4b0o")
+backShiny = ExtResource("2_wjf8u")
+icon = ExtResource("8_62045")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_ea7y6")]([SubResource("Resource_yvo02"), SubResource("Resource_pve1p"), SubResource("Resource_dquyh"), SubResource("Resource_05boi"), SubResource("Resource_blgw8"), SubResource("Resource_w1ofp"), SubResource("Resource_q17v4"), SubResource("Resource_pi65s"), SubResource("Resource_2pncc"), SubResource("Resource_qpha8"), SubResource("Resource_lh6c1"), SubResource("Resource_g0blb"), SubResource("Resource_1tg1n"), SubResource("Resource_5tr4j"), SubResource("Resource_2y7xu"), SubResource("Resource_8ardi"), SubResource("Resource_s31p2"), SubResource("Resource_brmc7")])
+isParadox = true

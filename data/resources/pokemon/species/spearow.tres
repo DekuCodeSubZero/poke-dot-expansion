@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://csxpgcx1flq4u"]
+
+[ext_resource type="Texture2D" uid="uid://ckrmqu68cj88w" path="res://graphics/pokemon/spearow/back.png" id="1_wcidu"]
+[ext_resource type="Texture2D" uid="uid://m1kw6hwpt3n" path="res://graphics/pokemon/spearow/back_shiny.png" id="2_goyc8"]
+[ext_resource type="AudioStream" uid="uid://d0wx4ghgrwhus" path="res://sfx/se/cries/spearow.wav" id="3_cnstg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jn2jv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vemyn"]
+[ext_resource type="Texture2D" uid="uid://bed0x75rufki5" path="res://graphics/pokemon/spearow/front.png" id="6_k56hu"]
+[ext_resource type="Texture2D" uid="uid://11ijnyw5u3a8" path="res://graphics/pokemon/spearow/front_shiny.png" id="7_3s8ht"]
+[ext_resource type="Texture2D" uid="uid://kmlrf055lpaj" path="res://graphics/pokemon/spearow/icon.png" id="8_3r36h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ofrqi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q2y2v"]
+
+[sub_resource type="Resource" id="Resource_y78dk"]
+script = ExtResource("4_jn2jv")
+metodo = 1
+param = 20
+especieDestino = 22
+
+[sub_resource type="Resource" id="Resource_xx83y"]
+script = ExtResource("9_ofrqi")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_n4t5f"]
+script = ExtResource("9_ofrqi")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_fnrvb"]
+script = ExtResource("9_ofrqi")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_8tnm5"]
+script = ExtResource("9_ofrqi")
+nivel = 8
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_toeqk"]
+script = ExtResource("9_ofrqi")
+nivel = 11
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_61cph"]
+script = ExtResource("9_ofrqi")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_1mk28"]
+script = ExtResource("9_ofrqi")
+nivel = 18
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_toa1j"]
+script = ExtResource("9_ofrqi")
+nivel = 22
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_cxu3w"]
+script = ExtResource("9_ofrqi")
+nivel = 25
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_2o0t7"]
+script = ExtResource("9_ofrqi")
+nivel = 29
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_vctk8"]
+script = ExtResource("9_ofrqi")
+nivel = 32
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_pip25"]
+script = ExtResource("9_ofrqi")
+nivel = 36
+moveID = 65
+
+[resource]
+script = ExtResource("10_q2y2v")
+id = 21
+baseHP = 40
+baseAttack = 60
+baseDefense = 30
+baseSpeed = 70
+baseSpAttack = 31
+baseSpDefense = 31
+types = Array[int]([1, 3])
+evYieldSpeed = 1
+itemRare = 434
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 0, 97])
+categoryName = "Tiny Bird"
+speciesName = "Spearow"
+cryID = ExtResource("3_cnstg")
+natDexNum = 21
+height = 0.3
+weight = 2.0
+description = "Its loud cry can be heard over half a mile
+away. If its high, keening cry is heard
+echoing all around, it is a sign that they
+are warning each other of danger."
+bodyColor = 5
+frontNormal = ExtResource("6_k56hu")
+frontShiny = ExtResource("7_3s8ht")
+backNormal = ExtResource("1_wcidu")
+backShiny = ExtResource("2_goyc8")
+icon = ExtResource("8_3r36h")
+levelUpLearnset = Array[ExtResource("9_ofrqi")]([SubResource("Resource_xx83y"), SubResource("Resource_n4t5f"), SubResource("Resource_fnrvb"), SubResource("Resource_8tnm5"), SubResource("Resource_toeqk"), SubResource("Resource_61cph"), SubResource("Resource_1mk28"), SubResource("Resource_toa1j"), SubResource("Resource_cxu3w"), SubResource("Resource_2o0t7"), SubResource("Resource_vctk8"), SubResource("Resource_pip25")])
+evolutions = Array[ExtResource("4_jn2jv")]([SubResource("Resource_y78dk")])

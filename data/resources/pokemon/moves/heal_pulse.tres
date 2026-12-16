@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ueklw00gy2px"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_j7mgi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_p52hy"]
+
+[sub_resource type="Resource" id="Resource_604xl"]
+script = ExtResource("1_j7mgi")
+moveEffect = 110
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_p52hy")
+id = 505
+moveName = "Heal Pulse"
+description = "Restores the target by up
+to half their max HP."
+effect = 172
+type = 15
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 1
+magicCoatAffected = true
+pulseMove = true
+healingMove = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_j7mgi")]([SubResource("Resource_604xl")])

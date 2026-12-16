@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6muu64ywrhju"]
+
+[ext_resource type="Texture2D" uid="uid://dqafiw5ya8icn" path="res://graphics/pokemon/meowscarada/back.png" id="1_atg4l"]
+[ext_resource type="Texture2D" uid="uid://b632lqqgq51e0" path="res://graphics/pokemon/meowscarada/back_shiny.png" id="2_gqf5h"]
+[ext_resource type="AudioStream" uid="uid://bhnqn6wwsu8y8" path="res://sfx/se/cries/meowscarada.wav" id="3_clec6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5cr0e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fify5"]
+[ext_resource type="Texture2D" uid="uid://d2qw6ow8h7eon" path="res://graphics/pokemon/meowscarada/front.png" id="6_47nwp"]
+[ext_resource type="Texture2D" uid="uid://dh5wq1261ev1y" path="res://graphics/pokemon/meowscarada/front_shiny.png" id="7_ntpi0"]
+[ext_resource type="Texture2D" uid="uid://banicij10il02" path="res://graphics/pokemon/meowscarada/icon.png" id="8_6rixn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_geyfc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rd6wi"]
+
+[sub_resource type="Resource" id="Resource_b4k86"]
+script = ExtResource("9_geyfc")
+nivel = 0
+moveID = 798
+
+[sub_resource type="Resource" id="Resource_c5nqg"]
+script = ExtResource("9_geyfc")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_siv2n"]
+script = ExtResource("9_geyfc")
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_gbm0d"]
+script = ExtResource("9_geyfc")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_60rty"]
+script = ExtResource("9_geyfc")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_bp3gb"]
+script = ExtResource("9_geyfc")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_2wq0x"]
+script = ExtResource("9_geyfc")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sghxn"]
+script = ExtResource("9_geyfc")
+nivel = 10
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_1evmm"]
+script = ExtResource("9_geyfc")
+nivel = 13
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_q50hd"]
+script = ExtResource("9_geyfc")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_y3ixu"]
+script = ExtResource("9_geyfc")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_edhjn"]
+script = ExtResource("9_geyfc")
+nivel = 24
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_4lkfk"]
+script = ExtResource("9_geyfc")
+nivel = 29
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_atyse"]
+script = ExtResource("9_geyfc")
+nivel = 33
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_xytr7"]
+script = ExtResource("9_geyfc")
+nivel = 38
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_c0vyt"]
+script = ExtResource("9_geyfc")
+nivel = 42
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_ugdvr"]
+script = ExtResource("9_geyfc")
+nivel = 47
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_85vtx"]
+script = ExtResource("9_geyfc")
+nivel = 52
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_2686x"]
+script = ExtResource("9_geyfc")
+nivel = 58
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_plcfa"]
+script = ExtResource("9_geyfc")
+nivel = 64
+moveID = 437
+
+[resource]
+script = ExtResource("10_rd6wi")
+id = 1291
+baseHP = 76
+baseAttack = 110
+baseDefense = 70
+baseSpeed = 123
+baseSpAttack = 81
+baseSpDefense = 70
+types = Array[int]([13, 18])
+catchRate = 45
+expYield = 265
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 168])
+categoryName = "Magician"
+speciesName = "Meowscarada"
+cryID = ExtResource("3_clec6")
+natDexNum = 1291
+height = 1.5
+weight = 31.2
+description = "This Pokémon uses the reflective
+fur lining its cape to camouflage the
+stem of its flower, creating the
+illusion that the flower is floating."
+bodyColor = 3
+frontNormal = ExtResource("6_47nwp")
+frontShiny = ExtResource("7_ntpi0")
+backNormal = ExtResource("1_atg4l")
+backShiny = ExtResource("2_gqf5h")
+icon = ExtResource("8_6rixn")
+levelUpLearnset = Array[ExtResource("9_geyfc")]([SubResource("Resource_b4k86"), SubResource("Resource_c5nqg"), SubResource("Resource_siv2n"), SubResource("Resource_gbm0d"), SubResource("Resource_60rty"), SubResource("Resource_bp3gb"), SubResource("Resource_2wq0x"), SubResource("Resource_sghxn"), SubResource("Resource_1evmm"), SubResource("Resource_q50hd"), SubResource("Resource_y3ixu"), SubResource("Resource_edhjn"), SubResource("Resource_4lkfk"), SubResource("Resource_atyse"), SubResource("Resource_xytr7"), SubResource("Resource_c0vyt"), SubResource("Resource_ugdvr"), SubResource("Resource_85vtx"), SubResource("Resource_2686x"), SubResource("Resource_plcfa")])

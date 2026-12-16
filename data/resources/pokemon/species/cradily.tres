@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjb84dk17r6se"]
+
+[ext_resource type="Texture2D" uid="uid://c5myfjkh060hc" path="res://graphics/pokemon/cradily/back.png" id="1_mfolf"]
+[ext_resource type="Texture2D" uid="uid://b5r400atr288m" path="res://graphics/pokemon/cradily/back_shiny.png" id="2_cdtux"]
+[ext_resource type="AudioStream" uid="uid://0k4ogc00je0o" path="res://sfx/se/cries/cradily.wav" id="3_rqc12"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_np01n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s1e60"]
+[ext_resource type="Texture2D" uid="uid://dnqcwjgsxml10" path="res://graphics/pokemon/cradily/front.png" id="6_qxxro"]
+[ext_resource type="Texture2D" uid="uid://diprwntnkg8ly" path="res://graphics/pokemon/cradily/front_shiny.png" id="7_e1ubi"]
+[ext_resource type="Texture2D" uid="uid://c5y3qbrldlnpq" path="res://graphics/pokemon/cradily/icon.png" id="8_oymgl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b3ssi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m3lmg"]
+
+[sub_resource type="Resource" id="Resource_fkucm"]
+script = ExtResource("9_b3ssi")
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_efir2"]
+script = ExtResource("9_b3ssi")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_k2tjf"]
+script = ExtResource("9_b3ssi")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_iclxh"]
+script = ExtResource("9_b3ssi")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_feego"]
+script = ExtResource("9_b3ssi")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_4j08m"]
+script = ExtResource("9_b3ssi")
+nivel = 12
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_1psyd"]
+script = ExtResource("9_b3ssi")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_rqabh"]
+script = ExtResource("9_b3ssi")
+nivel = 20
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_fnxxw"]
+script = ExtResource("9_b3ssi")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_lgds8"]
+script = ExtResource("9_b3ssi")
+nivel = 28
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_dv538"]
+script = ExtResource("9_b3ssi")
+nivel = 32
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_jjaaa"]
+script = ExtResource("9_b3ssi")
+nivel = 36
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_31ipq"]
+script = ExtResource("9_b3ssi")
+nivel = 43
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_4vli4"]
+script = ExtResource("9_b3ssi")
+nivel = 43
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_a8kq5"]
+script = ExtResource("9_b3ssi")
+nivel = 43
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_eteb4"]
+script = ExtResource("9_b3ssi")
+nivel = 48
+moveID = 412
+
+[resource]
+script = ExtResource("10_m3lmg")
+id = 346
+baseHP = 86
+baseAttack = 81
+baseDefense = 97
+baseSpeed = 43
+baseSpAttack = 81
+baseSpDefense = 107
+types = Array[int]([6, 13])
+catchRate = 45
+expYield = 173
+evYieldSpDefense = 2
+itemRare = 491
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([21, 0, 114])
+categoryName = "Barnacle"
+speciesName = "Cradily"
+cryID = ExtResource("3_rqc12")
+natDexNum = 346
+height = 1.5
+weight = 60.4
+description = "It drags its heavy body along the
+seafloor. It makes its nest in the shallows
+of warm seas. Cradily can be seen on
+beaches when the tide goes out."
+bodyColor = 3
+frontNormal = ExtResource("6_qxxro")
+frontShiny = ExtResource("7_e1ubi")
+backNormal = ExtResource("1_mfolf")
+backShiny = ExtResource("2_cdtux")
+icon = ExtResource("8_oymgl")
+levelUpLearnset = Array[ExtResource("9_b3ssi")]([SubResource("Resource_fkucm"), SubResource("Resource_efir2"), SubResource("Resource_k2tjf"), SubResource("Resource_iclxh"), SubResource("Resource_feego"), SubResource("Resource_4j08m"), SubResource("Resource_1psyd"), SubResource("Resource_rqabh"), SubResource("Resource_fnxxw"), SubResource("Resource_lgds8"), SubResource("Resource_dv538"), SubResource("Resource_jjaaa"), SubResource("Resource_31ipq"), SubResource("Resource_4vli4"), SubResource("Resource_a8kq5"), SubResource("Resource_eteb4")])

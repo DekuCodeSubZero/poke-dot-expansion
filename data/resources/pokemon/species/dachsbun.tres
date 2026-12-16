@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cxhe1a2klcq5c"]
+
+[ext_resource type="Texture2D" uid="uid://dl757hd8axapw" path="res://graphics/pokemon/dachsbun/back.png" id="1_h5pdl"]
+[ext_resource type="Texture2D" uid="uid://cduvqdaq073g6" path="res://graphics/pokemon/dachsbun/back_shiny.png" id="2_0c8t0"]
+[ext_resource type="AudioStream" uid="uid://dwrnx7xgxabre" path="res://sfx/se/cries/dachsbun.wav" id="3_qctr5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lms2y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fvemi"]
+[ext_resource type="Texture2D" uid="uid://b20xogio0kjlb" path="res://graphics/pokemon/dachsbun/front.png" id="6_38078"]
+[ext_resource type="Texture2D" uid="uid://cq23ijidnklud" path="res://graphics/pokemon/dachsbun/front_shiny.png" id="7_fagkl"]
+[ext_resource type="Texture2D" uid="uid://b5ugx7vcd7vbt" path="res://graphics/pokemon/dachsbun/icon.png" id="8_vsxph"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mi72i"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x1vug"]
+
+[sub_resource type="Resource" id="Resource_s60is"]
+script = ExtResource("9_mi72i")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_7iog0"]
+script = ExtResource("9_mi72i")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5nk8y"]
+script = ExtResource("9_mi72i")
+nivel = 3
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_sqdup"]
+script = ExtResource("9_mi72i")
+nivel = 6
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_7gncb"]
+script = ExtResource("9_mi72i")
+nivel = 8
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_37ggy"]
+script = ExtResource("9_mi72i")
+nivel = 11
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_hi3xd"]
+script = ExtResource("9_mi72i")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_7ymt2"]
+script = ExtResource("9_mi72i")
+nivel = 18
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_mrrx3"]
+script = ExtResource("9_mi72i")
+nivel = 22
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_4joxp"]
+script = ExtResource("9_mi72i")
+nivel = 29
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_16rkw"]
+script = ExtResource("9_mi72i")
+nivel = 33
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_a0y7k"]
+script = ExtResource("9_mi72i")
+nivel = 38
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_86e1p"]
+script = ExtResource("9_mi72i")
+nivel = 42
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_8trvl"]
+script = ExtResource("9_mi72i")
+nivel = 47
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_icad7"]
+script = ExtResource("9_mi72i")
+nivel = 53
+moveID = 387
+
+[resource]
+script = ExtResource("10_x1vug")
+id = 1312
+baseHP = 57
+baseAttack = 80
+baseDefense = 115
+baseSpeed = 95
+baseSpAttack = 50
+baseSpDefense = 80
+types = Array[int]([19, 19])
+catchRate = 90
+expYield = 167
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 10])
+abilities = Array[int]([273, 0, 165])
+categoryName = "Dog"
+speciesName = "Dachsbun"
+cryID = ExtResource("3_qctr5")
+natDexNum = 1312
+height = 0.5
+weight = 14.9
+description = "The pleasant aroma that emanates
+from this Pokémon's body helps
+wheat grow, so Dachsbun has been
+treasured by farming villages."
+bodyColor = 5
+frontNormal = ExtResource("6_38078")
+frontShiny = ExtResource("7_fagkl")
+backNormal = ExtResource("1_h5pdl")
+backShiny = ExtResource("2_0c8t0")
+icon = ExtResource("8_vsxph")
+frontPicYOffset = 6
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_mi72i")]([SubResource("Resource_s60is"), SubResource("Resource_7iog0"), SubResource("Resource_5nk8y"), SubResource("Resource_sqdup"), SubResource("Resource_7gncb"), SubResource("Resource_37ggy"), SubResource("Resource_hi3xd"), SubResource("Resource_7ymt2"), SubResource("Resource_mrrx3"), SubResource("Resource_4joxp"), SubResource("Resource_16rkw"), SubResource("Resource_a0y7k"), SubResource("Resource_86e1p"), SubResource("Resource_8trvl"), SubResource("Resource_icad7")])

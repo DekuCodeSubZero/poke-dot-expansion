@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwayixsnfehvb"]
+
+[ext_resource type="Texture2D" uid="uid://bo144ivk3lw3i" path="res://graphics/pokemon/dhelmise/back.png" id="1_ypn3v"]
+[ext_resource type="Texture2D" uid="uid://ddis8hdfme7q5" path="res://graphics/pokemon/dhelmise/back_shiny.png" id="2_afihf"]
+[ext_resource type="AudioStream" uid="uid://b25p6347037f" path="res://sfx/se/cries/dhelmise.wav" id="3_2dos5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_18kyn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nqwj1"]
+[ext_resource type="Texture2D" uid="uid://cqoafk3bofkjo" path="res://graphics/pokemon/dhelmise/front.png" id="6_cbtkf"]
+[ext_resource type="Texture2D" uid="uid://ch3qob61qgpuw" path="res://graphics/pokemon/dhelmise/front_shiny.png" id="7_xdgnx"]
+[ext_resource type="Texture2D" uid="uid://c42kv6lvn32so" path="res://graphics/pokemon/dhelmise/icon.png" id="8_pjr0e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wmkwe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mjrb1"]
+
+[sub_resource type="Resource" id="Resource_4iru0"]
+script = ExtResource("9_wmkwe")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_gyq1v"]
+script = ExtResource("9_wmkwe")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_7c8gp"]
+script = ExtResource("9_wmkwe")
+nivel = 4
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_rwmcs"]
+script = ExtResource("9_wmkwe")
+nivel = 8
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_ws4tm"]
+script = ExtResource("9_wmkwe")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_jechi"]
+script = ExtResource("9_wmkwe")
+nivel = 16
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_l2eli"]
+script = ExtResource("9_wmkwe")
+nivel = 20
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_u01bk"]
+script = ExtResource("9_wmkwe")
+nivel = 24
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_jblyt"]
+script = ExtResource("9_wmkwe")
+nivel = 28
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_e503m"]
+script = ExtResource("9_wmkwe")
+nivel = 32
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_wedw6"]
+script = ExtResource("9_wmkwe")
+nivel = 36
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_6ssr2"]
+script = ExtResource("9_wmkwe")
+nivel = 40
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_622al"]
+script = ExtResource("9_wmkwe")
+nivel = 44
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_l8hhj"]
+script = ExtResource("9_wmkwe")
+nivel = 48
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_bxsmk"]
+script = ExtResource("9_wmkwe")
+nivel = 52
+moveID = 640
+
+[sub_resource type="Resource" id="Resource_7npf4"]
+script = ExtResource("9_wmkwe")
+nivel = 56
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_lnpy8"]
+script = ExtResource("9_wmkwe")
+nivel = 60
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_8p5em"]
+script = ExtResource("9_wmkwe")
+nivel = 64
+moveID = 438
+
+[resource]
+script = ExtResource("10_mjrb1")
+id = 781
+baseHP = 70
+baseAttack = 131
+baseDefense = 100
+baseSpeed = 40
+baseSpAttack = 86
+baseSpDefense = 90
+types = Array[int]([8, 13])
+catchRate = 25
+expYield = 181
+evYieldAttack = 2
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([200, 0, 0])
+categoryName = "Sea Creeper"
+speciesName = "Dhelmise"
+cryID = ExtResource("3_2dos5")
+natDexNum = 781
+height = 3.9
+weight = 210.0
+description = "The soul of seaweed adrift in the waves
+became reborn as this Pokémon.
+It maintains itself with new infusions of
+seabed detritus and seaweed."
+bodyColor = 3
+frontNormal = ExtResource("6_cbtkf")
+frontShiny = ExtResource("7_xdgnx")
+backNormal = ExtResource("1_ypn3v")
+backShiny = ExtResource("2_afihf")
+icon = ExtResource("8_pjr0e")
+frontPicYOffset = 1
+backPicYOffset = 3
+enemyMonElevation = 2
+levelUpLearnset = Array[ExtResource("9_wmkwe")]([SubResource("Resource_4iru0"), SubResource("Resource_gyq1v"), SubResource("Resource_7c8gp"), SubResource("Resource_rwmcs"), SubResource("Resource_ws4tm"), SubResource("Resource_jechi"), SubResource("Resource_l2eli"), SubResource("Resource_u01bk"), SubResource("Resource_jblyt"), SubResource("Resource_e503m"), SubResource("Resource_wedw6"), SubResource("Resource_6ssr2"), SubResource("Resource_622al"), SubResource("Resource_l8hhj"), SubResource("Resource_bxsmk"), SubResource("Resource_7npf4"), SubResource("Resource_lnpy8"), SubResource("Resource_8p5em")])

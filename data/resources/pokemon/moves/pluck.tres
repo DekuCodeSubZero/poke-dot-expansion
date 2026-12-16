@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dn247tfwom2uk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_bcw5s"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_63vua"]
+
+[sub_resource type="Resource" id="Resource_wfmmx"]
+script = ExtResource("1_bcw5s")
+moveEffect = 34
+
+[resource]
+script = ExtResource("2_63vua")
+id = 365
+moveName = "Pluck"
+description = "Eats the foe's held Berry
+and gains its effect."
+type = 3
+power = 60
+pp = 20
+makesContact = true
+additionalEffects = Array[ExtResource("1_bcw5s")]([SubResource("Resource_wfmmx")])

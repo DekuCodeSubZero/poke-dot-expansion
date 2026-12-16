@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cv3v7hbli5mqq"]
+
+[ext_resource type="Texture2D" uid="uid://dhdf7lbjiqc2v" path="res://graphics/pokemon/xatu/back.png" id="1_bwo00"]
+[ext_resource type="Texture2D" uid="uid://25d0n7n43h7v" path="res://graphics/pokemon/xatu/back_shiny.png" id="2_nuqtl"]
+[ext_resource type="AudioStream" uid="uid://7bjb4eeusjyy" path="res://sfx/se/cries/xatu.wav" id="3_ma582"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3a32k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_don87"]
+[ext_resource type="Texture2D" uid="uid://ctc6lc6avbapk" path="res://graphics/pokemon/xatu/front.png" id="6_hv0vr"]
+[ext_resource type="Texture2D" uid="uid://cc2n2yj6rve6i" path="res://graphics/pokemon/xatu/front_shiny.png" id="7_akbwe"]
+[ext_resource type="Texture2D" uid="uid://cpr53vsuo6630" path="res://graphics/pokemon/xatu/icon.png" id="8_5e27e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2ur5f"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ykuvm"]
+
+[sub_resource type="Resource" id="Resource_o54co"]
+script = ExtResource("9_2ur5f")
+nivel = 0
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_xd7kp"]
+script = ExtResource("9_2ur5f")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_71vxq"]
+script = ExtResource("9_2ur5f")
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_d4pgv"]
+script = ExtResource("9_2ur5f")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_g8vi5"]
+script = ExtResource("9_2ur5f")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_tjic8"]
+script = ExtResource("9_2ur5f")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_ac3ma"]
+script = ExtResource("9_2ur5f")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_7pjvo"]
+script = ExtResource("9_2ur5f")
+nivel = 15
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_djadw"]
+script = ExtResource("9_2ur5f")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_hfc01"]
+script = ExtResource("9_2ur5f")
+nivel = 28
+moveID = 375
+
+[sub_resource type="Resource" id="Resource_gykix"]
+script = ExtResource("9_2ur5f")
+nivel = 34
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_abs02"]
+script = ExtResource("9_2ur5f")
+nivel = 34
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_c8ug7"]
+script = ExtResource("9_2ur5f")
+nivel = 41
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_e5qk1"]
+script = ExtResource("9_2ur5f")
+nivel = 48
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_m588n"]
+script = ExtResource("9_2ur5f")
+nivel = 55
+moveID = 248
+
+[resource]
+script = ExtResource("10_ykuvm")
+id = 178
+baseHP = 65
+baseAttack = 75
+baseDefense = 70
+baseSpeed = 95
+baseSpAttack = 95
+baseSpDefense = 70
+types = Array[int]([15, 3])
+catchRate = 75
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([28, 48, 156])
+categoryName = "Mystic"
+speciesName = "Xatu"
+cryID = ExtResource("3_ma582")
+natDexNum = 178
+height = 1.5
+weight = 15.0
+description = "It has the enigmatic power of foreseeing
+the future. Some people in different lands
+have long believed that Xatu are
+emissaries from another world."
+bodyColor = 3
+frontNormal = ExtResource("6_hv0vr")
+frontShiny = ExtResource("7_akbwe")
+backNormal = ExtResource("1_bwo00")
+backShiny = ExtResource("2_nuqtl")
+icon = ExtResource("8_5e27e")
+levelUpLearnset = Array[ExtResource("9_2ur5f")]([SubResource("Resource_o54co"), SubResource("Resource_xd7kp"), SubResource("Resource_71vxq"), SubResource("Resource_d4pgv"), SubResource("Resource_g8vi5"), SubResource("Resource_tjic8"), SubResource("Resource_ac3ma"), SubResource("Resource_7pjvo"), SubResource("Resource_djadw"), SubResource("Resource_hfc01"), SubResource("Resource_gykix"), SubResource("Resource_abs02"), SubResource("Resource_c8ug7"), SubResource("Resource_e5qk1"), SubResource("Resource_m588n")])

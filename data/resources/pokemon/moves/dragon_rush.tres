@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dw2d0mcuwr70a"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vkdto"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_b1fi3"]
+
+[sub_resource type="Resource" id="Resource_lkmak"]
+script = ExtResource("1_vkdto")
+moveEffect = 9
+chance = 20
+
+[resource]
+script = ExtResource("2_b1fi3")
+id = 407
+moveName = "Dragon Rush"
+description = "Tackles the foe with menace.
+May cause flinching."
+type = 17
+power = 100
+accuracy = 75
+pp = 10
+makesContact = true
+minimizeDoubleDamage = true
+additionalEffects = Array[ExtResource("1_vkdto")]([SubResource("Resource_lkmak")])

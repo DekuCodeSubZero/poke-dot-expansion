@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cmoaah45hocne"]
+
+[ext_resource type="Texture2D" uid="uid://c12lfqp65vh2a" path="res://graphics/pokemon/tentacruel/back.png" id="1_7v83y"]
+[ext_resource type="Texture2D" uid="uid://brsimdm7rppa3" path="res://graphics/pokemon/tentacruel/back_shiny.png" id="2_uqni5"]
+[ext_resource type="AudioStream" uid="uid://b27aryfjhttrh" path="res://sfx/se/cries/tentacruel.wav" id="3_r4trb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x7ubi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7ujd7"]
+[ext_resource type="Texture2D" uid="uid://dgnv7w0ss10nd" path="res://graphics/pokemon/tentacruel/front.png" id="6_6njv0"]
+[ext_resource type="Texture2D" uid="uid://b54l6iqvrahb" path="res://graphics/pokemon/tentacruel/front_shiny.png" id="7_ufhur"]
+[ext_resource type="Texture2D" uid="uid://c6tuk0vmc6r0e" path="res://graphics/pokemon/tentacruel/icon.png" id="8_uif5u"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_83fdm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_khc3o"]
+
+[sub_resource type="Resource" id="Resource_iq14p"]
+script = ExtResource("9_83fdm")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_6kel7"]
+script = ExtResource("9_83fdm")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_cpkrn"]
+script = ExtResource("9_83fdm")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_swmry"]
+script = ExtResource("9_83fdm")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_f5u5l"]
+script = ExtResource("9_83fdm")
+moveID = 513
+
+[sub_resource type="Resource" id="Resource_72llg"]
+script = ExtResource("9_83fdm")
+nivel = 12
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_n8lf5"]
+script = ExtResource("9_83fdm")
+nivel = 16
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_wv2bk"]
+script = ExtResource("9_83fdm")
+nivel = 20
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_3t1fp"]
+script = ExtResource("9_83fdm")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_yx3sq"]
+script = ExtResource("9_83fdm")
+nivel = 28
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_ll74p"]
+script = ExtResource("9_83fdm")
+nivel = 34
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_g4opi"]
+script = ExtResource("9_83fdm")
+nivel = 40
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_4f4co"]
+script = ExtResource("9_83fdm")
+nivel = 46
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_pqyet"]
+script = ExtResource("9_83fdm")
+nivel = 52
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_ddvb2"]
+script = ExtResource("9_83fdm")
+nivel = 58
+moveID = 56
+
+[resource]
+script = ExtResource("10_khc3o")
+id = 73
+baseHP = 80
+baseAttack = 70
+baseDefense = 65
+baseSpeed = 100
+baseSpDefense = 120
+types = Array[int]([12, 4])
+catchRate = 60
+evYieldSpDefense = 2
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([29, 64, 44])
+categoryName = "Jellyfish"
+speciesName = "Tentacruel"
+cryID = ExtResource("3_r4trb")
+natDexNum = 73
+height = 1.6
+weight = 55.0
+description = "It lives in complex rock formations on
+the ocean floor and traps prey using its
+80 tentacles. Its red orbs glow when it
+grows excited or agitated."
+bodyColor = 1
+frontNormal = ExtResource("6_6njv0")
+frontShiny = ExtResource("7_ufhur")
+backNormal = ExtResource("1_7v83y")
+backShiny = ExtResource("2_uqni5")
+icon = ExtResource("8_uif5u")
+frontPicYOffset = 4
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_83fdm")]([SubResource("Resource_iq14p"), SubResource("Resource_6kel7"), SubResource("Resource_cpkrn"), SubResource("Resource_swmry"), SubResource("Resource_f5u5l"), SubResource("Resource_72llg"), SubResource("Resource_n8lf5"), SubResource("Resource_wv2bk"), SubResource("Resource_3t1fp"), SubResource("Resource_yx3sq"), SubResource("Resource_ll74p"), SubResource("Resource_g4opi"), SubResource("Resource_4f4co"), SubResource("Resource_pqyet"), SubResource("Resource_ddvb2")])

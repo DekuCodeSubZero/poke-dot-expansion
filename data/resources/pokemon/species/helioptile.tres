@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cf1qo7apuepmj"]
+
+[ext_resource type="Texture2D" uid="uid://cxh8yv55a4v7t" path="res://graphics/pokemon/helioptile/back.png" id="1_l1frj"]
+[ext_resource type="Texture2D" uid="uid://bpu6xjm11fapj" path="res://graphics/pokemon/helioptile/back_shiny.png" id="2_amb1q"]
+[ext_resource type="AudioStream" uid="uid://be5bqq5atpt8w" path="res://sfx/se/cries/helioptile.wav" id="3_jpchg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m7gc4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_od1hs"]
+[ext_resource type="Texture2D" uid="uid://c86ikdko6xdxt" path="res://graphics/pokemon/helioptile/front.png" id="6_2g88o"]
+[ext_resource type="Texture2D" uid="uid://dfgm5dmrva10p" path="res://graphics/pokemon/helioptile/front_shiny.png" id="7_5ojrq"]
+[ext_resource type="Texture2D" uid="uid://bsasdhys5sxcr" path="res://graphics/pokemon/helioptile/icon.png" id="8_6yr0d"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_aaiqt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_esyuf"]
+
+[sub_resource type="Resource" id="Resource_h6f2g"]
+script = ExtResource("4_m7gc4")
+metodo = 3
+param = 216
+especieDestino = 695
+
+[sub_resource type="Resource" id="Resource_ayre7"]
+script = ExtResource("9_aaiqt")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_66rq1"]
+script = ExtResource("9_aaiqt")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_kgv6f"]
+script = ExtResource("9_aaiqt")
+nivel = 4
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_hcdo7"]
+script = ExtResource("9_aaiqt")
+nivel = 8
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_n46vj"]
+script = ExtResource("9_aaiqt")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_1fdy2"]
+script = ExtResource("9_aaiqt")
+nivel = 16
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_dipwc"]
+script = ExtResource("9_aaiqt")
+nivel = 20
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_176uq"]
+script = ExtResource("9_aaiqt")
+nivel = 24
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_lj548"]
+script = ExtResource("9_aaiqt")
+nivel = 28
+moveID = 570
+
+[sub_resource type="Resource" id="Resource_qwjto"]
+script = ExtResource("9_aaiqt")
+nivel = 32
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_ujwa7"]
+script = ExtResource("9_aaiqt")
+nivel = 36
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_e87ur"]
+script = ExtResource("9_aaiqt")
+nivel = 40
+moveID = 582
+
+[sub_resource type="Resource" id="Resource_5lssy"]
+script = ExtResource("9_aaiqt")
+nivel = 44
+moveID = 87
+
+[resource]
+script = ExtResource("10_esyuf")
+id = 694
+baseHP = 44
+baseAttack = 38
+baseDefense = 33
+baseSpeed = 70
+baseSpAttack = 61
+baseSpDefense = 43
+types = Array[int]([14, 1])
+catchRate = 190
+expYield = 58
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([87, 8, 94])
+categoryName = "Generator"
+speciesName = "Helioptile"
+cryID = ExtResource("3_jpchg")
+natDexNum = 694
+height = 0.5
+weight = 6.0
+description = "They make their home in deserts.
+They can generate their own energy from
+basking in the sun, so eating food is not
+a requirement."
+bodyColor = 2
+frontNormal = ExtResource("6_2g88o")
+frontShiny = ExtResource("7_5ojrq")
+backNormal = ExtResource("1_l1frj")
+backShiny = ExtResource("2_amb1q")
+icon = ExtResource("8_6yr0d")
+frontPicYOffset = 13
+backPicYOffset = 11
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_aaiqt")]([SubResource("Resource_ayre7"), SubResource("Resource_66rq1"), SubResource("Resource_kgv6f"), SubResource("Resource_hcdo7"), SubResource("Resource_n46vj"), SubResource("Resource_1fdy2"), SubResource("Resource_dipwc"), SubResource("Resource_176uq"), SubResource("Resource_lj548"), SubResource("Resource_qwjto"), SubResource("Resource_ujwa7"), SubResource("Resource_e87ur"), SubResource("Resource_5lssy")])
+evolutions = Array[ExtResource("4_m7gc4")]([SubResource("Resource_h6f2g")])

@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dw22qa8uq1kdn"]
+
+[ext_resource type="Texture2D" uid="uid://cchco2kl5248o" path="res://graphics/pokemon/skeledirge/back.png" id="1_a51w0"]
+[ext_resource type="Texture2D" uid="uid://xrh20k423mbb" path="res://graphics/pokemon/skeledirge/back_shiny.png" id="2_pmvs8"]
+[ext_resource type="AudioStream" uid="uid://bsd6dk5fimj28" path="res://sfx/se/cries/skeledirge.wav" id="3_okv4u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0wirv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ybsbn"]
+[ext_resource type="Texture2D" uid="uid://bnvvywaruh5js" path="res://graphics/pokemon/skeledirge/front.png" id="6_v77mc"]
+[ext_resource type="Texture2D" uid="uid://cwafaa77c5kww" path="res://graphics/pokemon/skeledirge/front_shiny.png" id="7_dmaic"]
+[ext_resource type="Texture2D" uid="uid://cjkc1deq2b5v1" path="res://graphics/pokemon/skeledirge/icon.png" id="8_pmqux"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mxa8c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y8gvs"]
+
+[sub_resource type="Resource" id="Resource_sq3l5"]
+script = ExtResource("9_mxa8c")
+nivel = 0
+moveID = 799
+
+[sub_resource type="Resource" id="Resource_hsxk8"]
+script = ExtResource("9_mxa8c")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_16klb"]
+script = ExtResource("9_mxa8c")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_01og2"]
+script = ExtResource("9_mxa8c")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_tfiul"]
+script = ExtResource("9_mxa8c")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x7h5m"]
+script = ExtResource("9_mxa8c")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vqvlm"]
+script = ExtResource("9_mxa8c")
+nivel = 7
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_3r8e3"]
+script = ExtResource("9_mxa8c")
+nivel = 10
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_qdgsv"]
+script = ExtResource("9_mxa8c")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ru1hl"]
+script = ExtResource("9_mxa8c")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_lqliq"]
+script = ExtResource("9_mxa8c")
+nivel = 17
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_o0jcd"]
+script = ExtResource("9_mxa8c")
+nivel = 24
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_tmxcv"]
+script = ExtResource("9_mxa8c")
+nivel = 28
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_xghii"]
+script = ExtResource("9_mxa8c")
+nivel = 32
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_w07wg"]
+script = ExtResource("9_mxa8c")
+nivel = 38
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_stov2"]
+script = ExtResource("9_mxa8c")
+nivel = 42
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_2d5og"]
+script = ExtResource("9_mxa8c")
+nivel = 47
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_ms263"]
+script = ExtResource("9_mxa8c")
+nivel = 47
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_pbg32"]
+script = ExtResource("9_mxa8c")
+nivel = 58
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_tfmp7"]
+script = ExtResource("9_mxa8c")
+nivel = 64
+moveID = 315
+
+[resource]
+script = ExtResource("10_y8gvs")
+id = 1294
+baseHP = 104
+baseAttack = 75
+baseDefense = 100
+baseSpeed = 66
+baseSpAttack = 110
+baseSpDefense = 75
+types = Array[int]([11, 8])
+catchRate = 45
+expYield = 265
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 109])
+categoryName = "Singer"
+speciesName = "Skeledirge"
+cryID = ExtResource("3_okv4u")
+natDexNum = 1294
+height = 1.6
+weight = 326.5
+description = "Skeledirge's gentle singing
+soothes the souls of all that hear it. It
+burns its enemies to a crisp with
+flames of over 5,400 degrees Fahrenheit."
+frontNormal = ExtResource("6_v77mc")
+frontShiny = ExtResource("7_dmaic")
+backNormal = ExtResource("1_a51w0")
+backShiny = ExtResource("2_pmvs8")
+icon = ExtResource("8_pmqux")
+frontPicYOffset = 5
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_mxa8c")]([SubResource("Resource_sq3l5"), SubResource("Resource_hsxk8"), SubResource("Resource_16klb"), SubResource("Resource_01og2"), SubResource("Resource_tfiul"), SubResource("Resource_x7h5m"), SubResource("Resource_vqvlm"), SubResource("Resource_3r8e3"), SubResource("Resource_qdgsv"), SubResource("Resource_ru1hl"), SubResource("Resource_lqliq"), SubResource("Resource_o0jcd"), SubResource("Resource_tmxcv"), SubResource("Resource_xghii"), SubResource("Resource_w07wg"), SubResource("Resource_stov2"), SubResource("Resource_2d5og"), SubResource("Resource_ms263"), SubResource("Resource_pbg32"), SubResource("Resource_tfmp7")])

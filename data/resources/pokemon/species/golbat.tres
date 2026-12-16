@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsih6crc037w0"]
+
+[ext_resource type="Texture2D" uid="uid://dnnlfqw6uv8n6" path="res://graphics/pokemon/golbat/back.png" id="1_mfen7"]
+[ext_resource type="Texture2D" uid="uid://tnumpthqt8lp" path="res://graphics/pokemon/golbat/back_shiny.png" id="2_oqrsr"]
+[ext_resource type="AudioStream" uid="uid://r8qaqhrf8mjo" path="res://sfx/se/cries/golbat.wav" id="3_al72g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_efeig"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0npbk"]
+[ext_resource type="Texture2D" uid="uid://dolpufbls0pql" path="res://graphics/pokemon/golbat/front.png" id="6_qoida"]
+[ext_resource type="Texture2D" uid="uid://bp2m3nwsqyjr7" path="res://graphics/pokemon/golbat/front_shiny.png" id="7_w067v"]
+[ext_resource type="Texture2D" uid="uid://6rilygpkwag2" path="res://graphics/pokemon/golbat/icon.png" id="8_7ctoo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e27co"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s3are"]
+
+[sub_resource type="Resource" id="Resource_quey0"]
+script = ExtResource("4_efeig")
+metodo = 1
+especieDestino = 169
+
+[sub_resource type="Resource" id="Resource_sraau"]
+script = ExtResource("9_e27co")
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_vluu5"]
+script = ExtResource("9_e27co")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_1cjsu"]
+script = ExtResource("9_e27co")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_apxwp"]
+script = ExtResource("9_e27co")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_wj2f1"]
+script = ExtResource("9_e27co")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_4ru3c"]
+script = ExtResource("9_e27co")
+nivel = 15
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_lmmej"]
+script = ExtResource("9_e27co")
+nivel = 20
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_c3blm"]
+script = ExtResource("9_e27co")
+nivel = 27
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_ssvwv"]
+script = ExtResource("9_e27co")
+nivel = 34
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_864sa"]
+script = ExtResource("9_e27co")
+nivel = 41
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_yrhkg"]
+script = ExtResource("9_e27co")
+nivel = 48
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_sm6nm"]
+script = ExtResource("9_e27co")
+nivel = 55
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_7ivha"]
+script = ExtResource("9_e27co")
+nivel = 62
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_w31jd"]
+script = ExtResource("9_e27co")
+nivel = 69
+moveID = 141
+
+[resource]
+script = ExtResource("10_s3are")
+id = 42
+baseHP = 75
+baseAttack = 80
+baseDefense = 70
+baseSpeed = 90
+baseSpDefense = 75
+types = Array[int]([4, 3])
+catchRate = 90
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([39, 0, 151])
+categoryName = "Bat"
+speciesName = "Golbat"
+cryID = ExtResource("3_al72g")
+natDexNum = 42
+height = 1.6
+weight = 55.0
+description = "Its fangs easily puncture even thick
+animal hide. It loves to feast on the blood
+of people and Pokémon. It flits about in
+darkness and strikes from behind."
+bodyColor = 6
+frontNormal = ExtResource("6_qoida")
+frontShiny = ExtResource("7_w067v")
+backNormal = ExtResource("1_mfen7")
+backShiny = ExtResource("2_oqrsr")
+icon = ExtResource("8_7ctoo")
+levelUpLearnset = Array[ExtResource("9_e27co")]([SubResource("Resource_sraau"), SubResource("Resource_vluu5"), SubResource("Resource_1cjsu"), SubResource("Resource_apxwp"), SubResource("Resource_wj2f1"), SubResource("Resource_4ru3c"), SubResource("Resource_lmmej"), SubResource("Resource_c3blm"), SubResource("Resource_ssvwv"), SubResource("Resource_864sa"), SubResource("Resource_yrhkg"), SubResource("Resource_sm6nm"), SubResource("Resource_7ivha"), SubResource("Resource_w31jd")])
+evolutions = Array[ExtResource("4_efeig")]([SubResource("Resource_quey0")])

@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqwomw46pg2xu"]
+
+[ext_resource type="Texture2D" uid="uid://d26bmcinpb0pi" path="res://graphics/pokemon/rookidee/back.png" id="1_ap8oy"]
+[ext_resource type="Texture2D" uid="uid://dmupkxo31brw4" path="res://graphics/pokemon/rookidee/back_shiny.png" id="2_phvce"]
+[ext_resource type="AudioStream" uid="uid://4eifwanl8ft0" path="res://sfx/se/cries/rookidee.wav" id="3_kk0oe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ao7jc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qr37b"]
+[ext_resource type="Texture2D" uid="uid://b6di8ubtyjft3" path="res://graphics/pokemon/rookidee/front.png" id="6_v2uhq"]
+[ext_resource type="Texture2D" uid="uid://ccruejqys4c6" path="res://graphics/pokemon/rookidee/front_shiny.png" id="7_cwff3"]
+[ext_resource type="Texture2D" uid="uid://bikifluc5mpp1" path="res://graphics/pokemon/rookidee/icon.png" id="8_lj8q6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yohf4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fex8r"]
+
+[sub_resource type="Resource" id="Resource_v0nih"]
+script = ExtResource("4_ao7jc")
+metodo = 1
+param = 18
+especieDestino = 822
+
+[sub_resource type="Resource" id="Resource_4um18"]
+script = ExtResource("9_yohf4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_8shv7"]
+script = ExtResource("9_yohf4")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_wr58q"]
+script = ExtResource("9_yohf4")
+nivel = 4
+moveID = 644
+
+[sub_resource type="Resource" id="Resource_i3bxw"]
+script = ExtResource("9_yohf4")
+nivel = 8
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_ty82h"]
+script = ExtResource("9_yohf4")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_s377t"]
+script = ExtResource("9_yohf4")
+nivel = 16
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_dycqh"]
+script = ExtResource("9_yohf4")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_uou7h"]
+script = ExtResource("9_yohf4")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_s1ayu"]
+script = ExtResource("9_yohf4")
+nivel = 28
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_6jenp"]
+script = ExtResource("9_yohf4")
+nivel = 32
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_cs07w"]
+script = ExtResource("9_yohf4")
+nivel = 36
+moveID = 413
+
+[resource]
+script = ExtResource("10_fex8r")
+id = 821
+baseHP = 38
+baseAttack = 47
+baseDefense = 35
+baseSpeed = 57
+baseSpAttack = 33
+baseSpDefense = 35
+types = Array[int]([3, 3])
+expYield = 49
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 127, 145])
+categoryName = "Tiny Bird"
+speciesName = "Rookidee"
+cryID = ExtResource("3_kk0oe")
+natDexNum = 821
+height = 0.2
+weight = 1.8
+description = "It will bravely challenge any opponent,
+no matter how powerful. This Pokémon
+benefits from every battle--even a
+defeat increases its strength a bit."
+bodyColor = 1
+frontNormal = ExtResource("6_v2uhq")
+frontShiny = ExtResource("7_cwff3")
+backNormal = ExtResource("1_ap8oy")
+backShiny = ExtResource("2_phvce")
+icon = ExtResource("8_lj8q6")
+frontPicYOffset = 16
+backPicYOffset = 17
+levelUpLearnset = Array[ExtResource("9_yohf4")]([SubResource("Resource_4um18"), SubResource("Resource_8shv7"), SubResource("Resource_wr58q"), SubResource("Resource_i3bxw"), SubResource("Resource_ty82h"), SubResource("Resource_s377t"), SubResource("Resource_dycqh"), SubResource("Resource_uou7h"), SubResource("Resource_s1ayu"), SubResource("Resource_6jenp"), SubResource("Resource_cs07w")])
+evolutions = Array[ExtResource("4_ao7jc")]([SubResource("Resource_v0nih")])

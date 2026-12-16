@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://osm6abv7t15t"]
+
+[ext_resource type="Texture2D" uid="uid://b6hntx8w5ua3h" path="res://graphics/pokemon/coalossal/gmax/back.png" id="1_4ugs3"]
+[ext_resource type="Texture2D" uid="uid://co8c2mmj4g7g3" path="res://graphics/pokemon/coalossal/gmax/back_shiny.png" id="2_pya1j"]
+[ext_resource type="AudioStream" uid="uid://ccbru87sg8k7a" path="res://sfx/se/cries/coalossal.wav" id="3_57erq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kg1m0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nhf2t"]
+[ext_resource type="Texture2D" uid="uid://bqbjpx5dxevhq" path="res://graphics/pokemon/coalossal/gmax/front.png" id="6_ljyey"]
+[ext_resource type="Texture2D" uid="uid://r587jmgnbfg5" path="res://graphics/pokemon/coalossal/gmax/front_shiny.png" id="7_jyxo0"]
+[ext_resource type="Texture2D" uid="uid://lpgar7j647a8" path="res://graphics/pokemon/coalossal/gmax/icon.png" id="8_6ppeh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ukm8g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_d41pr"]
+
+[sub_resource type="Resource" id="Resource_wat1q"]
+script = ExtResource("5_nhf2t")
+metodo = 20
+especieDestino = 1509
+
+[sub_resource type="Resource" id="Resource_jftan"]
+script = ExtResource("5_nhf2t")
+metodo = 5
+especieDestino = 839
+
+[sub_resource type="Resource" id="Resource_17fi2"]
+script = ExtResource("5_nhf2t")
+metodo = 7
+especieDestino = 839
+
+[sub_resource type="Resource" id="Resource_vgs05"]
+script = ExtResource("9_ukm8g")
+nivel = 0
+moveID = 695
+
+[sub_resource type="Resource" id="Resource_2n4qv"]
+script = ExtResource("9_ukm8g")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ejwqk"]
+script = ExtResource("9_ukm8g")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_ysgfq"]
+script = ExtResource("9_ukm8g")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_6jq8t"]
+script = ExtResource("9_ukm8g")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_pnnxw"]
+script = ExtResource("9_ukm8g")
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_eyitf"]
+script = ExtResource("9_ukm8g")
+nivel = 15
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_phoxq"]
+script = ExtResource("9_ukm8g")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_lpr8y"]
+script = ExtResource("9_ukm8g")
+nivel = 27
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_ruaji"]
+script = ExtResource("9_ukm8g")
+nivel = 37
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_2ih7u"]
+script = ExtResource("9_ukm8g")
+nivel = 45
+moveID = 535
+
+[sub_resource type="Resource" id="Resource_o2qp0"]
+script = ExtResource("9_ukm8g")
+nivel = 54
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_ttxqo"]
+script = ExtResource("9_ukm8g")
+nivel = 63
+moveID = 444
+
+[resource]
+script = ExtResource("10_d41pr")
+id = 1509
+baseHP = 110
+baseAttack = 80
+baseDefense = 120
+baseSpeed = 30
+baseSpAttack = 80
+baseSpDefense = 90
+types = Array[int]([6, 11])
+catchRate = 45
+expYield = 255
+evYieldDefense = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([243, 49, 18])
+categoryName = "Coal"
+speciesName = "Coalossal"
+cryID = ExtResource("3_57erq")
+natDexNum = 839
+height = 42.0
+description = "Its body is a colossal stove. With
+Gigantamax energy stoking the fire,
+this Pokémon's flame burns hotter
+than 3,600 degrees Fahrenheit."
+bodyColor = 4
+frontNormal = ExtResource("6_ljyey")
+frontShiny = ExtResource("7_jyxo0")
+backNormal = ExtResource("1_4ugs3")
+backShiny = ExtResource("2_pya1j")
+icon = ExtResource("8_6ppeh")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_ukm8g")]([SubResource("Resource_vgs05"), SubResource("Resource_2n4qv"), SubResource("Resource_ejwqk"), SubResource("Resource_ysgfq"), SubResource("Resource_6jq8t"), SubResource("Resource_pnnxw"), SubResource("Resource_eyitf"), SubResource("Resource_phoxq"), SubResource("Resource_lpr8y"), SubResource("Resource_ruaji"), SubResource("Resource_2ih7u"), SubResource("Resource_o2qp0"), SubResource("Resource_ttxqo")])
+formSpeciesIDTable = Array[int]([839, 1509])
+formChangeTable = Array[ExtResource("5_nhf2t")]([SubResource("Resource_wat1q"), SubResource("Resource_jftan"), SubResource("Resource_17fi2")])
+isGigantamax = true

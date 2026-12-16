@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ciix1t86gn7yx"]
+
+[ext_resource type="Texture2D" uid="uid://rmj70yavbdnp" path="res://graphics/pokemon/sinistcha/back.png" id="1_rp5pi"]
+[ext_resource type="Texture2D" uid="uid://cq1pjli6jxr0n" path="res://graphics/pokemon/sinistcha/back_shiny.png" id="2_pagfq"]
+[ext_resource type="AudioStream" uid="uid://b2vbmhhag88cm" path="res://sfx/se/cries/sinistcha.wav" id="3_2hvjx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gs7mi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mhgo1"]
+[ext_resource type="Texture2D" uid="uid://qb106crf86b6" path="res://graphics/pokemon/sinistcha/front.png" id="6_tnpji"]
+[ext_resource type="Texture2D" uid="uid://dhfydevye8jhm" path="res://graphics/pokemon/sinistcha/front_shiny.png" id="7_kwxpg"]
+[ext_resource type="Texture2D" uid="uid://b2jnyfc2lsmj" path="res://graphics/pokemon/sinistcha/icon.png" id="8_181h2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_u35qh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tr5us"]
+
+[sub_resource type="Resource" id="Resource_dfyq8"]
+script = ExtResource("9_u35qh")
+nivel = 0
+moveID = 830
+
+[sub_resource type="Resource" id="Resource_66byt"]
+script = ExtResource("9_u35qh")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_ql5p7"]
+script = ExtResource("9_u35qh")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_yhlta"]
+script = ExtResource("9_u35qh")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_m6a3h"]
+script = ExtResource("9_u35qh")
+nivel = 6
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_nxkrm"]
+script = ExtResource("9_u35qh")
+nivel = 12
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_mxlin"]
+script = ExtResource("9_u35qh")
+nivel = 18
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_intii"]
+script = ExtResource("9_u35qh")
+nivel = 24
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_v6lx3"]
+script = ExtResource("9_u35qh")
+nivel = 30
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_8w18s"]
+script = ExtResource("9_u35qh")
+nivel = 36
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_sue55"]
+script = ExtResource("9_u35qh")
+nivel = 42
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_eqsgs"]
+script = ExtResource("9_u35qh")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_p8tmg"]
+script = ExtResource("9_u35qh")
+nivel = 54
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_cpud2"]
+script = ExtResource("9_u35qh")
+nivel = 60
+moveID = 437
+
+[resource]
+script = ExtResource("10_tr5us")
+id = 1411
+baseHP = 71
+baseAttack = 60
+baseDefense = 106
+baseSpeed = 70
+baseSpAttack = 121
+baseSpDefense = 80
+types = Array[int]([13, 8])
+catchRate = 60
+expYield = 178
+evYieldSpAttack = 2
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([299, 0, 85])
+categoryName = "Matcha"
+speciesName = "Sinistcha"
+cryID = ExtResource("3_2hvjx")
+natDexNum = 1411
+height = 0.2
+weight = 2.2
+description = "It pretends to be tea, trying to fool
+people into drinking it so it can
+drain their life-force. Its ruse is
+generally unsuccessful."
+bodyColor = 3
+frontNormal = ExtResource("6_tnpji")
+frontShiny = ExtResource("7_kwxpg")
+backNormal = ExtResource("1_rp5pi")
+backShiny = ExtResource("2_pagfq")
+icon = ExtResource("8_181h2")
+frontPicYOffset = 5
+backPicYOffset = 1
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_u35qh")]([SubResource("Resource_dfyq8"), SubResource("Resource_66byt"), SubResource("Resource_ql5p7"), SubResource("Resource_yhlta"), SubResource("Resource_m6a3h"), SubResource("Resource_nxkrm"), SubResource("Resource_mxlin"), SubResource("Resource_intii"), SubResource("Resource_v6lx3"), SubResource("Resource_8w18s"), SubResource("Resource_sue55"), SubResource("Resource_eqsgs"), SubResource("Resource_p8tmg"), SubResource("Resource_cpud2")])
+formSpeciesIDTable = Array[int]([1411, 1412])

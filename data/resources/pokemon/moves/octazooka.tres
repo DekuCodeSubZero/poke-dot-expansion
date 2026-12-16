@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d2brcwo8ir7e"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hn8po"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_sh200"]
+
+[sub_resource type="Resource" id="Resource_qb2tr"]
+script = ExtResource("1_hn8po")
+moveEffect = 16
+chance = 50
+stageAccuracy = -1
+
+[resource]
+script = ExtResource("2_sh200")
+id = 190
+moveName = "Octazooka"
+description = "Fires a lump of ink to
+damage. May lower accuracy."
+type = 12
+category = 2
+power = 65
+accuracy = 85
+pp = 10
+ballisticMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_hn8po")]([SubResource("Resource_qb2tr")])

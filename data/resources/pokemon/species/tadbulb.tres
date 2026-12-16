@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcfl2ulwi482n"]
+
+[ext_resource type="Texture2D" uid="uid://b2duthy44xkb2" path="res://graphics/pokemon/tadbulb/back.png" id="1_7itdx"]
+[ext_resource type="Texture2D" uid="uid://ba57vv5xxotav" path="res://graphics/pokemon/tadbulb/back_shiny.png" id="2_t6ka7"]
+[ext_resource type="AudioStream" uid="uid://55l3eywo5wwg" path="res://sfx/se/cries/tadbulb.wav" id="3_nk1mt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ng4jd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mfxx4"]
+[ext_resource type="Texture2D" uid="uid://dfxlikw6c7omo" path="res://graphics/pokemon/tadbulb/front.png" id="6_d6hkm"]
+[ext_resource type="Texture2D" uid="uid://bhr1uq31fbo7u" path="res://graphics/pokemon/tadbulb/front_shiny.png" id="7_s8vnr"]
+[ext_resource type="Texture2D" uid="uid://46ydtf2j8oxo" path="res://graphics/pokemon/tadbulb/icon.png" id="8_0ner7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yfgp5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yi2nf"]
+
+[sub_resource type="Resource" id="Resource_20gsu"]
+script = ExtResource("4_ng4jd")
+metodo = 3
+param = 213
+especieDestino = 1327
+
+[sub_resource type="Resource" id="Resource_1f74x"]
+script = ExtResource("9_yfgp5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x3mkm"]
+script = ExtResource("9_yfgp5")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_qsu02"]
+script = ExtResource("9_yfgp5")
+nivel = 7
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_hwtbu"]
+script = ExtResource("9_yfgp5")
+nivel = 11
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_qnw4e"]
+script = ExtResource("9_yfgp5")
+nivel = 17
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_oipn4"]
+script = ExtResource("9_yfgp5")
+nivel = 21
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_j8bjf"]
+script = ExtResource("9_yfgp5")
+nivel = 24
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_2fvsp"]
+script = ExtResource("9_yfgp5")
+nivel = 25
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_2741e"]
+script = ExtResource("9_yfgp5")
+nivel = 32
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_0ke36"]
+script = ExtResource("9_yfgp5")
+nivel = 36
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_f2g1p"]
+script = ExtResource("9_yfgp5")
+nivel = 40
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_th88r"]
+script = ExtResource("9_yfgp5")
+nivel = 45
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_sk7tq"]
+script = ExtResource("9_yfgp5")
+nivel = 50
+moveID = 192
+
+[resource]
+script = ExtResource("10_yi2nf")
+id = 1326
+baseHP = 61
+baseAttack = 31
+baseDefense = 41
+baseSpeed = 45
+baseSpAttack = 59
+baseSpDefense = 35
+types = Array[int]([14, 14])
+catchRate = 190
+expYield = 54
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([20, 9, 6])
+categoryName = "EleTadpole"
+speciesName = "Tadbulb"
+cryID = ExtResource("3_nk1mt")
+natDexNum = 1326
+height = 0.3
+weight = 0.4
+description = "Tadbulb shakes its tail to
+generate electricity. If it senses danger,
+it will make its head blink on and off
+to alert its allies."
+bodyColor = 2
+frontNormal = ExtResource("6_d6hkm")
+frontShiny = ExtResource("7_s8vnr")
+backNormal = ExtResource("1_7itdx")
+backShiny = ExtResource("2_t6ka7")
+icon = ExtResource("8_0ner7")
+frontPicYOffset = 4
+backPicYOffset = 8
+enemyMonElevation = 12
+levelUpLearnset = Array[ExtResource("9_yfgp5")]([SubResource("Resource_1f74x"), SubResource("Resource_x3mkm"), SubResource("Resource_qsu02"), SubResource("Resource_hwtbu"), SubResource("Resource_qnw4e"), SubResource("Resource_oipn4"), SubResource("Resource_j8bjf"), SubResource("Resource_2fvsp"), SubResource("Resource_2741e"), SubResource("Resource_0ke36"), SubResource("Resource_f2g1p"), SubResource("Resource_th88r"), SubResource("Resource_sk7tq")])
+evolutions = Array[ExtResource("4_ng4jd")]([SubResource("Resource_20gsu")])

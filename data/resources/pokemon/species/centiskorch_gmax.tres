@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6tvpd2u8fn2v"]
+
+[ext_resource type="Texture2D" uid="uid://ctwqvxvb2w8le" path="res://graphics/pokemon/centiskorch/gmax/back.png" id="1_mgear"]
+[ext_resource type="Texture2D" uid="uid://ij5l01l3mymp" path="res://graphics/pokemon/centiskorch/gmax/back_shiny.png" id="2_8nsj1"]
+[ext_resource type="AudioStream" uid="uid://bqbliw0fb6224" path="res://sfx/se/cries/centiskorch.wav" id="3_clyiy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xhe3s"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lmhwj"]
+[ext_resource type="Texture2D" uid="uid://qknk2ui20r5r" path="res://graphics/pokemon/centiskorch/gmax/front.png" id="6_7agge"]
+[ext_resource type="Texture2D" uid="uid://l34ttasruqbb" path="res://graphics/pokemon/centiskorch/gmax/front_shiny.png" id="7_q46o1"]
+[ext_resource type="Texture2D" uid="uid://sqvlmpxnruj0" path="res://graphics/pokemon/centiskorch/gmax/icon.png" id="8_r1im2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_07b7a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o53rv"]
+
+[sub_resource type="Resource" id="Resource_nis2q"]
+script = ExtResource("5_lmhwj")
+metodo = 20
+especieDestino = 1515
+
+[sub_resource type="Resource" id="Resource_yi2c7"]
+script = ExtResource("5_lmhwj")
+metodo = 5
+especieDestino = 851
+
+[sub_resource type="Resource" id="Resource_gowrh"]
+script = ExtResource("5_lmhwj")
+metodo = 7
+especieDestino = 851
+
+[sub_resource type="Resource" id="Resource_w85ko"]
+script = ExtResource("9_07b7a")
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_idl4l"]
+script = ExtResource("9_07b7a")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_7ey1s"]
+script = ExtResource("9_07b7a")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_5laas"]
+script = ExtResource("9_07b7a")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_vapnc"]
+script = ExtResource("9_07b7a")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_mgbjk"]
+script = ExtResource("9_07b7a")
+nivel = 15
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_fgxgu"]
+script = ExtResource("9_07b7a")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_xlucp"]
+script = ExtResource("9_07b7a")
+nivel = 25
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_grxo5"]
+script = ExtResource("9_07b7a")
+nivel = 32
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_gmqi7"]
+script = ExtResource("9_07b7a")
+nivel = 39
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_fs445"]
+script = ExtResource("9_07b7a")
+nivel = 46
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ocxlh"]
+script = ExtResource("9_07b7a")
+nivel = 53
+moveID = 643
+
+[sub_resource type="Resource" id="Resource_mqlyd"]
+script = ExtResource("9_07b7a")
+nivel = 60
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_tw2b7"]
+script = ExtResource("9_07b7a")
+nivel = 67
+moveID = 645
+
+[resource]
+script = ExtResource("10_o53rv")
+id = 1515
+baseHP = 100
+baseAttack = 115
+baseDefense = 65
+baseSpeed = 65
+baseSpAttack = 90
+baseSpDefense = 90
+types = Array[int]([11, 7])
+catchRate = 75
+expYield = 184
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([18, 73, 49])
+categoryName = "Radiator"
+speciesName = "Centiskorch"
+cryID = ExtResource("3_clyiy")
+natDexNum = 851
+height = 75.0
+description = "The heat that comes off a
+Gigantamax Centiskorch may
+destabilize air currents. Sometimes
+it can even cause storms."
+frontNormal = ExtResource("6_7agge")
+frontShiny = ExtResource("7_q46o1")
+backNormal = ExtResource("1_mgear")
+backShiny = ExtResource("2_8nsj1")
+icon = ExtResource("8_r1im2")
+frontPicYOffset = 5
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_07b7a")]([SubResource("Resource_w85ko"), SubResource("Resource_idl4l"), SubResource("Resource_7ey1s"), SubResource("Resource_5laas"), SubResource("Resource_vapnc"), SubResource("Resource_mgbjk"), SubResource("Resource_fgxgu"), SubResource("Resource_xlucp"), SubResource("Resource_grxo5"), SubResource("Resource_gmqi7"), SubResource("Resource_fs445"), SubResource("Resource_ocxlh"), SubResource("Resource_mqlyd"), SubResource("Resource_tw2b7")])
+formSpeciesIDTable = Array[int]([851, 1515])
+formChangeTable = Array[ExtResource("5_lmhwj")]([SubResource("Resource_nis2q"), SubResource("Resource_yi2c7"), SubResource("Resource_gowrh")])
+isGigantamax = true

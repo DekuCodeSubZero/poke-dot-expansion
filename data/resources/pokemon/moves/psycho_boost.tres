@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dsq1w7dsrs2cg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_t7217"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_csm1r"]
+
+[sub_resource type="Resource" id="Resource_v6uf5"]
+script = ExtResource("1_t7217")
+moveEffect = 16
+selfTarget = true
+stageSpAtk = -2
+
+[resource]
+script = ExtResource("2_csm1r")
+id = 354
+moveName = "Psycho Boost"
+description = "Allows a full-power attack,
+but harshly lowers Sp. Atk."
+type = 15
+category = 2
+power = 140
+accuracy = 90
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_t7217")]([SubResource("Resource_v6uf5")])

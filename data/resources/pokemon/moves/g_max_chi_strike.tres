@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cayij2wfi13su"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hgwvi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bvh6c"]
+
+[sub_resource type="Resource" id="Resource_7j73r"]
+script = ExtResource("1_hgwvi")
+moveEffect = 160
+selfTarget = true
+onSide = true
+
+[resource]
+script = ExtResource("2_bvh6c")
+id = 908
+moveName = "G-Max Chi Strike"
+description = "G-Max Machamp attack.
+Ups allies' critical ratio."
+effect = 255
+type = 2
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_hgwvi")]([SubResource("Resource_7j73r")])

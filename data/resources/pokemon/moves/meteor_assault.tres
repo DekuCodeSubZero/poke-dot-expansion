@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://brvuuxcwgm7bl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_phg53"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ojb70"]
+
+[sub_resource type="Resource" id="Resource_cmekc"]
+script = ExtResource("1_phg53")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_ojb70")
+id = 722
+moveName = "Meteor Assault"
+description = "Attacks with a thick leek.
+The user must then rest."
+type = 2
+power = 170
+metronomeBanned = true
+instructBanned = true
+additionalEffects = Array[ExtResource("1_phg53")]([SubResource("Resource_cmekc")])

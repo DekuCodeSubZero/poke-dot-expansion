@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cg4jjbfctx4yd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l8c1s"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_dw3e3"]
+
+[sub_resource type="Resource" id="Resource_7tm6k"]
+script = ExtResource("1_l8c1s")
+moveEffect = 16
+chance = 40
+stageAccuracy = -1
+
+[resource]
+script = ExtResource("2_dw3e3")
+id = 539
+moveName = "Night Daze"
+description = "Looses a pitch-black shock
+wave. May lower accuracy."
+type = 18
+category = 2
+power = 90
+accuracy = 95
+pp = 10
+additionalEffects = Array[ExtResource("1_l8c1s")]([SubResource("Resource_7tm6k")])

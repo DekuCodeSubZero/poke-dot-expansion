@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cqw51skypjq8j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6vmwq"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_h5np0"]
+
+[sub_resource type="Resource" id="Resource_ll3de"]
+script = ExtResource("1_6vmwq")
+moveEffect = 16
+chance = 40
+stageSpDef = -2
+
+[resource]
+script = ExtResource("2_h5np0")
+id = 465
+moveName = "Seed Flare"
+description = "Generates a shock wave that
+harshly lowers Sp. Def."
+type = 13
+category = 2
+power = 120
+accuracy = 85
+additionalEffects = Array[ExtResource("1_6vmwq")]([SubResource("Resource_ll3de")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://vrh42pr6k5fa"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cmr6d"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bbmo3"]
+
+[sub_resource type="Resource" id="Resource_s88a8"]
+script = ExtResource("1_cmr6d")
+moveEffect = 47
+
+[resource]
+script = ExtResource("2_bbmo3")
+id = 73
+moveName = "Leech Seed"
+description = "Plants a seed on the foe to
+steal HP on every turn."
+effect = 32
+type = 13
+category = 3
+accuracy = 90
+pp = 10
+zMoveValue = 1
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_cmr6d")]([SubResource("Resource_s88a8")])

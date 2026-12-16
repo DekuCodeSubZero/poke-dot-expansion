@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dr0a2n2mkwk28"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6kges"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_egtm6"]
+
+[sub_resource type="Resource" id="Resource_wyu61"]
+script = ExtResource("1_6kges")
+moveEffect = 5
+chance = 20
+
+[resource]
+script = ExtResource("2_egtm6")
+id = 550
+moveName = "Bolt Strike"
+description = "Strikes with a great amount
+of lightning. May paralyze."
+type = 14
+power = 130
+accuracy = 85
+makesContact = true
+additionalEffects = Array[ExtResource("1_6kges")]([SubResource("Resource_wyu61")])

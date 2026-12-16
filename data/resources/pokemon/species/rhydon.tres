@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3mlashf8ifey"]
+
+[ext_resource type="Texture2D" uid="uid://chxky3romk5tv" path="res://graphics/pokemon/rhydon/back.png" id="1_g3wcb"]
+[ext_resource type="Texture2D" uid="uid://cd1vvhef51j86" path="res://graphics/pokemon/rhydon/back_shiny.png" id="2_bct0d"]
+[ext_resource type="AudioStream" uid="uid://dt2srg3hnygfx" path="res://sfx/se/cries/rhydon.wav" id="3_gubsb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pk4aa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n558j"]
+[ext_resource type="Texture2D" uid="uid://cptedvod4x5bj" path="res://graphics/pokemon/rhydon/front.png" id="6_3evha"]
+[ext_resource type="Texture2D" uid="uid://cv7f1um1urghy" path="res://graphics/pokemon/rhydon/front_shiny.png" id="7_367u8"]
+[ext_resource type="Texture2D" uid="uid://baa4e7sxpjyoj" path="res://graphics/pokemon/rhydon/icon.png" id="8_oclk3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c8kng"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nmrim"]
+
+[sub_resource type="Resource" id="Resource_p0rdp"]
+script = ExtResource("4_pk4aa")
+metodo = 2
+especieDestino = 464
+
+[sub_resource type="Resource" id="Resource_u6sfb"]
+script = ExtResource("4_pk4aa")
+metodo = 3
+param = 229
+especieDestino = 464
+
+[sub_resource type="Resource" id="Resource_6jydy"]
+script = ExtResource("9_c8kng")
+nivel = 0
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_po5wk"]
+script = ExtResource("9_c8kng")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qgykm"]
+script = ExtResource("9_c8kng")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_yuybb"]
+script = ExtResource("9_c8kng")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_a2txg"]
+script = ExtResource("9_c8kng")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_2u7sw"]
+script = ExtResource("9_c8kng")
+nivel = 15
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_dds3n"]
+script = ExtResource("9_c8kng")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qapog"]
+script = ExtResource("9_c8kng")
+nivel = 25
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_yleyr"]
+script = ExtResource("9_c8kng")
+nivel = 30
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_bfppq"]
+script = ExtResource("9_c8kng")
+nivel = 35
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_1i7p7"]
+script = ExtResource("9_c8kng")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_cy7em"]
+script = ExtResource("9_c8kng")
+nivel = 47
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_8y6ac"]
+script = ExtResource("9_c8kng")
+nivel = 54
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_y01dp"]
+script = ExtResource("9_c8kng")
+nivel = 61
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_vu5q4"]
+script = ExtResource("9_c8kng")
+nivel = 68
+moveID = 32
+
+[resource]
+script = ExtResource("10_nmrim")
+id = 112
+baseHP = 105
+baseAttack = 130
+baseDefense = 120
+baseSpeed = 40
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([5, 6])
+catchRate = 60
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([31, 69, 120])
+categoryName = "Drill"
+speciesName = "Rhydon"
+cryID = ExtResource("3_gubsb")
+natDexNum = 112
+height = 1.9
+weight = 120.0
+description = "Its horn, which rotates like a drill,
+destroys tall buildings with one strike.
+It stands on its hind legs, and its brain
+is well developed."
+bodyColor = 7
+frontNormal = ExtResource("6_3evha")
+frontShiny = ExtResource("7_367u8")
+backNormal = ExtResource("1_g3wcb")
+backShiny = ExtResource("2_bct0d")
+icon = ExtResource("8_oclk3")
+levelUpLearnset = Array[ExtResource("9_c8kng")]([SubResource("Resource_6jydy"), SubResource("Resource_po5wk"), SubResource("Resource_qgykm"), SubResource("Resource_yuybb"), SubResource("Resource_a2txg"), SubResource("Resource_2u7sw"), SubResource("Resource_dds3n"), SubResource("Resource_qapog"), SubResource("Resource_yleyr"), SubResource("Resource_bfppq"), SubResource("Resource_1i7p7"), SubResource("Resource_cy7em"), SubResource("Resource_8y6ac"), SubResource("Resource_y01dp"), SubResource("Resource_vu5q4")])
+evolutions = Array[ExtResource("4_pk4aa")]([SubResource("Resource_p0rdp"), SubResource("Resource_u6sfb")])

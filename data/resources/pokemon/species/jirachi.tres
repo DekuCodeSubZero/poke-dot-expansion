@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2imoe32c2p1y"]
+
+[ext_resource type="Texture2D" uid="uid://b2wbf41hhsgwv" path="res://graphics/pokemon/jirachi/back.png" id="1_bnomf"]
+[ext_resource type="Texture2D" uid="uid://c8re3e1tu4shm" path="res://graphics/pokemon/jirachi/back_shiny.png" id="2_bnmme"]
+[ext_resource type="AudioStream" uid="uid://dm0sy3eokw6iq" path="res://sfx/se/cries/jirachi.wav" id="3_1moxa"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f0kfh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7nwri"]
+[ext_resource type="Texture2D" uid="uid://4rj8cicajv5u" path="res://graphics/pokemon/jirachi/front.png" id="6_s672a"]
+[ext_resource type="Texture2D" uid="uid://m0m7c0q6a1lu" path="res://graphics/pokemon/jirachi/front_shiny.png" id="7_aynus"]
+[ext_resource type="Texture2D" uid="uid://daowmjku18kid" path="res://graphics/pokemon/jirachi/icon.png" id="8_7vs1v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k4w3i"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7c0yw"]
+
+[sub_resource type="Resource" id="Resource_mkanw"]
+script = ExtResource("9_k4w3i")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_6py0q"]
+script = ExtResource("9_k4w3i")
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_nfnma"]
+script = ExtResource("9_k4w3i")
+nivel = 7
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_7y1dj"]
+script = ExtResource("9_k4w3i")
+nivel = 21
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_nximr"]
+script = ExtResource("9_k4w3i")
+nivel = 28
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_fr0r1"]
+script = ExtResource("9_k4w3i")
+nivel = 35
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_s0r6x"]
+script = ExtResource("9_k4w3i")
+nivel = 42
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_7chsl"]
+script = ExtResource("9_k4w3i")
+nivel = 49
+moveID = 309
+
+[sub_resource type="Resource" id="Resource_uogt4"]
+script = ExtResource("9_k4w3i")
+nivel = 56
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_j3ak6"]
+script = ExtResource("9_k4w3i")
+nivel = 63
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_uwev7"]
+script = ExtResource("9_k4w3i")
+nivel = 70
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_d33sf"]
+script = ExtResource("9_k4w3i")
+nivel = 77
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_yqqmf"]
+script = ExtResource("9_k4w3i")
+nivel = 84
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_w43lw"]
+script = ExtResource("9_k4w3i")
+nivel = 91
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_i8gqu"]
+script = ExtResource("9_k4w3i")
+nivel = 98
+moveID = 353
+
+[resource]
+script = ExtResource("10_7c0yw")
+id = 385
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([9, 15])
+catchRate = 3
+expYield = 300
+evYieldHP = 3
+itemCommon = 144
+itemRare = 144
+genderRatio = 255
+eggCycles = 120
+friendship = 100
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([32, 0, 0])
+categoryName = "Wish"
+speciesName = "Jirachi"
+cryID = ExtResource("3_1moxa")
+natDexNum = 385
+height = 0.3
+weight = 1.1
+description = "Jirachi is said to make wishes come true.
+While it sleeps, a tough crystalline shell
+envelops the body to protect it from
+enemies."
+bodyColor = 2
+frontNormal = ExtResource("6_s672a")
+frontShiny = ExtResource("7_aynus")
+backNormal = ExtResource("1_bnomf")
+backShiny = ExtResource("2_bnmme")
+icon = ExtResource("8_7vs1v")
+frontPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_k4w3i")]([SubResource("Resource_mkanw"), SubResource("Resource_6py0q"), SubResource("Resource_nfnma"), SubResource("Resource_7y1dj"), SubResource("Resource_nximr"), SubResource("Resource_fr0r1"), SubResource("Resource_s0r6x"), SubResource("Resource_7chsl"), SubResource("Resource_uogt4"), SubResource("Resource_j3ak6"), SubResource("Resource_uwev7"), SubResource("Resource_d33sf"), SubResource("Resource_yqqmf"), SubResource("Resource_w43lw"), SubResource("Resource_i8gqu")])
+isMythical = true
+isFrontierBanned = true

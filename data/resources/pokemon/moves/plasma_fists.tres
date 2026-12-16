@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dknk54gd7y8jl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jwb23"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ci6iy"]
+
+[sub_resource type="Resource" id="Resource_qc4e7"]
+script = ExtResource("1_jwb23")
+moveEffect = 44
+
+[resource]
+script = ExtResource("2_ci6iy")
+id = 674
+moveName = "Plasma Fists"
+description = "Hits with electrical fists.
+Normal moves turn Electric."
+type = 14
+power = 100
+pp = 15
+makesContact = true
+punchingMove = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_jwb23")]([SubResource("Resource_qc4e7")])

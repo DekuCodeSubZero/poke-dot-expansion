@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://chae3c4aek4oc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gjp43"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4p7s2"]
+
+[sub_resource type="Resource" id="Resource_c8cmb"]
+script = ExtResource("1_gjp43")
+moveEffect = 15
+selfTarget = true
+stageEvasion = 1
+
+[resource]
+script = ExtResource("2_4p7s2")
+id = 676
+moveName = "Zippy Zap"
+description = "Electric bursts always go
+first and raise evasion."
+type = 14
+power = 80
+pp = 10
+priority = 2
+alwaysCriticalHit = true
+makesContact = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_gjp43")]([SubResource("Resource_c8cmb")])

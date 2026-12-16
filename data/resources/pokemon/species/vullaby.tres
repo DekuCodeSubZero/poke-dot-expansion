@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ffmqhj8w7b3h"]
+
+[ext_resource type="Texture2D" uid="uid://bixmehi6q7f0y" path="res://graphics/pokemon/vullaby/back.png" id="1_5p7n7"]
+[ext_resource type="Texture2D" uid="uid://l6ywr3jeihw3" path="res://graphics/pokemon/vullaby/back_shiny.png" id="2_ws2ls"]
+[ext_resource type="AudioStream" uid="uid://d0ctqecb381cv" path="res://sfx/se/cries/vullaby.wav" id="3_fwb7m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8b2fl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ov805"]
+[ext_resource type="Texture2D" uid="uid://dto46jwswjx31" path="res://graphics/pokemon/vullaby/front.png" id="6_66dmf"]
+[ext_resource type="Texture2D" uid="uid://c786igxwh8tv1" path="res://graphics/pokemon/vullaby/front_shiny.png" id="7_k7ny5"]
+[ext_resource type="Texture2D" uid="uid://d2asi4j1i7ok4" path="res://graphics/pokemon/vullaby/icon.png" id="8_nyu2c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ky182"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5fs1x"]
+
+[sub_resource type="Resource" id="Resource_8jma5"]
+script = ExtResource("4_8b2fl")
+metodo = 1
+param = 54
+especieDestino = 630
+
+[sub_resource type="Resource" id="Resource_fa4pi"]
+script = ExtResource("9_ky182")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_5lbvg"]
+script = ExtResource("9_ky182")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_gi3t0"]
+script = ExtResource("9_ky182")
+nivel = 6
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_psqcc"]
+script = ExtResource("9_ky182")
+nivel = 12
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_23bkt"]
+script = ExtResource("9_ky182")
+nivel = 18
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_72u1y"]
+script = ExtResource("9_ky182")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_d1by7"]
+script = ExtResource("9_ky182")
+nivel = 30
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_wqetn"]
+script = ExtResource("9_ky182")
+nivel = 36
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_s2b8g"]
+script = ExtResource("9_ky182")
+nivel = 42
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_owx4q"]
+script = ExtResource("9_ky182")
+nivel = 48
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_av2om"]
+script = ExtResource("9_ky182")
+nivel = 54
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_sid37"]
+script = ExtResource("9_ky182")
+nivel = 60
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_q1aak"]
+script = ExtResource("9_ky182")
+nivel = 66
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_gxqk0"]
+script = ExtResource("9_ky182")
+nivel = 72
+moveID = 413
+
+[resource]
+script = ExtResource("10_5fs1x")
+id = 629
+baseHP = 70
+baseAttack = 55
+baseDefense = 75
+baseSpeed = 60
+baseSpAttack = 45
+baseSpDefense = 65
+types = Array[int]([18, 3])
+catchRate = 190
+expYield = 74
+evYieldDefense = 1
+genderRatio = 254
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 142, 133])
+categoryName = "Diapered"
+speciesName = "Vullaby"
+cryID = ExtResource("3_fwb7m")
+natDexNum = 629
+height = 0.5
+weight = 9.0
+description = "It can't fly yet and must wait until its
+wings have developed more. They guard
+their posteriors with bones that were
+gathered by Mandibuzz."
+bodyColor = 5
+frontNormal = ExtResource("6_66dmf")
+frontShiny = ExtResource("7_k7ny5")
+backNormal = ExtResource("1_5p7n7")
+backShiny = ExtResource("2_ws2ls")
+icon = ExtResource("8_nyu2c")
+frontPicYOffset = 5
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_ky182")]([SubResource("Resource_fa4pi"), SubResource("Resource_5lbvg"), SubResource("Resource_gi3t0"), SubResource("Resource_psqcc"), SubResource("Resource_23bkt"), SubResource("Resource_72u1y"), SubResource("Resource_d1by7"), SubResource("Resource_wqetn"), SubResource("Resource_s2b8g"), SubResource("Resource_owx4q"), SubResource("Resource_av2om"), SubResource("Resource_sid37"), SubResource("Resource_q1aak"), SubResource("Resource_gxqk0")])
+evolutions = Array[ExtResource("4_8b2fl")]([SubResource("Resource_8jma5")])

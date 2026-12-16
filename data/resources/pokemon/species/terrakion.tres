@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3rcarvyi87mi"]
+
+[ext_resource type="Texture2D" uid="uid://cbfaj3i1xqyq7" path="res://graphics/pokemon/terrakion/back.png" id="1_u3bc0"]
+[ext_resource type="Texture2D" uid="uid://elhj5ob4hie4" path="res://graphics/pokemon/terrakion/back_shiny.png" id="2_kh40a"]
+[ext_resource type="AudioStream" uid="uid://btmcgawqoqd5r" path="res://sfx/se/cries/terrakion.wav" id="3_vbngp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vnl7w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3pan1"]
+[ext_resource type="Texture2D" uid="uid://csobds8o8agfu" path="res://graphics/pokemon/terrakion/front.png" id="6_jy0wr"]
+[ext_resource type="Texture2D" uid="uid://dqqfkj8kn4pda" path="res://graphics/pokemon/terrakion/front_shiny.png" id="7_mo0a3"]
+[ext_resource type="Texture2D" uid="uid://qocelpbv0wem" path="res://graphics/pokemon/terrakion/icon.png" id="8_grk4p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oflly"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7702w"]
+
+[sub_resource type="Resource" id="Resource_mr1k2"]
+script = ExtResource("9_oflly")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ncwkv"]
+script = ExtResource("9_oflly")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_vfr2m"]
+script = ExtResource("9_oflly")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_p6ck2"]
+script = ExtResource("9_oflly")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_yycce"]
+script = ExtResource("9_oflly")
+nivel = 7
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_dopb5"]
+script = ExtResource("9_oflly")
+nivel = 14
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_3q0yr"]
+script = ExtResource("9_oflly")
+nivel = 21
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_fbs50"]
+script = ExtResource("9_oflly")
+nivel = 28
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_2acav"]
+script = ExtResource("9_oflly")
+nivel = 35
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_lgfr6"]
+script = ExtResource("9_oflly")
+nivel = 42
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_f8tev"]
+script = ExtResource("9_oflly")
+nivel = 49
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_55861"]
+script = ExtResource("9_oflly")
+nivel = 56
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_1loqj"]
+script = ExtResource("9_oflly")
+nivel = 63
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_e5i7d"]
+script = ExtResource("9_oflly")
+nivel = 70
+moveID = 370
+
+[resource]
+script = ExtResource("10_7702w")
+id = 639
+baseHP = 91
+baseAttack = 129
+baseDefense = 90
+baseSpeed = 108
+baseSpAttack = 72
+baseSpDefense = 90
+types = Array[int]([6, 2])
+catchRate = 3
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([154, 0, 0])
+categoryName = "Cavern"
+speciesName = "Terrakion"
+cryID = ExtResource("3_vbngp")
+natDexNum = 639
+height = 1.9
+weight = 260.0
+description = "Spoken of in legend, this Pokémon used
+its phenomenal power to destroy a castle
+in its effort to protect Pokémon that had
+lost their homes in a war among humans."
+bodyColor = 7
+frontNormal = ExtResource("6_jy0wr")
+frontShiny = ExtResource("7_mo0a3")
+backNormal = ExtResource("1_u3bc0")
+backShiny = ExtResource("2_kh40a")
+icon = ExtResource("8_grk4p")
+frontPicYOffset = 5
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_oflly")]([SubResource("Resource_mr1k2"), SubResource("Resource_ncwkv"), SubResource("Resource_vfr2m"), SubResource("Resource_p6ck2"), SubResource("Resource_yycce"), SubResource("Resource_dopb5"), SubResource("Resource_3q0yr"), SubResource("Resource_fbs50"), SubResource("Resource_2acav"), SubResource("Resource_lgfr6"), SubResource("Resource_f8tev"), SubResource("Resource_55861"), SubResource("Resource_1loqj"), SubResource("Resource_e5i7d")])
+isSubLegendary = true

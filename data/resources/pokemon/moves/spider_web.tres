@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://06ejq2byku1k"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_fn4c6"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ig1ec"]
+
+[sub_resource type="Resource" id="Resource_s3cj5"]
+script = ExtResource("1_fn4c6")
+moveEffect = 74
+
+[resource]
+script = ExtResource("2_ig1ec")
+id = 169
+moveName = "Spider Web"
+description = "Ensnares the foe to stop it
+from fleeing or switching."
+effect = 54
+type = 7
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 11
+ignoresProtect = true
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_fn4c6")]([SubResource("Resource_s3cj5")])

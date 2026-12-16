@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0tn8v4stqyt4"]
+
+[ext_resource type="Texture2D" uid="uid://b8rth6my310q" path="res://graphics/pokemon/tentacool/back.png" id="1_63u67"]
+[ext_resource type="Texture2D" uid="uid://dxw7gum1y16g" path="res://graphics/pokemon/tentacool/back_shiny.png" id="2_v8mud"]
+[ext_resource type="AudioStream" uid="uid://b7nrbvnjt4ulk" path="res://sfx/se/cries/tentacool.wav" id="3_fcdvk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ian2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fmket"]
+[ext_resource type="Texture2D" uid="uid://ujje52rpbceu" path="res://graphics/pokemon/tentacool/front.png" id="6_6d2ae"]
+[ext_resource type="Texture2D" uid="uid://bg0r6jih1ypgd" path="res://graphics/pokemon/tentacool/front_shiny.png" id="7_nf7x4"]
+[ext_resource type="Texture2D" uid="uid://der3bypxaoyfl" path="res://graphics/pokemon/tentacool/icon.png" id="8_1n4u8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_che5t"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6c8u6"]
+
+[sub_resource type="Resource" id="Resource_4583h"]
+script = ExtResource("4_0ian2")
+metodo = 1
+param = 30
+especieDestino = 73
+
+[sub_resource type="Resource" id="Resource_vm3d1"]
+script = ExtResource("9_che5t")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_47u6y"]
+script = ExtResource("9_che5t")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_hy34u"]
+script = ExtResource("9_che5t")
+nivel = 4
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_3elv3"]
+script = ExtResource("9_che5t")
+nivel = 8
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_84icb"]
+script = ExtResource("9_che5t")
+nivel = 12
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_lg1cs"]
+script = ExtResource("9_che5t")
+nivel = 16
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_i682e"]
+script = ExtResource("9_che5t")
+nivel = 20
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_d3msa"]
+script = ExtResource("9_che5t")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_4sb21"]
+script = ExtResource("9_che5t")
+nivel = 28
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_rj80q"]
+script = ExtResource("9_che5t")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_315jk"]
+script = ExtResource("9_che5t")
+nivel = 36
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_0glp2"]
+script = ExtResource("9_che5t")
+nivel = 40
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_nopjp"]
+script = ExtResource("9_che5t")
+nivel = 44
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_j0br5"]
+script = ExtResource("9_che5t")
+nivel = 48
+moveID = 56
+
+[resource]
+script = ExtResource("10_6c8u6")
+id = 72
+baseHP = 40
+baseAttack = 40
+baseDefense = 35
+baseSpeed = 70
+baseSpDefense = 100
+types = Array[int]([12, 4])
+catchRate = 190
+evYieldSpDefense = 1
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([29, 64, 44])
+categoryName = "Jellyfish"
+speciesName = "Tentacool"
+cryID = ExtResource("3_fcdvk")
+natDexNum = 72
+height = 0.9
+weight = 45.5
+description = "Its body is almost entirely composed of
+water. It ensnares its foe with its two
+long tentacles, then stabs with the poison
+stingers at their tips."
+bodyColor = 1
+frontNormal = ExtResource("6_6d2ae")
+frontShiny = ExtResource("7_nf7x4")
+backNormal = ExtResource("1_63u67")
+backShiny = ExtResource("2_v8mud")
+icon = ExtResource("8_1n4u8")
+levelUpLearnset = Array[ExtResource("9_che5t")]([SubResource("Resource_vm3d1"), SubResource("Resource_47u6y"), SubResource("Resource_hy34u"), SubResource("Resource_3elv3"), SubResource("Resource_84icb"), SubResource("Resource_lg1cs"), SubResource("Resource_i682e"), SubResource("Resource_d3msa"), SubResource("Resource_4sb21"), SubResource("Resource_rj80q"), SubResource("Resource_315jk"), SubResource("Resource_0glp2"), SubResource("Resource_nopjp"), SubResource("Resource_j0br5")])
+evolutions = Array[ExtResource("4_0ian2")]([SubResource("Resource_4583h")])

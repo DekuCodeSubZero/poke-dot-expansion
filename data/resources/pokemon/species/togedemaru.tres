@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvgjc7kfig7qc"]
+
+[ext_resource type="Texture2D" uid="uid://bbbauns45c88o" path="res://graphics/pokemon/togedemaru/back.png" id="1_xnkti"]
+[ext_resource type="Texture2D" uid="uid://b081dvarinavf" path="res://graphics/pokemon/togedemaru/back_shiny.png" id="2_u484v"]
+[ext_resource type="AudioStream" uid="uid://crst1t20qx4uk" path="res://sfx/se/cries/togedemaru.wav" id="3_1rij8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c7n2v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8m3vm"]
+[ext_resource type="Texture2D" uid="uid://bkhxalxdruvpw" path="res://graphics/pokemon/togedemaru/front.png" id="6_qdxqr"]
+[ext_resource type="Texture2D" uid="uid://cb4odph5u2w67" path="res://graphics/pokemon/togedemaru/front_shiny.png" id="7_12af3"]
+[ext_resource type="Texture2D" uid="uid://c00iyx6pilcxm" path="res://graphics/pokemon/togedemaru/icon.png" id="8_5y3el"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wqjm4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rke80"]
+
+[sub_resource type="Resource" id="Resource_urhaw"]
+script = ExtResource("9_wqjm4")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_lhyks"]
+script = ExtResource("9_wqjm4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2sbjf"]
+script = ExtResource("9_wqjm4")
+nivel = 5
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_hj43d"]
+script = ExtResource("9_wqjm4")
+nivel = 10
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_8ua81"]
+script = ExtResource("9_wqjm4")
+nivel = 15
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_4gmnj"]
+script = ExtResource("9_wqjm4")
+nivel = 20
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_c2tyi"]
+script = ExtResource("9_wqjm4")
+nivel = 25
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_2tj7q"]
+script = ExtResource("9_wqjm4")
+nivel = 30
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_o02x7"]
+script = ExtResource("9_wqjm4")
+nivel = 35
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_m3hlu"]
+script = ExtResource("9_wqjm4")
+nivel = 40
+moveID = 670
+
+[sub_resource type="Resource" id="Resource_rwrc3"]
+script = ExtResource("9_wqjm4")
+nivel = 45
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_fopik"]
+script = ExtResource("9_wqjm4")
+nivel = 50
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_fi62l"]
+script = ExtResource("9_wqjm4")
+nivel = 55
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_gdsct"]
+script = ExtResource("9_wqjm4")
+nivel = 60
+moveID = 596
+
+[resource]
+script = ExtResource("10_rke80")
+id = 777
+baseHP = 65
+baseAttack = 98
+baseDefense = 63
+baseSpeed = 96
+baseSpAttack = 40
+baseSpDefense = 73
+types = Array[int]([14, 9])
+catchRate = 180
+expYield = 152
+evYieldAttack = 2
+itemRare = 451
+genderRatio = 127
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([160, 31, 5])
+categoryName = "Roly-Poly"
+speciesName = "Togedemaru"
+cryID = ExtResource("3_1rij8")
+natDexNum = 777
+height = 0.3
+weight = 3.3
+description = "The spiny fur on its back is normally
+at rest. When this Pokémon becomes
+agitated, its fur stands on end and stabs
+into its attackers."
+bodyColor = 7
+frontNormal = ExtResource("6_qdxqr")
+frontShiny = ExtResource("7_12af3")
+backNormal = ExtResource("1_xnkti")
+backShiny = ExtResource("2_u484v")
+icon = ExtResource("8_5y3el")
+frontPicYOffset = 9
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_wqjm4")]([SubResource("Resource_urhaw"), SubResource("Resource_lhyks"), SubResource("Resource_2sbjf"), SubResource("Resource_hj43d"), SubResource("Resource_8ua81"), SubResource("Resource_4gmnj"), SubResource("Resource_c2tyi"), SubResource("Resource_2tj7q"), SubResource("Resource_o02x7"), SubResource("Resource_m3hlu"), SubResource("Resource_rwrc3"), SubResource("Resource_fopik"), SubResource("Resource_fi62l"), SubResource("Resource_gdsct")])
+formSpeciesIDTable = Array[int]([777, 1486])

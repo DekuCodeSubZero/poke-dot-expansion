@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b4qirgg6j78n1"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1sdwn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7ls18"]
+
+[sub_resource type="Resource" id="Resource_hjqqv"]
+script = ExtResource("1_1sdwn")
+moveEffect = 16
+chance = 10
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_7ls18")
+id = 61
+moveName = "Bubble Beam"
+description = "Forcefully sprays bubbles
+that may lower Speed."
+type = 12
+category = 2
+power = 65
+pp = 20
+additionalEffects = Array[ExtResource("1_1sdwn")]([SubResource("Resource_hjqqv")])

@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6i60w35xiigs"]
+
+[ext_resource type="Texture2D" uid="uid://c6yg4k445kijo" path="res://graphics/pokemon/bewear/back.png" id="1_al26x"]
+[ext_resource type="Texture2D" uid="uid://ckxygvc52ttsq" path="res://graphics/pokemon/bewear/back_shiny.png" id="2_1wji4"]
+[ext_resource type="AudioStream" uid="uid://bl6ly6t6dr8mt" path="res://sfx/se/cries/bewear.wav" id="3_ng8vw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bu840"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m5hfq"]
+[ext_resource type="Texture2D" uid="uid://ddgwwatni6xel" path="res://graphics/pokemon/bewear/front.png" id="6_2p57p"]
+[ext_resource type="Texture2D" uid="uid://derjaaf58ivv0" path="res://graphics/pokemon/bewear/front_shiny.png" id="7_fn23e"]
+[ext_resource type="Texture2D" uid="uid://d137ckt1ernnl" path="res://graphics/pokemon/bewear/icon.png" id="8_6xyqj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_swdaq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fdw7n"]
+
+[sub_resource type="Resource" id="Resource_ginab"]
+script = ExtResource("9_swdaq")
+nivel = 0
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_16kb5"]
+script = ExtResource("9_swdaq")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_ggwb1"]
+script = ExtResource("9_swdaq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_c0ptj"]
+script = ExtResource("9_swdaq")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ccl44"]
+script = ExtResource("9_swdaq")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_irynj"]
+script = ExtResource("9_swdaq")
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_4l1l3"]
+script = ExtResource("9_swdaq")
+nivel = 12
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_0su2r"]
+script = ExtResource("9_swdaq")
+nivel = 16
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_lee6v"]
+script = ExtResource("9_swdaq")
+nivel = 20
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_3g766"]
+script = ExtResource("9_swdaq")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_q8p5k"]
+script = ExtResource("9_swdaq")
+nivel = 30
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_flyfl"]
+script = ExtResource("9_swdaq")
+nivel = 36
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_l5qhv"]
+script = ExtResource("9_swdaq")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_n8u8w"]
+script = ExtResource("9_swdaq")
+nivel = 48
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_wajh0"]
+script = ExtResource("9_swdaq")
+nivel = 54
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_h03y7"]
+script = ExtResource("9_swdaq")
+nivel = 60
+moveID = 276
+
+[resource]
+script = ExtResource("10_fdw7n")
+id = 760
+baseHP = 120
+baseAttack = 125
+baseDefense = 80
+baseSpeed = 60
+baseSpAttack = 55
+baseSpDefense = 60
+types = Array[int]([1, 2])
+catchRate = 70
+expYield = 175
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([218, 103, 127])
+categoryName = "Strong Arm"
+speciesName = "Bewear"
+cryID = ExtResource("3_ng8vw")
+natDexNum = 760
+height = 2.1
+weight = 135.0
+description = "This Pokémon has the habit of hugging its
+companions. Many Trainers have left this
+world after their spines were squashed
+by its hug."
+bodyColor = 9
+frontNormal = ExtResource("6_2p57p")
+frontShiny = ExtResource("7_fn23e")
+backNormal = ExtResource("1_al26x")
+backShiny = ExtResource("2_1wji4")
+icon = ExtResource("8_6xyqj")
+frontPicYOffset = 1
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_swdaq")]([SubResource("Resource_ginab"), SubResource("Resource_16kb5"), SubResource("Resource_ggwb1"), SubResource("Resource_c0ptj"), SubResource("Resource_ccl44"), SubResource("Resource_irynj"), SubResource("Resource_4l1l3"), SubResource("Resource_0su2r"), SubResource("Resource_lee6v"), SubResource("Resource_3g766"), SubResource("Resource_q8p5k"), SubResource("Resource_flyfl"), SubResource("Resource_l5qhv"), SubResource("Resource_n8u8w"), SubResource("Resource_wajh0"), SubResource("Resource_h03y7")])

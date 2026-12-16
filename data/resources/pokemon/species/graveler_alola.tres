@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dextpnurni5po"]
+
+[ext_resource type="Texture2D" uid="uid://6fv82tdbgepx" path="res://graphics/pokemon/graveler/alola/back.png" id="1_srqln"]
+[ext_resource type="Texture2D" uid="uid://bqov6jhfs1sut" path="res://graphics/pokemon/graveler/alola/back_shiny.png" id="2_eyr2c"]
+[ext_resource type="AudioStream" uid="uid://ctwca4yogbot3" path="res://sfx/se/cries/graveler.wav" id="3_sb32i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gik4q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mie8h"]
+[ext_resource type="Texture2D" uid="uid://c8yuea7fwxokw" path="res://graphics/pokemon/graveler/alola/front.png" id="6_j1eei"]
+[ext_resource type="Texture2D" uid="uid://toikt0qpkang" path="res://graphics/pokemon/graveler/alola/front_shiny.png" id="7_e3v2n"]
+[ext_resource type="Texture2D" uid="uid://dcqcwtebe7uk3" path="res://graphics/pokemon/graveler/alola/icon.png" id="8_dg11l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qcf7u"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k1sgj"]
+
+[sub_resource type="Resource" id="Resource_imdly"]
+script = ExtResource("4_gik4q")
+metodo = 2
+especieDestino = 969
+
+[sub_resource type="Resource" id="Resource_sjeu7"]
+script = ExtResource("4_gik4q")
+metodo = 3
+param = 796
+especieDestino = 969
+
+[sub_resource type="Resource" id="Resource_bd57u"]
+script = ExtResource("9_qcf7u")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_gcqwl"]
+script = ExtResource("9_qcf7u")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_ikdo2"]
+script = ExtResource("9_qcf7u")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_cx71a"]
+script = ExtResource("9_qcf7u")
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_qaum2"]
+script = ExtResource("9_qcf7u")
+nivel = 10
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_w5bly"]
+script = ExtResource("9_qcf7u")
+nivel = 12
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_php44"]
+script = ExtResource("9_qcf7u")
+nivel = 16
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_y2gnx"]
+script = ExtResource("9_qcf7u")
+nivel = 18
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_uxryi"]
+script = ExtResource("9_qcf7u")
+nivel = 22
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_q6f75"]
+script = ExtResource("9_qcf7u")
+nivel = 24
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_ith3o"]
+script = ExtResource("9_qcf7u")
+nivel = 30
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_loh7h"]
+script = ExtResource("9_qcf7u")
+nivel = 34
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_y3tre"]
+script = ExtResource("9_qcf7u")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_36508"]
+script = ExtResource("9_qcf7u")
+nivel = 44
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_5mdij"]
+script = ExtResource("9_qcf7u")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_qdswj"]
+script = ExtResource("9_qcf7u")
+nivel = 54
+moveID = 444
+
+[resource]
+script = ExtResource("10_k1sgj")
+id = 968
+baseHP = 55
+baseAttack = 95
+baseDefense = 115
+baseSpeed = 35
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([6, 14])
+catchRate = 120
+expYield = 137
+evYieldDefense = 2
+itemRare = 456
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([42, 5, 206])
+categoryName = "Rock"
+speciesName = "Graveler"
+cryID = ExtResource("3_sb32i")
+natDexNum = 75
+height = 1.0
+weight = 110.0
+description = "When two Graveler smash each other over
+dravite, their favorite food, they cause
+flashes of light and booming noises.
+People call them “fireworks of the earth.”"
+bodyColor = 5
+frontNormal = ExtResource("6_j1eei")
+frontShiny = ExtResource("7_e3v2n")
+backNormal = ExtResource("1_srqln")
+backShiny = ExtResource("2_eyr2c")
+icon = ExtResource("8_dg11l")
+frontPicYOffset = 8
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_qcf7u")]([SubResource("Resource_bd57u"), SubResource("Resource_gcqwl"), SubResource("Resource_ikdo2"), SubResource("Resource_cx71a"), SubResource("Resource_qaum2"), SubResource("Resource_w5bly"), SubResource("Resource_php44"), SubResource("Resource_y2gnx"), SubResource("Resource_uxryi"), SubResource("Resource_q6f75"), SubResource("Resource_ith3o"), SubResource("Resource_loh7h"), SubResource("Resource_y3tre"), SubResource("Resource_36508"), SubResource("Resource_5mdij"), SubResource("Resource_qdswj")])
+evolutions = Array[ExtResource("4_gik4q")]([SubResource("Resource_imdly"), SubResource("Resource_sjeu7")])
+formSpeciesIDTable = Array[int]([75, 968])
+isAlolanForm = true

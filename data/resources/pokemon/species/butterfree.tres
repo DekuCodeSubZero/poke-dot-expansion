@@ -1,0 +1,155 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dndfymk72s0h5"]
+
+[ext_resource type="Texture2D" uid="uid://c6r85s7q76w1m" path="res://graphics/pokemon/butterfree/back.png" id="1_6b2x8"]
+[ext_resource type="Texture2D" uid="uid://chynr3dphdd2u" path="res://graphics/pokemon/butterfree/back_shiny.png" id="2_823u8"]
+[ext_resource type="AudioStream" uid="uid://dqtc63d0rvnxb" path="res://sfx/se/cries/butterfree.wav" id="3_q1a87"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ipquc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qc6xr"]
+[ext_resource type="Texture2D" uid="uid://dj8c6v0y4lbnk" path="res://graphics/pokemon/butterfree/front.png" id="6_5p8qs"]
+[ext_resource type="Texture2D" uid="uid://cbbyqivtdh1kx" path="res://graphics/pokemon/butterfree/front_shiny.png" id="7_26axl"]
+[ext_resource type="Texture2D" uid="uid://di66t8wjaxuuo" path="res://graphics/pokemon/butterfree/icon.png" id="8_1mwnw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dv5f3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lv21n"]
+
+[sub_resource type="Resource" id="Resource_14bmu"]
+script = ExtResource("5_qc6xr")
+metodo = 20
+especieDestino = 1492
+
+[sub_resource type="Resource" id="Resource_a5oa4"]
+script = ExtResource("5_qc6xr")
+metodo = 5
+especieDestino = 12
+
+[sub_resource type="Resource" id="Resource_0cw8b"]
+script = ExtResource("5_qc6xr")
+metodo = 7
+especieDestino = 12
+
+[sub_resource type="Resource" id="Resource_5xi7q"]
+script = ExtResource("9_dv5f3")
+nivel = 0
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_g3enf"]
+script = ExtResource("9_dv5f3")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_smwt8"]
+script = ExtResource("9_dv5f3")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_5cv7t"]
+script = ExtResource("9_dv5f3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_55ujc"]
+script = ExtResource("9_dv5f3")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_6uoad"]
+script = ExtResource("9_dv5f3")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_lq1th"]
+script = ExtResource("9_dv5f3")
+nivel = 4
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_h4pms"]
+script = ExtResource("9_dv5f3")
+nivel = 8
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_eomjx"]
+script = ExtResource("9_dv5f3")
+nivel = 12
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_uv5x0"]
+script = ExtResource("9_dv5f3")
+nivel = 12
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_dr2m7"]
+script = ExtResource("9_dv5f3")
+nivel = 12
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_kc232"]
+script = ExtResource("9_dv5f3")
+nivel = 16
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_a057v"]
+script = ExtResource("9_dv5f3")
+nivel = 20
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_yh53x"]
+script = ExtResource("9_dv5f3")
+nivel = 24
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_24070"]
+script = ExtResource("9_dv5f3")
+nivel = 28
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_xcsfw"]
+script = ExtResource("9_dv5f3")
+nivel = 32
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_5gfv6"]
+script = ExtResource("9_dv5f3")
+nivel = 36
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_8ljb1"]
+script = ExtResource("9_dv5f3")
+nivel = 40
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_8mapn"]
+script = ExtResource("9_dv5f3")
+nivel = 44
+moveID = 483
+
+[resource]
+script = ExtResource("10_lv21n")
+id = 12
+baseHP = 60
+baseAttack = 45
+baseDefense = 50
+baseSpeed = 70
+baseSpDefense = 80
+types = Array[int]([7, 3])
+catchRate = 45
+evYieldSpAttack = 2
+evYieldSpDefense = 1
+itemRare = 436
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([14, 0, 110])
+categoryName = "Butterfly"
+speciesName = "Butterfree"
+cryID = ExtResource("3_q1a87")
+natDexNum = 12
+height = 1.1
+weight = 32.0
+description = "It has a superior ability to search for
+delicious honey from flowers. It can seek,
+extract, and carry honey from flowers
+blooming over six miles away."
+bodyColor = 8
+frontNormal = ExtResource("6_5p8qs")
+frontShiny = ExtResource("7_26axl")
+backNormal = ExtResource("1_6b2x8")
+backShiny = ExtResource("2_823u8")
+icon = ExtResource("8_1mwnw")
+levelUpLearnset = Array[ExtResource("9_dv5f3")]([SubResource("Resource_5xi7q"), SubResource("Resource_g3enf"), SubResource("Resource_smwt8"), SubResource("Resource_5cv7t"), SubResource("Resource_55ujc"), SubResource("Resource_6uoad"), SubResource("Resource_lq1th"), SubResource("Resource_h4pms"), SubResource("Resource_eomjx"), SubResource("Resource_uv5x0"), SubResource("Resource_dr2m7"), SubResource("Resource_kc232"), SubResource("Resource_a057v"), SubResource("Resource_yh53x"), SubResource("Resource_24070"), SubResource("Resource_xcsfw"), SubResource("Resource_5gfv6"), SubResource("Resource_8ljb1"), SubResource("Resource_8mapn")])
+formSpeciesIDTable = Array[int]([12, 1492])
+formChangeTable = Array[ExtResource("5_qc6xr")]([SubResource("Resource_14bmu"), SubResource("Resource_a5oa4"), SubResource("Resource_0cw8b")])

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dtpjlv2an2ovs"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cjqhx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_s1hwl"]
+
+[sub_resource type="Resource" id="Resource_jscma"]
+script = ExtResource("1_cjqhx")
+moveEffect = 2
+chance = 10
+
+[resource]
+script = ExtResource("2_s1hwl")
+id = 342
+moveName = "Poison Tail"
+description = "Has a high critical-hit
+ratio. May also poison."
+type = 4
+power = 50
+pp = 25
+criticalHitStage = 1
+makesContact = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_cjqhx")]([SubResource("Resource_jscma")])

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ceflgfe3826vl"]
+
+[ext_resource type="Texture2D" uid="uid://cyd6eb3fgl3es" path="res://graphics/pokemon/dustox/back.png" id="1_afigs"]
+[ext_resource type="Texture2D" uid="uid://dsyxxqt3fnkkf" path="res://graphics/pokemon/dustox/back_shiny.png" id="2_y3al2"]
+[ext_resource type="AudioStream" uid="uid://dn55jq6m2j5s3" path="res://sfx/se/cries/dustox.wav" id="3_u5ar2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1iomn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_crgu1"]
+[ext_resource type="Texture2D" uid="uid://jocfkg6xert0" path="res://graphics/pokemon/dustox/front.png" id="6_topa3"]
+[ext_resource type="Texture2D" uid="uid://wm65krb81ua4" path="res://graphics/pokemon/dustox/front_shiny.png" id="7_gbme5"]
+[ext_resource type="Texture2D" uid="uid://1pyj2vn3i1pc" path="res://graphics/pokemon/dustox/icon.png" id="8_lpxk3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r7m2x"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_85u8k"]
+
+[sub_resource type="Resource" id="Resource_n0c02"]
+script = ExtResource("9_r7m2x")
+nivel = 0
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_q63aw"]
+script = ExtResource("9_r7m2x")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_fq4oj"]
+script = ExtResource("9_r7m2x")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tluhc"]
+script = ExtResource("9_r7m2x")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_gbny3"]
+script = ExtResource("9_r7m2x")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ws578"]
+script = ExtResource("9_r7m2x")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_dlshe"]
+script = ExtResource("9_r7m2x")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_ursy3"]
+script = ExtResource("9_r7m2x")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_c2okk"]
+script = ExtResource("9_r7m2x")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_h4rjc"]
+script = ExtResource("9_r7m2x")
+nivel = 17
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_1jtr1"]
+script = ExtResource("9_r7m2x")
+nivel = 20
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_drkw6"]
+script = ExtResource("9_r7m2x")
+nivel = 22
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_g630e"]
+script = ExtResource("9_r7m2x")
+nivel = 25
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_h8er7"]
+script = ExtResource("9_r7m2x")
+nivel = 27
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_pd8wl"]
+script = ExtResource("9_r7m2x")
+nivel = 30
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_swoib"]
+script = ExtResource("9_r7m2x")
+nivel = 32
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_flid6"]
+script = ExtResource("9_r7m2x")
+nivel = 35
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_a3wdt"]
+script = ExtResource("9_r7m2x")
+nivel = 37
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_4g087"]
+script = ExtResource("9_r7m2x")
+nivel = 40
+moveID = 483
+
+[resource]
+script = ExtResource("10_85u8k")
+id = 269
+baseHP = 60
+baseAttack = 50
+baseDefense = 70
+baseSpeed = 65
+baseSpAttack = 50
+baseSpDefense = 90
+types = Array[int]([7, 4])
+catchRate = 45
+expYield = 193
+evYieldSpDefense = 3
+itemRare = 490
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 0, 14])
+categoryName = "Poison Moth"
+speciesName = "Dustox"
+cryID = ExtResource("3_u5ar2")
+natDexNum = 269
+height = 1.2
+weight = 31.6
+description = "It is a nocturnal Pokémon that flies from
+fields and mountains to the attraction of
+streetlights at night. It looses highly
+toxic powder from its wings."
+bodyColor = 3
+frontNormal = ExtResource("6_topa3")
+frontShiny = ExtResource("7_gbme5")
+backNormal = ExtResource("1_afigs")
+backShiny = ExtResource("2_y3al2")
+icon = ExtResource("8_lpxk3")
+levelUpLearnset = Array[ExtResource("9_r7m2x")]([SubResource("Resource_n0c02"), SubResource("Resource_q63aw"), SubResource("Resource_fq4oj"), SubResource("Resource_tluhc"), SubResource("Resource_gbny3"), SubResource("Resource_ws578"), SubResource("Resource_dlshe"), SubResource("Resource_ursy3"), SubResource("Resource_c2okk"), SubResource("Resource_h4rjc"), SubResource("Resource_1jtr1"), SubResource("Resource_drkw6"), SubResource("Resource_g630e"), SubResource("Resource_h8er7"), SubResource("Resource_pd8wl"), SubResource("Resource_swoib"), SubResource("Resource_flid6"), SubResource("Resource_a3wdt"), SubResource("Resource_4g087")])

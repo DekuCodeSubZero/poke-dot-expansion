@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cecrcaro0m1wo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_yrwrj"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_fxie1"]
+
+[sub_resource type="Resource" id="Resource_n0n67"]
+script = ExtResource("1_yrwrj")
+moveEffect = 63
+
+[resource]
+script = ExtResource("2_fxie1")
+id = 193
+moveName = "Foresight"
+description = "Negates evasion and the
+Ghost type's immunities."
+effect = 61
+type = 1
+category = 3
+accuracy = 0
+pp = 40
+zMoveValue = 3
+magicCoatAffected = true
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_yrwrj")]([SubResource("Resource_n0n67")])

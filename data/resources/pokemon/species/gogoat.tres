@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://os8l3wavocpt"]
+
+[ext_resource type="Texture2D" uid="uid://bpgkwespvsd4t" path="res://graphics/pokemon/gogoat/back.png" id="1_ce6rf"]
+[ext_resource type="Texture2D" uid="uid://2hwahlqfq5f0" path="res://graphics/pokemon/gogoat/back_shiny.png" id="2_nan76"]
+[ext_resource type="AudioStream" uid="uid://etknnxxhn25m" path="res://sfx/se/cries/gogoat.wav" id="3_41j8v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0wogl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kdcoe"]
+[ext_resource type="Texture2D" uid="uid://cmilf13xo8rof" path="res://graphics/pokemon/gogoat/front.png" id="6_eycof"]
+[ext_resource type="Texture2D" uid="uid://dnmu2m1yvd84m" path="res://graphics/pokemon/gogoat/front_shiny.png" id="7_em78v"]
+[ext_resource type="Texture2D" uid="uid://b4t5j41ekavm3" path="res://graphics/pokemon/gogoat/icon.png" id="8_qu1pp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1sf3q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jpdqs"]
+
+[sub_resource type="Resource" id="Resource_4dgmo"]
+script = ExtResource("9_1sf3q")
+nivel = 0
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_sl1rr"]
+script = ExtResource("9_1sf3q")
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_a4d1q"]
+script = ExtResource("9_1sf3q")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_kw5he"]
+script = ExtResource("9_1sf3q")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_173ib"]
+script = ExtResource("9_1sf3q")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_h6st6"]
+script = ExtResource("9_1sf3q")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ekd26"]
+script = ExtResource("9_1sf3q")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_f6vw6"]
+script = ExtResource("9_1sf3q")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_0opln"]
+script = ExtResource("9_1sf3q")
+nivel = 16
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_sah4u"]
+script = ExtResource("9_1sf3q")
+nivel = 20
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_sjpyb"]
+script = ExtResource("9_1sf3q")
+nivel = 22
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_bdkxw"]
+script = ExtResource("9_1sf3q")
+nivel = 26
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_w1oiy"]
+script = ExtResource("9_1sf3q")
+nivel = 30
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_xqfgb"]
+script = ExtResource("9_1sf3q")
+nivel = 34
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_1bcgf"]
+script = ExtResource("9_1sf3q")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ebnj7"]
+script = ExtResource("9_1sf3q")
+nivel = 47
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_gvyo7"]
+script = ExtResource("9_1sf3q")
+nivel = 55
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_mxnjb"]
+script = ExtResource("9_1sf3q")
+nivel = 58
+moveID = 208
+
+[resource]
+script = ExtResource("10_jpdqs")
+id = 673
+baseHP = 123
+baseAttack = 100
+baseDefense = 62
+baseSpeed = 68
+baseSpAttack = 97
+baseSpDefense = 81
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 186
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([157, 0, 179])
+categoryName = "Mount"
+speciesName = "Gogoat"
+cryID = ExtResource("3_41j8v")
+natDexNum = 673
+height = 1.7
+weight = 91.0
+description = "It can tell how its trainer is feeling by
+subtle shifts in the grip on its horns. This
+empathetic sense lets them run as if one
+being. They inhabit mountainous regions."
+bodyColor = 5
+frontNormal = ExtResource("6_eycof")
+frontShiny = ExtResource("7_em78v")
+backNormal = ExtResource("1_ce6rf")
+backShiny = ExtResource("2_nan76")
+icon = ExtResource("8_qu1pp")
+frontPicYOffset = 2
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_1sf3q")]([SubResource("Resource_4dgmo"), SubResource("Resource_sl1rr"), SubResource("Resource_a4d1q"), SubResource("Resource_kw5he"), SubResource("Resource_173ib"), SubResource("Resource_h6st6"), SubResource("Resource_ekd26"), SubResource("Resource_f6vw6"), SubResource("Resource_0opln"), SubResource("Resource_sah4u"), SubResource("Resource_sjpyb"), SubResource("Resource_bdkxw"), SubResource("Resource_w1oiy"), SubResource("Resource_xqfgb"), SubResource("Resource_1bcgf"), SubResource("Resource_ebnj7"), SubResource("Resource_gvyo7"), SubResource("Resource_mxnjb")])

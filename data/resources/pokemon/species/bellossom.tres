@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dkbdh0p3ec3ny"]
+
+[ext_resource type="Texture2D" uid="uid://d1piuyh8a5sjq" path="res://graphics/pokemon/bellossom/back.png" id="1_5787f"]
+[ext_resource type="Texture2D" uid="uid://bnn30u0j8x1us" path="res://graphics/pokemon/bellossom/back_shiny.png" id="2_pjufb"]
+[ext_resource type="AudioStream" uid="uid://do0t7wakxb5af" path="res://sfx/se/cries/bellossom.wav" id="3_ibt1f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f88ef"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4e5vy"]
+[ext_resource type="Texture2D" uid="uid://ooxpwb4o8hat" path="res://graphics/pokemon/bellossom/front.png" id="6_e2s0m"]
+[ext_resource type="Texture2D" uid="uid://cti4twdu28yil" path="res://graphics/pokemon/bellossom/front_shiny.png" id="7_cow8i"]
+[ext_resource type="Texture2D" uid="uid://byo3wdipon1yq" path="res://graphics/pokemon/bellossom/icon.png" id="8_uy1ld"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e5a8e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2nqiy"]
+
+[sub_resource type="Resource" id="Resource_d5afw"]
+script = ExtResource("9_e5a8e")
+nivel = 0
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_hnyjl"]
+script = ExtResource("9_e5a8e")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_lvno4"]
+script = ExtResource("9_e5a8e")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_orsvj"]
+script = ExtResource("9_e5a8e")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_gq4q4"]
+script = ExtResource("9_e5a8e")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_u13le"]
+script = ExtResource("9_e5a8e")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_8ldfi"]
+script = ExtResource("9_e5a8e")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_1nomr"]
+script = ExtResource("9_e5a8e")
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_ror0j"]
+script = ExtResource("9_e5a8e")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_8xq03"]
+script = ExtResource("9_e5a8e")
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_euapr"]
+script = ExtResource("9_e5a8e")
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_uq44w"]
+script = ExtResource("9_e5a8e")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_vywgg"]
+script = ExtResource("9_e5a8e")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_ylehr"]
+script = ExtResource("9_e5a8e")
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_tjk8q"]
+script = ExtResource("9_e5a8e")
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_fhuec"]
+script = ExtResource("9_e5a8e")
+moveID = 585
+
+[resource]
+script = ExtResource("10_2nqiy")
+id = 182
+baseHP = 75
+baseAttack = 80
+baseSpeed = 50
+baseSpAttack = 90
+baseSpDefense = 100
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 245
+evYieldSpDefense = 3
+itemRare = 455
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 131])
+categoryName = "Flower"
+speciesName = "Bellossom"
+cryID = ExtResource("3_ibt1f")
+natDexNum = 182
+height = 0.4
+weight = 5.8
+description = "Its flower petals deepen in color through
+exposure to sunlight. When cloudy weather
+persists, it does a dance that is thought
+to be a ritual for summoning the sun."
+bodyColor = 3
+frontNormal = ExtResource("6_e2s0m")
+frontShiny = ExtResource("7_cow8i")
+backNormal = ExtResource("1_5787f")
+backShiny = ExtResource("2_pjufb")
+icon = ExtResource("8_uy1ld")
+backPicYOffset = 11
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_e5a8e")]([SubResource("Resource_d5afw"), SubResource("Resource_hnyjl"), SubResource("Resource_lvno4"), SubResource("Resource_orsvj"), SubResource("Resource_gq4q4"), SubResource("Resource_u13le"), SubResource("Resource_8ldfi"), SubResource("Resource_1nomr"), SubResource("Resource_ror0j"), SubResource("Resource_8xq03"), SubResource("Resource_euapr"), SubResource("Resource_uq44w"), SubResource("Resource_vywgg"), SubResource("Resource_ylehr"), SubResource("Resource_tjk8q"), SubResource("Resource_fhuec")])

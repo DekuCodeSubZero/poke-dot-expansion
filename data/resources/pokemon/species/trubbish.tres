@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://kr634bc6q281"]
+
+[ext_resource type="Texture2D" uid="uid://cnbd44vegwavd" path="res://graphics/pokemon/trubbish/back.png" id="1_70ren"]
+[ext_resource type="Texture2D" uid="uid://bp6wnnndtc75m" path="res://graphics/pokemon/trubbish/back_shiny.png" id="2_0w583"]
+[ext_resource type="AudioStream" uid="uid://dp4dneey46ecc" path="res://sfx/se/cries/trubbish.wav" id="3_6cqlx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e2eba"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8jgvm"]
+[ext_resource type="Texture2D" uid="uid://dtn7i8s5skrbq" path="res://graphics/pokemon/trubbish/front.png" id="6_chiew"]
+[ext_resource type="Texture2D" uid="uid://twpqg0kpkfaa" path="res://graphics/pokemon/trubbish/front_shiny.png" id="7_tx02s"]
+[ext_resource type="Texture2D" uid="uid://df4lag3rc8ppo" path="res://graphics/pokemon/trubbish/icon.png" id="8_8jgcf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g0v3u"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3eh43"]
+
+[sub_resource type="Resource" id="Resource_gb2pn"]
+script = ExtResource("4_e2eba")
+metodo = 1
+param = 36
+especieDestino = 569
+
+[sub_resource type="Resource" id="Resource_0ctjs"]
+script = ExtResource("9_g0v3u")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_nrdjw"]
+script = ExtResource("9_g0v3u")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_adbpk"]
+script = ExtResource("9_g0v3u")
+nivel = 3
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_bp6g2"]
+script = ExtResource("9_g0v3u")
+nivel = 6
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_xb876"]
+script = ExtResource("9_g0v3u")
+nivel = 9
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_6hko5"]
+script = ExtResource("9_g0v3u")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_bq1nn"]
+script = ExtResource("9_g0v3u")
+nivel = 15
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_h3k26"]
+script = ExtResource("9_g0v3u")
+nivel = 18
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_w2qhb"]
+script = ExtResource("9_g0v3u")
+nivel = 21
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_i4mtr"]
+script = ExtResource("9_g0v3u")
+nivel = 21
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_p6uhu"]
+script = ExtResource("9_g0v3u")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_663da"]
+script = ExtResource("9_g0v3u")
+nivel = 27
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_a886v"]
+script = ExtResource("9_g0v3u")
+nivel = 30
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_dh2yx"]
+script = ExtResource("9_g0v3u")
+nivel = 33
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_0yuyf"]
+script = ExtResource("9_g0v3u")
+nivel = 37
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_dnqch"]
+script = ExtResource("9_g0v3u")
+nivel = 39
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_2eykr"]
+script = ExtResource("9_g0v3u")
+nivel = 42
+moveID = 153
+
+[resource]
+script = ExtResource("10_3eh43")
+id = 568
+baseHP = 50
+baseAttack = 50
+baseDefense = 62
+baseSpeed = 65
+baseSpAttack = 40
+baseSpDefense = 62
+types = Array[int]([4, 4])
+catchRate = 190
+expYield = 66
+evYieldSpeed = 1
+itemRare = 425
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([1, 60, 106])
+categoryName = "Trash Bag"
+speciesName = "Trubbish"
+cryID = ExtResource("3_6cqlx")
+natDexNum = 568
+height = 0.6
+weight = 31.0
+description = "It gorges on trash until its stomach
+is full. Then it belches toxic gas.
+An unlucky whiff of this gas will put
+a person in the hospital."
+bodyColor = 3
+frontNormal = ExtResource("6_chiew")
+frontShiny = ExtResource("7_tx02s")
+backNormal = ExtResource("1_70ren")
+backShiny = ExtResource("2_0w583")
+icon = ExtResource("8_8jgcf")
+frontPicYOffset = 15
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_g0v3u")]([SubResource("Resource_0ctjs"), SubResource("Resource_nrdjw"), SubResource("Resource_adbpk"), SubResource("Resource_bp6g2"), SubResource("Resource_xb876"), SubResource("Resource_6hko5"), SubResource("Resource_bq1nn"), SubResource("Resource_h3k26"), SubResource("Resource_w2qhb"), SubResource("Resource_i4mtr"), SubResource("Resource_p6uhu"), SubResource("Resource_663da"), SubResource("Resource_a886v"), SubResource("Resource_dh2yx"), SubResource("Resource_0yuyf"), SubResource("Resource_dnqch"), SubResource("Resource_2eykr")])
+evolutions = Array[ExtResource("4_e2eba")]([SubResource("Resource_gb2pn")])

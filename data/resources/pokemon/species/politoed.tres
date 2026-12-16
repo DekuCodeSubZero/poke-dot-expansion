@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnhsts3myt2o"]
+
+[ext_resource type="Texture2D" uid="uid://d0cm4ncxmkeaa" path="res://graphics/pokemon/politoed/back.png" id="1_djmf5"]
+[ext_resource type="Texture2D" uid="uid://cshh6livye3ts" path="res://graphics/pokemon/politoed/back_shiny.png" id="2_k611k"]
+[ext_resource type="AudioStream" uid="uid://cuvpde2lqmoyp" path="res://sfx/se/cries/politoed.wav" id="3_jjdii"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ietpg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vcqfc"]
+[ext_resource type="Texture2D" uid="uid://xdqxeiympv2l" path="res://graphics/pokemon/politoed/front.png" id="6_0dqe8"]
+[ext_resource type="Texture2D" uid="uid://bhg2t6tty0gdo" path="res://graphics/pokemon/politoed/front_shiny.png" id="7_wp1vq"]
+[ext_resource type="Texture2D" uid="uid://bv7yvmrdgp40b" path="res://graphics/pokemon/politoed/icon.png" id="8_4a8wo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hcvao"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5u6v4"]
+
+[sub_resource type="Resource" id="Resource_mow2l"]
+script = ExtResource("9_hcvao")
+nivel = 0
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_nhbvf"]
+script = ExtResource("9_hcvao")
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_p6oir"]
+script = ExtResource("9_hcvao")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_uyd2f"]
+script = ExtResource("9_hcvao")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_hrqtf"]
+script = ExtResource("9_hcvao")
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_g6l3l"]
+script = ExtResource("9_hcvao")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_t23su"]
+script = ExtResource("9_hcvao")
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_h1jtv"]
+script = ExtResource("9_hcvao")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_wmism"]
+script = ExtResource("9_hcvao")
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_o04fr"]
+script = ExtResource("9_hcvao")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_pwtfe"]
+script = ExtResource("9_hcvao")
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_2prud"]
+script = ExtResource("9_hcvao")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_urvx0"]
+script = ExtResource("9_hcvao")
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_31qes"]
+script = ExtResource("9_hcvao")
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_0r25t"]
+script = ExtResource("9_hcvao")
+moveID = 240
+
+[resource]
+script = ExtResource("10_5u6v4")
+id = 186
+baseHP = 90
+baseAttack = 75
+baseDefense = 75
+baseSpeed = 70
+baseSpAttack = 90
+baseSpDefense = 100
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 250
+evYieldSpDefense = 3
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([11, 6, 2])
+categoryName = "Frog"
+speciesName = "Politoed"
+cryID = ExtResource("3_jjdii")
+natDexNum = 186
+height = 1.1
+weight = 33.9
+description = "The curled hair on its head proves its
+status as a king. It is said that the
+longer and curlier the hair, the more
+respect it earns from its peers."
+bodyColor = 3
+frontNormal = ExtResource("6_0dqe8")
+frontShiny = ExtResource("7_wp1vq")
+backNormal = ExtResource("1_djmf5")
+backShiny = ExtResource("2_k611k")
+icon = ExtResource("8_4a8wo")
+levelUpLearnset = Array[ExtResource("9_hcvao")]([SubResource("Resource_mow2l"), SubResource("Resource_nhbvf"), SubResource("Resource_p6oir"), SubResource("Resource_uyd2f"), SubResource("Resource_hrqtf"), SubResource("Resource_g6l3l"), SubResource("Resource_t23su"), SubResource("Resource_h1jtv"), SubResource("Resource_wmism"), SubResource("Resource_o04fr"), SubResource("Resource_pwtfe"), SubResource("Resource_2prud"), SubResource("Resource_urvx0"), SubResource("Resource_31qes"), SubResource("Resource_0r25t")])

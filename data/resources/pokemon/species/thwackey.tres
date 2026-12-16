@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b1nxtkfh1dxmv"]
+
+[ext_resource type="Texture2D" uid="uid://oa2vam23gr8n" path="res://graphics/pokemon/thwackey/back.png" id="1_h86px"]
+[ext_resource type="Texture2D" uid="uid://coer2utdbyx5" path="res://graphics/pokemon/thwackey/back_shiny.png" id="2_v7jp7"]
+[ext_resource type="AudioStream" uid="uid://ev8iqiy1g57l" path="res://sfx/se/cries/thwackey.wav" id="3_tqkhn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bblxn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gcrsi"]
+[ext_resource type="Texture2D" uid="uid://i4xnrmiqjxyt" path="res://graphics/pokemon/thwackey/front.png" id="6_eib2m"]
+[ext_resource type="Texture2D" uid="uid://gcpcaoh1o8mq" path="res://graphics/pokemon/thwackey/front_shiny.png" id="7_35li3"]
+[ext_resource type="Texture2D" uid="uid://b4igvuap2n22d" path="res://graphics/pokemon/thwackey/icon.png" id="8_ixorm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qu1ad"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bd76y"]
+
+[sub_resource type="Resource" id="Resource_vuulv"]
+script = ExtResource("4_bblxn")
+metodo = 1
+param = 35
+especieDestino = 812
+
+[sub_resource type="Resource" id="Resource_pefbh"]
+script = ExtResource("9_qu1ad")
+nivel = 0
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_4qksf"]
+script = ExtResource("9_qu1ad")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_01edv"]
+script = ExtResource("9_qu1ad")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4ye62"]
+script = ExtResource("9_qu1ad")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_5k7o0"]
+script = ExtResource("9_qu1ad")
+moveID = 713
+
+[sub_resource type="Resource" id="Resource_eu40t"]
+script = ExtResource("9_qu1ad")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_b2g0b"]
+script = ExtResource("9_qu1ad")
+nivel = 19
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_bbrn2"]
+script = ExtResource("9_qu1ad")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_k1s7f"]
+script = ExtResource("9_qu1ad")
+nivel = 30
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_xp17e"]
+script = ExtResource("9_qu1ad")
+nivel = 36
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_8nr2u"]
+script = ExtResource("9_qu1ad")
+nivel = 42
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_lhpfo"]
+script = ExtResource("9_qu1ad")
+nivel = 48
+moveID = 283
+
+[resource]
+script = ExtResource("10_bd76y")
+id = 811
+baseHP = 70
+baseAttack = 85
+baseDefense = 70
+baseSpeed = 80
+baseSpAttack = 55
+baseSpDefense = 60
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 147
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 229])
+categoryName = "Beat"
+speciesName = "Thwackey"
+cryID = ExtResource("3_tqkhn")
+natDexNum = 811
+height = 0.7
+weight = 14.0
+description = "The faster a Thwackey can beat out
+a rhythm with its two sticks, the more
+respect it wins from its peers."
+bodyColor = 3
+frontNormal = ExtResource("6_eib2m")
+frontShiny = ExtResource("7_35li3")
+backNormal = ExtResource("1_h86px")
+backShiny = ExtResource("2_v7jp7")
+icon = ExtResource("8_ixorm")
+frontPicYOffset = 7
+backPicYOffset = 5
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_qu1ad")]([SubResource("Resource_pefbh"), SubResource("Resource_4qksf"), SubResource("Resource_01edv"), SubResource("Resource_4ye62"), SubResource("Resource_5k7o0"), SubResource("Resource_eu40t"), SubResource("Resource_b2g0b"), SubResource("Resource_bbrn2"), SubResource("Resource_k1s7f"), SubResource("Resource_xp17e"), SubResource("Resource_8nr2u"), SubResource("Resource_lhpfo")])
+evolutions = Array[ExtResource("4_bblxn")]([SubResource("Resource_vuulv")])

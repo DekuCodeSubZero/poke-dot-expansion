@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bua51uwkxhia8"]
+
+[ext_resource type="Texture2D" uid="uid://bbdikg224go2a" path="res://graphics/pokemon/ponyta/back.png" id="1_4bah2"]
+[ext_resource type="Texture2D" uid="uid://bpwbmx5mtbh05" path="res://graphics/pokemon/ponyta/back_shiny.png" id="2_vgcjw"]
+[ext_resource type="AudioStream" uid="uid://cfu4ttvwo05r0" path="res://sfx/se/cries/ponyta.wav" id="3_w8ydm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ffo4q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_srfx3"]
+[ext_resource type="Texture2D" uid="uid://cm6kbf7qw8y8u" path="res://graphics/pokemon/ponyta/front.png" id="6_fqs0j"]
+[ext_resource type="Texture2D" uid="uid://b4s0fxkoyu3um" path="res://graphics/pokemon/ponyta/front_shiny.png" id="7_lwdrp"]
+[ext_resource type="Texture2D" uid="uid://3turdrrqqtgb" path="res://graphics/pokemon/ponyta/icon.png" id="8_44yxa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e3ca7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lafn6"]
+
+[sub_resource type="Resource" id="Resource_3lcxx"]
+script = ExtResource("4_ffo4q")
+metodo = 1
+param = 40
+especieDestino = 78
+
+[sub_resource type="Resource" id="Resource_ceeoa"]
+script = ExtResource("9_e3ca7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_5igmk"]
+script = ExtResource("9_e3ca7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_n1nvk"]
+script = ExtResource("9_e3ca7")
+nivel = 5
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_mg77u"]
+script = ExtResource("9_e3ca7")
+nivel = 10
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_gh4el"]
+script = ExtResource("9_e3ca7")
+nivel = 15
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_33cir"]
+script = ExtResource("9_e3ca7")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_gyor5"]
+script = ExtResource("9_e3ca7")
+nivel = 25
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_muyb4"]
+script = ExtResource("9_e3ca7")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_n5jud"]
+script = ExtResource("9_e3ca7")
+nivel = 35
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_golls"]
+script = ExtResource("9_e3ca7")
+nivel = 41
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_re7w4"]
+script = ExtResource("9_e3ca7")
+nivel = 45
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_yykfh"]
+script = ExtResource("9_e3ca7")
+nivel = 50
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_8pb0w"]
+script = ExtResource("9_e3ca7")
+nivel = 55
+moveID = 394
+
+[resource]
+script = ExtResource("10_lafn6")
+id = 77
+baseHP = 50
+baseAttack = 85
+baseDefense = 55
+baseSpeed = 90
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([11, 11])
+catchRate = 190
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 18, 49])
+categoryName = "Fire Horse"
+speciesName = "Ponyta"
+cryID = ExtResource("3_w8ydm")
+natDexNum = 77
+height = 1.0
+weight = 30.0
+description = "A Ponyta is very weak at birth. It can
+barely stand up. Its legs become stronger
+as it stumbles and falls while trying to
+keep up with its parent."
+bodyColor = 2
+frontNormal = ExtResource("6_fqs0j")
+frontShiny = ExtResource("7_lwdrp")
+backNormal = ExtResource("1_4bah2")
+backShiny = ExtResource("2_vgcjw")
+icon = ExtResource("8_44yxa")
+levelUpLearnset = Array[ExtResource("9_e3ca7")]([SubResource("Resource_ceeoa"), SubResource("Resource_5igmk"), SubResource("Resource_n1nvk"), SubResource("Resource_mg77u"), SubResource("Resource_gh4el"), SubResource("Resource_33cir"), SubResource("Resource_gyor5"), SubResource("Resource_muyb4"), SubResource("Resource_n5jud"), SubResource("Resource_golls"), SubResource("Resource_re7w4"), SubResource("Resource_yykfh"), SubResource("Resource_8pb0w")])
+evolutions = Array[ExtResource("4_ffo4q")]([SubResource("Resource_3lcxx")])
+formSpeciesIDTable = Array[int]([77, 975])

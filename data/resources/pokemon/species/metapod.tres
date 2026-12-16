@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://baj45i8hfrwfr"]
+
+[ext_resource type="Texture2D" uid="uid://cyjxi36gi8y3w" path="res://graphics/pokemon/metapod/back.png" id="1_vicne"]
+[ext_resource type="Texture2D" uid="uid://dvf5ms5yuv7ci" path="res://graphics/pokemon/metapod/back_shiny.png" id="2_0xqx3"]
+[ext_resource type="AudioStream" uid="uid://ccaqbufpumi4w" path="res://sfx/se/cries/metapod.wav" id="3_r5att"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dks75"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7honx"]
+[ext_resource type="Texture2D" uid="uid://c6aednjnxknf5" path="res://graphics/pokemon/metapod/front.png" id="6_pjswk"]
+[ext_resource type="Texture2D" uid="uid://cbv417cattpor" path="res://graphics/pokemon/metapod/front_shiny.png" id="7_nrcdg"]
+[ext_resource type="Texture2D" uid="uid://boy1rcfjcmcm8" path="res://graphics/pokemon/metapod/icon.png" id="8_n54b5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fdj8y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k0tfa"]
+
+[sub_resource type="Resource" id="Resource_1yyn1"]
+script = ExtResource("4_dks75")
+metodo = 1
+param = 10
+especieDestino = 12
+
+[sub_resource type="Resource" id="Resource_xj27l"]
+script = ExtResource("9_fdj8y")
+nivel = 0
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_iqth1"]
+script = ExtResource("9_fdj8y")
+moveID = 106
+
+[resource]
+script = ExtResource("10_k0tfa")
+id = 11
+baseHP = 50
+baseAttack = 20
+baseDefense = 55
+baseSpeed = 30
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([7, 7])
+catchRate = 120
+expYield = 72
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([61, 0, 0])
+categoryName = "Cocoon"
+speciesName = "Metapod"
+cryID = ExtResource("3_r5att")
+natDexNum = 11
+height = 0.7
+weight = 9.9
+description = "Its shell is as hard as an iron slab.
+A Metapod does not move very much
+because it is preparing its soft innards
+for evolution inside the shell."
+bodyColor = 3
+frontNormal = ExtResource("6_pjswk")
+frontShiny = ExtResource("7_nrcdg")
+backNormal = ExtResource("1_vicne")
+backShiny = ExtResource("2_0xqx3")
+icon = ExtResource("8_n54b5")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_fdj8y")]([SubResource("Resource_xj27l"), SubResource("Resource_iqth1")])
+evolutions = Array[ExtResource("4_dks75")]([SubResource("Resource_1yyn1")])

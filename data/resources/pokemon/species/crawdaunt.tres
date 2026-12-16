@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://btn2b5ju6edx1"]
+
+[ext_resource type="Texture2D" uid="uid://d4if8i2fx816r" path="res://graphics/pokemon/crawdaunt/back.png" id="1_87dqb"]
+[ext_resource type="Texture2D" uid="uid://bgsj7fuym2rml" path="res://graphics/pokemon/crawdaunt/back_shiny.png" id="2_3txop"]
+[ext_resource type="AudioStream" uid="uid://76guy28j3j7u" path="res://sfx/se/cries/crawdaunt.wav" id="3_rbmv5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5541h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ta8fs"]
+[ext_resource type="Texture2D" uid="uid://be5sgj3cgyvbs" path="res://graphics/pokemon/crawdaunt/front.png" id="6_2db3d"]
+[ext_resource type="Texture2D" uid="uid://bc76a3ap45cgh" path="res://graphics/pokemon/crawdaunt/front_shiny.png" id="7_17fbb"]
+[ext_resource type="Texture2D" uid="uid://cd8552ey6qefl" path="res://graphics/pokemon/crawdaunt/icon.png" id="8_vbiqx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_suwxy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s0pl2"]
+
+[sub_resource type="Resource" id="Resource_ls106"]
+script = ExtResource("9_suwxy")
+nivel = 0
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_7sbj2"]
+script = ExtResource("9_suwxy")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_26hev"]
+script = ExtResource("9_suwxy")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_d7s41"]
+script = ExtResource("9_suwxy")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_onxqw"]
+script = ExtResource("9_suwxy")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_6sgs6"]
+script = ExtResource("9_suwxy")
+nivel = 12
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_iydvv"]
+script = ExtResource("9_suwxy")
+nivel = 16
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_ufk32"]
+script = ExtResource("9_suwxy")
+nivel = 20
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_8tr4d"]
+script = ExtResource("9_suwxy")
+nivel = 24
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_d04bv"]
+script = ExtResource("9_suwxy")
+nivel = 28
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_ofq68"]
+script = ExtResource("9_suwxy")
+nivel = 34
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_jd16g"]
+script = ExtResource("9_suwxy")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_5gv60"]
+script = ExtResource("9_suwxy")
+nivel = 46
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_tkhws"]
+script = ExtResource("9_suwxy")
+nivel = 52
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_i83wc"]
+script = ExtResource("9_suwxy")
+nivel = 58
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_p7007"]
+script = ExtResource("9_suwxy")
+nivel = 64
+moveID = 12
+
+[resource]
+script = ExtResource("10_s0pl2")
+id = 342
+baseHP = 63
+baseAttack = 120
+baseDefense = 85
+baseSpeed = 55
+baseSpAttack = 90
+baseSpDefense = 55
+types = Array[int]([12, 18])
+catchRate = 155
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 2
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([52, 75, 91])
+categoryName = "Rogue"
+speciesName = "Crawdaunt"
+cryID = ExtResource("3_rbmv5")
+natDexNum = 342
+height = 1.1
+weight = 32.8
+description = "A brutish Pokémon that loves to battle.
+A veteran Crawdaunt that has prevailed in
+hundreds of battles has giant pincers
+marked with countless scars."
+frontNormal = ExtResource("6_2db3d")
+frontShiny = ExtResource("7_17fbb")
+backNormal = ExtResource("1_87dqb")
+backShiny = ExtResource("2_3txop")
+icon = ExtResource("8_vbiqx")
+levelUpLearnset = Array[ExtResource("9_suwxy")]([SubResource("Resource_ls106"), SubResource("Resource_7sbj2"), SubResource("Resource_26hev"), SubResource("Resource_d7s41"), SubResource("Resource_onxqw"), SubResource("Resource_6sgs6"), SubResource("Resource_iydvv"), SubResource("Resource_ufk32"), SubResource("Resource_8tr4d"), SubResource("Resource_d04bv"), SubResource("Resource_ofq68"), SubResource("Resource_jd16g"), SubResource("Resource_5gv60"), SubResource("Resource_tkhws"), SubResource("Resource_i83wc"), SubResource("Resource_p7007")])

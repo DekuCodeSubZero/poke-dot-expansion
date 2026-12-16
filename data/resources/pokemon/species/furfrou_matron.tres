@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://djbdvks8e0a6x"]
+
+[ext_resource type="Texture2D" uid="uid://birqnj2fd17fj" path="res://graphics/pokemon/furfrou/matron/back.png" id="1_nfcyr"]
+[ext_resource type="Texture2D" uid="uid://dx8yowlhl5eff" path="res://graphics/pokemon/furfrou/matron/back_shiny.png" id="2_sdaxn"]
+[ext_resource type="AudioStream" uid="uid://bopic65qvl547" path="res://sfx/se/cries/furfrou.wav" id="3_fcjr6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vlpek"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wphfl"]
+[ext_resource type="Texture2D" uid="uid://ddk3txutxl7j6" path="res://graphics/pokemon/furfrou/matron/front.png" id="6_7hmrq"]
+[ext_resource type="Texture2D" uid="uid://d3evn10qrkatv" path="res://graphics/pokemon/furfrou/matron/front_shiny.png" id="7_tsevu"]
+[ext_resource type="Texture2D" uid="uid://bx2p1p1qqivd3" path="res://graphics/pokemon/furfrou/matron/icon.png" id="8_6ry0f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pbw8d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c4m8p"]
+
+[sub_resource type="Resource" id="Resource_hav2o"]
+script = ExtResource("5_wphfl")
+metodo = 4
+especieDestino = 676
+
+[sub_resource type="Resource" id="Resource_yac2b"]
+script = ExtResource("5_wphfl")
+metodo = 27
+especieDestino = 676
+
+[sub_resource type="Resource" id="Resource_mynle"]
+script = ExtResource("9_pbw8d")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_m3nq5"]
+script = ExtResource("9_pbw8d")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_bk8wk"]
+script = ExtResource("9_pbw8d")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_rva81"]
+script = ExtResource("9_pbw8d")
+nivel = 9
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_gofiw"]
+script = ExtResource("9_pbw8d")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_tltn4"]
+script = ExtResource("9_pbw8d")
+nivel = 15
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_3n6sb"]
+script = ExtResource("9_pbw8d")
+nivel = 22
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_e2xs2"]
+script = ExtResource("9_pbw8d")
+nivel = 27
+moveID = 316
+
+[sub_resource type="Resource" id="Resource_6pm4f"]
+script = ExtResource("9_pbw8d")
+nivel = 33
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_r7qpt"]
+script = ExtResource("9_pbw8d")
+nivel = 35
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_wbv5c"]
+script = ExtResource("9_pbw8d")
+nivel = 38
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_28m4w"]
+script = ExtResource("9_pbw8d")
+nivel = 42
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_2toph"]
+script = ExtResource("9_pbw8d")
+nivel = 48
+moveID = 538
+
+[resource]
+script = ExtResource("10_c4m8p")
+id = 1150
+baseHP = 75
+baseAttack = 80
+baseDefense = 60
+baseSpeed = 102
+baseSpAttack = 65
+baseSpDefense = 90
+types = Array[int]([1, 1])
+catchRate = 160
+expYield = 165
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([169, 0, 0])
+categoryName = "Poodle"
+speciesName = "Furfrou"
+cryID = ExtResource("3_fcjr6")
+natDexNum = 676
+height = 1.2
+weight = 28.0
+description = "Trimming its fluffy fur not only makes
+it more elegant but also increases the
+swiftness of its movements. These
+Pokémon were the guardians of kings."
+bodyColor = 8
+frontNormal = ExtResource("6_7hmrq")
+frontShiny = ExtResource("7_tsevu")
+backNormal = ExtResource("1_nfcyr")
+backShiny = ExtResource("2_sdaxn")
+icon = ExtResource("8_6ry0f")
+frontPicYOffset = 2
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_pbw8d")]([SubResource("Resource_mynle"), SubResource("Resource_m3nq5"), SubResource("Resource_bk8wk"), SubResource("Resource_rva81"), SubResource("Resource_gofiw"), SubResource("Resource_tltn4"), SubResource("Resource_3n6sb"), SubResource("Resource_e2xs2"), SubResource("Resource_6pm4f"), SubResource("Resource_r7qpt"), SubResource("Resource_wbv5c"), SubResource("Resource_28m4w"), SubResource("Resource_2toph")])
+formSpeciesIDTable = Array[int]([676, 1146, 1147, 1148, 1149, 1150, 1151, 1152, 1153, 1154])
+formChangeTable = Array[ExtResource("5_wphfl")]([SubResource("Resource_hav2o"), SubResource("Resource_yac2b")])

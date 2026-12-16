@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5v3nqggrjg37"]
+
+[ext_resource type="Texture2D" uid="uid://2eqhr461rnob" path="res://graphics/pokemon/floette/back.png" id="1_v01tv"]
+[ext_resource type="Texture2D" uid="uid://8uqg0hlq5w5k" path="res://graphics/pokemon/floette/back_shiny.png" id="2_dkj58"]
+[ext_resource type="AudioStream" uid="uid://diyn8l02u56b2" path="res://sfx/se/cries/floette.wav" id="3_tyxow"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_21sg4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y8aw2"]
+[ext_resource type="Texture2D" uid="uid://bnl2uqu257t0k" path="res://graphics/pokemon/floette/front.png" id="6_utimt"]
+[ext_resource type="Texture2D" uid="uid://csxw30gdqr3ei" path="res://graphics/pokemon/floette/front_shiny.png" id="7_1nblj"]
+[ext_resource type="Texture2D" uid="uid://crghtdl0wec3h" path="res://graphics/pokemon/floette/icon.png" id="8_mwjdw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kntnd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s78rm"]
+
+[sub_resource type="Resource" id="Resource_3yvea"]
+script = ExtResource("4_21sg4")
+metodo = 3
+param = 218
+
+[sub_resource type="Resource" id="Resource_xtpi2"]
+script = ExtResource("9_kntnd")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_rjayb"]
+script = ExtResource("9_kntnd")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ymyh0"]
+script = ExtResource("9_kntnd")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_dndih"]
+script = ExtResource("9_kntnd")
+nivel = 10
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_4vn1r"]
+script = ExtResource("9_kntnd")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_xw8gi"]
+script = ExtResource("9_kntnd")
+nivel = 20
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_0lm5d"]
+script = ExtResource("9_kntnd")
+nivel = 25
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_ajih6"]
+script = ExtResource("9_kntnd")
+nivel = 27
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_xscwp"]
+script = ExtResource("9_kntnd")
+nivel = 33
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_authf"]
+script = ExtResource("9_kntnd")
+nivel = 38
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_kva70"]
+script = ExtResource("9_kntnd")
+nivel = 43
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_42ctt"]
+script = ExtResource("9_kntnd")
+nivel = 46
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_d2hye"]
+script = ExtResource("9_kntnd")
+nivel = 51
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_56tcu"]
+script = ExtResource("9_kntnd")
+nivel = 58
+moveID = 76
+
+[resource]
+script = ExtResource("10_s78rm")
+id = 1139
+baseHP = 54
+baseAttack = 45
+baseDefense = 47
+baseSpeed = 52
+baseSpAttack = 75
+baseSpDefense = 98
+types = Array[int]([19, 19])
+catchRate = 120
+expYield = 130
+evYieldSpDefense = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([166, 0, 180])
+categoryName = "Single Bloom"
+speciesName = "Floette"
+cryID = ExtResource("3_tyxow")
+natDexNum = 670
+height = 0.2
+weight = 0.9
+description = "Whenever this Pokémon finds
+flowering plants that are withering, it
+will bring them back to its territory
+and care for them."
+bodyColor = 8
+frontNormal = ExtResource("6_utimt")
+frontShiny = ExtResource("7_1nblj")
+backNormal = ExtResource("1_v01tv")
+backShiny = ExtResource("2_dkj58")
+icon = ExtResource("8_mwjdw")
+frontPicYOffset = 3
+backPicYOffset = 2
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_kntnd")]([SubResource("Resource_xtpi2"), SubResource("Resource_rjayb"), SubResource("Resource_ymyh0"), SubResource("Resource_dndih"), SubResource("Resource_4vn1r"), SubResource("Resource_xw8gi"), SubResource("Resource_0lm5d"), SubResource("Resource_ajih6"), SubResource("Resource_xscwp"), SubResource("Resource_authf"), SubResource("Resource_kva70"), SubResource("Resource_42ctt"), SubResource("Resource_d2hye"), SubResource("Resource_56tcu")])
+evolutions = Array[ExtResource("4_21sg4")]([SubResource("Resource_3yvea")])
+formSpeciesIDTable = Array[int]([670, 1137, 1138, 1139, 1140, 1141, 1545])

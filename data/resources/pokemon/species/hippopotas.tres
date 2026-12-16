@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6bcrangj5bi1"]
+
+[ext_resource type="Texture2D" uid="uid://dtvq2rj4pdpfd" path="res://graphics/pokemon/hippopotas/back.png" id="1_vqmbd"]
+[ext_resource type="Texture2D" uid="uid://nc7m6c6s3mkf" path="res://graphics/pokemon/hippopotas/back_shiny.png" id="2_230t3"]
+[ext_resource type="AudioStream" uid="uid://b2y3emjp1jc28" path="res://sfx/se/cries/hippopotas.wav" id="3_0jqb2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3ejvb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wm3ux"]
+[ext_resource type="Texture2D" uid="uid://bxsd2qcyuhvkf" path="res://graphics/pokemon/hippopotas/front.png" id="6_taep8"]
+[ext_resource type="Texture2D" uid="uid://b7h3v6nkv45m0" path="res://graphics/pokemon/hippopotas/front_shiny.png" id="7_kcipn"]
+[ext_resource type="Texture2D" uid="uid://ga2e7q6jedqv" path="res://graphics/pokemon/hippopotas/icon.png" id="8_l0ta2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yg670"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_intpd"]
+
+[sub_resource type="Resource" id="Resource_l5bao"]
+script = ExtResource("4_3ejvb")
+metodo = 1
+param = 34
+especieDestino = 450
+
+[sub_resource type="Resource" id="Resource_k36dq"]
+script = ExtResource("9_yg670")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_5r08h"]
+script = ExtResource("9_yg670")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jrmtx"]
+script = ExtResource("9_yg670")
+nivel = 4
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_3m4w7"]
+script = ExtResource("9_yg670")
+nivel = 8
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_1rw4i"]
+script = ExtResource("9_yg670")
+nivel = 12
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_5yv8g"]
+script = ExtResource("9_yg670")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_7a4h6"]
+script = ExtResource("9_yg670")
+nivel = 20
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_sioxp"]
+script = ExtResource("9_yg670")
+nivel = 24
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_7x4gf"]
+script = ExtResource("9_yg670")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_wiaq7"]
+script = ExtResource("9_yg670")
+nivel = 32
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_qijce"]
+script = ExtResource("9_yg670")
+nivel = 36
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_s0lbr"]
+script = ExtResource("9_yg670")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_yqy52"]
+script = ExtResource("9_yg670")
+nivel = 44
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_nhi0e"]
+script = ExtResource("9_yg670")
+nivel = 48
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_cruw6"]
+script = ExtResource("9_yg670")
+nivel = 52
+moveID = 303
+
+[resource]
+script = ExtResource("10_intpd")
+id = 449
+baseHP = 68
+baseAttack = 72
+baseDefense = 78
+baseSpeed = 32
+baseSpAttack = 38
+baseSpDefense = 42
+types = Array[int]([5, 5])
+catchRate = 140
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 30
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([45, 0, 159])
+categoryName = "Hippo"
+speciesName = "Hippopotas"
+cryID = ExtResource("3_0jqb2")
+natDexNum = 449
+height = 0.8
+weight = 49.5
+description = "Hippopotas shuts its nostrils tight when
+travelling through sand. Instead of
+perspiration, it expels grains of sand
+from its body."
+bodyColor = 5
+frontNormal = ExtResource("6_taep8")
+frontShiny = ExtResource("7_kcipn")
+backNormal = ExtResource("1_vqmbd")
+backShiny = ExtResource("2_230t3")
+icon = ExtResource("8_l0ta2")
+frontPicYOffset = 12
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_yg670")]([SubResource("Resource_k36dq"), SubResource("Resource_5r08h"), SubResource("Resource_jrmtx"), SubResource("Resource_3m4w7"), SubResource("Resource_1rw4i"), SubResource("Resource_5yv8g"), SubResource("Resource_7a4h6"), SubResource("Resource_sioxp"), SubResource("Resource_7x4gf"), SubResource("Resource_wiaq7"), SubResource("Resource_qijce"), SubResource("Resource_s0lbr"), SubResource("Resource_yqy52"), SubResource("Resource_nhi0e"), SubResource("Resource_cruw6")])
+evolutions = Array[ExtResource("4_3ejvb")]([SubResource("Resource_l5bao")])

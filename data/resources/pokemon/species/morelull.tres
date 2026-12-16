@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://3qljv7bbddbg"]
+
+[ext_resource type="Texture2D" uid="uid://bo8f2rp4s4wg0" path="res://graphics/pokemon/morelull/back.png" id="1_wr6vb"]
+[ext_resource type="Texture2D" uid="uid://cy1v3c5hlgbjw" path="res://graphics/pokemon/morelull/back_shiny.png" id="2_w1y45"]
+[ext_resource type="AudioStream" uid="uid://xifdq4wicund" path="res://sfx/se/cries/morelull.wav" id="3_abrum"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vjb7e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ghnc5"]
+[ext_resource type="Texture2D" uid="uid://cplmp31rdeemy" path="res://graphics/pokemon/morelull/front.png" id="6_0t01r"]
+[ext_resource type="Texture2D" uid="uid://bgbsctpl82y1" path="res://graphics/pokemon/morelull/front_shiny.png" id="7_uyqpd"]
+[ext_resource type="Texture2D" uid="uid://b8cp5rqrmud2y" path="res://graphics/pokemon/morelull/icon.png" id="8_5mdr2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tf5dm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0q5ps"]
+
+[sub_resource type="Resource" id="Resource_kbtad"]
+script = ExtResource("4_vjb7e")
+metodo = 1
+param = 24
+especieDestino = 756
+
+[sub_resource type="Resource" id="Resource_sff4r"]
+script = ExtResource("9_tf5dm")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_mdwty"]
+script = ExtResource("9_tf5dm")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_bietj"]
+script = ExtResource("9_tf5dm")
+nivel = 4
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_stwur"]
+script = ExtResource("9_tf5dm")
+nivel = 8
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_5n884"]
+script = ExtResource("9_tf5dm")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_1ex4f"]
+script = ExtResource("9_tf5dm")
+nivel = 16
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_5canp"]
+script = ExtResource("9_tf5dm")
+nivel = 20
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_koytu"]
+script = ExtResource("9_tf5dm")
+nivel = 25
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_oqtkm"]
+script = ExtResource("9_tf5dm")
+nivel = 28
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_iv80h"]
+script = ExtResource("9_tf5dm")
+nivel = 32
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_kjhv4"]
+script = ExtResource("9_tf5dm")
+nivel = 36
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_vt7cn"]
+script = ExtResource("9_tf5dm")
+nivel = 40
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_8p0i2"]
+script = ExtResource("9_tf5dm")
+nivel = 44
+moveID = 138
+
+[resource]
+script = ExtResource("10_0q5ps")
+id = 755
+baseHP = 40
+baseAttack = 35
+baseDefense = 55
+baseSpeed = 15
+baseSpAttack = 65
+baseSpDefense = 75
+types = Array[int]([13, 19])
+catchRate = 190
+expYield = 57
+evYieldSpDefense = 1
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([35, 27, 44])
+categoryName = "Illuminate"
+speciesName = "Morelull"
+cryID = ExtResource("3_abrum")
+natDexNum = 755
+height = 0.2
+weight = 1.5
+description = "As it drowses the day away, it nourishes
+itself by sucking from tree roots.
+It wakens at the fall of night, wandering
+off in search of a new tree."
+bodyColor = 6
+frontNormal = ExtResource("6_0t01r")
+frontShiny = ExtResource("7_uyqpd")
+backNormal = ExtResource("1_wr6vb")
+backShiny = ExtResource("2_w1y45")
+icon = ExtResource("8_5mdr2")
+frontPicYOffset = 10
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_tf5dm")]([SubResource("Resource_sff4r"), SubResource("Resource_mdwty"), SubResource("Resource_bietj"), SubResource("Resource_stwur"), SubResource("Resource_5n884"), SubResource("Resource_1ex4f"), SubResource("Resource_5canp"), SubResource("Resource_koytu"), SubResource("Resource_oqtkm"), SubResource("Resource_iv80h"), SubResource("Resource_kjhv4"), SubResource("Resource_vt7cn"), SubResource("Resource_8p0i2")])
+evolutions = Array[ExtResource("4_vjb7e")]([SubResource("Resource_kbtad")])

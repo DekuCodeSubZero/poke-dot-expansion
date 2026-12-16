@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bsguqoih1s3fw"]
+
+[ext_resource type="Texture2D" uid="uid://dmehjb6n1w0b5" path="res://graphics/pokemon/charjabug/back.png" id="1_1v7ll"]
+[ext_resource type="Texture2D" uid="uid://cq1fk82a0xhfq" path="res://graphics/pokemon/charjabug/back_shiny.png" id="2_2u38k"]
+[ext_resource type="AudioStream" uid="uid://c60ixexhtv8mo" path="res://sfx/se/cries/charjabug.wav" id="3_cud5c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8q1tw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iop1k"]
+[ext_resource type="Texture2D" uid="uid://mccd7ahtrum6" path="res://graphics/pokemon/charjabug/front.png" id="6_3mxmt"]
+[ext_resource type="Texture2D" uid="uid://xl7bh37icuxk" path="res://graphics/pokemon/charjabug/front_shiny.png" id="7_s8ooq"]
+[ext_resource type="Texture2D" uid="uid://xdgea63hyiod" path="res://graphics/pokemon/charjabug/icon.png" id="8_xy2ru"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0am7v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ncvic"]
+
+[sub_resource type="Resource" id="Resource_ir12j"]
+script = ExtResource("4_8q1tw")
+metodo = 1
+especieDestino = 738
+
+[sub_resource type="Resource" id="Resource_p21kl"]
+script = ExtResource("4_8q1tw")
+metodo = 3
+param = 213
+especieDestino = 738
+
+[sub_resource type="Resource" id="Resource_taolk"]
+script = ExtResource("4_8q1tw")
+especieDestino = 1478
+
+[sub_resource type="Resource" id="Resource_vq3tn"]
+script = ExtResource("9_0am7v")
+nivel = 0
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_f74yr"]
+script = ExtResource("9_0am7v")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_hfhpu"]
+script = ExtResource("9_0am7v")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_ai3wq"]
+script = ExtResource("9_0am7v")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_vcf6h"]
+script = ExtResource("9_0am7v")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_2i0yf"]
+script = ExtResource("9_0am7v")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_dbnkv"]
+script = ExtResource("9_0am7v")
+nivel = 23
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_ld1a3"]
+script = ExtResource("9_0am7v")
+nivel = 29
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_b18nj"]
+script = ExtResource("9_0am7v")
+nivel = 36
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_nti61"]
+script = ExtResource("9_0am7v")
+nivel = 43
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_7ovub"]
+script = ExtResource("9_0am7v")
+nivel = 50
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_t0iid"]
+script = ExtResource("9_0am7v")
+nivel = 57
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_26i1l"]
+script = ExtResource("9_0am7v")
+nivel = 64
+moveID = 435
+
+[resource]
+script = ExtResource("10_ncvic")
+id = 737
+baseHP = 57
+baseAttack = 82
+baseDefense = 95
+baseSpeed = 36
+baseSpAttack = 55
+baseSpDefense = 75
+types = Array[int]([7, 14])
+catchRate = 120
+expYield = 140
+evYieldDefense = 2
+itemRare = 456
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([217, 0, 0])
+categoryName = "Battery"
+speciesName = "Charjabug"
+cryID = ExtResource("3_cud5c")
+natDexNum = 737
+height = 0.5
+weight = 10.5
+description = "From the food it digests, it generates
+electricity, and it stores this energy in
+its electric sac. On camping trips, people
+are grateful to have one around."
+bodyColor = 3
+frontNormal = ExtResource("6_3mxmt")
+frontShiny = ExtResource("7_s8ooq")
+backNormal = ExtResource("1_1v7ll")
+backShiny = ExtResource("2_2u38k")
+icon = ExtResource("8_xy2ru")
+frontPicYOffset = 14
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_0am7v")]([SubResource("Resource_vq3tn"), SubResource("Resource_f74yr"), SubResource("Resource_hfhpu"), SubResource("Resource_ai3wq"), SubResource("Resource_vcf6h"), SubResource("Resource_2i0yf"), SubResource("Resource_dbnkv"), SubResource("Resource_ld1a3"), SubResource("Resource_b18nj"), SubResource("Resource_nti61"), SubResource("Resource_7ovub"), SubResource("Resource_t0iid"), SubResource("Resource_26i1l")])
+evolutions = Array[ExtResource("4_8q1tw")]([SubResource("Resource_ir12j"), SubResource("Resource_p21kl"), SubResource("Resource_taolk")])

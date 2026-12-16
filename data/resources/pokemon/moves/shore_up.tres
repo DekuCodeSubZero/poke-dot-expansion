@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b2i4j22cho4pe"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_15igt"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_djl2r"]
+
+[sub_resource type="Resource" id="Resource_t1hf7"]
+script = ExtResource("1_15igt")
+moveEffect = 109
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_djl2r")
+id = 622
+moveName = "Shore Up"
+description = "Restores the user's HP.
+More HP in a sandstorm."
+effect = 216
+type = 5
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_15igt")]([SubResource("Resource_t1hf7")])

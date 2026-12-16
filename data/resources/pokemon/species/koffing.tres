@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dgcwxpqbg7asw"]
+
+[ext_resource type="Texture2D" uid="uid://bvnoxvqroxd1" path="res://graphics/pokemon/koffing/back.png" id="1_pvqpl"]
+[ext_resource type="Texture2D" uid="uid://8gdw2hv6kvlo" path="res://graphics/pokemon/koffing/back_shiny.png" id="2_6kouj"]
+[ext_resource type="AudioStream" uid="uid://dt1c6lf5myydl" path="res://sfx/se/cries/koffing.wav" id="3_igv2u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vdxrm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t7bx6"]
+[ext_resource type="Texture2D" uid="uid://bpjv6w5uporon" path="res://graphics/pokemon/koffing/front.png" id="6_ojrua"]
+[ext_resource type="Texture2D" uid="uid://udd67capw8xn" path="res://graphics/pokemon/koffing/front_shiny.png" id="7_75jcc"]
+[ext_resource type="Texture2D" uid="uid://vyava788gpen" path="res://graphics/pokemon/koffing/icon.png" id="8_jxoka"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_luklm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ew1on"]
+
+[sub_resource type="Resource" id="Resource_ai0r7"]
+script = ExtResource("4_vdxrm")
+metodo = 1
+param = 35
+especieDestino = 110
+
+[sub_resource type="Resource" id="Resource_c5cu4"]
+script = ExtResource("4_vdxrm")
+metodo = 1
+param = 35
+especieDestino = 980
+
+[sub_resource type="Resource" id="Resource_rqwep"]
+script = ExtResource("9_luklm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hpwlp"]
+script = ExtResource("9_luklm")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_7trbp"]
+script = ExtResource("9_luklm")
+nivel = 4
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_ifbih"]
+script = ExtResource("9_luklm")
+nivel = 8
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_rqwwj"]
+script = ExtResource("9_luklm")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_k8y2k"]
+script = ExtResource("9_luklm")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_as2ea"]
+script = ExtResource("9_luklm")
+nivel = 20
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_gwfo0"]
+script = ExtResource("9_luklm")
+nivel = 24
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_g18e3"]
+script = ExtResource("9_luklm")
+nivel = 28
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_ogyd3"]
+script = ExtResource("9_luklm")
+nivel = 32
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_cwx43"]
+script = ExtResource("9_luklm")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_0pmt8"]
+script = ExtResource("9_luklm")
+nivel = 40
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_tu3c7"]
+script = ExtResource("9_luklm")
+nivel = 44
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_o6fbi"]
+script = ExtResource("9_luklm")
+nivel = 48
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_5s0de"]
+script = ExtResource("9_luklm")
+nivel = 52
+moveID = 194
+
+[resource]
+script = ExtResource("10_ew1on")
+id = 109
+baseHP = 40
+baseAttack = 65
+baseDefense = 95
+baseSpeed = 35
+baseSpAttack = 60
+types = Array[int]([4, 4])
+catchRate = 190
+evYieldDefense = 1
+itemRare = 468
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 256, 1])
+categoryName = "Poison Gas"
+speciesName = "Koffing"
+cryID = ExtResource("3_igv2u")
+natDexNum = 109
+height = 0.6
+weight = 1.0
+description = "Getting up close to a Koffing will give
+you a chance to observe, through its thin
+skin, the toxic gases swirling inside. It
+blows up at the slightest stimulation."
+bodyColor = 6
+frontNormal = ExtResource("6_ojrua")
+frontShiny = ExtResource("7_75jcc")
+backNormal = ExtResource("1_pvqpl")
+backShiny = ExtResource("2_6kouj")
+icon = ExtResource("8_jxoka")
+levelUpLearnset = Array[ExtResource("9_luklm")]([SubResource("Resource_rqwep"), SubResource("Resource_hpwlp"), SubResource("Resource_7trbp"), SubResource("Resource_ifbih"), SubResource("Resource_rqwwj"), SubResource("Resource_k8y2k"), SubResource("Resource_as2ea"), SubResource("Resource_gwfo0"), SubResource("Resource_g18e3"), SubResource("Resource_ogyd3"), SubResource("Resource_cwx43"), SubResource("Resource_0pmt8"), SubResource("Resource_tu3c7"), SubResource("Resource_o6fbi"), SubResource("Resource_5s0de")])
+evolutions = Array[ExtResource("4_vdxrm")]([SubResource("Resource_ai0r7"), SubResource("Resource_c5cu4")])

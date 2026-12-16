@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://1k3quv6kmn5h"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_4itp8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ltpgn"]
+
+[sub_resource type="Resource" id="Resource_c17qt"]
+script = ExtResource("1_4itp8")
+moveEffect = 16
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_ltpgn")
+id = 568
+moveName = "Noble Roar"
+description = "Intimidates the foe, to cut
+Attack and Sp. Atk."
+effect = 2
+type = 1
+category = 3
+pp = 30
+zMoveValue = 11
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_4itp8")]([SubResource("Resource_c17qt")])

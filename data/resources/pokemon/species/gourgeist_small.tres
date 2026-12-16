@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dkef1nrwbjkjt"]
+
+[ext_resource type="Texture2D" uid="uid://3avcq0mbyg0d" path="res://graphics/pokemon/gourgeist/small/back.png" id="1_0x0je"]
+[ext_resource type="Texture2D" uid="uid://bq03r85dfy4tt" path="res://graphics/pokemon/gourgeist/small/back_shiny.png" id="2_3ghxh"]
+[ext_resource type="AudioStream" uid="uid://0pq17dd1ou00" path="res://sfx/se/cries/gourgeist.wav" id="3_1mctk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7m5xt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kag50"]
+[ext_resource type="Texture2D" uid="uid://b23243ncg1ssb" path="res://graphics/pokemon/gourgeist/small/front.png" id="6_3ji43"]
+[ext_resource type="Texture2D" uid="uid://b03amxqw3mvkn" path="res://graphics/pokemon/gourgeist/small/front_shiny.png" id="7_sey74"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_g56id"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="9_j41pj"]
+
+[sub_resource type="Resource" id="Resource_5p71w"]
+script = ExtResource("8_g56id")
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_yquk6"]
+script = ExtResource("8_g56id")
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_qvc2k"]
+script = ExtResource("8_g56id")
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_jk1xh"]
+script = ExtResource("8_g56id")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_iydg6"]
+script = ExtResource("8_g56id")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_chbae"]
+script = ExtResource("8_g56id")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_s8504"]
+script = ExtResource("8_g56id")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_1d7cg"]
+script = ExtResource("8_g56id")
+nivel = 16
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_sdux6"]
+script = ExtResource("8_g56id")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_h2r2n"]
+script = ExtResource("8_g56id")
+nivel = 24
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_ptxke"]
+script = ExtResource("8_g56id")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_6isdo"]
+script = ExtResource("8_g56id")
+nivel = 28
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_y2jhx"]
+script = ExtResource("8_g56id")
+nivel = 32
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_1sw4q"]
+script = ExtResource("8_g56id")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ndcss"]
+script = ExtResource("8_g56id")
+nivel = 40
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_e2tmp"]
+script = ExtResource("8_g56id")
+nivel = 44
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_l07tr"]
+script = ExtResource("8_g56id")
+nivel = 48
+moveID = 566
+
+[resource]
+script = ExtResource("9_j41pj")
+id = 1160
+baseHP = 55
+baseAttack = 85
+baseDefense = 122
+baseSpeed = 99
+baseSpAttack = 58
+baseSpDefense = 75
+types = Array[int]([8, 13])
+catchRate = 60
+expYield = 173
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([53, 119, 15])
+categoryName = "Pumpkin"
+speciesName = "Gourgeist"
+cryID = ExtResource("3_1mctk")
+natDexNum = 711
+height = 0.7
+weight = 9.5
+description = "A small-sized Pumpkaboo evolves
+into a small-sized Gourgeist. Its
+bodily proportions also get passed on
+to its descendants."
+bodyColor = 5
+frontNormal = ExtResource("6_3ji43")
+frontShiny = ExtResource("7_sey74")
+backNormal = ExtResource("1_0x0je")
+backShiny = ExtResource("2_3ghxh")
+frontPicYOffset = 5
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("8_g56id")]([SubResource("Resource_5p71w"), SubResource("Resource_yquk6"), SubResource("Resource_qvc2k"), SubResource("Resource_jk1xh"), SubResource("Resource_iydg6"), SubResource("Resource_chbae"), SubResource("Resource_s8504"), SubResource("Resource_1d7cg"), SubResource("Resource_sdux6"), SubResource("Resource_h2r2n"), SubResource("Resource_ptxke"), SubResource("Resource_6isdo"), SubResource("Resource_y2jhx"), SubResource("Resource_1sw4q"), SubResource("Resource_ndcss"), SubResource("Resource_e2tmp"), SubResource("Resource_l07tr")])
+formSpeciesIDTable = Array[int]([711, 1160, 1161, 1162])

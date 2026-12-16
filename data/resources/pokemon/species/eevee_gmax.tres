@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://g61gxgbtjv6l"]
+
+[ext_resource type="Texture2D" uid="uid://b3h5bmkdask71" path="res://graphics/pokemon/eevee/gmax/back.png" id="1_vc3u6"]
+[ext_resource type="Texture2D" uid="uid://db8lfet47bas8" path="res://graphics/pokemon/eevee/gmax/back_shiny.png" id="2_njkoo"]
+[ext_resource type="AudioStream" uid="uid://d32bgqtn3qb4w" path="res://sfx/se/cries/eevee.wav" id="3_mgbet"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n6itt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bbgj8"]
+[ext_resource type="Texture2D" uid="uid://becpt0pd805sw" path="res://graphics/pokemon/eevee/gmax/front.png" id="6_1ljfo"]
+[ext_resource type="Texture2D" uid="uid://blmceo87fen1p" path="res://graphics/pokemon/eevee/gmax/front_shiny.png" id="7_vttp4"]
+[ext_resource type="Texture2D" uid="uid://dmcsml5nrbn3c" path="res://graphics/pokemon/eevee/gmax/icon.png" id="8_uxk20"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2la28"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gwal8"]
+
+[sub_resource type="Resource" id="Resource_i55tc"]
+script = ExtResource("5_bbgj8")
+metodo = 20
+especieDestino = 1499
+
+[sub_resource type="Resource" id="Resource_sxswm"]
+script = ExtResource("5_bbgj8")
+metodo = 5
+especieDestino = 133
+
+[sub_resource type="Resource" id="Resource_pqmt5"]
+script = ExtResource("5_bbgj8")
+metodo = 7
+especieDestino = 133
+
+[sub_resource type="Resource" id="Resource_0pdje"]
+script = ExtResource("9_2la28")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_mjut7"]
+script = ExtResource("9_2la28")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_plxsr"]
+script = ExtResource("9_2la28")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_g78ap"]
+script = ExtResource("9_2la28")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ugxgm"]
+script = ExtResource("9_2la28")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_h8fa7"]
+script = ExtResource("9_2la28")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_oxtma"]
+script = ExtResource("9_2la28")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_t7a6b"]
+script = ExtResource("9_2la28")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_1l3bd"]
+script = ExtResource("9_2la28")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_08b2d"]
+script = ExtResource("9_2la28")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_gram0"]
+script = ExtResource("9_2la28")
+nivel = 30
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_mjyqo"]
+script = ExtResource("9_2la28")
+nivel = 35
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_03alo"]
+script = ExtResource("9_2la28")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_bp07h"]
+script = ExtResource("9_2la28")
+nivel = 45
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ghjw4"]
+script = ExtResource("9_2la28")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xm58p"]
+script = ExtResource("9_2la28")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_gwal8")
+id = 1499
+baseHP = 55
+baseAttack = 55
+baseDefense = 50
+baseSpeed = 55
+baseSpDefense = 65
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([0, 0, 0])
+categoryName = "Evolution"
+speciesName = "Eevee"
+cryID = ExtResource("3_mgbet")
+natDexNum = 133
+height = 18.0
+description = "Having gotten even friendlier and
+more innocent, Eevee tries to play
+with anyone around, only to end up
+crushing them with its immense body."
+bodyColor = 5
+frontNormal = ExtResource("6_1ljfo")
+frontShiny = ExtResource("7_vttp4")
+backNormal = ExtResource("1_vc3u6")
+backShiny = ExtResource("2_njkoo")
+icon = ExtResource("8_uxk20")
+frontPicYOffset = 6
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_2la28")]([SubResource("Resource_0pdje"), SubResource("Resource_mjut7"), SubResource("Resource_plxsr"), SubResource("Resource_g78ap"), SubResource("Resource_ugxgm"), SubResource("Resource_h8fa7"), SubResource("Resource_oxtma"), SubResource("Resource_t7a6b"), SubResource("Resource_1l3bd"), SubResource("Resource_08b2d"), SubResource("Resource_gram0"), SubResource("Resource_mjyqo"), SubResource("Resource_03alo"), SubResource("Resource_bp07h"), SubResource("Resource_ghjw4"), SubResource("Resource_xm58p")])
+formSpeciesIDTable = Array[int]([133, 1499, 1488])
+formChangeTable = Array[ExtResource("5_bbgj8")]([SubResource("Resource_i55tc"), SubResource("Resource_sxswm"), SubResource("Resource_pqmt5")])
+isGigantamax = true

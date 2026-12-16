@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cewqyfaxv227e"]
+
+[ext_resource type="Texture2D" uid="uid://dqt51plnqt00p" path="res://graphics/pokemon/reshiram/back.png" id="1_3ea0o"]
+[ext_resource type="Texture2D" uid="uid://cpyavm1p7ujre" path="res://graphics/pokemon/reshiram/back_shiny.png" id="2_5r7ht"]
+[ext_resource type="AudioStream" uid="uid://ebowikur7xoy" path="res://sfx/se/cries/reshiram.wav" id="3_vxwx6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_juj2t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2t6d0"]
+[ext_resource type="Texture2D" uid="uid://br12s56hmsxnx" path="res://graphics/pokemon/reshiram/front.png" id="6_flo23"]
+[ext_resource type="Texture2D" uid="uid://dihcljjfhqudi" path="res://graphics/pokemon/reshiram/front_shiny.png" id="7_0tdr3"]
+[ext_resource type="Texture2D" uid="uid://y1vd41trcqeg" path="res://graphics/pokemon/reshiram/icon.png" id="8_78ebr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s7t54"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sl1nb"]
+
+[sub_resource type="Resource" id="Resource_3u106"]
+script = ExtResource("9_s7t54")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_fcr03"]
+script = ExtResource("9_s7t54")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ptxqo"]
+script = ExtResource("9_s7t54")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_d7212"]
+script = ExtResource("9_s7t54")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_e4h6v"]
+script = ExtResource("9_s7t54")
+nivel = 8
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_s6i4o"]
+script = ExtResource("9_s7t54")
+nivel = 16
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_hkk1c"]
+script = ExtResource("9_s7t54")
+nivel = 24
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_n67pj"]
+script = ExtResource("9_s7t54")
+nivel = 32
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_537b5"]
+script = ExtResource("9_s7t54")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_tuc5l"]
+script = ExtResource("9_s7t54")
+nivel = 48
+moveID = 558
+
+[sub_resource type="Resource" id="Resource_hu066"]
+script = ExtResource("9_s7t54")
+nivel = 56
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_4cabu"]
+script = ExtResource("9_s7t54")
+nivel = 64
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_qk321"]
+script = ExtResource("9_s7t54")
+nivel = 72
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_l2ex5"]
+script = ExtResource("9_s7t54")
+nivel = 80
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_3ggdu"]
+script = ExtResource("9_s7t54")
+nivel = 88
+moveID = 551
+
+[resource]
+script = ExtResource("10_sl1nb")
+id = 643
+baseHP = 100
+baseAttack = 120
+baseDefense = 100
+baseSpeed = 90
+baseSpAttack = 150
+baseSpDefense = 120
+types = Array[int]([17, 11])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([163, 0, 0])
+categoryName = "Vast White"
+speciesName = "Reshiram"
+cryID = ExtResource("3_vxwx6")
+natDexNum = 643
+height = 3.2
+weight = 330.0
+description = "This Pokémon appears in legends. It
+sends flames into the air from its tail,
+burning up everything around it. It helps
+those who want to build a world of truth."
+bodyColor = 8
+frontNormal = ExtResource("6_flo23")
+frontShiny = ExtResource("7_0tdr3")
+backNormal = ExtResource("1_3ea0o")
+backShiny = ExtResource("2_5r7ht")
+icon = ExtResource("8_78ebr")
+frontPicYOffset = 1
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_s7t54")]([SubResource("Resource_3u106"), SubResource("Resource_fcr03"), SubResource("Resource_ptxqo"), SubResource("Resource_d7212"), SubResource("Resource_e4h6v"), SubResource("Resource_s6i4o"), SubResource("Resource_hkk1c"), SubResource("Resource_n67pj"), SubResource("Resource_537b5"), SubResource("Resource_tuc5l"), SubResource("Resource_hu066"), SubResource("Resource_4cabu"), SubResource("Resource_qk321"), SubResource("Resource_l2ex5"), SubResource("Resource_3ggdu")])
+isRestrictedLegendary = true
+isFrontierBanned = true

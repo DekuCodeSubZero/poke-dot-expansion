@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfj0i75xjajf1"]
+
+[ext_resource type="Texture2D" uid="uid://byqmdhpf0y21m" path="res://graphics/pokemon/kangaskhan/back.png" id="1_2cy7a"]
+[ext_resource type="Texture2D" uid="uid://t017heymqthp" path="res://graphics/pokemon/kangaskhan/back_shiny.png" id="2_dsbqu"]
+[ext_resource type="AudioStream" uid="uid://cqdq12vt1d3ke" path="res://sfx/se/cries/kangaskhan.wav" id="3_87srn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_y22l3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i1bkq"]
+[ext_resource type="Texture2D" uid="uid://jkf4bqcpgdrl" path="res://graphics/pokemon/kangaskhan/front.png" id="6_a7f1a"]
+[ext_resource type="Texture2D" uid="uid://c15wqsxtbr25f" path="res://graphics/pokemon/kangaskhan/front_shiny.png" id="7_w0jc1"]
+[ext_resource type="Texture2D" uid="uid://ci4aeslf5fwrh" path="res://graphics/pokemon/kangaskhan/icon.png" id="8_087qk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dy0yf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dx8wj"]
+
+[sub_resource type="Resource" id="Resource_uike3"]
+script = ExtResource("5_i1bkq")
+metodo = 14
+especieDestino = 915
+item = 301
+
+[sub_resource type="Resource" id="Resource_lk403"]
+script = ExtResource("5_i1bkq")
+metodo = 5
+especieDestino = 115
+
+[sub_resource type="Resource" id="Resource_ked1n"]
+script = ExtResource("5_i1bkq")
+metodo = 7
+especieDestino = 115
+
+[sub_resource type="Resource" id="Resource_24fvb"]
+script = ExtResource("9_dy0yf")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_p37ml"]
+script = ExtResource("9_dy0yf")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_e13q8"]
+script = ExtResource("9_dy0yf")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6d870"]
+script = ExtResource("9_dy0yf")
+nivel = 8
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_6k0dw"]
+script = ExtResource("9_dy0yf")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_uw4rq"]
+script = ExtResource("9_dy0yf")
+nivel = 16
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_tu02r"]
+script = ExtResource("9_dy0yf")
+nivel = 20
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_yjahq"]
+script = ExtResource("9_dy0yf")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_iqh6w"]
+script = ExtResource("9_dy0yf")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_qj1nb"]
+script = ExtResource("9_dy0yf")
+nivel = 32
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_fbpl7"]
+script = ExtResource("9_dy0yf")
+nivel = 36
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_jwnuu"]
+script = ExtResource("9_dy0yf")
+nivel = 40
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_6vr30"]
+script = ExtResource("9_dy0yf")
+nivel = 44
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_2j2ht"]
+script = ExtResource("9_dy0yf")
+nivel = 48
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_rnfr8"]
+script = ExtResource("9_dy0yf")
+nivel = 52
+moveID = 387
+
+[resource]
+script = ExtResource("10_dx8wj")
+id = 115
+baseHP = 105
+baseAttack = 95
+baseDefense = 80
+baseSpeed = 90
+baseSpAttack = 40
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldHP = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([48, 113, 39])
+categoryName = "Parent"
+speciesName = "Kangaskhan"
+cryID = ExtResource("3_87srn")
+natDexNum = 115
+height = 2.2
+weight = 80.0
+description = "If you come across a young Kangaskhan
+playing by itself, never try to catch it.
+The baby's parent is sure to be in the area,
+and it will become violently enraged."
+bodyColor = 5
+frontNormal = ExtResource("6_a7f1a")
+frontShiny = ExtResource("7_w0jc1")
+backNormal = ExtResource("1_2cy7a")
+backShiny = ExtResource("2_dsbqu")
+icon = ExtResource("8_087qk")
+levelUpLearnset = Array[ExtResource("9_dy0yf")]([SubResource("Resource_24fvb"), SubResource("Resource_p37ml"), SubResource("Resource_e13q8"), SubResource("Resource_6d870"), SubResource("Resource_6k0dw"), SubResource("Resource_uw4rq"), SubResource("Resource_tu02r"), SubResource("Resource_yjahq"), SubResource("Resource_iqh6w"), SubResource("Resource_qj1nb"), SubResource("Resource_fbpl7"), SubResource("Resource_jwnuu"), SubResource("Resource_6vr30"), SubResource("Resource_2j2ht"), SubResource("Resource_rnfr8")])
+formSpeciesIDTable = Array[int]([115, 915])
+formChangeTable = Array[ExtResource("5_i1bkq")]([SubResource("Resource_uike3"), SubResource("Resource_lk403"), SubResource("Resource_ked1n")])

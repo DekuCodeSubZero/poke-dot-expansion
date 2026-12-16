@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2pkuo1o3gmcw"]
+
+[ext_resource type="Texture2D" uid="uid://d3bux4sbc205u" path="res://graphics/pokemon/slither_wing/back.png" id="1_l4xlh"]
+[ext_resource type="Texture2D" uid="uid://b32qeosdclmfa" path="res://graphics/pokemon/slither_wing/back_shiny.png" id="2_m2l3v"]
+[ext_resource type="AudioStream" uid="uid://bs8qxxlr0dj0l" path="res://sfx/se/cries/slither_wing.wav" id="3_rya16"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1ehj7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qs8r8"]
+[ext_resource type="Texture2D" uid="uid://d24lcsu6r4syd" path="res://graphics/pokemon/slither_wing/front.png" id="6_wog55"]
+[ext_resource type="Texture2D" uid="uid://4u16cebhw8pn" path="res://graphics/pokemon/slither_wing/front_shiny.png" id="7_vppc7"]
+[ext_resource type="Texture2D" uid="uid://du21681l44cn1" path="res://graphics/pokemon/slither_wing/icon.png" id="8_1gwkt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wi1yt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fvjwa"]
+
+[sub_resource type="Resource" id="Resource_rrk31"]
+script = ExtResource("9_wi1yt")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_qr6yj"]
+script = ExtResource("9_wi1yt")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_v1jil"]
+script = ExtResource("9_wi1yt")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_8sv8v"]
+script = ExtResource("9_wi1yt")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_u33ab"]
+script = ExtResource("9_wi1yt")
+nivel = 7
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_4aj23"]
+script = ExtResource("9_wi1yt")
+nivel = 7
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_ebg6x"]
+script = ExtResource("9_wi1yt")
+nivel = 14
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_5wrjg"]
+script = ExtResource("9_wi1yt")
+nivel = 21
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_2dv16"]
+script = ExtResource("9_wi1yt")
+nivel = 28
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_ayxkp"]
+script = ExtResource("9_wi1yt")
+nivel = 35
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_6i2n4"]
+script = ExtResource("9_wi1yt")
+nivel = 42
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_iiyyr"]
+script = ExtResource("9_wi1yt")
+nivel = 49
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_uyjgl"]
+script = ExtResource("9_wi1yt")
+nivel = 56
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_6up4v"]
+script = ExtResource("9_wi1yt")
+nivel = 63
+moveID = 742
+
+[sub_resource type="Resource" id="Resource_lnntc"]
+script = ExtResource("9_wi1yt")
+nivel = 70
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_iloe6"]
+script = ExtResource("9_wi1yt")
+nivel = 77
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_35c2u"]
+script = ExtResource("9_wi1yt")
+nivel = 84
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_phlxk"]
+script = ExtResource("9_wi1yt")
+nivel = 91
+moveID = 37
+
+[resource]
+script = ExtResource("10_fvjwa")
+id = 1380
+baseHP = 85
+baseAttack = 135
+baseDefense = 79
+baseSpeed = 81
+baseSpAttack = 85
+baseSpDefense = 105
+types = Array[int]([7, 2])
+catchRate = 30
+expYield = 285
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Slither Wing"
+cryID = ExtResource("3_rya16")
+natDexNum = 1380
+height = 3.2
+weight = 92.0
+description = "This mysterious Pokémon has some
+similarities to a creature that an
+old book introduced as Slither Wing."
+bodyColor = 8
+frontNormal = ExtResource("6_wog55")
+frontShiny = ExtResource("7_vppc7")
+backNormal = ExtResource("1_l4xlh")
+backShiny = ExtResource("2_m2l3v")
+icon = ExtResource("8_1gwkt")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_wi1yt")]([SubResource("Resource_rrk31"), SubResource("Resource_qr6yj"), SubResource("Resource_v1jil"), SubResource("Resource_8sv8v"), SubResource("Resource_u33ab"), SubResource("Resource_4aj23"), SubResource("Resource_ebg6x"), SubResource("Resource_5wrjg"), SubResource("Resource_2dv16"), SubResource("Resource_ayxkp"), SubResource("Resource_6i2n4"), SubResource("Resource_iiyyr"), SubResource("Resource_uyjgl"), SubResource("Resource_6up4v"), SubResource("Resource_lnntc"), SubResource("Resource_iloe6"), SubResource("Resource_35c2u"), SubResource("Resource_phlxk")])
+isParadox = true

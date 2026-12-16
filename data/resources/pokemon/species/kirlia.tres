@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://21eu3nlwlq14"]
+
+[ext_resource type="Texture2D" uid="uid://cojo1ajc0a0cy" path="res://graphics/pokemon/kirlia/back.png" id="1_ivtot"]
+[ext_resource type="Texture2D" uid="uid://4dhwhm5dnh64" path="res://graphics/pokemon/kirlia/back_shiny.png" id="2_rlw54"]
+[ext_resource type="AudioStream" uid="uid://c822vrsyxyhqy" path="res://sfx/se/cries/kirlia.wav" id="3_kq8n0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4rodx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i554f"]
+[ext_resource type="Texture2D" uid="uid://dk41u4o1j5xbv" path="res://graphics/pokemon/kirlia/front.png" id="6_dngwe"]
+[ext_resource type="Texture2D" uid="uid://cspwnnvi02xc5" path="res://graphics/pokemon/kirlia/front_shiny.png" id="7_jglpb"]
+[ext_resource type="Texture2D" uid="uid://n12jwc56uxx6" path="res://graphics/pokemon/kirlia/icon.png" id="8_eqfoh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ktx2l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cqj4w"]
+
+[sub_resource type="Resource" id="Resource_eqwae"]
+script = ExtResource("4_4rodx")
+metodo = 1
+param = 30
+especieDestino = 282
+
+[sub_resource type="Resource" id="Resource_3om4p"]
+script = ExtResource("4_4rodx")
+metodo = 3
+param = 220
+especieDestino = 475
+
+[sub_resource type="Resource" id="Resource_b5aey"]
+script = ExtResource("9_ktx2l")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_f7p3d"]
+script = ExtResource("9_ktx2l")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_lhkcd"]
+script = ExtResource("9_ktx2l")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_w5qm0"]
+script = ExtResource("9_ktx2l")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_prxnj"]
+script = ExtResource("9_ktx2l")
+nivel = 9
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_cuy3f"]
+script = ExtResource("9_ktx2l")
+nivel = 12
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_2nqx1"]
+script = ExtResource("9_ktx2l")
+nivel = 15
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_gfoum"]
+script = ExtResource("9_ktx2l")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_577hf"]
+script = ExtResource("9_ktx2l")
+nivel = 23
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_h50y4"]
+script = ExtResource("9_ktx2l")
+nivel = 28
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_3m1yi"]
+script = ExtResource("9_ktx2l")
+nivel = 33
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_mj1kp"]
+script = ExtResource("9_ktx2l")
+nivel = 38
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_2v4qp"]
+script = ExtResource("9_ktx2l")
+nivel = 43
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_4igk2"]
+script = ExtResource("9_ktx2l")
+nivel = 48
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_6dkqc"]
+script = ExtResource("9_ktx2l")
+nivel = 53
+moveID = 248
+
+[resource]
+script = ExtResource("10_cqj4w")
+id = 281
+baseHP = 38
+baseAttack = 35
+baseDefense = 35
+baseSpeed = 50
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([15, 15])
+catchRate = 120
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([28, 36, 140])
+categoryName = "Emotion"
+speciesName = "Kirlia"
+cryID = ExtResource("3_kq8n0")
+natDexNum = 281
+height = 0.8
+weight = 20.2
+description = "A Kirlia has the psychic power to create 
+a rip in the dimensions and see into the
+future. It is said to dance with pleasure
+on sunny mornings."
+bodyColor = 8
+frontNormal = ExtResource("6_dngwe")
+frontShiny = ExtResource("7_jglpb")
+backNormal = ExtResource("1_ivtot")
+backShiny = ExtResource("2_rlw54")
+icon = ExtResource("8_eqfoh")
+frontPicYOffset = 6
+backPicYOffset = 6
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_ktx2l")]([SubResource("Resource_b5aey"), SubResource("Resource_f7p3d"), SubResource("Resource_lhkcd"), SubResource("Resource_w5qm0"), SubResource("Resource_prxnj"), SubResource("Resource_cuy3f"), SubResource("Resource_2nqx1"), SubResource("Resource_gfoum"), SubResource("Resource_577hf"), SubResource("Resource_h50y4"), SubResource("Resource_3m1yi"), SubResource("Resource_mj1kp"), SubResource("Resource_2v4qp"), SubResource("Resource_4igk2"), SubResource("Resource_6dkqc")])
+evolutions = Array[ExtResource("4_4rodx")]([SubResource("Resource_eqwae"), SubResource("Resource_3om4p")])

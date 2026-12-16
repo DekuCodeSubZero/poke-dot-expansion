@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbvxlwy8iv6vg"]
+
+[ext_resource type="Texture2D" uid="uid://teci6tbsyysl" path="res://graphics/pokemon/feraligatr/back.png" id="1_pda3k"]
+[ext_resource type="Texture2D" uid="uid://1rnbsdtvvhe" path="res://graphics/pokemon/feraligatr/back_shiny.png" id="2_583gu"]
+[ext_resource type="AudioStream" uid="uid://dhtse5q2knklq" path="res://sfx/se/cries/feraligatr.wav" id="3_5ja8p"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2k6ul"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xx7ld"]
+[ext_resource type="Texture2D" uid="uid://6pyqw4do10ar" path="res://graphics/pokemon/feraligatr/front.png" id="6_focby"]
+[ext_resource type="Texture2D" uid="uid://cs6q3c6v1aks3" path="res://graphics/pokemon/feraligatr/front_shiny.png" id="7_kkfik"]
+[ext_resource type="Texture2D" uid="uid://bol43vn1x6jty" path="res://graphics/pokemon/feraligatr/icon.png" id="8_5lwq5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_shwpt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8jrqi"]
+
+[sub_resource type="Resource" id="Resource_tol7l"]
+script = ExtResource("5_xx7ld")
+metodo = 14
+especieDestino = 1529
+item = 834
+
+[sub_resource type="Resource" id="Resource_vsu58"]
+script = ExtResource("5_xx7ld")
+metodo = 5
+especieDestino = 160
+
+[sub_resource type="Resource" id="Resource_7mcx8"]
+script = ExtResource("5_xx7ld")
+metodo = 7
+especieDestino = 160
+
+[sub_resource type="Resource" id="Resource_ldn8w"]
+script = ExtResource("9_shwpt")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_ccy5o"]
+script = ExtResource("9_shwpt")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_i8t20"]
+script = ExtResource("9_shwpt")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7mlai"]
+script = ExtResource("9_shwpt")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_7ofdk"]
+script = ExtResource("9_shwpt")
+nivel = 13
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_36ags"]
+script = ExtResource("9_shwpt")
+nivel = 15
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qhpsk"]
+script = ExtResource("9_shwpt")
+nivel = 21
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_cqtdg"]
+script = ExtResource("9_shwpt")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_sk1ky"]
+script = ExtResource("9_shwpt")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_x8ely"]
+script = ExtResource("9_shwpt")
+nivel = 37
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_fvl1k"]
+script = ExtResource("9_shwpt")
+nivel = 44
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_gg6em"]
+script = ExtResource("9_shwpt")
+nivel = 51
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_hhs47"]
+script = ExtResource("9_shwpt")
+nivel = 59
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_m780x"]
+script = ExtResource("9_shwpt")
+nivel = 65
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_3clqd"]
+script = ExtResource("9_shwpt")
+nivel = 70
+moveID = 56
+
+[resource]
+script = ExtResource("10_8jrqi")
+id = 160
+baseHP = 85
+baseAttack = 105
+baseDefense = 100
+baseSpeed = 78
+baseSpAttack = 79
+baseSpDefense = 83
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 265
+evYieldAttack = 2
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 125])
+categoryName = "Big Jaw"
+speciesName = "Feraligatr"
+cryID = ExtResource("3_5ja8p")
+natDexNum = 160
+height = 2.3
+weight = 88.8
+description = "It opens its huge mouth to intimidate
+enemies. In battle, it runs using its thick
+and powerful hind legs to charge the
+foe with incredible speed."
+bodyColor = 1
+frontNormal = ExtResource("6_focby")
+frontShiny = ExtResource("7_kkfik")
+backNormal = ExtResource("1_pda3k")
+backShiny = ExtResource("2_583gu")
+icon = ExtResource("8_5lwq5")
+levelUpLearnset = Array[ExtResource("9_shwpt")]([SubResource("Resource_ldn8w"), SubResource("Resource_ccy5o"), SubResource("Resource_i8t20"), SubResource("Resource_7mlai"), SubResource("Resource_7ofdk"), SubResource("Resource_36ags"), SubResource("Resource_qhpsk"), SubResource("Resource_cqtdg"), SubResource("Resource_sk1ky"), SubResource("Resource_x8ely"), SubResource("Resource_fvl1k"), SubResource("Resource_gg6em"), SubResource("Resource_hhs47"), SubResource("Resource_m780x"), SubResource("Resource_3clqd")])
+formSpeciesIDTable = Array[int]([160, 1529])
+formChangeTable = Array[ExtResource("5_xx7ld")]([SubResource("Resource_tol7l"), SubResource("Resource_vsu58"), SubResource("Resource_7mcx8")])

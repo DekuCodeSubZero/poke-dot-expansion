@@ -1,0 +1,80 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://clpo51fe1jup3"]
+
+[ext_resource type="Texture2D" uid="uid://dl8l8ku0dtov" path="res://graphics/pokemon/wurmple/back.png" id="1_bxfmc"]
+[ext_resource type="Texture2D" uid="uid://n751ceb5nyo1" path="res://graphics/pokemon/wurmple/back_shiny.png" id="2_acd71"]
+[ext_resource type="AudioStream" uid="uid://gvq38pb2u3kw" path="res://sfx/se/cries/wurmple.wav" id="3_xyhph"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q2xeb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rjmr"]
+[ext_resource type="Texture2D" uid="uid://bfw1u5anpiiod" path="res://graphics/pokemon/wurmple/front.png" id="6_w56tg"]
+[ext_resource type="Texture2D" uid="uid://te7ffxf3vdq0" path="res://graphics/pokemon/wurmple/front_shiny.png" id="7_naitq"]
+[ext_resource type="Texture2D" uid="uid://dckdwacmmte7r" path="res://graphics/pokemon/wurmple/icon.png" id="8_ofgkl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bothi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_si0q0"]
+
+[sub_resource type="Resource" id="Resource_a8q6t"]
+script = ExtResource("4_q2xeb")
+metodo = 1
+param = 7
+especieDestino = 266
+
+[sub_resource type="Resource" id="Resource_773jy"]
+script = ExtResource("4_q2xeb")
+metodo = 1
+param = 7
+especieDestino = 268
+
+[sub_resource type="Resource" id="Resource_txpuy"]
+script = ExtResource("9_bothi")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bydc6"]
+script = ExtResource("9_bothi")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_1hyke"]
+script = ExtResource("9_bothi")
+nivel = 5
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_cdhd3"]
+script = ExtResource("9_bothi")
+nivel = 15
+moveID = 450
+
+[resource]
+script = ExtResource("10_si0q0")
+id = 265
+baseHP = 45
+baseAttack = 45
+baseDefense = 35
+baseSpeed = 20
+baseSpAttack = 20
+baseSpDefense = 30
+types = Array[int]([7, 7])
+expYield = 56
+evYieldHP = 1
+itemCommon = 516
+itemRare = 459
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 0, 50])
+categoryName = "Worm"
+speciesName = "Wurmple"
+cryID = ExtResource("3_xyhph")
+natDexNum = 265
+height = 0.3
+weight = 3.6
+description = "It sticks to tree branches and eats
+leaves. The thread it spits from its mouth,
+which becomes gooey when it touches
+air, slows the movement of its foes."
+frontNormal = ExtResource("6_w56tg")
+frontShiny = ExtResource("7_naitq")
+backNormal = ExtResource("1_bxfmc")
+backShiny = ExtResource("2_acd71")
+icon = ExtResource("8_ofgkl")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_bothi")]([SubResource("Resource_txpuy"), SubResource("Resource_bydc6"), SubResource("Resource_1hyke"), SubResource("Resource_cdhd3")])
+evolutions = Array[ExtResource("4_q2xeb")]([SubResource("Resource_a8q6t"), SubResource("Resource_773jy")])

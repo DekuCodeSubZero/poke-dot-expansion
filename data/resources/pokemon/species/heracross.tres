@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dm1ujawlnxnvj"]
+
+[ext_resource type="Texture2D" uid="uid://dide2r31j0jtt" path="res://graphics/pokemon/heracross/back.png" id="1_jd1mq"]
+[ext_resource type="Texture2D" uid="uid://u6bp0y3tms4j" path="res://graphics/pokemon/heracross/back_shiny.png" id="2_2lisu"]
+[ext_resource type="AudioStream" uid="uid://ba4yfsvy4gdwq" path="res://sfx/se/cries/heracross.wav" id="3_csc43"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rqk3t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0a5xd"]
+[ext_resource type="Texture2D" uid="uid://bw5cra0s07s6m" path="res://graphics/pokemon/heracross/front.png" id="6_5kgot"]
+[ext_resource type="Texture2D" uid="uid://t25pq3xsj6jx" path="res://graphics/pokemon/heracross/front_shiny.png" id="7_w2u1a"]
+[ext_resource type="Texture2D" uid="uid://dtm3g1pl5n3cx" path="res://graphics/pokemon/heracross/icon.png" id="8_twnf2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a3gag"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ntlyu"]
+
+[sub_resource type="Resource" id="Resource_xq5ih"]
+script = ExtResource("5_0a5xd")
+metodo = 14
+especieDestino = 924
+item = 310
+
+[sub_resource type="Resource" id="Resource_l2ko4"]
+script = ExtResource("5_0a5xd")
+metodo = 5
+especieDestino = 214
+
+[sub_resource type="Resource" id="Resource_v61t8"]
+script = ExtResource("5_0a5xd")
+metodo = 7
+especieDestino = 214
+
+[sub_resource type="Resource" id="Resource_swkbv"]
+script = ExtResource("9_a3gag")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ku7m8"]
+script = ExtResource("9_a3gag")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ta6tb"]
+script = ExtResource("9_a3gag")
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_hks4g"]
+script = ExtResource("9_a3gag")
+nivel = 5
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_kbryt"]
+script = ExtResource("9_a3gag")
+nivel = 10
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_3jyc1"]
+script = ExtResource("9_a3gag")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_1d567"]
+script = ExtResource("9_a3gag")
+nivel = 20
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_82nl8"]
+script = ExtResource("9_a3gag")
+nivel = 25
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_gcxxo"]
+script = ExtResource("9_a3gag")
+nivel = 30
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_a7ogs"]
+script = ExtResource("9_a3gag")
+nivel = 35
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_reikw"]
+script = ExtResource("9_a3gag")
+nivel = 40
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_4n6ah"]
+script = ExtResource("9_a3gag")
+nivel = 45
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_eoxv0"]
+script = ExtResource("9_a3gag")
+nivel = 50
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_xcx1j"]
+script = ExtResource("9_a3gag")
+nivel = 55
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_amc2u"]
+script = ExtResource("9_a3gag")
+nivel = 60
+moveID = 370
+
+[resource]
+script = ExtResource("10_ntlyu")
+id = 214
+baseHP = 80
+baseAttack = 125
+baseDefense = 75
+baseSpeed = 85
+baseSpAttack = 40
+baseSpDefense = 95
+types = Array[int]([7, 2])
+catchRate = 45
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 62, 153])
+categoryName = "Single Horn"
+speciesName = "Heracross"
+cryID = ExtResource("3_csc43")
+natDexNum = 214
+height = 1.5
+weight = 54.0
+description = "They gather in forests seeking the sweet
+sap of trees. It is completely clad in a
+steel-hard shell. It is proud of its horn,
+which it uses to fling foes."
+bodyColor = 1
+frontNormal = ExtResource("6_5kgot")
+frontShiny = ExtResource("7_w2u1a")
+backNormal = ExtResource("1_jd1mq")
+backShiny = ExtResource("2_2lisu")
+icon = ExtResource("8_twnf2")
+levelUpLearnset = Array[ExtResource("9_a3gag")]([SubResource("Resource_swkbv"), SubResource("Resource_ku7m8"), SubResource("Resource_ta6tb"), SubResource("Resource_hks4g"), SubResource("Resource_kbryt"), SubResource("Resource_3jyc1"), SubResource("Resource_1d567"), SubResource("Resource_82nl8"), SubResource("Resource_gcxxo"), SubResource("Resource_a7ogs"), SubResource("Resource_reikw"), SubResource("Resource_4n6ah"), SubResource("Resource_eoxv0"), SubResource("Resource_xcx1j"), SubResource("Resource_amc2u")])
+formSpeciesIDTable = Array[int]([214, 924])
+formChangeTable = Array[ExtResource("5_0a5xd")]([SubResource("Resource_xq5ih"), SubResource("Resource_l2ko4"), SubResource("Resource_v61t8")])

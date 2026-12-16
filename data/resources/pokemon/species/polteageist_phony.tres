@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://crb01lv87kbsy"]
+
+[ext_resource type="Texture2D" uid="uid://cnfrhw764hm24" path="res://graphics/pokemon/polteageist/back.png" id="1_h5ksv"]
+[ext_resource type="Texture2D" uid="uid://cnino7pgx8tv3" path="res://graphics/pokemon/polteageist/back_shiny.png" id="2_1tv25"]
+[ext_resource type="AudioStream" uid="uid://bkeptmgy85toa" path="res://sfx/se/cries/polteageist.wav" id="3_d1u7a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lxbyj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o58bt"]
+[ext_resource type="Texture2D" uid="uid://bagsawl7umcy0" path="res://graphics/pokemon/polteageist/front.png" id="6_xcyxt"]
+[ext_resource type="Texture2D" uid="uid://c5loajycdxj40" path="res://graphics/pokemon/polteageist/front_shiny.png" id="7_acgx7"]
+[ext_resource type="Texture2D" uid="uid://dk7ttc1at73pj" path="res://graphics/pokemon/polteageist/icon.png" id="8_63873"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_42kpt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4xe6p"]
+
+[sub_resource type="Resource" id="Resource_83m2f"]
+script = ExtResource("9_42kpt")
+nivel = 0
+moveID = 698
+
+[sub_resource type="Resource" id="Resource_r4cxc"]
+script = ExtResource("9_42kpt")
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_iuywo"]
+script = ExtResource("9_42kpt")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_tlodx"]
+script = ExtResource("9_42kpt")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_q1mo0"]
+script = ExtResource("9_42kpt")
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_6anxk"]
+script = ExtResource("9_42kpt")
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_0dk0l"]
+script = ExtResource("9_42kpt")
+nivel = 18
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_nb4eb"]
+script = ExtResource("9_42kpt")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_xpc1d"]
+script = ExtResource("9_42kpt")
+nivel = 30
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_3ao8p"]
+script = ExtResource("9_42kpt")
+nivel = 36
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_cky8p"]
+script = ExtResource("9_42kpt")
+nivel = 42
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_m47of"]
+script = ExtResource("9_42kpt")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_2toq7"]
+script = ExtResource("9_42kpt")
+nivel = 54
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_ct7gm"]
+script = ExtResource("9_42kpt")
+nivel = 60
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_8nvwx"]
+script = ExtResource("9_42kpt")
+nivel = 66
+moveID = 174
+
+[resource]
+script = ExtResource("10_4xe6p")
+id = 855
+baseHP = 60
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 70
+baseSpAttack = 134
+baseSpDefense = 114
+types = Array[int]([8, 8])
+catchRate = 60
+expYield = 178
+evYieldSpAttack = 2
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([133, 0, 130])
+categoryName = "Black Tea"
+speciesName = "Polteageist"
+cryID = ExtResource("3_d1u7a")
+natDexNum = 855
+height = 0.2
+weight = 0.4
+description = "This species lives in antique teapots.
+Most pots are forgeries, but on rare
+occasions, an authentic work is found."
+bodyColor = 6
+frontNormal = ExtResource("6_xcyxt")
+frontShiny = ExtResource("7_acgx7")
+backNormal = ExtResource("1_h5ksv")
+backShiny = ExtResource("2_1tv25")
+icon = ExtResource("8_63873")
+frontPicYOffset = 11
+backPicYOffset = 13
+enemyMonElevation = 12
+levelUpLearnset = Array[ExtResource("9_42kpt")]([SubResource("Resource_83m2f"), SubResource("Resource_r4cxc"), SubResource("Resource_iuywo"), SubResource("Resource_tlodx"), SubResource("Resource_q1mo0"), SubResource("Resource_6anxk"), SubResource("Resource_0dk0l"), SubResource("Resource_nb4eb"), SubResource("Resource_xpc1d"), SubResource("Resource_3ao8p"), SubResource("Resource_cky8p"), SubResource("Resource_m47of"), SubResource("Resource_2toq7"), SubResource("Resource_ct7gm"), SubResource("Resource_8nvwx")])
+formSpeciesIDTable = Array[int]([855, 1215])

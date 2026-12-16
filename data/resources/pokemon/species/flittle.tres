@@ -1,0 +1,104 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5kihsq2bdxn5"]
+
+[ext_resource type="Texture2D" uid="uid://ds3k4vinvgo65" path="res://graphics/pokemon/flittle/back.png" id="1_1idtw"]
+[ext_resource type="Texture2D" uid="uid://bxdaes5q5se2a" path="res://graphics/pokemon/flittle/back_shiny.png" id="2_ctsr4"]
+[ext_resource type="AudioStream" uid="uid://cn0qsefael872" path="res://sfx/se/cries/flittle.wav" id="3_ycwct"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ty2e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_70br3"]
+[ext_resource type="Texture2D" uid="uid://bngdnt142qbwn" path="res://graphics/pokemon/flittle/front.png" id="6_e4bw5"]
+[ext_resource type="Texture2D" uid="uid://ba41aojre5kou" path="res://graphics/pokemon/flittle/front_shiny.png" id="7_sfdle"]
+[ext_resource type="Texture2D" uid="uid://cc3hxepllp0ms" path="res://graphics/pokemon/flittle/icon.png" id="8_j2u75"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kpty0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_akmte"]
+
+[sub_resource type="Resource" id="Resource_b77i5"]
+script = ExtResource("4_0ty2e")
+metodo = 1
+param = 35
+especieDestino = 1344
+
+[sub_resource type="Resource" id="Resource_k6t6q"]
+script = ExtResource("9_kpty0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_sxuqx"]
+script = ExtResource("9_kpty0")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_7kn2m"]
+script = ExtResource("9_kpty0")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_h0mny"]
+script = ExtResource("9_kpty0")
+nivel = 8
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_3dcf8"]
+script = ExtResource("9_kpty0")
+nivel = 11
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_ydcmw"]
+script = ExtResource("9_kpty0")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_bbc27"]
+script = ExtResource("9_kpty0")
+nivel = 19
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_qifjt"]
+script = ExtResource("9_kpty0")
+nivel = 24
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_v12qi"]
+script = ExtResource("9_kpty0")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_6ljko"]
+script = ExtResource("9_kpty0")
+nivel = 34
+moveID = 253
+
+[resource]
+script = ExtResource("10_akmte")
+id = 1343
+baseHP = 30
+baseAttack = 35
+baseDefense = 30
+baseSpeed = 75
+baseSpAttack = 55
+baseSpDefense = 30
+types = Array[int]([15, 15])
+catchRate = 120
+expYield = 51
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([107, 119, 3])
+categoryName = "Frill"
+speciesName = "Flittle"
+cryID = ExtResource("3_ycwct")
+natDexNum = 1343
+height = 0.2
+weight = 1.5
+description = "Flittle's toes levitate about half
+an inch above the ground because of
+the psychic power emitted from the
+frills on the Pokémon's belly."
+bodyColor = 2
+frontNormal = ExtResource("6_e4bw5")
+frontShiny = ExtResource("7_sfdle")
+backNormal = ExtResource("1_1idtw")
+backShiny = ExtResource("2_ctsr4")
+icon = ExtResource("8_j2u75")
+frontPicYOffset = 12
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_kpty0")]([SubResource("Resource_k6t6q"), SubResource("Resource_sxuqx"), SubResource("Resource_7kn2m"), SubResource("Resource_h0mny"), SubResource("Resource_3dcf8"), SubResource("Resource_ydcmw"), SubResource("Resource_bbc27"), SubResource("Resource_qifjt"), SubResource("Resource_v12qi"), SubResource("Resource_6ljko")])
+evolutions = Array[ExtResource("4_0ty2e")]([SubResource("Resource_b77i5")])

@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b88cqv8osens4"]
+
+[ext_resource type="Texture2D" uid="uid://cv6di6un3syj4" path="res://graphics/pokemon/zigzagoon/galar/back.png" id="1_te14p"]
+[ext_resource type="Texture2D" uid="uid://dk7n4doj78kkc" path="res://graphics/pokemon/zigzagoon/galar/back_shiny.png" id="2_4sxn2"]
+[ext_resource type="AudioStream" uid="uid://cvsv6nrnkttkm" path="res://sfx/se/cries/zigzagoon.wav" id="3_e6gav"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o0upw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e3goa"]
+[ext_resource type="Texture2D" uid="uid://bvkjw07j1umns" path="res://graphics/pokemon/zigzagoon/galar/front.png" id="6_ts0jt"]
+[ext_resource type="Texture2D" uid="uid://cdb26owa4qxi3" path="res://graphics/pokemon/zigzagoon/galar/front_shiny.png" id="7_lpf7s"]
+[ext_resource type="Texture2D" uid="uid://cqoc86mffr003" path="res://graphics/pokemon/zigzagoon/galar/icon.png" id="8_7bg6g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xbg25"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jdotx"]
+
+[sub_resource type="Resource" id="Resource_imbne"]
+script = ExtResource("4_o0upw")
+metodo = 1
+param = 20
+especieDestino = 988
+
+[sub_resource type="Resource" id="Resource_f220x"]
+script = ExtResource("9_xbg25")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_pawfy"]
+script = ExtResource("9_xbg25")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hlinf"]
+script = ExtResource("9_xbg25")
+nivel = 3
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_5lhpu"]
+script = ExtResource("9_xbg25")
+nivel = 6
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_5o3ly"]
+script = ExtResource("9_xbg25")
+nivel = 9
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_p87cb"]
+script = ExtResource("9_xbg25")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_v26df"]
+script = ExtResource("9_xbg25")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_0h5ye"]
+script = ExtResource("9_xbg25")
+nivel = 18
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_7f686"]
+script = ExtResource("9_xbg25")
+nivel = 21
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_20idh"]
+script = ExtResource("9_xbg25")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_20r6x"]
+script = ExtResource("9_xbg25")
+nivel = 27
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_pqony"]
+script = ExtResource("9_xbg25")
+nivel = 30
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_pq6a6"]
+script = ExtResource("9_xbg25")
+nivel = 33
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_rmroi"]
+script = ExtResource("9_xbg25")
+nivel = 36
+moveID = 38
+
+[resource]
+script = ExtResource("10_jdotx")
+id = 987
+baseHP = 38
+baseAttack = 30
+baseDefense = 41
+baseSpeed = 60
+baseSpAttack = 30
+baseSpDefense = 41
+types = Array[int]([18, 1])
+expYield = 56
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 82, 95])
+categoryName = "Tiny Raccoon"
+speciesName = "Zigzagoon"
+cryID = ExtResource("3_e6gav")
+natDexNum = 263
+height = 0.4
+weight = 17.5
+description = "Its restlessness has it constantly moving
+in zigzags. It will purposely run into other
+Pokémon to start fights. It's thought to
+be the oldest form of Zigzagoon."
+bodyColor = 8
+frontNormal = ExtResource("6_ts0jt")
+frontShiny = ExtResource("7_lpf7s")
+backNormal = ExtResource("1_te14p")
+backShiny = ExtResource("2_4sxn2")
+icon = ExtResource("8_7bg6g")
+frontPicYOffset = 13
+backPicYOffset = 12
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_xbg25")]([SubResource("Resource_f220x"), SubResource("Resource_pawfy"), SubResource("Resource_hlinf"), SubResource("Resource_5lhpu"), SubResource("Resource_5o3ly"), SubResource("Resource_p87cb"), SubResource("Resource_v26df"), SubResource("Resource_0h5ye"), SubResource("Resource_7f686"), SubResource("Resource_20idh"), SubResource("Resource_20r6x"), SubResource("Resource_pqony"), SubResource("Resource_pq6a6"), SubResource("Resource_rmroi")])
+evolutions = Array[ExtResource("4_o0upw")]([SubResource("Resource_imbne")])
+formSpeciesIDTable = Array[int]([263, 987])
+isGalarianForm = true

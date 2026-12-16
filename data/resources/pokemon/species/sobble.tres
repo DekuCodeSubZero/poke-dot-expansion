@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dju5y3cabnqgu"]
+
+[ext_resource type="Texture2D" uid="uid://c2kera14kgdr5" path="res://graphics/pokemon/sobble/back.png" id="1_qyshg"]
+[ext_resource type="Texture2D" uid="uid://otlsgntimvmp" path="res://graphics/pokemon/sobble/back_shiny.png" id="2_nxxh2"]
+[ext_resource type="AudioStream" uid="uid://poybboogkpv6" path="res://sfx/se/cries/sobble.wav" id="3_xcir5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cgo2u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1qp8c"]
+[ext_resource type="Texture2D" uid="uid://66xvc51jmh5r" path="res://graphics/pokemon/sobble/front.png" id="6_273ds"]
+[ext_resource type="Texture2D" uid="uid://b5qqo33agmf34" path="res://graphics/pokemon/sobble/front_shiny.png" id="7_uvmig"]
+[ext_resource type="Texture2D" uid="uid://bnnloko5t47ia" path="res://graphics/pokemon/sobble/icon.png" id="8_55alg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mo3dv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3ivyu"]
+
+[sub_resource type="Resource" id="Resource_7waid"]
+script = ExtResource("4_cgo2u")
+metodo = 1
+param = 16
+especieDestino = 817
+
+[sub_resource type="Resource" id="Resource_jje3s"]
+script = ExtResource("9_mo3dv")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_7b10w"]
+script = ExtResource("9_mo3dv")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_0ve05"]
+script = ExtResource("9_mo3dv")
+nivel = 6
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_0jy3a"]
+script = ExtResource("9_mo3dv")
+nivel = 8
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_dmchv"]
+script = ExtResource("9_mo3dv")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_myhcj"]
+script = ExtResource("9_mo3dv")
+nivel = 17
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_xkk46"]
+script = ExtResource("9_mo3dv")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_gbuvv"]
+script = ExtResource("9_mo3dv")
+nivel = 24
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_wa55g"]
+script = ExtResource("9_mo3dv")
+nivel = 28
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_em1vv"]
+script = ExtResource("9_mo3dv")
+nivel = 32
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_svmjm"]
+script = ExtResource("9_mo3dv")
+nivel = 36
+moveID = 240
+
+[resource]
+script = ExtResource("10_3ivyu")
+id = 816
+baseHP = 50
+baseAttack = 40
+baseDefense = 40
+baseSpeed = 70
+baseSpAttack = 70
+baseSpDefense = 40
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 62
+evYieldSpeed = 1
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 97])
+categoryName = "Water Lizard"
+speciesName = "Sobble"
+cryID = ExtResource("3_xcir5")
+natDexNum = 816
+height = 0.3
+weight = 4.0
+description = "When scared, this Pokémon cries.
+Its tears pack the chemical punch of 100
+onions, and attackers won't be
+able to resist weeping."
+bodyColor = 1
+frontNormal = ExtResource("6_273ds")
+frontShiny = ExtResource("7_uvmig")
+backNormal = ExtResource("1_qyshg")
+backShiny = ExtResource("2_nxxh2")
+icon = ExtResource("8_55alg")
+frontPicYOffset = 11
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_mo3dv")]([SubResource("Resource_jje3s"), SubResource("Resource_7b10w"), SubResource("Resource_0ve05"), SubResource("Resource_0jy3a"), SubResource("Resource_dmchv"), SubResource("Resource_myhcj"), SubResource("Resource_xkk46"), SubResource("Resource_gbuvv"), SubResource("Resource_wa55g"), SubResource("Resource_em1vv"), SubResource("Resource_svmjm")])
+evolutions = Array[ExtResource("4_cgo2u")]([SubResource("Resource_7waid")])

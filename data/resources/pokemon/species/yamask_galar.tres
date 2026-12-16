@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://by87s577rj7ty"]
+
+[ext_resource type="Texture2D" uid="uid://cwf1oq720t4tg" path="res://graphics/pokemon/yamask/galar/back.png" id="1_sf6f6"]
+[ext_resource type="Texture2D" uid="uid://bgc5syjg3v1ic" path="res://graphics/pokemon/yamask/galar/back_shiny.png" id="2_ak6gj"]
+[ext_resource type="AudioStream" uid="uid://cigega48wumng" path="res://sfx/se/cries/yamask.wav" id="3_ih0xn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w12vf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7av3p"]
+[ext_resource type="Texture2D" uid="uid://smggmo6gqjyu" path="res://graphics/pokemon/yamask/galar/front.png" id="6_oslnd"]
+[ext_resource type="Texture2D" uid="uid://dfp0guu3mc36l" path="res://graphics/pokemon/yamask/galar/front_shiny.png" id="7_ufoya"]
+[ext_resource type="Texture2D" uid="uid://chtrse6dm43qd" path="res://graphics/pokemon/yamask/galar/icon.png" id="8_yayyo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rh0g0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kqxoa"]
+
+[sub_resource type="Resource" id="Resource_k1fit"]
+script = ExtResource("4_w12vf")
+metodo = 5
+especieDestino = 867
+
+[sub_resource type="Resource" id="Resource_32bxb"]
+script = ExtResource("9_rh0g0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_iub0w"]
+script = ExtResource("9_rh0g0")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_vvdau"]
+script = ExtResource("9_rh0g0")
+nivel = 4
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_y6ufk"]
+script = ExtResource("9_rh0g0")
+nivel = 8
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_r6mhc"]
+script = ExtResource("9_rh0g0")
+nivel = 12
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_spypp"]
+script = ExtResource("9_rh0g0")
+nivel = 16
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_18e1o"]
+script = ExtResource("9_rh0g0")
+nivel = 20
+moveID = 578
+
+[sub_resource type="Resource" id="Resource_iv1x2"]
+script = ExtResource("9_rh0g0")
+nivel = 24
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_4jwak"]
+script = ExtResource("9_rh0g0")
+nivel = 28
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_yo12w"]
+script = ExtResource("9_rh0g0")
+nivel = 32
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_rm5a3"]
+script = ExtResource("9_rh0g0")
+nivel = 36
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_yu5qd"]
+script = ExtResource("9_rh0g0")
+nivel = 40
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_siaur"]
+script = ExtResource("9_rh0g0")
+nivel = 44
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_32v7u"]
+script = ExtResource("9_rh0g0")
+nivel = 48
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_w712d"]
+script = ExtResource("9_rh0g0")
+nivel = 48
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_40stw"]
+script = ExtResource("9_rh0g0")
+nivel = 52
+moveID = 194
+
+[resource]
+script = ExtResource("10_kqxoa")
+id = 991
+baseHP = 38
+baseAttack = 55
+baseDefense = 85
+baseSpeed = 30
+baseSpAttack = 30
+baseSpDefense = 65
+types = Array[int]([5, 8])
+catchRate = 190
+expYield = 61
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 11])
+abilities = Array[int]([254, 0, 0])
+categoryName = "Spirit"
+speciesName = "Yamask"
+cryID = ExtResource("3_ih0xn")
+natDexNum = 562
+height = 0.5
+weight = 1.5
+description = "A clay slab with cursed engravings
+took possession of a Yamask. The
+slab is said to be absorbing the
+Yamask's dark power."
+bodyColor = 4
+frontNormal = ExtResource("6_oslnd")
+frontShiny = ExtResource("7_ufoya")
+backNormal = ExtResource("1_sf6f6")
+backShiny = ExtResource("2_ak6gj")
+icon = ExtResource("8_yayyo")
+frontPicYOffset = 13
+backPicYOffset = 13
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_rh0g0")]([SubResource("Resource_32bxb"), SubResource("Resource_iub0w"), SubResource("Resource_vvdau"), SubResource("Resource_y6ufk"), SubResource("Resource_r6mhc"), SubResource("Resource_spypp"), SubResource("Resource_18e1o"), SubResource("Resource_iv1x2"), SubResource("Resource_4jwak"), SubResource("Resource_yo12w"), SubResource("Resource_rm5a3"), SubResource("Resource_yu5qd"), SubResource("Resource_siaur"), SubResource("Resource_32v7u"), SubResource("Resource_w712d"), SubResource("Resource_40stw")])
+evolutions = Array[ExtResource("4_w12vf")]([SubResource("Resource_k1fit")])
+formSpeciesIDTable = Array[int]([562, 991])
+isGalarianForm = true

@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdpfgkhu2gq23"]
+
+[ext_resource type="Texture2D" uid="uid://bt1tl6u1lpuyw" path="res://graphics/pokemon/tangrowth/back.png" id="1_os0rf"]
+[ext_resource type="Texture2D" uid="uid://dkelssmbte7y4" path="res://graphics/pokemon/tangrowth/back_shiny.png" id="2_lrsr6"]
+[ext_resource type="AudioStream" uid="uid://cfh6ovo6w78fn" path="res://sfx/se/cries/tangrowth.wav" id="3_qd3oq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6nb5c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_aoxkl"]
+[ext_resource type="Texture2D" uid="uid://chpo8epar7idv" path="res://graphics/pokemon/tangrowth/front.png" id="6_jngil"]
+[ext_resource type="Texture2D" uid="uid://rvg3arwkplrd" path="res://graphics/pokemon/tangrowth/front_shiny.png" id="7_b0sx1"]
+[ext_resource type="Texture2D" uid="uid://biyeisbeu32hs" path="res://graphics/pokemon/tangrowth/icon.png" id="8_acttf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_opela"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ugryc"]
+
+[sub_resource type="Resource" id="Resource_ayjok"]
+script = ExtResource("9_opela")
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_81hxw"]
+script = ExtResource("9_opela")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_w7ygw"]
+script = ExtResource("9_opela")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_cfpnn"]
+script = ExtResource("9_opela")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_mpnay"]
+script = ExtResource("9_opela")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_08lfk"]
+script = ExtResource("9_opela")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_bgdhm"]
+script = ExtResource("9_opela")
+nivel = 16
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_o5dyj"]
+script = ExtResource("9_opela")
+nivel = 20
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_ed6xn"]
+script = ExtResource("9_opela")
+nivel = 24
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ehi43"]
+script = ExtResource("9_opela")
+nivel = 28
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_lgccw"]
+script = ExtResource("9_opela")
+nivel = 32
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_kloem"]
+script = ExtResource("9_opela")
+nivel = 36
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_812pf"]
+script = ExtResource("9_opela")
+nivel = 40
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_o8moj"]
+script = ExtResource("9_opela")
+nivel = 44
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_eeeyk"]
+script = ExtResource("9_opela")
+nivel = 48
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_mex4g"]
+script = ExtResource("9_opela")
+nivel = 52
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_jqpa5"]
+script = ExtResource("9_opela")
+nivel = 56
+moveID = 580
+
+[resource]
+script = ExtResource("10_ugryc")
+id = 465
+baseHP = 100
+baseAttack = 100
+baseDefense = 125
+baseSpeed = 50
+baseSpAttack = 110
+baseSpDefense = 50
+types = Array[int]([13, 13])
+catchRate = 30
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 102, 144])
+categoryName = "Vine"
+speciesName = "Tangrowth"
+cryID = ExtResource("3_qd3oq")
+natDexNum = 465
+height = 2.0
+weight = 128.6
+description = "It ensnares prey by extending arms made
+of vines. Even if one of its arms is eaten,
+it's fine. The Pokémon regenerates quickly
+and will go right back to normal."
+bodyColor = 1
+frontNormal = ExtResource("6_jngil")
+frontShiny = ExtResource("7_b0sx1")
+backNormal = ExtResource("1_os0rf")
+backShiny = ExtResource("2_lrsr6")
+icon = ExtResource("8_acttf")
+frontPicYOffset = 2
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_opela")]([SubResource("Resource_ayjok"), SubResource("Resource_81hxw"), SubResource("Resource_w7ygw"), SubResource("Resource_cfpnn"), SubResource("Resource_mpnay"), SubResource("Resource_08lfk"), SubResource("Resource_bgdhm"), SubResource("Resource_o5dyj"), SubResource("Resource_ed6xn"), SubResource("Resource_ehi43"), SubResource("Resource_lgccw"), SubResource("Resource_kloem"), SubResource("Resource_812pf"), SubResource("Resource_o8moj"), SubResource("Resource_eeeyk"), SubResource("Resource_mex4g"), SubResource("Resource_jqpa5")])

@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://yr14rhvfq38k"]
+
+[ext_resource type="Texture2D" uid="uid://c5ubos3yyru3d" path="res://graphics/pokemon/scorbunny/back.png" id="1_j8sxb"]
+[ext_resource type="Texture2D" uid="uid://lmpw5lp3jjd6" path="res://graphics/pokemon/scorbunny/back_shiny.png" id="2_k54hr"]
+[ext_resource type="AudioStream" uid="uid://c66qbvyipb86o" path="res://sfx/se/cries/scorbunny.wav" id="3_xpt38"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2o8mg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k7ael"]
+[ext_resource type="Texture2D" uid="uid://bhv8u3lf560jn" path="res://graphics/pokemon/scorbunny/front.png" id="6_mhie1"]
+[ext_resource type="Texture2D" uid="uid://d3wfiwl72o3mc" path="res://graphics/pokemon/scorbunny/front_shiny.png" id="7_etpxp"]
+[ext_resource type="Texture2D" uid="uid://dxdmh2vbw3plr" path="res://graphics/pokemon/scorbunny/icon.png" id="8_77a6c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pypo2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hjvjc"]
+
+[sub_resource type="Resource" id="Resource_bwwy3"]
+script = ExtResource("4_2o8mg")
+metodo = 1
+param = 16
+especieDestino = 814
+
+[sub_resource type="Resource" id="Resource_6rtgj"]
+script = ExtResource("9_pypo2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_fb6i2"]
+script = ExtResource("9_pypo2")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ojkj3"]
+script = ExtResource("9_pypo2")
+nivel = 6
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_v07ws"]
+script = ExtResource("9_pypo2")
+nivel = 8
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_siex0"]
+script = ExtResource("9_pypo2")
+nivel = 12
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_ou17a"]
+script = ExtResource("9_pypo2")
+nivel = 17
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_yicwl"]
+script = ExtResource("9_pypo2")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_pyna1"]
+script = ExtResource("9_pypo2")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_gel08"]
+script = ExtResource("9_pypo2")
+nivel = 28
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_1xb8j"]
+script = ExtResource("9_pypo2")
+nivel = 32
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_xs4pp"]
+script = ExtResource("9_pypo2")
+nivel = 36
+moveID = 38
+
+[resource]
+script = ExtResource("10_hjvjc")
+id = 813
+baseHP = 50
+baseAttack = 71
+baseDefense = 40
+baseSpeed = 69
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 62
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([66, 0, 236])
+categoryName = "Rabbit"
+speciesName = "Scorbunny"
+cryID = ExtResource("3_xpt38")
+natDexNum = 813
+height = 0.3
+weight = 4.5
+description = "A warm-up of running around gets fire
+energy coursing through this Pokémon's
+body. Once that happens, it's ready to
+fight at full power."
+bodyColor = 8
+frontNormal = ExtResource("6_mhie1")
+frontShiny = ExtResource("7_etpxp")
+backNormal = ExtResource("1_j8sxb")
+backShiny = ExtResource("2_k54hr")
+icon = ExtResource("8_77a6c")
+frontPicYOffset = 8
+backPicYOffset = 4
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_pypo2")]([SubResource("Resource_6rtgj"), SubResource("Resource_fb6i2"), SubResource("Resource_ojkj3"), SubResource("Resource_v07ws"), SubResource("Resource_siex0"), SubResource("Resource_ou17a"), SubResource("Resource_yicwl"), SubResource("Resource_pyna1"), SubResource("Resource_gel08"), SubResource("Resource_1xb8j"), SubResource("Resource_xs4pp")])
+evolutions = Array[ExtResource("4_2o8mg")]([SubResource("Resource_bwwy3")])

@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bkufe50dryqmh"]
+
+[ext_resource type="Texture2D" uid="uid://cvlcs2bypd3nn" path="res://graphics/pokemon/zygarde/complete/back.png" id="1_ekrk1"]
+[ext_resource type="Texture2D" uid="uid://cr064nd2nvq7h" path="res://graphics/pokemon/zygarde/complete/back_shiny.png" id="2_wnhuf"]
+[ext_resource type="AudioStream" uid="uid://dpq3bqq3cki5a" path="res://sfx/se/cries/zygarde_complete.wav" id="3_vmqq4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_urg0u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jny2f"]
+[ext_resource type="Texture2D" uid="uid://bpgs2xbof1v48" path="res://graphics/pokemon/zygarde/complete/front.png" id="6_r1g8n"]
+[ext_resource type="Texture2D" uid="uid://bclxqlwhr20ot" path="res://graphics/pokemon/zygarde/complete/front_shiny.png" id="7_741ar"]
+[ext_resource type="Texture2D" uid="uid://dwhtw38laonpw" path="res://graphics/pokemon/zygarde/complete/icon.png" id="8_hnb6n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3yps7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3efly"]
+
+[sub_resource type="Resource" id="Resource_gqbxy"]
+script = ExtResource("5_jny2f")
+metodo = 14
+especieDestino = 1547
+item = 852
+
+[sub_resource type="Resource" id="Resource_2c78u"]
+script = ExtResource("9_3yps7")
+moveID = 614
+
+[sub_resource type="Resource" id="Resource_t4uo4"]
+script = ExtResource("9_3yps7")
+moveID = 615
+
+[sub_resource type="Resource" id="Resource_ovt6v"]
+script = ExtResource("9_3yps7")
+moveID = 650
+
+[sub_resource type="Resource" id="Resource_ry0ym"]
+script = ExtResource("9_3yps7")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_jlh28"]
+script = ExtResource("9_3yps7")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_ja7uj"]
+script = ExtResource("9_3yps7")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_qlelr"]
+script = ExtResource("9_3yps7")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_h507h"]
+script = ExtResource("9_3yps7")
+nivel = 8
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_kbicp"]
+script = ExtResource("9_3yps7")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_f5kbn"]
+script = ExtResource("9_3yps7")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_ryqqo"]
+script = ExtResource("9_3yps7")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_s8578"]
+script = ExtResource("9_3yps7")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_a8kbv"]
+script = ExtResource("9_3yps7")
+nivel = 48
+moveID = 616
+
+[sub_resource type="Resource" id="Resource_hmi0y"]
+script = ExtResource("9_3yps7")
+nivel = 56
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_dvghc"]
+script = ExtResource("9_3yps7")
+nivel = 64
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_5q1bn"]
+script = ExtResource("9_3yps7")
+nivel = 72
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_c1l0c"]
+script = ExtResource("9_3yps7")
+nivel = 80
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_gy4kf"]
+script = ExtResource("9_3yps7")
+nivel = 88
+moveID = 200
+
+[resource]
+script = ExtResource("10_3efly")
+id = 1167
+baseHP = 216
+baseAttack = 100
+baseDefense = 121
+baseSpeed = 85
+baseSpAttack = 91
+baseSpDefense = 95
+types = Array[int]([17, 5])
+catchRate = 3
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([211, 0, 0])
+categoryName = "Order"
+speciesName = "Zygarde"
+cryID = ExtResource("3_vmqq4")
+natDexNum = 718
+height = 4.5
+weight = 610.0
+description = "This is Zygarde's perfected form.
+From the orifice on its chest, it
+radiates high-powered energy that
+eliminates everything."
+bodyColor = 4
+frontNormal = ExtResource("6_r1g8n")
+frontShiny = ExtResource("7_741ar")
+backNormal = ExtResource("1_ekrk1")
+backShiny = ExtResource("2_wnhuf")
+icon = ExtResource("8_hnb6n")
+levelUpLearnset = Array[ExtResource("9_3yps7")]([SubResource("Resource_2c78u"), SubResource("Resource_t4uo4"), SubResource("Resource_ovt6v"), SubResource("Resource_ry0ym"), SubResource("Resource_jlh28"), SubResource("Resource_ja7uj"), SubResource("Resource_qlelr"), SubResource("Resource_h507h"), SubResource("Resource_kbicp"), SubResource("Resource_f5kbn"), SubResource("Resource_ryqqo"), SubResource("Resource_s8578"), SubResource("Resource_a8kbv"), SubResource("Resource_hmi0y"), SubResource("Resource_dvghc"), SubResource("Resource_5q1bn"), SubResource("Resource_c1l0c"), SubResource("Resource_gy4kf")])
+formSpeciesIDTable = Array[int]([718, 1164, 1165, 1166, 1167, 1547])
+formChangeTable = Array[ExtResource("5_jny2f")]([SubResource("Resource_gqbxy")])
+isRestrictedLegendary = true
+isFrontierBanned = true

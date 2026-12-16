@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://coaooe6g0y371"]
+
+[ext_resource type="Texture2D" uid="uid://ky6w000wqvo5" path="res://graphics/pokemon/rapidash/galar/back.png" id="1_wutd1"]
+[ext_resource type="Texture2D" uid="uid://b7alvooccqknc" path="res://graphics/pokemon/rapidash/galar/back_shiny.png" id="2_b1fkn"]
+[ext_resource type="AudioStream" uid="uid://douprgx8mkkrj" path="res://sfx/se/cries/rapidash.wav" id="3_tk0d1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tiqo2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e3qhc"]
+[ext_resource type="Texture2D" uid="uid://ctr76krlwgkud" path="res://graphics/pokemon/rapidash/galar/front.png" id="6_32m8t"]
+[ext_resource type="Texture2D" uid="uid://c1uy4c6yi006c" path="res://graphics/pokemon/rapidash/galar/front_shiny.png" id="7_43u4w"]
+[ext_resource type="Texture2D" uid="uid://dbw5hhuc1dc28" path="res://graphics/pokemon/rapidash/galar/icon.png" id="8_e0pu8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t1o2c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_08qno"]
+
+[sub_resource type="Resource" id="Resource_0nhvs"]
+script = ExtResource("9_t1o2c")
+nivel = 0
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_1r347"]
+script = ExtResource("9_t1o2c")
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_vclfy"]
+script = ExtResource("9_t1o2c")
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_frlcq"]
+script = ExtResource("9_t1o2c")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_aqqu1"]
+script = ExtResource("9_t1o2c")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_pxltw"]
+script = ExtResource("9_t1o2c")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_h74o8"]
+script = ExtResource("9_t1o2c")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_dq7mh"]
+script = ExtResource("9_t1o2c")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_wd840"]
+script = ExtResource("9_t1o2c")
+nivel = 15
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_e03aw"]
+script = ExtResource("9_t1o2c")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_pf8nq"]
+script = ExtResource("9_t1o2c")
+nivel = 25
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_sqjkf"]
+script = ExtResource("9_t1o2c")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_agokm"]
+script = ExtResource("9_t1o2c")
+nivel = 35
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_sqqxy"]
+script = ExtResource("9_t1o2c")
+nivel = 43
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3a1i4"]
+script = ExtResource("9_t1o2c")
+nivel = 49
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_wu52j"]
+script = ExtResource("9_t1o2c")
+nivel = 56
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_su1iv"]
+script = ExtResource("9_t1o2c")
+nivel = 63
+moveID = 361
+
+[resource]
+script = ExtResource("10_08qno")
+id = 976
+baseHP = 65
+baseAttack = 100
+baseDefense = 70
+baseSpeed = 105
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([15, 19])
+catchRate = 60
+expYield = 175
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 257, 107])
+categoryName = "Unique Horn"
+speciesName = "Rapidash"
+cryID = ExtResource("3_tk0d1")
+natDexNum = 78
+height = 1.7
+weight = 80.0
+description = "Little can stand up to its psycho cut.
+Unleashed from this Pokémon's horn,
+the move will punch a hole right
+through a thick metal sheet."
+bodyColor = 8
+frontNormal = ExtResource("6_32m8t")
+frontShiny = ExtResource("7_43u4w")
+backNormal = ExtResource("1_wutd1")
+backShiny = ExtResource("2_b1fkn")
+icon = ExtResource("8_e0pu8")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_t1o2c")]([SubResource("Resource_0nhvs"), SubResource("Resource_1r347"), SubResource("Resource_vclfy"), SubResource("Resource_frlcq"), SubResource("Resource_aqqu1"), SubResource("Resource_pxltw"), SubResource("Resource_h74o8"), SubResource("Resource_dq7mh"), SubResource("Resource_wd840"), SubResource("Resource_e03aw"), SubResource("Resource_pf8nq"), SubResource("Resource_sqjkf"), SubResource("Resource_agokm"), SubResource("Resource_sqqxy"), SubResource("Resource_3a1i4"), SubResource("Resource_wu52j"), SubResource("Resource_su1iv")])
+formSpeciesIDTable = Array[int]([78, 976])
+isGalarianForm = true

@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2v8t6u55rmsc"]
+
+[ext_resource type="Texture2D" uid="uid://hn3pyarvgm6x" path="res://graphics/pokemon/woobat/back.png" id="1_e4qdt"]
+[ext_resource type="Texture2D" uid="uid://cw3j6e8w3vq4q" path="res://graphics/pokemon/woobat/back_shiny.png" id="2_ldu5q"]
+[ext_resource type="AudioStream" uid="uid://de431i5vudsxp" path="res://sfx/se/cries/woobat.wav" id="3_77w3b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0flfn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1islb"]
+[ext_resource type="Texture2D" uid="uid://oxcoopjgi0pp" path="res://graphics/pokemon/woobat/front.png" id="6_a61y7"]
+[ext_resource type="Texture2D" uid="uid://3ulyfhvc4vvv" path="res://graphics/pokemon/woobat/front_shiny.png" id="7_6m06i"]
+[ext_resource type="Texture2D" uid="uid://co51umpi7ijem" path="res://graphics/pokemon/woobat/icon.png" id="8_qv0yy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k346r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bbaxd"]
+
+[sub_resource type="Resource" id="Resource_igckm"]
+script = ExtResource("4_0flfn")
+metodo = 1
+especieDestino = 528
+
+[sub_resource type="Resource" id="Resource_dr1va"]
+script = ExtResource("9_k346r")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_exvhc"]
+script = ExtResource("9_k346r")
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_tfaj0"]
+script = ExtResource("9_k346r")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_fdhlp"]
+script = ExtResource("9_k346r")
+nivel = 10
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_3vi5j"]
+script = ExtResource("9_k346r")
+nivel = 15
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_m5c87"]
+script = ExtResource("9_k346r")
+nivel = 20
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_dpv64"]
+script = ExtResource("9_k346r")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_as2np"]
+script = ExtResource("9_k346r")
+nivel = 30
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_kf6w7"]
+script = ExtResource("9_k346r")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_drlio"]
+script = ExtResource("9_k346r")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_c7l2f"]
+script = ExtResource("9_k346r")
+nivel = 45
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_5ucnd"]
+script = ExtResource("9_k346r")
+nivel = 50
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_rbsci"]
+script = ExtResource("9_k346r")
+nivel = 55
+moveID = 493
+
+[resource]
+script = ExtResource("10_bbaxd")
+id = 527
+baseAttack = 45
+baseDefense = 43
+baseSpeed = 72
+baseSpAttack = 55
+baseSpDefense = 43
+types = Array[int]([15, 3])
+catchRate = 190
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 4])
+abilities = Array[int]([109, 103, 86])
+categoryName = "Bat"
+speciesName = "Woobat"
+cryID = ExtResource("3_77w3b")
+natDexNum = 527
+height = 0.4
+weight = 2.1
+description = "Its habitat is dark forests and caves.
+Suction from its nostrils enables it
+to stick to cave walls during sleep.
+It leaves a heart-shaped mark behind."
+bodyColor = 1
+frontNormal = ExtResource("6_a61y7")
+frontShiny = ExtResource("7_6m06i")
+backNormal = ExtResource("1_e4qdt")
+backShiny = ExtResource("2_ldu5q")
+icon = ExtResource("8_qv0yy")
+frontPicYOffset = 16
+backPicYOffset = 16
+enemyMonElevation = 19
+levelUpLearnset = Array[ExtResource("9_k346r")]([SubResource("Resource_dr1va"), SubResource("Resource_exvhc"), SubResource("Resource_tfaj0"), SubResource("Resource_fdhlp"), SubResource("Resource_3vi5j"), SubResource("Resource_m5c87"), SubResource("Resource_dpv64"), SubResource("Resource_as2np"), SubResource("Resource_kf6w7"), SubResource("Resource_drlio"), SubResource("Resource_c7l2f"), SubResource("Resource_5ucnd"), SubResource("Resource_rbsci")])
+evolutions = Array[ExtResource("4_0flfn")]([SubResource("Resource_igckm")])

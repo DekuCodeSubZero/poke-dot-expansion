@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://7aaxxq586vg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_d73vy"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_pfeuh"]
+
+[sub_resource type="Resource" id="Resource_eaa6h"]
+script = ExtResource("1_d73vy")
+moveEffect = 3
+chance = 50
+
+[resource]
+script = ExtResource("2_pfeuh")
+id = 221
+moveName = "Sacred Fire"
+description = "A mystical fire attack that
+may inflict a burn."
+type = 11
+power = 100
+accuracy = 95
+thawsUser = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_d73vy")]([SubResource("Resource_eaa6h")])

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://r8byw66iaguk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_i3uex"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_is17s"]
+
+[sub_resource type="Resource" id="Resource_62ufr"]
+script = ExtResource("1_i3uex")
+moveEffect = 15
+chance = 100
+selfTarget = true
+stageSpeed = 1
+
+[resource]
+script = ExtResource("2_is17s")
+id = 768
+moveName = "Esper Wing"
+description = "High critical-hit ratio.
+Raises the user's Speed."
+type = 15
+category = 2
+power = 80
+pp = 10
+criticalHitStage = 1
+additionalEffects = Array[ExtResource("1_i3uex")]([SubResource("Resource_62ufr")])

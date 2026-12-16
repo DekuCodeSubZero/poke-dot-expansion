@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cixd830ewrwea"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_olb1y"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_mjf34"]
+
+[sub_resource type="Resource" id="Resource_lwaiv"]
+script = ExtResource("1_olb1y")
+moveEffect = 38
+chance = 100
+
+[resource]
+script = ExtResource("2_mjf34")
+id = 831
+moveName = "Syrup Bomb"
+description = "Lowers the foe's Speed
+each turn for 3 turns."
+type = 13
+category = 2
+power = 60
+accuracy = 90
+pp = 10
+ballisticMove = true
+additionalEffects = Array[ExtResource("1_olb1y")]([SubResource("Resource_lwaiv")])

@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bp8iwdl6d1hw4"]
+
+[ext_resource type="Texture2D" uid="uid://x4cx6j7hv7x7" path="res://graphics/pokemon/dragalge/back.png" id="1_dq33l"]
+[ext_resource type="Texture2D" uid="uid://cfp845rh5tl8k" path="res://graphics/pokemon/dragalge/back_shiny.png" id="2_bsjkr"]
+[ext_resource type="AudioStream" uid="uid://bf4ift8i6u7v6" path="res://sfx/se/cries/dragalge.wav" id="3_qlpff"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_20dsu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ysg4u"]
+[ext_resource type="Texture2D" uid="uid://qcfgetu1p401" path="res://graphics/pokemon/dragalge/front.png" id="6_pugaf"]
+[ext_resource type="Texture2D" uid="uid://cg4344pm8853" path="res://graphics/pokemon/dragalge/front_shiny.png" id="7_wcfe2"]
+[ext_resource type="Texture2D" uid="uid://cg6boy0gg3vm4" path="res://graphics/pokemon/dragalge/icon.png" id="8_up34q"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ccakp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_heo5e"]
+
+[sub_resource type="Resource" id="Resource_yijec"]
+script = ExtResource("5_ysg4u")
+metodo = 14
+especieDestino = 1543
+item = 850
+
+[sub_resource type="Resource" id="Resource_6y8gu"]
+script = ExtResource("5_ysg4u")
+metodo = 5
+especieDestino = 691
+
+[sub_resource type="Resource" id="Resource_gke3r"]
+script = ExtResource("5_ysg4u")
+metodo = 7
+especieDestino = 691
+
+[sub_resource type="Resource" id="Resource_briua"]
+script = ExtResource("9_ccakp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_oaqu4"]
+script = ExtResource("9_ccakp")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_beak8"]
+script = ExtResource("9_ccakp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_svmrr"]
+script = ExtResource("9_ccakp")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_tsrlh"]
+script = ExtResource("9_ccakp")
+nivel = 15
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_j7p22"]
+script = ExtResource("9_ccakp")
+nivel = 20
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_oqsc2"]
+script = ExtResource("9_ccakp")
+nivel = 25
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_kf6bm"]
+script = ExtResource("9_ccakp")
+nivel = 30
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_431wk"]
+script = ExtResource("9_ccakp")
+nivel = 35
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_14q51"]
+script = ExtResource("9_ccakp")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_u71bv"]
+script = ExtResource("9_ccakp")
+nivel = 45
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_plhmp"]
+script = ExtResource("9_ccakp")
+nivel = 52
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_r81y6"]
+script = ExtResource("9_ccakp")
+nivel = 59
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_6ma47"]
+script = ExtResource("9_ccakp")
+nivel = 66
+moveID = 200
+
+[resource]
+script = ExtResource("10_heo5e")
+id = 691
+baseHP = 65
+baseAttack = 75
+baseDefense = 90
+baseSpeed = 44
+baseSpAttack = 97
+baseSpDefense = 123
+types = Array[int]([4, 17])
+catchRate = 55
+expYield = 173
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([38, 143, 91])
+categoryName = "Mock Kelp"
+speciesName = "Dragalge"
+cryID = ExtResource("3_qlpff")
+natDexNum = 691
+height = 1.8
+weight = 81.5
+description = "Their poison is strong enough to eat
+through the hull of a tanker. Tales are
+told of ships that wander into seas where
+Dragalge live, never to return."
+bodyColor = 5
+frontNormal = ExtResource("6_pugaf")
+frontShiny = ExtResource("7_wcfe2")
+backNormal = ExtResource("1_dq33l")
+backShiny = ExtResource("2_bsjkr")
+icon = ExtResource("8_up34q")
+levelUpLearnset = Array[ExtResource("9_ccakp")]([SubResource("Resource_briua"), SubResource("Resource_oaqu4"), SubResource("Resource_beak8"), SubResource("Resource_svmrr"), SubResource("Resource_tsrlh"), SubResource("Resource_j7p22"), SubResource("Resource_oqsc2"), SubResource("Resource_kf6bm"), SubResource("Resource_431wk"), SubResource("Resource_14q51"), SubResource("Resource_u71bv"), SubResource("Resource_plhmp"), SubResource("Resource_r81y6"), SubResource("Resource_6ma47")])
+formSpeciesIDTable = Array[int]([691, 1543])
+formChangeTable = Array[ExtResource("5_ysg4u")]([SubResource("Resource_yijec"), SubResource("Resource_6y8gu"), SubResource("Resource_gke3r")])

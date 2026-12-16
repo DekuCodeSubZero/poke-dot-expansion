@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://3awxro4e844s"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2nmu8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_eeiri"]
+
+[sub_resource type="Resource" id="Resource_gko80"]
+script = ExtResource("1_2nmu8")
+moveEffect = 83
+
+[resource]
+script = ExtResource("2_eeiri")
+id = 286
+moveName = "Imprison"
+description = "Prevents foes from using
+moves known by the user."
+effect = 120
+type = 15
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 21
+ignoresProtect = true
+snatchAffected = true
+ignoresSubstitute = true
+forcePressure = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_2nmu8")]([SubResource("Resource_gko80")])

@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://4eny27slga1l"]
+
+[ext_resource type="Texture2D" uid="uid://rotd4ee3tq31" path="res://graphics/pokemon/growlithe/hisui/back.png" id="1_pah3x"]
+[ext_resource type="Texture2D" uid="uid://cso6omikejef3" path="res://graphics/pokemon/growlithe/hisui/back_shiny.png" id="2_rj72i"]
+[ext_resource type="AudioStream" uid="uid://bglvck3cry567" path="res://sfx/se/cries/growlithe.wav" id="3_4iu1g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xthkv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3nnwm"]
+[ext_resource type="Texture2D" uid="uid://clbljc1j15dd0" path="res://graphics/pokemon/growlithe/hisui/front.png" id="6_hnya7"]
+[ext_resource type="Texture2D" uid="uid://dv44pto64lal3" path="res://graphics/pokemon/growlithe/hisui/front_shiny.png" id="7_ft8os"]
+[ext_resource type="Texture2D" uid="uid://d1tc13fw6rn4h" path="res://graphics/pokemon/growlithe/hisui/icon.png" id="8_x32oy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oml3e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ypwnr"]
+
+[sub_resource type="Resource" id="Resource_ys5km"]
+script = ExtResource("4_xthkv")
+metodo = 3
+param = 211
+especieDestino = 994
+
+[sub_resource type="Resource" id="Resource_2p0eq"]
+script = ExtResource("9_oml3e")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_7w74x"]
+script = ExtResource("9_oml3e")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_oh2i5"]
+script = ExtResource("9_oml3e")
+nivel = 4
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_6cfgd"]
+script = ExtResource("9_oml3e")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_knpi2"]
+script = ExtResource("9_oml3e")
+nivel = 12
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_5kdk4"]
+script = ExtResource("9_oml3e")
+nivel = 16
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ai0vu"]
+script = ExtResource("9_oml3e")
+nivel = 24
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_ax7n7"]
+script = ExtResource("9_oml3e")
+nivel = 28
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_8yskx"]
+script = ExtResource("9_oml3e")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_aqld0"]
+script = ExtResource("9_oml3e")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_dm0te"]
+script = ExtResource("9_oml3e")
+nivel = 40
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_0mrql"]
+script = ExtResource("9_oml3e")
+nivel = 44
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_bb7xa"]
+script = ExtResource("9_oml3e")
+nivel = 48
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_6woh2"]
+script = ExtResource("9_oml3e")
+nivel = 52
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_rjgyv"]
+script = ExtResource("9_oml3e")
+nivel = 56
+moveID = 394
+
+[resource]
+script = ExtResource("10_ypwnr")
+id = 993
+baseHP = 60
+baseAttack = 75
+baseDefense = 45
+baseSpeed = 55
+baseSpAttack = 65
+baseSpDefense = 50
+types = Array[int]([11, 6])
+catchRate = 190
+expYield = 70
+evYieldAttack = 1
+genderRatio = 63
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 18, 69])
+categoryName = "Scout"
+speciesName = "Growlithe"
+cryID = ExtResource("3_4iu1g")
+natDexNum = 58
+height = 0.8
+weight = 22.7
+description = "They patrol their territory in pairs.
+It's believed the igneous rock components
+in the fur of this species are the result
+of volcanic activity in its habitat."
+bodyColor = 5
+frontNormal = ExtResource("6_hnya7")
+frontShiny = ExtResource("7_ft8os")
+backNormal = ExtResource("1_pah3x")
+backShiny = ExtResource("2_rj72i")
+icon = ExtResource("8_x32oy")
+frontPicYOffset = 11
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_oml3e")]([SubResource("Resource_2p0eq"), SubResource("Resource_7w74x"), SubResource("Resource_oh2i5"), SubResource("Resource_6cfgd"), SubResource("Resource_knpi2"), SubResource("Resource_5kdk4"), SubResource("Resource_ai0vu"), SubResource("Resource_ax7n7"), SubResource("Resource_8yskx"), SubResource("Resource_aqld0"), SubResource("Resource_dm0te"), SubResource("Resource_0mrql"), SubResource("Resource_bb7xa"), SubResource("Resource_6woh2"), SubResource("Resource_rjgyv")])
+evolutions = Array[ExtResource("4_xthkv")]([SubResource("Resource_ys5km")])
+formSpeciesIDTable = Array[int]([58, 993])
+isHisuianForm = true

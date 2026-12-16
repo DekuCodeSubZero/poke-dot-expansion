@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddkfv4a0mxgbg"]
+
+[ext_resource type="Texture2D" uid="uid://cg1titml4shle" path="res://graphics/pokemon/staryu/back.png" id="1_307lf"]
+[ext_resource type="Texture2D" uid="uid://cvkcubivgeoqq" path="res://graphics/pokemon/staryu/back_shiny.png" id="2_r2tbw"]
+[ext_resource type="AudioStream" uid="uid://bc4s7hlli0y6s" path="res://sfx/se/cries/staryu.wav" id="3_h250g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ai6pd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mhjjn"]
+[ext_resource type="Texture2D" uid="uid://cee0npfv8hg7i" path="res://graphics/pokemon/staryu/front.png" id="6_gx02f"]
+[ext_resource type="Texture2D" uid="uid://dav7rmsnmvj43" path="res://graphics/pokemon/staryu/front_shiny.png" id="7_hstnv"]
+[ext_resource type="Texture2D" uid="uid://cnd5hrd62h5sy" path="res://graphics/pokemon/staryu/icon.png" id="8_hrt7v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bawqb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wkvj0"]
+
+[sub_resource type="Resource" id="Resource_q3ci0"]
+script = ExtResource("4_ai6pd")
+metodo = 3
+param = 212
+especieDestino = 121
+
+[sub_resource type="Resource" id="Resource_vqttj"]
+script = ExtResource("9_bawqb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v0yw5"]
+script = ExtResource("9_bawqb")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_oy8eb"]
+script = ExtResource("9_bawqb")
+nivel = 4
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_l8klp"]
+script = ExtResource("9_bawqb")
+nivel = 8
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_1m1iq"]
+script = ExtResource("9_bawqb")
+nivel = 12
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_3gwu2"]
+script = ExtResource("9_bawqb")
+nivel = 16
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_pxp2o"]
+script = ExtResource("9_bawqb")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_0ep0v"]
+script = ExtResource("9_bawqb")
+nivel = 24
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_j5ry8"]
+script = ExtResource("9_bawqb")
+nivel = 28
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_cgofr"]
+script = ExtResource("9_bawqb")
+nivel = 32
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_bbf2q"]
+script = ExtResource("9_bawqb")
+nivel = 36
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_jfhjm"]
+script = ExtResource("9_bawqb")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_msyff"]
+script = ExtResource("9_bawqb")
+nivel = 44
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_cmvo6"]
+script = ExtResource("9_bawqb")
+nivel = 48
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_xclhs"]
+script = ExtResource("9_bawqb")
+nivel = 52
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_efp84"]
+script = ExtResource("9_bawqb")
+nivel = 56
+moveID = 56
+
+[resource]
+script = ExtResource("10_wkvj0")
+id = 120
+baseHP = 30
+baseAttack = 45
+baseDefense = 55
+baseSpeed = 85
+baseSpAttack = 70
+types = Array[int]([12, 12])
+catchRate = 225
+evYieldSpeed = 1
+itemCommon = 143
+itemRare = 144
+genderRatio = 255
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([35, 30, 148])
+categoryName = "Star Shape"
+speciesName = "Staryu"
+cryID = ExtResource("3_h250g")
+natDexNum = 120
+height = 0.8
+weight = 34.5
+description = "It gathers with others in the night and
+makes its red core glow on and off with
+the twinkling stars. It can regenerate
+limbs if they are severed from its body."
+bodyColor = 5
+frontNormal = ExtResource("6_gx02f")
+frontShiny = ExtResource("7_hstnv")
+backNormal = ExtResource("1_307lf")
+backShiny = ExtResource("2_r2tbw")
+icon = ExtResource("8_hrt7v")
+levelUpLearnset = Array[ExtResource("9_bawqb")]([SubResource("Resource_vqttj"), SubResource("Resource_v0yw5"), SubResource("Resource_oy8eb"), SubResource("Resource_l8klp"), SubResource("Resource_1m1iq"), SubResource("Resource_3gwu2"), SubResource("Resource_pxp2o"), SubResource("Resource_0ep0v"), SubResource("Resource_j5ry8"), SubResource("Resource_cgofr"), SubResource("Resource_bbf2q"), SubResource("Resource_jfhjm"), SubResource("Resource_msyff"), SubResource("Resource_cmvo6"), SubResource("Resource_xclhs"), SubResource("Resource_efp84")])
+evolutions = Array[ExtResource("4_ai6pd")]([SubResource("Resource_q3ci0")])

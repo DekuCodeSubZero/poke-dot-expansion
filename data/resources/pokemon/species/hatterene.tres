@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://chcorismk1y3v"]
+
+[ext_resource type="Texture2D" uid="uid://cbgqwuyhocijy" path="res://graphics/pokemon/hatterene/back.png" id="1_kg3ui"]
+[ext_resource type="Texture2D" uid="uid://j5e46i4g2lyk" path="res://graphics/pokemon/hatterene/back_shiny.png" id="2_s2wqi"]
+[ext_resource type="AudioStream" uid="uid://bavs0nls0gdko" path="res://sfx/se/cries/hatterene.wav" id="3_au5rm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jyry8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1skm8"]
+[ext_resource type="Texture2D" uid="uid://c30c04tve3pql" path="res://graphics/pokemon/hatterene/front.png" id="6_vg1uu"]
+[ext_resource type="Texture2D" uid="uid://deupapsmdacke" path="res://graphics/pokemon/hatterene/front_shiny.png" id="7_n33wx"]
+[ext_resource type="Texture2D" uid="uid://djqw2e8f440wd" path="res://graphics/pokemon/hatterene/icon.png" id="8_ym637"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mpe7n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_livso"]
+
+[sub_resource type="Resource" id="Resource_wa4oo"]
+script = ExtResource("5_1skm8")
+metodo = 20
+especieDestino = 1516
+
+[sub_resource type="Resource" id="Resource_p0m4b"]
+script = ExtResource("5_1skm8")
+metodo = 5
+especieDestino = 858
+
+[sub_resource type="Resource" id="Resource_k5gnv"]
+script = ExtResource("5_1skm8")
+metodo = 7
+especieDestino = 858
+
+[sub_resource type="Resource" id="Resource_sr2ci"]
+script = ExtResource("9_mpe7n")
+nivel = 0
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_k2jhp"]
+script = ExtResource("9_mpe7n")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_qba84"]
+script = ExtResource("9_mpe7n")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_78ehx"]
+script = ExtResource("9_mpe7n")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_tsrkw"]
+script = ExtResource("9_mpe7n")
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_7m5ur"]
+script = ExtResource("9_mpe7n")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_5q4tu"]
+script = ExtResource("9_mpe7n")
+nivel = 15
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_rpjnc"]
+script = ExtResource("9_mpe7n")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_urrgh"]
+script = ExtResource("9_mpe7n")
+nivel = 25
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_qq0p3"]
+script = ExtResource("9_mpe7n")
+nivel = 30
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_b77x8"]
+script = ExtResource("9_mpe7n")
+nivel = 37
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_8hk6e"]
+script = ExtResource("9_mpe7n")
+nivel = 46
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_uh6vq"]
+script = ExtResource("9_mpe7n")
+nivel = 55
+moveID = 361
+
+[sub_resource type="Resource" id="Resource_uvwds"]
+script = ExtResource("9_mpe7n")
+nivel = 64
+moveID = 696
+
+[resource]
+script = ExtResource("10_livso")
+id = 858
+baseHP = 57
+baseAttack = 90
+baseDefense = 95
+baseSpeed = 29
+baseSpAttack = 136
+baseSpDefense = 103
+types = Array[int]([15, 19])
+catchRate = 45
+expYield = 255
+evYieldSpAttack = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([131, 107, 156])
+categoryName = "Silent"
+speciesName = "Hatterene"
+cryID = ExtResource("3_au5rm")
+natDexNum = 858
+height = 2.1
+weight = 5.1
+description = "It emits psychic power strong enough to
+cause headaches as a deterrent to the
+approach of others."
+bodyColor = 9
+frontNormal = ExtResource("6_vg1uu")
+frontShiny = ExtResource("7_n33wx")
+backNormal = ExtResource("1_kg3ui")
+backShiny = ExtResource("2_s2wqi")
+icon = ExtResource("8_ym637")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_mpe7n")]([SubResource("Resource_sr2ci"), SubResource("Resource_k2jhp"), SubResource("Resource_qba84"), SubResource("Resource_78ehx"), SubResource("Resource_tsrkw"), SubResource("Resource_7m5ur"), SubResource("Resource_5q4tu"), SubResource("Resource_rpjnc"), SubResource("Resource_urrgh"), SubResource("Resource_qq0p3"), SubResource("Resource_b77x8"), SubResource("Resource_8hk6e"), SubResource("Resource_uh6vq"), SubResource("Resource_uvwds")])
+formSpeciesIDTable = Array[int]([858, 1516])
+formChangeTable = Array[ExtResource("5_1skm8")]([SubResource("Resource_wa4oo"), SubResource("Resource_p0m4b"), SubResource("Resource_k5gnv")])

@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7305ya8ygn5j"]
+
+[ext_resource type="Texture2D" uid="uid://du6k5f4bl7h05" path="res://graphics/pokemon/miraidon/back.png" id="1_n87r1"]
+[ext_resource type="Texture2D" uid="uid://q1jflqlenu3a" path="res://graphics/pokemon/miraidon/back_shiny.png" id="2_0gccj"]
+[ext_resource type="AudioStream" uid="uid://dpvhywfeo4u70" path="res://sfx/se/cries/miraidon.wav" id="3_4xntm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jwo0v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qvuve"]
+[ext_resource type="Texture2D" uid="uid://3lsdgcaxkd8" path="res://graphics/pokemon/miraidon/front.png" id="6_32rfj"]
+[ext_resource type="Texture2D" uid="uid://dl7cm5vesy1tk" path="res://graphics/pokemon/miraidon/front_shiny.png" id="7_dctjg"]
+[ext_resource type="Texture2D" uid="uid://bftmhtssakx2q" path="res://graphics/pokemon/miraidon/icon.png" id="8_ah25p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yq64p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_622ma"]
+
+[sub_resource type="Resource" id="Resource_0ig1b"]
+script = ExtResource("9_yq64p")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_spi5a"]
+script = ExtResource("9_yq64p")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_gxf3t"]
+script = ExtResource("9_yq64p")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_2isks"]
+script = ExtResource("9_yq64p")
+nivel = 7
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_4q272"]
+script = ExtResource("9_yq64p")
+nivel = 14
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_4dnpx"]
+script = ExtResource("9_yq64p")
+nivel = 21
+moveID = 570
+
+[sub_resource type="Resource" id="Resource_e3j84"]
+script = ExtResource("9_yq64p")
+nivel = 28
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_jj7vh"]
+script = ExtResource("9_yq64p")
+nivel = 35
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_5hnrd"]
+script = ExtResource("9_yq64p")
+nivel = 42
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_dhl0r"]
+script = ExtResource("9_yq64p")
+nivel = 56
+moveID = 805
+
+[sub_resource type="Resource" id="Resource_ygtv6"]
+script = ExtResource("9_yq64p")
+nivel = 63
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_cbj1x"]
+script = ExtResource("9_yq64p")
+nivel = 70
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_jrfq6"]
+script = ExtResource("9_yq64p")
+nivel = 77
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_3nkvh"]
+script = ExtResource("9_yq64p")
+nivel = 84
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_venlk"]
+script = ExtResource("9_yq64p")
+nivel = 91
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_ppu7s"]
+script = ExtResource("9_yq64p")
+nivel = 98
+moveID = 63
+
+[resource]
+script = ExtResource("10_622ma")
+id = 1401
+baseHP = 100
+baseAttack = 85
+baseDefense = 100
+baseSpeed = 135
+baseSpAttack = 135
+baseSpDefense = 115
+types = Array[int]([14, 17])
+catchRate = 3
+expYield = 335
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([289, 0, 0])
+categoryName = "Paradox"
+speciesName = "Miraidon"
+cryID = ExtResource("3_4xntm")
+natDexNum = 1401
+height = 3.5
+weight = 240.0
+description = "This seems to be the Iron Serpent
+mentioned in an Violet Book. The
+Iron Serpent is said to have turned the
+land to ash with its lightning."
+bodyColor = 6
+frontNormal = ExtResource("6_32rfj")
+frontShiny = ExtResource("7_dctjg")
+backNormal = ExtResource("1_n87r1")
+backShiny = ExtResource("2_0gccj")
+icon = ExtResource("8_ah25p")
+backPicYOffset = 2
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_yq64p")]([SubResource("Resource_0ig1b"), SubResource("Resource_spi5a"), SubResource("Resource_gxf3t"), SubResource("Resource_2isks"), SubResource("Resource_4q272"), SubResource("Resource_4dnpx"), SubResource("Resource_e3j84"), SubResource("Resource_jj7vh"), SubResource("Resource_5hnrd"), SubResource("Resource_dhl0r"), SubResource("Resource_ygtv6"), SubResource("Resource_cbj1x"), SubResource("Resource_jrfq6"), SubResource("Resource_3nkvh"), SubResource("Resource_venlk"), SubResource("Resource_ppu7s")])
+isRestrictedLegendary = true
+isFrontierBanned = true

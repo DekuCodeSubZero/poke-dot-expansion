@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://w3e8a74sni4p"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vh3ni"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_3p4np"]
+
+[sub_resource type="Resource" id="Resource_gfj4n"]
+script = ExtResource("1_vh3ni")
+moveEffect = 16
+chance = 50
+stageDef = -1
+
+[resource]
+script = ExtResource("2_3p4np")
+id = 306
+moveName = "Crush Claw"
+description = "Tears at the foe with sharp
+claws. May lower Defense."
+type = 1
+power = 75
+accuracy = 95
+pp = 10
+makesContact = true
+slicingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_vh3ni")]([SubResource("Resource_gfj4n")])

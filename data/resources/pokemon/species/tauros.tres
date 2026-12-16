@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cawren768bmai"]
+
+[ext_resource type="Texture2D" uid="uid://bmusuibafe214" path="res://graphics/pokemon/tauros/back.png" id="1_uqggf"]
+[ext_resource type="Texture2D" uid="uid://ci3p268hmdxl2" path="res://graphics/pokemon/tauros/back_shiny.png" id="2_jy4ub"]
+[ext_resource type="AudioStream" uid="uid://cw4u68tx35vqi" path="res://sfx/se/cries/tauros.wav" id="3_c4v3q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n86jy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_efiul"]
+[ext_resource type="Texture2D" uid="uid://c02epxoybq1qi" path="res://graphics/pokemon/tauros/front.png" id="6_501xc"]
+[ext_resource type="Texture2D" uid="uid://d3ap5bg3042aq" path="res://graphics/pokemon/tauros/front_shiny.png" id="7_5p36p"]
+[ext_resource type="Texture2D" uid="uid://bix0wgqy372hg" path="res://graphics/pokemon/tauros/icon.png" id="8_ab62p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f8ddb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_npiax"]
+
+[sub_resource type="Resource" id="Resource_e4chs"]
+script = ExtResource("9_f8ddb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tbr8b"]
+script = ExtResource("9_f8ddb")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_r6ask"]
+script = ExtResource("9_f8ddb")
+nivel = 5
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_qsra6"]
+script = ExtResource("9_f8ddb")
+nivel = 10
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_cj51v"]
+script = ExtResource("9_f8ddb")
+nivel = 15
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_or88x"]
+script = ExtResource("9_f8ddb")
+nivel = 20
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_6hk3q"]
+script = ExtResource("9_f8ddb")
+nivel = 25
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_pr6oc"]
+script = ExtResource("9_f8ddb")
+nivel = 30
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ojl0a"]
+script = ExtResource("9_f8ddb")
+nivel = 35
+moveID = 801
+
+[sub_resource type="Resource" id="Resource_05tox"]
+script = ExtResource("9_f8ddb")
+nivel = 40
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_yr1vx"]
+script = ExtResource("9_f8ddb")
+nivel = 45
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_o5b5x"]
+script = ExtResource("9_f8ddb")
+nivel = 50
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_8gryp"]
+script = ExtResource("9_f8ddb")
+nivel = 55
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_wbo32"]
+script = ExtResource("9_f8ddb")
+nivel = 60
+moveID = 416
+
+[resource]
+script = ExtResource("10_npiax")
+id = 128
+baseHP = 75
+baseAttack = 100
+baseDefense = 95
+baseSpeed = 110
+baseSpDefense = 70
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldAttack = 1
+evYieldSpeed = 1
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 83, 125])
+categoryName = "Wild Bull"
+speciesName = "Tauros"
+cryID = ExtResource("3_c4v3q")
+natDexNum = 128
+height = 1.4
+weight = 88.4
+description = "It is not satisfied unless it is rampaging
+at all times. If there is no opponent for
+Tauros to battle, it will charge at thick
+trees and knock them down to calm itself."
+bodyColor = 5
+frontNormal = ExtResource("6_501xc")
+frontShiny = ExtResource("7_5p36p")
+backNormal = ExtResource("1_uqggf")
+backShiny = ExtResource("2_jy4ub")
+icon = ExtResource("8_ab62p")
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_f8ddb")]([SubResource("Resource_e4chs"), SubResource("Resource_tbr8b"), SubResource("Resource_r6ask"), SubResource("Resource_qsra6"), SubResource("Resource_cj51v"), SubResource("Resource_or88x"), SubResource("Resource_6hk3q"), SubResource("Resource_pr6oc"), SubResource("Resource_ojl0a"), SubResource("Resource_05tox"), SubResource("Resource_yr1vx"), SubResource("Resource_o5b5x"), SubResource("Resource_8gryp"), SubResource("Resource_wbo32")])
+formSpeciesIDTable = Array[int]([128, 1402, 1403, 1404])

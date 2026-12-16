@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfi8vm7nkg688"]
+
+[ext_resource type="Texture2D" uid="uid://bw4xlvynnqybu" path="res://graphics/pokemon/azumarill/back.png" id="1_sw3ne"]
+[ext_resource type="Texture2D" uid="uid://bucqxnaaeq8d6" path="res://graphics/pokemon/azumarill/back_shiny.png" id="2_mdoa1"]
+[ext_resource type="AudioStream" uid="uid://b0fcldg1byf13" path="res://sfx/se/cries/azumarill.wav" id="3_k6qej"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8xv5q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u21ht"]
+[ext_resource type="Texture2D" uid="uid://c5li66nr8pade" path="res://graphics/pokemon/azumarill/front.png" id="6_uiju7"]
+[ext_resource type="Texture2D" uid="uid://cnha0sl31hm1n" path="res://graphics/pokemon/azumarill/front_shiny.png" id="7_yulw8"]
+[ext_resource type="Texture2D" uid="uid://diwcjdd16db5m" path="res://graphics/pokemon/azumarill/icon.png" id="8_p4noh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5ihnu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_asbgc"]
+
+[sub_resource type="Resource" id="Resource_b5kr6"]
+script = ExtResource("9_5ihnu")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v4vr6"]
+script = ExtResource("9_5ihnu")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_d8kyp"]
+script = ExtResource("9_5ihnu")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_3y08f"]
+script = ExtResource("9_5ihnu")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7kpf6"]
+script = ExtResource("9_5ihnu")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_tfbc1"]
+script = ExtResource("9_5ihnu")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_ev0hn"]
+script = ExtResource("9_5ihnu")
+nivel = 6
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_kpy2l"]
+script = ExtResource("9_5ihnu")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_re0n5"]
+script = ExtResource("9_5ihnu")
+nivel = 12
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_2iq7h"]
+script = ExtResource("9_5ihnu")
+nivel = 15
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_bk2j1"]
+script = ExtResource("9_5ihnu")
+nivel = 21
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_ckqi0"]
+script = ExtResource("9_5ihnu")
+nivel = 25
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_bdnpl"]
+script = ExtResource("9_5ihnu")
+nivel = 30
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_qu0x0"]
+script = ExtResource("9_5ihnu")
+nivel = 35
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_drusy"]
+script = ExtResource("9_5ihnu")
+nivel = 40
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_r1x84"]
+script = ExtResource("9_5ihnu")
+nivel = 45
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_o0aal"]
+script = ExtResource("9_5ihnu")
+nivel = 50
+moveID = 276
+
+[resource]
+script = ExtResource("10_asbgc")
+id = 184
+baseHP = 100
+baseAttack = 50
+baseDefense = 80
+baseSpeed = 50
+baseSpDefense = 80
+types = Array[int]([12, 19])
+catchRate = 75
+expYield = 210
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([2, 6])
+abilities = Array[int]([47, 37, 157])
+categoryName = "Aqua Rabbit"
+speciesName = "Azumarill"
+cryID = ExtResource("3_k6qej")
+natDexNum = 184
+height = 0.8
+weight = 28.5
+description = "It lives in water virtually all day long.
+Its body color and pattern act as
+camouflage that makes it tough for
+enemies to spot in water."
+bodyColor = 1
+frontNormal = ExtResource("6_uiju7")
+frontShiny = ExtResource("7_yulw8")
+backNormal = ExtResource("1_sw3ne")
+backShiny = ExtResource("2_mdoa1")
+icon = ExtResource("8_p4noh")
+levelUpLearnset = Array[ExtResource("9_5ihnu")]([SubResource("Resource_b5kr6"), SubResource("Resource_v4vr6"), SubResource("Resource_d8kyp"), SubResource("Resource_3y08f"), SubResource("Resource_7kpf6"), SubResource("Resource_tfbc1"), SubResource("Resource_ev0hn"), SubResource("Resource_kpy2l"), SubResource("Resource_re0n5"), SubResource("Resource_2iq7h"), SubResource("Resource_bk2j1"), SubResource("Resource_ckqi0"), SubResource("Resource_bdnpl"), SubResource("Resource_qu0x0"), SubResource("Resource_drusy"), SubResource("Resource_r1x84"), SubResource("Resource_o0aal")])

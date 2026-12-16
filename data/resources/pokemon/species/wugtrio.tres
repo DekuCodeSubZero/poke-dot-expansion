@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b5ydbcyeui1ef"]
+
+[ext_resource type="Texture2D" uid="uid://bbdg3hnpxh26k" path="res://graphics/pokemon/wugtrio/back.png" id="1_uhc8s"]
+[ext_resource type="Texture2D" uid="uid://cosiuot6v0mot" path="res://graphics/pokemon/wugtrio/back_shiny.png" id="2_qkifb"]
+[ext_resource type="AudioStream" uid="uid://breqimbw256vl" path="res://sfx/se/cries/wugtrio.wav" id="3_artgq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i5dyr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b5prc"]
+[ext_resource type="Texture2D" uid="uid://kdryou8non7a" path="res://graphics/pokemon/wugtrio/front.png" id="6_1f1lq"]
+[ext_resource type="Texture2D" uid="uid://dmvfp4c02545y" path="res://graphics/pokemon/wugtrio/front_shiny.png" id="7_lw1of"]
+[ext_resource type="Texture2D" uid="uid://bhuers8bf2iyr" path="res://graphics/pokemon/wugtrio/icon.png" id="8_dlxve"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jic2s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_r4ii3"]
+
+[sub_resource type="Resource" id="Resource_fjm4x"]
+script = ExtResource("9_jic2s")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_rd5n1"]
+script = ExtResource("9_jic2s")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_26hgw"]
+script = ExtResource("9_jic2s")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_lip85"]
+script = ExtResource("9_jic2s")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_8jde4"]
+script = ExtResource("9_jic2s")
+nivel = 12
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_ykiru"]
+script = ExtResource("9_jic2s")
+nivel = 16
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_ikoki"]
+script = ExtResource("9_jic2s")
+nivel = 20
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_tokq6"]
+script = ExtResource("9_jic2s")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_xl5df"]
+script = ExtResource("9_jic2s")
+nivel = 30
+moveID = 793
+
+[sub_resource type="Resource" id="Resource_74a6i"]
+script = ExtResource("9_jic2s")
+nivel = 36
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_vgeos"]
+script = ExtResource("9_jic2s")
+nivel = 42
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_5hhj1"]
+script = ExtResource("9_jic2s")
+nivel = 48
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_vrac8"]
+script = ExtResource("9_jic2s")
+nivel = 54
+moveID = 664
+
+[resource]
+script = ExtResource("10_r4ii3")
+id = 1349
+baseHP = 35
+baseAttack = 100
+baseDefense = 50
+baseSpeed = 120
+baseSpAttack = 50
+baseSpDefense = 70
+types = Array[int]([12, 12])
+catchRate = 50
+expYield = 149
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([183, 155, 8])
+categoryName = "Garden Eel"
+speciesName = "Wugtrio"
+cryID = ExtResource("3_artgq")
+natDexNum = 1349
+height = 1.2
+weight = 5.4
+description = "A variety of fish Pokémon, Wugtrio
+was once considered to be a
+regional form of Dugtrio."
+frontNormal = ExtResource("6_1f1lq")
+frontShiny = ExtResource("7_lw1of")
+backNormal = ExtResource("1_uhc8s")
+backShiny = ExtResource("2_qkifb")
+icon = ExtResource("8_dlxve")
+frontPicYOffset = 2
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_jic2s")]([SubResource("Resource_fjm4x"), SubResource("Resource_rd5n1"), SubResource("Resource_26hgw"), SubResource("Resource_lip85"), SubResource("Resource_8jde4"), SubResource("Resource_ykiru"), SubResource("Resource_ikoki"), SubResource("Resource_tokq6"), SubResource("Resource_xl5df"), SubResource("Resource_74a6i"), SubResource("Resource_vgeos"), SubResource("Resource_5hhj1"), SubResource("Resource_vrac8")])

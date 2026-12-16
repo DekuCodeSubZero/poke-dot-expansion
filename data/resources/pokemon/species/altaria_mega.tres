@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ctun2o1bbd6c1"]
+
+[ext_resource type="Texture2D" uid="uid://ix56nn27x236" path="res://graphics/pokemon/altaria/mega/back.png" id="1_dttut"]
+[ext_resource type="Texture2D" uid="uid://x3r4i3xhk4mi" path="res://graphics/pokemon/altaria/mega/back_shiny.png" id="2_h3xpx"]
+[ext_resource type="AudioStream" uid="uid://c4aa7mx6wwlsh" path="res://sfx/se/cries/altaria_mega.wav" id="3_ydsko"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_72h06"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_g6da1"]
+[ext_resource type="Texture2D" uid="uid://b058r3cg7yi6r" path="res://graphics/pokemon/altaria/mega/front.png" id="6_3fk21"]
+[ext_resource type="Texture2D" uid="uid://cvvuuoq6x5ge6" path="res://graphics/pokemon/altaria/mega/front_shiny.png" id="7_o16gs"]
+[ext_resource type="Texture2D" uid="uid://7esnvfru8ha5" path="res://graphics/pokemon/altaria/mega/icon.png" id="8_grlp8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d7gdo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_enqcc"]
+
+[sub_resource type="Resource" id="Resource_m44mu"]
+script = ExtResource("5_g6da1")
+metodo = 14
+especieDestino = 938
+item = 324
+
+[sub_resource type="Resource" id="Resource_hjhi1"]
+script = ExtResource("5_g6da1")
+metodo = 5
+especieDestino = 334
+
+[sub_resource type="Resource" id="Resource_8e6d7"]
+script = ExtResource("5_g6da1")
+metodo = 7
+especieDestino = 334
+
+[sub_resource type="Resource" id="Resource_hthob"]
+script = ExtResource("9_d7gdo")
+nivel = 0
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_xpkfv"]
+script = ExtResource("9_d7gdo")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_76j3r"]
+script = ExtResource("9_d7gdo")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_krymq"]
+script = ExtResource("9_d7gdo")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_w8ql4"]
+script = ExtResource("9_d7gdo")
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_hp7es"]
+script = ExtResource("9_d7gdo")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_75gu8"]
+script = ExtResource("9_d7gdo")
+nivel = 12
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_wf5xw"]
+script = ExtResource("9_d7gdo")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_3lctp"]
+script = ExtResource("9_d7gdo")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_2165n"]
+script = ExtResource("9_d7gdo")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_sd4t8"]
+script = ExtResource("9_d7gdo")
+nivel = 28
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_u6owr"]
+script = ExtResource("9_d7gdo")
+nivel = 32
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_lwqpr"]
+script = ExtResource("9_d7gdo")
+nivel = 38
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_uesmh"]
+script = ExtResource("9_d7gdo")
+nivel = 44
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_35evn"]
+script = ExtResource("9_d7gdo")
+nivel = 50
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_dofqf"]
+script = ExtResource("9_d7gdo")
+nivel = 56
+moveID = 143
+
+[resource]
+script = ExtResource("10_enqcc")
+id = 938
+baseHP = 75
+baseAttack = 110
+baseDefense = 110
+baseSpeed = 80
+baseSpAttack = 110
+baseSpDefense = 105
+types = Array[int]([17, 19])
+catchRate = 45
+expYield = 207
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([4, 14])
+abilities = Array[int]([182, 182, 182])
+categoryName = "Humming"
+speciesName = "Altaria"
+cryID = ExtResource("3_ydsko")
+natDexNum = 334
+height = 1.5
+weight = 20.6
+description = "It sings with a voice that is even more
+beautiful than before it Mega Evolved.
+Its feathers became larger for protection
+and glimmer with an iridescent sheen."
+bodyColor = 1
+frontNormal = ExtResource("6_3fk21")
+frontShiny = ExtResource("7_o16gs")
+backNormal = ExtResource("1_dttut")
+backShiny = ExtResource("2_h3xpx")
+icon = ExtResource("8_grlp8")
+backPicYOffset = 10
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_d7gdo")]([SubResource("Resource_hthob"), SubResource("Resource_xpkfv"), SubResource("Resource_76j3r"), SubResource("Resource_krymq"), SubResource("Resource_w8ql4"), SubResource("Resource_hp7es"), SubResource("Resource_75gu8"), SubResource("Resource_wf5xw"), SubResource("Resource_3lctp"), SubResource("Resource_2165n"), SubResource("Resource_sd4t8"), SubResource("Resource_u6owr"), SubResource("Resource_lwqpr"), SubResource("Resource_uesmh"), SubResource("Resource_35evn"), SubResource("Resource_dofqf")])
+formSpeciesIDTable = Array[int]([334, 938])
+formChangeTable = Array[ExtResource("5_g6da1")]([SubResource("Resource_m44mu"), SubResource("Resource_hjhi1"), SubResource("Resource_8e6d7")])
+isMegaEvolution = true

@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cnxsvusu00bof"]
+
+[ext_resource type="Texture2D" uid="uid://cr5i824eomsxi" path="res://graphics/pokemon/vespiquen/back.png" id="1_4vvmr"]
+[ext_resource type="Texture2D" uid="uid://brtkn6wnn0r8f" path="res://graphics/pokemon/vespiquen/back_shiny.png" id="2_5ng6l"]
+[ext_resource type="AudioStream" uid="uid://bpnbet6g2cegq" path="res://sfx/se/cries/vespiquen.wav" id="3_oi36g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0j7fl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v3hhg"]
+[ext_resource type="Texture2D" uid="uid://caknm3x3arepl" path="res://graphics/pokemon/vespiquen/front.png" id="6_kkwfx"]
+[ext_resource type="Texture2D" uid="uid://bimwws06gix4a" path="res://graphics/pokemon/vespiquen/front_shiny.png" id="7_3kahi"]
+[ext_resource type="Texture2D" uid="uid://jp1d030ht67" path="res://graphics/pokemon/vespiquen/icon.png" id="8_qvh8l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xsj4y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0c1ll"]
+
+[sub_resource type="Resource" id="Resource_klvtm"]
+script = ExtResource("9_xsj4y")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_c50ph"]
+script = ExtResource("9_xsj4y")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_ip13s"]
+script = ExtResource("9_xsj4y")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_uc1y6"]
+script = ExtResource("9_xsj4y")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_glriv"]
+script = ExtResource("9_xsj4y")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_nlme2"]
+script = ExtResource("9_xsj4y")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_14ro7"]
+script = ExtResource("9_xsj4y")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_c8mik"]
+script = ExtResource("9_xsj4y")
+nivel = 4
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_gy3cx"]
+script = ExtResource("9_xsj4y")
+nivel = 8
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_mnik3"]
+script = ExtResource("9_xsj4y")
+nivel = 12
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_84bn7"]
+script = ExtResource("9_xsj4y")
+nivel = 16
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_wrmw8"]
+script = ExtResource("9_xsj4y")
+nivel = 20
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_levfp"]
+script = ExtResource("9_xsj4y")
+nivel = 24
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_vlrqt"]
+script = ExtResource("9_xsj4y")
+nivel = 28
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_x6w3r"]
+script = ExtResource("9_xsj4y")
+nivel = 32
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_2eg7x"]
+script = ExtResource("9_xsj4y")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_m5175"]
+script = ExtResource("9_xsj4y")
+nivel = 40
+moveID = 454
+
+[sub_resource type="Resource" id="Resource_6vfqh"]
+script = ExtResource("9_xsj4y")
+nivel = 40
+moveID = 455
+
+[sub_resource type="Resource" id="Resource_qgago"]
+script = ExtResource("9_xsj4y")
+nivel = 44
+moveID = 194
+
+[resource]
+script = ExtResource("10_0c1ll")
+id = 416
+baseHP = 70
+baseAttack = 80
+baseDefense = 102
+baseSpeed = 40
+baseSpAttack = 80
+baseSpDefense = 102
+types = Array[int]([7, 3])
+catchRate = 45
+evYieldDefense = 1
+evYieldSpDefense = 1
+itemRare = 432
+genderRatio = 254
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([46, 0, 127])
+categoryName = "Beehive"
+speciesName = "Vespiquen"
+cryID = ExtResource("3_oi36g")
+natDexNum = 416
+height = 1.2
+weight = 38.5
+description = "It houses its colony in cells in its body
+and releases various pheromones to
+make those grubs do its bidding.
+There is only one in a colony."
+bodyColor = 2
+frontNormal = ExtResource("6_kkwfx")
+frontShiny = ExtResource("7_3kahi")
+backNormal = ExtResource("1_4vvmr")
+backShiny = ExtResource("2_5ng6l")
+icon = ExtResource("8_qvh8l")
+frontPicYOffset = 4
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_xsj4y")]([SubResource("Resource_klvtm"), SubResource("Resource_c50ph"), SubResource("Resource_ip13s"), SubResource("Resource_uc1y6"), SubResource("Resource_glriv"), SubResource("Resource_nlme2"), SubResource("Resource_14ro7"), SubResource("Resource_c8mik"), SubResource("Resource_gy3cx"), SubResource("Resource_mnik3"), SubResource("Resource_84bn7"), SubResource("Resource_wrmw8"), SubResource("Resource_levfp"), SubResource("Resource_vlrqt"), SubResource("Resource_x6w3r"), SubResource("Resource_2eg7x"), SubResource("Resource_m5175"), SubResource("Resource_6vfqh"), SubResource("Resource_qgago")])

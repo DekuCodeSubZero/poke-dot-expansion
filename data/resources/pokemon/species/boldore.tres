@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ckfcyfquk4eg4"]
+
+[ext_resource type="Texture2D" uid="uid://bi8dj16hkavrf" path="res://graphics/pokemon/boldore/back.png" id="1_3pfl6"]
+[ext_resource type="Texture2D" uid="uid://sqqiliuuo70l" path="res://graphics/pokemon/boldore/back_shiny.png" id="2_43sjj"]
+[ext_resource type="AudioStream" uid="uid://da6wordr1na3j" path="res://sfx/se/cries/boldore.wav" id="3_0xl4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ertco"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_agqsx"]
+[ext_resource type="Texture2D" uid="uid://dulysb1yr5cy4" path="res://graphics/pokemon/boldore/front.png" id="6_vh7dm"]
+[ext_resource type="Texture2D" uid="uid://c6onr23qy74bp" path="res://graphics/pokemon/boldore/front_shiny.png" id="7_r54b4"]
+[ext_resource type="Texture2D" uid="uid://cvtsc1a3nv8cs" path="res://graphics/pokemon/boldore/icon.png" id="8_2m5g5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pko3n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xaoh0"]
+
+[sub_resource type="Resource" id="Resource_e1c01"]
+script = ExtResource("4_ertco")
+metodo = 2
+especieDestino = 526
+
+[sub_resource type="Resource" id="Resource_bkrde"]
+script = ExtResource("4_ertco")
+metodo = 3
+param = 796
+especieDestino = 526
+
+[sub_resource type="Resource" id="Resource_2nfv7"]
+script = ExtResource("9_pko3n")
+nivel = 0
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_48sfr"]
+script = ExtResource("9_pko3n")
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_cr4gh"]
+script = ExtResource("9_pko3n")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_r7wg8"]
+script = ExtResource("9_pko3n")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bsj0j"]
+script = ExtResource("9_pko3n")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_0ry0f"]
+script = ExtResource("9_pko3n")
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_yvgvp"]
+script = ExtResource("9_pko3n")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_vuo3k"]
+script = ExtResource("9_pko3n")
+nivel = 16
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_163sa"]
+script = ExtResource("9_pko3n")
+nivel = 20
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_avlsf"]
+script = ExtResource("9_pko3n")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_ukqp7"]
+script = ExtResource("9_pko3n")
+nivel = 30
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_31iio"]
+script = ExtResource("9_pko3n")
+nivel = 36
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_bp65j"]
+script = ExtResource("9_pko3n")
+nivel = 42
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_08typ"]
+script = ExtResource("9_pko3n")
+nivel = 48
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_lyxdn"]
+script = ExtResource("9_pko3n")
+nivel = 54
+moveID = 153
+
+[resource]
+script = ExtResource("10_xaoh0")
+id = 525
+baseHP = 70
+baseAttack = 105
+baseDefense = 105
+baseSpeed = 20
+baseSpAttack = 50
+baseSpDefense = 40
+types = Array[int]([6, 6])
+catchRate = 120
+expYield = 137
+evYieldAttack = 1
+evYieldDefense = 1
+itemCommon = 245
+itemRare = 437
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 133, 159])
+categoryName = "Ore"
+speciesName = "Boldore"
+cryID = ExtResource("3_0xl4e")
+natDexNum = 525
+height = 0.9
+weight = 102.0
+description = "Its orange crystal is a mass of energy.
+Just one crystal fragment would provide
+enough fuel for a hundred dump trucks.
+When it is healthy, its core sticks out."
+bodyColor = 1
+frontNormal = ExtResource("6_vh7dm")
+frontShiny = ExtResource("7_r54b4")
+backNormal = ExtResource("1_3pfl6")
+backShiny = ExtResource("2_43sjj")
+icon = ExtResource("8_2m5g5")
+frontPicYOffset = 10
+backPicYOffset = 16
+levelUpLearnset = Array[ExtResource("9_pko3n")]([SubResource("Resource_2nfv7"), SubResource("Resource_48sfr"), SubResource("Resource_cr4gh"), SubResource("Resource_r7wg8"), SubResource("Resource_bsj0j"), SubResource("Resource_0ry0f"), SubResource("Resource_yvgvp"), SubResource("Resource_vuo3k"), SubResource("Resource_163sa"), SubResource("Resource_avlsf"), SubResource("Resource_ukqp7"), SubResource("Resource_31iio"), SubResource("Resource_bp65j"), SubResource("Resource_08typ"), SubResource("Resource_lyxdn")])
+evolutions = Array[ExtResource("4_ertco")]([SubResource("Resource_e1c01"), SubResource("Resource_bkrde")])

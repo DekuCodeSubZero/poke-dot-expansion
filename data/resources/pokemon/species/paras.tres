@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://itjhx3djpwsc"]
+
+[ext_resource type="Texture2D" uid="uid://qe7a28gal7ju" path="res://graphics/pokemon/paras/back.png" id="1_k2s27"]
+[ext_resource type="Texture2D" uid="uid://5qkt525b8dta" path="res://graphics/pokemon/paras/back_shiny.png" id="2_h0qd7"]
+[ext_resource type="AudioStream" uid="uid://cmm3310p8oiog" path="res://sfx/se/cries/paras.wav" id="3_x23ha"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tyl53"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_75hmp"]
+[ext_resource type="Texture2D" uid="uid://cwf3o2yt63o4t" path="res://graphics/pokemon/paras/front.png" id="6_2456f"]
+[ext_resource type="Texture2D" uid="uid://c0fjqy4b5r3ra" path="res://graphics/pokemon/paras/front_shiny.png" id="7_ctr41"]
+[ext_resource type="Texture2D" uid="uid://cmnfs5eypd4g4" path="res://graphics/pokemon/paras/icon.png" id="8_eskyq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m4rsy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_p4aof"]
+
+[sub_resource type="Resource" id="Resource_n6b23"]
+script = ExtResource("4_tyl53")
+metodo = 1
+param = 24
+especieDestino = 47
+
+[sub_resource type="Resource" id="Resource_yi2ql"]
+script = ExtResource("9_m4rsy")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_7i303"]
+script = ExtResource("9_m4rsy")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_gv55t"]
+script = ExtResource("9_m4rsy")
+nivel = 6
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_ys02q"]
+script = ExtResource("9_m4rsy")
+nivel = 11
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_qmq0o"]
+script = ExtResource("9_m4rsy")
+nivel = 17
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_c80fc"]
+script = ExtResource("9_m4rsy")
+nivel = 22
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_3fbqi"]
+script = ExtResource("9_m4rsy")
+nivel = 27
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_1jskk"]
+script = ExtResource("9_m4rsy")
+nivel = 33
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_6su2l"]
+script = ExtResource("9_m4rsy")
+nivel = 38
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_6s1ip"]
+script = ExtResource("9_m4rsy")
+nivel = 43
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_xmtee"]
+script = ExtResource("9_m4rsy")
+nivel = 49
+moveID = 476
+
+[sub_resource type="Resource" id="Resource_3e6ge"]
+script = ExtResource("9_m4rsy")
+nivel = 54
+moveID = 404
+
+[resource]
+script = ExtResource("10_p4aof")
+id = 46
+baseHP = 35
+baseAttack = 70
+baseDefense = 55
+baseSpeed = 25
+baseSpDefense = 55
+types = Array[int]([7, 13])
+catchRate = 190
+evYieldAttack = 1
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 7])
+abilities = Array[int]([27, 87, 6])
+categoryName = "Mushroom"
+speciesName = "Paras"
+cryID = ExtResource("3_x23ha")
+natDexNum = 46
+height = 0.3
+weight = 5.4
+description = "A Paras has parasitic tochukaso
+mushrooms growing on its back. They grow
+by drawing nutrients from the host. They
+are valued as a medicine for long life."
+frontNormal = ExtResource("6_2456f")
+frontShiny = ExtResource("7_ctr41")
+backNormal = ExtResource("1_k2s27")
+backShiny = ExtResource("2_h0qd7")
+icon = ExtResource("8_eskyq")
+frontPicYOffset = 15
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_m4rsy")]([SubResource("Resource_yi2ql"), SubResource("Resource_7i303"), SubResource("Resource_gv55t"), SubResource("Resource_ys02q"), SubResource("Resource_qmq0o"), SubResource("Resource_c80fc"), SubResource("Resource_3fbqi"), SubResource("Resource_1jskk"), SubResource("Resource_6su2l"), SubResource("Resource_6s1ip"), SubResource("Resource_xmtee"), SubResource("Resource_3e6ge")])
+evolutions = Array[ExtResource("4_tyl53")]([SubResource("Resource_n6b23")])

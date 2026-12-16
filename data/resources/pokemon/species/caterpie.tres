@@ -1,0 +1,67 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dbpgs7hativtl"]
+
+[ext_resource type="Texture2D" uid="uid://begljosal6ky" path="res://graphics/pokemon/caterpie/back.png" id="1_53vrp"]
+[ext_resource type="Texture2D" uid="uid://bkjknr7anfp1l" path="res://graphics/pokemon/caterpie/back_shiny.png" id="2_o6evv"]
+[ext_resource type="AudioStream" uid="uid://boaxcbgx8vh1o" path="res://sfx/se/cries/caterpie.wav" id="3_5ewft"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_eqdxf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0bwfq"]
+[ext_resource type="Texture2D" uid="uid://b8ipx8rjlrlkx" path="res://graphics/pokemon/caterpie/front.png" id="6_oxlvp"]
+[ext_resource type="Texture2D" uid="uid://vg0xmarxljme" path="res://graphics/pokemon/caterpie/front_shiny.png" id="7_03g0q"]
+[ext_resource type="Texture2D" uid="uid://ck7hkmv8xaydo" path="res://graphics/pokemon/caterpie/icon.png" id="8_3e8uw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tjl00"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y8agx"]
+
+[sub_resource type="Resource" id="Resource_ljr8b"]
+script = ExtResource("4_eqdxf")
+metodo = 1
+param = 7
+especieDestino = 11
+
+[sub_resource type="Resource" id="Resource_cf55l"]
+script = ExtResource("9_tjl00")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_nashp"]
+script = ExtResource("9_tjl00")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_gfhfr"]
+script = ExtResource("9_tjl00")
+nivel = 9
+moveID = 450
+
+[resource]
+script = ExtResource("10_y8agx")
+id = 10
+baseHP = 45
+baseAttack = 30
+baseDefense = 35
+baseSpeed = 45
+baseSpAttack = 20
+baseSpDefense = 20
+types = Array[int]([7, 7])
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([19, 0, 50])
+categoryName = "Worm"
+speciesName = "Caterpie"
+cryID = ExtResource("3_5ewft")
+natDexNum = 10
+height = 0.3
+weight = 2.9
+description = "Its voracious appetite compels it to
+devour leaves bigger than itself without
+hesitation. It releases a terribly strong
+odor from its antennae."
+bodyColor = 3
+frontNormal = ExtResource("6_oxlvp")
+frontShiny = ExtResource("7_03g0q")
+backNormal = ExtResource("1_53vrp")
+backShiny = ExtResource("2_o6evv")
+icon = ExtResource("8_3e8uw")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_tjl00")]([SubResource("Resource_cf55l"), SubResource("Resource_nashp"), SubResource("Resource_gfhfr")])
+evolutions = Array[ExtResource("4_eqdxf")]([SubResource("Resource_ljr8b")])

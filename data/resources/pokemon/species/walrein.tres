@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wvwdhmpxll2i"]
+
+[ext_resource type="Texture2D" uid="uid://ltp157gqhrwa" path="res://graphics/pokemon/walrein/back.png" id="1_n8hc7"]
+[ext_resource type="Texture2D" uid="uid://dlnlqdwp7c0mg" path="res://graphics/pokemon/walrein/back_shiny.png" id="2_5oy75"]
+[ext_resource type="AudioStream" uid="uid://bv33chjref717" path="res://sfx/se/cries/walrein.wav" id="3_sto44"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_okjdg"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qhjcp"]
+[ext_resource type="Texture2D" uid="uid://4m8j2nj36hoa" path="res://graphics/pokemon/walrein/front.png" id="6_g47uo"]
+[ext_resource type="Texture2D" uid="uid://dqirpk34qmhgg" path="res://graphics/pokemon/walrein/front_shiny.png" id="7_ujqxy"]
+[ext_resource type="Texture2D" uid="uid://b5agfkqur4vxp" path="res://graphics/pokemon/walrein/icon.png" id="8_v0o0x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wvm36"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dj0vb"]
+
+[sub_resource type="Resource" id="Resource_ctecf"]
+script = ExtResource("9_wvm36")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_e2ceg"]
+script = ExtResource("9_wvm36")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_apm6m"]
+script = ExtResource("9_wvm36")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_53qcx"]
+script = ExtResource("9_wvm36")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_vdulj"]
+script = ExtResource("9_wvm36")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_l2w3h"]
+script = ExtResource("9_wvm36")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4p70t"]
+script = ExtResource("9_wvm36")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ddy5x"]
+script = ExtResource("9_wvm36")
+nivel = 12
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_d3wl2"]
+script = ExtResource("9_wvm36")
+nivel = 16
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_pxpvd"]
+script = ExtResource("9_wvm36")
+nivel = 20
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_grmbn"]
+script = ExtResource("9_wvm36")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_0r53a"]
+script = ExtResource("9_wvm36")
+nivel = 28
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_kqgen"]
+script = ExtResource("9_wvm36")
+nivel = 35
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_hhr2y"]
+script = ExtResource("9_wvm36")
+nivel = 40
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_sv1kt"]
+script = ExtResource("9_wvm36")
+nivel = 48
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_0ts3c"]
+script = ExtResource("9_wvm36")
+nivel = 56
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_e30mw"]
+script = ExtResource("9_wvm36")
+nivel = 64
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_oe6eb"]
+script = ExtResource("9_wvm36")
+nivel = 72
+moveID = 329
+
+[resource]
+script = ExtResource("10_dj0vb")
+id = 365
+baseHP = 110
+baseAttack = 80
+baseDefense = 90
+baseSpeed = 65
+baseSpAttack = 95
+baseSpDefense = 90
+types = Array[int]([16, 12])
+catchRate = 45
+expYield = 265
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([47, 115, 12])
+categoryName = "Ice Break"
+speciesName = "Walrein"
+cryID = ExtResource("3_sto44")
+natDexNum = 365
+height = 1.4
+weight = 150.6
+description = "To protect its herd, the leader battles
+anything that invades its territory, even
+at the cost of its life. Its tusks may snap
+off in battle."
+bodyColor = 1
+frontNormal = ExtResource("6_g47uo")
+frontShiny = ExtResource("7_ujqxy")
+backNormal = ExtResource("1_n8hc7")
+backShiny = ExtResource("2_5oy75")
+icon = ExtResource("8_v0o0x")
+frontPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_wvm36")]([SubResource("Resource_ctecf"), SubResource("Resource_e2ceg"), SubResource("Resource_apm6m"), SubResource("Resource_53qcx"), SubResource("Resource_vdulj"), SubResource("Resource_l2w3h"), SubResource("Resource_4p70t"), SubResource("Resource_ddy5x"), SubResource("Resource_d3wl2"), SubResource("Resource_pxpvd"), SubResource("Resource_grmbn"), SubResource("Resource_0r53a"), SubResource("Resource_kqgen"), SubResource("Resource_hhr2y"), SubResource("Resource_sv1kt"), SubResource("Resource_0ts3c"), SubResource("Resource_e30mw"), SubResource("Resource_oe6eb")])

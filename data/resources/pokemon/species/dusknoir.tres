@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsxkfrhkibpyy"]
+
+[ext_resource type="Texture2D" uid="uid://b61p25tyg48pm" path="res://graphics/pokemon/dusknoir/back.png" id="1_11ds5"]
+[ext_resource type="Texture2D" uid="uid://cqtnrgdof25ay" path="res://graphics/pokemon/dusknoir/back_shiny.png" id="2_kv6om"]
+[ext_resource type="AudioStream" uid="uid://djtrpef1plagp" path="res://sfx/se/cries/dusknoir.wav" id="3_jit45"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_60ydo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_neg26"]
+[ext_resource type="Texture2D" uid="uid://1sy3ibllyraq" path="res://graphics/pokemon/dusknoir/front.png" id="6_f8r11"]
+[ext_resource type="Texture2D" uid="uid://dmu5jraiujqw2" path="res://graphics/pokemon/dusknoir/front_shiny.png" id="7_sadhp"]
+[ext_resource type="Texture2D" uid="uid://o3b7ffqdpjeu" path="res://graphics/pokemon/dusknoir/icon.png" id="8_rgyq1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2yto4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kgkn2"]
+
+[sub_resource type="Resource" id="Resource_thoq7"]
+script = ExtResource("9_2yto4")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_jqlob"]
+script = ExtResource("9_2yto4")
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_nrlrh"]
+script = ExtResource("9_2yto4")
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_jj2ig"]
+script = ExtResource("9_2yto4")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_1cqso"]
+script = ExtResource("9_2yto4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_jovlu"]
+script = ExtResource("9_2yto4")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_u6n4r"]
+script = ExtResource("9_2yto4")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_buad7"]
+script = ExtResource("9_2yto4")
+moveID = 356
+
+[sub_resource type="Resource" id="Resource_v0526"]
+script = ExtResource("9_2yto4")
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_p7cu0"]
+script = ExtResource("9_2yto4")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_w5nk2"]
+script = ExtResource("9_2yto4")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ay8ey"]
+script = ExtResource("9_2yto4")
+nivel = 16
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_m5hjy"]
+script = ExtResource("9_2yto4")
+nivel = 20
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_4x20l"]
+script = ExtResource("9_2yto4")
+nivel = 24
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_4t46p"]
+script = ExtResource("9_2yto4")
+nivel = 28
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_0uita"]
+script = ExtResource("9_2yto4")
+nivel = 32
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_pl47g"]
+script = ExtResource("9_2yto4")
+nivel = 36
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_2qqxs"]
+script = ExtResource("9_2yto4")
+nivel = 42
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ckvb5"]
+script = ExtResource("9_2yto4")
+nivel = 48
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_nqk6w"]
+script = ExtResource("9_2yto4")
+nivel = 54
+moveID = 194
+
+[resource]
+script = ExtResource("10_kgkn2")
+id = 477
+baseHP = 45
+baseAttack = 100
+baseDefense = 135
+baseSpeed = 45
+baseSpAttack = 65
+baseSpDefense = 135
+types = Array[int]([8, 8])
+catchRate = 45
+expYield = 263
+evYieldDefense = 1
+evYieldSpDefense = 2
+itemRare = 438
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([46, 0, 119])
+categoryName = "Gripper"
+speciesName = "Dusknoir"
+cryID = ExtResource("3_jit45")
+natDexNum = 477
+height = 2.2
+weight = 106.6
+description = "This feared Pokémon is said to travel to
+worlds unknown. Some even believe that
+it takes lost spirits into its pliant body
+and guides them home."
+bodyColor = 4
+frontNormal = ExtResource("6_f8r11")
+frontShiny = ExtResource("7_sadhp")
+backNormal = ExtResource("1_11ds5")
+backShiny = ExtResource("2_kv6om")
+icon = ExtResource("8_rgyq1")
+frontPicYOffset = 4
+backPicYOffset = 6
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_2yto4")]([SubResource("Resource_thoq7"), SubResource("Resource_jqlob"), SubResource("Resource_nrlrh"), SubResource("Resource_jj2ig"), SubResource("Resource_1cqso"), SubResource("Resource_jovlu"), SubResource("Resource_u6n4r"), SubResource("Resource_buad7"), SubResource("Resource_v0526"), SubResource("Resource_p7cu0"), SubResource("Resource_w5nk2"), SubResource("Resource_ay8ey"), SubResource("Resource_m5hjy"), SubResource("Resource_4x20l"), SubResource("Resource_4t46p"), SubResource("Resource_0uita"), SubResource("Resource_pl47g"), SubResource("Resource_2qqxs"), SubResource("Resource_ckvb5"), SubResource("Resource_nqk6w")])

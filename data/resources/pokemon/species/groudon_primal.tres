@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0pua8gskmux2"]
+
+[ext_resource type="Texture2D" uid="uid://bg5xvi5omegpe" path="res://graphics/pokemon/groudon/primal/back.png" id="1_nsfqy"]
+[ext_resource type="Texture2D" uid="uid://3td7swmdjjn2" path="res://graphics/pokemon/groudon/primal/back_shiny.png" id="2_sln6h"]
+[ext_resource type="AudioStream" uid="uid://bcbncrjwjnyq1" path="res://sfx/se/cries/groudon_primal.wav" id="3_n00t0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fjlay"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_17t8x"]
+[ext_resource type="Texture2D" uid="uid://bljdck1afb23s" path="res://graphics/pokemon/groudon/primal/front.png" id="6_xmeoi"]
+[ext_resource type="Texture2D" uid="uid://clri1iqamufkf" path="res://graphics/pokemon/groudon/primal/front_shiny.png" id="7_ife3k"]
+[ext_resource type="Texture2D" uid="uid://cdrk6eao2ytsa" path="res://graphics/pokemon/groudon/primal/icon.png" id="8_3ep6a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xcjua"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0rfsp"]
+
+[sub_resource type="Resource" id="Resource_ca04u"]
+script = ExtResource("5_17t8x")
+metodo = 16
+especieDestino = 955
+item = 290
+
+[sub_resource type="Resource" id="Resource_hggxa"]
+script = ExtResource("5_17t8x")
+metodo = 7
+especieDestino = 383
+
+[sub_resource type="Resource" id="Resource_vqbya"]
+script = ExtResource("9_xcjua")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1sbip"]
+script = ExtResource("9_xcjua")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_bdqi3"]
+script = ExtResource("9_xcjua")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_xckne"]
+script = ExtResource("9_xcjua")
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_86ssm"]
+script = ExtResource("9_xcjua")
+moveID = 619
+
+[sub_resource type="Resource" id="Resource_ah7pr"]
+script = ExtResource("9_xcjua")
+nivel = 9
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_5jrlp"]
+script = ExtResource("9_xcjua")
+nivel = 18
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_flv1l"]
+script = ExtResource("9_xcjua")
+nivel = 27
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_pfe4b"]
+script = ExtResource("9_xcjua")
+nivel = 36
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_barur"]
+script = ExtResource("9_xcjua")
+nivel = 45
+moveID = 90
+
+[sub_resource type="Resource" id="Resource_boc4l"]
+script = ExtResource("9_xcjua")
+nivel = 54
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_llxfp"]
+script = ExtResource("9_xcjua")
+nivel = 72
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_pliiy"]
+script = ExtResource("9_xcjua")
+nivel = 81
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_jn204"]
+script = ExtResource("9_xcjua")
+nivel = 90
+moveID = 284
+
+[resource]
+script = ExtResource("10_0rfsp")
+id = 955
+baseHP = 100
+baseAttack = 180
+baseDefense = 160
+baseSpeed = 90
+baseSpAttack = 150
+baseSpDefense = 90
+types = Array[int]([5, 11])
+catchRate = 3
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([190, 190, 0])
+categoryName = "Continent"
+speciesName = "Groudon"
+cryID = ExtResource("3_n00t0")
+natDexNum = 383
+height = 5.0
+weight = 999.7
+description = "When Groudon howled, the earth swelled and
+the land grew wide. The sun blazed atop
+and all the world around the creature
+was enveloped in incandescent heat."
+frontNormal = ExtResource("6_xmeoi")
+frontShiny = ExtResource("7_ife3k")
+backNormal = ExtResource("1_nsfqy")
+backShiny = ExtResource("2_sln6h")
+icon = ExtResource("8_3ep6a")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_xcjua")]([SubResource("Resource_vqbya"), SubResource("Resource_1sbip"), SubResource("Resource_bdqi3"), SubResource("Resource_xckne"), SubResource("Resource_86ssm"), SubResource("Resource_ah7pr"), SubResource("Resource_5jrlp"), SubResource("Resource_flv1l"), SubResource("Resource_pfe4b"), SubResource("Resource_barur"), SubResource("Resource_boc4l"), SubResource("Resource_llxfp"), SubResource("Resource_pliiy"), SubResource("Resource_jn204")])
+formSpeciesIDTable = Array[int]([383, 955])
+formChangeTable = Array[ExtResource("5_17t8x")]([SubResource("Resource_ca04u"), SubResource("Resource_hggxa")])
+isRestrictedLegendary = true
+isPrimalReversion = true
+isFrontierBanned = true

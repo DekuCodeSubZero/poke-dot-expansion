@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://oq2l0y7wxn8w"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5ede6"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_b4bjn"]
+
+[sub_resource type="Resource" id="Resource_p0p51"]
+script = ExtResource("1_5ede6")
+moveEffect = 3
+chance = 10
+
+[resource]
+script = ExtResource("2_b4bjn")
+id = 394
+moveName = "Flare Blitz"
+description = "A charge that may burn the
+foe. Also hurts the user."
+effect = 270
+type = 11
+power = 120
+pp = 15
+makesContact = true
+thawsUser = true
+recoilPercentage = 33
+additionalEffects = Array[ExtResource("1_5ede6")]([SubResource("Resource_p0p51")])

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dthdmo0yfxbym"]
+
+[ext_resource type="Texture2D" uid="uid://bkfca3dn2h7wj" path="res://graphics/pokemon/cramorant/gorging/back.png" id="1_k8p2i"]
+[ext_resource type="Texture2D" uid="uid://b0qsmjpqxaa3q" path="res://graphics/pokemon/cramorant/gorging/back_shiny.png" id="2_580o8"]
+[ext_resource type="AudioStream" uid="uid://bfb2kioqtxpy5" path="res://sfx/se/cries/cramorant_gulping.wav" id="3_mxj58"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2pujc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ddh1d"]
+[ext_resource type="Texture2D" uid="uid://d2w4p7hjvmasv" path="res://graphics/pokemon/cramorant/gorging/front.png" id="6_7mood"]
+[ext_resource type="Texture2D" uid="uid://85fgxi8pu7ti" path="res://graphics/pokemon/cramorant/gorging/front_shiny.png" id="7_r3gjt"]
+[ext_resource type="Texture2D" uid="uid://c5fpinfjp5b1o" path="res://graphics/pokemon/cramorant/gorging/icon.png" id="8_fvxk1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hks3p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kbi7y"]
+
+[sub_resource type="Resource" id="Resource_5stot"]
+script = ExtResource("5_ddh1d")
+metodo = 24
+especieDestino = 845
+ability = 241
+
+[sub_resource type="Resource" id="Resource_tnb4b"]
+script = ExtResource("5_ddh1d")
+metodo = 24
+especieDestino = 845
+ability = 241
+
+[sub_resource type="Resource" id="Resource_5w8c3"]
+script = ExtResource("5_ddh1d")
+metodo = 9
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_7qimj"]
+script = ExtResource("5_ddh1d")
+metodo = 5
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_4d6ij"]
+script = ExtResource("5_ddh1d")
+metodo = 7
+especieDestino = 845
+
+[sub_resource type="Resource" id="Resource_1j3ak"]
+script = ExtResource("9_hks3p")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_m6x7u"]
+script = ExtResource("9_hks3p")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_63paa"]
+script = ExtResource("9_hks3p")
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_3kceq"]
+script = ExtResource("9_hks3p")
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_arauk"]
+script = ExtResource("9_hks3p")
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_2k5yg"]
+script = ExtResource("9_hks3p")
+nivel = 7
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_yxly6"]
+script = ExtResource("9_hks3p")
+nivel = 14
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_grpm2"]
+script = ExtResource("9_hks3p")
+nivel = 21
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_kpomt"]
+script = ExtResource("9_hks3p")
+nivel = 28
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_qyovu"]
+script = ExtResource("9_hks3p")
+nivel = 35
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_apjv5"]
+script = ExtResource("9_hks3p")
+nivel = 42
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_3xcdx"]
+script = ExtResource("9_hks3p")
+nivel = 49
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_moyqc"]
+script = ExtResource("9_hks3p")
+nivel = 56
+moveID = 56
+
+[resource]
+script = ExtResource("10_kbi7y")
+id = 1212
+baseHP = 70
+baseAttack = 85
+baseDefense = 55
+baseSpeed = 85
+baseSpAttack = 85
+baseSpDefense = 95
+types = Array[int]([3, 12])
+catchRate = 45
+expYield = 166
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([241, 0, 0])
+categoryName = "Gulp"
+speciesName = "Cramorant"
+cryID = ExtResource("3_mxj58")
+natDexNum = 845
+height = 0.8
+weight = 18.0
+description = "This Cramorant has accidentally
+gotten a Pikachu lodged in its gullet.
+Cramorant is choking a little, but it
+isn't really bothered."
+bodyColor = 1
+frontNormal = ExtResource("6_7mood")
+frontShiny = ExtResource("7_r3gjt")
+backNormal = ExtResource("1_k8p2i")
+backShiny = ExtResource("2_580o8")
+icon = ExtResource("8_fvxk1")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_hks3p")]([SubResource("Resource_1j3ak"), SubResource("Resource_m6x7u"), SubResource("Resource_63paa"), SubResource("Resource_3kceq"), SubResource("Resource_arauk"), SubResource("Resource_2k5yg"), SubResource("Resource_yxly6"), SubResource("Resource_grpm2"), SubResource("Resource_kpomt"), SubResource("Resource_qyovu"), SubResource("Resource_apjv5"), SubResource("Resource_3xcdx"), SubResource("Resource_moyqc")])
+formSpeciesIDTable = Array[int]([845, 1211, 1212])
+formChangeTable = Array[ExtResource("5_ddh1d")]([SubResource("Resource_5stot"), SubResource("Resource_tnb4b"), SubResource("Resource_5w8c3"), SubResource("Resource_7qimj"), SubResource("Resource_4d6ij")])

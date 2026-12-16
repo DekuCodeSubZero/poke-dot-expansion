@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b28oqhxq5x0ph"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wk4xw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qbsh5"]
+
+[sub_resource type="Resource" id="Resource_jgx54"]
+script = ExtResource("1_wk4xw")
+moveEffect = 74
+
+[resource]
+script = ExtResource("2_qbsh5")
+id = 335
+moveName = "Block"
+description = "Blocks the foe's way to
+prevent escape."
+effect = 54
+type = 1
+category = 3
+accuracy = 0
+zMoveValue = 11
+ignoresProtect = true
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_wk4xw")]([SubResource("Resource_jgx54")])

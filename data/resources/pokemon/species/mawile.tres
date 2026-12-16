@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://87vxmqx7fgnb"]
+
+[ext_resource type="Texture2D" uid="uid://c7kn4xa8icsmb" path="res://graphics/pokemon/mawile/back.png" id="1_qxxpd"]
+[ext_resource type="Texture2D" uid="uid://dk7d0cjdvphsi" path="res://graphics/pokemon/mawile/back_shiny.png" id="2_wt41t"]
+[ext_resource type="AudioStream" uid="uid://dm4fesryfu72b" path="res://sfx/se/cries/mawile.wav" id="3_x4nh2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7j7r6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_voay8"]
+[ext_resource type="Texture2D" uid="uid://cuvf38tp7h8iv" path="res://graphics/pokemon/mawile/front.png" id="6_gh1ws"]
+[ext_resource type="Texture2D" uid="uid://ci15p6vyb5xqg" path="res://graphics/pokemon/mawile/front_shiny.png" id="7_18gdi"]
+[ext_resource type="Texture2D" uid="uid://bfiq5j5jgmxvb" path="res://graphics/pokemon/mawile/icon.png" id="8_8pkow"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_evwk2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3rojj"]
+
+[sub_resource type="Resource" id="Resource_uawgi"]
+script = ExtResource("5_voay8")
+metodo = 14
+especieDestino = 932
+item = 318
+
+[sub_resource type="Resource" id="Resource_u4u3w"]
+script = ExtResource("5_voay8")
+metodo = 5
+especieDestino = 303
+
+[sub_resource type="Resource" id="Resource_11mlh"]
+script = ExtResource("5_voay8")
+metodo = 7
+especieDestino = 303
+
+[sub_resource type="Resource" id="Resource_gvgtk"]
+script = ExtResource("9_evwk2")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_sipc7"]
+script = ExtResource("9_evwk2")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_66qdq"]
+script = ExtResource("9_evwk2")
+nivel = 4
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_gk1nu"]
+script = ExtResource("9_evwk2")
+nivel = 8
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_t82eo"]
+script = ExtResource("9_evwk2")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_wgby6"]
+script = ExtResource("9_evwk2")
+nivel = 16
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_rpvtn"]
+script = ExtResource("9_evwk2")
+nivel = 16
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_vsoc8"]
+script = ExtResource("9_evwk2")
+nivel = 16
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_04m1l"]
+script = ExtResource("9_evwk2")
+nivel = 20
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_bvmof"]
+script = ExtResource("9_evwk2")
+nivel = 24
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_07xrx"]
+script = ExtResource("9_evwk2")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_6jebi"]
+script = ExtResource("9_evwk2")
+nivel = 32
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_3okm4"]
+script = ExtResource("9_evwk2")
+nivel = 36
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_ui7hr"]
+script = ExtResource("9_evwk2")
+nivel = 40
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_xiu5a"]
+script = ExtResource("9_evwk2")
+nivel = 44
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_nvsh5"]
+script = ExtResource("9_evwk2")
+nivel = 48
+moveID = 583
+
+[resource]
+script = ExtResource("10_3rojj")
+id = 303
+baseHP = 50
+baseAttack = 85
+baseDefense = 85
+baseSpeed = 50
+baseSpAttack = 55
+baseSpDefense = 55
+types = Array[int]([9, 19])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 1
+itemRare = 484
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([52, 22, 125])
+categoryName = "Deceiver"
+speciesName = "Mawile"
+cryID = ExtResource("3_x4nh2")
+natDexNum = 303
+height = 0.6
+weight = 11.5
+description = "Its giant jaws are actually steel horns
+that transformed. It fools foes into
+complacency with its adorable gestures,
+then chomps them with its huge jaws."
+bodyColor = 4
+frontNormal = ExtResource("6_gh1ws")
+frontShiny = ExtResource("7_18gdi")
+backNormal = ExtResource("1_qxxpd")
+backShiny = ExtResource("2_wt41t")
+icon = ExtResource("8_8pkow")
+frontPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_evwk2")]([SubResource("Resource_gvgtk"), SubResource("Resource_sipc7"), SubResource("Resource_66qdq"), SubResource("Resource_gk1nu"), SubResource("Resource_t82eo"), SubResource("Resource_wgby6"), SubResource("Resource_rpvtn"), SubResource("Resource_vsoc8"), SubResource("Resource_04m1l"), SubResource("Resource_bvmof"), SubResource("Resource_07xrx"), SubResource("Resource_6jebi"), SubResource("Resource_3okm4"), SubResource("Resource_ui7hr"), SubResource("Resource_xiu5a"), SubResource("Resource_nvsh5")])
+formSpeciesIDTable = Array[int]([303, 932])
+formChangeTable = Array[ExtResource("5_voay8")]([SubResource("Resource_uawgi"), SubResource("Resource_u4u3w"), SubResource("Resource_11mlh")])

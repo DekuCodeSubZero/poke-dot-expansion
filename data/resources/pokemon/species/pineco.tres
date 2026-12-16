@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cvnbnnk4n2e8w"]
+
+[ext_resource type="Texture2D" uid="uid://1apyngpggjp7" path="res://graphics/pokemon/pineco/back.png" id="1_dk55r"]
+[ext_resource type="Texture2D" uid="uid://bfroav21ahaxc" path="res://graphics/pokemon/pineco/back_shiny.png" id="2_ysm8l"]
+[ext_resource type="AudioStream" uid="uid://cqcvwvf5rtxqu" path="res://sfx/se/cries/pineco.wav" id="3_fhc4y"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o52k8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yba1i"]
+[ext_resource type="Texture2D" uid="uid://muc658rebqr3" path="res://graphics/pokemon/pineco/front.png" id="6_0rda7"]
+[ext_resource type="Texture2D" uid="uid://baek07megw5mp" path="res://graphics/pokemon/pineco/front_shiny.png" id="7_sf2vo"]
+[ext_resource type="Texture2D" uid="uid://bid55ke4exvy8" path="res://graphics/pokemon/pineco/icon.png" id="8_ks37h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dci17"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x80r0"]
+
+[sub_resource type="Resource" id="Resource_bp4s4"]
+script = ExtResource("4_o52k8")
+metodo = 1
+param = 31
+especieDestino = 205
+
+[sub_resource type="Resource" id="Resource_dj0od"]
+script = ExtResource("9_dci17")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jvbho"]
+script = ExtResource("9_dci17")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_7l47y"]
+script = ExtResource("9_dci17")
+nivel = 6
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_ivgqf"]
+script = ExtResource("9_dci17")
+nivel = 9
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_jb6jw"]
+script = ExtResource("9_dci17")
+nivel = 12
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ilk41"]
+script = ExtResource("9_dci17")
+nivel = 17
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_vtpn6"]
+script = ExtResource("9_dci17")
+nivel = 20
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_m47ra"]
+script = ExtResource("9_dci17")
+nivel = 23
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_c2vle"]
+script = ExtResource("9_dci17")
+nivel = 28
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_1n7uh"]
+script = ExtResource("9_dci17")
+nivel = 31
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_cpdrx"]
+script = ExtResource("9_dci17")
+nivel = 34
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_q5n4d"]
+script = ExtResource("9_dci17")
+nivel = 39
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_14tvf"]
+script = ExtResource("9_dci17")
+nivel = 42
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_crtoi"]
+script = ExtResource("9_dci17")
+nivel = 45
+moveID = 38
+
+[resource]
+script = ExtResource("10_x80r0")
+id = 204
+baseHP = 50
+baseAttack = 65
+baseDefense = 90
+baseSpeed = 15
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([7, 7])
+catchRate = 190
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([5, 0, 142])
+categoryName = "Bagworm"
+speciesName = "Pineco"
+cryID = ExtResource("3_fhc4y")
+natDexNum = 204
+height = 0.6
+weight = 7.2
+description = "A Pineco hangs from a tree branch and
+waits for prey. While eating, if it is
+disturbed by someone shaking its tree, it
+falls on the ground and suddenly explodes."
+bodyColor = 7
+frontNormal = ExtResource("6_0rda7")
+frontShiny = ExtResource("7_sf2vo")
+backNormal = ExtResource("1_dk55r")
+backShiny = ExtResource("2_ysm8l")
+icon = ExtResource("8_ks37h")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_dci17")]([SubResource("Resource_dj0od"), SubResource("Resource_jvbho"), SubResource("Resource_7l47y"), SubResource("Resource_ivgqf"), SubResource("Resource_jb6jw"), SubResource("Resource_ilk41"), SubResource("Resource_vtpn6"), SubResource("Resource_m47ra"), SubResource("Resource_c2vle"), SubResource("Resource_1n7uh"), SubResource("Resource_cpdrx"), SubResource("Resource_q5n4d"), SubResource("Resource_14tvf"), SubResource("Resource_crtoi")])
+evolutions = Array[ExtResource("4_o52k8")]([SubResource("Resource_bp4s4")])

@@ -1,0 +1,152 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ybfoi1cqnksm"]
+
+[ext_resource type="Texture2D" uid="uid://d18qx52r3atwf" path="res://graphics/pokemon/magearna/mega/back.png" id="1_tyjp1"]
+[ext_resource type="Texture2D" uid="uid://oaik8i3lu40h" path="res://graphics/pokemon/magearna/mega/back_shiny.png" id="2_ijost"]
+[ext_resource type="AudioStream" uid="uid://cbwwxweog7fj0" path="res://sfx/se/cries/magearna_mega.wav" id="3_5un65"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ibd2l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_103p7"]
+[ext_resource type="Texture2D" uid="uid://bd1d0erji2kw2" path="res://graphics/pokemon/magearna/mega/front.png" id="6_wmg53"]
+[ext_resource type="Texture2D" uid="uid://07t3i35hxfw1" path="res://graphics/pokemon/magearna/mega/front_shiny.png" id="7_dqe4p"]
+[ext_resource type="Texture2D" uid="uid://by4wy8kn7ldoa" path="res://graphics/pokemon/magearna/mega/icon.png" id="8_k135f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kwvio"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bbnci"]
+
+[sub_resource type="Resource" id="Resource_ka1dm"]
+script = ExtResource("5_103p7")
+metodo = 14
+especieDestino = 1565
+item = 869
+
+[sub_resource type="Resource" id="Resource_6tv8s"]
+script = ExtResource("5_103p7")
+metodo = 5
+especieDestino = 801
+
+[sub_resource type="Resource" id="Resource_4j7t8"]
+script = ExtResource("5_103p7")
+metodo = 7
+especieDestino = 801
+
+[sub_resource type="Resource" id="Resource_bgut5"]
+script = ExtResource("9_kwvio")
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_ci2fm"]
+script = ExtResource("9_kwvio")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ci12e"]
+script = ExtResource("9_kwvio")
+nivel = 6
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_4aemr"]
+script = ExtResource("9_kwvio")
+nivel = 12
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_xndv2"]
+script = ExtResource("9_kwvio")
+nivel = 18
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_xjhki"]
+script = ExtResource("9_kwvio")
+nivel = 24
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_mxh2t"]
+script = ExtResource("9_kwvio")
+nivel = 30
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_tr3tf"]
+script = ExtResource("9_kwvio")
+nivel = 36
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_vu0ku"]
+script = ExtResource("9_kwvio")
+nivel = 42
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_p2gsr"]
+script = ExtResource("9_kwvio")
+nivel = 48
+moveID = 508
+
+[sub_resource type="Resource" id="Resource_4wgge"]
+script = ExtResource("9_kwvio")
+nivel = 54
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_uae62"]
+script = ExtResource("9_kwvio")
+nivel = 60
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_yw5qn"]
+script = ExtResource("9_kwvio")
+nivel = 66
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_0p3kl"]
+script = ExtResource("9_kwvio")
+nivel = 72
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_nadg6"]
+script = ExtResource("9_kwvio")
+nivel = 78
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_56yas"]
+script = ExtResource("9_kwvio")
+nivel = 84
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_wmm8u"]
+script = ExtResource("9_kwvio")
+nivel = 90
+moveID = 659
+
+[resource]
+script = ExtResource("10_bbnci")
+id = 1565
+baseHP = 80
+baseAttack = 125
+baseDefense = 115
+baseSpeed = 95
+baseSpAttack = 170
+baseSpDefense = 115
+types = Array[int]([9, 19])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([220, 0, 0])
+categoryName = "Artificial"
+speciesName = "Magearna"
+cryID = ExtResource("3_5un65")
+natDexNum = 801
+height = 1.3
+weight = 248.1
+description = "This is Magearna once a previously hidden
+mode activates. The emotions Magearna had
+begun to feel now hide away as it fells
+foe after foe."
+frontNormal = ExtResource("6_wmg53")
+frontShiny = ExtResource("7_dqe4p")
+backNormal = ExtResource("1_tyjp1")
+backShiny = ExtResource("2_ijost")
+icon = ExtResource("8_k135f")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_kwvio")]([SubResource("Resource_bgut5"), SubResource("Resource_ci2fm"), SubResource("Resource_ci12e"), SubResource("Resource_4aemr"), SubResource("Resource_xndv2"), SubResource("Resource_xjhki"), SubResource("Resource_mxh2t"), SubResource("Resource_tr3tf"), SubResource("Resource_vu0ku"), SubResource("Resource_p2gsr"), SubResource("Resource_4wgge"), SubResource("Resource_uae62"), SubResource("Resource_yw5qn"), SubResource("Resource_0p3kl"), SubResource("Resource_nadg6"), SubResource("Resource_56yas"), SubResource("Resource_wmm8u")])
+formSpeciesIDTable = Array[int]([801, 1210, 1565, 1566])
+formChangeTable = Array[ExtResource("5_103p7")]([SubResource("Resource_ka1dm"), SubResource("Resource_6tv8s"), SubResource("Resource_4j7t8")])
+isMythical = true
+isMegaEvolution = true
+isFrontierBanned = true

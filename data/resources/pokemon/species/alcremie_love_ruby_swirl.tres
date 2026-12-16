@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnx8bi2rvu0ts"]
+
+[ext_resource type="Texture2D" uid="uid://q6v4ddw5rxq5" path="res://graphics/pokemon/alcremie/back.png" id="1_b8877"]
+[ext_resource type="Texture2D" uid="uid://dmsvt3xcnrykt" path="res://graphics/pokemon/alcremie/back_shiny.png" id="2_0gtkd"]
+[ext_resource type="AudioStream" uid="uid://bwwyo6ugxwul2" path="res://sfx/se/cries/alcremie.wav" id="3_p6fsl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vr6x6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8107d"]
+[ext_resource type="Texture2D" uid="uid://n4eaf5tm41w3" path="res://graphics/pokemon/alcremie/front.png" id="6_qdt0o"]
+[ext_resource type="Texture2D" uid="uid://0qdd4l7qk7bw" path="res://graphics/pokemon/alcremie/front_shiny.png" id="7_7p0kg"]
+[ext_resource type="Texture2D" uid="uid://dvb1wssx6jrfs" path="res://graphics/pokemon/alcremie/icon.png" id="8_p32lu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0vi7n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c1a7d"]
+
+[sub_resource type="Resource" id="Resource_3wqat"]
+script = ExtResource("5_8107d")
+metodo = 20
+especieDestino = 1518
+
+[sub_resource type="Resource" id="Resource_3c46o"]
+script = ExtResource("5_8107d")
+metodo = 5
+especieDestino = 869
+
+[sub_resource type="Resource" id="Resource_2l2c5"]
+script = ExtResource("5_8107d")
+metodo = 7
+especieDestino = 869
+
+[sub_resource type="Resource" id="Resource_73i4x"]
+script = ExtResource("9_0vi7n")
+nivel = 0
+moveID = 705
+
+[sub_resource type="Resource" id="Resource_ux0rf"]
+script = ExtResource("9_0vi7n")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ig502"]
+script = ExtResource("9_0vi7n")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_m47lk"]
+script = ExtResource("9_0vi7n")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_3ks2l"]
+script = ExtResource("9_0vi7n")
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_q8w31"]
+script = ExtResource("9_0vi7n")
+nivel = 15
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_gogmc"]
+script = ExtResource("9_0vi7n")
+nivel = 20
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_it6ii"]
+script = ExtResource("9_0vi7n")
+nivel = 25
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_qpmyw"]
+script = ExtResource("9_0vi7n")
+nivel = 30
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_ebnro"]
+script = ExtResource("9_0vi7n")
+nivel = 35
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_j31dn"]
+script = ExtResource("9_0vi7n")
+nivel = 40
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_sp0o2"]
+script = ExtResource("9_0vi7n")
+nivel = 45
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_3yk8j"]
+script = ExtResource("9_0vi7n")
+nivel = 50
+moveID = 494
+
+[resource]
+script = ExtResource("10_c1a7d")
+id = 1250
+baseHP = 65
+baseAttack = 60
+baseDefense = 75
+baseSpeed = 64
+baseSpAttack = 110
+baseSpDefense = 121
+types = Array[int]([19, 19])
+catchRate = 100
+expYield = 173
+evYieldSpDefense = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 11])
+abilities = Array[int]([175, 0, 165])
+categoryName = "Cream"
+speciesName = "Alcremie"
+cryID = ExtResource("3_p6fsl")
+natDexNum = 869
+height = 0.3
+weight = 0.5
+bodyColor = 2
+frontNormal = ExtResource("6_qdt0o")
+frontShiny = ExtResource("7_7p0kg")
+backNormal = ExtResource("1_b8877")
+backShiny = ExtResource("2_0gtkd")
+icon = ExtResource("8_p32lu")
+frontPicYOffset = 7
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_0vi7n")]([SubResource("Resource_73i4x"), SubResource("Resource_ux0rf"), SubResource("Resource_ig502"), SubResource("Resource_m47lk"), SubResource("Resource_3ks2l"), SubResource("Resource_q8w31"), SubResource("Resource_gogmc"), SubResource("Resource_it6ii"), SubResource("Resource_qpmyw"), SubResource("Resource_ebnro"), SubResource("Resource_j31dn"), SubResource("Resource_sp0o2"), SubResource("Resource_3yk8j")])
+formSpeciesIDTable = Array[int]([869, 1216, 1217, 1218, 1219, 1220, 1221, 1222, 1223, 1235, 1236, 1237, 1238, 1239, 1240, 1241, 1242, 1243, 1244, 1245, 1246, 1247, 1248, 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1271, 1272, 1273, 1274, 1275, 1276, 1277, 1278, 1279, 1280, 1281, 1282, 1283, 1284, 1285, 1286, 1287, 1288, 1518])
+formChangeTable = Array[ExtResource("5_8107d")]([SubResource("Resource_3wqat"), SubResource("Resource_3c46o"), SubResource("Resource_2l2c5")])

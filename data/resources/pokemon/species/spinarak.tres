@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://45prbpoplr8"]
+
+[ext_resource type="Texture2D" uid="uid://b2qbb6xdvr615" path="res://graphics/pokemon/spinarak/back.png" id="1_68ipk"]
+[ext_resource type="Texture2D" uid="uid://c6u6wtjjrhcou" path="res://graphics/pokemon/spinarak/back_shiny.png" id="2_eco3h"]
+[ext_resource type="AudioStream" uid="uid://brfr3edkifgue" path="res://sfx/se/cries/spinarak.wav" id="3_ybt1i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sodhc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rhn2"]
+[ext_resource type="Texture2D" uid="uid://bmnkyknsk7lrh" path="res://graphics/pokemon/spinarak/front.png" id="6_muod0"]
+[ext_resource type="Texture2D" uid="uid://dqbhveq3vi4bi" path="res://graphics/pokemon/spinarak/front_shiny.png" id="7_vfeyq"]
+[ext_resource type="Texture2D" uid="uid://bmvfmdpckdc6b" path="res://graphics/pokemon/spinarak/icon.png" id="8_kwhun"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bwrwx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0ays3"]
+
+[sub_resource type="Resource" id="Resource_jwjo3"]
+script = ExtResource("4_sodhc")
+metodo = 1
+param = 22
+especieDestino = 168
+
+[sub_resource type="Resource" id="Resource_dwply"]
+script = ExtResource("9_bwrwx")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_hj65a"]
+script = ExtResource("9_bwrwx")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_jrfh3"]
+script = ExtResource("9_bwrwx")
+nivel = 5
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_t8b72"]
+script = ExtResource("9_bwrwx")
+nivel = 8
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_oty1v"]
+script = ExtResource("9_bwrwx")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ty64n"]
+script = ExtResource("9_bwrwx")
+nivel = 15
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_t3fs8"]
+script = ExtResource("9_bwrwx")
+nivel = 19
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_347jj"]
+script = ExtResource("9_bwrwx")
+nivel = 22
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_eyjo5"]
+script = ExtResource("9_bwrwx")
+nivel = 26
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_tlhad"]
+script = ExtResource("9_bwrwx")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_qrino"]
+script = ExtResource("9_bwrwx")
+nivel = 33
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_d241j"]
+script = ExtResource("9_bwrwx")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_6omy2"]
+script = ExtResource("9_bwrwx")
+nivel = 40
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_0eagw"]
+script = ExtResource("9_bwrwx")
+nivel = 44
+moveID = 440
+
+[sub_resource type="Resource" id="Resource_6ybv1"]
+script = ExtResource("9_bwrwx")
+nivel = 47
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_0frvt"]
+script = ExtResource("9_bwrwx")
+nivel = 51
+moveID = 635
+
+[resource]
+script = ExtResource("10_0ays3")
+id = 167
+baseHP = 40
+baseAttack = 60
+baseDefense = 40
+baseSpeed = 30
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([7, 4])
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 15, 97])
+categoryName = "String Spit"
+speciesName = "Spinarak"
+cryID = ExtResource("3_ybt1i")
+natDexNum = 167
+height = 0.5
+weight = 8.5
+description = "The web it spins can be considered its
+second nervous system. It is said that a
+Spinarak determines its prey by the tiny
+vibrations it feels through the web."
+bodyColor = 3
+frontNormal = ExtResource("6_muod0")
+frontShiny = ExtResource("7_vfeyq")
+backNormal = ExtResource("1_68ipk")
+backShiny = ExtResource("2_eco3h")
+icon = ExtResource("8_kwhun")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_bwrwx")]([SubResource("Resource_dwply"), SubResource("Resource_hj65a"), SubResource("Resource_jrfh3"), SubResource("Resource_t8b72"), SubResource("Resource_oty1v"), SubResource("Resource_ty64n"), SubResource("Resource_t3fs8"), SubResource("Resource_347jj"), SubResource("Resource_eyjo5"), SubResource("Resource_tlhad"), SubResource("Resource_qrino"), SubResource("Resource_d241j"), SubResource("Resource_6omy2"), SubResource("Resource_0eagw"), SubResource("Resource_6ybv1"), SubResource("Resource_0frvt")])
+evolutions = Array[ExtResource("4_sodhc")]([SubResource("Resource_jwjo3")])

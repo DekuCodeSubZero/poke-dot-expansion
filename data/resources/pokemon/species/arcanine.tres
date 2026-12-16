@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://20p7anmvpix0"]
+
+[ext_resource type="Texture2D" uid="uid://da8w1psxc8j62" path="res://graphics/pokemon/arcanine/back.png" id="1_hm5s7"]
+[ext_resource type="Texture2D" uid="uid://bmw7ctuvxsh3s" path="res://graphics/pokemon/arcanine/back_shiny.png" id="2_8oh8f"]
+[ext_resource type="AudioStream" uid="uid://b4q3544o5v7w5" path="res://sfx/se/cries/arcanine.wav" id="3_qdg2t"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pi5s7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sr26h"]
+[ext_resource type="Texture2D" uid="uid://cwppc8fu7yoel" path="res://graphics/pokemon/arcanine/front.png" id="6_j7ql8"]
+[ext_resource type="Texture2D" uid="uid://b4pvjmyn4wmdt" path="res://graphics/pokemon/arcanine/front_shiny.png" id="7_dnhqd"]
+[ext_resource type="Texture2D" uid="uid://cnbvpplec5n8" path="res://graphics/pokemon/arcanine/icon.png" id="8_8y0x3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cy1s0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xwwjd"]
+
+[sub_resource type="Resource" id="Resource_wrycu"]
+script = ExtResource("9_cy1s0")
+nivel = 0
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_1d0kr"]
+script = ExtResource("9_cy1s0")
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_ey8ax"]
+script = ExtResource("9_cy1s0")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_8i6xg"]
+script = ExtResource("9_cy1s0")
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_w8slc"]
+script = ExtResource("9_cy1s0")
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_o7pba"]
+script = ExtResource("9_cy1s0")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_pblyc"]
+script = ExtResource("9_cy1s0")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0ownb"]
+script = ExtResource("9_cy1s0")
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_xfehh"]
+script = ExtResource("9_cy1s0")
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_2vorr"]
+script = ExtResource("9_cy1s0")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_47634"]
+script = ExtResource("9_cy1s0")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_w75hv"]
+script = ExtResource("9_cy1s0")
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_1n12x"]
+script = ExtResource("9_cy1s0")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_om1r1"]
+script = ExtResource("9_cy1s0")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_n1nw7"]
+script = ExtResource("9_cy1s0")
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_0mt75"]
+script = ExtResource("9_cy1s0")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3f85n"]
+script = ExtResource("9_cy1s0")
+nivel = 5
+moveID = 53
+
+[resource]
+script = ExtResource("10_xwwjd")
+id = 59
+baseHP = 90
+baseAttack = 110
+baseDefense = 80
+baseSpeed = 95
+baseSpDefense = 80
+types = Array[int]([11, 11])
+catchRate = 75
+evYieldAttack = 2
+genderRatio = 63
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 18, 154])
+categoryName = "Legendary"
+speciesName = "Arcanine"
+cryID = ExtResource("3_qdg2t")
+natDexNum = 59
+height = 1.9
+weight = 155.0
+description = "This fleet-footed Pokémon is said to run
+over 6,200 miles in a single day and night.
+The fire that blazes wildly within its body
+is its source of power."
+bodyColor = 5
+frontNormal = ExtResource("6_j7ql8")
+frontShiny = ExtResource("7_dnhqd")
+backNormal = ExtResource("1_hm5s7")
+backShiny = ExtResource("2_8oh8f")
+icon = ExtResource("8_8y0x3")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_cy1s0")]([SubResource("Resource_wrycu"), SubResource("Resource_1d0kr"), SubResource("Resource_ey8ax"), SubResource("Resource_8i6xg"), SubResource("Resource_w8slc"), SubResource("Resource_o7pba"), SubResource("Resource_pblyc"), SubResource("Resource_0ownb"), SubResource("Resource_xfehh"), SubResource("Resource_2vorr"), SubResource("Resource_47634"), SubResource("Resource_w75hv"), SubResource("Resource_1n12x"), SubResource("Resource_om1r1"), SubResource("Resource_n1nw7"), SubResource("Resource_0mt75"), SubResource("Resource_3f85n")])
+formSpeciesIDTable = Array[int]([59, 994])

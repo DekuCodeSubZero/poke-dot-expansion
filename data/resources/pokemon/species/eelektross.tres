@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqrepmvxk4fr6"]
+
+[ext_resource type="Texture2D" uid="uid://cayyr2f0x1kun" path="res://graphics/pokemon/eelektross/back.png" id="1_kd3bp"]
+[ext_resource type="Texture2D" uid="uid://v0o1fjv1kibb" path="res://graphics/pokemon/eelektross/back_shiny.png" id="2_nb7o6"]
+[ext_resource type="AudioStream" uid="uid://c2e6rpo0t6yvh" path="res://sfx/se/cries/eelektross.wav" id="3_cm07d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r26pr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tujfc"]
+[ext_resource type="Texture2D" uid="uid://dip3jq5sv67hs" path="res://graphics/pokemon/eelektross/front.png" id="6_5jjoe"]
+[ext_resource type="Texture2D" uid="uid://cdhfsgj6n3gsc" path="res://graphics/pokemon/eelektross/front_shiny.png" id="7_jows1"]
+[ext_resource type="Texture2D" uid="uid://b3uslbfw6bjq6" path="res://graphics/pokemon/eelektross/icon.png" id="8_45sjb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cno1m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qnwfr"]
+
+[sub_resource type="Resource" id="Resource_u8bj2"]
+script = ExtResource("5_tujfc")
+metodo = 14
+especieDestino = 1536
+item = 841
+
+[sub_resource type="Resource" id="Resource_uj3kw"]
+script = ExtResource("5_tujfc")
+metodo = 5
+especieDestino = 604
+
+[sub_resource type="Resource" id="Resource_d6o02"]
+script = ExtResource("5_tujfc")
+metodo = 7
+especieDestino = 604
+
+[sub_resource type="Resource" id="Resource_vx6ri"]
+script = ExtResource("9_cno1m")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_t2nwl"]
+script = ExtResource("9_cno1m")
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_a8lk6"]
+script = ExtResource("9_cno1m")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_qqqns"]
+script = ExtResource("9_cno1m")
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_vlkby"]
+script = ExtResource("9_cno1m")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_bjldx"]
+script = ExtResource("9_cno1m")
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_blv2h"]
+script = ExtResource("9_cno1m")
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_hos4h"]
+script = ExtResource("9_cno1m")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_fj66h"]
+script = ExtResource("9_cno1m")
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_rnly0"]
+script = ExtResource("9_cno1m")
+nivel = 5
+moveID = 528
+
+[resource]
+script = ExtResource("10_qnwfr")
+id = 604
+baseHP = 85
+baseAttack = 115
+baseDefense = 80
+baseSpeed = 50
+baseSpAttack = 105
+baseSpDefense = 80
+types = Array[int]([14, 14])
+catchRate = 30
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "EleFish"
+speciesName = "Eelektross"
+cryID = ExtResource("3_cm07d")
+natDexNum = 604
+height = 2.1
+weight = 80.5
+description = "They crawl out of the ocean using their
+arms. They will attack prey on shore and
+immediately drag it into the ocean, with
+their sucker mouths."
+bodyColor = 1
+frontNormal = ExtResource("6_5jjoe")
+frontShiny = ExtResource("7_jows1")
+backNormal = ExtResource("1_kd3bp")
+backShiny = ExtResource("2_nb7o6")
+icon = ExtResource("8_45sjb")
+frontPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_cno1m")]([SubResource("Resource_vx6ri"), SubResource("Resource_t2nwl"), SubResource("Resource_a8lk6"), SubResource("Resource_qqqns"), SubResource("Resource_vlkby"), SubResource("Resource_bjldx"), SubResource("Resource_blv2h"), SubResource("Resource_hos4h"), SubResource("Resource_fj66h"), SubResource("Resource_rnly0")])
+formSpeciesIDTable = Array[int]([604, 1536])
+formChangeTable = Array[ExtResource("5_tujfc")]([SubResource("Resource_u8bj2"), SubResource("Resource_uj3kw"), SubResource("Resource_d6o02")])

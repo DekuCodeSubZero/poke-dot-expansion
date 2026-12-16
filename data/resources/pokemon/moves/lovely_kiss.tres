@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d0a4jbjlxxwae"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_dim6b"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ai1oa"]
+
+[sub_resource type="Resource" id="Resource_5awsj"]
+script = ExtResource("1_dim6b")
+moveEffect = 1
+
+[resource]
+script = ExtResource("2_ai1oa")
+id = 142
+moveName = "Lovely Kiss"
+description = "Demands a kiss with a scary
+face that induces sleep."
+effect = 6
+type = 1
+category = 3
+accuracy = 75
+pp = 10
+zMoveValue = 14
+magicCoatAffected = true
+validApprenticeMove = true
+nonVolatileStatus = 1
+additionalEffects = Array[ExtResource("1_dim6b")]([SubResource("Resource_5awsj")])

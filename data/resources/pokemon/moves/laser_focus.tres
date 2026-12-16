@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://q6wos6nimina"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_8jnso"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7n2n1"]
+
+[sub_resource type="Resource" id="Resource_gsv8s"]
+script = ExtResource("1_8jnso")
+moveEffect = 58
+
+[resource]
+script = ExtResource("2_7n2n1")
+id = 636
+moveName = "Laser Focus"
+description = "Guarantees the next move
+will be a critical hit."
+effect = 211
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 30
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_8jnso")]([SubResource("Resource_gsv8s")])

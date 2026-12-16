@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bu134c8a8sthn"]
+
+[ext_resource type="Texture2D" uid="uid://blnxx2n1fxixo" path="res://graphics/pokemon/nidoran_f/back.png" id="1_2jidp"]
+[ext_resource type="Texture2D" uid="uid://b141at7bv4a87" path="res://graphics/pokemon/nidoran_f/back_shiny.png" id="2_ky013"]
+[ext_resource type="AudioStream" uid="uid://cbpetsa14k1sm" path="res://sfx/se/cries/nidoran_f.wav" id="3_ttlvc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yaxbw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_30oap"]
+[ext_resource type="Texture2D" uid="uid://cpegsibxh84n4" path="res://graphics/pokemon/nidoran_f/front.png" id="6_dkrxv"]
+[ext_resource type="Texture2D" uid="uid://tpddybos283j" path="res://graphics/pokemon/nidoran_f/front_shiny.png" id="7_gs1h4"]
+[ext_resource type="Texture2D" uid="uid://kxlth14cqgre" path="res://graphics/pokemon/nidoran_f/icon.png" id="8_q3ayj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1dyjp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mkm8h"]
+
+[sub_resource type="Resource" id="Resource_m5xr6"]
+script = ExtResource("4_yaxbw")
+metodo = 1
+param = 16
+especieDestino = 30
+
+[sub_resource type="Resource" id="Resource_5jgnt"]
+script = ExtResource("9_1dyjp")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_ap7qe"]
+script = ExtResource("9_1dyjp")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_g4rf8"]
+script = ExtResource("9_1dyjp")
+nivel = 5
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_0n4iv"]
+script = ExtResource("9_1dyjp")
+nivel = 10
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_0v271"]
+script = ExtResource("9_1dyjp")
+nivel = 15
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_tn7tq"]
+script = ExtResource("9_1dyjp")
+nivel = 20
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_hfmgr"]
+script = ExtResource("9_1dyjp")
+nivel = 25
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_ec0kk"]
+script = ExtResource("9_1dyjp")
+nivel = 30
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_xn4f7"]
+script = ExtResource("9_1dyjp")
+nivel = 35
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_vjjhu"]
+script = ExtResource("9_1dyjp")
+nivel = 40
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_3mr10"]
+script = ExtResource("9_1dyjp")
+nivel = 45
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_ta5t6"]
+script = ExtResource("9_1dyjp")
+nivel = 50
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_x2rik"]
+script = ExtResource("9_1dyjp")
+nivel = 55
+moveID = 414
+
+[resource]
+script = ExtResource("10_mkm8h")
+id = 29
+baseHP = 55
+baseAttack = 47
+baseDefense = 52
+baseSpeed = 41
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([4, 4])
+catchRate = 235
+evYieldHP = 1
+genderRatio = 254
+eggCycles = 20
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([38, 79, 55])
+categoryName = "Poison Pin"
+speciesName = "Nidoran♀"
+cryID = ExtResource("3_ttlvc")
+natDexNum = 29
+height = 0.4
+weight = 7.0
+description = "Its highly toxic barbs are thought to have
+developed as protection for this small-
+bodied Pokémon. When enraged, it releases
+a horrible toxin from its horn."
+bodyColor = 1
+frontNormal = ExtResource("6_dkrxv")
+frontShiny = ExtResource("7_gs1h4")
+backNormal = ExtResource("1_2jidp")
+backShiny = ExtResource("2_ky013")
+icon = ExtResource("8_q3ayj")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_1dyjp")]([SubResource("Resource_5jgnt"), SubResource("Resource_ap7qe"), SubResource("Resource_g4rf8"), SubResource("Resource_0n4iv"), SubResource("Resource_0v271"), SubResource("Resource_tn7tq"), SubResource("Resource_hfmgr"), SubResource("Resource_ec0kk"), SubResource("Resource_xn4f7"), SubResource("Resource_vjjhu"), SubResource("Resource_3mr10"), SubResource("Resource_ta5t6"), SubResource("Resource_x2rik")])
+evolutions = Array[ExtResource("4_yaxbw")]([SubResource("Resource_m5xr6")])

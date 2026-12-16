@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3d8bx348jorl"]
+
+[ext_resource type="Texture2D" uid="uid://ci47yvdrq7bu2" path="res://graphics/pokemon/pincurchin/back.png" id="1_p2shs"]
+[ext_resource type="Texture2D" uid="uid://dyy2284kssin4" path="res://graphics/pokemon/pincurchin/back_shiny.png" id="2_60ava"]
+[ext_resource type="AudioStream" uid="uid://ckrfk5mm6n7na" path="res://sfx/se/cries/pincurchin.wav" id="3_p3ksj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jtk7p"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qbtjb"]
+[ext_resource type="Texture2D" uid="uid://c1li0w6ghdqan" path="res://graphics/pokemon/pincurchin/front.png" id="6_5t4d0"]
+[ext_resource type="Texture2D" uid="uid://4dqhsv2kdkva" path="res://graphics/pokemon/pincurchin/front_shiny.png" id="7_p4m5e"]
+[ext_resource type="Texture2D" uid="uid://qc5o0yeoevg0" path="res://graphics/pokemon/pincurchin/icon.png" id="8_jfkw4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h2ijw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_88ohi"]
+
+[sub_resource type="Resource" id="Resource_rje0n"]
+script = ExtResource("9_h2ijw")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_2sq4u"]
+script = ExtResource("9_h2ijw")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_3hrvr"]
+script = ExtResource("9_h2ijw")
+nivel = 5
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_j5nh5"]
+script = ExtResource("9_h2ijw")
+nivel = 10
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_80cqu"]
+script = ExtResource("9_h2ijw")
+nivel = 15
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_iktau"]
+script = ExtResource("9_h2ijw")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_xx8hx"]
+script = ExtResource("9_h2ijw")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_o1ilg"]
+script = ExtResource("9_h2ijw")
+nivel = 30
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_k5byb"]
+script = ExtResource("9_h2ijw")
+nivel = 35
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_5kxkr"]
+script = ExtResource("9_h2ijw")
+nivel = 40
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_d54xu"]
+script = ExtResource("9_h2ijw")
+nivel = 45
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_ow1ty"]
+script = ExtResource("9_h2ijw")
+nivel = 50
+moveID = 670
+
+[sub_resource type="Resource" id="Resource_kh4lj"]
+script = ExtResource("9_h2ijw")
+nivel = 55
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_xlyq4"]
+script = ExtResource("9_h2ijw")
+nivel = 60
+moveID = 435
+
+[resource]
+script = ExtResource("10_88ohi")
+id = 871
+baseHP = 48
+baseAttack = 101
+baseDefense = 95
+baseSpeed = 15
+baseSpAttack = 91
+baseSpDefense = 85
+types = Array[int]([14, 14])
+catchRate = 75
+expYield = 152
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 11])
+abilities = Array[int]([31, 0, 226])
+categoryName = "Sea Urchin"
+speciesName = "Pincurchin"
+cryID = ExtResource("3_p3ksj")
+natDexNum = 871
+height = 0.3
+weight = 1.0
+description = "It feeds on seaweed, using its teeth to
+scrape it off rocks. Electric current
+flows from the tips of its spines."
+bodyColor = 6
+frontNormal = ExtResource("6_5t4d0")
+frontShiny = ExtResource("7_p4m5e")
+backNormal = ExtResource("1_p2shs")
+backShiny = ExtResource("2_60ava")
+icon = ExtResource("8_jfkw4")
+frontPicYOffset = 15
+backPicYOffset = 13
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_h2ijw")]([SubResource("Resource_rje0n"), SubResource("Resource_2sq4u"), SubResource("Resource_3hrvr"), SubResource("Resource_j5nh5"), SubResource("Resource_80cqu"), SubResource("Resource_iktau"), SubResource("Resource_xx8hx"), SubResource("Resource_o1ilg"), SubResource("Resource_k5byb"), SubResource("Resource_5kxkr"), SubResource("Resource_d54xu"), SubResource("Resource_ow1ty"), SubResource("Resource_kh4lj"), SubResource("Resource_xlyq4")])

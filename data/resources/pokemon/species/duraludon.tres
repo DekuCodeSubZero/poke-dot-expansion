@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b4i2ljhjq1lb2"]
+
+[ext_resource type="Texture2D" uid="uid://dljhlrdyjwcno" path="res://graphics/pokemon/duraludon/back.png" id="1_jpxkm"]
+[ext_resource type="Texture2D" uid="uid://q2kxyo4gy8oy" path="res://graphics/pokemon/duraludon/back_shiny.png" id="2_gru7o"]
+[ext_resource type="AudioStream" uid="uid://dudd5pfifuoii" path="res://sfx/se/cries/duraludon.wav" id="3_cwmcy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x3q7u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wpofh"]
+[ext_resource type="Texture2D" uid="uid://drpl2bjqi487c" path="res://graphics/pokemon/duraludon/front.png" id="6_ek70o"]
+[ext_resource type="Texture2D" uid="uid://ch0hrham346gv" path="res://graphics/pokemon/duraludon/front_shiny.png" id="7_a0u1m"]
+[ext_resource type="Texture2D" uid="uid://bd7sqoimcmtga" path="res://graphics/pokemon/duraludon/icon.png" id="8_juimk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_plt2v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rpybl"]
+
+[sub_resource type="Resource" id="Resource_oq3xh"]
+script = ExtResource("4_x3q7u")
+metodo = 3
+param = 814
+especieDestino = 1425
+
+[sub_resource type="Resource" id="Resource_jqc20"]
+script = ExtResource("5_wpofh")
+metodo = 20
+especieDestino = 1520
+
+[sub_resource type="Resource" id="Resource_ri5ho"]
+script = ExtResource("5_wpofh")
+metodo = 5
+especieDestino = 884
+
+[sub_resource type="Resource" id="Resource_am2s2"]
+script = ExtResource("5_wpofh")
+metodo = 7
+especieDestino = 884
+
+[sub_resource type="Resource" id="Resource_qw4tg"]
+script = ExtResource("9_plt2v")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_3kxe8"]
+script = ExtResource("9_plt2v")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_knr10"]
+script = ExtResource("9_plt2v")
+nivel = 6
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_1v2q8"]
+script = ExtResource("9_plt2v")
+nivel = 12
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_k4026"]
+script = ExtResource("9_plt2v")
+nivel = 18
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_rlyhp"]
+script = ExtResource("9_plt2v")
+nivel = 24
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_sx07b"]
+script = ExtResource("9_plt2v")
+nivel = 30
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_g7heo"]
+script = ExtResource("9_plt2v")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_drwth"]
+script = ExtResource("9_plt2v")
+nivel = 42
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_6f83w"]
+script = ExtResource("9_plt2v")
+nivel = 48
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_ime28"]
+script = ExtResource("9_plt2v")
+nivel = 54
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_rlsb1"]
+script = ExtResource("9_plt2v")
+nivel = 60
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_rypjv"]
+script = ExtResource("9_plt2v")
+nivel = 66
+moveID = 63
+
+[resource]
+script = ExtResource("10_rpybl")
+id = 884
+baseHP = 70
+baseAttack = 95
+baseDefense = 115
+baseSpeed = 85
+baseSpAttack = 120
+baseSpDefense = 50
+types = Array[int]([9, 17])
+catchRate = 45
+expYield = 187
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([10, 14])
+abilities = Array[int]([135, 134, 242])
+categoryName = "Alloy"
+speciesName = "Duraludon"
+cryID = ExtResource("3_cwmcy")
+natDexNum = 884
+height = 1.8
+weight = 40.0
+description = "Its body resembles polished metal, and
+it's both lightweight and strong. The only
+drawback is that it rusts easily."
+bodyColor = 8
+frontNormal = ExtResource("6_ek70o")
+frontShiny = ExtResource("7_a0u1m")
+backNormal = ExtResource("1_jpxkm")
+backShiny = ExtResource("2_gru7o")
+icon = ExtResource("8_juimk")
+levelUpLearnset = Array[ExtResource("9_plt2v")]([SubResource("Resource_qw4tg"), SubResource("Resource_3kxe8"), SubResource("Resource_knr10"), SubResource("Resource_1v2q8"), SubResource("Resource_k4026"), SubResource("Resource_rlyhp"), SubResource("Resource_sx07b"), SubResource("Resource_g7heo"), SubResource("Resource_drwth"), SubResource("Resource_6f83w"), SubResource("Resource_ime28"), SubResource("Resource_rlsb1"), SubResource("Resource_rypjv")])
+evolutions = Array[ExtResource("4_x3q7u")]([SubResource("Resource_oq3xh")])
+formSpeciesIDTable = Array[int]([884, 1520])
+formChangeTable = Array[ExtResource("5_wpofh")]([SubResource("Resource_jqc20"), SubResource("Resource_ri5ho"), SubResource("Resource_am2s2")])

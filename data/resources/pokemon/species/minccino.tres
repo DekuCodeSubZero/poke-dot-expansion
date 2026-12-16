@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cto45hausiov5"]
+
+[ext_resource type="Texture2D" uid="uid://brpl5o3xxwfes" path="res://graphics/pokemon/minccino/back.png" id="1_1dimu"]
+[ext_resource type="Texture2D" uid="uid://ccp0oxvti5veg" path="res://graphics/pokemon/minccino/back_shiny.png" id="2_7cjyb"]
+[ext_resource type="AudioStream" uid="uid://ded4y0yyw5gnf" path="res://sfx/se/cries/minccino.wav" id="3_p2bfp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m3e6b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7c6x7"]
+[ext_resource type="Texture2D" uid="uid://bn4v0gx1cfufh" path="res://graphics/pokemon/minccino/front.png" id="6_vavv8"]
+[ext_resource type="Texture2D" uid="uid://cx0vkvmanyhs8" path="res://graphics/pokemon/minccino/front_shiny.png" id="7_pbekk"]
+[ext_resource type="Texture2D" uid="uid://0iniluuhg8fs" path="res://graphics/pokemon/minccino/icon.png" id="8_x40ui"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_253t8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mo0ow"]
+
+[sub_resource type="Resource" id="Resource_48do2"]
+script = ExtResource("4_m3e6b")
+metodo = 3
+param = 218
+especieDestino = 573
+
+[sub_resource type="Resource" id="Resource_jdqik"]
+script = ExtResource("9_253t8")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_gyygs"]
+script = ExtResource("9_253t8")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_o5ikw"]
+script = ExtResource("9_253t8")
+nivel = 4
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_1ousj"]
+script = ExtResource("9_253t8")
+nivel = 8
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_v08nc"]
+script = ExtResource("9_253t8")
+nivel = 12
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_xfr3n"]
+script = ExtResource("9_253t8")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_18bin"]
+script = ExtResource("9_253t8")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_q1vuc"]
+script = ExtResource("9_253t8")
+nivel = 24
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_vlm7d"]
+script = ExtResource("9_253t8")
+nivel = 28
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_ul8y0"]
+script = ExtResource("9_253t8")
+nivel = 32
+moveID = 541
+
+[sub_resource type="Resource" id="Resource_nbs3c"]
+script = ExtResource("9_253t8")
+nivel = 36
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_ugcds"]
+script = ExtResource("9_253t8")
+nivel = 40
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_0nwcj"]
+script = ExtResource("9_253t8")
+nivel = 44
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_mbkyh"]
+script = ExtResource("9_253t8")
+nivel = 48
+moveID = 387
+
+[resource]
+script = ExtResource("10_mo0ow")
+id = 572
+baseHP = 55
+baseAttack = 50
+baseDefense = 40
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([1, 1])
+expYield = 60
+evYieldSpeed = 1
+genderRatio = 191
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([56, 101, 92])
+categoryName = "Chinchilla"
+speciesName = "Minccino"
+cryID = ExtResource("3_p2bfp")
+natDexNum = 572
+height = 0.4
+weight = 5.8
+description = "These Pokémon prefer a tidy habitat.
+They greet one another by rubbing each
+other with their tails, which are always
+kept well groomed and clean."
+bodyColor = 7
+frontNormal = ExtResource("6_vavv8")
+frontShiny = ExtResource("7_pbekk")
+backNormal = ExtResource("1_1dimu")
+backShiny = ExtResource("2_7cjyb")
+icon = ExtResource("8_x40ui")
+frontPicYOffset = 11
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_253t8")]([SubResource("Resource_jdqik"), SubResource("Resource_gyygs"), SubResource("Resource_o5ikw"), SubResource("Resource_1ousj"), SubResource("Resource_v08nc"), SubResource("Resource_xfr3n"), SubResource("Resource_18bin"), SubResource("Resource_q1vuc"), SubResource("Resource_vlm7d"), SubResource("Resource_ul8y0"), SubResource("Resource_nbs3c"), SubResource("Resource_ugcds"), SubResource("Resource_0nwcj"), SubResource("Resource_mbkyh")])
+evolutions = Array[ExtResource("4_m3e6b")]([SubResource("Resource_48do2")])

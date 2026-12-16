@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c3xsmuo431qc0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_i36ph"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_a0a0k"]
+
+[sub_resource type="Resource" id="Resource_nfdnj"]
+script = ExtResource("1_i36ph")
+moveEffect = 10
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_a0a0k")
+id = 817
+moveName = "Bitter Blade"
+description = "A slash that absorbs
+half the damage inflicted."
+type = 11
+power = 90
+pp = 10
+makesContact = true
+slicingMove = true
+healingMove = true
+additionalEffects = Array[ExtResource("1_i36ph")]([SubResource("Resource_nfdnj")])

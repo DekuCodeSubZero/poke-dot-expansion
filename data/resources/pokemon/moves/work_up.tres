@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bxrnap0ycj0ug"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3iaj0"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_smbqp"]
+
+[sub_resource type="Resource" id="Resource_fbx3t"]
+script = ExtResource("1_3iaj0")
+moveEffect = 15
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_smbqp")
+id = 526
+moveName = "Work Up"
+description = "The user is roused.
+Ups Attack and Sp. Atk."
+effect = 2
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 30
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_3iaj0")]([SubResource("Resource_fbx3t")])

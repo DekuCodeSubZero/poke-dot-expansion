@@ -1,0 +1,159 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2rtrifqbdoe0"]
+
+[ext_resource type="Texture2D" uid="uid://tp03tq44a2ry" path="res://graphics/pokemon/meowstic/f/back.png" id="1_rj448"]
+[ext_resource type="Texture2D" uid="uid://bsxm6bsup3gvo" path="res://graphics/pokemon/meowstic/f/back_shiny.png" id="2_2k8n8"]
+[ext_resource type="AudioStream" uid="uid://cg67rtytphahj" path="res://sfx/se/cries/meowstic.wav" id="3_34nne"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nny6x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_arvkn"]
+[ext_resource type="Texture2D" uid="uid://sekodo43kknu" path="res://graphics/pokemon/meowstic/f/front.png" id="6_xpwga"]
+[ext_resource type="Texture2D" uid="uid://cp1vf52kaahny" path="res://graphics/pokemon/meowstic/f/front_shiny.png" id="7_7tx5x"]
+[ext_resource type="Texture2D" uid="uid://cgxxo33vquuy3" path="res://graphics/pokemon/meowstic/f/icon.png" id="8_20scv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r6w77"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_c7ag1"]
+
+[sub_resource type="Resource" id="Resource_tjr2k"]
+script = ExtResource("5_arvkn")
+metodo = 14
+especieDestino = 1562
+item = 866
+
+[sub_resource type="Resource" id="Resource_2fn5s"]
+script = ExtResource("5_arvkn")
+metodo = 5
+especieDestino = 1155
+
+[sub_resource type="Resource" id="Resource_6ex4j"]
+script = ExtResource("5_arvkn")
+metodo = 7
+especieDestino = 1155
+
+[sub_resource type="Resource" id="Resource_fap07"]
+script = ExtResource("9_r6w77")
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_hp1op"]
+script = ExtResource("9_r6w77")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_e06nf"]
+script = ExtResource("9_r6w77")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_hwqqv"]
+script = ExtResource("9_r6w77")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_u2gw6"]
+script = ExtResource("9_r6w77")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_r418y"]
+script = ExtResource("9_r6w77")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_e6t4x"]
+script = ExtResource("9_r6w77")
+nivel = 12
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_k0go7"]
+script = ExtResource("9_r6w77")
+nivel = 15
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_qgmyi"]
+script = ExtResource("9_r6w77")
+nivel = 18
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_8d5ot"]
+script = ExtResource("9_r6w77")
+nivel = 21
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_mi6ac"]
+script = ExtResource("9_r6w77")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_ufe8t"]
+script = ExtResource("9_r6w77")
+nivel = 29
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_dti0p"]
+script = ExtResource("9_r6w77")
+nivel = 34
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_gtyoi"]
+script = ExtResource("9_r6w77")
+nivel = 34
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_5ih76"]
+script = ExtResource("9_r6w77")
+nivel = 39
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_vqhn2"]
+script = ExtResource("9_r6w77")
+nivel = 44
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_vpevc"]
+script = ExtResource("9_r6w77")
+nivel = 49
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_pf862"]
+script = ExtResource("9_r6w77")
+nivel = 54
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_wlipy"]
+script = ExtResource("9_r6w77")
+nivel = 59
+moveID = 248
+
+[resource]
+script = ExtResource("10_c7ag1")
+id = 1155
+baseHP = 74
+baseAttack = 48
+baseDefense = 76
+baseSpeed = 104
+baseSpAttack = 83
+baseSpDefense = 81
+types = Array[int]([15, 15])
+catchRate = 75
+expYield = 163
+evYieldSpeed = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([51, 151, 172])
+categoryName = "Constraint"
+speciesName = "Meowstic"
+cryID = ExtResource("3_34nne")
+natDexNum = 678
+height = 0.6
+weight = 8.5
+description = "Females are a bit more selfish and
+aggressive than males. If they
+don't get what they want, they will
+torment you with their psychic abilities."
+bodyColor = 8
+frontNormal = ExtResource("6_xpwga")
+frontShiny = ExtResource("7_7tx5x")
+backNormal = ExtResource("1_rj448")
+backShiny = ExtResource("2_2k8n8")
+icon = ExtResource("8_20scv")
+frontPicYOffset = 2
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_r6w77")]([SubResource("Resource_fap07"), SubResource("Resource_hp1op"), SubResource("Resource_e06nf"), SubResource("Resource_hwqqv"), SubResource("Resource_u2gw6"), SubResource("Resource_r418y"), SubResource("Resource_e6t4x"), SubResource("Resource_k0go7"), SubResource("Resource_qgmyi"), SubResource("Resource_8d5ot"), SubResource("Resource_mi6ac"), SubResource("Resource_ufe8t"), SubResource("Resource_dti0p"), SubResource("Resource_gtyoi"), SubResource("Resource_5ih76"), SubResource("Resource_vqhn2"), SubResource("Resource_vpevc"), SubResource("Resource_pf862"), SubResource("Resource_wlipy")])
+formSpeciesIDTable = Array[int]([678, 1155, 1561, 1562])
+formChangeTable = Array[ExtResource("5_arvkn")]([SubResource("Resource_tjr2k"), SubResource("Resource_2fn5s"), SubResource("Resource_6ex4j")])

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ds7dhfw8twhvc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_uedhi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_tivoh"]
+
+[sub_resource type="Resource" id="Resource_t8c2h"]
+script = ExtResource("1_uedhi")
+moveEffect = 5
+onSide = true
+
+[resource]
+script = ExtResource("2_tivoh")
+id = 906
+moveName = "G-Max Volt Crash"
+description = "G-Max Pikachu attack.
+Paralyzes opponents."
+effect = 255
+type = 14
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_uedhi")]([SubResource("Resource_t8c2h")])

@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://34igbmnxcede"]
+
+[ext_resource type="Texture2D" uid="uid://ci7uwyrewm25b" path="res://graphics/pokemon/noivern/back.png" id="1_2h62s"]
+[ext_resource type="Texture2D" uid="uid://idd52x05c62i" path="res://graphics/pokemon/noivern/back_shiny.png" id="2_7xrhq"]
+[ext_resource type="AudioStream" uid="uid://cpmcmbcghk5ud" path="res://sfx/se/cries/noivern.wav" id="3_ji1o4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7w6dt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_axfcp"]
+[ext_resource type="Texture2D" uid="uid://beoubbtes6l0s" path="res://graphics/pokemon/noivern/front.png" id="6_im4fk"]
+[ext_resource type="Texture2D" uid="uid://bxlreu0erf21b" path="res://graphics/pokemon/noivern/front_shiny.png" id="7_vcpbo"]
+[ext_resource type="Texture2D" uid="uid://dko3cohu23mji" path="res://graphics/pokemon/noivern/icon.png" id="8_js6kj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_iadq4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kna8l"]
+
+[sub_resource type="Resource" id="Resource_hb8ru"]
+script = ExtResource("9_iadq4")
+nivel = 0
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_ar8qv"]
+script = ExtResource("9_iadq4")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_6cejr"]
+script = ExtResource("9_iadq4")
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_6i6lp"]
+script = ExtResource("9_iadq4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_fgs7o"]
+script = ExtResource("9_iadq4")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_osl4e"]
+script = ExtResource("9_iadq4")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_lo662"]
+script = ExtResource("9_iadq4")
+nivel = 12
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_alsuv"]
+script = ExtResource("9_iadq4")
+nivel = 16
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_qmotc"]
+script = ExtResource("9_iadq4")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_5seik"]
+script = ExtResource("9_iadq4")
+nivel = 24
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_ov8go"]
+script = ExtResource("9_iadq4")
+nivel = 28
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_1ccho"]
+script = ExtResource("9_iadq4")
+nivel = 32
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_jrdd1"]
+script = ExtResource("9_iadq4")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_a80vs"]
+script = ExtResource("9_iadq4")
+nivel = 40
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_66483"]
+script = ExtResource("9_iadq4")
+nivel = 44
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_m5pam"]
+script = ExtResource("9_iadq4")
+nivel = 51
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_2aaq8"]
+script = ExtResource("9_iadq4")
+nivel = 56
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_qnrnq"]
+script = ExtResource("9_iadq4")
+nivel = 62
+moveID = 586
+
+[resource]
+script = ExtResource("10_kna8l")
+id = 715
+baseHP = 85
+baseAttack = 70
+baseDefense = 80
+baseSpeed = 123
+baseSpAttack = 97
+baseSpDefense = 80
+types = Array[int]([3, 17])
+catchRate = 45
+expYield = 187
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([119, 151, 140])
+categoryName = "Sound Wave"
+speciesName = "Noivern"
+cryID = ExtResource("3_ji1o4")
+natDexNum = 715
+height = 1.5
+weight = 85.0
+description = "They fly around on moonless nights and
+attack careless prey. The ultrasonic
+waves it emits from its ears can reduce
+a large boulder to pebbles."
+bodyColor = 6
+frontNormal = ExtResource("6_im4fk")
+frontShiny = ExtResource("7_vcpbo")
+backNormal = ExtResource("1_2h62s")
+backShiny = ExtResource("2_7xrhq")
+icon = ExtResource("8_js6kj")
+frontPicYOffset = 3
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_iadq4")]([SubResource("Resource_hb8ru"), SubResource("Resource_ar8qv"), SubResource("Resource_6cejr"), SubResource("Resource_6i6lp"), SubResource("Resource_fgs7o"), SubResource("Resource_osl4e"), SubResource("Resource_lo662"), SubResource("Resource_alsuv"), SubResource("Resource_qmotc"), SubResource("Resource_5seik"), SubResource("Resource_ov8go"), SubResource("Resource_1ccho"), SubResource("Resource_jrdd1"), SubResource("Resource_a80vs"), SubResource("Resource_66483"), SubResource("Resource_m5pam"), SubResource("Resource_2aaq8"), SubResource("Resource_qnrnq")])

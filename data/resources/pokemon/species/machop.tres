@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1dyofqistwmn"]
+
+[ext_resource type="Texture2D" uid="uid://f3aoc44mvp08" path="res://graphics/pokemon/machop/back.png" id="1_8jerb"]
+[ext_resource type="Texture2D" uid="uid://b8t4127f1bo2l" path="res://graphics/pokemon/machop/back_shiny.png" id="2_40bl5"]
+[ext_resource type="AudioStream" uid="uid://r4fkv654fr56" path="res://sfx/se/cries/machop.wav" id="3_2e7yc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_11wlx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5gifh"]
+[ext_resource type="Texture2D" uid="uid://cocdy51n1esq" path="res://graphics/pokemon/machop/front.png" id="6_c125w"]
+[ext_resource type="Texture2D" uid="uid://m34cvb8snyho" path="res://graphics/pokemon/machop/front_shiny.png" id="7_0rxh6"]
+[ext_resource type="Texture2D" uid="uid://biry32yf5hcwg" path="res://graphics/pokemon/machop/icon.png" id="8_thaxt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5k0o6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x38fl"]
+
+[sub_resource type="Resource" id="Resource_e5o0k"]
+script = ExtResource("4_11wlx")
+metodo = 1
+param = 28
+especieDestino = 67
+
+[sub_resource type="Resource" id="Resource_h0amm"]
+script = ExtResource("9_5k0o6")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_c685q"]
+script = ExtResource("9_5k0o6")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ngqcu"]
+script = ExtResource("9_5k0o6")
+nivel = 4
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_bla7b"]
+script = ExtResource("9_5k0o6")
+nivel = 8
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_71lu1"]
+script = ExtResource("9_5k0o6")
+nivel = 12
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_tujm0"]
+script = ExtResource("9_5k0o6")
+nivel = 16
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_22bkq"]
+script = ExtResource("9_5k0o6")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ghws3"]
+script = ExtResource("9_5k0o6")
+nivel = 24
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_c8p0h"]
+script = ExtResource("9_5k0o6")
+nivel = 29
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_aihv4"]
+script = ExtResource("9_5k0o6")
+nivel = 32
+moveID = 530
+
+[sub_resource type="Resource" id="Resource_yrr72"]
+script = ExtResource("9_5k0o6")
+nivel = 36
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_b1qom"]
+script = ExtResource("9_5k0o6")
+nivel = 40
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_naxyh"]
+script = ExtResource("9_5k0o6")
+nivel = 44
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_fs3sf"]
+script = ExtResource("9_5k0o6")
+nivel = 48
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_fqffv"]
+script = ExtResource("9_5k0o6")
+nivel = 52
+moveID = 38
+
+[resource]
+script = ExtResource("10_x38fl")
+id = 66
+baseHP = 70
+baseAttack = 80
+baseDefense = 50
+baseSpeed = 35
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([2, 2])
+catchRate = 180
+expYield = 61
+evYieldAttack = 1
+itemRare = 469
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 99, 80])
+categoryName = "Superpower"
+speciesName = "Machop"
+cryID = ExtResource("3_2e7yc")
+natDexNum = 66
+height = 0.8
+weight = 19.5
+description = "It continually undertakes strenuous
+training to master all forms of martial
+arts. Its strength lets it easily hoist
+a sumo wrestler onto its shoulders."
+bodyColor = 7
+frontNormal = ExtResource("6_c125w")
+frontShiny = ExtResource("7_0rxh6")
+backNormal = ExtResource("1_8jerb")
+backShiny = ExtResource("2_40bl5")
+icon = ExtResource("8_thaxt")
+levelUpLearnset = Array[ExtResource("9_5k0o6")]([SubResource("Resource_h0amm"), SubResource("Resource_c685q"), SubResource("Resource_ngqcu"), SubResource("Resource_bla7b"), SubResource("Resource_71lu1"), SubResource("Resource_tujm0"), SubResource("Resource_22bkq"), SubResource("Resource_ghws3"), SubResource("Resource_c8p0h"), SubResource("Resource_aihv4"), SubResource("Resource_yrr72"), SubResource("Resource_b1qom"), SubResource("Resource_naxyh"), SubResource("Resource_fs3sf"), SubResource("Resource_fqffv")])
+evolutions = Array[ExtResource("4_11wlx")]([SubResource("Resource_e5o0k")])

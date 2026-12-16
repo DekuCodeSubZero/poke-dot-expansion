@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7dbv4ke81ka2"]
+
+[ext_resource type="Texture2D" uid="uid://cr321xqqyd4em" path="res://graphics/pokemon/omanyte/back.png" id="1_x8pvt"]
+[ext_resource type="Texture2D" uid="uid://bntymtovin3us" path="res://graphics/pokemon/omanyte/back_shiny.png" id="2_ou5hg"]
+[ext_resource type="AudioStream" uid="uid://qbryialpasnt" path="res://sfx/se/cries/omanyte.wav" id="3_owfia"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ksptr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rrd7f"]
+[ext_resource type="Texture2D" uid="uid://dl2k4bpucdvir" path="res://graphics/pokemon/omanyte/front.png" id="6_poogy"]
+[ext_resource type="Texture2D" uid="uid://b4hqiii4jt4fc" path="res://graphics/pokemon/omanyte/front_shiny.png" id="7_sfmet"]
+[ext_resource type="Texture2D" uid="uid://118be57eis46" path="res://graphics/pokemon/omanyte/icon.png" id="8_fiyc5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1sf4p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ycn0v"]
+
+[sub_resource type="Resource" id="Resource_i6ss0"]
+script = ExtResource("4_ksptr")
+metodo = 1
+param = 40
+especieDestino = 139
+
+[sub_resource type="Resource" id="Resource_vvp60"]
+script = ExtResource("9_1sf4p")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_6t15i"]
+script = ExtResource("9_1sf4p")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_cwv2l"]
+script = ExtResource("9_1sf4p")
+nivel = 5
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_b8683"]
+script = ExtResource("9_1sf4p")
+nivel = 10
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_8lwvn"]
+script = ExtResource("9_1sf4p")
+nivel = 15
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_1mt0f"]
+script = ExtResource("9_1sf4p")
+nivel = 20
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_h7bwx"]
+script = ExtResource("9_1sf4p")
+nivel = 25
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_r4cl6"]
+script = ExtResource("9_1sf4p")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ufuyy"]
+script = ExtResource("9_1sf4p")
+nivel = 35
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_6shnw"]
+script = ExtResource("9_1sf4p")
+nivel = 41
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_y05cp"]
+script = ExtResource("9_1sf4p")
+nivel = 45
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_tjyrv"]
+script = ExtResource("9_1sf4p")
+nivel = 50
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_vajsy"]
+script = ExtResource("9_1sf4p")
+nivel = 55
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_mopb5"]
+script = ExtResource("9_1sf4p")
+nivel = 60
+moveID = 56
+
+[resource]
+script = ExtResource("10_ycn0v")
+id = 138
+baseHP = 35
+baseAttack = 40
+baseDefense = 100
+baseSpeed = 35
+baseSpAttack = 90
+types = Array[int]([6, 12])
+catchRate = 45
+expYield = 71
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([33, 75, 133])
+categoryName = "Spiral"
+speciesName = "Omanyte"
+cryID = ExtResource("3_owfia")
+natDexNum = 138
+height = 0.4
+weight = 7.5
+description = "One of the ancient and long-since-extinct
+Pokémon that have been regenerated
+from fossils by humans. If attacked,
+it withdraws into its hard shell."
+bodyColor = 1
+frontNormal = ExtResource("6_poogy")
+frontShiny = ExtResource("7_sfmet")
+backNormal = ExtResource("1_x8pvt")
+backShiny = ExtResource("2_ou5hg")
+icon = ExtResource("8_fiyc5")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_1sf4p")]([SubResource("Resource_vvp60"), SubResource("Resource_6t15i"), SubResource("Resource_cwv2l"), SubResource("Resource_b8683"), SubResource("Resource_8lwvn"), SubResource("Resource_1mt0f"), SubResource("Resource_h7bwx"), SubResource("Resource_r4cl6"), SubResource("Resource_ufuyy"), SubResource("Resource_6shnw"), SubResource("Resource_y05cp"), SubResource("Resource_tjyrv"), SubResource("Resource_vajsy"), SubResource("Resource_mopb5")])
+evolutions = Array[ExtResource("4_ksptr")]([SubResource("Resource_i6ss0")])

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3vss4c3wbpv"]
+
+[ext_resource type="Texture2D" uid="uid://wvew76spsbdt" path="res://graphics/pokemon/linoone/back.png" id="1_kmhbg"]
+[ext_resource type="Texture2D" uid="uid://d3huvbucrra7s" path="res://graphics/pokemon/linoone/back_shiny.png" id="2_oxodr"]
+[ext_resource type="AudioStream" uid="uid://dtap7xv2heenv" path="res://sfx/se/cries/linoone.wav" id="3_c0gm6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nplyv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p668f"]
+[ext_resource type="Texture2D" uid="uid://cgy2g28f72vmu" path="res://graphics/pokemon/linoone/front.png" id="6_22bgj"]
+[ext_resource type="Texture2D" uid="uid://by8a1n0k2arnd" path="res://graphics/pokemon/linoone/front_shiny.png" id="7_p2js1"]
+[ext_resource type="Texture2D" uid="uid://c66ivw4f52y3u" path="res://graphics/pokemon/linoone/icon.png" id="8_tfmwj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v3nkt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3f7of"]
+
+[sub_resource type="Resource" id="Resource_d5pgf"]
+script = ExtResource("9_v3nkt")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_gysxe"]
+script = ExtResource("9_v3nkt")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_kn5fp"]
+script = ExtResource("9_v3nkt")
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_q8gpn"]
+script = ExtResource("9_v3nkt")
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_d7h7b"]
+script = ExtResource("9_v3nkt")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_k2l86"]
+script = ExtResource("9_v3nkt")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jhukj"]
+script = ExtResource("9_v3nkt")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_xh05y"]
+script = ExtResource("9_v3nkt")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_31gm5"]
+script = ExtResource("9_v3nkt")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_rboc0"]
+script = ExtResource("9_v3nkt")
+nivel = 9
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_y3ub7"]
+script = ExtResource("9_v3nkt")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_xw2vc"]
+script = ExtResource("9_v3nkt")
+nivel = 15
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_xefah"]
+script = ExtResource("9_v3nkt")
+nivel = 18
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_1xti7"]
+script = ExtResource("9_v3nkt")
+nivel = 23
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_6kh5l"]
+script = ExtResource("9_v3nkt")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_lywjd"]
+script = ExtResource("9_v3nkt")
+nivel = 33
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_22hrm"]
+script = ExtResource("9_v3nkt")
+nivel = 38
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_x06ix"]
+script = ExtResource("9_v3nkt")
+nivel = 43
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_d0c7v"]
+script = ExtResource("9_v3nkt")
+nivel = 48
+moveID = 38
+
+[resource]
+script = ExtResource("10_3f7of")
+id = 264
+baseHP = 78
+baseAttack = 70
+baseDefense = 61
+baseSpeed = 100
+baseSpAttack = 50
+baseSpDefense = 61
+types = Array[int]([1, 1])
+catchRate = 90
+evYieldSpeed = 2
+itemCommon = 28
+itemRare = 34
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 82, 95])
+categoryName = "Rushing"
+speciesName = "Linoone"
+cryID = ExtResource("3_c0gm6")
+natDexNum = 264
+height = 0.5
+weight = 32.5
+description = "It is exceedingly fast if it only has to run
+in a straight line. When it spots pond-
+dwelling prey underwater, it quickly leaps
+in and catches it with its sharp claws."
+bodyColor = 8
+frontNormal = ExtResource("6_22bgj")
+frontShiny = ExtResource("7_p2js1")
+backNormal = ExtResource("1_kmhbg")
+backShiny = ExtResource("2_oxodr")
+icon = ExtResource("8_tfmwj")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_v3nkt")]([SubResource("Resource_d5pgf"), SubResource("Resource_gysxe"), SubResource("Resource_kn5fp"), SubResource("Resource_q8gpn"), SubResource("Resource_d7h7b"), SubResource("Resource_k2l86"), SubResource("Resource_jhukj"), SubResource("Resource_xh05y"), SubResource("Resource_31gm5"), SubResource("Resource_rboc0"), SubResource("Resource_y3ub7"), SubResource("Resource_xw2vc"), SubResource("Resource_xefah"), SubResource("Resource_1xti7"), SubResource("Resource_6kh5l"), SubResource("Resource_lywjd"), SubResource("Resource_22hrm"), SubResource("Resource_x06ix"), SubResource("Resource_d0c7v")])
+formSpeciesIDTable = Array[int]([264, 988])

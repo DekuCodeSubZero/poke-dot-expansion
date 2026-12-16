@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://qxhdrinrewem"]
+
+[ext_resource type="Texture2D" uid="uid://c8bes6rnd4k3s" path="res://graphics/pokemon/palossand/back.png" id="1_4dxtu"]
+[ext_resource type="Texture2D" uid="uid://j8n58thrbf4a" path="res://graphics/pokemon/palossand/back_shiny.png" id="2_f7y1i"]
+[ext_resource type="AudioStream" uid="uid://bcut61ep76365" path="res://sfx/se/cries/palossand.wav" id="3_m6dqv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kv0g7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2irdq"]
+[ext_resource type="Texture2D" uid="uid://csn53h14458qs" path="res://graphics/pokemon/palossand/front.png" id="6_t4shs"]
+[ext_resource type="Texture2D" uid="uid://n5jhlnx61xdn" path="res://graphics/pokemon/palossand/front_shiny.png" id="7_plygo"]
+[ext_resource type="Texture2D" uid="uid://dd5swe236cf0i" path="res://graphics/pokemon/palossand/icon.png" id="8_wrgbe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_007m0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pey7j"]
+
+[sub_resource type="Resource" id="Resource_3aegl"]
+script = ExtResource("9_007m0")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_rk3nq"]
+script = ExtResource("9_007m0")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_tqwgi"]
+script = ExtResource("9_007m0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_8rron"]
+script = ExtResource("9_007m0")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_lchkm"]
+script = ExtResource("9_007m0")
+nivel = 15
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_u0bdm"]
+script = ExtResource("9_007m0")
+nivel = 20
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_qdpyr"]
+script = ExtResource("9_007m0")
+nivel = 25
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_2meig"]
+script = ExtResource("9_007m0")
+nivel = 30
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_asp5o"]
+script = ExtResource("9_007m0")
+nivel = 35
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_sp6ex"]
+script = ExtResource("9_007m0")
+nivel = 40
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_d3mmd"]
+script = ExtResource("9_007m0")
+nivel = 47
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_yok3o"]
+script = ExtResource("9_007m0")
+nivel = 54
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_spme5"]
+script = ExtResource("9_007m0")
+nivel = 61
+moveID = 622
+
+[sub_resource type="Resource" id="Resource_5gejh"]
+script = ExtResource("9_007m0")
+nivel = 68
+moveID = 201
+
+[resource]
+script = ExtResource("10_pey7j")
+id = 770
+baseHP = 85
+baseAttack = 75
+baseDefense = 110
+baseSpeed = 35
+baseSpAttack = 100
+baseSpDefense = 75
+types = Array[int]([8, 5])
+catchRate = 60
+expYield = 168
+evYieldDefense = 2
+itemRare = 438
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([195, 0, 8])
+categoryName = "Sand Castle"
+speciesName = "Palossand"
+cryID = ExtResource("3_m6dqv")
+natDexNum = 770
+height = 1.3
+weight = 250.0
+description = "Possessed people controlled by this
+Pokémon transformed its sand mound into
+a castle. As it evolved, its power to curse
+grew ever stronger."
+bodyColor = 5
+frontNormal = ExtResource("6_t4shs")
+frontShiny = ExtResource("7_plygo")
+backNormal = ExtResource("1_4dxtu")
+backShiny = ExtResource("2_f7y1i")
+icon = ExtResource("8_wrgbe")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_007m0")]([SubResource("Resource_3aegl"), SubResource("Resource_rk3nq"), SubResource("Resource_tqwgi"), SubResource("Resource_8rron"), SubResource("Resource_lchkm"), SubResource("Resource_u0bdm"), SubResource("Resource_qdpyr"), SubResource("Resource_2meig"), SubResource("Resource_asp5o"), SubResource("Resource_sp6ex"), SubResource("Resource_d3mmd"), SubResource("Resource_yok3o"), SubResource("Resource_spme5"), SubResource("Resource_5gejh")])
+isTelekinesisBanned = true

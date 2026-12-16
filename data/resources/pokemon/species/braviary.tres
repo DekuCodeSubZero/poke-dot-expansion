@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cmy73k8fos8uc"]
+
+[ext_resource type="Texture2D" uid="uid://bto7upkil5usf" path="res://graphics/pokemon/braviary/back.png" id="1_fe0bc"]
+[ext_resource type="Texture2D" uid="uid://cajsaktftel5o" path="res://graphics/pokemon/braviary/back_shiny.png" id="2_lyv4o"]
+[ext_resource type="AudioStream" uid="uid://bih4dibhgjiry" path="res://sfx/se/cries/braviary.wav" id="3_5d4d6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_av5ak"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7iyse"]
+[ext_resource type="Texture2D" uid="uid://csm1wht4dc7x2" path="res://graphics/pokemon/braviary/front.png" id="6_tmnt4"]
+[ext_resource type="Texture2D" uid="uid://d4mgk6n7kkf63" path="res://graphics/pokemon/braviary/front_shiny.png" id="7_owkjo"]
+[ext_resource type="Texture2D" uid="uid://d310j8b66jp3l" path="res://graphics/pokemon/braviary/icon.png" id="8_arik4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f16m2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_owu17"]
+
+[sub_resource type="Resource" id="Resource_rb6nb"]
+script = ExtResource("9_f16m2")
+nivel = 0
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_oscpb"]
+script = ExtResource("9_f16m2")
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_x603g"]
+script = ExtResource("9_f16m2")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ebtid"]
+script = ExtResource("9_f16m2")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_d76i3"]
+script = ExtResource("9_f16m2")
+moveID = 143
+
+[sub_resource type="Resource" id="Resource_0oslm"]
+script = ExtResource("9_f16m2")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_ad018"]
+script = ExtResource("9_f16m2")
+nivel = 18
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_thg7u"]
+script = ExtResource("9_f16m2")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_2wivb"]
+script = ExtResource("9_f16m2")
+nivel = 30
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_h7cha"]
+script = ExtResource("9_f16m2")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_fy0u3"]
+script = ExtResource("9_f16m2")
+nivel = 42
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_q5egt"]
+script = ExtResource("9_f16m2")
+nivel = 48
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_i352g"]
+script = ExtResource("9_f16m2")
+nivel = 57
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_f23sr"]
+script = ExtResource("9_f16m2")
+nivel = 64
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_8m8h1"]
+script = ExtResource("9_f16m2")
+nivel = 72
+moveID = 37
+
+[resource]
+script = ExtResource("10_owu17")
+id = 628
+baseHP = 100
+baseAttack = 123
+baseDefense = 75
+baseSpeed = 80
+baseSpAttack = 57
+baseSpDefense = 75
+types = Array[int]([1, 3])
+catchRate = 60
+expYield = 179
+evYieldAttack = 2
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 125, 128])
+categoryName = "Valiant"
+speciesName = "Braviary"
+cryID = ExtResource("3_5d4d6")
+natDexNum = 628
+height = 1.5
+weight = 41.0
+description = "For the sake of its friends, this brave
+warrior of the sky will not stop battling,
+even if it is injured. One can carry a car
+while flying."
+frontNormal = ExtResource("6_tmnt4")
+frontShiny = ExtResource("7_owkjo")
+backNormal = ExtResource("1_fe0bc")
+backShiny = ExtResource("2_lyv4o")
+icon = ExtResource("8_arik4")
+frontPicYOffset = 1
+backPicYOffset = 10
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_f16m2")]([SubResource("Resource_rb6nb"), SubResource("Resource_oscpb"), SubResource("Resource_x603g"), SubResource("Resource_ebtid"), SubResource("Resource_d76i3"), SubResource("Resource_0oslm"), SubResource("Resource_ad018"), SubResource("Resource_thg7u"), SubResource("Resource_2wivb"), SubResource("Resource_h7cha"), SubResource("Resource_fy0u3"), SubResource("Resource_q5egt"), SubResource("Resource_i352g"), SubResource("Resource_f23sr"), SubResource("Resource_8m8h1")])
+formSpeciesIDTable = Array[int]([628, 1004])

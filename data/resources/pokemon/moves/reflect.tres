@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c0rycu2herstx"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_aoh6k"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_xgbjr"]
+
+[sub_resource type="Resource" id="Resource_xf7ox"]
+script = ExtResource("1_aoh6k")
+moveEffect = 48
+
+[resource]
+script = ExtResource("2_xgbjr")
+id = 115
+moveName = "Reflect"
+description = "For 5 turns, a wall of light
+weakens physical attacks."
+effect = 27
+type = 15
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 11
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_aoh6k")]([SubResource("Resource_xf7ox")])

@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://peec654lbswr"]
+
+[ext_resource type="Texture2D" uid="uid://bqxeoloiaqad4" path="res://graphics/pokemon/swampert/mega/back.png" id="1_vg1cb"]
+[ext_resource type="Texture2D" uid="uid://4j5yog5q3kus" path="res://graphics/pokemon/swampert/mega/back_shiny.png" id="2_pdt3k"]
+[ext_resource type="AudioStream" uid="uid://bq8ifgqsmwtry" path="res://sfx/se/cries/swampert_mega.wav" id="3_v348b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8j5ci"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7slml"]
+[ext_resource type="Texture2D" uid="uid://c01hxlb0fo8hr" path="res://graphics/pokemon/swampert/mega/front.png" id="6_jd7pu"]
+[ext_resource type="Texture2D" uid="uid://dov1pywx8ngso" path="res://graphics/pokemon/swampert/mega/front_shiny.png" id="7_b2a78"]
+[ext_resource type="Texture2D" uid="uid://llalrexhvrxl" path="res://graphics/pokemon/swampert/mega/icon.png" id="8_44fi2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1puh2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_a68hy"]
+
+[sub_resource type="Resource" id="Resource_crdw5"]
+script = ExtResource("5_7slml")
+metodo = 14
+especieDestino = 929
+item = 315
+
+[sub_resource type="Resource" id="Resource_nb0xv"]
+script = ExtResource("5_7slml")
+metodo = 5
+especieDestino = 260
+
+[sub_resource type="Resource" id="Resource_f3x57"]
+script = ExtResource("5_7slml")
+metodo = 7
+especieDestino = 260
+
+[sub_resource type="Resource" id="Resource_ips44"]
+script = ExtResource("9_1puh2")
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_8ott0"]
+script = ExtResource("9_1puh2")
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_0e0t1"]
+script = ExtResource("9_1puh2")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_ljevb"]
+script = ExtResource("9_1puh2")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_nc38w"]
+script = ExtResource("9_1puh2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_q7hlt"]
+script = ExtResource("9_1puh2")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_wh01f"]
+script = ExtResource("9_1puh2")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_msqnv"]
+script = ExtResource("9_1puh2")
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_s1va3"]
+script = ExtResource("9_1puh2")
+nivel = 9
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_6umnq"]
+script = ExtResource("9_1puh2")
+nivel = 12
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_y626b"]
+script = ExtResource("9_1puh2")
+nivel = 15
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_hpd36"]
+script = ExtResource("9_1puh2")
+nivel = 20
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_dt3k2"]
+script = ExtResource("9_1puh2")
+nivel = 25
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_yavbd"]
+script = ExtResource("9_1puh2")
+nivel = 30
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3we1i"]
+script = ExtResource("9_1puh2")
+nivel = 35
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_c4yir"]
+script = ExtResource("9_1puh2")
+nivel = 42
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_6o07h"]
+script = ExtResource("9_1puh2")
+nivel = 49
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_54oee"]
+script = ExtResource("9_1puh2")
+nivel = 56
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_lkstt"]
+script = ExtResource("9_1puh2")
+nivel = 63
+moveID = 56
+
+[resource]
+script = ExtResource("10_a68hy")
+id = 929
+baseHP = 100
+baseAttack = 150
+baseDefense = 110
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 110
+types = Array[int]([12, 5])
+catchRate = 45
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([33, 33, 33])
+categoryName = "Mud Fish"
+speciesName = "Swampert"
+cryID = ExtResource("3_v348b")
+natDexNum = 260
+height = 1.9
+weight = 102.0
+description = "When it Mega Evolves, the strength that it
+needs to act in the water is increased.
+It can use its tenacious power
+both on land and in the water."
+bodyColor = 1
+frontNormal = ExtResource("6_jd7pu")
+frontShiny = ExtResource("7_b2a78")
+backNormal = ExtResource("1_vg1cb")
+backShiny = ExtResource("2_pdt3k")
+icon = ExtResource("8_44fi2")
+frontPicYOffset = 6
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_1puh2")]([SubResource("Resource_ips44"), SubResource("Resource_8ott0"), SubResource("Resource_0e0t1"), SubResource("Resource_ljevb"), SubResource("Resource_nc38w"), SubResource("Resource_q7hlt"), SubResource("Resource_wh01f"), SubResource("Resource_msqnv"), SubResource("Resource_s1va3"), SubResource("Resource_6umnq"), SubResource("Resource_y626b"), SubResource("Resource_hpd36"), SubResource("Resource_dt3k2"), SubResource("Resource_yavbd"), SubResource("Resource_3we1i"), SubResource("Resource_c4yir"), SubResource("Resource_6o07h"), SubResource("Resource_54oee"), SubResource("Resource_lkstt")])
+formSpeciesIDTable = Array[int]([260, 929])
+formChangeTable = Array[ExtResource("5_7slml")]([SubResource("Resource_crdw5"), SubResource("Resource_nb0xv"), SubResource("Resource_f3x57")])
+isMegaEvolution = true

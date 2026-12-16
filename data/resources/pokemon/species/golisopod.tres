@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b80lq8bvne8ur"]
+
+[ext_resource type="Texture2D" uid="uid://fa7v3vs3jsnn" path="res://graphics/pokemon/golisopod/back.png" id="1_v1ega"]
+[ext_resource type="Texture2D" uid="uid://bd8rwu1alo1w6" path="res://graphics/pokemon/golisopod/back_shiny.png" id="2_dnvv1"]
+[ext_resource type="AudioStream" uid="uid://bx0f8x2nc3xwt" path="res://sfx/se/cries/golisopod.wav" id="3_lb5q5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0a11y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_axkx1"]
+[ext_resource type="Texture2D" uid="uid://dxn4cmpl68waf" path="res://graphics/pokemon/golisopod/front.png" id="6_uk2q1"]
+[ext_resource type="Texture2D" uid="uid://cj5ec82hdvpap" path="res://graphics/pokemon/golisopod/front_shiny.png" id="7_fqoi4"]
+[ext_resource type="Texture2D" uid="uid://bu7bmfkivcjcm" path="res://graphics/pokemon/golisopod/icon.png" id="8_prhb7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_an57g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oi21v"]
+
+[sub_resource type="Resource" id="Resource_ovjf1"]
+script = ExtResource("5_axkx1")
+metodo = 14
+especieDestino = 1564
+item = 868
+
+[sub_resource type="Resource" id="Resource_u81q4"]
+script = ExtResource("5_axkx1")
+metodo = 5
+especieDestino = 768
+
+[sub_resource type="Resource" id="Resource_gxc2u"]
+script = ExtResource("5_axkx1")
+metodo = 7
+especieDestino = 768
+
+[sub_resource type="Resource" id="Resource_s2376"]
+script = ExtResource("9_an57g")
+nivel = 0
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_8q7xn"]
+script = ExtResource("9_an57g")
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_eqfna"]
+script = ExtResource("9_an57g")
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_u0jfi"]
+script = ExtResource("9_an57g")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_mfkv0"]
+script = ExtResource("9_an57g")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_2pk61"]
+script = ExtResource("9_an57g")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_0pauh"]
+script = ExtResource("9_an57g")
+nivel = 4
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_oeifm"]
+script = ExtResource("9_an57g")
+nivel = 8
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_08j8u"]
+script = ExtResource("9_an57g")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_up7k8"]
+script = ExtResource("9_an57g")
+nivel = 16
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_87o1r"]
+script = ExtResource("9_an57g")
+nivel = 20
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_wjfux"]
+script = ExtResource("9_an57g")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_yklle"]
+script = ExtResource("9_an57g")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_70qho"]
+script = ExtResource("9_an57g")
+nivel = 32
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_2mhso"]
+script = ExtResource("9_an57g")
+nivel = 36
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_4uj55"]
+script = ExtResource("9_an57g")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_uagta"]
+script = ExtResource("9_an57g")
+nivel = 44
+moveID = 664
+
+[resource]
+script = ExtResource("10_oi21v")
+id = 768
+baseHP = 75
+baseAttack = 125
+baseDefense = 140
+baseSpeed = 40
+baseSpAttack = 60
+baseSpDefense = 90
+types = Array[int]([7, 12])
+catchRate = 45
+expYield = 186
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 9])
+abilities = Array[int]([194, 0, 0])
+categoryName = "Hard Scale"
+speciesName = "Golisopod"
+cryID = ExtResource("3_lb5q5")
+natDexNum = 768
+height = 2.0
+weight = 108.0
+description = "It battles skillfully with its six arms,
+with a flashing slash of its giant sharp
+claws, it cleaves seawater--or even
+air--right in two."
+bodyColor = 7
+frontNormal = ExtResource("6_uk2q1")
+frontShiny = ExtResource("7_fqoi4")
+backNormal = ExtResource("1_v1ega")
+backShiny = ExtResource("2_dnvv1")
+icon = ExtResource("8_prhb7")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_an57g")]([SubResource("Resource_s2376"), SubResource("Resource_8q7xn"), SubResource("Resource_eqfna"), SubResource("Resource_u0jfi"), SubResource("Resource_mfkv0"), SubResource("Resource_2pk61"), SubResource("Resource_0pauh"), SubResource("Resource_oeifm"), SubResource("Resource_08j8u"), SubResource("Resource_up7k8"), SubResource("Resource_87o1r"), SubResource("Resource_wjfux"), SubResource("Resource_yklle"), SubResource("Resource_70qho"), SubResource("Resource_2mhso"), SubResource("Resource_4uj55"), SubResource("Resource_uagta")])
+formSpeciesIDTable = Array[int]([768, 1564])
+formChangeTable = Array[ExtResource("5_axkx1")]([SubResource("Resource_ovjf1"), SubResource("Resource_u81q4"), SubResource("Resource_gxc2u")])

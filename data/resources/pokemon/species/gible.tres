@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmufnkncqk1bn"]
+
+[ext_resource type="Texture2D" uid="uid://ddas35ayrf3fv" path="res://graphics/pokemon/gible/back.png" id="1_xbedg"]
+[ext_resource type="Texture2D" uid="uid://bgfpkckmhsq1m" path="res://graphics/pokemon/gible/back_shiny.png" id="2_leqtf"]
+[ext_resource type="AudioStream" uid="uid://da23cbrabf3ae" path="res://sfx/se/cries/gible.wav" id="3_meii6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yodja"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_u11w7"]
+[ext_resource type="Texture2D" uid="uid://csx8bxyyywict" path="res://graphics/pokemon/gible/front.png" id="6_y1i2o"]
+[ext_resource type="Texture2D" uid="uid://cbaixbf8x3sb2" path="res://graphics/pokemon/gible/front_shiny.png" id="7_1dp2p"]
+[ext_resource type="Texture2D" uid="uid://b210t055gcbkc" path="res://graphics/pokemon/gible/icon.png" id="8_qk5xo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3holy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_a3f0d"]
+
+[sub_resource type="Resource" id="Resource_0ws43"]
+script = ExtResource("4_yodja")
+metodo = 1
+param = 24
+especieDestino = 444
+
+[sub_resource type="Resource" id="Resource_g6pc3"]
+script = ExtResource("9_3holy")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cawbb"]
+script = ExtResource("9_3holy")
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_01c3x"]
+script = ExtResource("9_3holy")
+nivel = 6
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_iasf3"]
+script = ExtResource("9_3holy")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_5vgyd"]
+script = ExtResource("9_3holy")
+nivel = 18
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_70hdw"]
+script = ExtResource("9_3holy")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_3mq4k"]
+script = ExtResource("9_3holy")
+nivel = 30
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_s2rd8"]
+script = ExtResource("9_3holy")
+nivel = 36
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_menyq"]
+script = ExtResource("9_3holy")
+nivel = 42
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_c0tgj"]
+script = ExtResource("9_3holy")
+nivel = 48
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_c76e6"]
+script = ExtResource("9_3holy")
+nivel = 54
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_4cs05"]
+script = ExtResource("9_3holy")
+nivel = 60
+moveID = 407
+
+[resource]
+script = ExtResource("10_a3f0d")
+id = 443
+baseHP = 58
+baseAttack = 70
+baseDefense = 45
+baseSpeed = 42
+baseSpAttack = 40
+baseSpDefense = 45
+types = Array[int]([17, 5])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([8, 0, 24])
+categoryName = "Land Shark"
+speciesName = "Gible"
+cryID = ExtResource("3_meii6")
+natDexNum = 443
+height = 0.7
+weight = 20.5
+description = "It nests in horizontal holes warmed by
+geothermal heat. Foes who stray too
+close can expect to be pounced on
+and bitten."
+bodyColor = 1
+frontNormal = ExtResource("6_y1i2o")
+frontShiny = ExtResource("7_1dp2p")
+backNormal = ExtResource("1_xbedg")
+backShiny = ExtResource("2_leqtf")
+icon = ExtResource("8_qk5xo")
+frontPicYOffset = 9
+backPicYOffset = 9
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_3holy")]([SubResource("Resource_g6pc3"), SubResource("Resource_cawbb"), SubResource("Resource_01c3x"), SubResource("Resource_iasf3"), SubResource("Resource_5vgyd"), SubResource("Resource_70hdw"), SubResource("Resource_3mq4k"), SubResource("Resource_s2rd8"), SubResource("Resource_menyq"), SubResource("Resource_c0tgj"), SubResource("Resource_c76e6"), SubResource("Resource_4cs05")])
+evolutions = Array[ExtResource("4_yodja")]([SubResource("Resource_0ws43")])

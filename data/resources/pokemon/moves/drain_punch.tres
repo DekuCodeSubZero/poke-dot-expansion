@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://hlsqvo8tnh8c"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3aeyg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_05ox4"]
+
+[sub_resource type="Resource" id="Resource_3ymqu"]
+script = ExtResource("1_3aeyg")
+moveEffect = 10
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_05ox4")
+id = 409
+moveName = "Drain Punch"
+description = "A punch that drains
+half the damage inflicted."
+type = 2
+power = 75
+pp = 10
+makesContact = true
+punchingMove = true
+healingMove = true
+additionalEffects = Array[ExtResource("1_3aeyg")]([SubResource("Resource_3ymqu")])

@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgkhps4wd830u"]
+
+[ext_resource type="Texture2D" uid="uid://dtacxorcb0kon" path="res://graphics/pokemon/rabsca/back.png" id="1_yob3w"]
+[ext_resource type="Texture2D" uid="uid://rdgycixbj587" path="res://graphics/pokemon/rabsca/back_shiny.png" id="2_dsme6"]
+[ext_resource type="AudioStream" uid="uid://b4ghj5kasnrof" path="res://sfx/se/cries/rabsca.wav" id="3_tw2fi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4t4at"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xj4a1"]
+[ext_resource type="Texture2D" uid="uid://b4dtwrfulxqit" path="res://graphics/pokemon/rabsca/front.png" id="6_nefjx"]
+[ext_resource type="Texture2D" uid="uid://cjm8xu7ewsb1i" path="res://graphics/pokemon/rabsca/front_shiny.png" id="7_bf44t"]
+[ext_resource type="Texture2D" uid="uid://jmgh4ns2ii6e" path="res://graphics/pokemon/rabsca/icon.png" id="8_xkoqu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_o0o8q"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x0lvy"]
+
+[sub_resource type="Resource" id="Resource_1lb51"]
+script = ExtResource("9_o0o8q")
+nivel = 0
+moveID = 791
+
+[sub_resource type="Resource" id="Resource_y6u4w"]
+script = ExtResource("9_o0o8q")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_cnpav"]
+script = ExtResource("9_o0o8q")
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_2lilj"]
+script = ExtResource("9_o0o8q")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_fokyo"]
+script = ExtResource("9_o0o8q")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_qalah"]
+script = ExtResource("9_o0o8q")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_frcfl"]
+script = ExtResource("9_o0o8q")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_78i8e"]
+script = ExtResource("9_o0o8q")
+nivel = 7
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_d26oc"]
+script = ExtResource("9_o0o8q")
+nivel = 11
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_5uot7"]
+script = ExtResource("9_o0o8q")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_th8cj"]
+script = ExtResource("9_o0o8q")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_7h7fa"]
+script = ExtResource("9_o0o8q")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_oba13"]
+script = ExtResource("9_o0o8q")
+nivel = 29
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_r05tk"]
+script = ExtResource("9_o0o8q")
+nivel = 35
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_y3p1j"]
+script = ExtResource("9_o0o8q")
+nivel = 40
+moveID = 646
+
+[sub_resource type="Resource" id="Resource_wh7w0"]
+script = ExtResource("9_o0o8q")
+nivel = 40
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_2kyfi"]
+script = ExtResource("9_o0o8q")
+nivel = 40
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_vhbtu"]
+script = ExtResource("9_o0o8q")
+nivel = 45
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_ayuat"]
+script = ExtResource("9_o0o8q")
+nivel = 50
+moveID = 94
+
+[resource]
+script = ExtResource("10_x0lvy")
+id = 1342
+baseHP = 75
+baseAttack = 50
+baseDefense = 85
+baseSpeed = 45
+baseSpAttack = 115
+baseSpDefense = 100
+types = Array[int]([7, 15])
+catchRate = 45
+expYield = 165
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([28, 0, 140])
+categoryName = "Rolling"
+speciesName = "Rabsca"
+cryID = ExtResource("3_tw2fi")
+natDexNum = 1342
+height = 0.3
+weight = 3.5
+description = "The body that supports the ball
+barely moves. Therefore, it is thought
+that the true body of this Pokémon
+is actually inside the ball."
+bodyColor = 3
+frontNormal = ExtResource("6_nefjx")
+frontShiny = ExtResource("7_bf44t")
+backNormal = ExtResource("1_yob3w")
+backShiny = ExtResource("2_dsme6")
+icon = ExtResource("8_xkoqu")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_o0o8q")]([SubResource("Resource_1lb51"), SubResource("Resource_y6u4w"), SubResource("Resource_cnpav"), SubResource("Resource_2lilj"), SubResource("Resource_fokyo"), SubResource("Resource_qalah"), SubResource("Resource_frcfl"), SubResource("Resource_78i8e"), SubResource("Resource_d26oc"), SubResource("Resource_5uot7"), SubResource("Resource_th8cj"), SubResource("Resource_7h7fa"), SubResource("Resource_oba13"), SubResource("Resource_r05tk"), SubResource("Resource_y3p1j"), SubResource("Resource_wh7w0"), SubResource("Resource_2kyfi"), SubResource("Resource_vhbtu"), SubResource("Resource_ayuat")])

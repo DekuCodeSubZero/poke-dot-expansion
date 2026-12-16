@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://di4kmt44x41u5"]
+
+[ext_resource type="Texture2D" uid="uid://bysci7cxutknn" path="res://graphics/pokemon/metang/back.png" id="1_6tlae"]
+[ext_resource type="Texture2D" uid="uid://b0thv7h12f32u" path="res://graphics/pokemon/metang/back_shiny.png" id="2_m2aqc"]
+[ext_resource type="AudioStream" uid="uid://b0wshjsilfvmj" path="res://sfx/se/cries/metang.wav" id="3_v1tov"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hn1q4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ohh0l"]
+[ext_resource type="Texture2D" uid="uid://bcptloqrlu1r4" path="res://graphics/pokemon/metang/front.png" id="6_wfopo"]
+[ext_resource type="Texture2D" uid="uid://bo1klxjuhxr88" path="res://graphics/pokemon/metang/front_shiny.png" id="7_kcjxy"]
+[ext_resource type="Texture2D" uid="uid://bnnsyyr266hku" path="res://graphics/pokemon/metang/icon.png" id="8_d8ow6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3fqok"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g33kc"]
+
+[sub_resource type="Resource" id="Resource_wruja"]
+script = ExtResource("4_hn1q4")
+metodo = 1
+param = 45
+especieDestino = 376
+
+[sub_resource type="Resource" id="Resource_j1ptm"]
+script = ExtResource("9_3fqok")
+nivel = 0
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_kvu77"]
+script = ExtResource("9_3fqok")
+nivel = 0
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_cd2fb"]
+script = ExtResource("9_3fqok")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tmn7k"]
+script = ExtResource("9_3fqok")
+moveID = 418
+
+[sub_resource type="Resource" id="Resource_fb47t"]
+script = ExtResource("9_3fqok")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_o68yb"]
+script = ExtResource("9_3fqok")
+nivel = 6
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_hhlwx"]
+script = ExtResource("9_3fqok")
+nivel = 12
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_pmgvg"]
+script = ExtResource("9_3fqok")
+nivel = 18
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_mai6d"]
+script = ExtResource("9_3fqok")
+nivel = 26
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_h4j2v"]
+script = ExtResource("9_3fqok")
+nivel = 34
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_jngyp"]
+script = ExtResource("9_3fqok")
+nivel = 42
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_b00bq"]
+script = ExtResource("9_3fqok")
+nivel = 50
+moveID = 309
+
+[sub_resource type="Resource" id="Resource_w1o3c"]
+script = ExtResource("9_3fqok")
+nivel = 58
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_d6pjo"]
+script = ExtResource("9_3fqok")
+nivel = 66
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_lmnss"]
+script = ExtResource("9_3fqok")
+nivel = 74
+moveID = 63
+
+[resource]
+script = ExtResource("10_g33kc")
+id = 375
+baseHP = 60
+baseAttack = 75
+baseDefense = 100
+baseSpeed = 50
+baseSpAttack = 55
+baseSpDefense = 80
+types = Array[int]([9, 15])
+catchRate = 3
+evYieldDefense = 2
+itemRare = 441
+genderRatio = 255
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([29, 0, 135])
+categoryName = "Iron Claw"
+speciesName = "Metang"
+cryID = ExtResource("3_v1tov")
+natDexNum = 375
+height = 1.2
+weight = 202.5
+description = "The claws tipping its arms pack the
+destructive power to tear through thick
+iron sheets as if they were silk. It flies
+at over 60 miles per hour."
+bodyColor = 1
+frontNormal = ExtResource("6_wfopo")
+frontShiny = ExtResource("7_kcjxy")
+backNormal = ExtResource("1_6tlae")
+backShiny = ExtResource("2_m2aqc")
+icon = ExtResource("8_d8ow6")
+levelUpLearnset = Array[ExtResource("9_3fqok")]([SubResource("Resource_j1ptm"), SubResource("Resource_kvu77"), SubResource("Resource_cd2fb"), SubResource("Resource_tmn7k"), SubResource("Resource_fb47t"), SubResource("Resource_o68yb"), SubResource("Resource_hhlwx"), SubResource("Resource_pmgvg"), SubResource("Resource_mai6d"), SubResource("Resource_h4j2v"), SubResource("Resource_jngyp"), SubResource("Resource_b00bq"), SubResource("Resource_w1o3c"), SubResource("Resource_d6pjo"), SubResource("Resource_lmnss")])
+evolutions = Array[ExtResource("4_hn1q4")]([SubResource("Resource_wruja")])

@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cskm48yig31k8"]
+
+[ext_resource type="Texture2D" uid="uid://dip6tnnbkvmcq" path="res://graphics/pokemon/fennekin/back.png" id="1_t86pa"]
+[ext_resource type="Texture2D" uid="uid://7y1153tltlqg" path="res://graphics/pokemon/fennekin/back_shiny.png" id="2_uyqv3"]
+[ext_resource type="AudioStream" uid="uid://bqcns47351qdj" path="res://sfx/se/cries/fennekin.wav" id="3_7hhmx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jvgn1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_euma3"]
+[ext_resource type="Texture2D" uid="uid://dphnhwpel4iw6" path="res://graphics/pokemon/fennekin/front.png" id="6_ec0v4"]
+[ext_resource type="Texture2D" uid="uid://87gi1akoqp12" path="res://graphics/pokemon/fennekin/front_shiny.png" id="7_wn38w"]
+[ext_resource type="Texture2D" uid="uid://171txt06vyos" path="res://graphics/pokemon/fennekin/icon.png" id="8_nnr3t"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cuy35"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nlcps"]
+
+[sub_resource type="Resource" id="Resource_1act1"]
+script = ExtResource("4_jvgn1")
+metodo = 1
+param = 16
+especieDestino = 654
+
+[sub_resource type="Resource" id="Resource_815vw"]
+script = ExtResource("9_cuy35")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_1bs8h"]
+script = ExtResource("9_cuy35")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_opae7"]
+script = ExtResource("9_cuy35")
+nivel = 5
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_sh02e"]
+script = ExtResource("9_cuy35")
+nivel = 11
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_vyc3h"]
+script = ExtResource("9_cuy35")
+nivel = 14
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_5bdw2"]
+script = ExtResource("9_cuy35")
+nivel = 17
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_7yk5k"]
+script = ExtResource("9_cuy35")
+nivel = 20
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_ybbfm"]
+script = ExtResource("9_cuy35")
+nivel = 25
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_hyhy7"]
+script = ExtResource("9_cuy35")
+nivel = 31
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_uqcgh"]
+script = ExtResource("9_cuy35")
+nivel = 35
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_cx8d3"]
+script = ExtResource("9_cuy35")
+nivel = 38
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_l3u12"]
+script = ExtResource("9_cuy35")
+nivel = 41
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_kemov"]
+script = ExtResource("9_cuy35")
+nivel = 43
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_ebeo7"]
+script = ExtResource("9_cuy35")
+nivel = 48
+moveID = 126
+
+[resource]
+script = ExtResource("10_nlcps")
+id = 653
+baseHP = 40
+baseAttack = 45
+baseDefense = 40
+baseSpeed = 60
+baseSpAttack = 62
+baseSpDefense = 60
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 61
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 170])
+categoryName = "Fox"
+speciesName = "Fennekin"
+cryID = ExtResource("3_7hhmx")
+natDexNum = 653
+height = 0.4
+weight = 9.4
+description = "As it walks, it munches on a twig to fill
+itself with energy in place of a snack.
+It intimidates opponents by puffing hot
+air out of its roomy ears."
+frontNormal = ExtResource("6_ec0v4")
+frontShiny = ExtResource("7_wn38w")
+backNormal = ExtResource("1_t86pa")
+backShiny = ExtResource("2_uyqv3")
+icon = ExtResource("8_nnr3t")
+frontPicYOffset = 10
+backPicYOffset = 8
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_cuy35")]([SubResource("Resource_815vw"), SubResource("Resource_1bs8h"), SubResource("Resource_opae7"), SubResource("Resource_sh02e"), SubResource("Resource_vyc3h"), SubResource("Resource_5bdw2"), SubResource("Resource_7yk5k"), SubResource("Resource_ybbfm"), SubResource("Resource_hyhy7"), SubResource("Resource_uqcgh"), SubResource("Resource_cx8d3"), SubResource("Resource_l3u12"), SubResource("Resource_kemov"), SubResource("Resource_ebeo7")])
+evolutions = Array[ExtResource("4_jvgn1")]([SubResource("Resource_1act1")])

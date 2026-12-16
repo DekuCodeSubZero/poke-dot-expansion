@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://duqpdc2hoayg5"]
+
+[ext_resource type="Texture2D" uid="uid://bg6t168d0pevs" path="res://graphics/pokemon/jigglypuff/back.png" id="1_eys1n"]
+[ext_resource type="Texture2D" uid="uid://bv2qwdrv0yskt" path="res://graphics/pokemon/jigglypuff/back_shiny.png" id="2_eky3f"]
+[ext_resource type="AudioStream" uid="uid://b0nt0pu2jar7n" path="res://sfx/se/cries/jigglypuff.wav" id="3_dgjo4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aedy0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_g24yd"]
+[ext_resource type="Texture2D" uid="uid://c4ffhor2y5q3n" path="res://graphics/pokemon/jigglypuff/front.png" id="6_50dp0"]
+[ext_resource type="Texture2D" uid="uid://bbb1c0f4ug4jy" path="res://graphics/pokemon/jigglypuff/front_shiny.png" id="7_gfffp"]
+[ext_resource type="Texture2D" uid="uid://dcq2hlti3n0l7" path="res://graphics/pokemon/jigglypuff/icon.png" id="8_70ljl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fuo3o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qp0mk"]
+
+[sub_resource type="Resource" id="Resource_one8r"]
+script = ExtResource("4_aedy0")
+metodo = 3
+param = 217
+especieDestino = 40
+
+[sub_resource type="Resource" id="Resource_fjfm5"]
+script = ExtResource("9_fuo3o")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_aibh7"]
+script = ExtResource("9_fuo3o")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_fieon"]
+script = ExtResource("9_fuo3o")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_v1gih"]
+script = ExtResource("9_fuo3o")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_a5wth"]
+script = ExtResource("9_fuo3o")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_rkjup"]
+script = ExtResource("9_fuo3o")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_niial"]
+script = ExtResource("9_fuo3o")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_6ey4l"]
+script = ExtResource("9_fuo3o")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_26xlh"]
+script = ExtResource("9_fuo3o")
+nivel = 4
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_itlc5"]
+script = ExtResource("9_fuo3o")
+nivel = 8
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_mnr1f"]
+script = ExtResource("9_fuo3o")
+nivel = 12
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_y6o6l"]
+script = ExtResource("9_fuo3o")
+nivel = 12
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_i5yss"]
+script = ExtResource("9_fuo3o")
+nivel = 12
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_u75s4"]
+script = ExtResource("9_fuo3o")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_jvhmx"]
+script = ExtResource("9_fuo3o")
+nivel = 20
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_tqd0b"]
+script = ExtResource("9_fuo3o")
+nivel = 24
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_4d3oe"]
+script = ExtResource("9_fuo3o")
+nivel = 28
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_ovbag"]
+script = ExtResource("9_fuo3o")
+nivel = 32
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_erdo7"]
+script = ExtResource("9_fuo3o")
+nivel = 36
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_i8m20"]
+script = ExtResource("9_fuo3o")
+nivel = 44
+moveID = 38
+
+[resource]
+script = ExtResource("10_qp0mk")
+id = 39
+baseHP = 115
+baseAttack = 45
+baseDefense = 20
+baseSpeed = 20
+baseSpDefense = 25
+types = Array[int]([0, 0])
+catchRate = 170
+evYieldHP = 2
+itemRare = 217
+genderRatio = 191
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([56, 172, 132])
+categoryName = "Balloon"
+speciesName = "Jigglypuff"
+cryID = ExtResource("3_dgjo4")
+natDexNum = 39
+height = 0.5
+weight = 5.5
+description = "Nothing can avoid falling asleep hearing a
+Jigglypuff's song. The sound waves of its
+singing voice match the brain waves of
+someone in a deep sleep."
+bodyColor = 9
+frontNormal = ExtResource("6_50dp0")
+frontShiny = ExtResource("7_gfffp")
+backNormal = ExtResource("1_eys1n")
+backShiny = ExtResource("2_eky3f")
+icon = ExtResource("8_70ljl")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_fuo3o")]([SubResource("Resource_fjfm5"), SubResource("Resource_aibh7"), SubResource("Resource_fieon"), SubResource("Resource_v1gih"), SubResource("Resource_a5wth"), SubResource("Resource_rkjup"), SubResource("Resource_niial"), SubResource("Resource_6ey4l"), SubResource("Resource_26xlh"), SubResource("Resource_itlc5"), SubResource("Resource_mnr1f"), SubResource("Resource_y6o6l"), SubResource("Resource_i5yss"), SubResource("Resource_u75s4"), SubResource("Resource_jvhmx"), SubResource("Resource_tqd0b"), SubResource("Resource_4d3oe"), SubResource("Resource_ovbag"), SubResource("Resource_erdo7"), SubResource("Resource_i8m20")])
+evolutions = Array[ExtResource("4_aedy0")]([SubResource("Resource_one8r")])

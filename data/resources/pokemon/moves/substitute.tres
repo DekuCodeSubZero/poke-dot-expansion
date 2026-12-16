@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://de5yfijjf7odd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_v8p4m"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_tb5k2"]
+
+[sub_resource type="Resource" id="Resource_hivsv"]
+script = ExtResource("1_v8p4m")
+moveEffect = 76
+porcentaje = 25
+
+[resource]
+script = ExtResource("2_tb5k2")
+id = 164
+moveName = "Substitute"
+description = "Creates a decoy using 1/4
+of the user's maximum HP."
+effect = 29
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+skyBattleBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_v8p4m")]([SubResource("Resource_hivsv")])

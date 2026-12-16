@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c7ud4jp6ja37o"]
+
+[ext_resource type="Texture2D" uid="uid://bws36ty2oiiss" path="res://graphics/pokemon/tornadus/therian/back.png" id="1_pxgu0"]
+[ext_resource type="Texture2D" uid="uid://bok2ttlcs56h6" path="res://graphics/pokemon/tornadus/therian/back_shiny.png" id="2_nggq8"]
+[ext_resource type="AudioStream" uid="uid://bdvagpynlok60" path="res://sfx/se/cries/tornadus_therian.wav" id="3_oqm3r"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_phisn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_my8ud"]
+[ext_resource type="Texture2D" uid="uid://djw7e04ig1u7v" path="res://graphics/pokemon/tornadus/therian/front.png" id="6_mrvbu"]
+[ext_resource type="Texture2D" uid="uid://dtojg4enjcoge" path="res://graphics/pokemon/tornadus/therian/front_shiny.png" id="7_poebl"]
+[ext_resource type="Texture2D" uid="uid://brn66nnxkny0b" path="res://graphics/pokemon/tornadus/therian/icon.png" id="8_wd2qj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qhh62"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gho73"]
+
+[sub_resource type="Resource" id="Resource_xp02e"]
+script = ExtResource("5_my8ud")
+metodo = 2
+especieDestino = 1100
+item = 696
+
+[sub_resource type="Resource" id="Resource_s6fha"]
+script = ExtResource("5_my8ud")
+metodo = 2
+especieDestino = 641
+item = 696
+
+[sub_resource type="Resource" id="Resource_rbvwo"]
+script = ExtResource("9_qhh62")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_d1smo"]
+script = ExtResource("9_qhh62")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7cofw"]
+script = ExtResource("9_qhh62")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_frdj0"]
+script = ExtResource("9_qhh62")
+nivel = 10
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_beyy8"]
+script = ExtResource("9_qhh62")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_b25j5"]
+script = ExtResource("9_qhh62")
+nivel = 20
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_i1eti"]
+script = ExtResource("9_qhh62")
+nivel = 25
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_xpwp5"]
+script = ExtResource("9_qhh62")
+nivel = 30
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_pqqdr"]
+script = ExtResource("9_qhh62")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_24lnd"]
+script = ExtResource("9_qhh62")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_v8rix"]
+script = ExtResource("9_qhh62")
+nivel = 45
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_sw3h4"]
+script = ExtResource("9_qhh62")
+nivel = 50
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_rfji6"]
+script = ExtResource("9_qhh62")
+nivel = 55
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_n7lp3"]
+script = ExtResource("9_qhh62")
+nivel = 60
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_ctl7v"]
+script = ExtResource("9_qhh62")
+nivel = 65
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_5vlr2"]
+script = ExtResource("9_qhh62")
+nivel = 70
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_muxy2"]
+script = ExtResource("9_qhh62")
+nivel = 77
+moveID = 774
+
+[resource]
+script = ExtResource("10_gho73")
+id = 1100
+baseHP = 79
+baseAttack = 100
+baseDefense = 80
+baseSpeed = 121
+baseSpAttack = 110
+baseSpDefense = 90
+types = Array[int]([3, 3])
+catchRate = 3
+evYieldAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([144, 0, 144])
+categoryName = "Cyclone"
+speciesName = "Tornadus"
+cryID = ExtResource("3_oqm3r")
+natDexNum = 641
+height = 1.4
+weight = 63.0
+description = "An example of what is known as a
+“form change”. Tornadus has been
+sighted crossing the ocean while in this
+form."
+bodyColor = 3
+frontNormal = ExtResource("6_mrvbu")
+frontShiny = ExtResource("7_poebl")
+backNormal = ExtResource("1_pxgu0")
+backShiny = ExtResource("2_nggq8")
+icon = ExtResource("8_wd2qj")
+levelUpLearnset = Array[ExtResource("9_qhh62")]([SubResource("Resource_rbvwo"), SubResource("Resource_d1smo"), SubResource("Resource_7cofw"), SubResource("Resource_frdj0"), SubResource("Resource_beyy8"), SubResource("Resource_b25j5"), SubResource("Resource_i1eti"), SubResource("Resource_xpwp5"), SubResource("Resource_pqqdr"), SubResource("Resource_24lnd"), SubResource("Resource_v8rix"), SubResource("Resource_sw3h4"), SubResource("Resource_rfji6"), SubResource("Resource_n7lp3"), SubResource("Resource_ctl7v"), SubResource("Resource_5vlr2"), SubResource("Resource_muxy2")])
+formSpeciesIDTable = Array[int]([641, 1100])
+formChangeTable = Array[ExtResource("5_my8ud")]([SubResource("Resource_xp02e"), SubResource("Resource_s6fha")])
+isSubLegendary = true

@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsw62onvqmacs"]
+
+[ext_resource type="Texture2D" uid="uid://bmfc4higrbfo4" path="res://graphics/pokemon/kabutops/back.png" id="1_n7bj7"]
+[ext_resource type="Texture2D" uid="uid://cblblhxd4bsb6" path="res://graphics/pokemon/kabutops/back_shiny.png" id="2_as6uh"]
+[ext_resource type="AudioStream" uid="uid://bx5wk44utlrrm" path="res://sfx/se/cries/kabutops.wav" id="3_ixqyl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vra53"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c41mo"]
+[ext_resource type="Texture2D" uid="uid://cg1pql4hbjvn0" path="res://graphics/pokemon/kabutops/front.png" id="6_wihhx"]
+[ext_resource type="Texture2D" uid="uid://bwqficshrmfed" path="res://graphics/pokemon/kabutops/front_shiny.png" id="7_waptm"]
+[ext_resource type="Texture2D" uid="uid://byaqh04igqa1r" path="res://graphics/pokemon/kabutops/icon.png" id="8_abhht"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jks52"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v7up8"]
+
+[sub_resource type="Resource" id="Resource_4iwmg"]
+script = ExtResource("9_jks52")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_gjt6j"]
+script = ExtResource("9_jks52")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_cd32o"]
+script = ExtResource("9_jks52")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_odx12"]
+script = ExtResource("9_jks52")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_3gs6s"]
+script = ExtResource("9_jks52")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_87wqf"]
+script = ExtResource("9_jks52")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_k7wkh"]
+script = ExtResource("9_jks52")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_saf7t"]
+script = ExtResource("9_jks52")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_qj2yo"]
+script = ExtResource("9_jks52")
+nivel = 15
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_2qwbq"]
+script = ExtResource("9_jks52")
+nivel = 20
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_nublc"]
+script = ExtResource("9_jks52")
+nivel = 25
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_5rbkf"]
+script = ExtResource("9_jks52")
+nivel = 30
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_7dklo"]
+script = ExtResource("9_jks52")
+nivel = 35
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_spbnn"]
+script = ExtResource("9_jks52")
+nivel = 43
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_7xj71"]
+script = ExtResource("9_jks52")
+nivel = 49
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_k16q6"]
+script = ExtResource("9_jks52")
+nivel = 56
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_sygwt"]
+script = ExtResource("9_jks52")
+nivel = 63
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_434gy"]
+script = ExtResource("9_jks52")
+nivel = 70
+moveID = 444
+
+[resource]
+script = ExtResource("10_v7up8")
+id = 141
+baseHP = 60
+baseAttack = 115
+baseDefense = 105
+baseSpeed = 80
+baseSpDefense = 70
+types = Array[int]([6, 12])
+catchRate = 45
+expYield = 173
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([33, 4, 133])
+categoryName = "Shellfish"
+speciesName = "Kabutops"
+cryID = ExtResource("3_ixqyl")
+natDexNum = 141
+height = 1.3
+weight = 40.5
+description = "Kabutops once swam underwater to hunt 
+for prey. It was apparently evolving from
+being a water dweller to living on land as
+evident from changes in its gills and legs."
+bodyColor = 5
+frontNormal = ExtResource("6_wihhx")
+frontShiny = ExtResource("7_waptm")
+backNormal = ExtResource("1_n7bj7")
+backShiny = ExtResource("2_as6uh")
+icon = ExtResource("8_abhht")
+levelUpLearnset = Array[ExtResource("9_jks52")]([SubResource("Resource_4iwmg"), SubResource("Resource_gjt6j"), SubResource("Resource_cd32o"), SubResource("Resource_odx12"), SubResource("Resource_3gs6s"), SubResource("Resource_87wqf"), SubResource("Resource_k7wkh"), SubResource("Resource_saf7t"), SubResource("Resource_qj2yo"), SubResource("Resource_2qwbq"), SubResource("Resource_nublc"), SubResource("Resource_5rbkf"), SubResource("Resource_7dklo"), SubResource("Resource_spbnn"), SubResource("Resource_7xj71"), SubResource("Resource_k16q6"), SubResource("Resource_sygwt"), SubResource("Resource_434gy")])

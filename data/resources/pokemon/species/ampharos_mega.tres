@@ -1,0 +1,157 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dn10lb1uge2lx"]
+
+[ext_resource type="Texture2D" uid="uid://bhebqehuneikv" path="res://graphics/pokemon/ampharos/mega/back.png" id="1_lapn0"]
+[ext_resource type="Texture2D" uid="uid://dkjvj6prg783m" path="res://graphics/pokemon/ampharos/mega/back_shiny.png" id="2_wirsr"]
+[ext_resource type="AudioStream" uid="uid://l1ix7mkuus6t" path="res://sfx/se/cries/ampharos_mega.wav" id="3_7dhvm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mnv1h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y2433"]
+[ext_resource type="Texture2D" uid="uid://b4qhusl74lmj6" path="res://graphics/pokemon/ampharos/mega/front.png" id="6_nbhun"]
+[ext_resource type="Texture2D" uid="uid://43ocjin45v0d" path="res://graphics/pokemon/ampharos/mega/front_shiny.png" id="7_2hijj"]
+[ext_resource type="Texture2D" uid="uid://bb3lfqx5qx0e5" path="res://graphics/pokemon/ampharos/mega/icon.png" id="8_kro4g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ua0ie"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jcp8t"]
+
+[sub_resource type="Resource" id="Resource_atsqd"]
+script = ExtResource("5_y2433")
+metodo = 14
+especieDestino = 921
+item = 307
+
+[sub_resource type="Resource" id="Resource_an1uy"]
+script = ExtResource("5_y2433")
+metodo = 5
+especieDestino = 181
+
+[sub_resource type="Resource" id="Resource_g42jp"]
+script = ExtResource("5_y2433")
+metodo = 7
+especieDestino = 181
+
+[sub_resource type="Resource" id="Resource_5d1nb"]
+script = ExtResource("9_ua0ie")
+nivel = 0
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_hq5we"]
+script = ExtResource("9_ua0ie")
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_l3lxn"]
+script = ExtResource("9_ua0ie")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_l63dl"]
+script = ExtResource("9_ua0ie")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_8ant6"]
+script = ExtResource("9_ua0ie")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_tnrkp"]
+script = ExtResource("9_ua0ie")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_63bm0"]
+script = ExtResource("9_ua0ie")
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_7umhu"]
+script = ExtResource("9_ua0ie")
+moveID = 602
+
+[sub_resource type="Resource" id="Resource_qn2qm"]
+script = ExtResource("9_ua0ie")
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_xy0ym"]
+script = ExtResource("9_ua0ie")
+nivel = 11
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_b7qlc"]
+script = ExtResource("9_ua0ie")
+nivel = 16
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_536oq"]
+script = ExtResource("9_ua0ie")
+nivel = 20
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_thfjy"]
+script = ExtResource("9_ua0ie")
+nivel = 25
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_4f4ho"]
+script = ExtResource("9_ua0ie")
+nivel = 29
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_xsxss"]
+script = ExtResource("9_ua0ie")
+nivel = 35
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_vrm3a"]
+script = ExtResource("9_ua0ie")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_pmg8h"]
+script = ExtResource("9_ua0ie")
+nivel = 46
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_rnsyl"]
+script = ExtResource("9_ua0ie")
+nivel = 51
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_jvqmj"]
+script = ExtResource("9_ua0ie")
+nivel = 57
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_6t42m"]
+script = ExtResource("9_ua0ie")
+nivel = 62
+moveID = 87
+
+[resource]
+script = ExtResource("10_jcp8t")
+id = 921
+baseHP = 90
+baseAttack = 95
+baseDefense = 105
+baseSpeed = 45
+baseSpAttack = 165
+baseSpDefense = 110
+types = Array[int]([14, 17])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([1, 5])
+abilities = Array[int]([104, 104, 104])
+categoryName = "Light"
+speciesName = "Ampharos"
+cryID = ExtResource("3_7dhvm")
+natDexNum = 181
+height = 1.4
+weight = 61.5
+description = "Massive amounts of energy intensely
+stimulated Ampharos's cells, apparently
+awakening its long-sleeping dragon's
+blood."
+bodyColor = 2
+frontNormal = ExtResource("6_nbhun")
+frontShiny = ExtResource("7_2hijj")
+backNormal = ExtResource("1_lapn0")
+backShiny = ExtResource("2_wirsr")
+icon = ExtResource("8_kro4g")
+levelUpLearnset = Array[ExtResource("9_ua0ie")]([SubResource("Resource_5d1nb"), SubResource("Resource_hq5we"), SubResource("Resource_l3lxn"), SubResource("Resource_l63dl"), SubResource("Resource_8ant6"), SubResource("Resource_tnrkp"), SubResource("Resource_63bm0"), SubResource("Resource_7umhu"), SubResource("Resource_qn2qm"), SubResource("Resource_xy0ym"), SubResource("Resource_b7qlc"), SubResource("Resource_536oq"), SubResource("Resource_thfjy"), SubResource("Resource_4f4ho"), SubResource("Resource_xsxss"), SubResource("Resource_vrm3a"), SubResource("Resource_pmg8h"), SubResource("Resource_rnsyl"), SubResource("Resource_jvqmj"), SubResource("Resource_6t42m")])
+formSpeciesIDTable = Array[int]([181, 921])
+formChangeTable = Array[ExtResource("5_y2433")]([SubResource("Resource_atsqd"), SubResource("Resource_an1uy"), SubResource("Resource_g42jp")])
+isMegaEvolution = true

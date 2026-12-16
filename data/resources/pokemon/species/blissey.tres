@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7lhkcp4o5b6d"]
+
+[ext_resource type="Texture2D" uid="uid://nudkkd7lfg0o" path="res://graphics/pokemon/blissey/back.png" id="1_dwyre"]
+[ext_resource type="Texture2D" uid="uid://08rl7axleaud" path="res://graphics/pokemon/blissey/back_shiny.png" id="2_d4gvy"]
+[ext_resource type="AudioStream" uid="uid://pmlmbk68f14g" path="res://sfx/se/cries/blissey.wav" id="3_li5em"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_70adu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p4cxl"]
+[ext_resource type="Texture2D" uid="uid://b2626c4qfi1o3" path="res://graphics/pokemon/blissey/front.png" id="6_mki3o"]
+[ext_resource type="Texture2D" uid="uid://4hj60k44sx5p" path="res://graphics/pokemon/blissey/front_shiny.png" id="7_ag83h"]
+[ext_resource type="Texture2D" uid="uid://btuunx3ujqids" path="res://graphics/pokemon/blissey/icon.png" id="8_pktfv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2qoft"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6alp3"]
+
+[sub_resource type="Resource" id="Resource_cy3je"]
+script = ExtResource("9_2qoft")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ek387"]
+script = ExtResource("9_2qoft")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_8gsuq"]
+script = ExtResource("9_2qoft")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_tqr5l"]
+script = ExtResource("9_2qoft")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_6wb4j"]
+script = ExtResource("9_2qoft")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_a0bmx"]
+script = ExtResource("9_2qoft")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_ethh2"]
+script = ExtResource("9_2qoft")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_egvw6"]
+script = ExtResource("9_2qoft")
+nivel = 4
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_87f6v"]
+script = ExtResource("9_2qoft")
+nivel = 8
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_w0nri"]
+script = ExtResource("9_2qoft")
+nivel = 12
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_2qds6"]
+script = ExtResource("9_2qoft")
+nivel = 16
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_0pw60"]
+script = ExtResource("9_2qoft")
+nivel = 20
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_a5hry"]
+script = ExtResource("9_2qoft")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_du41v"]
+script = ExtResource("9_2qoft")
+nivel = 28
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_vuylb"]
+script = ExtResource("9_2qoft")
+nivel = 32
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_4bsev"]
+script = ExtResource("9_2qoft")
+nivel = 36
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_qtsmr"]
+script = ExtResource("9_2qoft")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_dhviv"]
+script = ExtResource("9_2qoft")
+nivel = 44
+moveID = 135
+
+[sub_resource type="Resource" id="Resource_euvnq"]
+script = ExtResource("9_2qoft")
+nivel = 48
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_x5g0y"]
+script = ExtResource("9_2qoft")
+nivel = 52
+moveID = 361
+
+[resource]
+script = ExtResource("10_6alp3")
+id = 242
+baseHP = 255
+baseAttack = 10
+baseDefense = 10
+baseSpeed = 55
+baseSpAttack = 75
+baseSpDefense = 135
+types = Array[int]([1, 1])
+catchRate = 30
+expYield = 635
+itemCommon = 237
+genderRatio = 254
+eggCycles = 40
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([30, 32, 131])
+categoryName = "Happiness"
+speciesName = "Blissey"
+cryID = ExtResource("3_li5em")
+natDexNum = 242
+height = 1.5
+weight = 46.8
+description = "If it senses sadness with its fluffy fur,
+a Blissey will rush over to the sad person,
+however far away, to share an egg of
+happiness that brings a smile to any face."
+bodyColor = 9
+frontNormal = ExtResource("6_mki3o")
+frontShiny = ExtResource("7_ag83h")
+backNormal = ExtResource("1_dwyre")
+backShiny = ExtResource("2_d4gvy")
+icon = ExtResource("8_pktfv")
+levelUpLearnset = Array[ExtResource("9_2qoft")]([SubResource("Resource_cy3je"), SubResource("Resource_ek387"), SubResource("Resource_8gsuq"), SubResource("Resource_tqr5l"), SubResource("Resource_6wb4j"), SubResource("Resource_a0bmx"), SubResource("Resource_ethh2"), SubResource("Resource_egvw6"), SubResource("Resource_87f6v"), SubResource("Resource_w0nri"), SubResource("Resource_2qds6"), SubResource("Resource_0pw60"), SubResource("Resource_a5hry"), SubResource("Resource_du41v"), SubResource("Resource_vuylb"), SubResource("Resource_4bsev"), SubResource("Resource_qtsmr"), SubResource("Resource_dhviv"), SubResource("Resource_euvnq"), SubResource("Resource_x5g0y")])

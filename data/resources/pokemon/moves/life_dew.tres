@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bwyqv50ml066r"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_yc5oi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_p8icp"]
+
+[sub_resource type="Resource" id="Resource_tg5jg"]
+script = ExtResource("1_yc5oi")
+moveEffect = 141
+porcentaje = 25
+
+[resource]
+script = ExtResource("2_p8icp")
+id = 719
+moveName = "Life Dew"
+description = "Scatters water to restore
+the HP of itself and allies."
+effect = 272
+type = 12
+category = 3
+accuracy = 0
+target = 8
+pp = 10
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_yc5oi")]([SubResource("Resource_tg5jg")])

@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2qfo7l6docxm"]
+
+[ext_resource type="Texture2D" uid="uid://dsohej6w50lq7" path="res://graphics/pokemon/breloom/back.png" id="1_ut2ct"]
+[ext_resource type="Texture2D" uid="uid://4y75pbjthaji" path="res://graphics/pokemon/breloom/back_shiny.png" id="2_ecf66"]
+[ext_resource type="AudioStream" uid="uid://b42txwaru3f5p" path="res://sfx/se/cries/breloom.wav" id="3_btbbr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4xwam"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vv2pq"]
+[ext_resource type="Texture2D" uid="uid://bfm20s3axxujk" path="res://graphics/pokemon/breloom/front.png" id="6_v2432"]
+[ext_resource type="Texture2D" uid="uid://d0so7iut15kyc" path="res://graphics/pokemon/breloom/front_shiny.png" id="7_xl7pp"]
+[ext_resource type="Texture2D" uid="uid://cwcrf2ghl8gby" path="res://graphics/pokemon/breloom/icon.png" id="8_k6xa4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0yimx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pxj0a"]
+
+[sub_resource type="Resource" id="Resource_24lnj"]
+script = ExtResource("9_0yimx")
+nivel = 0
+moveID = 183
+
+[sub_resource type="Resource" id="Resource_6wsh7"]
+script = ExtResource("9_0yimx")
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_ygp6o"]
+script = ExtResource("9_0yimx")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_67s0q"]
+script = ExtResource("9_0yimx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ss8xb"]
+script = ExtResource("9_0yimx")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_upxpy"]
+script = ExtResource("9_0yimx")
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_eyl6m"]
+script = ExtResource("9_0yimx")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_1x3cg"]
+script = ExtResource("9_0yimx")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_fp2l6"]
+script = ExtResource("9_0yimx")
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_y7pge"]
+script = ExtResource("9_0yimx")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_a0oph"]
+script = ExtResource("9_0yimx")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_vtp0j"]
+script = ExtResource("9_0yimx")
+nivel = 19
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_2dccn"]
+script = ExtResource("9_0yimx")
+nivel = 22
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_gp5pg"]
+script = ExtResource("9_0yimx")
+nivel = 28
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_in2cd"]
+script = ExtResource("9_0yimx")
+nivel = 33
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_mmech"]
+script = ExtResource("9_0yimx")
+nivel = 39
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_pddl7"]
+script = ExtResource("9_0yimx")
+nivel = 44
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_jbxfc"]
+script = ExtResource("9_0yimx")
+nivel = 50
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_mhvvm"]
+script = ExtResource("9_0yimx")
+nivel = 55
+moveID = 264
+
+[resource]
+script = ExtResource("10_pxj0a")
+id = 286
+baseHP = 60
+baseAttack = 130
+baseDefense = 80
+baseSpeed = 70
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([13, 2])
+catchRate = 90
+evYieldAttack = 2
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 15
+growthRate = 2
+eggGroups = Array[int]([6, 7])
+abilities = Array[int]([27, 90, 101])
+categoryName = "Mushroom"
+speciesName = "Breloom"
+cryID = ExtResource("3_btbbr")
+natDexNum = 286
+height = 1.2
+weight = 39.2
+description = "It scatters spores from holes in the cap
+on its head. It loves warm and humid
+climates. It feeds on trees and plants in
+fields and forests."
+bodyColor = 3
+frontNormal = ExtResource("6_v2432")
+frontShiny = ExtResource("7_xl7pp")
+backNormal = ExtResource("1_ut2ct")
+backShiny = ExtResource("2_ecf66")
+icon = ExtResource("8_k6xa4")
+levelUpLearnset = Array[ExtResource("9_0yimx")]([SubResource("Resource_24lnj"), SubResource("Resource_6wsh7"), SubResource("Resource_ygp6o"), SubResource("Resource_67s0q"), SubResource("Resource_ss8xb"), SubResource("Resource_upxpy"), SubResource("Resource_eyl6m"), SubResource("Resource_1x3cg"), SubResource("Resource_fp2l6"), SubResource("Resource_y7pge"), SubResource("Resource_a0oph"), SubResource("Resource_vtp0j"), SubResource("Resource_2dccn"), SubResource("Resource_gp5pg"), SubResource("Resource_in2cd"), SubResource("Resource_mmech"), SubResource("Resource_pddl7"), SubResource("Resource_jbxfc"), SubResource("Resource_mhvvm")])

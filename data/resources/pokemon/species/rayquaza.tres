@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://beoii7g155d4f"]
+
+[ext_resource type="Texture2D" uid="uid://edtajawcmtga" path="res://graphics/pokemon/rayquaza/back.png" id="1_tj5ls"]
+[ext_resource type="Texture2D" uid="uid://cbftwpsui8yao" path="res://graphics/pokemon/rayquaza/back_shiny.png" id="2_1g0ss"]
+[ext_resource type="AudioStream" uid="uid://df5ofl7de74r4" path="res://sfx/se/cries/rayquaza.wav" id="3_mbbuh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kogop"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w4hx0"]
+[ext_resource type="Texture2D" uid="uid://30h0j15cgrmi" path="res://graphics/pokemon/rayquaza/front.png" id="6_s6r2k"]
+[ext_resource type="Texture2D" uid="uid://bvkcb5qg7lc1q" path="res://graphics/pokemon/rayquaza/front_shiny.png" id="7_at5bq"]
+[ext_resource type="Texture2D" uid="uid://btxjhne18v8wc" path="res://graphics/pokemon/rayquaza/icon.png" id="8_o0mp4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xm7jf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lw0d1"]
+
+[sub_resource type="Resource" id="Resource_qfjmm"]
+script = ExtResource("5_w4hx0")
+metodo = 15
+especieDestino = 953
+move = 620
+
+[sub_resource type="Resource" id="Resource_3eteb"]
+script = ExtResource("5_w4hx0")
+metodo = 5
+especieDestino = 384
+
+[sub_resource type="Resource" id="Resource_1paru"]
+script = ExtResource("5_w4hx0")
+metodo = 7
+especieDestino = 384
+
+[sub_resource type="Resource" id="Resource_5t07a"]
+script = ExtResource("9_xm7jf")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_bb2br"]
+script = ExtResource("9_xm7jf")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_lyss8"]
+script = ExtResource("9_xm7jf")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_18p48"]
+script = ExtResource("9_xm7jf")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_mjm2s"]
+script = ExtResource("9_xm7jf")
+moveID = 620
+
+[sub_resource type="Resource" id="Resource_vqcgb"]
+script = ExtResource("9_xm7jf")
+nivel = 9
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_i6d87"]
+script = ExtResource("9_xm7jf")
+nivel = 18
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_ypp5f"]
+script = ExtResource("9_xm7jf")
+nivel = 27
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_p8eny"]
+script = ExtResource("9_xm7jf")
+nivel = 36
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_612ve"]
+script = ExtResource("9_xm7jf")
+nivel = 45
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_0w40m"]
+script = ExtResource("9_xm7jf")
+nivel = 54
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_loqme"]
+script = ExtResource("9_xm7jf")
+nivel = 63
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_xgo3d"]
+script = ExtResource("9_xm7jf")
+nivel = 72
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_e5iem"]
+script = ExtResource("9_xm7jf")
+nivel = 81
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_uogfb"]
+script = ExtResource("9_xm7jf")
+nivel = 90
+moveID = 63
+
+[resource]
+script = ExtResource("10_lw0d1")
+id = 384
+baseHP = 105
+baseAttack = 150
+baseDefense = 90
+baseSpeed = 95
+baseSpAttack = 150
+baseSpDefense = 90
+types = Array[int]([17, 3])
+catchRate = 3
+expYield = 340
+evYieldAttack = 2
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([76, 0, 0])
+categoryName = "Sky High"
+speciesName = "Rayquaza"
+cryID = ExtResource("3_mbbuh")
+natDexNum = 384
+height = 7.0
+weight = 206.5
+description = "A Pokémon that flies endlessly in the
+ozone layer. It is said it would descend
+to the ground if Kyogre and Groudon
+were to fight."
+bodyColor = 3
+frontNormal = ExtResource("6_s6r2k")
+frontShiny = ExtResource("7_at5bq")
+backNormal = ExtResource("1_tj5ls")
+backShiny = ExtResource("2_1g0ss")
+icon = ExtResource("8_o0mp4")
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_xm7jf")]([SubResource("Resource_5t07a"), SubResource("Resource_bb2br"), SubResource("Resource_lyss8"), SubResource("Resource_18p48"), SubResource("Resource_mjm2s"), SubResource("Resource_vqcgb"), SubResource("Resource_i6d87"), SubResource("Resource_ypp5f"), SubResource("Resource_p8eny"), SubResource("Resource_612ve"), SubResource("Resource_0w40m"), SubResource("Resource_loqme"), SubResource("Resource_xgo3d"), SubResource("Resource_e5iem"), SubResource("Resource_uogfb")])
+formSpeciesIDTable = Array[int]([384, 953])
+formChangeTable = Array[ExtResource("5_w4hx0")]([SubResource("Resource_qfjmm"), SubResource("Resource_3eteb"), SubResource("Resource_1paru")])
+isRestrictedLegendary = true
+isFrontierBanned = true

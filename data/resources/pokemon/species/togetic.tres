@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c7uambspgr36c"]
+
+[ext_resource type="Texture2D" uid="uid://bxu3lpk0w88kh" path="res://graphics/pokemon/togetic/back.png" id="1_dgaxn"]
+[ext_resource type="Texture2D" uid="uid://c5n4rxaeot4cn" path="res://graphics/pokemon/togetic/back_shiny.png" id="2_msvev"]
+[ext_resource type="AudioStream" uid="uid://l6xnq634cekx" path="res://sfx/se/cries/togetic.wav" id="3_3gbf0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_temjs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_eq2jh"]
+[ext_resource type="Texture2D" uid="uid://b0q00vwogsfb" path="res://graphics/pokemon/togetic/front.png" id="6_2tro2"]
+[ext_resource type="Texture2D" uid="uid://c8f6mlc1x5621" path="res://graphics/pokemon/togetic/front_shiny.png" id="7_mh55y"]
+[ext_resource type="Texture2D" uid="uid://d3lrjd2ltygsh" path="res://graphics/pokemon/togetic/icon.png" id="8_w2npo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oko8m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3ag05"]
+
+[sub_resource type="Resource" id="Resource_yq84x"]
+script = ExtResource("4_temjs")
+metodo = 3
+param = 218
+especieDestino = 468
+
+[sub_resource type="Resource" id="Resource_2wbdi"]
+script = ExtResource("9_oko8m")
+nivel = 0
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_6p655"]
+script = ExtResource("9_oko8m")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_1nvr2"]
+script = ExtResource("9_oko8m")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_1eiep"]
+script = ExtResource("9_oko8m")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_7eiwb"]
+script = ExtResource("9_oko8m")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_acik1"]
+script = ExtResource("9_oko8m")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_vrf3y"]
+script = ExtResource("9_oko8m")
+nivel = 12
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_eeouw"]
+script = ExtResource("9_oko8m")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_ollix"]
+script = ExtResource("9_oko8m")
+nivel = 20
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_12147"]
+script = ExtResource("9_oko8m")
+nivel = 24
+moveID = 118
+
+[sub_resource type="Resource" id="Resource_q3p0f"]
+script = ExtResource("9_oko8m")
+nivel = 28
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_3fbyx"]
+script = ExtResource("9_oko8m")
+nivel = 32
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_8g2e5"]
+script = ExtResource("9_oko8m")
+nivel = 36
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_i635s"]
+script = ExtResource("9_oko8m")
+nivel = 40
+moveID = 266
+
+[sub_resource type="Resource" id="Resource_omxe3"]
+script = ExtResource("9_oko8m")
+nivel = 44
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_hveb4"]
+script = ExtResource("9_oko8m")
+nivel = 48
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_105et"]
+script = ExtResource("9_oko8m")
+nivel = 52
+moveID = 273
+
+[resource]
+script = ExtResource("10_3ag05")
+id = 176
+baseHP = 55
+baseAttack = 40
+baseDefense = 85
+baseSpeed = 40
+baseSpAttack = 80
+baseSpDefense = 105
+types = Array[int]([0, 3])
+catchRate = 75
+evYieldSpDefense = 2
+genderRatio = 31
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([4, 6])
+abilities = Array[int]([55, 32, 105])
+categoryName = "Happiness"
+speciesName = "Togetic"
+cryID = ExtResource("3_3gbf0")
+natDexNum = 176
+height = 0.6
+weight = 3.2
+description = "It is said to be a Pokémon that brings good
+fortune. When it spots someone who is pure
+of heart, a Togetic appears and shares its
+happiness with that person."
+bodyColor = 8
+frontNormal = ExtResource("6_2tro2")
+frontShiny = ExtResource("7_mh55y")
+backNormal = ExtResource("1_dgaxn")
+backShiny = ExtResource("2_msvev")
+icon = ExtResource("8_w2npo")
+levelUpLearnset = Array[ExtResource("9_oko8m")]([SubResource("Resource_2wbdi"), SubResource("Resource_6p655"), SubResource("Resource_1nvr2"), SubResource("Resource_1eiep"), SubResource("Resource_7eiwb"), SubResource("Resource_acik1"), SubResource("Resource_vrf3y"), SubResource("Resource_eeouw"), SubResource("Resource_ollix"), SubResource("Resource_12147"), SubResource("Resource_q3p0f"), SubResource("Resource_3fbyx"), SubResource("Resource_8g2e5"), SubResource("Resource_i635s"), SubResource("Resource_omxe3"), SubResource("Resource_hveb4"), SubResource("Resource_105et")])
+evolutions = Array[ExtResource("4_temjs")]([SubResource("Resource_yq84x")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://gjycwy4loy0j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_34t8s"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_4iqar"]
+
+[sub_resource type="Resource" id="Resource_5sbx0"]
+script = ExtResource("1_34t8s")
+
+[resource]
+script = ExtResource("2_4iqar")
+id = 809
+moveName = "Snowscape"
+description = "Summons a hailstorm that
+strikes every turn."
+effect = 80
+type = 16
+category = 3
+accuracy = 0
+target = 9
+zMoveValue = 14
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+weatherType = 7
+additionalEffects = Array[ExtResource("1_34t8s")]([SubResource("Resource_5sbx0")])

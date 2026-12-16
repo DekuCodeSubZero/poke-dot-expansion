@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://xp0430q0egnc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_cx5yp"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_sodmg"]
+
+[sub_resource type="Resource" id="Resource_4v7yu"]
+script = ExtResource("1_cx5yp")
+moveEffect = 108
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_sodmg")
+id = 105
+moveName = "Recover"
+description = "Recovers up to half the
+user's maximum HP."
+effect = 14
+type = 1
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_cx5yp")]([SubResource("Resource_4v7yu")])

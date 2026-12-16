@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hdsktd7r00ot"]
+
+[ext_resource type="Texture2D" uid="uid://c1h5kg7wwohwt" path="res://graphics/pokemon/buzzwole/back.png" id="1_bldu1"]
+[ext_resource type="Texture2D" uid="uid://cdva6kpagj6qx" path="res://graphics/pokemon/buzzwole/back_shiny.png" id="2_21wvb"]
+[ext_resource type="AudioStream" uid="uid://2njkfhwmvm1" path="res://sfx/se/cries/buzzwole.wav" id="3_aclir"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lq2ck"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ndiga"]
+[ext_resource type="Texture2D" uid="uid://clokj6nx5cpqi" path="res://graphics/pokemon/buzzwole/front.png" id="6_daof5"]
+[ext_resource type="Texture2D" uid="uid://d1qp8rdtt73kt" path="res://graphics/pokemon/buzzwole/front_shiny.png" id="7_rsrvf"]
+[ext_resource type="Texture2D" uid="uid://c70uwnu26f5qd" path="res://graphics/pokemon/buzzwole/icon.png" id="8_pp8ix"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4vuml"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yooh7"]
+
+[sub_resource type="Resource" id="Resource_585x2"]
+script = ExtResource("9_4vuml")
+moveID = 612
+
+[sub_resource type="Resource" id="Resource_cgisa"]
+script = ExtResource("9_4vuml")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_gce3x"]
+script = ExtResource("9_4vuml")
+nivel = 5
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_h4ymv"]
+script = ExtResource("9_4vuml")
+nivel = 10
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_eonyc"]
+script = ExtResource("9_4vuml")
+nivel = 15
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_115re"]
+script = ExtResource("9_4vuml")
+nivel = 20
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_8wwoi"]
+script = ExtResource("9_4vuml")
+nivel = 25
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_rm1p2"]
+script = ExtResource("9_4vuml")
+nivel = 30
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_hyidp"]
+script = ExtResource("9_4vuml")
+nivel = 35
+moveID = 5
+
+[sub_resource type="Resource" id="Resource_acrj7"]
+script = ExtResource("9_4vuml")
+nivel = 40
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_onndf"]
+script = ExtResource("9_4vuml")
+nivel = 45
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_0hy42"]
+script = ExtResource("9_4vuml")
+nivel = 50
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_vc16v"]
+script = ExtResource("9_4vuml")
+nivel = 55
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_v14sm"]
+script = ExtResource("9_4vuml")
+nivel = 60
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_2ln4m"]
+script = ExtResource("9_4vuml")
+nivel = 65
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_5mdbt"]
+script = ExtResource("9_4vuml")
+nivel = 70
+moveID = 264
+
+[resource]
+script = ExtResource("10_yooh7")
+id = 794
+baseHP = 107
+baseAttack = 139
+baseDefense = 139
+baseSpeed = 79
+baseSpAttack = 53
+baseSpDefense = 53
+types = Array[int]([7, 2])
+catchRate = 45
+evYieldAttack = 1
+evYieldDefense = 2
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Swollen"
+speciesName = "Buzzwole"
+cryID = ExtResource("3_aclir")
+natDexNum = 794
+height = 2.4
+weight = 333.6
+description = "This life-form called an Ultra Beast
+appeared from another world. It shows
+off its body, but whether that display
+is a boast or a threat remains unclear."
+frontNormal = ExtResource("6_daof5")
+frontShiny = ExtResource("7_rsrvf")
+backNormal = ExtResource("1_bldu1")
+backShiny = ExtResource("2_21wvb")
+icon = ExtResource("8_pp8ix")
+backPicYOffset = 14
+levelUpLearnset = Array[ExtResource("9_4vuml")]([SubResource("Resource_585x2"), SubResource("Resource_cgisa"), SubResource("Resource_gce3x"), SubResource("Resource_h4ymv"), SubResource("Resource_eonyc"), SubResource("Resource_115re"), SubResource("Resource_8wwoi"), SubResource("Resource_rm1p2"), SubResource("Resource_hyidp"), SubResource("Resource_acrj7"), SubResource("Resource_onndf"), SubResource("Resource_0hy42"), SubResource("Resource_vc16v"), SubResource("Resource_v14sm"), SubResource("Resource_2ln4m"), SubResource("Resource_5mdbt")])
+isUltraBeast = true

@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://k8iv2vqo2p2t"]
+
+[ext_resource type="Texture2D" uid="uid://504dsksddey2" path="res://graphics/pokemon/geodude/alola/back.png" id="1_i2uw7"]
+[ext_resource type="Texture2D" uid="uid://du3231a0k1rse" path="res://graphics/pokemon/geodude/alola/back_shiny.png" id="2_g5ne0"]
+[ext_resource type="AudioStream" uid="uid://byewuxfjgqqyp" path="res://sfx/se/cries/geodude.wav" id="3_6rdcx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v1r5x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_73bj5"]
+[ext_resource type="Texture2D" uid="uid://f83prve4tryb" path="res://graphics/pokemon/geodude/alola/front.png" id="6_i6v5x"]
+[ext_resource type="Texture2D" uid="uid://bfybykpcyla8t" path="res://graphics/pokemon/geodude/alola/front_shiny.png" id="7_p4f5c"]
+[ext_resource type="Texture2D" uid="uid://cvf1ev7n11od0" path="res://graphics/pokemon/geodude/alola/icon.png" id="8_u51v5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s7jp1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eg0yy"]
+
+[sub_resource type="Resource" id="Resource_tgnoh"]
+script = ExtResource("4_v1r5x")
+metodo = 1
+param = 25
+especieDestino = 968
+
+[sub_resource type="Resource" id="Resource_6a2nx"]
+script = ExtResource("9_s7jp1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_q7vc5"]
+script = ExtResource("9_s7jp1")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_38wc1"]
+script = ExtResource("9_s7jp1")
+nivel = 4
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_6ktid"]
+script = ExtResource("9_s7jp1")
+nivel = 6
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_sqwdu"]
+script = ExtResource("9_s7jp1")
+nivel = 10
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_ykqte"]
+script = ExtResource("9_s7jp1")
+nivel = 12
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_au5dr"]
+script = ExtResource("9_s7jp1")
+nivel = 16
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_klrev"]
+script = ExtResource("9_s7jp1")
+nivel = 18
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_s17nu"]
+script = ExtResource("9_s7jp1")
+nivel = 22
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_qf3ji"]
+script = ExtResource("9_s7jp1")
+nivel = 24
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_4r0el"]
+script = ExtResource("9_s7jp1")
+nivel = 28
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_7s582"]
+script = ExtResource("9_s7jp1")
+nivel = 30
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_cxu7v"]
+script = ExtResource("9_s7jp1")
+nivel = 34
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_60kd5"]
+script = ExtResource("9_s7jp1")
+nivel = 36
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_6gi86"]
+script = ExtResource("9_s7jp1")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_7jn0e"]
+script = ExtResource("9_s7jp1")
+nivel = 42
+moveID = 444
+
+[resource]
+script = ExtResource("10_eg0yy")
+id = 967
+baseHP = 40
+baseAttack = 80
+baseDefense = 100
+baseSpeed = 20
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([6, 14])
+expYield = 60
+evYieldDefense = 1
+itemRare = 456
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([42, 5, 206])
+categoryName = "Rock"
+speciesName = "Geodude"
+cryID = ExtResource("3_6rdcx")
+natDexNum = 74
+height = 0.4
+weight = 20.3
+description = "Its body is a magnetic stone. Iron sand
+attach to parts of its body with stronger
+magnetism. If you carelessly step on one,
+it will headbutt and shock you in anger."
+bodyColor = 5
+frontNormal = ExtResource("6_i6v5x")
+frontShiny = ExtResource("7_p4f5c")
+backNormal = ExtResource("1_i2uw7")
+backShiny = ExtResource("2_g5ne0")
+icon = ExtResource("8_u51v5")
+frontPicYOffset = 17
+backPicYOffset = 13
+enemyMonElevation = 16
+levelUpLearnset = Array[ExtResource("9_s7jp1")]([SubResource("Resource_6a2nx"), SubResource("Resource_q7vc5"), SubResource("Resource_38wc1"), SubResource("Resource_6ktid"), SubResource("Resource_sqwdu"), SubResource("Resource_ykqte"), SubResource("Resource_au5dr"), SubResource("Resource_klrev"), SubResource("Resource_s17nu"), SubResource("Resource_qf3ji"), SubResource("Resource_4r0el"), SubResource("Resource_7s582"), SubResource("Resource_cxu7v"), SubResource("Resource_60kd5"), SubResource("Resource_6gi86"), SubResource("Resource_7jn0e")])
+evolutions = Array[ExtResource("4_v1r5x")]([SubResource("Resource_tgnoh")])
+formSpeciesIDTable = Array[int]([74, 967])
+isAlolanForm = true

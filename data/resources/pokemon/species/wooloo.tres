@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdnd4hx5duoa2"]
+
+[ext_resource type="Texture2D" uid="uid://0f4xrh00y0by" path="res://graphics/pokemon/wooloo/back.png" id="1_m7g7j"]
+[ext_resource type="Texture2D" uid="uid://b78u7k7t1l26g" path="res://graphics/pokemon/wooloo/back_shiny.png" id="2_kbi0j"]
+[ext_resource type="AudioStream" uid="uid://ditvi51p6xdfc" path="res://sfx/se/cries/wooloo.wav" id="3_v2bbl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_giay2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qc2v1"]
+[ext_resource type="Texture2D" uid="uid://bo38oykwycsp4" path="res://graphics/pokemon/wooloo/front.png" id="6_fm8dg"]
+[ext_resource type="Texture2D" uid="uid://cyq888ofd217q" path="res://graphics/pokemon/wooloo/front_shiny.png" id="7_57xa6"]
+[ext_resource type="Texture2D" uid="uid://qgj4ti8atsav" path="res://graphics/pokemon/wooloo/icon.png" id="8_xnc1g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5rxll"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oy2gi"]
+
+[sub_resource type="Resource" id="Resource_abh3f"]
+script = ExtResource("4_giay2")
+metodo = 1
+param = 24
+especieDestino = 832
+
+[sub_resource type="Resource" id="Resource_5sn61"]
+script = ExtResource("9_5rxll")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ppxo2"]
+script = ExtResource("9_5rxll")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_s508v"]
+script = ExtResource("9_5rxll")
+nivel = 4
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_fcm5e"]
+script = ExtResource("9_5rxll")
+nivel = 8
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_pjs7y"]
+script = ExtResource("9_5rxll")
+nivel = 12
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_jw0we"]
+script = ExtResource("9_5rxll")
+nivel = 16
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_0bxgi"]
+script = ExtResource("9_5rxll")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_pmvee"]
+script = ExtResource("9_5rxll")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_0d50i"]
+script = ExtResource("9_5rxll")
+nivel = 28
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_cxwsp"]
+script = ExtResource("9_5rxll")
+nivel = 32
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_pfuaj"]
+script = ExtResource("9_5rxll")
+nivel = 36
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_4pper"]
+script = ExtResource("9_5rxll")
+nivel = 40
+moveID = 38
+
+[resource]
+script = ExtResource("10_oy2gi")
+id = 831
+baseHP = 42
+baseAttack = 40
+baseDefense = 55
+baseSpeed = 48
+baseSpAttack = 40
+baseSpDefense = 45
+types = Array[int]([1, 1])
+expYield = 122
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([218, 50, 171])
+categoryName = "Sheep"
+speciesName = "Wooloo"
+cryID = ExtResource("3_v2bbl")
+natDexNum = 831
+height = 0.6
+weight = 6.0
+description = "Its curly fleece is such an effective
+cushion that this Pokémon could fall off
+a cliff and stand right back up at the
+bottom, unharmed."
+bodyColor = 8
+frontNormal = ExtResource("6_fm8dg")
+frontShiny = ExtResource("7_57xa6")
+backNormal = ExtResource("1_m7g7j")
+backShiny = ExtResource("2_kbi0j")
+icon = ExtResource("8_xnc1g")
+frontPicYOffset = 12
+backPicYOffset = 18
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_5rxll")]([SubResource("Resource_5sn61"), SubResource("Resource_ppxo2"), SubResource("Resource_s508v"), SubResource("Resource_fcm5e"), SubResource("Resource_pjs7y"), SubResource("Resource_jw0we"), SubResource("Resource_0bxgi"), SubResource("Resource_pmvee"), SubResource("Resource_0d50i"), SubResource("Resource_cxwsp"), SubResource("Resource_pfuaj"), SubResource("Resource_4pper")])
+evolutions = Array[ExtResource("4_giay2")]([SubResource("Resource_abh3f")])

@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3fbilvew23l8"]
+
+[ext_resource type="Texture2D" uid="uid://cj5ddywmn0tup" path="res://graphics/pokemon/teddiursa/back.png" id="1_xh4mn"]
+[ext_resource type="Texture2D" uid="uid://c4pb3oxtdei0q" path="res://graphics/pokemon/teddiursa/back_shiny.png" id="2_xw0qs"]
+[ext_resource type="AudioStream" uid="uid://c8ju70dyqkqi6" path="res://sfx/se/cries/teddiursa.wav" id="3_asc0d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e65f4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ugduv"]
+[ext_resource type="Texture2D" uid="uid://cikxtu2362gs7" path="res://graphics/pokemon/teddiursa/front.png" id="6_hjlqw"]
+[ext_resource type="Texture2D" uid="uid://cw2c87ut42brc" path="res://graphics/pokemon/teddiursa/front_shiny.png" id="7_pjurg"]
+[ext_resource type="Texture2D" uid="uid://cposnacmo8j1c" path="res://graphics/pokemon/teddiursa/icon.png" id="8_5f63m"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mfno7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rd7mf"]
+
+[sub_resource type="Resource" id="Resource_u51fm"]
+script = ExtResource("4_e65f4")
+metodo = 1
+param = 30
+especieDestino = 217
+
+[sub_resource type="Resource" id="Resource_b7mhe"]
+script = ExtResource("9_mfno7")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_1cfwa"]
+script = ExtResource("9_mfno7")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_wxii2"]
+script = ExtResource("9_mfno7")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_1p6tv"]
+script = ExtResource("9_mfno7")
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_psb88"]
+script = ExtResource("9_mfno7")
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_apsrg"]
+script = ExtResource("9_mfno7")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_rbpgc"]
+script = ExtResource("9_mfno7")
+nivel = 13
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_gtmnv"]
+script = ExtResource("9_mfno7")
+nivel = 17
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_w26j2"]
+script = ExtResource("9_mfno7")
+nivel = 22
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_y3l3i"]
+script = ExtResource("9_mfno7")
+nivel = 25
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_ae88a"]
+script = ExtResource("9_mfno7")
+nivel = 29
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_v4vn5"]
+script = ExtResource("9_mfno7")
+nivel = 33
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_pf001"]
+script = ExtResource("9_mfno7")
+nivel = 37
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_mpmxl"]
+script = ExtResource("9_mfno7")
+nivel = 37
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_oj5kd"]
+script = ExtResource("9_mfno7")
+nivel = 41
+moveID = 37
+
+[resource]
+script = ExtResource("10_rd7mf")
+id = 216
+baseHP = 60
+baseAttack = 80
+baseDefense = 50
+baseSpeed = 40
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([1, 1])
+catchRate = 120
+evYieldAttack = 1
+itemRare = 153
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 95, 118])
+categoryName = "Little Bear"
+speciesName = "Teddiursa"
+cryID = ExtResource("3_asc0d")
+natDexNum = 216
+height = 0.6
+weight = 8.8
+description = "It licks its palms that are sweetened by
+being soaked in honey. A Teddiursa makes
+its own honey by blending fruits and pollen
+collected by Beedrill."
+bodyColor = 5
+frontNormal = ExtResource("6_hjlqw")
+frontShiny = ExtResource("7_pjurg")
+backNormal = ExtResource("1_xh4mn")
+backShiny = ExtResource("2_xw0qs")
+icon = ExtResource("8_5f63m")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_mfno7")]([SubResource("Resource_b7mhe"), SubResource("Resource_1cfwa"), SubResource("Resource_wxii2"), SubResource("Resource_1p6tv"), SubResource("Resource_psb88"), SubResource("Resource_apsrg"), SubResource("Resource_rbpgc"), SubResource("Resource_gtmnv"), SubResource("Resource_w26j2"), SubResource("Resource_y3l3i"), SubResource("Resource_ae88a"), SubResource("Resource_v4vn5"), SubResource("Resource_pf001"), SubResource("Resource_mpmxl"), SubResource("Resource_oj5kd")])
+evolutions = Array[ExtResource("4_e65f4")]([SubResource("Resource_u51fm")])

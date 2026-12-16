@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dumthf2ii02p4"]
+
+[ext_resource type="Texture2D" uid="uid://b2xgx6y4tc7bd" path="res://graphics/pokemon/arboliva/back.png" id="1_vqtd7"]
+[ext_resource type="Texture2D" uid="uid://cklvauloisinv" path="res://graphics/pokemon/arboliva/back_shiny.png" id="2_6butu"]
+[ext_resource type="AudioStream" uid="uid://dgapaeiqh6pln" path="res://sfx/se/cries/arboliva.wav" id="3_77ais"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3id1f"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xqbkp"]
+[ext_resource type="Texture2D" uid="uid://bkx8dwm2olrpy" path="res://graphics/pokemon/arboliva/front.png" id="6_xaeyf"]
+[ext_resource type="Texture2D" uid="uid://b44lxm0rg31tp" path="res://graphics/pokemon/arboliva/front_shiny.png" id="7_6ecls"]
+[ext_resource type="Texture2D" uid="uid://dusm5fbd2sm10" path="res://graphics/pokemon/arboliva/icon.png" id="8_yogv8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h5fnb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7bxgn"]
+
+[sub_resource type="Resource" id="Resource_hhxuw"]
+script = ExtResource("9_h5fnb")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_c28n0"]
+script = ExtResource("9_h5fnb")
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_j7mec"]
+script = ExtResource("9_h5fnb")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_5kulb"]
+script = ExtResource("9_h5fnb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0lk0b"]
+script = ExtResource("9_h5fnb")
+nivel = 5
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_nex2s"]
+script = ExtResource("9_h5fnb")
+nivel = 7
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_b8o0i"]
+script = ExtResource("9_h5fnb")
+nivel = 10
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_xm3w6"]
+script = ExtResource("9_h5fnb")
+nivel = 13
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_eeqde"]
+script = ExtResource("9_h5fnb")
+nivel = 16
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_u5c0l"]
+script = ExtResource("9_h5fnb")
+nivel = 20
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_qshsp"]
+script = ExtResource("9_h5fnb")
+nivel = 23
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_wjunx"]
+script = ExtResource("9_h5fnb")
+nivel = 29
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_taw6m"]
+script = ExtResource("9_h5fnb")
+nivel = 34
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_70bjr"]
+script = ExtResource("9_h5fnb")
+nivel = 39
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_kqpg2"]
+script = ExtResource("9_h5fnb")
+nivel = 46
+moveID = 733
+
+[sub_resource type="Resource" id="Resource_fiqng"]
+script = ExtResource("9_h5fnb")
+nivel = 52
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_8rf48"]
+script = ExtResource("9_h5fnb")
+nivel = 58
+moveID = 80
+
+[resource]
+script = ExtResource("10_7bxgn")
+id = 1315
+baseHP = 78
+baseAttack = 69
+baseDefense = 90
+baseSpeed = 39
+baseSpAttack = 125
+baseSpDefense = 109
+types = Array[int]([13, 1])
+catchRate = 45
+expYield = 255
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([269, 0, 139])
+categoryName = "Olive"
+speciesName = "Arboliva"
+cryID = ExtResource("3_77ais")
+natDexNum = 1315
+height = 1.4
+weight = 48.2
+description = "This Pokémon drives back enemies
+by launching its rich, aromatic oil at
+them with enough force to smash a
+boulder."
+bodyColor = 3
+frontNormal = ExtResource("6_xaeyf")
+frontShiny = ExtResource("7_6ecls")
+backNormal = ExtResource("1_vqtd7")
+backShiny = ExtResource("2_6butu")
+icon = ExtResource("8_yogv8")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_h5fnb")]([SubResource("Resource_hhxuw"), SubResource("Resource_c28n0"), SubResource("Resource_j7mec"), SubResource("Resource_5kulb"), SubResource("Resource_0lk0b"), SubResource("Resource_nex2s"), SubResource("Resource_b8o0i"), SubResource("Resource_xm3w6"), SubResource("Resource_eeqde"), SubResource("Resource_u5c0l"), SubResource("Resource_qshsp"), SubResource("Resource_wjunx"), SubResource("Resource_taw6m"), SubResource("Resource_70bjr"), SubResource("Resource_kqpg2"), SubResource("Resource_fiqng"), SubResource("Resource_8rf48")])

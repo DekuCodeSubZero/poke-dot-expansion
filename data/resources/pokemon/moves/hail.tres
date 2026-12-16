@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dlmo8qoawwft3"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_clbae"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_27jtc"]
+
+[sub_resource type="Resource" id="Resource_jpdin"]
+script = ExtResource("1_clbae")
+
+[resource]
+script = ExtResource("2_27jtc")
+id = 258
+moveName = "Hail"
+description = "Boosts the Defense of Ice-
+type Pokémon for 5 turns."
+effect = 80
+type = 16
+category = 3
+accuracy = 0
+target = 9
+pp = 10
+zMoveValue = 14
+ignoresProtect = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+weatherType = 8
+additionalEffects = Array[ExtResource("1_clbae")]([SubResource("Resource_jpdin")])

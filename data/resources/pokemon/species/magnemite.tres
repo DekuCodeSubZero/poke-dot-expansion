@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://con7v2frw0lmw"]
+
+[ext_resource type="Texture2D" uid="uid://7m4vcsyvvhm6" path="res://graphics/pokemon/magnemite/back.png" id="1_phbp4"]
+[ext_resource type="Texture2D" uid="uid://chitvrw80skhn" path="res://graphics/pokemon/magnemite/back_shiny.png" id="2_xpvxs"]
+[ext_resource type="AudioStream" uid="uid://cd1a8f2qy2skd" path="res://sfx/se/cries/magnemite.wav" id="3_5f7ka"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oaulh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rrrb6"]
+[ext_resource type="Texture2D" uid="uid://drhh70jbjehvm" path="res://graphics/pokemon/magnemite/front.png" id="6_117xy"]
+[ext_resource type="Texture2D" uid="uid://dxckrsl56rjsp" path="res://graphics/pokemon/magnemite/front_shiny.png" id="7_exah0"]
+[ext_resource type="Texture2D" uid="uid://dw7xaltxrvso6" path="res://graphics/pokemon/magnemite/icon.png" id="8_2amhb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dk3dl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lc5wm"]
+
+[sub_resource type="Resource" id="Resource_jbu8e"]
+script = ExtResource("4_oaulh")
+metodo = 1
+param = 30
+especieDestino = 82
+
+[sub_resource type="Resource" id="Resource_34gqs"]
+script = ExtResource("9_dk3dl")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ehbf4"]
+script = ExtResource("9_dk3dl")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_0ep34"]
+script = ExtResource("9_dk3dl")
+nivel = 4
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_1drfb"]
+script = ExtResource("9_dk3dl")
+nivel = 8
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_o0n24"]
+script = ExtResource("9_dk3dl")
+nivel = 12
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_qy8o6"]
+script = ExtResource("9_dk3dl")
+nivel = 16
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_kknxl"]
+script = ExtResource("9_dk3dl")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_wayey"]
+script = ExtResource("9_dk3dl")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_8ddpm"]
+script = ExtResource("9_dk3dl")
+nivel = 28
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_1l7bt"]
+script = ExtResource("9_dk3dl")
+nivel = 32
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_ex0pp"]
+script = ExtResource("9_dk3dl")
+nivel = 36
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_xv4dc"]
+script = ExtResource("9_dk3dl")
+nivel = 40
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_0jyf2"]
+script = ExtResource("9_dk3dl")
+nivel = 44
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_lo6jd"]
+script = ExtResource("9_dk3dl")
+nivel = 48
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_1dipx"]
+script = ExtResource("9_dk3dl")
+nivel = 52
+moveID = 192
+
+[resource]
+script = ExtResource("10_lc5wm")
+id = 81
+baseHP = 25
+baseAttack = 35
+baseDefense = 70
+baseSpeed = 45
+baseSpAttack = 95
+types = Array[int]([14, 14])
+catchRate = 190
+evYieldSpAttack = 1
+itemRare = 441
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([42, 5, 148])
+categoryName = "Magnet"
+speciesName = "Magnemite"
+cryID = ExtResource("3_5f7ka")
+natDexNum = 81
+height = 0.3
+weight = 6.0
+description = "The units at its sides are extremely
+powerful magnets. They generate enough
+magnetism to draw in iron objects from
+over 300 feet away."
+bodyColor = 7
+frontNormal = ExtResource("6_117xy")
+frontShiny = ExtResource("7_exah0")
+backNormal = ExtResource("1_phbp4")
+backShiny = ExtResource("2_xpvxs")
+icon = ExtResource("8_2amhb")
+levelUpLearnset = Array[ExtResource("9_dk3dl")]([SubResource("Resource_34gqs"), SubResource("Resource_ehbf4"), SubResource("Resource_0ep34"), SubResource("Resource_1drfb"), SubResource("Resource_o0n24"), SubResource("Resource_qy8o6"), SubResource("Resource_kknxl"), SubResource("Resource_wayey"), SubResource("Resource_8ddpm"), SubResource("Resource_1l7bt"), SubResource("Resource_ex0pp"), SubResource("Resource_xv4dc"), SubResource("Resource_0jyf2"), SubResource("Resource_lo6jd"), SubResource("Resource_1dipx")])
+evolutions = Array[ExtResource("4_oaulh")]([SubResource("Resource_jbu8e")])

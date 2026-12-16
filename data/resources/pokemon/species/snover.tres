@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3e1dia1mumxo"]
+
+[ext_resource type="Texture2D" uid="uid://r1055tywwss3" path="res://graphics/pokemon/snover/back.png" id="1_kicxp"]
+[ext_resource type="Texture2D" uid="uid://c8fft8xs0ps7x" path="res://graphics/pokemon/snover/back_shiny.png" id="2_18gln"]
+[ext_resource type="AudioStream" uid="uid://jgow0qsfb40o" path="res://sfx/se/cries/snover.wav" id="3_os0y5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cgcom"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d2ogd"]
+[ext_resource type="Texture2D" uid="uid://1a2syw5wkty1" path="res://graphics/pokemon/snover/front.png" id="6_cc8ay"]
+[ext_resource type="Texture2D" uid="uid://ckqpvy1cjhm1w" path="res://graphics/pokemon/snover/front_shiny.png" id="7_gh1dt"]
+[ext_resource type="Texture2D" uid="uid://b6n2wwl211iwg" path="res://graphics/pokemon/snover/icon.png" id="8_i3rtd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d73vc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5wcgl"]
+
+[sub_resource type="Resource" id="Resource_ooacq"]
+script = ExtResource("4_cgcom")
+metodo = 1
+param = 40
+especieDestino = 460
+
+[sub_resource type="Resource" id="Resource_saa3l"]
+script = ExtResource("9_d73vc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cn5ev"]
+script = ExtResource("9_d73vc")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_iqsyi"]
+script = ExtResource("9_d73vc")
+nivel = 5
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_uwupe"]
+script = ExtResource("9_d73vc")
+nivel = 10
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_2m36f"]
+script = ExtResource("9_d73vc")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_3lhgl"]
+script = ExtResource("9_d73vc")
+nivel = 20
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_561jc"]
+script = ExtResource("9_d73vc")
+nivel = 25
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_gn4k0"]
+script = ExtResource("9_d73vc")
+nivel = 30
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_qbuyf"]
+script = ExtResource("9_d73vc")
+nivel = 35
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_bo0or"]
+script = ExtResource("9_d73vc")
+nivel = 41
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_1g45g"]
+script = ExtResource("9_d73vc")
+nivel = 45
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_t8b5i"]
+script = ExtResource("9_d73vc")
+nivel = 50
+moveID = 329
+
+[resource]
+script = ExtResource("10_5wcgl")
+id = 459
+baseHP = 60
+baseAttack = 62
+baseDefense = 50
+baseSpeed = 40
+baseSpAttack = 62
+baseSpDefense = 60
+types = Array[int]([13, 16])
+catchRate = 120
+evYieldAttack = 1
+itemRare = 430
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([117, 0, 43])
+categoryName = "Frost Tree"
+speciesName = "Snover"
+cryID = ExtResource("3_os0y5")
+natDexNum = 459
+height = 1.0
+weight = 50.5
+description = "During cold seasons, it migrates to the
+mountain's lower reaches. Seemingly
+curious about people, they gather around
+footsteps they find on snowy mountains."
+bodyColor = 8
+frontNormal = ExtResource("6_cc8ay")
+frontShiny = ExtResource("7_gh1dt")
+backNormal = ExtResource("1_kicxp")
+backShiny = ExtResource("2_18gln")
+icon = ExtResource("8_i3rtd")
+frontPicYOffset = 10
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_d73vc")]([SubResource("Resource_saa3l"), SubResource("Resource_cn5ev"), SubResource("Resource_iqsyi"), SubResource("Resource_uwupe"), SubResource("Resource_2m36f"), SubResource("Resource_3lhgl"), SubResource("Resource_561jc"), SubResource("Resource_gn4k0"), SubResource("Resource_qbuyf"), SubResource("Resource_bo0or"), SubResource("Resource_1g45g"), SubResource("Resource_t8b5i")])
+evolutions = Array[ExtResource("4_cgcom")]([SubResource("Resource_ooacq")])

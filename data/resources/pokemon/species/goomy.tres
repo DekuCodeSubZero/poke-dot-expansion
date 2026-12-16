@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d4fw4rkstadgf"]
+
+[ext_resource type="Texture2D" uid="uid://tghvnxbi5jcq" path="res://graphics/pokemon/goomy/back.png" id="1_ve0qh"]
+[ext_resource type="Texture2D" uid="uid://djf5nbke5q85q" path="res://graphics/pokemon/goomy/back_shiny.png" id="2_p8ce5"]
+[ext_resource type="AudioStream" uid="uid://do1x1wv1y4bf5" path="res://sfx/se/cries/goomy.wav" id="3_nygrm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gddky"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l67oc"]
+[ext_resource type="Texture2D" uid="uid://r3q47ldrdev5" path="res://graphics/pokemon/goomy/front.png" id="6_5upd3"]
+[ext_resource type="Texture2D" uid="uid://dsx8jtxtxncl8" path="res://graphics/pokemon/goomy/front_shiny.png" id="7_qjmkb"]
+[ext_resource type="Texture2D" uid="uid://c7uc32lbmqh8c" path="res://graphics/pokemon/goomy/icon.png" id="8_mtmie"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ypg2y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mv7tx"]
+
+[sub_resource type="Resource" id="Resource_afu2r"]
+script = ExtResource("4_gddky")
+metodo = 1
+param = 40
+especieDestino = 705
+
+[sub_resource type="Resource" id="Resource_0lcba"]
+script = ExtResource("4_gddky")
+metodo = 1
+param = 40
+especieDestino = 1005
+
+[sub_resource type="Resource" id="Resource_l05u1"]
+script = ExtResource("9_ypg2y")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_83jbb"]
+script = ExtResource("9_ypg2y")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_q3b0t"]
+script = ExtResource("9_ypg2y")
+nivel = 5
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_k8tvc"]
+script = ExtResource("9_ypg2y")
+nivel = 10
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_54sl5"]
+script = ExtResource("9_ypg2y")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_ixdmv"]
+script = ExtResource("9_ypg2y")
+nivel = 20
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_gslf4"]
+script = ExtResource("9_ypg2y")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_pgoii"]
+script = ExtResource("9_ypg2y")
+nivel = 30
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_ntd6h"]
+script = ExtResource("9_ypg2y")
+nivel = 35
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_6de2f"]
+script = ExtResource("9_ypg2y")
+nivel = 41
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_pa55a"]
+script = ExtResource("9_ypg2y")
+nivel = 45
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_6ofen"]
+script = ExtResource("9_ypg2y")
+nivel = 50
+moveID = 330
+
+[resource]
+script = ExtResource("10_mv7tx")
+id = 704
+baseHP = 45
+baseAttack = 50
+baseDefense = 35
+baseSpeed = 40
+baseSpAttack = 55
+baseSpDefense = 75
+types = Array[int]([17, 17])
+catchRate = 45
+expYield = 60
+evYieldSpDefense = 1
+itemRare = 490
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([157, 93, 183])
+categoryName = "Soft Tissue"
+speciesName = "Goomy"
+cryID = ExtResource("3_nygrm")
+natDexNum = 704
+height = 0.3
+weight = 2.8
+description = "Its source of protection is its slimy,
+germ-laden mucous membrane. Anyone
+who touches it will need some thorough
+hand-washing."
+bodyColor = 6
+frontNormal = ExtResource("6_5upd3")
+frontShiny = ExtResource("7_qjmkb")
+backNormal = ExtResource("1_ve0qh")
+backShiny = ExtResource("2_p8ce5")
+icon = ExtResource("8_mtmie")
+frontPicYOffset = 13
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_ypg2y")]([SubResource("Resource_l05u1"), SubResource("Resource_83jbb"), SubResource("Resource_q3b0t"), SubResource("Resource_k8tvc"), SubResource("Resource_54sl5"), SubResource("Resource_ixdmv"), SubResource("Resource_gslf4"), SubResource("Resource_pgoii"), SubResource("Resource_ntd6h"), SubResource("Resource_6de2f"), SubResource("Resource_pa55a"), SubResource("Resource_6ofen")])
+evolutions = Array[ExtResource("4_gddky")]([SubResource("Resource_afu2r"), SubResource("Resource_0lcba")])

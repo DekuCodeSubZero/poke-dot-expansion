@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c20bylysndib6"]
+
+[ext_resource type="Texture2D" uid="uid://btf2uavprhd7q" path="res://graphics/pokemon/kecleon/back.png" id="1_werip"]
+[ext_resource type="Texture2D" uid="uid://c0rvl3lccnx2f" path="res://graphics/pokemon/kecleon/back_shiny.png" id="2_ak628"]
+[ext_resource type="AudioStream" uid="uid://bmnoa11a0vi02" path="res://sfx/se/cries/kecleon.wav" id="3_gct7q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gm8v3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jxnt6"]
+[ext_resource type="Texture2D" uid="uid://cx2xyepyx2wrj" path="res://graphics/pokemon/kecleon/front.png" id="6_4r6ia"]
+[ext_resource type="Texture2D" uid="uid://b1hy364wr5wmi" path="res://graphics/pokemon/kecleon/front_shiny.png" id="7_nu5pf"]
+[ext_resource type="Texture2D" uid="uid://xdo8671vrgb" path="res://graphics/pokemon/kecleon/icon.png" id="8_n6ao5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_no4dq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_plcx7"]
+
+[sub_resource type="Resource" id="Resource_wjvxw"]
+script = ExtResource("9_no4dq")
+moveID = 168
+
+[sub_resource type="Resource" id="Resource_whiwd"]
+script = ExtResource("9_no4dq")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_b78ad"]
+script = ExtResource("9_no4dq")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fsd6g"]
+script = ExtResource("9_no4dq")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_7g3g1"]
+script = ExtResource("9_no4dq")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_l24ku"]
+script = ExtResource("9_no4dq")
+nivel = 4
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_red5v"]
+script = ExtResource("9_no4dq")
+nivel = 7
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_r0e2e"]
+script = ExtResource("9_no4dq")
+nivel = 10
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_m8nbe"]
+script = ExtResource("9_no4dq")
+nivel = 13
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_hnvac"]
+script = ExtResource("9_no4dq")
+nivel = 16
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_63j2b"]
+script = ExtResource("9_no4dq")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_1om7y"]
+script = ExtResource("9_no4dq")
+nivel = 21
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_db5ds"]
+script = ExtResource("9_no4dq")
+nivel = 25
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_8acln"]
+script = ExtResource("9_no4dq")
+nivel = 30
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_8ic54"]
+script = ExtResource("9_no4dq")
+nivel = 33
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_5stya"]
+script = ExtResource("9_no4dq")
+nivel = 38
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_6uvmu"]
+script = ExtResource("9_no4dq")
+nivel = 42
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_mdx72"]
+script = ExtResource("9_no4dq")
+nivel = 46
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_wtbym"]
+script = ExtResource("9_no4dq")
+nivel = 50
+moveID = 492
+
+[resource]
+script = ExtResource("10_plcx7")
+id = 352
+baseHP = 60
+baseAttack = 90
+baseDefense = 70
+baseSpeed = 40
+baseSpAttack = 60
+baseSpDefense = 120
+types = Array[int]([1, 1])
+catchRate = 200
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([16, 0, 168])
+categoryName = "Color Swap"
+speciesName = "Kecleon"
+cryID = ExtResource("3_gct7q")
+natDexNum = 352
+height = 1.0
+weight = 22.0
+description = "A Pokémon that has the ability to alter its
+body colors to match its surroundings.
+A Kecleon reverts to its original colors if
+it is startled."
+bodyColor = 3
+frontNormal = ExtResource("6_4r6ia")
+frontShiny = ExtResource("7_nu5pf")
+backNormal = ExtResource("1_werip")
+backShiny = ExtResource("2_ak628")
+icon = ExtResource("8_n6ao5")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_no4dq")]([SubResource("Resource_wjvxw"), SubResource("Resource_whiwd"), SubResource("Resource_b78ad"), SubResource("Resource_fsd6g"), SubResource("Resource_7g3g1"), SubResource("Resource_l24ku"), SubResource("Resource_red5v"), SubResource("Resource_r0e2e"), SubResource("Resource_m8nbe"), SubResource("Resource_hnvac"), SubResource("Resource_63j2b"), SubResource("Resource_1om7y"), SubResource("Resource_db5ds"), SubResource("Resource_8acln"), SubResource("Resource_8ic54"), SubResource("Resource_5stya"), SubResource("Resource_6uvmu"), SubResource("Resource_mdx72"), SubResource("Resource_wtbym")])

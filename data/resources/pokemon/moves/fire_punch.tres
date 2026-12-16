@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://chye3uq3iwylm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_8m8ny"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jgjlt"]
+
+[sub_resource type="Resource" id="Resource_k7dqh"]
+script = ExtResource("1_8m8ny")
+moveEffect = 3
+chance = 10
+
+[resource]
+script = ExtResource("2_jgjlt")
+id = 7
+moveName = "Fire Punch"
+description = "A fiery punch that may burn
+the foe."
+type = 11
+power = 75
+pp = 15
+makesContact = true
+punchingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_8m8ny")]([SubResource("Resource_k7dqh")])

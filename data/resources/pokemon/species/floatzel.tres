@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://btptm5bi2tipm"]
+
+[ext_resource type="Texture2D" uid="uid://dbrxh3nrv7vb2" path="res://graphics/pokemon/floatzel/back.png" id="1_q57dm"]
+[ext_resource type="Texture2D" uid="uid://cftshyfmc1rmf" path="res://graphics/pokemon/floatzel/back_shiny.png" id="2_jra1t"]
+[ext_resource type="AudioStream" uid="uid://bswo2mrk42sl5" path="res://sfx/se/cries/floatzel.wav" id="3_1m1kd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dndi7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2oxsk"]
+[ext_resource type="Texture2D" uid="uid://cidhumgwuomby" path="res://graphics/pokemon/floatzel/front.png" id="6_f5rmg"]
+[ext_resource type="Texture2D" uid="uid://dm7xin4h0q3w1" path="res://graphics/pokemon/floatzel/front_shiny.png" id="7_yadkw"]
+[ext_resource type="Texture2D" uid="uid://deejw6x13r5u4" path="res://graphics/pokemon/floatzel/icon.png" id="8_xh2cr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g24ug"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2erqq"]
+
+[sub_resource type="Resource" id="Resource_hcx16"]
+script = ExtResource("9_g24ug")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_1oyl5"]
+script = ExtResource("9_g24ug")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_4xrn0"]
+script = ExtResource("9_g24ug")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_nlexx"]
+script = ExtResource("9_g24ug")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_2w4v6"]
+script = ExtResource("9_g24ug")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_uhrxi"]
+script = ExtResource("9_g24ug")
+nivel = 15
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ef4qj"]
+script = ExtResource("9_g24ug")
+nivel = 18
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_83ym5"]
+script = ExtResource("9_g24ug")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_g8bp4"]
+script = ExtResource("9_g24ug")
+nivel = 24
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_mjr3w"]
+script = ExtResource("9_g24ug")
+nivel = 29
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_nkay2"]
+script = ExtResource("9_g24ug")
+nivel = 35
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_bqvyd"]
+script = ExtResource("9_g24ug")
+nivel = 41
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_cmi0g"]
+script = ExtResource("9_g24ug")
+nivel = 46
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_pph3t"]
+script = ExtResource("9_g24ug")
+nivel = 51
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_54o8q"]
+script = ExtResource("9_g24ug")
+nivel = 57
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_tirdg"]
+script = ExtResource("9_g24ug")
+nivel = 62
+moveID = 762
+
+[resource]
+script = ExtResource("10_2erqq")
+id = 419
+baseHP = 85
+baseAttack = 105
+baseDefense = 55
+baseSpeed = 115
+baseSpAttack = 85
+baseSpDefense = 50
+types = Array[int]([12, 12])
+catchRate = 75
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([33, 0, 41])
+categoryName = "Sea Weasel"
+speciesName = "Floatzel"
+cryID = ExtResource("3_1m1kd")
+natDexNum = 419
+height = 1.1
+weight = 33.5
+description = "Its flotation sac developed as a result
+of pursuing aquatic prey. It can double
+as a rubber raft. It assists in the rescues
+of drowning people."
+bodyColor = 5
+frontNormal = ExtResource("6_f5rmg")
+frontShiny = ExtResource("7_yadkw")
+backNormal = ExtResource("1_q57dm")
+backShiny = ExtResource("2_jra1t")
+icon = ExtResource("8_xh2cr")
+frontPicYOffset = 3
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_g24ug")]([SubResource("Resource_hcx16"), SubResource("Resource_1oyl5"), SubResource("Resource_4xrn0"), SubResource("Resource_nlexx"), SubResource("Resource_2w4v6"), SubResource("Resource_uhrxi"), SubResource("Resource_ef4qj"), SubResource("Resource_83ym5"), SubResource("Resource_g8bp4"), SubResource("Resource_mjr3w"), SubResource("Resource_nkay2"), SubResource("Resource_bqvyd"), SubResource("Resource_cmi0g"), SubResource("Resource_pph3t"), SubResource("Resource_54o8q"), SubResource("Resource_tirdg")])

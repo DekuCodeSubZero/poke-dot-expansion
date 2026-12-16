@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d16gruqnd4wtp"]
+
+[ext_resource type="Texture2D" uid="uid://do1qyjonvx8vd" path="res://graphics/pokemon/octillery/back.png" id="1_f51ok"]
+[ext_resource type="Texture2D" uid="uid://c3mb6gvedf8et" path="res://graphics/pokemon/octillery/back_shiny.png" id="2_3roep"]
+[ext_resource type="AudioStream" uid="uid://jgs1fne1eh62" path="res://sfx/se/cries/octillery.wav" id="3_0ba4x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fuqns"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2ygpo"]
+[ext_resource type="Texture2D" uid="uid://c7nsg08amwtva" path="res://graphics/pokemon/octillery/front.png" id="6_12ev1"]
+[ext_resource type="Texture2D" uid="uid://lw2eb2brmf4r" path="res://graphics/pokemon/octillery/front_shiny.png" id="7_3a6mj"]
+[ext_resource type="Texture2D" uid="uid://dtcycbtd2ugca" path="res://graphics/pokemon/octillery/icon.png" id="8_u2as0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nr5ny"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_syoqq"]
+
+[sub_resource type="Resource" id="Resource_hf0h5"]
+script = ExtResource("9_nr5ny")
+nivel = 0
+moveID = 190
+
+[sub_resource type="Resource" id="Resource_oo3pt"]
+script = ExtResource("9_nr5ny")
+moveID = 190
+
+[sub_resource type="Resource" id="Resource_nak5v"]
+script = ExtResource("9_nr5ny")
+moveID = 441
+
+[sub_resource type="Resource" id="Resource_6c62s"]
+script = ExtResource("9_nr5ny")
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_p2od4"]
+script = ExtResource("9_nr5ny")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_fm1yl"]
+script = ExtResource("9_nr5ny")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7rl78"]
+script = ExtResource("9_nr5ny")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_3sxpo"]
+script = ExtResource("9_nr5ny")
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_fywie"]
+script = ExtResource("9_nr5ny")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_3ugv1"]
+script = ExtResource("9_nr5ny")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_r22cu"]
+script = ExtResource("9_nr5ny")
+nivel = 16
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_pgtj7"]
+script = ExtResource("9_nr5ny")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_71348"]
+script = ExtResource("9_nr5ny")
+nivel = 24
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_rqexo"]
+script = ExtResource("9_nr5ny")
+nivel = 30
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_hx7uc"]
+script = ExtResource("9_nr5ny")
+nivel = 36
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_2nkje"]
+script = ExtResource("9_nr5ny")
+nivel = 42
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_txylf"]
+script = ExtResource("9_nr5ny")
+nivel = 48
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_3fkxb"]
+script = ExtResource("9_nr5ny")
+nivel = 54
+moveID = 63
+
+[resource]
+script = ExtResource("10_syoqq")
+id = 224
+baseHP = 75
+baseAttack = 105
+baseDefense = 75
+baseSpeed = 45
+baseSpAttack = 105
+baseSpDefense = 75
+types = Array[int]([12, 12])
+catchRate = 75
+evYieldAttack = 1
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 12])
+abilities = Array[int]([21, 97, 141])
+categoryName = "Jet"
+speciesName = "Octillery"
+cryID = ExtResource("3_0ba4x")
+natDexNum = 224
+height = 0.9
+weight = 28.5
+description = "It ensnares its foe with its suction-
+cupped tentacles before delivering the
+finishing blow. If the foe turns out to be
+too strong, it spews ink to escape."
+frontNormal = ExtResource("6_12ev1")
+frontShiny = ExtResource("7_3a6mj")
+backNormal = ExtResource("1_f51ok")
+backShiny = ExtResource("2_3roep")
+icon = ExtResource("8_u2as0")
+levelUpLearnset = Array[ExtResource("9_nr5ny")]([SubResource("Resource_hf0h5"), SubResource("Resource_oo3pt"), SubResource("Resource_nak5v"), SubResource("Resource_6c62s"), SubResource("Resource_p2od4"), SubResource("Resource_fm1yl"), SubResource("Resource_7rl78"), SubResource("Resource_3sxpo"), SubResource("Resource_fywie"), SubResource("Resource_3ugv1"), SubResource("Resource_r22cu"), SubResource("Resource_pgtj7"), SubResource("Resource_71348"), SubResource("Resource_rqexo"), SubResource("Resource_hx7uc"), SubResource("Resource_2nkje"), SubResource("Resource_txylf"), SubResource("Resource_3fkxb")])

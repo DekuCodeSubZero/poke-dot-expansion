@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbfrgkplt1acn"]
+
+[ext_resource type="Texture2D" uid="uid://bfoptwgheir7j" path="res://graphics/pokemon/thievul/back.png" id="1_cjf4f"]
+[ext_resource type="Texture2D" uid="uid://fdnvropp7k2h" path="res://graphics/pokemon/thievul/back_shiny.png" id="2_ad7vg"]
+[ext_resource type="AudioStream" uid="uid://dtje1iyuqpmab" path="res://sfx/se/cries/thievul.wav" id="3_6d2dk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_oiuxl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jnot0"]
+[ext_resource type="Texture2D" uid="uid://e0sfo87q1y0s" path="res://graphics/pokemon/thievul/front.png" id="6_xfew3"]
+[ext_resource type="Texture2D" uid="uid://21mo25aqqy70" path="res://graphics/pokemon/thievul/front_shiny.png" id="7_fp20r"]
+[ext_resource type="Texture2D" uid="uid://dpgorqi8bwoit" path="res://graphics/pokemon/thievul/icon.png" id="8_vq4sw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_co5o7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_15yrs"]
+
+[sub_resource type="Resource" id="Resource_jb7rr"]
+script = ExtResource("9_co5o7")
+nivel = 0
+moveID = 168
+
+[sub_resource type="Resource" id="Resource_3p8t8"]
+script = ExtResource("9_co5o7")
+moveID = 168
+
+[sub_resource type="Resource" id="Resource_i5xrq"]
+script = ExtResource("9_co5o7")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_7jmnj"]
+script = ExtResource("9_co5o7")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_t64io"]
+script = ExtResource("9_co5o7")
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_8j87c"]
+script = ExtResource("9_co5o7")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_0tq83"]
+script = ExtResource("9_co5o7")
+nivel = 12
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_kiy6u"]
+script = ExtResource("9_co5o7")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_dhctq"]
+script = ExtResource("9_co5o7")
+nivel = 22
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_bf2u1"]
+script = ExtResource("9_co5o7")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_pxnj6"]
+script = ExtResource("9_co5o7")
+nivel = 34
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_7s3ij"]
+script = ExtResource("9_co5o7")
+nivel = 40
+moveID = 541
+
+[sub_resource type="Resource" id="Resource_e8tfu"]
+script = ExtResource("9_co5o7")
+nivel = 46
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_bj8gk"]
+script = ExtResource("9_co5o7")
+nivel = 52
+moveID = 575
+
+[resource]
+script = ExtResource("10_15yrs")
+id = 828
+baseHP = 70
+baseAttack = 58
+baseDefense = 58
+baseSpeed = 90
+baseSpAttack = 87
+baseSpDefense = 92
+types = Array[int]([18, 18])
+catchRate = 127
+expYield = 159
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 84, 198])
+categoryName = "Fox"
+speciesName = "Thievul"
+cryID = ExtResource("3_6d2dk")
+natDexNum = 828
+height = 1.2
+weight = 19.9
+description = "It secretly marks potential targets with
+a scent. By following the scent, it
+stalks its targets and steals from them
+when they least expect it."
+bodyColor = 5
+frontNormal = ExtResource("6_xfew3")
+frontShiny = ExtResource("7_fp20r")
+backNormal = ExtResource("1_cjf4f")
+backShiny = ExtResource("2_ad7vg")
+icon = ExtResource("8_vq4sw")
+frontPicYOffset = 7
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_co5o7")]([SubResource("Resource_jb7rr"), SubResource("Resource_3p8t8"), SubResource("Resource_i5xrq"), SubResource("Resource_7jmnj"), SubResource("Resource_t64io"), SubResource("Resource_8j87c"), SubResource("Resource_0tq83"), SubResource("Resource_kiy6u"), SubResource("Resource_dhctq"), SubResource("Resource_bf2u1"), SubResource("Resource_pxnj6"), SubResource("Resource_7s3ij"), SubResource("Resource_e8tfu"), SubResource("Resource_bj8gk")])

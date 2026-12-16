@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://12w7nqmemawm"]
+
+[ext_resource type="Texture2D" uid="uid://c7aus6xsdumyd" path="res://graphics/pokemon/raticate/back.png" id="1_8xc7n"]
+[ext_resource type="Texture2D" uid="uid://vq1msuc0u218" path="res://graphics/pokemon/raticate/back_shiny.png" id="2_7cnh4"]
+[ext_resource type="AudioStream" uid="uid://chw6xti8ucpuj" path="res://sfx/se/cries/raticate.wav" id="3_fbt63"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1xoio"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2vt7d"]
+[ext_resource type="Texture2D" uid="uid://c6x1vgmw1byyr" path="res://graphics/pokemon/raticate/front.png" id="6_e1r0p"]
+[ext_resource type="Texture2D" uid="uid://c5jfijiftp0hy" path="res://graphics/pokemon/raticate/front_shiny.png" id="7_ipbwn"]
+[ext_resource type="Texture2D" uid="uid://du05re58p2kcx" path="res://graphics/pokemon/raticate/icon.png" id="8_xlf26"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f5yfj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5nnej"]
+
+[sub_resource type="Resource" id="Resource_nogm3"]
+script = ExtResource("9_f5yfj")
+nivel = 0
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_3k4gh"]
+script = ExtResource("9_f5yfj")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1l4nh"]
+script = ExtResource("9_f5yfj")
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_awgqa"]
+script = ExtResource("9_f5yfj")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vbds4"]
+script = ExtResource("9_f5yfj")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_7w2t5"]
+script = ExtResource("9_f5yfj")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_ui5yj"]
+script = ExtResource("9_f5yfj")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_vg1hj"]
+script = ExtResource("9_f5yfj")
+nivel = 4
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_ccopa"]
+script = ExtResource("9_f5yfj")
+nivel = 7
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_h571y"]
+script = ExtResource("9_f5yfj")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_gnp0d"]
+script = ExtResource("9_f5yfj")
+nivel = 13
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_p2dyp"]
+script = ExtResource("9_f5yfj")
+nivel = 16
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_be1l8"]
+script = ExtResource("9_f5yfj")
+nivel = 19
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_va5gm"]
+script = ExtResource("9_f5yfj")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_y7lwc"]
+script = ExtResource("9_f5yfj")
+nivel = 29
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_0jbxh"]
+script = ExtResource("9_f5yfj")
+nivel = 34
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_n3opt"]
+script = ExtResource("9_f5yfj")
+nivel = 39
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_beosx"]
+script = ExtResource("9_f5yfj")
+nivel = 44
+moveID = 283
+
+[resource]
+script = ExtResource("10_5nnej")
+id = 20
+baseHP = 55
+baseAttack = 81
+baseDefense = 60
+baseSpeed = 97
+baseSpAttack = 50
+types = Array[int]([1, 1])
+catchRate = 127
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 62, 55])
+categoryName = "Mouse"
+speciesName = "Raticate"
+cryID = ExtResource("3_fbt63")
+natDexNum = 20
+height = 0.7
+weight = 18.5
+description = "A Raticate's sturdy fangs grow steadily.
+To keep them ground down, it gnaws on
+rocks and logs. It may even chew on the
+walls of houses."
+bodyColor = 5
+frontNormal = ExtResource("6_e1r0p")
+frontShiny = ExtResource("7_ipbwn")
+backNormal = ExtResource("1_8xc7n")
+backShiny = ExtResource("2_7cnh4")
+icon = ExtResource("8_xlf26")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_f5yfj")]([SubResource("Resource_nogm3"), SubResource("Resource_3k4gh"), SubResource("Resource_1l4nh"), SubResource("Resource_awgqa"), SubResource("Resource_vbds4"), SubResource("Resource_7w2t5"), SubResource("Resource_ui5yj"), SubResource("Resource_vg1hj"), SubResource("Resource_ccopa"), SubResource("Resource_h571y"), SubResource("Resource_gnp0d"), SubResource("Resource_p2dyp"), SubResource("Resource_be1l8"), SubResource("Resource_va5gm"), SubResource("Resource_y7lwc"), SubResource("Resource_0jbxh"), SubResource("Resource_n3opt"), SubResource("Resource_beosx")])
+formSpeciesIDTable = Array[int]([20, 957, 1476])

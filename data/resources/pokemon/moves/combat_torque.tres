@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bjpgct3j0lkpl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_wwpuh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5kg20"]
+
+[sub_resource type="Resource" id="Resource_3yhdw"]
+script = ExtResource("1_wwpuh")
+moveEffect = 5
+chance = 30
+
+[resource]
+script = ExtResource("2_5kg20")
+id = 825
+moveName = "Combat Torque"
+description = "---"
+type = 2
+power = 100
+pp = 10
+mirrorMoveBanned = true
+meFirstBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+encoreBanned = true
+sketchBanned = true
+additionalEffects = Array[ExtResource("1_wwpuh")]([SubResource("Resource_3yhdw")])

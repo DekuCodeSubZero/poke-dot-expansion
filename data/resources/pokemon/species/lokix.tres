@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdi3wfr5dala8"]
+
+[ext_resource type="Texture2D" uid="uid://bw5ix4kpttsva" path="res://graphics/pokemon/lokix/back.png" id="1_enra2"]
+[ext_resource type="Texture2D" uid="uid://pvoa3cviog5k" path="res://graphics/pokemon/lokix/back_shiny.png" id="2_6sbua"]
+[ext_resource type="AudioStream" uid="uid://cmy1xi1cxatcb" path="res://sfx/se/cries/lokix.wav" id="3_tlxxo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2ly4q"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_34tvj"]
+[ext_resource type="Texture2D" uid="uid://prh77qc54u88" path="res://graphics/pokemon/lokix/front.png" id="6_ka8tt"]
+[ext_resource type="Texture2D" uid="uid://cgt10g5jdy4us" path="res://graphics/pokemon/lokix/front_shiny.png" id="7_yk5ms"]
+[ext_resource type="Texture2D" uid="uid://cml82lmdp7cpc" path="res://graphics/pokemon/lokix/icon.png" id="8_c41pu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vvay0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qhk1r"]
+
+[sub_resource type="Resource" id="Resource_rfc5w"]
+script = ExtResource("9_vvay0")
+nivel = 0
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_vi2k5"]
+script = ExtResource("9_vvay0")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ka4iy"]
+script = ExtResource("9_vvay0")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t8dct"]
+script = ExtResource("9_vvay0")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_nm6km"]
+script = ExtResource("9_vvay0")
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_6gnlo"]
+script = ExtResource("9_vvay0")
+nivel = 4
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_7rcvq"]
+script = ExtResource("9_vvay0")
+nivel = 6
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7rll8"]
+script = ExtResource("9_vvay0")
+nivel = 9
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_x7i3r"]
+script = ExtResource("9_vvay0")
+nivel = 11
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_gyk24"]
+script = ExtResource("9_vvay0")
+nivel = 14
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_h5ysp"]
+script = ExtResource("9_vvay0")
+nivel = 18
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_15w2m"]
+script = ExtResource("9_vvay0")
+nivel = 22
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_midop"]
+script = ExtResource("9_vvay0")
+nivel = 28
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_p4d2r"]
+script = ExtResource("9_vvay0")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_avfkc"]
+script = ExtResource("9_vvay0")
+nivel = 36
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_jmytx"]
+script = ExtResource("9_vvay0")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_idfu6"]
+script = ExtResource("9_vvay0")
+nivel = 44
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_s0lgt"]
+script = ExtResource("9_vvay0")
+nivel = 48
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_q3sen"]
+script = ExtResource("9_vvay0")
+nivel = 53
+moveID = 781
+
+[resource]
+script = ExtResource("10_qhk1r")
+id = 1304
+baseHP = 71
+baseAttack = 102
+baseDefense = 78
+baseSpeed = 92
+baseSpAttack = 52
+baseSpDefense = 55
+types = Array[int]([7, 18])
+catchRate = 30
+expYield = 158
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+friendship = 0
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 110])
+categoryName = "Grasshopper"
+speciesName = "Lokix"
+cryID = ExtResource("3_tlxxo")
+natDexNum = 1304
+height = 1.0
+weight = 17.5
+description = "When it decides to fight all out, it
+stands on its previously folded
+legs to enter Showdown Mode. It
+neutralizes its enemies in short order."
+bodyColor = 7
+frontNormal = ExtResource("6_ka8tt")
+frontShiny = ExtResource("7_yk5ms")
+backNormal = ExtResource("1_enra2")
+backShiny = ExtResource("2_6sbua")
+icon = ExtResource("8_c41pu")
+frontPicYOffset = 3
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_vvay0")]([SubResource("Resource_rfc5w"), SubResource("Resource_vi2k5"), SubResource("Resource_ka4iy"), SubResource("Resource_t8dct"), SubResource("Resource_nm6km"), SubResource("Resource_6gnlo"), SubResource("Resource_7rcvq"), SubResource("Resource_7rll8"), SubResource("Resource_x7i3r"), SubResource("Resource_gyk24"), SubResource("Resource_h5ysp"), SubResource("Resource_15w2m"), SubResource("Resource_midop"), SubResource("Resource_p4d2r"), SubResource("Resource_avfkc"), SubResource("Resource_jmytx"), SubResource("Resource_idfu6"), SubResource("Resource_s0lgt"), SubResource("Resource_q3sen")])

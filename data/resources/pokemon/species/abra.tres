@@ -1,0 +1,58 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8nysnbqowtvf"]
+
+[ext_resource type="Texture2D" uid="uid://cgrosfehqnh48" path="res://graphics/pokemon/abra/back.png" id="1_b3x4v"]
+[ext_resource type="Texture2D" uid="uid://1wmabuwm8q5u" path="res://graphics/pokemon/abra/back_shiny.png" id="2_wi26k"]
+[ext_resource type="AudioStream" uid="uid://w00lollf7fe5" path="res://sfx/se/cries/abra.wav" id="3_kngvj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5elam"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_w2v14"]
+[ext_resource type="Texture2D" uid="uid://by3it8bs5b5ce" path="res://graphics/pokemon/abra/front.png" id="6_sg6y7"]
+[ext_resource type="Texture2D" uid="uid://tovdvjrhetu3" path="res://graphics/pokemon/abra/front_shiny.png" id="7_h4hnu"]
+[ext_resource type="Texture2D" uid="uid://1s88eqhabfqw" path="res://graphics/pokemon/abra/icon.png" id="8_m3cye"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qdae3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_as8el"]
+
+[sub_resource type="Resource" id="Resource_etmsp"]
+script = ExtResource("4_5elam")
+metodo = 1
+param = 16
+especieDestino = 64
+
+[sub_resource type="Resource" id="Resource_phhqi"]
+script = ExtResource("9_qdae3")
+moveID = 100
+
+[resource]
+script = ExtResource("10_as8el")
+id = 63
+baseHP = 25
+baseAttack = 20
+baseDefense = 15
+baseSpeed = 90
+baseSpAttack = 105
+types = Array[int]([15, 15])
+catchRate = 200
+expYield = 62
+evYieldSpAttack = 1
+itemRare = 435
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([28, 39, 98])
+categoryName = "Psi"
+speciesName = "Abra"
+cryID = ExtResource("3_kngvj")
+natDexNum = 63
+height = 0.9
+weight = 19.5
+description = "A Pokémon that sleeps 18 hours a day.
+Observation revealed that it uses
+Teleport to change its location once
+every hour."
+bodyColor = 5
+frontNormal = ExtResource("6_sg6y7")
+frontShiny = ExtResource("7_h4hnu")
+backNormal = ExtResource("1_b3x4v")
+backShiny = ExtResource("2_wi26k")
+icon = ExtResource("8_m3cye")
+levelUpLearnset = Array[ExtResource("9_qdae3")]([SubResource("Resource_phhqi")])
+evolutions = Array[ExtResource("4_5elam")]([SubResource("Resource_etmsp")])

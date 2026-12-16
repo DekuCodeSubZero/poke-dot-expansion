@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wo16s5xeb5ef"]
+
+[ext_resource type="Texture2D" uid="uid://daefg6yvqbjki" path="res://graphics/pokemon/lotad/back.png" id="1_37pw3"]
+[ext_resource type="Texture2D" uid="uid://m4yx6w2ccd0o" path="res://graphics/pokemon/lotad/back_shiny.png" id="2_ntsfo"]
+[ext_resource type="AudioStream" uid="uid://dnxo5r43oe8fo" path="res://sfx/se/cries/lotad.wav" id="3_gyj4u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_frb7n"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4twhq"]
+[ext_resource type="Texture2D" uid="uid://cewqyaeew6ykx" path="res://graphics/pokemon/lotad/front.png" id="6_emrur"]
+[ext_resource type="Texture2D" uid="uid://uhhm7ynocgxe" path="res://graphics/pokemon/lotad/front_shiny.png" id="7_hevr5"]
+[ext_resource type="Texture2D" uid="uid://k81atjxojdiw" path="res://graphics/pokemon/lotad/icon.png" id="8_ws2ia"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oe6ia"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8awdl"]
+
+[sub_resource type="Resource" id="Resource_5qeoo"]
+script = ExtResource("4_frb7n")
+metodo = 1
+param = 14
+especieDestino = 271
+
+[sub_resource type="Resource" id="Resource_xlo8k"]
+script = ExtResource("9_oe6ia")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_yuiin"]
+script = ExtResource("9_oe6ia")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_6gigj"]
+script = ExtResource("9_oe6ia")
+nivel = 3
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_kc31m"]
+script = ExtResource("9_oe6ia")
+nivel = 6
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_wm7ic"]
+script = ExtResource("9_oe6ia")
+nivel = 9
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_c876a"]
+script = ExtResource("9_oe6ia")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_mpcla"]
+script = ExtResource("9_oe6ia")
+nivel = 16
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_rk21e"]
+script = ExtResource("9_oe6ia")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_vcpde"]
+script = ExtResource("9_oe6ia")
+nivel = 24
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_baiav"]
+script = ExtResource("9_oe6ia")
+nivel = 28
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_uru2o"]
+script = ExtResource("9_oe6ia")
+nivel = 33
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_4pcs3"]
+script = ExtResource("9_oe6ia")
+nivel = 38
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_rlm3m"]
+script = ExtResource("9_oe6ia")
+nivel = 43
+moveID = 412
+
+[resource]
+script = ExtResource("10_8awdl")
+id = 270
+baseHP = 40
+baseAttack = 30
+baseDefense = 30
+baseSpeed = 30
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([12, 13])
+evYieldSpDefense = 1
+itemRare = 464
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([2, 7])
+abilities = Array[int]([33, 44, 20])
+categoryName = "Water Weed"
+speciesName = "Lotad"
+cryID = ExtResource("3_gyj4u")
+natDexNum = 270
+height = 0.5
+weight = 2.6
+description = "This Pokémon lives in ponds with clean
+water. It is known to ferry small Pokémon
+across ponds by carrying them on the
+broad leaf on its head."
+bodyColor = 3
+frontNormal = ExtResource("6_emrur")
+frontShiny = ExtResource("7_hevr5")
+backNormal = ExtResource("1_37pw3")
+backShiny = ExtResource("2_ntsfo")
+icon = ExtResource("8_ws2ia")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_oe6ia")]([SubResource("Resource_xlo8k"), SubResource("Resource_yuiin"), SubResource("Resource_6gigj"), SubResource("Resource_kc31m"), SubResource("Resource_wm7ic"), SubResource("Resource_c876a"), SubResource("Resource_mpcla"), SubResource("Resource_rk21e"), SubResource("Resource_vcpde"), SubResource("Resource_baiav"), SubResource("Resource_uru2o"), SubResource("Resource_4pcs3"), SubResource("Resource_rlm3m")])
+evolutions = Array[ExtResource("4_frb7n")]([SubResource("Resource_5qeoo")])

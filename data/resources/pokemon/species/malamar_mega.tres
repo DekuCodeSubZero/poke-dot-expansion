@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://camkxm302doiq"]
+
+[ext_resource type="Texture2D" uid="uid://ca78yajtpv82f" path="res://graphics/pokemon/malamar/mega/back.png" id="1_cdewb"]
+[ext_resource type="Texture2D" uid="uid://c8ohantafivmh" path="res://graphics/pokemon/malamar/mega/back_shiny.png" id="2_xit5a"]
+[ext_resource type="AudioStream" uid="uid://dcgrp3nxjyx3b" path="res://sfx/se/cries/malamar_mega.wav" id="3_r37qt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4txkh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ucf8r"]
+[ext_resource type="Texture2D" uid="uid://r51r6m64ulcb" path="res://graphics/pokemon/malamar/mega/front.png" id="6_oslkm"]
+[ext_resource type="Texture2D" uid="uid://cinjjvsdbaglg" path="res://graphics/pokemon/malamar/mega/front_shiny.png" id="7_1fqx8"]
+[ext_resource type="Texture2D" uid="uid://c34tsphfj1ydd" path="res://graphics/pokemon/malamar/mega/icon.png" id="8_rbqvo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s6wyv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mlscr"]
+
+[sub_resource type="Resource" id="Resource_fxdi2"]
+script = ExtResource("5_ucf8r")
+metodo = 14
+especieDestino = 1542
+item = 848
+
+[sub_resource type="Resource" id="Resource_tpl6t"]
+script = ExtResource("5_ucf8r")
+metodo = 5
+especieDestino = 687
+
+[sub_resource type="Resource" id="Resource_5et6b"]
+script = ExtResource("5_ucf8r")
+metodo = 7
+especieDestino = 687
+
+[sub_resource type="Resource" id="Resource_eeta2"]
+script = ExtResource("9_s6wyv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_vcpk3"]
+script = ExtResource("9_s6wyv")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_avfws"]
+script = ExtResource("9_s6wyv")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_7fwgw"]
+script = ExtResource("9_s6wyv")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_erap6"]
+script = ExtResource("9_s6wyv")
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_wnkbh"]
+script = ExtResource("9_s6wyv")
+nivel = 9
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_rjmqw"]
+script = ExtResource("9_s6wyv")
+nivel = 12
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_ghdpi"]
+script = ExtResource("9_s6wyv")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ry4lc"]
+script = ExtResource("9_s6wyv")
+nivel = 18
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_6gcoh"]
+script = ExtResource("9_s6wyv")
+nivel = 21
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_1x5b6"]
+script = ExtResource("9_s6wyv")
+nivel = 24
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_hfh0c"]
+script = ExtResource("9_s6wyv")
+nivel = 27
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_t6rsm"]
+script = ExtResource("9_s6wyv")
+nivel = 33
+moveID = 415
+
+[sub_resource type="Resource" id="Resource_q4lve"]
+script = ExtResource("9_s6wyv")
+nivel = 37
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_2bmur"]
+script = ExtResource("9_s6wyv")
+nivel = 42
+moveID = 576
+
+[sub_resource type="Resource" id="Resource_8pkn7"]
+script = ExtResource("9_s6wyv")
+nivel = 47
+moveID = 276
+
+[resource]
+script = ExtResource("10_mlscr")
+id = 1542
+baseHP = 86
+baseAttack = 102
+baseDefense = 88
+baseSpeed = 88
+baseSpAttack = 98
+baseSpDefense = 120
+types = Array[int]([18, 15])
+catchRate = 80
+expYield = 169
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 12])
+abilities = Array[int]([126, 126, 126])
+categoryName = "Overturning"
+speciesName = "Malamar"
+cryID = ExtResource("3_r37qt")
+natDexNum = 687
+height = 2.9
+weight = 69.8
+description = "It uses its colorful lights to
+overwrite the personality and
+memories of others-and to
+control them."
+bodyColor = 1
+frontNormal = ExtResource("6_oslkm")
+frontShiny = ExtResource("7_1fqx8")
+backNormal = ExtResource("1_cdewb")
+backShiny = ExtResource("2_xit5a")
+icon = ExtResource("8_rbqvo")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_s6wyv")]([SubResource("Resource_eeta2"), SubResource("Resource_vcpk3"), SubResource("Resource_avfws"), SubResource("Resource_7fwgw"), SubResource("Resource_erap6"), SubResource("Resource_wnkbh"), SubResource("Resource_rjmqw"), SubResource("Resource_ghdpi"), SubResource("Resource_ry4lc"), SubResource("Resource_6gcoh"), SubResource("Resource_1x5b6"), SubResource("Resource_hfh0c"), SubResource("Resource_t6rsm"), SubResource("Resource_q4lve"), SubResource("Resource_2bmur"), SubResource("Resource_8pkn7")])
+formSpeciesIDTable = Array[int]([687, 1542])
+formChangeTable = Array[ExtResource("5_ucf8r")]([SubResource("Resource_fxdi2"), SubResource("Resource_tpl6t"), SubResource("Resource_5et6b")])
+isMegaEvolution = true

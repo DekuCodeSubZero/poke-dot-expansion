@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cfu3ib40iutpe"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_fyawx"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_s02jm"]
+
+[sub_resource type="Resource" id="Resource_v78p1"]
+script = ExtResource("1_fyawx")
+moveEffect = 94
+
+[resource]
+script = ExtResource("2_s02jm")
+id = 285
+moveName = "Skill Swap"
+description = "The user swaps
+Abilities with the target."
+effect = 119
+type = 15
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 14
+ignoresSubstitute = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_fyawx")]([SubResource("Resource_v78p1")])

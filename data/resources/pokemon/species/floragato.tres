@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bch0ai2clgpku"]
+
+[ext_resource type="Texture2D" uid="uid://1wd7cur67scv" path="res://graphics/pokemon/floragato/back.png" id="1_6j0ef"]
+[ext_resource type="Texture2D" uid="uid://d10hwonfksdc8" path="res://graphics/pokemon/floragato/back_shiny.png" id="2_t1hrg"]
+[ext_resource type="AudioStream" uid="uid://bdvi06r8fjvby" path="res://sfx/se/cries/floragato.wav" id="3_80tsn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bwmth"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8hsha"]
+[ext_resource type="Texture2D" uid="uid://b0dapyjj7601n" path="res://graphics/pokemon/floragato/front.png" id="6_a4n7t"]
+[ext_resource type="Texture2D" uid="uid://brko8smcjifuf" path="res://graphics/pokemon/floragato/front_shiny.png" id="7_b1n1n"]
+[ext_resource type="Texture2D" uid="uid://b0y2pj0h5bd6m" path="res://graphics/pokemon/floragato/icon.png" id="8_slkdx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t3s2e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_krrhe"]
+
+[sub_resource type="Resource" id="Resource_u7ggg"]
+script = ExtResource("4_bwmth")
+metodo = 1
+param = 36
+especieDestino = 1291
+
+[sub_resource type="Resource" id="Resource_fyyps"]
+script = ExtResource("9_t3s2e")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_mve2q"]
+script = ExtResource("9_t3s2e")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_7c3jf"]
+script = ExtResource("9_t3s2e")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_7anjh"]
+script = ExtResource("9_t3s2e")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_v1p3r"]
+script = ExtResource("9_t3s2e")
+nivel = 10
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_q12t5"]
+script = ExtResource("9_t3s2e")
+nivel = 13
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_6v8y1"]
+script = ExtResource("9_t3s2e")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_vla07"]
+script = ExtResource("9_t3s2e")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_8ws0r"]
+script = ExtResource("9_t3s2e")
+nivel = 24
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_xsq34"]
+script = ExtResource("9_t3s2e")
+nivel = 28
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_18oj0"]
+script = ExtResource("9_t3s2e")
+nivel = 33
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_cpsy8"]
+script = ExtResource("9_t3s2e")
+nivel = 38
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_bsg0e"]
+script = ExtResource("9_t3s2e")
+nivel = 42
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_sycas"]
+script = ExtResource("9_t3s2e")
+nivel = 46
+moveID = 437
+
+[resource]
+script = ExtResource("10_krrhe")
+id = 1290
+baseHP = 61
+baseAttack = 80
+baseDefense = 63
+baseSpeed = 83
+baseSpAttack = 60
+baseSpDefense = 63
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 144
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([65, 0, 168])
+categoryName = "Grass Cat"
+speciesName = "Floragato"
+cryID = ExtResource("3_80tsn")
+natDexNum = 1290
+height = 0.9
+weight = 12.2
+description = "Floragato deftly wields the vine
+hidden beneath its long fur, slamming
+the hard flower bud against its
+opponents."
+bodyColor = 3
+frontNormal = ExtResource("6_a4n7t")
+frontShiny = ExtResource("7_b1n1n")
+backNormal = ExtResource("1_6j0ef")
+backShiny = ExtResource("2_t1hrg")
+icon = ExtResource("8_slkdx")
+frontPicYOffset = 3
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_t3s2e")]([SubResource("Resource_fyyps"), SubResource("Resource_mve2q"), SubResource("Resource_7c3jf"), SubResource("Resource_7anjh"), SubResource("Resource_v1p3r"), SubResource("Resource_q12t5"), SubResource("Resource_6v8y1"), SubResource("Resource_vla07"), SubResource("Resource_8ws0r"), SubResource("Resource_xsq34"), SubResource("Resource_18oj0"), SubResource("Resource_cpsy8"), SubResource("Resource_bsg0e"), SubResource("Resource_sycas")])
+evolutions = Array[ExtResource("4_bwmth")]([SubResource("Resource_u7ggg")])

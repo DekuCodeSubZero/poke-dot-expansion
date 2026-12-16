@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cu4ky0cyv64sw"]
+
+[ext_resource type="Texture2D" uid="uid://ljw2m5hdti2b" path="res://graphics/pokemon/pheromosa/back.png" id="1_uie4i"]
+[ext_resource type="Texture2D" uid="uid://cswnqgku2xcib" path="res://graphics/pokemon/pheromosa/back_shiny.png" id="2_4bo2o"]
+[ext_resource type="AudioStream" uid="uid://djn8fkv8hs2ta" path="res://sfx/se/cries/pheromosa.wav" id="3_8oxxd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4xofa"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8q6xp"]
+[ext_resource type="Texture2D" uid="uid://c38f8jj1c8dva" path="res://graphics/pokemon/pheromosa/front.png" id="6_gpv5l"]
+[ext_resource type="Texture2D" uid="uid://d3djsleecbflt" path="res://graphics/pokemon/pheromosa/front_shiny.png" id="7_yibn1"]
+[ext_resource type="Texture2D" uid="uid://864sospbx2qu" path="res://graphics/pokemon/pheromosa/icon.png" id="8_bybhd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vd20k"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6v0lj"]
+
+[sub_resource type="Resource" id="Resource_rdhaa"]
+script = ExtResource("9_vd20k")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_8b5xg"]
+script = ExtResource("9_vd20k")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_l85va"]
+script = ExtResource("9_vd20k")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_2r73q"]
+script = ExtResource("9_vd20k")
+nivel = 10
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_jp7lw"]
+script = ExtResource("9_vd20k")
+nivel = 15
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_gyimf"]
+script = ExtResource("9_vd20k")
+nivel = 20
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_caqwr"]
+script = ExtResource("9_vd20k")
+nivel = 25
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_4tiro"]
+script = ExtResource("9_vd20k")
+nivel = 30
+moveID = 167
+
+[sub_resource type="Resource" id="Resource_kc485"]
+script = ExtResource("9_vd20k")
+nivel = 35
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_7difc"]
+script = ExtResource("9_vd20k")
+nivel = 40
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_wk50w"]
+script = ExtResource("9_vd20k")
+nivel = 45
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_xajrn"]
+script = ExtResource("9_vd20k")
+nivel = 50
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_ffwtn"]
+script = ExtResource("9_vd20k")
+nivel = 55
+moveID = 646
+
+[sub_resource type="Resource" id="Resource_wnopd"]
+script = ExtResource("9_vd20k")
+nivel = 60
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_rmsao"]
+script = ExtResource("9_vd20k")
+nivel = 65
+moveID = 483
+
+[sub_resource type="Resource" id="Resource_p1e44"]
+script = ExtResource("9_vd20k")
+nivel = 70
+moveID = 136
+
+[resource]
+script = ExtResource("10_6v0lj")
+id = 795
+baseHP = 71
+baseAttack = 137
+baseDefense = 37
+baseSpeed = 151
+baseSpAttack = 137
+baseSpDefense = 37
+types = Array[int]([7, 2])
+catchRate = 45
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Lissome"
+speciesName = "Pheromosa"
+cryID = ExtResource("3_8oxxd")
+natDexNum = 795
+height = 1.8
+weight = 25.0
+description = "One of the dangerous Ultra Beasts,
+it refuses to touch anything, perhaps
+because it senses some uncleanness
+in this world."
+bodyColor = 8
+frontNormal = ExtResource("6_gpv5l")
+frontShiny = ExtResource("7_yibn1")
+backNormal = ExtResource("1_uie4i")
+backShiny = ExtResource("2_4bo2o")
+icon = ExtResource("8_bybhd")
+frontPicYOffset = 1
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_vd20k")]([SubResource("Resource_rdhaa"), SubResource("Resource_8b5xg"), SubResource("Resource_l85va"), SubResource("Resource_2r73q"), SubResource("Resource_jp7lw"), SubResource("Resource_gyimf"), SubResource("Resource_caqwr"), SubResource("Resource_4tiro"), SubResource("Resource_kc485"), SubResource("Resource_7difc"), SubResource("Resource_wk50w"), SubResource("Resource_xajrn"), SubResource("Resource_ffwtn"), SubResource("Resource_wnopd"), SubResource("Resource_rmsao"), SubResource("Resource_p1e44")])
+isUltraBeast = true

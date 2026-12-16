@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cre8uhbtd6peb"]
+
+[ext_resource type="Texture2D" uid="uid://ipxpb7k2uv77" path="res://graphics/pokemon/krabby/back.png" id="1_j1k0p"]
+[ext_resource type="Texture2D" uid="uid://bbkukdxxevkdd" path="res://graphics/pokemon/krabby/back_shiny.png" id="2_4ixwk"]
+[ext_resource type="AudioStream" uid="uid://wmohvr0po7sa" path="res://sfx/se/cries/krabby.wav" id="3_gbx1b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k2vu4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h1aa2"]
+[ext_resource type="Texture2D" uid="uid://c8qtadf0tal6q" path="res://graphics/pokemon/krabby/front.png" id="6_agtwf"]
+[ext_resource type="Texture2D" uid="uid://k6jb35gnf2n6" path="res://graphics/pokemon/krabby/front_shiny.png" id="7_bmpl0"]
+[ext_resource type="Texture2D" uid="uid://df40ydgqjjckb" path="res://graphics/pokemon/krabby/icon.png" id="8_7b6fq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_the68"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7l2u7"]
+
+[sub_resource type="Resource" id="Resource_04h8w"]
+script = ExtResource("4_k2vu4")
+metodo = 1
+param = 28
+especieDestino = 99
+
+[sub_resource type="Resource" id="Resource_ho40u"]
+script = ExtResource("9_the68")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_hprf1"]
+script = ExtResource("9_the68")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4g82w"]
+script = ExtResource("9_the68")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_f3hbt"]
+script = ExtResource("9_the68")
+nivel = 8
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_buvh0"]
+script = ExtResource("9_the68")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_7dog0"]
+script = ExtResource("9_the68")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_vr18o"]
+script = ExtResource("9_the68")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_s3y5s"]
+script = ExtResource("9_the68")
+nivel = 24
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_8qo5c"]
+script = ExtResource("9_the68")
+nivel = 29
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_np0ab"]
+script = ExtResource("9_the68")
+nivel = 32
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_p0dxv"]
+script = ExtResource("9_the68")
+nivel = 36
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_lbg6l"]
+script = ExtResource("9_the68")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_peemj"]
+script = ExtResource("9_the68")
+nivel = 44
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_p1k01"]
+script = ExtResource("9_the68")
+nivel = 48
+moveID = 12
+
+[resource]
+script = ExtResource("10_7l2u7")
+id = 98
+baseHP = 30
+baseAttack = 105
+baseDefense = 90
+baseSpeed = 50
+baseSpAttack = 25
+baseSpDefense = 25
+types = Array[int]([12, 12])
+catchRate = 225
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([52, 75, 125])
+categoryName = "River Crab"
+speciesName = "Krabby"
+cryID = ExtResource("3_gbx1b")
+natDexNum = 98
+height = 0.4
+weight = 6.5
+description = "Krabby live in holes dug into beaches.
+On sandy shores with little in the way
+of food, they can be seen squabbling with
+each other over territory."
+frontNormal = ExtResource("6_agtwf")
+frontShiny = ExtResource("7_bmpl0")
+backNormal = ExtResource("1_j1k0p")
+backShiny = ExtResource("2_4ixwk")
+icon = ExtResource("8_7b6fq")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_the68")]([SubResource("Resource_ho40u"), SubResource("Resource_hprf1"), SubResource("Resource_4g82w"), SubResource("Resource_f3hbt"), SubResource("Resource_buvh0"), SubResource("Resource_7dog0"), SubResource("Resource_vr18o"), SubResource("Resource_s3y5s"), SubResource("Resource_8qo5c"), SubResource("Resource_np0ab"), SubResource("Resource_p0dxv"), SubResource("Resource_lbg6l"), SubResource("Resource_peemj"), SubResource("Resource_p1k01")])
+evolutions = Array[ExtResource("4_k2vu4")]([SubResource("Resource_04h8w")])

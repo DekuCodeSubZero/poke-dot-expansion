@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c177fhbpf4lki"]
+
+[ext_resource type="Texture2D" uid="uid://bwtesws5cwxw1" path="res://graphics/pokemon/stakataka/back.png" id="1_5gxex"]
+[ext_resource type="Texture2D" uid="uid://d0t31dsqjl416" path="res://graphics/pokemon/stakataka/back_shiny.png" id="2_h6vdx"]
+[ext_resource type="AudioStream" uid="uid://bn5eqn1weulr7" path="res://sfx/se/cries/stakataka.wav" id="3_7ilxk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n23ta"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i5n3m"]
+[ext_resource type="Texture2D" uid="uid://dxuhv2lt6ufxp" path="res://graphics/pokemon/stakataka/front.png" id="6_ciisn"]
+[ext_resource type="Texture2D" uid="uid://cyckwpla8ejn0" path="res://graphics/pokemon/stakataka/front_shiny.png" id="7_rx1ww"]
+[ext_resource type="Texture2D" uid="uid://b6d0bkgrs5iad" path="res://graphics/pokemon/stakataka/icon.png" id="8_brwqf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3y6v7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5iitj"]
+
+[sub_resource type="Resource" id="Resource_8reqr"]
+script = ExtResource("9_3y6v7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ouqp4"]
+script = ExtResource("9_3y6v7")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_uul7s"]
+script = ExtResource("9_3y6v7")
+nivel = 5
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_y52bc"]
+script = ExtResource("9_3y6v7")
+nivel = 10
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_y1jd4"]
+script = ExtResource("9_3y6v7")
+nivel = 15
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_qvdou"]
+script = ExtResource("9_3y6v7")
+nivel = 20
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_hn62i"]
+script = ExtResource("9_3y6v7")
+nivel = 25
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_phv1m"]
+script = ExtResource("9_3y6v7")
+nivel = 30
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_tds3g"]
+script = ExtResource("9_3y6v7")
+nivel = 35
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_88ib1"]
+script = ExtResource("9_3y6v7")
+nivel = 40
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_s2f45"]
+script = ExtResource("9_3y6v7")
+nivel = 45
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_r7w0o"]
+script = ExtResource("9_3y6v7")
+nivel = 50
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_v6b5o"]
+script = ExtResource("9_3y6v7")
+nivel = 55
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_45mp5"]
+script = ExtResource("9_3y6v7")
+nivel = 60
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_g133b"]
+script = ExtResource("9_3y6v7")
+nivel = 65
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_0pgqg"]
+script = ExtResource("9_3y6v7")
+nivel = 70
+moveID = 38
+
+[resource]
+script = ExtResource("10_5iitj")
+id = 805
+baseHP = 61
+baseAttack = 131
+baseDefense = 211
+baseSpeed = 13
+baseSpAttack = 53
+baseSpDefense = 101
+types = Array[int]([6, 9])
+catchRate = 30
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Rampart"
+speciesName = "Stakataka"
+cryID = ExtResource("3_7ilxk")
+natDexNum = 805
+height = 5.5
+weight = 820.0
+description = "It appeared from an Ultra Wormhole. Each
+one appears to be made up of many life-
+forms stacked one on top of each other."
+bodyColor = 7
+frontNormal = ExtResource("6_ciisn")
+frontShiny = ExtResource("7_rx1ww")
+backNormal = ExtResource("1_5gxex")
+backShiny = ExtResource("2_h6vdx")
+icon = ExtResource("8_brwqf")
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_3y6v7")]([SubResource("Resource_8reqr"), SubResource("Resource_ouqp4"), SubResource("Resource_uul7s"), SubResource("Resource_y52bc"), SubResource("Resource_y1jd4"), SubResource("Resource_qvdou"), SubResource("Resource_hn62i"), SubResource("Resource_phv1m"), SubResource("Resource_tds3g"), SubResource("Resource_88ib1"), SubResource("Resource_s2f45"), SubResource("Resource_r7w0o"), SubResource("Resource_v6b5o"), SubResource("Resource_45mp5"), SubResource("Resource_g133b"), SubResource("Resource_0pgqg")])
+isUltraBeast = true

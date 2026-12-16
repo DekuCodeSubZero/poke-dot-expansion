@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://drg8eawecjfy"]
+
+[ext_resource type="Texture2D" uid="uid://m6drhcb5nttj" path="res://graphics/pokemon/glalie/mega/back.png" id="1_eyoa1"]
+[ext_resource type="Texture2D" uid="uid://camrq7fs4ivmw" path="res://graphics/pokemon/glalie/mega/back_shiny.png" id="2_ocbdu"]
+[ext_resource type="AudioStream" uid="uid://cuyg3p7gjqr2i" path="res://sfx/se/cries/glalie_mega.wav" id="3_8jy4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g06qi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jbvl7"]
+[ext_resource type="Texture2D" uid="uid://6hnldsn5li3d" path="res://graphics/pokemon/glalie/mega/front.png" id="6_rsplb"]
+[ext_resource type="Texture2D" uid="uid://60tpv1xc3884" path="res://graphics/pokemon/glalie/mega/front_shiny.png" id="7_lh7u6"]
+[ext_resource type="Texture2D" uid="uid://s1m51e0g7dk7" path="res://graphics/pokemon/glalie/mega/icon.png" id="8_s0cir"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_okgv8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ce8j0"]
+
+[sub_resource type="Resource" id="Resource_fevqs"]
+script = ExtResource("5_jbvl7")
+metodo = 14
+especieDestino = 941
+item = 327
+
+[sub_resource type="Resource" id="Resource_8rt8c"]
+script = ExtResource("5_jbvl7")
+metodo = 5
+especieDestino = 362
+
+[sub_resource type="Resource" id="Resource_8l72c"]
+script = ExtResource("5_jbvl7")
+metodo = 7
+especieDestino = 362
+
+[sub_resource type="Resource" id="Resource_qieug"]
+script = ExtResource("9_okgv8")
+nivel = 0
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_3xa5a"]
+script = ExtResource("9_okgv8")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_usxfa"]
+script = ExtResource("9_okgv8")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_5pydi"]
+script = ExtResource("9_okgv8")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_u47hm"]
+script = ExtResource("9_okgv8")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_xjkmd"]
+script = ExtResource("9_okgv8")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_fl66y"]
+script = ExtResource("9_okgv8")
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_tro6l"]
+script = ExtResource("9_okgv8")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_imq6p"]
+script = ExtResource("9_okgv8")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_5uxim"]
+script = ExtResource("9_okgv8")
+nivel = 25
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_uuxny"]
+script = ExtResource("9_okgv8")
+nivel = 30
+moveID = 524
+
+[sub_resource type="Resource" id="Resource_j07xk"]
+script = ExtResource("9_okgv8")
+nivel = 35
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_8u7v3"]
+script = ExtResource("9_okgv8")
+nivel = 40
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_g3te8"]
+script = ExtResource("9_okgv8")
+nivel = 47
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_sb7id"]
+script = ExtResource("9_okgv8")
+nivel = 54
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_w4bj7"]
+script = ExtResource("9_okgv8")
+nivel = 61
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_xwjx1"]
+script = ExtResource("9_okgv8")
+nivel = 68
+moveID = 59
+
+[resource]
+script = ExtResource("10_ce8j0")
+id = 941
+baseHP = 80
+baseAttack = 120
+baseDefense = 80
+baseSpeed = 100
+baseSpAttack = 120
+baseSpDefense = 80
+types = Array[int]([16, 16])
+catchRate = 75
+expYield = 203
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([174, 174, 174])
+categoryName = "Face"
+speciesName = "Glalie"
+cryID = ExtResource("3_8jy4e")
+natDexNum = 362
+height = 2.1
+weight = 350.2
+description = "The power of Mega Evolution was so strong
+that it smashed Glalie's jaw. Its inability
+to eat very well leaves Glalie irritated."
+bodyColor = 7
+frontNormal = ExtResource("6_rsplb")
+frontShiny = ExtResource("7_lh7u6")
+backNormal = ExtResource("1_eyoa1")
+backShiny = ExtResource("2_ocbdu")
+icon = ExtResource("8_s0cir")
+frontPicYOffset = 1
+backPicYOffset = 10
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_okgv8")]([SubResource("Resource_qieug"), SubResource("Resource_3xa5a"), SubResource("Resource_usxfa"), SubResource("Resource_5pydi"), SubResource("Resource_u47hm"), SubResource("Resource_xjkmd"), SubResource("Resource_fl66y"), SubResource("Resource_tro6l"), SubResource("Resource_imq6p"), SubResource("Resource_5uxim"), SubResource("Resource_uuxny"), SubResource("Resource_j07xk"), SubResource("Resource_8u7v3"), SubResource("Resource_g3te8"), SubResource("Resource_sb7id"), SubResource("Resource_w4bj7"), SubResource("Resource_xwjx1")])
+formSpeciesIDTable = Array[int]([362, 941])
+formChangeTable = Array[ExtResource("5_jbvl7")]([SubResource("Resource_fevqs"), SubResource("Resource_8rt8c"), SubResource("Resource_8l72c")])
+isMegaEvolution = true

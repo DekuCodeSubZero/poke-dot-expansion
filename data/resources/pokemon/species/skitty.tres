@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dkggqa82pmmq3"]
+
+[ext_resource type="Texture2D" uid="uid://bj8rsxtngspr4" path="res://graphics/pokemon/skitty/back.png" id="1_46nie"]
+[ext_resource type="Texture2D" uid="uid://cqudtee5k4ld2" path="res://graphics/pokemon/skitty/back_shiny.png" id="2_tpsod"]
+[ext_resource type="AudioStream" uid="uid://bq34s34nn0qw6" path="res://sfx/se/cries/skitty.wav" id="3_ny5bc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5g8lw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6yf0g"]
+[ext_resource type="Texture2D" uid="uid://bdihx7ocxwhcc" path="res://graphics/pokemon/skitty/front.png" id="6_g11bm"]
+[ext_resource type="Texture2D" uid="uid://2lesops03d67" path="res://graphics/pokemon/skitty/front_shiny.png" id="7_mj5yv"]
+[ext_resource type="Texture2D" uid="uid://djjhhvmvphj8a" path="res://graphics/pokemon/skitty/icon.png" id="8_jypqc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8tvds"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6pq3w"]
+
+[sub_resource type="Resource" id="Resource_iu7tj"]
+script = ExtResource("4_5g8lw")
+metodo = 3
+param = 217
+especieDestino = 301
+
+[sub_resource type="Resource" id="Resource_37qk5"]
+script = ExtResource("9_8tvds")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_aowjo"]
+script = ExtResource("9_8tvds")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_mgvlr"]
+script = ExtResource("9_8tvds")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_pl54i"]
+script = ExtResource("9_8tvds")
+nivel = 4
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hk3xc"]
+script = ExtResource("9_8tvds")
+nivel = 7
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_5s88a"]
+script = ExtResource("9_8tvds")
+nivel = 10
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_2wcva"]
+script = ExtResource("9_8tvds")
+nivel = 13
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_s3lif"]
+script = ExtResource("9_8tvds")
+nivel = 16
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ch2lk"]
+script = ExtResource("9_8tvds")
+nivel = 19
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_d6bfp"]
+script = ExtResource("9_8tvds")
+nivel = 22
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_3t3dq"]
+script = ExtResource("9_8tvds")
+nivel = 25
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_2g6wb"]
+script = ExtResource("9_8tvds")
+nivel = 31
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_2kqk4"]
+script = ExtResource("9_8tvds")
+nivel = 34
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_igjmy"]
+script = ExtResource("9_8tvds")
+nivel = 37
+moveID = 215
+
+[sub_resource type="Resource" id="Resource_r1ty8"]
+script = ExtResource("9_8tvds")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_6nr1r"]
+script = ExtResource("9_8tvds")
+nivel = 43
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_h2w1f"]
+script = ExtResource("9_8tvds")
+nivel = 46
+moveID = 583
+
+[resource]
+script = ExtResource("10_6pq3w")
+id = 300
+baseHP = 50
+baseAttack = 45
+baseDefense = 45
+baseSpeed = 50
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([1, 1])
+evYieldSpeed = 1
+genderRatio = 191
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([56, 96, 147])
+categoryName = "Kitten"
+speciesName = "Skitty"
+cryID = ExtResource("3_ny5bc")
+natDexNum = 300
+height = 0.6
+weight = 11.0
+description = "A Skitty's adorably cute behavior makes it
+highly popular. In battle, it makes its tail
+puff out. It threatens foes with a sharp
+growl."
+bodyColor = 9
+frontNormal = ExtResource("6_g11bm")
+frontShiny = ExtResource("7_mj5yv")
+backNormal = ExtResource("1_46nie")
+backShiny = ExtResource("2_tpsod")
+icon = ExtResource("8_jypqc")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_8tvds")]([SubResource("Resource_37qk5"), SubResource("Resource_aowjo"), SubResource("Resource_mgvlr"), SubResource("Resource_pl54i"), SubResource("Resource_hk3xc"), SubResource("Resource_5s88a"), SubResource("Resource_2wcva"), SubResource("Resource_s3lif"), SubResource("Resource_ch2lk"), SubResource("Resource_d6bfp"), SubResource("Resource_3t3dq"), SubResource("Resource_2g6wb"), SubResource("Resource_2kqk4"), SubResource("Resource_igjmy"), SubResource("Resource_r1ty8"), SubResource("Resource_6nr1r"), SubResource("Resource_h2w1f")])
+evolutions = Array[ExtResource("4_5g8lw")]([SubResource("Resource_iu7tj")])

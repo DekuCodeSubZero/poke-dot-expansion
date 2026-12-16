@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bsvam4jy64xov"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_n4oho"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_pcjd8"]
+
+[sub_resource type="Resource" id="Resource_0qgtp"]
+script = ExtResource("1_n4oho")
+moveEffect = 9
+chance = 30
+sheerForceOverride = true
+
+[resource]
+script = ExtResource("2_pcjd8")
+id = 678
+moveName = "Floaty Fall"
+description = "Floats in air and dives at
+angle. May cause flinching."
+type = 3
+power = 90
+accuracy = 95
+pp = 15
+makesContact = true
+gravityBanned = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_n4oho")]([SubResource("Resource_0qgtp")])

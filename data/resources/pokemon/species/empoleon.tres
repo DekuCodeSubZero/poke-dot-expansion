@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwgcyycekusli"]
+
+[ext_resource type="Texture2D" uid="uid://bvu1fjg7806pq" path="res://graphics/pokemon/empoleon/back.png" id="1_wheo6"]
+[ext_resource type="Texture2D" uid="uid://b8x8bjuwulvib" path="res://graphics/pokemon/empoleon/back_shiny.png" id="2_c8mh5"]
+[ext_resource type="AudioStream" uid="uid://c6huwuv1lxcx7" path="res://sfx/se/cries/empoleon.wav" id="3_n6avi"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rpnyk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_erjql"]
+[ext_resource type="Texture2D" uid="uid://drd6spf7x6pvl" path="res://graphics/pokemon/empoleon/front.png" id="6_xduvl"]
+[ext_resource type="Texture2D" uid="uid://becjxj1mw7pdj" path="res://graphics/pokemon/empoleon/front_shiny.png" id="7_ntbev"]
+[ext_resource type="Texture2D" uid="uid://do5k1ybwkgp8v" path="res://graphics/pokemon/empoleon/icon.png" id="8_i3sxs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_68fn6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bcu4o"]
+
+[sub_resource type="Resource" id="Resource_wv8i8"]
+script = ExtResource("9_68fn6")
+nivel = 0
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_ji725"]
+script = ExtResource("9_68fn6")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_c1br1"]
+script = ExtResource("9_68fn6")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_hxr1l"]
+script = ExtResource("9_68fn6")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_njm0o"]
+script = ExtResource("9_68fn6")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_o5j64"]
+script = ExtResource("9_68fn6")
+nivel = 11
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_c2y71"]
+script = ExtResource("9_68fn6")
+nivel = 15
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_3hlwr"]
+script = ExtResource("9_68fn6")
+nivel = 19
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_bt4ot"]
+script = ExtResource("9_68fn6")
+nivel = 24
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_r5xwd"]
+script = ExtResource("9_68fn6")
+nivel = 28
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_8nhjr"]
+script = ExtResource("9_68fn6")
+nivel = 33
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_drf13"]
+script = ExtResource("9_68fn6")
+nivel = 39
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_c51t7"]
+script = ExtResource("9_68fn6")
+nivel = 46
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_cc0kh"]
+script = ExtResource("9_68fn6")
+nivel = 52
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_rcvd7"]
+script = ExtResource("9_68fn6")
+nivel = 59
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_bwqrb"]
+script = ExtResource("9_68fn6")
+nivel = 66
+moveID = 762
+
+[resource]
+script = ExtResource("10_bcu4o")
+id = 395
+baseHP = 84
+baseAttack = 86
+baseDefense = 88
+baseSpeed = 60
+baseSpAttack = 111
+baseSpDefense = 101
+types = Array[int]([12, 9])
+catchRate = 45
+expYield = 265
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 172])
+categoryName = "Emperor"
+speciesName = "Empoleon"
+cryID = ExtResource("3_n6avi")
+natDexNum = 395
+height = 1.7
+weight = 84.5
+description = "The three horns that extend from its
+beak attest to its power. It avoids
+unnecessary disputes, but it will decimate
+anything that threatens its pride."
+bodyColor = 1
+frontNormal = ExtResource("6_xduvl")
+frontShiny = ExtResource("7_ntbev")
+backNormal = ExtResource("1_wheo6")
+backShiny = ExtResource("2_c8mh5")
+icon = ExtResource("8_i3sxs")
+levelUpLearnset = Array[ExtResource("9_68fn6")]([SubResource("Resource_wv8i8"), SubResource("Resource_ji725"), SubResource("Resource_c1br1"), SubResource("Resource_hxr1l"), SubResource("Resource_njm0o"), SubResource("Resource_o5j64"), SubResource("Resource_c2y71"), SubResource("Resource_3hlwr"), SubResource("Resource_bt4ot"), SubResource("Resource_r5xwd"), SubResource("Resource_8nhjr"), SubResource("Resource_drf13"), SubResource("Resource_c51t7"), SubResource("Resource_cc0kh"), SubResource("Resource_rcvd7"), SubResource("Resource_bwqrb")])

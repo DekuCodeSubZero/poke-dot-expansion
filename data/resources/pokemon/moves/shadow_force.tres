@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cc2lrauvrl6bg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_kf2kc"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hjm0u"]
+
+[sub_resource type="Resource" id="Resource_wlyyq"]
+script = ExtResource("1_kf2kc")
+moveEffect = 28
+
+[resource]
+script = ExtResource("2_hjm0u")
+id = 467
+moveName = "Shadow Force"
+description = "Vanishes, then strikes next
+turn. Ignores protection."
+effect = 90
+type = 8
+power = 120
+makesContact = true
+ignoresProtect = true
+minimizeDoubleDamage = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+semiInvulnerableState = 4
+additionalEffects = Array[ExtResource("1_kf2kc")]([SubResource("Resource_wlyyq")])

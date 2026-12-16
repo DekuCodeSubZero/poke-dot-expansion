@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rufgl54xip0j"]
+
+[ext_resource type="Texture2D" uid="uid://brdxou4negpeg" path="res://graphics/pokemon/lillipup/back.png" id="1_8cgnf"]
+[ext_resource type="Texture2D" uid="uid://c1wkx6whbv7j2" path="res://graphics/pokemon/lillipup/back_shiny.png" id="2_qa3e2"]
+[ext_resource type="AudioStream" uid="uid://31n6hue7iuig" path="res://sfx/se/cries/lillipup.wav" id="3_pus2a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_th37x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_syk2l"]
+[ext_resource type="Texture2D" uid="uid://djpuiihm2h2yq" path="res://graphics/pokemon/lillipup/front.png" id="6_ii6rj"]
+[ext_resource type="Texture2D" uid="uid://djry0n5jojpva" path="res://graphics/pokemon/lillipup/front_shiny.png" id="7_pkprl"]
+[ext_resource type="Texture2D" uid="uid://celyg6jdcya5j" path="res://graphics/pokemon/lillipup/icon.png" id="8_ewk4x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qsvw3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kj5xg"]
+
+[sub_resource type="Resource" id="Resource_5ob01"]
+script = ExtResource("4_th37x")
+metodo = 1
+param = 16
+especieDestino = 507
+
+[sub_resource type="Resource" id="Resource_nvjx0"]
+script = ExtResource("9_qsvw3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_3oyrw"]
+script = ExtResource("9_qsvw3")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4mhg4"]
+script = ExtResource("9_qsvw3")
+nivel = 4
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_ulsxe"]
+script = ExtResource("9_qsvw3")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_v21ms"]
+script = ExtResource("9_qsvw3")
+nivel = 12
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_fgb4c"]
+script = ExtResource("9_qsvw3")
+nivel = 17
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_tbdn7"]
+script = ExtResource("9_qsvw3")
+nivel = 20
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_twb3y"]
+script = ExtResource("9_qsvw3")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ipcpb"]
+script = ExtResource("9_qsvw3")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_51i7l"]
+script = ExtResource("9_qsvw3")
+nivel = 32
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_nydjb"]
+script = ExtResource("9_qsvw3")
+nivel = 36
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_4sbs5"]
+script = ExtResource("9_qsvw3")
+nivel = 40
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_pp13v"]
+script = ExtResource("9_qsvw3")
+nivel = 44
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_6065l"]
+script = ExtResource("9_qsvw3")
+nivel = 48
+moveID = 416
+
+[resource]
+script = ExtResource("10_kj5xg")
+id = 506
+baseHP = 45
+baseAttack = 60
+baseDefense = 45
+baseSpeed = 55
+baseSpAttack = 25
+baseSpDefense = 45
+types = Array[int]([1, 1])
+expYield = 55
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([72, 53, 50])
+categoryName = "Puppy"
+speciesName = "Lillipup"
+cryID = ExtResource("3_pus2a")
+natDexNum = 506
+height = 0.4
+weight = 4.1
+description = "It faces strong opponents with great
+courage. Because it doesn't yelp, it's
+extremely popular with Trainers who live
+in apartment buildings."
+bodyColor = 5
+frontNormal = ExtResource("6_ii6rj")
+frontShiny = ExtResource("7_pkprl")
+backNormal = ExtResource("1_8cgnf")
+backShiny = ExtResource("2_qa3e2")
+icon = ExtResource("8_ewk4x")
+frontPicYOffset = 12
+backPicYOffset = 12
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_qsvw3")]([SubResource("Resource_nvjx0"), SubResource("Resource_3oyrw"), SubResource("Resource_4mhg4"), SubResource("Resource_ulsxe"), SubResource("Resource_v21ms"), SubResource("Resource_fgb4c"), SubResource("Resource_tbdn7"), SubResource("Resource_twb3y"), SubResource("Resource_ipcpb"), SubResource("Resource_51i7l"), SubResource("Resource_nydjb"), SubResource("Resource_4sbs5"), SubResource("Resource_pp13v"), SubResource("Resource_6065l")])
+evolutions = Array[ExtResource("4_th37x")]([SubResource("Resource_5ob01")])

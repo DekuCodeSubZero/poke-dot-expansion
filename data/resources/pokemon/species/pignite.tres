@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cq8pudhtgo4tm"]
+
+[ext_resource type="Texture2D" uid="uid://c7qlu8vio53ya" path="res://graphics/pokemon/pignite/back.png" id="1_bomie"]
+[ext_resource type="Texture2D" uid="uid://dj3awy0b17axi" path="res://graphics/pokemon/pignite/back_shiny.png" id="2_a645o"]
+[ext_resource type="AudioStream" uid="uid://b55iar7scs8ay" path="res://sfx/se/cries/pignite.wav" id="3_7boki"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u41es"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wmcjj"]
+[ext_resource type="Texture2D" uid="uid://dmrfbm1vwgf2a" path="res://graphics/pokemon/pignite/front.png" id="6_wfywx"]
+[ext_resource type="Texture2D" uid="uid://c8n0daj84tq0q" path="res://graphics/pokemon/pignite/front_shiny.png" id="7_3crbt"]
+[ext_resource type="Texture2D" uid="uid://bugmedba00q11" path="res://graphics/pokemon/pignite/icon.png" id="8_okp30"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7ycuq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wuxto"]
+
+[sub_resource type="Resource" id="Resource_a76mm"]
+script = ExtResource("4_u41es")
+metodo = 1
+param = 36
+especieDestino = 500
+
+[sub_resource type="Resource" id="Resource_tfu1i"]
+script = ExtResource("9_7ycuq")
+nivel = 0
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_f7u7d"]
+script = ExtResource("9_7ycuq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_d5bq1"]
+script = ExtResource("9_7ycuq")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_uxxlj"]
+script = ExtResource("9_7ycuq")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_gtk8o"]
+script = ExtResource("9_7ycuq")
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_1b8hm"]
+script = ExtResource("9_7ycuq")
+nivel = 13
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_3ktml"]
+script = ExtResource("9_7ycuq")
+nivel = 15
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_fovap"]
+script = ExtResource("9_7ycuq")
+nivel = 20
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_sy6w7"]
+script = ExtResource("9_7ycuq")
+nivel = 23
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_l5ym0"]
+script = ExtResource("9_7ycuq")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6wn1b"]
+script = ExtResource("9_7ycuq")
+nivel = 31
+moveID = 535
+
+[sub_resource type="Resource" id="Resource_mjfi4"]
+script = ExtResource("9_7ycuq")
+nivel = 36
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_io7o1"]
+script = ExtResource("9_7ycuq")
+nivel = 39
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_yjv2v"]
+script = ExtResource("9_7ycuq")
+nivel = 44
+moveID = 457
+
+[sub_resource type="Resource" id="Resource_mtdtm"]
+script = ExtResource("9_7ycuq")
+nivel = 47
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_2cqp1"]
+script = ExtResource("9_7ycuq")
+nivel = 52
+moveID = 394
+
+[resource]
+script = ExtResource("10_wuxto")
+id = 499
+baseHP = 90
+baseAttack = 93
+baseDefense = 55
+baseSpeed = 55
+baseSpAttack = 70
+baseSpDefense = 55
+types = Array[int]([11, 2])
+catchRate = 45
+expYield = 146
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 47])
+categoryName = "Fire Pig"
+speciesName = "Pignite"
+cryID = ExtResource("3_7boki")
+natDexNum = 499
+height = 1.0
+weight = 55.5
+description = "The more it eats, the more fuel it has
+to make the fire in its stomach stronger.
+When it is angered, the intensity of the
+flame increases."
+frontNormal = ExtResource("6_wfywx")
+frontShiny = ExtResource("7_3crbt")
+backNormal = ExtResource("1_bomie")
+backShiny = ExtResource("2_a645o")
+icon = ExtResource("8_okp30")
+frontPicYOffset = 8
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_7ycuq")]([SubResource("Resource_tfu1i"), SubResource("Resource_f7u7d"), SubResource("Resource_d5bq1"), SubResource("Resource_uxxlj"), SubResource("Resource_gtk8o"), SubResource("Resource_1b8hm"), SubResource("Resource_3ktml"), SubResource("Resource_fovap"), SubResource("Resource_sy6w7"), SubResource("Resource_l5ym0"), SubResource("Resource_6wn1b"), SubResource("Resource_mjfi4"), SubResource("Resource_io7o1"), SubResource("Resource_yjv2v"), SubResource("Resource_mtdtm"), SubResource("Resource_2cqp1")])
+evolutions = Array[ExtResource("4_u41es")]([SubResource("Resource_a76mm")])

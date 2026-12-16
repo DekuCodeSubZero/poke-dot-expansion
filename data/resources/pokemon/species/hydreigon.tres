@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://qngflf2h6yld"]
+
+[ext_resource type="Texture2D" uid="uid://cdgsehlskk4ee" path="res://graphics/pokemon/hydreigon/back.png" id="1_auu51"]
+[ext_resource type="Texture2D" uid="uid://ob16474oj16f" path="res://graphics/pokemon/hydreigon/back_shiny.png" id="2_larhy"]
+[ext_resource type="AudioStream" uid="uid://bpvfhnligbi5w" path="res://sfx/se/cries/hydreigon.wav" id="3_tbeby"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_81q57"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n4koo"]
+[ext_resource type="Texture2D" uid="uid://clkyx6j3p8uyk" path="res://graphics/pokemon/hydreigon/front.png" id="6_tklf8"]
+[ext_resource type="Texture2D" uid="uid://bg0ki3hher0rr" path="res://graphics/pokemon/hydreigon/front_shiny.png" id="7_dj8dt"]
+[ext_resource type="Texture2D" uid="uid://qiv64ekpckr5" path="res://graphics/pokemon/hydreigon/icon.png" id="8_auo4a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ecyy3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hvgki"]
+
+[sub_resource type="Resource" id="Resource_ibv1y"]
+script = ExtResource("9_ecyy3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_imlaj"]
+script = ExtResource("9_ecyy3")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_qk56q"]
+script = ExtResource("9_ecyy3")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_rwmku"]
+script = ExtResource("9_ecyy3")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_qoyhb"]
+script = ExtResource("9_ecyy3")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_nl8my"]
+script = ExtResource("9_ecyy3")
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_ph8dy"]
+script = ExtResource("9_ecyy3")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_bl43d"]
+script = ExtResource("9_ecyy3")
+nivel = 16
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_pdjuj"]
+script = ExtResource("9_ecyy3")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_sa18q"]
+script = ExtResource("9_ecyy3")
+nivel = 24
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_qal8b"]
+script = ExtResource("9_ecyy3")
+nivel = 28
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_scgvb"]
+script = ExtResource("9_ecyy3")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_qyai5"]
+script = ExtResource("9_ecyy3")
+nivel = 36
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_73m26"]
+script = ExtResource("9_ecyy3")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_coeer"]
+script = ExtResource("9_ecyy3")
+nivel = 44
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_725u5"]
+script = ExtResource("9_ecyy3")
+nivel = 48
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_72qpr"]
+script = ExtResource("9_ecyy3")
+nivel = 54
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_fxd2r"]
+script = ExtResource("9_ecyy3")
+nivel = 60
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_e6qmx"]
+script = ExtResource("9_ecyy3")
+nivel = 68
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_a6xs7"]
+script = ExtResource("9_ecyy3")
+nivel = 76
+moveID = 63
+
+[resource]
+script = ExtResource("10_hvgki")
+id = 635
+baseHP = 92
+baseAttack = 105
+baseDefense = 90
+baseSpeed = 98
+baseSpAttack = 125
+baseSpDefense = 90
+types = Array[int]([18, 17])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Brutal"
+speciesName = "Hydreigon"
+cryID = ExtResource("3_tbeby")
+natDexNum = 635
+height = 1.8
+weight = 160.0
+description = "This brutal Pokémon travels the skies on
+its six wings. The heads on their arms do
+not have brains. They use all three heads
+to consume and destroy everything."
+bodyColor = 1
+frontNormal = ExtResource("6_tklf8")
+frontShiny = ExtResource("7_dj8dt")
+backNormal = ExtResource("1_auu51")
+backShiny = ExtResource("2_larhy")
+icon = ExtResource("8_auo4a")
+backPicYOffset = 11
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_ecyy3")]([SubResource("Resource_ibv1y"), SubResource("Resource_imlaj"), SubResource("Resource_qk56q"), SubResource("Resource_rwmku"), SubResource("Resource_qoyhb"), SubResource("Resource_nl8my"), SubResource("Resource_ph8dy"), SubResource("Resource_bl43d"), SubResource("Resource_pdjuj"), SubResource("Resource_sa18q"), SubResource("Resource_qal8b"), SubResource("Resource_scgvb"), SubResource("Resource_qyai5"), SubResource("Resource_73m26"), SubResource("Resource_coeer"), SubResource("Resource_725u5"), SubResource("Resource_72qpr"), SubResource("Resource_fxd2r"), SubResource("Resource_e6qmx"), SubResource("Resource_a6xs7")])

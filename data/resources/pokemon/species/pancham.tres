@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyn2vhpeto6tm"]
+
+[ext_resource type="Texture2D" uid="uid://bnrjnoto210as" path="res://graphics/pokemon/pancham/back.png" id="1_aga8l"]
+[ext_resource type="Texture2D" uid="uid://cl3yw6mleipme" path="res://graphics/pokemon/pancham/back_shiny.png" id="2_fgcbv"]
+[ext_resource type="AudioStream" uid="uid://cyett6x838y8e" path="res://sfx/se/cries/pancham.wav" id="3_0bvx7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lbf01"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a8xac"]
+[ext_resource type="Texture2D" uid="uid://5vpi1n0jarr7" path="res://graphics/pokemon/pancham/front.png" id="6_0c5ss"]
+[ext_resource type="Texture2D" uid="uid://lc8naeepbh3x" path="res://graphics/pokemon/pancham/front_shiny.png" id="7_kfynr"]
+[ext_resource type="Texture2D" uid="uid://cm2xmojj5h5l1" path="res://graphics/pokemon/pancham/icon.png" id="8_0sdd5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_65y5r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u8qgu"]
+
+[sub_resource type="Resource" id="Resource_84wus"]
+script = ExtResource("4_lbf01")
+metodo = 1
+param = 32
+especieDestino = 675
+
+[sub_resource type="Resource" id="Resource_y4jd4"]
+script = ExtResource("9_65y5r")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_b28dd"]
+script = ExtResource("9_65y5r")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_b5kgm"]
+script = ExtResource("9_65y5r")
+nivel = 4
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_at0vr"]
+script = ExtResource("9_65y5r")
+nivel = 8
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_kkwh5"]
+script = ExtResource("9_65y5r")
+nivel = 12
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_g1176"]
+script = ExtResource("9_65y5r")
+nivel = 16
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_8p2mr"]
+script = ExtResource("9_65y5r")
+nivel = 20
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_ypegq"]
+script = ExtResource("9_65y5r")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_8j2mm"]
+script = ExtResource("9_65y5r")
+nivel = 28
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_oh00t"]
+script = ExtResource("9_65y5r")
+nivel = 33
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_d1l0x"]
+script = ExtResource("9_65y5r")
+nivel = 36
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_6xnmy"]
+script = ExtResource("9_65y5r")
+nivel = 40
+moveID = 575
+
+[sub_resource type="Resource" id="Resource_4vkhq"]
+script = ExtResource("9_65y5r")
+nivel = 44
+moveID = 494
+
+[resource]
+script = ExtResource("10_u8qgu")
+id = 674
+baseHP = 67
+baseAttack = 82
+baseDefense = 62
+baseSpeed = 43
+baseSpAttack = 46
+baseSpDefense = 48
+types = Array[int]([2, 2])
+catchRate = 220
+expYield = 70
+evYieldAttack = 1
+itemRare = 464
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([89, 104, 113])
+categoryName = "Playful"
+speciesName = "Pancham"
+cryID = ExtResource("3_0bvx7")
+natDexNum = 674
+height = 0.6
+weight = 8.0
+description = "There's no point to the leaf in its mouth,
+aside from an effort to look cool. It's
+mischievous, so it's not well suited to
+inexperienced Trainers."
+bodyColor = 8
+frontNormal = ExtResource("6_0c5ss")
+frontShiny = ExtResource("7_kfynr")
+backNormal = ExtResource("1_aga8l")
+backShiny = ExtResource("2_fgcbv")
+icon = ExtResource("8_0sdd5")
+frontPicYOffset = 12
+backPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_65y5r")]([SubResource("Resource_y4jd4"), SubResource("Resource_b28dd"), SubResource("Resource_b5kgm"), SubResource("Resource_at0vr"), SubResource("Resource_kkwh5"), SubResource("Resource_g1176"), SubResource("Resource_8p2mr"), SubResource("Resource_ypegq"), SubResource("Resource_8j2mm"), SubResource("Resource_oh00t"), SubResource("Resource_d1l0x"), SubResource("Resource_6xnmy"), SubResource("Resource_4vkhq")])
+evolutions = Array[ExtResource("4_lbf01")]([SubResource("Resource_84wus")])

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b2turgj0nhn1j"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vbde0"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_r242y"]
+
+[sub_resource type="Resource" id="Resource_a6vce"]
+script = ExtResource("1_vbde0")
+moveEffect = 1
+chance = 10
+
+[resource]
+script = ExtResource("2_r242y")
+id = 823
+moveName = "Wicked Torque"
+description = "---"
+type = 18
+power = 80
+pp = 10
+mirrorMoveBanned = true
+meFirstBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+encoreBanned = true
+sketchBanned = true
+additionalEffects = Array[ExtResource("1_vbde0")]([SubResource("Resource_a6vce")])

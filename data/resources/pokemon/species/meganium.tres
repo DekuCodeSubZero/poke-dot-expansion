@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rh1jfmm351de"]
+
+[ext_resource type="Texture2D" uid="uid://dhck37wshnclv" path="res://graphics/pokemon/meganium/back.png" id="1_xio38"]
+[ext_resource type="Texture2D" uid="uid://ct36y22k7ji2" path="res://graphics/pokemon/meganium/back_shiny.png" id="2_lmtm7"]
+[ext_resource type="AudioStream" uid="uid://b820lbunvy1op" path="res://sfx/se/cries/meganium.wav" id="3_p45hk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1uqxi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_satfi"]
+[ext_resource type="Texture2D" uid="uid://88gnvd8ovjoy" path="res://graphics/pokemon/meganium/front.png" id="6_4tmxh"]
+[ext_resource type="Texture2D" uid="uid://82ewojl36ti3" path="res://graphics/pokemon/meganium/front_shiny.png" id="7_6g3j4"]
+[ext_resource type="Texture2D" uid="uid://bmjuty7rp3gs0" path="res://graphics/pokemon/meganium/icon.png" id="8_hqv16"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mvvjd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gpf5c"]
+
+[sub_resource type="Resource" id="Resource_4xt8c"]
+script = ExtResource("5_satfi")
+metodo = 14
+especieDestino = 1528
+item = 833
+
+[sub_resource type="Resource" id="Resource_ew84v"]
+script = ExtResource("5_satfi")
+metodo = 5
+especieDestino = 154
+
+[sub_resource type="Resource" id="Resource_yfiwi"]
+script = ExtResource("5_satfi")
+metodo = 7
+especieDestino = 154
+
+[sub_resource type="Resource" id="Resource_hq2kv"]
+script = ExtResource("9_mvvjd")
+nivel = 0
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_knkkj"]
+script = ExtResource("9_mvvjd")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ft0d2"]
+script = ExtResource("9_mvvjd")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gi13t"]
+script = ExtResource("9_mvvjd")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_bjlh1"]
+script = ExtResource("9_mvvjd")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_ptban"]
+script = ExtResource("9_mvvjd")
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_v73dl"]
+script = ExtResource("9_mvvjd")
+nivel = 12
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_cwatf"]
+script = ExtResource("9_mvvjd")
+nivel = 18
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_hpp7e"]
+script = ExtResource("9_mvvjd")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_na0xd"]
+script = ExtResource("9_mvvjd")
+nivel = 26
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_pcn3t"]
+script = ExtResource("9_mvvjd")
+nivel = 34
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_b3j44"]
+script = ExtResource("9_mvvjd")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_x3w7s"]
+script = ExtResource("9_mvvjd")
+nivel = 46
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_uome2"]
+script = ExtResource("9_mvvjd")
+nivel = 54
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_562gl"]
+script = ExtResource("9_mvvjd")
+nivel = 60
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_5ns3w"]
+script = ExtResource("9_mvvjd")
+nivel = 65
+moveID = 76
+
+[resource]
+script = ExtResource("10_gpf5c")
+id = 154
+baseHP = 80
+baseAttack = 82
+baseDefense = 100
+baseSpeed = 80
+baseSpAttack = 83
+baseSpDefense = 100
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 263
+evYieldDefense = 1
+evYieldSpDefense = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 102])
+categoryName = "Herb"
+speciesName = "Meganium"
+cryID = ExtResource("3_p45hk")
+natDexNum = 154
+height = 1.8
+weight = 100.5
+description = "The fragrance of a Meganium's flower
+soothes and calms emotions. In battle,
+it gives off more of its becalming scent
+to blunt the foe's fighting spirit."
+bodyColor = 3
+frontNormal = ExtResource("6_4tmxh")
+frontShiny = ExtResource("7_6g3j4")
+backNormal = ExtResource("1_xio38")
+backShiny = ExtResource("2_lmtm7")
+icon = ExtResource("8_hqv16")
+levelUpLearnset = Array[ExtResource("9_mvvjd")]([SubResource("Resource_hq2kv"), SubResource("Resource_knkkj"), SubResource("Resource_ft0d2"), SubResource("Resource_gi13t"), SubResource("Resource_bjlh1"), SubResource("Resource_ptban"), SubResource("Resource_v73dl"), SubResource("Resource_cwatf"), SubResource("Resource_hpp7e"), SubResource("Resource_na0xd"), SubResource("Resource_pcn3t"), SubResource("Resource_b3j44"), SubResource("Resource_x3w7s"), SubResource("Resource_uome2"), SubResource("Resource_562gl"), SubResource("Resource_5ns3w")])
+formSpeciesIDTable = Array[int]([154, 1528])
+formChangeTable = Array[ExtResource("5_satfi")]([SubResource("Resource_4xt8c"), SubResource("Resource_ew84v"), SubResource("Resource_yfiwi")])

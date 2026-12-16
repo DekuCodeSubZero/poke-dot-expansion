@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://wk45lao83c5w"]
+
+[ext_resource type="Texture2D" uid="uid://t6e46c2088vg" path="res://graphics/pokemon/farigiraf/back.png" id="1_11fg3"]
+[ext_resource type="Texture2D" uid="uid://cftkv63ttlbe7" path="res://graphics/pokemon/farigiraf/back_shiny.png" id="2_tnxpb"]
+[ext_resource type="AudioStream" uid="uid://bpeevahc2kp5b" path="res://sfx/se/cries/farigiraf.wav" id="3_osyi1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cyihb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xl38x"]
+[ext_resource type="Texture2D" uid="uid://xejb7v5fw616" path="res://graphics/pokemon/farigiraf/front.png" id="6_jmud3"]
+[ext_resource type="Texture2D" uid="uid://dnp2rr52j4stm" path="res://graphics/pokemon/farigiraf/front_shiny.png" id="7_1fubo"]
+[ext_resource type="Texture2D" uid="uid://b01u7ggxooawc" path="res://graphics/pokemon/farigiraf/icon.png" id="8_q2c6y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2kodh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1bteu"]
+
+[sub_resource type="Resource" id="Resource_d73y0"]
+script = ExtResource("9_2kodh")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_syck0"]
+script = ExtResource("9_2kodh")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_0q0dd"]
+script = ExtResource("9_2kodh")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_jkbya"]
+script = ExtResource("9_2kodh")
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_2dkba"]
+script = ExtResource("9_2kodh")
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_pesju"]
+script = ExtResource("9_2kodh")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_3aqtm"]
+script = ExtResource("9_2kodh")
+nivel = 10
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_wkvc7"]
+script = ExtResource("9_2kodh")
+nivel = 14
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_ay1ot"]
+script = ExtResource("9_2kodh")
+nivel = 19
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ifon3"]
+script = ExtResource("9_2kodh")
+nivel = 23
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ph1y1"]
+script = ExtResource("9_2kodh")
+nivel = 28
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_aps1n"]
+script = ExtResource("9_2kodh")
+nivel = 32
+moveID = 814
+
+[sub_resource type="Resource" id="Resource_53s1c"]
+script = ExtResource("9_2kodh")
+nivel = 37
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_5vncf"]
+script = ExtResource("9_2kodh")
+nivel = 41
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_sjppm"]
+script = ExtResource("9_2kodh")
+nivel = 46
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_soqbl"]
+script = ExtResource("9_2kodh")
+nivel = 50
+moveID = 94
+
+[resource]
+script = ExtResource("10_1bteu")
+id = 1372
+baseHP = 120
+baseAttack = 90
+baseDefense = 70
+baseSpeed = 60
+baseSpAttack = 110
+baseSpDefense = 70
+types = Array[int]([1, 15])
+catchRate = 45
+expYield = 260
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([291, 296, 157])
+categoryName = "Long Neck"
+speciesName = "Farigiraf"
+cryID = ExtResource("3_osyi1")
+natDexNum = 1372
+height = 3.2
+weight = 160.0
+description = "Now that the brain waves from the
+head and tail are synced up, the
+psychic power of this Pokémon is 10
+times stronger than Girafarig's."
+bodyColor = 5
+frontNormal = ExtResource("6_jmud3")
+frontShiny = ExtResource("7_1fubo")
+backNormal = ExtResource("1_11fg3")
+backShiny = ExtResource("2_tnxpb")
+icon = ExtResource("8_q2c6y")
+levelUpLearnset = Array[ExtResource("9_2kodh")]([SubResource("Resource_d73y0"), SubResource("Resource_syck0"), SubResource("Resource_0q0dd"), SubResource("Resource_jkbya"), SubResource("Resource_2dkba"), SubResource("Resource_pesju"), SubResource("Resource_3aqtm"), SubResource("Resource_wkvc7"), SubResource("Resource_ay1ot"), SubResource("Resource_ifon3"), SubResource("Resource_ph1y1"), SubResource("Resource_aps1n"), SubResource("Resource_53s1c"), SubResource("Resource_5vncf"), SubResource("Resource_sjppm"), SubResource("Resource_soqbl")])

@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://den2e2iom5xgt"]
+
+[ext_resource type="Texture2D" uid="uid://nvnhax26x3af" path="res://graphics/pokemon/dedenne/back.png" id="1_kjgww"]
+[ext_resource type="Texture2D" uid="uid://3du5pgv8044q" path="res://graphics/pokemon/dedenne/back_shiny.png" id="2_ybaul"]
+[ext_resource type="AudioStream" uid="uid://fghgqslj2tvc" path="res://sfx/se/cries/dedenne.wav" id="3_y6ihy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1qh4u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sxku6"]
+[ext_resource type="Texture2D" uid="uid://cg8t3u1ln2cry" path="res://graphics/pokemon/dedenne/front.png" id="6_cxvju"]
+[ext_resource type="Texture2D" uid="uid://li7y5prsa0l1" path="res://graphics/pokemon/dedenne/front_shiny.png" id="7_41msb"]
+[ext_resource type="Texture2D" uid="uid://1xuvpyh5jg3l" path="res://graphics/pokemon/dedenne/icon.png" id="8_u5j47"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eow6j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vwbov"]
+
+[sub_resource type="Resource" id="Resource_im7kd"]
+script = ExtResource("9_eow6j")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_nur2m"]
+script = ExtResource("9_eow6j")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_lta2o"]
+script = ExtResource("9_eow6j")
+nivel = 5
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sdkwr"]
+script = ExtResource("9_eow6j")
+nivel = 10
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_sxx0m"]
+script = ExtResource("9_eow6j")
+nivel = 15
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_nqp4w"]
+script = ExtResource("9_eow6j")
+nivel = 20
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_qch77"]
+script = ExtResource("9_eow6j")
+nivel = 25
+moveID = 570
+
+[sub_resource type="Resource" id="Resource_to2gd"]
+script = ExtResource("9_eow6j")
+nivel = 30
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_lilmk"]
+script = ExtResource("9_eow6j")
+nivel = 35
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_moxln"]
+script = ExtResource("9_eow6j")
+nivel = 35
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_0suhx"]
+script = ExtResource("9_eow6j")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_8whbu"]
+script = ExtResource("9_eow6j")
+nivel = 45
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_1s4d7"]
+script = ExtResource("9_eow6j")
+nivel = 50
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_3bce4"]
+script = ExtResource("9_eow6j")
+nivel = 55
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_nx65m"]
+script = ExtResource("9_eow6j")
+nivel = 60
+moveID = 87
+
+[resource]
+script = ExtResource("10_vwbov")
+id = 702
+baseHP = 67
+baseAttack = 58
+baseDefense = 57
+baseSpeed = 101
+baseSpAttack = 81
+baseSpDefense = 67
+types = Array[int]([14, 19])
+catchRate = 180
+expYield = 151
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([167, 53, 57])
+categoryName = "Antenna"
+speciesName = "Dedenne"
+cryID = ExtResource("3_y6ihy")
+natDexNum = 702
+height = 0.2
+weight = 2.2
+description = "Its whiskers serve as antennas.
+By sending and receiving electrical
+waves, it can communicate with others
+over vast distances."
+bodyColor = 2
+frontNormal = ExtResource("6_cxvju")
+frontShiny = ExtResource("7_41msb")
+backNormal = ExtResource("1_kjgww")
+backShiny = ExtResource("2_ybaul")
+icon = ExtResource("8_u5j47")
+frontPicYOffset = 13
+backPicYOffset = 12
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_eow6j")]([SubResource("Resource_im7kd"), SubResource("Resource_nur2m"), SubResource("Resource_lta2o"), SubResource("Resource_sdkwr"), SubResource("Resource_sxx0m"), SubResource("Resource_nqp4w"), SubResource("Resource_qch77"), SubResource("Resource_to2gd"), SubResource("Resource_lilmk"), SubResource("Resource_moxln"), SubResource("Resource_0suhx"), SubResource("Resource_8whbu"), SubResource("Resource_1s4d7"), SubResource("Resource_3bce4"), SubResource("Resource_nx65m")])

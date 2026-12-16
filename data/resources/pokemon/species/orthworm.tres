@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://3k7sx5v8o1ef"]
+
+[ext_resource type="Texture2D" uid="uid://b6gcjqdsuk68j" path="res://graphics/pokemon/orthworm/back.png" id="1_xm2i2"]
+[ext_resource type="Texture2D" uid="uid://ctvp45jwuebxd" path="res://graphics/pokemon/orthworm/back_shiny.png" id="2_tl04q"]
+[ext_resource type="AudioStream" uid="uid://bm5cy16wnh6i" path="res://sfx/se/cries/orthworm.wav" id="3_jlhui"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3j3sk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nwrkw"]
+[ext_resource type="Texture2D" uid="uid://cd4aqrfh3tc21" path="res://graphics/pokemon/orthworm/front.png" id="6_f2ewn"]
+[ext_resource type="Texture2D" uid="uid://6jf0l2ke2hpa" path="res://graphics/pokemon/orthworm/front_shiny.png" id="7_dpjty"]
+[ext_resource type="Texture2D" uid="uid://bml63vibn00hv" path="res://graphics/pokemon/orthworm/icon.png" id="8_v5h7u"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wx15x"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kkb3e"]
+
+[sub_resource type="Resource" id="Resource_kitrx"]
+script = ExtResource("9_wx15x")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1wr24"]
+script = ExtResource("9_wx15x")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_gmftb"]
+script = ExtResource("9_wx15x")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_86apk"]
+script = ExtResource("9_wx15x")
+nivel = 7
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_h0yu5"]
+script = ExtResource("9_wx15x")
+nivel = 12
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_ib8tl"]
+script = ExtResource("9_wx15x")
+nivel = 16
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_du41k"]
+script = ExtResource("9_wx15x")
+nivel = 21
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_hbyc2"]
+script = ExtResource("9_wx15x")
+nivel = 26
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_qf2de"]
+script = ExtResource("9_wx15x")
+nivel = 30
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_3n6ws"]
+script = ExtResource("9_wx15x")
+nivel = 34
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_2dayj"]
+script = ExtResource("9_wx15x")
+nivel = 38
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_gqy7d"]
+script = ExtResource("9_wx15x")
+nivel = 43
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_tl0g6"]
+script = ExtResource("9_wx15x")
+nivel = 47
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_cvy4v"]
+script = ExtResource("9_wx15x")
+nivel = 52
+moveID = 806
+
+[resource]
+script = ExtResource("10_kkb3e")
+id = 1357
+baseHP = 70
+baseAttack = 85
+baseDefense = 145
+baseSpeed = 65
+baseSpAttack = 60
+baseSpDefense = 55
+types = Array[int]([9, 9])
+catchRate = 25
+expYield = 240
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([297, 0, 8])
+categoryName = "Earthworm"
+speciesName = "Orthworm"
+cryID = ExtResource("3_jlhui")
+natDexNum = 1357
+height = 2.5
+weight = 310.0
+description = "When attacked, this Pokémon will
+wield the tendrils on its body like
+fists and pelt the opponent with a
+storm of punches."
+bodyColor = 9
+frontNormal = ExtResource("6_f2ewn")
+frontShiny = ExtResource("7_dpjty")
+backNormal = ExtResource("1_xm2i2")
+backShiny = ExtResource("2_tl04q")
+icon = ExtResource("8_v5h7u")
+frontPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_wx15x")]([SubResource("Resource_kitrx"), SubResource("Resource_1wr24"), SubResource("Resource_gmftb"), SubResource("Resource_86apk"), SubResource("Resource_h0yu5"), SubResource("Resource_ib8tl"), SubResource("Resource_du41k"), SubResource("Resource_hbyc2"), SubResource("Resource_qf2de"), SubResource("Resource_3n6ws"), SubResource("Resource_2dayj"), SubResource("Resource_gqy7d"), SubResource("Resource_tl0g6"), SubResource("Resource_cvy4v")])

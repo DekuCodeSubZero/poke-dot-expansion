@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmhrc7pjut56"]
+
+[ext_resource type="Texture2D" uid="uid://lwbtvr8phhxn" path="res://graphics/pokemon/banette/mega/back.png" id="1_f8nha"]
+[ext_resource type="Texture2D" uid="uid://dxo4kr2heyidq" path="res://graphics/pokemon/banette/mega/back_shiny.png" id="2_s8caj"]
+[ext_resource type="AudioStream" uid="uid://becy5ryyak573" path="res://sfx/se/cries/banette_mega.wav" id="3_6ohvr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u50do"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hcr3c"]
+[ext_resource type="Texture2D" uid="uid://3y8kpfmtfip5" path="res://graphics/pokemon/banette/mega/front.png" id="6_bgwhv"]
+[ext_resource type="Texture2D" uid="uid://c08s0va5di5bg" path="res://graphics/pokemon/banette/mega/front_shiny.png" id="7_tox6c"]
+[ext_resource type="Texture2D" uid="uid://dyysxlwikca20" path="res://graphics/pokemon/banette/mega/icon.png" id="8_q547h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4r73n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4eidk"]
+
+[sub_resource type="Resource" id="Resource_i11yp"]
+script = ExtResource("5_hcr3c")
+metodo = 14
+especieDestino = 939
+item = 325
+
+[sub_resource type="Resource" id="Resource_goci5"]
+script = ExtResource("5_hcr3c")
+metodo = 5
+especieDestino = 354
+
+[sub_resource type="Resource" id="Resource_7oix0"]
+script = ExtResource("5_hcr3c")
+metodo = 7
+especieDestino = 354
+
+[sub_resource type="Resource" id="Resource_mmupu"]
+script = ExtResource("9_4r73n")
+nivel = 0
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_52kri"]
+script = ExtResource("9_4r73n")
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_nu68k"]
+script = ExtResource("9_4r73n")
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_f40mp"]
+script = ExtResource("9_4r73n")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_0ysia"]
+script = ExtResource("9_4r73n")
+nivel = 16
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_euq2s"]
+script = ExtResource("9_4r73n")
+nivel = 19
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_qe5jv"]
+script = ExtResource("9_4r73n")
+nivel = 22
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_k6hdm"]
+script = ExtResource("9_4r73n")
+nivel = 26
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_pv00c"]
+script = ExtResource("9_4r73n")
+nivel = 30
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_cc6wj"]
+script = ExtResource("9_4r73n")
+nivel = 34
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_5bq76"]
+script = ExtResource("9_4r73n")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hmcq2"]
+script = ExtResource("9_4r73n")
+nivel = 46
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_7hcqk"]
+script = ExtResource("9_4r73n")
+nivel = 53
+moveID = 566
+
+[resource]
+script = ExtResource("10_4eidk")
+id = 939
+baseHP = 64
+baseAttack = 165
+baseDefense = 75
+baseSpeed = 75
+baseSpAttack = 93
+baseSpDefense = 83
+types = Array[int]([8, 8])
+catchRate = 45
+expYield = 194
+evYieldAttack = 2
+itemRare = 438
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([158, 158, 158])
+categoryName = "Marionette"
+speciesName = "Banette"
+cryID = ExtResource("3_6ohvr")
+natDexNum = 354
+height = 1.2
+weight = 13.0
+description = "Extraordinary energy amplifies its
+cursing power to such an extent that it
+can't help but curse its own Trainer."
+bodyColor = 4
+frontNormal = ExtResource("6_bgwhv")
+frontShiny = ExtResource("7_tox6c")
+backNormal = ExtResource("1_f8nha")
+backShiny = ExtResource("2_s8caj")
+icon = ExtResource("8_q547h")
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_4r73n")]([SubResource("Resource_mmupu"), SubResource("Resource_52kri"), SubResource("Resource_nu68k"), SubResource("Resource_f40mp"), SubResource("Resource_0ysia"), SubResource("Resource_euq2s"), SubResource("Resource_qe5jv"), SubResource("Resource_k6hdm"), SubResource("Resource_pv00c"), SubResource("Resource_cc6wj"), SubResource("Resource_5bq76"), SubResource("Resource_hmcq2"), SubResource("Resource_7hcqk")])
+formSpeciesIDTable = Array[int]([354, 939])
+formChangeTable = Array[ExtResource("5_hcr3c")]([SubResource("Resource_i11yp"), SubResource("Resource_goci5"), SubResource("Resource_7oix0")])
+isMegaEvolution = true

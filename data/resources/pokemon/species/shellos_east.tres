@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnk85b26jc5fn"]
+
+[ext_resource type="Texture2D" uid="uid://bbslgrjdn187q" path="res://graphics/pokemon/shellos/east/back.png" id="1_7kaqe"]
+[ext_resource type="Texture2D" uid="uid://cx6bi2w2bqyrj" path="res://graphics/pokemon/shellos/east/back_shiny.png" id="2_v1eay"]
+[ext_resource type="AudioStream" uid="uid://cj4xe8qnywd81" path="res://sfx/se/cries/shellos.wav" id="3_31bxk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0jnto"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sjaoo"]
+[ext_resource type="Texture2D" uid="uid://u1o66nman0gf" path="res://graphics/pokemon/shellos/east/front.png" id="6_6rxgo"]
+[ext_resource type="Texture2D" uid="uid://cmmb6p256b8tm" path="res://graphics/pokemon/shellos/east/front_shiny.png" id="7_chi48"]
+[ext_resource type="Texture2D" uid="uid://bx7a3q248abg1" path="res://graphics/pokemon/shellos/east/icon.png" id="8_2tkog"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rv4q7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nhct4"]
+
+[sub_resource type="Resource" id="Resource_4sl66"]
+script = ExtResource("4_0jnto")
+metodo = 1
+param = 30
+especieDestino = 1063
+
+[sub_resource type="Resource" id="Resource_ovi20"]
+script = ExtResource("9_rv4q7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_o43u4"]
+script = ExtResource("9_rv4q7")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_qxg4f"]
+script = ExtResource("9_rv4q7")
+nivel = 5
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_gx4ob"]
+script = ExtResource("9_rv4q7")
+nivel = 10
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_6v4ol"]
+script = ExtResource("9_rv4q7")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_qb23i"]
+script = ExtResource("9_rv4q7")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_0h7o2"]
+script = ExtResource("9_rv4q7")
+nivel = 25
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_i1ya2"]
+script = ExtResource("9_rv4q7")
+nivel = 31
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_2h6yp"]
+script = ExtResource("9_rv4q7")
+nivel = 35
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_3tmmh"]
+script = ExtResource("9_rv4q7")
+nivel = 40
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_kxx06"]
+script = ExtResource("9_rv4q7")
+nivel = 45
+moveID = 262
+
+[resource]
+script = ExtResource("10_nhct4")
+id = 1062
+baseHP = 76
+baseAttack = 48
+baseDefense = 48
+baseSpeed = 34
+baseSpAttack = 57
+baseSpDefense = 62
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 11])
+abilities = Array[int]([60, 114, 159])
+categoryName = "Sea Slug"
+speciesName = "Shellos"
+cryID = ExtResource("3_31bxk")
+natDexNum = 422
+height = 0.3
+weight = 6.3
+description = "It's capable of spending a limited amount
+of time on land until their skin dries out.
+One theory suggests that living in cold
+seas causes Shellos to take on this form."
+bodyColor = 1
+frontNormal = ExtResource("6_6rxgo")
+frontShiny = ExtResource("7_chi48")
+backNormal = ExtResource("1_7kaqe")
+backShiny = ExtResource("2_v1eay")
+icon = ExtResource("8_2tkog")
+frontPicYOffset = 14
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_rv4q7")]([SubResource("Resource_ovi20"), SubResource("Resource_o43u4"), SubResource("Resource_qxg4f"), SubResource("Resource_gx4ob"), SubResource("Resource_6v4ol"), SubResource("Resource_qb23i"), SubResource("Resource_0h7o2"), SubResource("Resource_i1ya2"), SubResource("Resource_2h6yp"), SubResource("Resource_3tmmh"), SubResource("Resource_kxx06")])
+evolutions = Array[ExtResource("4_0jnto")]([SubResource("Resource_4sl66")])
+formSpeciesIDTable = Array[int]([422, 1062])

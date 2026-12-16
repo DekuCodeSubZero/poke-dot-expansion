@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bypt0tkhe243e"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ewxk6"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7gby0"]
+
+[sub_resource type="Resource" id="Resource_g248d"]
+script = ExtResource("1_ewxk6")
+moveEffect = 15
+stageDef = 2
+
+[resource]
+script = ExtResource("2_7gby0")
+id = 151
+moveName = "Acid Armor"
+description = "Liquifies the user's body
+to sharply raise Defense."
+effect = 2
+type = 4
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_ewxk6")]([SubResource("Resource_g248d")])

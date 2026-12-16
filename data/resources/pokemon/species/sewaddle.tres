@@ -1,0 +1,100 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpj00qsa2lk4"]
+
+[ext_resource type="Texture2D" uid="uid://c2mujsjtfmv7x" path="res://graphics/pokemon/sewaddle/back.png" id="1_cr36s"]
+[ext_resource type="Texture2D" uid="uid://8ve582jfc4qu" path="res://graphics/pokemon/sewaddle/back_shiny.png" id="2_o77i6"]
+[ext_resource type="AudioStream" uid="uid://foey3fthvedn" path="res://sfx/se/cries/sewaddle.wav" id="3_5abg5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kb47r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pd7kx"]
+[ext_resource type="Texture2D" uid="uid://be5xeoxp33m0k" path="res://graphics/pokemon/sewaddle/front.png" id="6_7nh52"]
+[ext_resource type="Texture2D" uid="uid://bfn5aj6yyeghe" path="res://graphics/pokemon/sewaddle/front_shiny.png" id="7_216c2"]
+[ext_resource type="Texture2D" uid="uid://2pwo7tmgk2ib" path="res://graphics/pokemon/sewaddle/icon.png" id="8_hqwk1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xpujx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_18qbu"]
+
+[sub_resource type="Resource" id="Resource_xpkdx"]
+script = ExtResource("4_kb47r")
+metodo = 1
+param = 20
+especieDestino = 541
+
+[sub_resource type="Resource" id="Resource_blbia"]
+script = ExtResource("9_xpujx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_slcon"]
+script = ExtResource("9_xpujx")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_bf7cy"]
+script = ExtResource("9_xpujx")
+nivel = 8
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_aqrxf"]
+script = ExtResource("9_xpujx")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_23vhk"]
+script = ExtResource("9_xpujx")
+nivel = 22
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_xh2hn"]
+script = ExtResource("9_xpujx")
+nivel = 29
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_ckhdo"]
+script = ExtResource("9_xpujx")
+nivel = 31
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_ss80a"]
+script = ExtResource("9_xpujx")
+nivel = 36
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_x48s8"]
+script = ExtResource("9_xpujx")
+nivel = 43
+moveID = 175
+
+[resource]
+script = ExtResource("10_18qbu")
+id = 540
+baseHP = 45
+baseAttack = 53
+baseDefense = 70
+baseSpeed = 42
+baseSpAttack = 40
+baseSpDefense = 60
+types = Array[int]([7, 13])
+expYield = 62
+evYieldDefense = 1
+itemRare = 464
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 34, 142])
+categoryName = "Sewing"
+speciesName = "Sewaddle"
+cryID = ExtResource("3_5abg5")
+natDexNum = 540
+height = 0.3
+weight = 2.5
+description = "It chews up leaves and sews them with
+sticky thread extruded from its mouth.
+Since this Pokémon makes its own clothes,
+it is a mascot for fashion designers."
+bodyColor = 2
+frontNormal = ExtResource("6_7nh52")
+frontShiny = ExtResource("7_216c2")
+backNormal = ExtResource("1_cr36s")
+backShiny = ExtResource("2_o77i6")
+icon = ExtResource("8_hqwk1")
+frontPicYOffset = 14
+backPicYOffset = 13
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_xpujx")]([SubResource("Resource_blbia"), SubResource("Resource_slcon"), SubResource("Resource_bf7cy"), SubResource("Resource_aqrxf"), SubResource("Resource_23vhk"), SubResource("Resource_xh2hn"), SubResource("Resource_ckhdo"), SubResource("Resource_ss80a"), SubResource("Resource_x48s8")])
+evolutions = Array[ExtResource("4_kb47r")]([SubResource("Resource_xpkdx")])

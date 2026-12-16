@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dk73chk6amixi"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s1gcc"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ra2gw"]
+
+[sub_resource type="Resource" id="Resource_rjeda"]
+script = ExtResource("1_s1gcc")
+moveEffect = 15
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_ra2gw")
+id = 74
+moveName = "Growth"
+description = "Forces the body to grow and
+raises Attack and Sp. Atk."
+effect = 183
+type = 13
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 17
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_s1gcc")]([SubResource("Resource_rjeda")])

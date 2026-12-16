@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dauqsmeplpx13"]
+
+[ext_resource type="Texture2D" uid="uid://dihifvknfhoqu" path="res://graphics/pokemon/gastly/back.png" id="1_iy058"]
+[ext_resource type="Texture2D" uid="uid://byitxwd5umvax" path="res://graphics/pokemon/gastly/back_shiny.png" id="2_op4yn"]
+[ext_resource type="AudioStream" uid="uid://dovh8k5h8vmnr" path="res://sfx/se/cries/gastly.wav" id="3_xsq10"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_smgpd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3cc4m"]
+[ext_resource type="Texture2D" uid="uid://dsisord1vg68o" path="res://graphics/pokemon/gastly/front.png" id="6_q4ngg"]
+[ext_resource type="Texture2D" uid="uid://cs1tflrqkbvxu" path="res://graphics/pokemon/gastly/front_shiny.png" id="7_uvuyx"]
+[ext_resource type="Texture2D" uid="uid://dpo3b6v3qe6x5" path="res://graphics/pokemon/gastly/icon.png" id="8_3ndxx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y6iqe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jtr6b"]
+
+[sub_resource type="Resource" id="Resource_juotg"]
+script = ExtResource("4_smgpd")
+metodo = 1
+param = 25
+especieDestino = 93
+
+[sub_resource type="Resource" id="Resource_8bnpl"]
+script = ExtResource("9_y6iqe")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_0ikmw"]
+script = ExtResource("9_y6iqe")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_v541f"]
+script = ExtResource("9_y6iqe")
+nivel = 4
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_wt3rr"]
+script = ExtResource("9_y6iqe")
+nivel = 8
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_01ymb"]
+script = ExtResource("9_y6iqe")
+nivel = 12
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_wesft"]
+script = ExtResource("9_y6iqe")
+nivel = 16
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_aejpy"]
+script = ExtResource("9_y6iqe")
+nivel = 20
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_pauxi"]
+script = ExtResource("9_y6iqe")
+nivel = 24
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_njpfk"]
+script = ExtResource("9_y6iqe")
+nivel = 28
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_chbna"]
+script = ExtResource("9_y6iqe")
+nivel = 32
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_2adpx"]
+script = ExtResource("9_y6iqe")
+nivel = 36
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_vfqhu"]
+script = ExtResource("9_y6iqe")
+nivel = 40
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_b64ws"]
+script = ExtResource("9_y6iqe")
+nivel = 44
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_w02ye"]
+script = ExtResource("9_y6iqe")
+nivel = 48
+moveID = 138
+
+[resource]
+script = ExtResource("10_jtr6b")
+id = 92
+baseHP = 30
+baseAttack = 35
+baseDefense = 30
+baseSpeed = 80
+baseSpAttack = 100
+types = Array[int]([8, 4])
+catchRate = 190
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Gas"
+speciesName = "Gastly"
+cryID = ExtResource("3_xsq10")
+natDexNum = 92
+height = 1.3
+weight = 0.1
+description = "When exposed to a strong wind, a Gastly's
+gaseous body quickly dwindles away.
+They cluster under the eaves of houses
+to escape the ravages of wind."
+bodyColor = 6
+frontNormal = ExtResource("6_q4ngg")
+frontShiny = ExtResource("7_uvuyx")
+backNormal = ExtResource("1_iy058")
+backShiny = ExtResource("2_op4yn")
+icon = ExtResource("8_3ndxx")
+levelUpLearnset = Array[ExtResource("9_y6iqe")]([SubResource("Resource_8bnpl"), SubResource("Resource_0ikmw"), SubResource("Resource_v541f"), SubResource("Resource_wt3rr"), SubResource("Resource_01ymb"), SubResource("Resource_wesft"), SubResource("Resource_aejpy"), SubResource("Resource_pauxi"), SubResource("Resource_njpfk"), SubResource("Resource_chbna"), SubResource("Resource_2adpx"), SubResource("Resource_vfqhu"), SubResource("Resource_b64ws"), SubResource("Resource_w02ye")])
+evolutions = Array[ExtResource("4_smgpd")]([SubResource("Resource_juotg")])

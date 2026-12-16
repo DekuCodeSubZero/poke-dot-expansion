@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://6gn15docoifd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_py7dw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jpms1"]
+
+[sub_resource type="Resource" id="Resource_ccetk"]
+script = ExtResource("1_py7dw")
+moveEffect = 16
+chance = 100
+stageSpAtk = -1
+
+[resource]
+script = ExtResource("2_jpms1")
+id = 555
+moveName = "Snarl"
+description = "Yells and rants at the foe
+lowering its Sp. Atk."
+type = 18
+category = 2
+power = 55
+accuracy = 95
+target = 4
+pp = 15
+soundMove = true
+ignoresSubstitute = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_py7dw")]([SubResource("Resource_ccetk")])

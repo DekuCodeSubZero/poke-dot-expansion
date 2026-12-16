@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hwxt6f2bt0k8"]
+
+[ext_resource type="Texture2D" uid="uid://b1hx65biyv1k5" path="res://graphics/pokemon/treecko/back.png" id="1_lx0tm"]
+[ext_resource type="Texture2D" uid="uid://cyw0cfw02s45r" path="res://graphics/pokemon/treecko/back_shiny.png" id="2_43425"]
+[ext_resource type="AudioStream" uid="uid://c550cmukv8sb7" path="res://sfx/se/cries/treecko.wav" id="3_pcju6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5448j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mabjw"]
+[ext_resource type="Texture2D" uid="uid://bgoqo8vklbbec" path="res://graphics/pokemon/treecko/front.png" id="6_eypb3"]
+[ext_resource type="Texture2D" uid="uid://bvc1s5nvpktcd" path="res://graphics/pokemon/treecko/front_shiny.png" id="7_h1bd6"]
+[ext_resource type="Texture2D" uid="uid://fkj83x55p2tk" path="res://graphics/pokemon/treecko/icon.png" id="8_5k6lp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pqujf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_e4uo2"]
+
+[sub_resource type="Resource" id="Resource_fex62"]
+script = ExtResource("4_5448j")
+metodo = 1
+param = 16
+especieDestino = 253
+
+[sub_resource type="Resource" id="Resource_iwlry"]
+script = ExtResource("9_pqujf")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_t1lhu"]
+script = ExtResource("9_pqujf")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_d68dt"]
+script = ExtResource("9_pqujf")
+nivel = 3
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_i2ujy"]
+script = ExtResource("9_pqujf")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_x0uqi"]
+script = ExtResource("9_pqujf")
+nivel = 9
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_temb7"]
+script = ExtResource("9_pqujf")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_f3w20"]
+script = ExtResource("9_pqujf")
+nivel = 15
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_qgeqh"]
+script = ExtResource("9_pqujf")
+nivel = 18
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_vexrk"]
+script = ExtResource("9_pqujf")
+nivel = 21
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_ci823"]
+script = ExtResource("9_pqujf")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_f1vcy"]
+script = ExtResource("9_pqujf")
+nivel = 27
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_n6bqe"]
+script = ExtResource("9_pqujf")
+nivel = 30
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_202i8"]
+script = ExtResource("9_pqujf")
+nivel = 33
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ntha8"]
+script = ExtResource("9_pqujf")
+nivel = 36
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_d1ofi"]
+script = ExtResource("9_pqujf")
+nivel = 39
+moveID = 437
+
+[resource]
+script = ExtResource("10_e4uo2")
+id = 252
+baseHP = 40
+baseAttack = 45
+baseDefense = 35
+baseSpeed = 70
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([65, 0, 84])
+categoryName = "Wood Gecko"
+speciesName = "Treecko"
+cryID = ExtResource("3_pcju6")
+natDexNum = 252
+height = 0.5
+weight = 5.0
+description = "It makes its nest in a giant tree in the
+forest. It ferociously guards against
+anything nearing its territory. It is said
+to be the protector of the forest's trees."
+bodyColor = 3
+frontNormal = ExtResource("6_eypb3")
+frontShiny = ExtResource("7_h1bd6")
+backNormal = ExtResource("1_lx0tm")
+backShiny = ExtResource("2_43425")
+icon = ExtResource("8_5k6lp")
+frontPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_pqujf")]([SubResource("Resource_iwlry"), SubResource("Resource_t1lhu"), SubResource("Resource_d68dt"), SubResource("Resource_i2ujy"), SubResource("Resource_x0uqi"), SubResource("Resource_temb7"), SubResource("Resource_f3w20"), SubResource("Resource_qgeqh"), SubResource("Resource_vexrk"), SubResource("Resource_ci823"), SubResource("Resource_f1vcy"), SubResource("Resource_n6bqe"), SubResource("Resource_202i8"), SubResource("Resource_ntha8"), SubResource("Resource_d1ofi")])
+evolutions = Array[ExtResource("4_5448j")]([SubResource("Resource_fex62")])

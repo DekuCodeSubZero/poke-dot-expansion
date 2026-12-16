@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ceuy0dldqcslc"]
+
+[ext_resource type="Texture2D" uid="uid://81q4pngugydi" path="res://graphics/pokemon/basculin/back.png" id="1_utmw5"]
+[ext_resource type="Texture2D" uid="uid://cr5ibnnovy1ox" path="res://graphics/pokemon/basculin/back_shiny.png" id="2_td5cr"]
+[ext_resource type="AudioStream" uid="uid://d3gr0sb5ky8vs" path="res://sfx/se/cries/basculin.wav" id="3_uruso"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nd2yf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0kgvc"]
+[ext_resource type="Texture2D" uid="uid://dgrg7s206lgd8" path="res://graphics/pokemon/basculin/front.png" id="6_s71vj"]
+[ext_resource type="Texture2D" uid="uid://5i1abdd3olhl" path="res://graphics/pokemon/basculin/front_shiny.png" id="7_8juy5"]
+[ext_resource type="Texture2D" uid="uid://cx0vv1giay08d" path="res://graphics/pokemon/basculin/icon.png" id="8_363n4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rmnnp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0wjk2"]
+
+[sub_resource type="Resource" id="Resource_rm8wn"]
+script = ExtResource("9_rmnnp")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ywbqf"]
+script = ExtResource("9_rmnnp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_13rah"]
+script = ExtResource("9_rmnnp")
+nivel = 4
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_p2uwb"]
+script = ExtResource("9_rmnnp")
+nivel = 8
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_pxt3h"]
+script = ExtResource("9_rmnnp")
+nivel = 12
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_g2c2r"]
+script = ExtResource("9_rmnnp")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_fk26n"]
+script = ExtResource("9_rmnnp")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_fc6un"]
+script = ExtResource("9_rmnnp")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_nd7oo"]
+script = ExtResource("9_rmnnp")
+nivel = 28
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_qcwl6"]
+script = ExtResource("9_rmnnp")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_t2lh2"]
+script = ExtResource("9_rmnnp")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_s7ekl"]
+script = ExtResource("9_rmnnp")
+nivel = 40
+moveID = 515
+
+[sub_resource type="Resource" id="Resource_8e7y5"]
+script = ExtResource("9_rmnnp")
+nivel = 44
+moveID = 762
+
+[sub_resource type="Resource" id="Resource_v24nf"]
+script = ExtResource("9_rmnnp")
+nivel = 48
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_rd6gg"]
+script = ExtResource("9_rmnnp")
+nivel = 52
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_k055m"]
+script = ExtResource("9_rmnnp")
+nivel = 56
+moveID = 457
+
+[resource]
+script = ExtResource("10_0wjk2")
+id = 550
+baseHP = 70
+baseAttack = 92
+baseDefense = 65
+baseSpeed = 98
+baseSpAttack = 80
+baseSpDefense = 55
+types = Array[int]([12, 12])
+catchRate = 190
+expYield = 161
+evYieldSpeed = 2
+itemRare = 399
+genderRatio = 127
+eggCycles = 40
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([120, 91, 104])
+categoryName = "Hostile"
+speciesName = "Basculin"
+cryID = ExtResource("3_uruso")
+natDexNum = 550
+height = 1.0
+weight = 18.0
+description = "It used to be a common food source. The
+meat of red Basculin is on the fatty side
+and it's more popular with the youth.
+Its temperament is vicious and aggressive."
+bodyColor = 3
+frontNormal = ExtResource("6_s71vj")
+frontShiny = ExtResource("7_8juy5")
+backNormal = ExtResource("1_utmw5")
+backShiny = ExtResource("2_td5cr")
+icon = ExtResource("8_363n4")
+frontPicYOffset = 13
+backPicYOffset = 16
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_rmnnp")]([SubResource("Resource_rm8wn"), SubResource("Resource_ywbqf"), SubResource("Resource_13rah"), SubResource("Resource_p2uwb"), SubResource("Resource_pxt3h"), SubResource("Resource_g2c2r"), SubResource("Resource_fk26n"), SubResource("Resource_fc6un"), SubResource("Resource_nd7oo"), SubResource("Resource_qcwl6"), SubResource("Resource_t2lh2"), SubResource("Resource_s7ekl"), SubResource("Resource_8e7y5"), SubResource("Resource_v24nf"), SubResource("Resource_rd6gg"), SubResource("Resource_k055m")])
+formSpeciesIDTable = Array[int]([550, 1090, 1091])

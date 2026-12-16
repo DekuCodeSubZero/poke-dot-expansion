@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bkrnyyxu4sje7"]
+
+[ext_resource type="Texture2D" uid="uid://cx181vd31no3s" path="res://graphics/pokemon/alakazam/back.png" id="1_ymw56"]
+[ext_resource type="Texture2D" uid="uid://12e6mmjd3ypy" path="res://graphics/pokemon/alakazam/back_shiny.png" id="2_y1y1b"]
+[ext_resource type="AudioStream" uid="uid://yt6brsnpp0iv" path="res://sfx/se/cries/alakazam.wav" id="3_28xt2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k8jt4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_08e4b"]
+[ext_resource type="Texture2D" uid="uid://bqf4pbmq7hon3" path="res://graphics/pokemon/alakazam/front.png" id="6_2bald"]
+[ext_resource type="Texture2D" uid="uid://b5x6dyah5uke7" path="res://graphics/pokemon/alakazam/front_shiny.png" id="7_v7t07"]
+[ext_resource type="Texture2D" uid="uid://vrn8vwnd5q86" path="res://graphics/pokemon/alakazam/icon.png" id="8_vvq6a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fqbis"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4sgve"]
+
+[sub_resource type="Resource" id="Resource_30rfu"]
+script = ExtResource("5_08e4b")
+metodo = 14
+especieDestino = 912
+item = 298
+
+[sub_resource type="Resource" id="Resource_o5jeh"]
+script = ExtResource("5_08e4b")
+metodo = 5
+especieDestino = 65
+
+[sub_resource type="Resource" id="Resource_v7cqe"]
+script = ExtResource("5_08e4b")
+metodo = 7
+especieDestino = 65
+
+[sub_resource type="Resource" id="Resource_c7xcl"]
+script = ExtResource("9_fqbis")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_e06vj"]
+script = ExtResource("9_fqbis")
+moveID = 134
+
+[sub_resource type="Resource" id="Resource_01q4g"]
+script = ExtResource("9_fqbis")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_osjre"]
+script = ExtResource("9_fqbis")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_sv4ol"]
+script = ExtResource("9_fqbis")
+nivel = 5
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ldnap"]
+script = ExtResource("9_fqbis")
+nivel = 10
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_ovgqp"]
+script = ExtResource("9_fqbis")
+nivel = 15
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_p136x"]
+script = ExtResource("9_fqbis")
+nivel = 20
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_bt526"]
+script = ExtResource("9_fqbis")
+nivel = 25
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_34835"]
+script = ExtResource("9_fqbis")
+nivel = 30
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_1no85"]
+script = ExtResource("9_fqbis")
+nivel = 35
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_evfpk"]
+script = ExtResource("9_fqbis")
+nivel = 40
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_0xa8u"]
+script = ExtResource("9_fqbis")
+nivel = 45
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_alcww"]
+script = ExtResource("9_fqbis")
+nivel = 50
+moveID = 347
+
+[resource]
+script = ExtResource("10_4sgve")
+id = 65
+baseHP = 55
+baseAttack = 50
+baseDefense = 45
+baseSpeed = 120
+baseSpAttack = 135
+types = Array[int]([15, 15])
+catchRate = 50
+expYield = 250
+evYieldSpAttack = 3
+itemRare = 435
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([28, 39, 98])
+categoryName = "Psi"
+speciesName = "Alakazam"
+cryID = ExtResource("3_28xt2")
+natDexNum = 65
+height = 1.5
+weight = 48.0
+description = "While it has strong psychic abilities and
+high intelligence, an Alakazam's muscles
+are very weak. It uses psychic power to
+move its body."
+bodyColor = 5
+frontNormal = ExtResource("6_2bald")
+frontShiny = ExtResource("7_v7t07")
+backNormal = ExtResource("1_ymw56")
+backShiny = ExtResource("2_y1y1b")
+icon = ExtResource("8_vvq6a")
+levelUpLearnset = Array[ExtResource("9_fqbis")]([SubResource("Resource_c7xcl"), SubResource("Resource_e06vj"), SubResource("Resource_01q4g"), SubResource("Resource_osjre"), SubResource("Resource_sv4ol"), SubResource("Resource_ldnap"), SubResource("Resource_ovgqp"), SubResource("Resource_p136x"), SubResource("Resource_bt526"), SubResource("Resource_34835"), SubResource("Resource_1no85"), SubResource("Resource_evfpk"), SubResource("Resource_0xa8u"), SubResource("Resource_alcww")])
+formSpeciesIDTable = Array[int]([65, 912])
+formChangeTable = Array[ExtResource("5_08e4b")]([SubResource("Resource_30rfu"), SubResource("Resource_o5jeh"), SubResource("Resource_v7cqe")])

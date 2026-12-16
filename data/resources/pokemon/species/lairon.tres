@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://06yosqp65npb"]
+
+[ext_resource type="Texture2D" uid="uid://cs0ve84oea0me" path="res://graphics/pokemon/lairon/back.png" id="1_uc3hq"]
+[ext_resource type="Texture2D" uid="uid://bmdm88jp7h4ve" path="res://graphics/pokemon/lairon/back_shiny.png" id="2_5u833"]
+[ext_resource type="AudioStream" uid="uid://bwlnei2ic6oat" path="res://sfx/se/cries/lairon.wav" id="3_cintt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_om6e6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ca8sa"]
+[ext_resource type="Texture2D" uid="uid://2duf774tut13" path="res://graphics/pokemon/lairon/front.png" id="6_1tpbc"]
+[ext_resource type="Texture2D" uid="uid://6lvjp16jd567" path="res://graphics/pokemon/lairon/front_shiny.png" id="7_e2eno"]
+[ext_resource type="Texture2D" uid="uid://dycfpmwa8bacb" path="res://graphics/pokemon/lairon/icon.png" id="8_txue2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_aubtd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ykvwa"]
+
+[sub_resource type="Resource" id="Resource_7macj"]
+script = ExtResource("4_om6e6")
+metodo = 1
+param = 42
+especieDestino = 306
+
+[sub_resource type="Resource" id="Resource_rbakx"]
+script = ExtResource("9_aubtd")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_kdcjf"]
+script = ExtResource("9_aubtd")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_tuich"]
+script = ExtResource("9_aubtd")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_vcf4s"]
+script = ExtResource("9_aubtd")
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_qoyh6"]
+script = ExtResource("9_aubtd")
+nivel = 12
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_njgpi"]
+script = ExtResource("9_aubtd")
+nivel = 16
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_d3o1x"]
+script = ExtResource("9_aubtd")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_8m4tr"]
+script = ExtResource("9_aubtd")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_s2u8e"]
+script = ExtResource("9_aubtd")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_vwog0"]
+script = ExtResource("9_aubtd")
+nivel = 35
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_t0q0x"]
+script = ExtResource("9_aubtd")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_jsdvn"]
+script = ExtResource("9_aubtd")
+nivel = 46
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_jymrc"]
+script = ExtResource("9_aubtd")
+nivel = 52
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_sloe8"]
+script = ExtResource("9_aubtd")
+nivel = 58
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_ep6mo"]
+script = ExtResource("9_aubtd")
+nivel = 64
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_oiupt"]
+script = ExtResource("9_aubtd")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_3ia7n"]
+script = ExtResource("9_aubtd")
+nivel = 76
+moveID = 368
+
+[resource]
+script = ExtResource("10_ykvwa")
+id = 305
+baseHP = 60
+baseAttack = 90
+baseDefense = 140
+baseSpeed = 40
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([9, 6])
+catchRate = 90
+evYieldDefense = 2
+itemRare = 437
+genderRatio = 127
+eggCycles = 35
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([5, 69, 134])
+categoryName = "Iron Armor"
+speciesName = "Lairon"
+cryID = ExtResource("3_cintt")
+natDexNum = 305
+height = 0.9
+weight = 120.0
+description = "When two Lairon meet in the wild, they
+fight for territory by bashing into each
+other with their steel bodies. The sound
+of their collision carries for miles."
+bodyColor = 7
+frontNormal = ExtResource("6_1tpbc")
+frontShiny = ExtResource("7_e2eno")
+backNormal = ExtResource("1_uc3hq")
+backShiny = ExtResource("2_5u833")
+icon = ExtResource("8_txue2")
+levelUpLearnset = Array[ExtResource("9_aubtd")]([SubResource("Resource_rbakx"), SubResource("Resource_kdcjf"), SubResource("Resource_tuich"), SubResource("Resource_vcf4s"), SubResource("Resource_qoyh6"), SubResource("Resource_njgpi"), SubResource("Resource_d3o1x"), SubResource("Resource_8m4tr"), SubResource("Resource_s2u8e"), SubResource("Resource_vwog0"), SubResource("Resource_t0q0x"), SubResource("Resource_jsdvn"), SubResource("Resource_jymrc"), SubResource("Resource_sloe8"), SubResource("Resource_ep6mo"), SubResource("Resource_oiupt"), SubResource("Resource_3ia7n")])
+evolutions = Array[ExtResource("4_om6e6")]([SubResource("Resource_7macj")])

@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y6ttcrkxucc4"]
+
+[ext_resource type="Texture2D" uid="uid://cqs34bxn4cqkj" path="res://graphics/pokemon/ninetales/alola/back.png" id="1_q2yvb"]
+[ext_resource type="Texture2D" uid="uid://crdh4c3uvl6bp" path="res://graphics/pokemon/ninetales/alola/back_shiny.png" id="2_1yi0d"]
+[ext_resource type="AudioStream" uid="uid://bs7oj6tgsch6d" path="res://sfx/se/cries/ninetales.wav" id="3_yg4w3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g3ag0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5gawn"]
+[ext_resource type="Texture2D" uid="uid://qddvc3qelfxq" path="res://graphics/pokemon/ninetales/alola/front.png" id="6_3750o"]
+[ext_resource type="Texture2D" uid="uid://csrgge06sbncb" path="res://graphics/pokemon/ninetales/alola/front_shiny.png" id="7_qsbtb"]
+[ext_resource type="Texture2D" uid="uid://trpynl5e45my" path="res://graphics/pokemon/ninetales/alola/icon.png" id="8_diqby"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_op47l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hef4y"]
+
+[sub_resource type="Resource" id="Resource_u4kqh"]
+script = ExtResource("9_op47l")
+nivel = 0
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_1d5k6"]
+script = ExtResource("9_op47l")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_3k27r"]
+script = ExtResource("9_op47l")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_etaqt"]
+script = ExtResource("9_op47l")
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_ad6lk"]
+script = ExtResource("9_op47l")
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_7mag0"]
+script = ExtResource("9_op47l")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_6hpgs"]
+script = ExtResource("9_op47l")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_blfpa"]
+script = ExtResource("9_op47l")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_m466p"]
+script = ExtResource("9_op47l")
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_g1263"]
+script = ExtResource("9_op47l")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_6u8mj"]
+script = ExtResource("9_op47l")
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_gyulf"]
+script = ExtResource("9_op47l")
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_6gt8h"]
+script = ExtResource("9_op47l")
+moveID = 657
+
+[sub_resource type="Resource" id="Resource_q7fqt"]
+script = ExtResource("9_op47l")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_sjahd"]
+script = ExtResource("9_op47l")
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_cn832"]
+script = ExtResource("9_op47l")
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_gvq81"]
+script = ExtResource("9_op47l")
+moveID = 286
+
+[resource]
+script = ExtResource("10_hef4y")
+id = 962
+baseHP = 73
+baseAttack = 67
+baseDefense = 75
+baseSpeed = 109
+baseSpAttack = 81
+baseSpDefense = 100
+types = Array[int]([16, 19])
+catchRate = 75
+expYield = 177
+evYieldSpeed = 1
+evYieldSpDefense = 1
+itemRare = 458
+genderRatio = 191
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([81, 0, 117])
+categoryName = "Fox"
+speciesName = "Ninetales"
+cryID = ExtResource("3_yg4w3")
+natDexNum = 38
+height = 1.1
+weight = 19.9
+description = "While it will guide travelers who get lost
+on a snowy mountain down to the
+mountain's base, it won't forgive anyone
+who harms nature."
+bodyColor = 1
+frontNormal = ExtResource("6_3750o")
+frontShiny = ExtResource("7_qsbtb")
+backNormal = ExtResource("1_q2yvb")
+backShiny = ExtResource("2_1yi0d")
+icon = ExtResource("8_diqby")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_op47l")]([SubResource("Resource_u4kqh"), SubResource("Resource_1d5k6"), SubResource("Resource_3k27r"), SubResource("Resource_etaqt"), SubResource("Resource_ad6lk"), SubResource("Resource_7mag0"), SubResource("Resource_6hpgs"), SubResource("Resource_blfpa"), SubResource("Resource_m466p"), SubResource("Resource_g1263"), SubResource("Resource_6u8mj"), SubResource("Resource_gyulf"), SubResource("Resource_6gt8h"), SubResource("Resource_q7fqt"), SubResource("Resource_sjahd"), SubResource("Resource_cn832"), SubResource("Resource_gvq81")])
+formSpeciesIDTable = Array[int]([38, 962])
+isAlolanForm = true

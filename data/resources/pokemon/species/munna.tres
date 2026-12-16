@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0pc8cjc52cl8"]
+
+[ext_resource type="Texture2D" uid="uid://fd7shb7dn76y" path="res://graphics/pokemon/munna/back.png" id="1_tacyq"]
+[ext_resource type="Texture2D" uid="uid://c31m14prf6lpu" path="res://graphics/pokemon/munna/back_shiny.png" id="2_xmava"]
+[ext_resource type="AudioStream" uid="uid://dsfajawwjuvtg" path="res://sfx/se/cries/munna.wav" id="3_cwoeb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6n3wx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pwi8a"]
+[ext_resource type="Texture2D" uid="uid://djna6vwro28oe" path="res://graphics/pokemon/munna/front.png" id="6_ay3ig"]
+[ext_resource type="Texture2D" uid="uid://iisnb0liyn01" path="res://graphics/pokemon/munna/front_shiny.png" id="7_mxbg6"]
+[ext_resource type="Texture2D" uid="uid://vw11m28mty5q" path="res://graphics/pokemon/munna/icon.png" id="8_8s0kj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m0yu3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6n3sr"]
+
+[sub_resource type="Resource" id="Resource_krxax"]
+script = ExtResource("4_6n3wx")
+metodo = 3
+param = 217
+especieDestino = 518
+
+[sub_resource type="Resource" id="Resource_wg2gg"]
+script = ExtResource("9_m0yu3")
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_x02vy"]
+script = ExtResource("9_m0yu3")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_koi8t"]
+script = ExtResource("9_m0yu3")
+nivel = 4
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_sn8xa"]
+script = ExtResource("9_m0yu3")
+nivel = 8
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_1bi0j"]
+script = ExtResource("9_m0yu3")
+nivel = 12
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_ar6mt"]
+script = ExtResource("9_m0yu3")
+nivel = 16
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_wgmim"]
+script = ExtResource("9_m0yu3")
+nivel = 20
+moveID = 277
+
+[sub_resource type="Resource" id="Resource_6og5d"]
+script = ExtResource("9_m0yu3")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_obnq0"]
+script = ExtResource("9_m0yu3")
+nivel = 28
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_6ekfw"]
+script = ExtResource("9_m0yu3")
+nivel = 32
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_8jqi2"]
+script = ExtResource("9_m0yu3")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_co6b4"]
+script = ExtResource("9_m0yu3")
+nivel = 40
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_3pt1q"]
+script = ExtResource("9_m0yu3")
+nivel = 44
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_s0y27"]
+script = ExtResource("9_m0yu3")
+nivel = 48
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_p6t8g"]
+script = ExtResource("9_m0yu3")
+nivel = 52
+moveID = 472
+
+[resource]
+script = ExtResource("10_6n3sr")
+id = 517
+baseHP = 76
+baseAttack = 25
+baseDefense = 45
+baseSpeed = 24
+baseSpAttack = 67
+baseSpDefense = 55
+types = Array[int]([15, 15])
+catchRate = 190
+expYield = 58
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([108, 28, 140])
+categoryName = "Dream Eater"
+speciesName = "Munna"
+cryID = ExtResource("3_cwoeb")
+natDexNum = 517
+height = 0.6
+weight = 23.3
+description = "This Pokémon appears before people
+and Pokémon who are having nightmares
+and eats those dreams. Munna always
+float in the air. "
+bodyColor = 9
+frontNormal = ExtResource("6_ay3ig")
+frontShiny = ExtResource("7_mxbg6")
+backNormal = ExtResource("1_tacyq")
+backShiny = ExtResource("2_xmava")
+icon = ExtResource("8_8s0kj")
+frontPicYOffset = 16
+backPicYOffset = 16
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_m0yu3")]([SubResource("Resource_wg2gg"), SubResource("Resource_x02vy"), SubResource("Resource_koi8t"), SubResource("Resource_sn8xa"), SubResource("Resource_1bi0j"), SubResource("Resource_ar6mt"), SubResource("Resource_wgmim"), SubResource("Resource_6og5d"), SubResource("Resource_obnq0"), SubResource("Resource_6ekfw"), SubResource("Resource_8jqi2"), SubResource("Resource_co6b4"), SubResource("Resource_3pt1q"), SubResource("Resource_s0y27"), SubResource("Resource_p6t8g")])
+evolutions = Array[ExtResource("4_6n3wx")]([SubResource("Resource_krxax")])

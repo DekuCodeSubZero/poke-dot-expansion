@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c135d3sabjdv1"]
+
+[ext_resource type="Texture2D" uid="uid://b7k2s4y2ei3e3" path="res://graphics/pokemon/relicanth/back.png" id="1_iwbol"]
+[ext_resource type="Texture2D" uid="uid://bhl4yyqiaw148" path="res://graphics/pokemon/relicanth/back_shiny.png" id="2_l7jl0"]
+[ext_resource type="AudioStream" uid="uid://cfij8jdcyauba" path="res://sfx/se/cries/relicanth.wav" id="3_171py"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k5pl4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pjt8s"]
+[ext_resource type="Texture2D" uid="uid://23yjhvxkj1lo" path="res://graphics/pokemon/relicanth/front.png" id="6_p08j6"]
+[ext_resource type="Texture2D" uid="uid://dmv24o52rt5d1" path="res://graphics/pokemon/relicanth/front_shiny.png" id="7_yrowl"]
+[ext_resource type="Texture2D" uid="uid://bwitgcw5mmqrk" path="res://graphics/pokemon/relicanth/icon.png" id="8_a5wuh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dfx2a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oy1mu"]
+
+[sub_resource type="Resource" id="Resource_ahsn0"]
+script = ExtResource("9_dfx2a")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_njo61"]
+script = ExtResource("9_dfx2a")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_02xjg"]
+script = ExtResource("9_dfx2a")
+nivel = 5
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_148rn"]
+script = ExtResource("9_dfx2a")
+nivel = 10
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_1gcyv"]
+script = ExtResource("9_dfx2a")
+nivel = 15
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_jaqkr"]
+script = ExtResource("9_dfx2a")
+nivel = 20
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_wbsvb"]
+script = ExtResource("9_dfx2a")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_w6jwb"]
+script = ExtResource("9_dfx2a")
+nivel = 30
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_iwusy"]
+script = ExtResource("9_dfx2a")
+nivel = 35
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_w8eed"]
+script = ExtResource("9_dfx2a")
+nivel = 40
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_3n2a0"]
+script = ExtResource("9_dfx2a")
+nivel = 45
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_4x3tf"]
+script = ExtResource("9_dfx2a")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_cepvy"]
+script = ExtResource("9_dfx2a")
+nivel = 55
+moveID = 457
+
+[resource]
+script = ExtResource("10_oy1mu")
+id = 369
+baseHP = 100
+baseAttack = 90
+baseDefense = 130
+baseSpeed = 55
+baseSpAttack = 45
+baseSpDefense = 65
+types = Array[int]([12, 6])
+catchRate = 25
+evYieldHP = 1
+evYieldDefense = 1
+itemRare = 398
+genderRatio = 31
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([2, 12])
+abilities = Array[int]([33, 69, 5])
+categoryName = "Longevity"
+speciesName = "Relicanth"
+cryID = ExtResource("3_171py")
+natDexNum = 369
+height = 1.0
+weight = 23.4
+description = "A Pokémon that was once believed to have
+been extinct. The species has not changed
+its form for 100 million years. It walks on
+the seafloor using its pectoral fins."
+bodyColor = 7
+frontNormal = ExtResource("6_p08j6")
+frontShiny = ExtResource("7_yrowl")
+backNormal = ExtResource("1_iwbol")
+backShiny = ExtResource("2_l7jl0")
+icon = ExtResource("8_a5wuh")
+levelUpLearnset = Array[ExtResource("9_dfx2a")]([SubResource("Resource_ahsn0"), SubResource("Resource_njo61"), SubResource("Resource_02xjg"), SubResource("Resource_148rn"), SubResource("Resource_1gcyv"), SubResource("Resource_jaqkr"), SubResource("Resource_wbsvb"), SubResource("Resource_w6jwb"), SubResource("Resource_iwusy"), SubResource("Resource_w8eed"), SubResource("Resource_3n2a0"), SubResource("Resource_4x3tf"), SubResource("Resource_cepvy")])

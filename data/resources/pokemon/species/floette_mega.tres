@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dqbw8dgir0d3d"]
+
+[ext_resource type="Texture2D" uid="uid://cxnvlr33jrjr3" path="res://graphics/pokemon/floette/mega/back.png" id="1_tf00t"]
+[ext_resource type="Texture2D" uid="uid://tlxexbsgaxwx" path="res://graphics/pokemon/floette/mega/back_shiny.png" id="2_16kv1"]
+[ext_resource type="AudioStream" uid="uid://cn2h2qd1dq2mv" path="res://sfx/se/cries/floette_mega.wav" id="3_wpdrk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ka36d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4xqfu"]
+[ext_resource type="Texture2D" uid="uid://q5susxr70wbw" path="res://graphics/pokemon/floette/mega/front.png" id="6_sj234"]
+[ext_resource type="Texture2D" uid="uid://bx8brb6h12v2o" path="res://graphics/pokemon/floette/mega/front_shiny.png" id="7_kty55"]
+[ext_resource type="Texture2D" uid="uid://bos48xt0m3j4d" path="res://graphics/pokemon/floette/mega/icon.png" id="8_3ae2s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5ldy5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6hs25"]
+
+[sub_resource type="Resource" id="Resource_f0w62"]
+script = ExtResource("5_4xqfu")
+metodo = 14
+especieDestino = 1545
+item = 847
+
+[sub_resource type="Resource" id="Resource_vogs1"]
+script = ExtResource("5_4xqfu")
+metodo = 5
+especieDestino = 1141
+
+[sub_resource type="Resource" id="Resource_fracj"]
+script = ExtResource("5_4xqfu")
+metodo = 7
+especieDestino = 1141
+
+[sub_resource type="Resource" id="Resource_3disv"]
+script = ExtResource("9_5ldy5")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_m0321"]
+script = ExtResource("9_5ldy5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_23dhx"]
+script = ExtResource("9_5ldy5")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_euo4r"]
+script = ExtResource("9_5ldy5")
+nivel = 10
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_eea54"]
+script = ExtResource("9_5ldy5")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_60kts"]
+script = ExtResource("9_5ldy5")
+nivel = 20
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_s7886"]
+script = ExtResource("9_5ldy5")
+nivel = 25
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_6btyj"]
+script = ExtResource("9_5ldy5")
+nivel = 27
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_2lsvx"]
+script = ExtResource("9_5ldy5")
+nivel = 33
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_aun4t"]
+script = ExtResource("9_5ldy5")
+nivel = 38
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_shkgk"]
+script = ExtResource("9_5ldy5")
+nivel = 43
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_h1uch"]
+script = ExtResource("9_5ldy5")
+nivel = 46
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_p4c3m"]
+script = ExtResource("9_5ldy5")
+nivel = 50
+moveID = 617
+
+[sub_resource type="Resource" id="Resource_evm4o"]
+script = ExtResource("9_5ldy5")
+nivel = 51
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_yoia2"]
+script = ExtResource("9_5ldy5")
+nivel = 58
+moveID = 76
+
+[resource]
+script = ExtResource("10_6hs25")
+id = 1545
+baseHP = 74
+baseAttack = 85
+baseDefense = 87
+baseSpeed = 102
+baseSpAttack = 155
+baseSpDefense = 148
+types = Array[int]([19, 19])
+catchRate = 120
+expYield = 1
+evYieldSpDefense = 2
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([187, 187, 187])
+categoryName = "Single Bloom"
+speciesName = "Floette"
+cryID = ExtResource("3_wpdrk")
+natDexNum = 670
+description = "The Eternal Flower has absorbed
+all the energy from Mega
+Evolution. The flower now attacks
+enemies on its own."
+bodyColor = 8
+frontNormal = ExtResource("6_sj234")
+frontShiny = ExtResource("7_kty55")
+backNormal = ExtResource("1_tf00t")
+backShiny = ExtResource("2_16kv1")
+icon = ExtResource("8_3ae2s")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_5ldy5")]([SubResource("Resource_3disv"), SubResource("Resource_m0321"), SubResource("Resource_23dhx"), SubResource("Resource_euo4r"), SubResource("Resource_eea54"), SubResource("Resource_60kts"), SubResource("Resource_s7886"), SubResource("Resource_6btyj"), SubResource("Resource_2lsvx"), SubResource("Resource_aun4t"), SubResource("Resource_shkgk"), SubResource("Resource_h1uch"), SubResource("Resource_p4c3m"), SubResource("Resource_evm4o"), SubResource("Resource_yoia2")])
+formSpeciesIDTable = Array[int]([670, 1137, 1138, 1139, 1140, 1141, 1545])
+formChangeTable = Array[ExtResource("5_4xqfu")]([SubResource("Resource_f0w62"), SubResource("Resource_vogs1"), SubResource("Resource_fracj")])
+isMegaEvolution = true

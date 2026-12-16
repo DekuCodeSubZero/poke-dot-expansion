@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpsrmu8fas8vq"]
+
+[ext_resource type="Texture2D" uid="uid://5yhv2bl6suly" path="res://graphics/pokemon/slurpuff/back.png" id="1_exem2"]
+[ext_resource type="Texture2D" uid="uid://b0xqtgtp8xxkt" path="res://graphics/pokemon/slurpuff/back_shiny.png" id="2_wl1uo"]
+[ext_resource type="AudioStream" uid="uid://0dbs3olh7o6g" path="res://sfx/se/cries/slurpuff.wav" id="3_0573t"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_h88wy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q14pt"]
+[ext_resource type="Texture2D" uid="uid://bw5p8kh1afq6p" path="res://graphics/pokemon/slurpuff/front.png" id="6_clbew"]
+[ext_resource type="Texture2D" uid="uid://basunv55rcdb1" path="res://graphics/pokemon/slurpuff/front_shiny.png" id="7_2oym7"]
+[ext_resource type="Texture2D" uid="uid://2xsd4ddygswj" path="res://graphics/pokemon/slurpuff/icon.png" id="8_7ql5n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8hkbk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x3orn"]
+
+[sub_resource type="Resource" id="Resource_6i5mg"]
+script = ExtResource("9_8hkbk")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2qgrn"]
+script = ExtResource("9_8hkbk")
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_5v53h"]
+script = ExtResource("9_8hkbk")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_lx6uy"]
+script = ExtResource("9_8hkbk")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_imm2g"]
+script = ExtResource("9_8hkbk")
+nivel = 9
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_baoal"]
+script = ExtResource("9_8hkbk")
+nivel = 12
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_atyep"]
+script = ExtResource("9_8hkbk")
+nivel = 15
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_5nx4j"]
+script = ExtResource("9_8hkbk")
+nivel = 18
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_wsfn7"]
+script = ExtResource("9_8hkbk")
+nivel = 21
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_h1ehi"]
+script = ExtResource("9_8hkbk")
+nivel = 24
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_7hohx"]
+script = ExtResource("9_8hkbk")
+nivel = 27
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_ty12o"]
+script = ExtResource("9_8hkbk")
+nivel = 30
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_7vn37"]
+script = ExtResource("9_8hkbk")
+nivel = 33
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_0sqph"]
+script = ExtResource("9_8hkbk")
+nivel = 36
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_36ms1"]
+script = ExtResource("9_8hkbk")
+nivel = 39
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_rnmcs"]
+script = ExtResource("9_8hkbk")
+nivel = 42
+moveID = 564
+
+[resource]
+script = ExtResource("10_x3orn")
+id = 685
+baseHP = 82
+baseAttack = 80
+baseDefense = 86
+baseSpeed = 72
+baseSpAttack = 85
+baseSpDefense = 75
+types = Array[int]([19, 19])
+catchRate = 140
+expYield = 168
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([175, 0, 84])
+categoryName = "Meringue"
+speciesName = "Slurpuff"
+cryID = ExtResource("3_0573t")
+natDexNum = 685
+height = 0.8
+weight = 5.0
+description = "Slurpuff can distinguish even the
+faintest of scents. It puts its sensitive
+sense of smell to use by helping pastry
+chefs in their work."
+bodyColor = 8
+frontNormal = ExtResource("6_clbew")
+frontShiny = ExtResource("7_2oym7")
+backNormal = ExtResource("1_exem2")
+backShiny = ExtResource("2_wl1uo")
+icon = ExtResource("8_7ql5n")
+frontPicYOffset = 8
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_8hkbk")]([SubResource("Resource_6i5mg"), SubResource("Resource_2qgrn"), SubResource("Resource_5v53h"), SubResource("Resource_lx6uy"), SubResource("Resource_imm2g"), SubResource("Resource_baoal"), SubResource("Resource_atyep"), SubResource("Resource_5nx4j"), SubResource("Resource_wsfn7"), SubResource("Resource_h1ehi"), SubResource("Resource_7hohx"), SubResource("Resource_ty12o"), SubResource("Resource_7vn37"), SubResource("Resource_0sqph"), SubResource("Resource_36ms1"), SubResource("Resource_rnmcs")])

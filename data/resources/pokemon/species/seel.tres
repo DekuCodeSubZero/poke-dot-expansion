@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dqg2167ooyq60"]
+
+[ext_resource type="Texture2D" uid="uid://cuw0gbbnpbdan" path="res://graphics/pokemon/seel/back.png" id="1_qp0yc"]
+[ext_resource type="Texture2D" uid="uid://dnh4j5cdhgkpv" path="res://graphics/pokemon/seel/back_shiny.png" id="2_1uq0h"]
+[ext_resource type="AudioStream" uid="uid://cc7h64d3vrr2r" path="res://sfx/se/cries/seel.wav" id="3_q8c7w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yhkjr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2mswu"]
+[ext_resource type="Texture2D" uid="uid://cfyqc630lfyc1" path="res://graphics/pokemon/seel/front.png" id="6_2521c"]
+[ext_resource type="Texture2D" uid="uid://s4hgu5gkeiss" path="res://graphics/pokemon/seel/front_shiny.png" id="7_egia2"]
+[ext_resource type="Texture2D" uid="uid://k4nefj354kcs" path="res://graphics/pokemon/seel/icon.png" id="8_58ygn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qa8gy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bmdm5"]
+
+[sub_resource type="Resource" id="Resource_rmt11"]
+script = ExtResource("4_yhkjr")
+metodo = 1
+param = 34
+especieDestino = 87
+
+[sub_resource type="Resource" id="Resource_plosn"]
+script = ExtResource("9_qa8gy")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qdpt5"]
+script = ExtResource("9_qa8gy")
+nivel = 3
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_koet0"]
+script = ExtResource("9_qa8gy")
+nivel = 7
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_mcxku"]
+script = ExtResource("9_qa8gy")
+nivel = 11
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_u1pcd"]
+script = ExtResource("9_qa8gy")
+nivel = 13
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_ti4it"]
+script = ExtResource("9_qa8gy")
+nivel = 17
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_hvii7"]
+script = ExtResource("9_qa8gy")
+nivel = 21
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_1hdy8"]
+script = ExtResource("9_qa8gy")
+nivel = 23
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_t4aaa"]
+script = ExtResource("9_qa8gy")
+nivel = 27
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_ococ1"]
+script = ExtResource("9_qa8gy")
+nivel = 31
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_rjlw0"]
+script = ExtResource("9_qa8gy")
+nivel = 33
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_b5usp"]
+script = ExtResource("9_qa8gy")
+nivel = 37
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_6c78r"]
+script = ExtResource("9_qa8gy")
+nivel = 41
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_iopni"]
+script = ExtResource("9_qa8gy")
+nivel = 43
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_hcp4t"]
+script = ExtResource("9_qa8gy")
+nivel = 47
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_n0bwb"]
+script = ExtResource("9_qa8gy")
+nivel = 51
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_kva3y"]
+script = ExtResource("9_qa8gy")
+nivel = 53
+moveID = 809
+
+[resource]
+script = ExtResource("10_bmdm5")
+id = 86
+baseHP = 65
+baseAttack = 45
+baseDefense = 55
+baseSpeed = 45
+baseSpDefense = 70
+types = Array[int]([12, 12])
+catchRate = 190
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([47, 93, 115])
+categoryName = "Sea Lion"
+speciesName = "Seel"
+cryID = ExtResource("3_q8c7w")
+natDexNum = 86
+height = 1.1
+weight = 90.0
+description = "Seel hunt for prey in frigid, ice-covered
+seas. When it needs to breathe, it punches
+a hole through the ice with the sharply
+protruding section of its head."
+bodyColor = 8
+frontNormal = ExtResource("6_2521c")
+frontShiny = ExtResource("7_egia2")
+backNormal = ExtResource("1_qp0yc")
+backShiny = ExtResource("2_1uq0h")
+icon = ExtResource("8_58ygn")
+levelUpLearnset = Array[ExtResource("9_qa8gy")]([SubResource("Resource_plosn"), SubResource("Resource_qdpt5"), SubResource("Resource_koet0"), SubResource("Resource_mcxku"), SubResource("Resource_u1pcd"), SubResource("Resource_ti4it"), SubResource("Resource_hvii7"), SubResource("Resource_1hdy8"), SubResource("Resource_t4aaa"), SubResource("Resource_ococ1"), SubResource("Resource_rjlw0"), SubResource("Resource_b5usp"), SubResource("Resource_6c78r"), SubResource("Resource_iopni"), SubResource("Resource_hcp4t"), SubResource("Resource_n0bwb"), SubResource("Resource_kva3y")])
+evolutions = Array[ExtResource("4_yhkjr")]([SubResource("Resource_rmt11")])

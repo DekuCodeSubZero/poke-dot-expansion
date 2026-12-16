@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2abite7yiws3"]
+
+[ext_resource type="Texture2D" uid="uid://tcvq4ninf6e1" path="res://graphics/pokemon/bulbasaur/back.png" id="1_f3tyt"]
+[ext_resource type="Texture2D" uid="uid://bsektjmt7h81e" path="res://graphics/pokemon/bulbasaur/back_shiny.png" id="2_agw5e"]
+[ext_resource type="AudioStream" uid="uid://wddgsdgybusa" path="res://sfx/se/cries/bulbasaur.wav" id="3_y1hds"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a0lcl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0kth7"]
+[ext_resource type="Texture2D" uid="uid://cb13tsgdvs1is" path="res://graphics/pokemon/bulbasaur/front.png" id="6_nwg5j"]
+[ext_resource type="Texture2D" uid="uid://cpykp3ehee2yc" path="res://graphics/pokemon/bulbasaur/front_shiny.png" id="7_6cemr"]
+[ext_resource type="Texture2D" uid="uid://4mu0qgeyd4x3" path="res://graphics/pokemon/bulbasaur/icon.png" id="8_leoki"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bilbx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kisgm"]
+
+[sub_resource type="Resource" id="Resource_u0o37"]
+script = ExtResource("4_a0lcl")
+metodo = 1
+param = 16
+especieDestino = 2
+
+[sub_resource type="Resource" id="Resource_63r5i"]
+script = ExtResource("9_bilbx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ptpwi"]
+script = ExtResource("9_bilbx")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_01f5b"]
+script = ExtResource("9_bilbx")
+nivel = 3
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_15q8c"]
+script = ExtResource("9_bilbx")
+nivel = 6
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_k8qu1"]
+script = ExtResource("9_bilbx")
+nivel = 9
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_wahoj"]
+script = ExtResource("9_bilbx")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_6qjpm"]
+script = ExtResource("9_bilbx")
+nivel = 15
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_8ksm5"]
+script = ExtResource("9_bilbx")
+nivel = 15
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_fbvgd"]
+script = ExtResource("9_bilbx")
+nivel = 18
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_2lbov"]
+script = ExtResource("9_bilbx")
+nivel = 21
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_o1mqf"]
+script = ExtResource("9_bilbx")
+nivel = 24
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_t43ga"]
+script = ExtResource("9_bilbx")
+nivel = 27
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_hyes5"]
+script = ExtResource("9_bilbx")
+nivel = 30
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_0qmbh"]
+script = ExtResource("9_bilbx")
+nivel = 33
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_jwci2"]
+script = ExtResource("9_bilbx")
+nivel = 36
+moveID = 76
+
+[resource]
+script = ExtResource("10_kisgm")
+id = 1
+baseHP = 45
+baseAttack = 49
+baseDefense = 49
+baseSpeed = 45
+baseSpAttack = 65
+baseSpDefense = 65
+types = Array[int]([13, 4])
+catchRate = 45
+expYield = 64
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 34])
+categoryName = "Seed"
+speciesName = "Bulbasaur"
+cryID = ExtResource("3_y1hds")
+natDexNum = 1
+height = 0.7
+weight = 6.9
+description = "Bulbasaur can be seen napping in bright
+sunlight. There is a seed on its back.
+By soaking up the sun's rays, the seed
+grows progressively larger."
+bodyColor = 3
+frontNormal = ExtResource("6_nwg5j")
+frontShiny = ExtResource("7_6cemr")
+backNormal = ExtResource("1_f3tyt")
+backShiny = ExtResource("2_agw5e")
+icon = ExtResource("8_leoki")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_bilbx")]([SubResource("Resource_63r5i"), SubResource("Resource_ptpwi"), SubResource("Resource_01f5b"), SubResource("Resource_15q8c"), SubResource("Resource_k8qu1"), SubResource("Resource_wahoj"), SubResource("Resource_6qjpm"), SubResource("Resource_8ksm5"), SubResource("Resource_fbvgd"), SubResource("Resource_2lbov"), SubResource("Resource_o1mqf"), SubResource("Resource_t43ga"), SubResource("Resource_hyes5"), SubResource("Resource_0qmbh"), SubResource("Resource_jwci2")])
+evolutions = Array[ExtResource("4_a0lcl")]([SubResource("Resource_u0o37")])

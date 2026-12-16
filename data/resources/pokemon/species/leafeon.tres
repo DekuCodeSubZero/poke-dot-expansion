@@ -1,0 +1,157 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://g4rpoc07yf2d"]
+
+[ext_resource type="Texture2D" uid="uid://buu4tnu2pb7y4" path="res://graphics/pokemon/leafeon/back.png" id="1_ifkx3"]
+[ext_resource type="Texture2D" uid="uid://kd8se1s04s1q" path="res://graphics/pokemon/leafeon/back_shiny.png" id="2_kts2e"]
+[ext_resource type="AudioStream" uid="uid://t2nowlktqr28" path="res://sfx/se/cries/leafeon.wav" id="3_0wjxd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nnpht"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kvtax"]
+[ext_resource type="Texture2D" uid="uid://mq6jhpa22sbn" path="res://graphics/pokemon/leafeon/front.png" id="6_kgdst"]
+[ext_resource type="Texture2D" uid="uid://ud71sxrrhuia" path="res://graphics/pokemon/leafeon/front_shiny.png" id="7_fiwaj"]
+[ext_resource type="Texture2D" uid="uid://b5qj126yo5rmx" path="res://graphics/pokemon/leafeon/icon.png" id="8_ch8l3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_iaixf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0a01o"]
+
+[sub_resource type="Resource" id="Resource_7df30"]
+script = ExtResource("9_iaixf")
+nivel = 0
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_t2jcd"]
+script = ExtResource("9_iaixf")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_tpj53"]
+script = ExtResource("9_iaixf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4h3qf"]
+script = ExtResource("9_iaixf")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_b6qs5"]
+script = ExtResource("9_iaixf")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ythrm"]
+script = ExtResource("9_iaixf")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_pxmlf"]
+script = ExtResource("9_iaixf")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_2va8r"]
+script = ExtResource("9_iaixf")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_pjd0d"]
+script = ExtResource("9_iaixf")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_slxon"]
+script = ExtResource("9_iaixf")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_nr7k2"]
+script = ExtResource("9_iaixf")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_dfduo"]
+script = ExtResource("9_iaixf")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_miij7"]
+script = ExtResource("9_iaixf")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_wng5w"]
+script = ExtResource("9_iaixf")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_bf5tj"]
+script = ExtResource("9_iaixf")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_6uelv"]
+script = ExtResource("9_iaixf")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_fetfd"]
+script = ExtResource("9_iaixf")
+nivel = 20
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_iyv5v"]
+script = ExtResource("9_iaixf")
+nivel = 25
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_cau2f"]
+script = ExtResource("9_iaixf")
+nivel = 30
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_ku82f"]
+script = ExtResource("9_iaixf")
+nivel = 35
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_myuyr"]
+script = ExtResource("9_iaixf")
+nivel = 40
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_sa7v4"]
+script = ExtResource("9_iaixf")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_ge24j"]
+script = ExtResource("9_iaixf")
+nivel = 50
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_4vr3v"]
+script = ExtResource("9_iaixf")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_0a01o")
+id = 470
+baseHP = 65
+baseAttack = 110
+baseDefense = 130
+baseSpeed = 95
+baseSpAttack = 60
+baseSpDefense = 65
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldDefense = 2
+genderRatio = 31
+eggCycles = 35
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([102, 102, 34])
+categoryName = "Verdant"
+speciesName = "Leafeon"
+cryID = ExtResource("3_0wjxd")
+natDexNum = 470
+height = 1.0
+weight = 25.5
+description = "Its cellular composition is closer to
+that of a plant than an animal. It uses
+photosynthesis to produce its energy
+supply without eating food."
+bodyColor = 3
+frontNormal = ExtResource("6_kgdst")
+frontShiny = ExtResource("7_fiwaj")
+backNormal = ExtResource("1_ifkx3")
+backShiny = ExtResource("2_kts2e")
+icon = ExtResource("8_ch8l3")
+frontPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_iaixf")]([SubResource("Resource_7df30"), SubResource("Resource_t2jcd"), SubResource("Resource_tpj53"), SubResource("Resource_4h3qf"), SubResource("Resource_b6qs5"), SubResource("Resource_ythrm"), SubResource("Resource_pxmlf"), SubResource("Resource_2va8r"), SubResource("Resource_pjd0d"), SubResource("Resource_slxon"), SubResource("Resource_nr7k2"), SubResource("Resource_dfduo"), SubResource("Resource_miij7"), SubResource("Resource_wng5w"), SubResource("Resource_bf5tj"), SubResource("Resource_6uelv"), SubResource("Resource_fetfd"), SubResource("Resource_iyv5v"), SubResource("Resource_cau2f"), SubResource("Resource_ku82f"), SubResource("Resource_myuyr"), SubResource("Resource_sa7v4"), SubResource("Resource_ge24j"), SubResource("Resource_4vr3v")])

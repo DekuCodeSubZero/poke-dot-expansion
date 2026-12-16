@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://prff0t26ghqq"]
+
+[ext_resource type="Texture2D" uid="uid://dbwt37u73enw8" path="res://graphics/pokemon/guzzlord/back.png" id="1_jxakr"]
+[ext_resource type="Texture2D" uid="uid://vbe6yfs01sr7" path="res://graphics/pokemon/guzzlord/back_shiny.png" id="2_6rtmw"]
+[ext_resource type="AudioStream" uid="uid://cevlp62ilj6jv" path="res://sfx/se/cries/guzzlord.wav" id="3_va8r8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_bykpi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7i5p6"]
+[ext_resource type="Texture2D" uid="uid://ige5m2fdy452" path="res://graphics/pokemon/guzzlord/front.png" id="6_lb538"]
+[ext_resource type="Texture2D" uid="uid://bhuhd6jqyt2gi" path="res://graphics/pokemon/guzzlord/front_shiny.png" id="7_cmdsm"]
+[ext_resource type="Texture2D" uid="uid://bmv3wwryoi4jk" path="res://graphics/pokemon/guzzlord/icon.png" id="8_v2mo6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lawra"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ws3iw"]
+
+[sub_resource type="Resource" id="Resource_he4nb"]
+script = ExtResource("9_lawra")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_4oayo"]
+script = ExtResource("9_lawra")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_qfab0"]
+script = ExtResource("9_lawra")
+nivel = 5
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_2mwd0"]
+script = ExtResource("9_lawra")
+nivel = 5
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_71ka3"]
+script = ExtResource("9_lawra")
+nivel = 10
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_kk1y1"]
+script = ExtResource("9_lawra")
+nivel = 15
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_02wfl"]
+script = ExtResource("9_lawra")
+nivel = 20
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_t1qif"]
+script = ExtResource("9_lawra")
+nivel = 25
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_g8lx6"]
+script = ExtResource("9_lawra")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_f0t2m"]
+script = ExtResource("9_lawra")
+nivel = 35
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_dlsnq"]
+script = ExtResource("9_lawra")
+nivel = 40
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_pxvtn"]
+script = ExtResource("9_lawra")
+nivel = 45
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_qxeu5"]
+script = ExtResource("9_lawra")
+nivel = 50
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_80ywt"]
+script = ExtResource("9_lawra")
+nivel = 55
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_8t5rp"]
+script = ExtResource("9_lawra")
+nivel = 60
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_p25l8"]
+script = ExtResource("9_lawra")
+nivel = 65
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_yqm8d"]
+script = ExtResource("9_lawra")
+nivel = 70
+moveID = 416
+
+[resource]
+script = ExtResource("10_ws3iw")
+id = 799
+baseHP = 223
+baseAttack = 101
+baseDefense = 53
+baseSpeed = 43
+baseSpAttack = 97
+baseSpDefense = 53
+types = Array[int]([18, 17])
+catchRate = 45
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([224, 0, 0])
+categoryName = "Junkivore"
+speciesName = "Guzzlord"
+cryID = ExtResource("3_va8r8")
+natDexNum = 799
+height = 5.5
+weight = 888.0
+description = "A dangerous Ultra Beast, it has gobbled
+mountains and swallowed whole buildings,
+according to reports. But for some reason
+its droppings have never been found."
+bodyColor = 4
+frontNormal = ExtResource("6_lb538")
+frontShiny = ExtResource("7_cmdsm")
+backNormal = ExtResource("1_jxakr")
+backShiny = ExtResource("2_6rtmw")
+icon = ExtResource("8_v2mo6")
+frontPicYOffset = 3
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_lawra")]([SubResource("Resource_he4nb"), SubResource("Resource_4oayo"), SubResource("Resource_qfab0"), SubResource("Resource_2mwd0"), SubResource("Resource_71ka3"), SubResource("Resource_kk1y1"), SubResource("Resource_02wfl"), SubResource("Resource_t1qif"), SubResource("Resource_g8lx6"), SubResource("Resource_f0t2m"), SubResource("Resource_dlsnq"), SubResource("Resource_pxvtn"), SubResource("Resource_qxeu5"), SubResource("Resource_80ywt"), SubResource("Resource_8t5rp"), SubResource("Resource_p25l8"), SubResource("Resource_yqm8d")])
+isUltraBeast = true

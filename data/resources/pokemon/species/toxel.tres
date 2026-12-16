@@ -1,0 +1,87 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://6qocc8hfd1u6"]
+
+[ext_resource type="Texture2D" uid="uid://c2ev8stn6afjx" path="res://graphics/pokemon/toxel/back.png" id="1_5l6o7"]
+[ext_resource type="Texture2D" uid="uid://doyhum6toear6" path="res://graphics/pokemon/toxel/back_shiny.png" id="2_j7rh7"]
+[ext_resource type="AudioStream" uid="uid://bc5b5sym321ew" path="res://sfx/se/cries/toxel.wav" id="3_cn40g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_52dbk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ou6d3"]
+[ext_resource type="Texture2D" uid="uid://cnp8b4j66yiyw" path="res://graphics/pokemon/toxel/front.png" id="6_a5dan"]
+[ext_resource type="Texture2D" uid="uid://bxb4ycmgo0mim" path="res://graphics/pokemon/toxel/front_shiny.png" id="7_0ycmb"]
+[ext_resource type="Texture2D" uid="uid://dspls75ofkoly" path="res://graphics/pokemon/toxel/icon.png" id="8_3if1e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qcxst"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1olkw"]
+
+[sub_resource type="Resource" id="Resource_gd6op"]
+script = ExtResource("4_52dbk")
+metodo = 1
+param = 30
+especieDestino = 849
+
+[sub_resource type="Resource" id="Resource_ni22a"]
+script = ExtResource("4_52dbk")
+metodo = 1
+param = 30
+especieDestino = 1213
+
+[sub_resource type="Resource" id="Resource_26otl"]
+script = ExtResource("9_qcxst")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4nn6j"]
+script = ExtResource("9_qcxst")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_uhgv3"]
+script = ExtResource("9_qcxst")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_1cim1"]
+script = ExtResource("9_qcxst")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_wggl2"]
+script = ExtResource("9_qcxst")
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_6t4m8"]
+script = ExtResource("9_qcxst")
+moveID = 669
+
+[resource]
+script = ExtResource("10_1olkw")
+id = 848
+baseHP = 40
+baseAttack = 38
+baseDefense = 35
+baseSpeed = 40
+baseSpAttack = 54
+baseSpDefense = 35
+types = Array[int]([14, 4])
+catchRate = 75
+expYield = 48
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([155, 9, 103])
+categoryName = "Baby"
+speciesName = "Toxel"
+cryID = ExtResource("3_cn40g")
+natDexNum = 848
+height = 0.4
+weight = 11.0
+description = "It stores poison in an internal poison
+sac and secretes that poison through its
+skin. If you touch this Pokémon, a
+tingling sensation follows."
+bodyColor = 6
+frontNormal = ExtResource("6_a5dan")
+frontShiny = ExtResource("7_0ycmb")
+backNormal = ExtResource("1_5l6o7")
+backShiny = ExtResource("2_j7rh7")
+icon = ExtResource("8_3if1e")
+frontPicYOffset = 11
+backPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_qcxst")]([SubResource("Resource_26otl"), SubResource("Resource_4nn6j"), SubResource("Resource_uhgv3"), SubResource("Resource_1cim1"), SubResource("Resource_wggl2"), SubResource("Resource_6t4m8")])
+evolutions = Array[ExtResource("4_52dbk")]([SubResource("Resource_gd6op"), SubResource("Resource_ni22a")])

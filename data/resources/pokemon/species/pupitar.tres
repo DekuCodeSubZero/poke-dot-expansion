@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwgqjhx1wepm0"]
+
+[ext_resource type="Texture2D" uid="uid://by4hs06l1iwi5" path="res://graphics/pokemon/pupitar/back.png" id="1_atvrf"]
+[ext_resource type="Texture2D" uid="uid://bkuxfjg7k0qas" path="res://graphics/pokemon/pupitar/back_shiny.png" id="2_kko00"]
+[ext_resource type="AudioStream" uid="uid://cirhrg68u0rih" path="res://sfx/se/cries/pupitar.wav" id="3_2nrdb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_px6iq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ek1xx"]
+[ext_resource type="Texture2D" uid="uid://4cdi3d5dl124" path="res://graphics/pokemon/pupitar/front.png" id="6_oa4vj"]
+[ext_resource type="Texture2D" uid="uid://c32bffuv1gqnl" path="res://graphics/pokemon/pupitar/front_shiny.png" id="7_05pqm"]
+[ext_resource type="Texture2D" uid="uid://bfawmv27s0gbi" path="res://graphics/pokemon/pupitar/icon.png" id="8_r8qcy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s837h"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n8twu"]
+
+[sub_resource type="Resource" id="Resource_k4gbx"]
+script = ExtResource("4_px6iq")
+metodo = 1
+param = 55
+especieDestino = 248
+
+[sub_resource type="Resource" id="Resource_c3n4i"]
+script = ExtResource("9_s837h")
+nivel = 0
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_gsbxk"]
+script = ExtResource("9_s837h")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_yfy7b"]
+script = ExtResource("9_s837h")
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_73qph"]
+script = ExtResource("9_s837h")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_4hvno"]
+script = ExtResource("9_s837h")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_ealb0"]
+script = ExtResource("9_s837h")
+nivel = 9
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_yh1yv"]
+script = ExtResource("9_s837h")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_q3omt"]
+script = ExtResource("9_s837h")
+nivel = 15
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_852lx"]
+script = ExtResource("9_s837h")
+nivel = 18
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_lsyen"]
+script = ExtResource("9_s837h")
+nivel = 21
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_onl8v"]
+script = ExtResource("9_s837h")
+nivel = 24
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_yd7bk"]
+script = ExtResource("9_s837h")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_mti0c"]
+script = ExtResource("9_s837h")
+nivel = 33
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_8cdyc"]
+script = ExtResource("9_s837h")
+nivel = 37
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_wwbhi"]
+script = ExtResource("9_s837h")
+nivel = 42
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_3l1ja"]
+script = ExtResource("9_s837h")
+nivel = 47
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_irog6"]
+script = ExtResource("9_s837h")
+nivel = 52
+moveID = 63
+
+[resource]
+script = ExtResource("10_n8twu")
+id = 247
+baseHP = 70
+baseAttack = 84
+baseDefense = 70
+baseSpeed = 51
+baseSpAttack = 65
+baseSpDefense = 70
+types = Array[int]([6, 5])
+catchRate = 45
+expYield = 144
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([61, 0, 0])
+categoryName = "Hard Shell"
+speciesName = "Pupitar"
+cryID = ExtResource("3_2nrdb")
+natDexNum = 247
+height = 1.2
+weight = 152.0
+description = "A Pupitar creates a gas inside its body
+that it ejects under compression to propel
+itself like a jet. Its body can withstand
+a collision with solid steel."
+bodyColor = 7
+frontNormal = ExtResource("6_oa4vj")
+frontShiny = ExtResource("7_05pqm")
+backNormal = ExtResource("1_atvrf")
+backShiny = ExtResource("2_kko00")
+icon = ExtResource("8_r8qcy")
+levelUpLearnset = Array[ExtResource("9_s837h")]([SubResource("Resource_c3n4i"), SubResource("Resource_gsbxk"), SubResource("Resource_yfy7b"), SubResource("Resource_73qph"), SubResource("Resource_4hvno"), SubResource("Resource_ealb0"), SubResource("Resource_yh1yv"), SubResource("Resource_q3omt"), SubResource("Resource_852lx"), SubResource("Resource_lsyen"), SubResource("Resource_onl8v"), SubResource("Resource_yd7bk"), SubResource("Resource_mti0c"), SubResource("Resource_8cdyc"), SubResource("Resource_wwbhi"), SubResource("Resource_3l1ja"), SubResource("Resource_irog6")])
+evolutions = Array[ExtResource("4_px6iq")]([SubResource("Resource_k4gbx")])

@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmr23jakhy36l"]
+
+[ext_resource type="Texture2D" uid="uid://cusxtlbjn1vig" path="res://graphics/pokemon/frillish/back.png" id="1_36dhs"]
+[ext_resource type="Texture2D" uid="uid://b65cw5rdwecyl" path="res://graphics/pokemon/frillish/back_shiny.png" id="2_o2eic"]
+[ext_resource type="AudioStream" uid="uid://b3b1wf1qe6g3r" path="res://sfx/se/cries/frillish.wav" id="3_po7f3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p0uih"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ydlqj"]
+[ext_resource type="Texture2D" uid="uid://b5vposd21w7mu" path="res://graphics/pokemon/frillish/front.png" id="6_6k6bx"]
+[ext_resource type="Texture2D" uid="uid://dnv0teyhvso1m" path="res://graphics/pokemon/frillish/front_shiny.png" id="7_d6xia"]
+[ext_resource type="Texture2D" uid="uid://csi611ruem57l" path="res://graphics/pokemon/frillish/icon.png" id="8_tweal"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6qaj6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8vpim"]
+
+[sub_resource type="Resource" id="Resource_1qoxp"]
+script = ExtResource("4_p0uih")
+metodo = 1
+param = 40
+especieDestino = 593
+
+[sub_resource type="Resource" id="Resource_onhfk"]
+script = ExtResource("9_6qaj6")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_w4qka"]
+script = ExtResource("9_6qaj6")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ib4ai"]
+script = ExtResource("9_6qaj6")
+nivel = 4
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_jywc7"]
+script = ExtResource("9_6qaj6")
+nivel = 8
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_kbblu"]
+script = ExtResource("9_6qaj6")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_hj26m"]
+script = ExtResource("9_6qaj6")
+nivel = 16
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_g1rlr"]
+script = ExtResource("9_6qaj6")
+nivel = 20
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_bwyor"]
+script = ExtResource("9_6qaj6")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_gxini"]
+script = ExtResource("9_6qaj6")
+nivel = 28
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_nylai"]
+script = ExtResource("9_6qaj6")
+nivel = 32
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ucyh5"]
+script = ExtResource("9_6qaj6")
+nivel = 36
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_p3wgj"]
+script = ExtResource("9_6qaj6")
+nivel = 41
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_qe6bs"]
+script = ExtResource("9_6qaj6")
+nivel = 44
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_k3ujx"]
+script = ExtResource("9_6qaj6")
+nivel = 48
+moveID = 323
+
+[resource]
+script = ExtResource("10_8vpim")
+id = 592
+baseHP = 55
+baseAttack = 40
+baseDefense = 50
+baseSpeed = 40
+baseSpAttack = 65
+baseSpDefense = 85
+types = Array[int]([12, 8])
+catchRate = 190
+expYield = 67
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([11, 130, 6])
+categoryName = "Floating"
+speciesName = "Frillish"
+cryID = ExtResource("3_po7f3")
+natDexNum = 592
+height = 1.2
+weight = 33.0
+description = "If its veil-like arms stun and wrap an
+opponent, that foe will be dragged
+five miles below the surface to its lair,
+never to return."
+bodyColor = 8
+frontNormal = ExtResource("6_6k6bx")
+frontShiny = ExtResource("7_d6xia")
+backNormal = ExtResource("1_36dhs")
+backShiny = ExtResource("2_o2eic")
+icon = ExtResource("8_tweal")
+frontPicYOffset = 5
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_6qaj6")]([SubResource("Resource_onhfk"), SubResource("Resource_w4qka"), SubResource("Resource_ib4ai"), SubResource("Resource_jywc7"), SubResource("Resource_kbblu"), SubResource("Resource_hj26m"), SubResource("Resource_g1rlr"), SubResource("Resource_bwyor"), SubResource("Resource_gxini"), SubResource("Resource_nylai"), SubResource("Resource_ucyh5"), SubResource("Resource_p3wgj"), SubResource("Resource_qe6bs"), SubResource("Resource_k3ujx")])
+evolutions = Array[ExtResource("4_p0uih")]([SubResource("Resource_1qoxp")])

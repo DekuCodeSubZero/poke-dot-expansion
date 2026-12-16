@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://braayj8e7kisv"]
+
+[ext_resource type="Texture2D" uid="uid://bjwo0pigy0sji" path="res://graphics/pokemon/oricorio/sensu/back.png" id="1_rdgey"]
+[ext_resource type="Texture2D" uid="uid://b7pxifawrtf1a" path="res://graphics/pokemon/oricorio/sensu/back_shiny.png" id="2_67ee8"]
+[ext_resource type="AudioStream" uid="uid://hu4kskxkiccx" path="res://sfx/se/cries/oricorio_sensu.wav" id="3_kvgh2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i8hmn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8gd3u"]
+[ext_resource type="Texture2D" uid="uid://bhlfwtnekqms5" path="res://graphics/pokemon/oricorio/sensu/front.png" id="6_wyybs"]
+[ext_resource type="Texture2D" uid="uid://dr0dh510r5h2a" path="res://graphics/pokemon/oricorio/sensu/front_shiny.png" id="7_i0vnk"]
+[ext_resource type="Texture2D" uid="uid://mlemecgtlq1e" path="res://graphics/pokemon/oricorio/sensu/icon.png" id="8_h4a8p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hhuyg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sl8gg"]
+
+[sub_resource type="Resource" id="Resource_x1rbx"]
+script = ExtResource("5_8gd3u")
+metodo = 2
+especieDestino = 741
+item = 246
+
+[sub_resource type="Resource" id="Resource_y3wxn"]
+script = ExtResource("5_8gd3u")
+metodo = 2
+especieDestino = 1169
+item = 247
+
+[sub_resource type="Resource" id="Resource_6pie2"]
+script = ExtResource("5_8gd3u")
+metodo = 2
+especieDestino = 1170
+item = 248
+
+[sub_resource type="Resource" id="Resource_6j0g6"]
+script = ExtResource("5_8gd3u")
+metodo = 2
+especieDestino = 1171
+item = 249
+
+[sub_resource type="Resource" id="Resource_1q6k1"]
+script = ExtResource("9_hhuyg")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_emo43"]
+script = ExtResource("9_hhuyg")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_xqia2"]
+script = ExtResource("9_hhuyg")
+nivel = 6
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_45u4l"]
+script = ExtResource("9_hhuyg")
+nivel = 10
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ukhtp"]
+script = ExtResource("9_hhuyg")
+nivel = 13
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_a165v"]
+script = ExtResource("9_hhuyg")
+nivel = 16
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_7ov5h"]
+script = ExtResource("9_hhuyg")
+nivel = 20
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_24w4u"]
+script = ExtResource("9_hhuyg")
+nivel = 23
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_styjp"]
+script = ExtResource("9_hhuyg")
+nivel = 26
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_4uglf"]
+script = ExtResource("9_hhuyg")
+nivel = 30
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_mbwha"]
+script = ExtResource("9_hhuyg")
+nivel = 33
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_ost75"]
+script = ExtResource("9_hhuyg")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_p1hmh"]
+script = ExtResource("9_hhuyg")
+nivel = 40
+moveID = 649
+
+[sub_resource type="Resource" id="Resource_oabat"]
+script = ExtResource("9_hhuyg")
+nivel = 43
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_c5vsn"]
+script = ExtResource("9_hhuyg")
+nivel = 47
+moveID = 542
+
+[resource]
+script = ExtResource("10_sl8gg")
+id = 1171
+baseHP = 75
+baseAttack = 70
+baseDefense = 70
+baseSpeed = 93
+baseSpAttack = 98
+baseSpDefense = 70
+types = Array[int]([8, 3])
+catchRate = 45
+expYield = 167
+evYieldSpAttack = 2
+itemRare = 249
+genderRatio = 191
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([216, 0, 0])
+categoryName = "Dancing"
+speciesName = "Oricorio"
+cryID = ExtResource("3_kvgh2")
+natDexNum = 741
+height = 0.6
+weight = 3.4
+description = "It charms its opponents with its
+refined dancing. When they let their
+guard down, it places a curse on
+them that will bring on their demise."
+bodyColor = 6
+frontNormal = ExtResource("6_wyybs")
+frontShiny = ExtResource("7_i0vnk")
+backNormal = ExtResource("1_rdgey")
+backShiny = ExtResource("2_67ee8")
+icon = ExtResource("8_h4a8p")
+frontPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_hhuyg")]([SubResource("Resource_1q6k1"), SubResource("Resource_emo43"), SubResource("Resource_xqia2"), SubResource("Resource_45u4l"), SubResource("Resource_ukhtp"), SubResource("Resource_a165v"), SubResource("Resource_7ov5h"), SubResource("Resource_24w4u"), SubResource("Resource_styjp"), SubResource("Resource_4uglf"), SubResource("Resource_mbwha"), SubResource("Resource_ost75"), SubResource("Resource_p1hmh"), SubResource("Resource_oabat"), SubResource("Resource_c5vsn")])
+formSpeciesIDTable = Array[int]([741, 1169, 1170, 1171])
+formChangeTable = Array[ExtResource("5_8gd3u")]([SubResource("Resource_x1rbx"), SubResource("Resource_y3wxn"), SubResource("Resource_6pie2"), SubResource("Resource_6j0g6")])

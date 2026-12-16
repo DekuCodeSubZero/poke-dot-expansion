@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://djua1tudttnio"]
+
+[ext_resource type="Texture2D" uid="uid://ct6qpmaios1sj" path="res://graphics/pokemon/brionne/back.png" id="1_1h82k"]
+[ext_resource type="Texture2D" uid="uid://8gvk8ldas0l5" path="res://graphics/pokemon/brionne/back_shiny.png" id="2_afaf0"]
+[ext_resource type="AudioStream" uid="uid://c4lbglsqb3fxm" path="res://sfx/se/cries/brionne.wav" id="3_tesct"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_as6sn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mw7ov"]
+[ext_resource type="Texture2D" uid="uid://kqic0ng336ch" path="res://graphics/pokemon/brionne/front.png" id="6_8hfq8"]
+[ext_resource type="Texture2D" uid="uid://dpf8txgaw0cuq" path="res://graphics/pokemon/brionne/front_shiny.png" id="7_gbvcr"]
+[ext_resource type="Texture2D" uid="uid://ev7vfjjauw8" path="res://graphics/pokemon/brionne/icon.png" id="8_8yso4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2nxjb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h8v1o"]
+
+[sub_resource type="Resource" id="Resource_7heip"]
+script = ExtResource("4_as6sn")
+metodo = 1
+param = 34
+especieDestino = 730
+
+[sub_resource type="Resource" id="Resource_nfmx6"]
+script = ExtResource("9_2nxjb")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_4113s"]
+script = ExtResource("9_2nxjb")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_wp43p"]
+script = ExtResource("9_2nxjb")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_0yp1y"]
+script = ExtResource("9_2nxjb")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_1xg5m"]
+script = ExtResource("9_2nxjb")
+nivel = 9
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_00rof"]
+script = ExtResource("9_2nxjb")
+nivel = 12
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_aa4kv"]
+script = ExtResource("9_2nxjb")
+nivel = 15
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_t7v54"]
+script = ExtResource("9_2nxjb")
+nivel = 20
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_te1q1"]
+script = ExtResource("9_2nxjb")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_5whdp"]
+script = ExtResource("9_2nxjb")
+nivel = 30
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_ha27u"]
+script = ExtResource("9_2nxjb")
+nivel = 35
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_hood7"]
+script = ExtResource("9_2nxjb")
+nivel = 40
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_hhp0l"]
+script = ExtResource("9_2nxjb")
+nivel = 45
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_815iw"]
+script = ExtResource("9_2nxjb")
+nivel = 50
+moveID = 56
+
+[resource]
+script = ExtResource("10_h8v1o")
+id = 729
+baseHP = 60
+baseAttack = 69
+baseDefense = 69
+baseSpeed = 50
+baseSpAttack = 91
+baseSpDefense = 81
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 147
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 15
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 204])
+categoryName = "Pop Star"
+speciesName = "Brionne"
+cryID = ExtResource("3_tesct")
+natDexNum = 729
+height = 0.6
+weight = 17.5
+description = "It cares deeply for its companions.
+When its Trainer is feeling down, it
+performs a cheery dance with a sequence
+of water balloons  to try and help."
+bodyColor = 1
+frontNormal = ExtResource("6_8hfq8")
+frontShiny = ExtResource("7_gbvcr")
+backNormal = ExtResource("1_1h82k")
+backShiny = ExtResource("2_afaf0")
+icon = ExtResource("8_8yso4")
+frontPicYOffset = 6
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_2nxjb")]([SubResource("Resource_nfmx6"), SubResource("Resource_4113s"), SubResource("Resource_wp43p"), SubResource("Resource_0yp1y"), SubResource("Resource_1xg5m"), SubResource("Resource_00rof"), SubResource("Resource_aa4kv"), SubResource("Resource_t7v54"), SubResource("Resource_te1q1"), SubResource("Resource_5whdp"), SubResource("Resource_ha27u"), SubResource("Resource_hood7"), SubResource("Resource_hhp0l"), SubResource("Resource_815iw")])
+evolutions = Array[ExtResource("4_as6sn")]([SubResource("Resource_7heip")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://h3gcecfl5el8"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_agaln"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_g8kis"]
+
+[sub_resource type="Resource" id="Resource_stpy3"]
+script = ExtResource("1_agaln")
+moveEffect = 80
+
+[resource]
+script = ExtResource("2_g8kis")
+id = 275
+moveName = "Ingrain"
+description = "Lays roots that restore HP.
+The user can't switch out."
+effect = 110
+type = 13
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 20
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+skyBattleBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_agaln")]([SubResource("Resource_stpy3")])

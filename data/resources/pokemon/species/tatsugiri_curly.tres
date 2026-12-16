@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmdytl0cdkwqs"]
+
+[ext_resource type="Texture2D" uid="uid://do0ni8jkww6dp" path="res://graphics/pokemon/tatsugiri/back.png" id="1_jrr8n"]
+[ext_resource type="Texture2D" uid="uid://nfgiikw8hk48" path="res://graphics/pokemon/tatsugiri/back_shiny.png" id="2_qntm2"]
+[ext_resource type="AudioStream" uid="uid://hj801w1r3iy" path="res://sfx/se/cries/tatsugiri_curly.wav" id="3_lrdoo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3jrm2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pdkl4"]
+[ext_resource type="Texture2D" uid="uid://bn0di7yqyu7p3" path="res://graphics/pokemon/tatsugiri/front.png" id="6_xgydq"]
+[ext_resource type="Texture2D" uid="uid://74ufch706s2c" path="res://graphics/pokemon/tatsugiri/front_shiny.png" id="7_8t78k"]
+[ext_resource type="Texture2D" uid="uid://b1wfy8c5pobe8" path="res://graphics/pokemon/tatsugiri/icon.png" id="8_76uai"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jglrl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v22q7"]
+
+[sub_resource type="Resource" id="Resource_1j8m1"]
+script = ExtResource("5_pdkl4")
+metodo = 14
+especieDestino = 1569
+item = 872
+
+[sub_resource type="Resource" id="Resource_dgpan"]
+script = ExtResource("5_pdkl4")
+metodo = 5
+especieDestino = 1367
+
+[sub_resource type="Resource" id="Resource_th8mv"]
+script = ExtResource("5_pdkl4")
+metodo = 7
+especieDestino = 1367
+
+[sub_resource type="Resource" id="Resource_gyi2h"]
+script = ExtResource("9_jglrl")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_v67gw"]
+script = ExtResource("9_jglrl")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_jed6a"]
+script = ExtResource("9_jglrl")
+nivel = 6
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ixx36"]
+script = ExtResource("9_jglrl")
+nivel = 12
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_xy0sr"]
+script = ExtResource("9_jglrl")
+nivel = 17
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_t6sss"]
+script = ExtResource("9_jglrl")
+nivel = 23
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_a6vch"]
+script = ExtResource("9_jglrl")
+nivel = 28
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_8ynob"]
+script = ExtResource("9_jglrl")
+nivel = 34
+moveID = 262
+
+[sub_resource type="Resource" id="Resource_dtnkj"]
+script = ExtResource("9_jglrl")
+nivel = 39
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_vg5xj"]
+script = ExtResource("9_jglrl")
+nivel = 43
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_7xpge"]
+script = ExtResource("9_jglrl")
+nivel = 47
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_e8guo"]
+script = ExtResource("9_jglrl")
+nivel = 52
+moveID = 406
+
+[resource]
+script = ExtResource("10_v22q7")
+id = 1367
+baseHP = 68
+baseAttack = 50
+baseDefense = 60
+baseSpeed = 82
+baseSpAttack = 120
+baseSpDefense = 95
+types = Array[int]([17, 12])
+catchRate = 100
+expYield = 166
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 35
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([279, 0, 114])
+categoryName = "Mimicry"
+speciesName = "Tatsugiri"
+cryID = ExtResource("3_lrdoo")
+natDexNum = 1367
+height = 0.3
+weight = 8.0
+description = "This is a small dragon Pokémon. It
+lives inside the mouth of Dondozo to
+protect itself from enemies on the
+outside."
+frontNormal = ExtResource("6_xgydq")
+frontShiny = ExtResource("7_8t78k")
+backNormal = ExtResource("1_jrr8n")
+backShiny = ExtResource("2_qntm2")
+icon = ExtResource("8_76uai")
+frontPicYOffset = 14
+backPicYOffset = 17
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_jglrl")]([SubResource("Resource_gyi2h"), SubResource("Resource_v67gw"), SubResource("Resource_jed6a"), SubResource("Resource_ixx36"), SubResource("Resource_xy0sr"), SubResource("Resource_t6sss"), SubResource("Resource_a6vch"), SubResource("Resource_8ynob"), SubResource("Resource_dtnkj"), SubResource("Resource_vg5xj"), SubResource("Resource_7xpge"), SubResource("Resource_e8guo")])
+formSpeciesIDTable = Array[int]([1367, 1368, 1369, 1569, 1570, 1571])
+formChangeTable = Array[ExtResource("5_pdkl4")]([SubResource("Resource_1j8m1"), SubResource("Resource_dgpan"), SubResource("Resource_th8mv")])

@@ -1,0 +1,146 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxbrnby6hopue"]
+
+[ext_resource type="Texture2D" uid="uid://dcewmxgv3gmjw" path="res://graphics/pokemon/gengar/back.png" id="1_ao4pq"]
+[ext_resource type="Texture2D" uid="uid://dh50xoc1twb1l" path="res://graphics/pokemon/gengar/back_shiny.png" id="2_mccwo"]
+[ext_resource type="AudioStream" uid="uid://bnj8da60be4pt" path="res://sfx/se/cries/gengar.wav" id="3_b20qc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ndqhw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mje5y"]
+[ext_resource type="Texture2D" uid="uid://dwu3ghuc6blge" path="res://graphics/pokemon/gengar/front.png" id="6_dw0f0"]
+[ext_resource type="Texture2D" uid="uid://tjgmytouo8ao" path="res://graphics/pokemon/gengar/front_shiny.png" id="7_3yiy2"]
+[ext_resource type="Texture2D" uid="uid://c0dtiw5r0tl2a" path="res://graphics/pokemon/gengar/icon.png" id="8_t2xbs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s8vnm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nck50"]
+
+[sub_resource type="Resource" id="Resource_aacn6"]
+script = ExtResource("5_mje5y")
+metodo = 14
+especieDestino = 914
+item = 300
+
+[sub_resource type="Resource" id="Resource_tdxll"]
+script = ExtResource("5_mje5y")
+metodo = 20
+especieDestino = 1496
+
+[sub_resource type="Resource" id="Resource_1rayf"]
+script = ExtResource("5_mje5y")
+metodo = 5
+especieDestino = 94
+
+[sub_resource type="Resource" id="Resource_obeap"]
+script = ExtResource("5_mje5y")
+metodo = 7
+especieDestino = 94
+
+[sub_resource type="Resource" id="Resource_r0nkf"]
+script = ExtResource("9_s8vnm")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_3k4ss"]
+script = ExtResource("9_s8vnm")
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_ntapu"]
+script = ExtResource("9_s8vnm")
+moveID = 513
+
+[sub_resource type="Resource" id="Resource_q2jjt"]
+script = ExtResource("9_s8vnm")
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_c8jqw"]
+script = ExtResource("9_s8vnm")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_yls78"]
+script = ExtResource("9_s8vnm")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_w44fw"]
+script = ExtResource("9_s8vnm")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_qtpbe"]
+script = ExtResource("9_s8vnm")
+nivel = 12
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_bphix"]
+script = ExtResource("9_s8vnm")
+nivel = 16
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_jybri"]
+script = ExtResource("9_s8vnm")
+nivel = 20
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_iin7u"]
+script = ExtResource("9_s8vnm")
+nivel = 24
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_laxhv"]
+script = ExtResource("9_s8vnm")
+nivel = 30
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_tvucx"]
+script = ExtResource("9_s8vnm")
+nivel = 36
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hr2rp"]
+script = ExtResource("9_s8vnm")
+nivel = 42
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_xjxpr"]
+script = ExtResource("9_s8vnm")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_unwk3"]
+script = ExtResource("9_s8vnm")
+nivel = 54
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_b4h5p"]
+script = ExtResource("9_s8vnm")
+nivel = 60
+moveID = 138
+
+[resource]
+script = ExtResource("10_nck50")
+id = 94
+baseHP = 60
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 110
+baseSpAttack = 130
+types = Array[int]([8, 4])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([0, 0, 0])
+categoryName = "Shadow"
+speciesName = "Gengar"
+cryID = ExtResource("3_b20qc")
+natDexNum = 94
+height = 1.5
+weight = 40.5
+description = "Deep in the night, your shadow cast by
+a streetlight may suddenly overtake you.
+It is actually a Gengar running past
+you, pretending to be your shadow."
+bodyColor = 6
+frontNormal = ExtResource("6_dw0f0")
+frontShiny = ExtResource("7_3yiy2")
+backNormal = ExtResource("1_ao4pq")
+backShiny = ExtResource("2_mccwo")
+icon = ExtResource("8_t2xbs")
+levelUpLearnset = Array[ExtResource("9_s8vnm")]([SubResource("Resource_r0nkf"), SubResource("Resource_3k4ss"), SubResource("Resource_ntapu"), SubResource("Resource_q2jjt"), SubResource("Resource_c8jqw"), SubResource("Resource_yls78"), SubResource("Resource_w44fw"), SubResource("Resource_qtpbe"), SubResource("Resource_bphix"), SubResource("Resource_jybri"), SubResource("Resource_iin7u"), SubResource("Resource_laxhv"), SubResource("Resource_tvucx"), SubResource("Resource_hr2rp"), SubResource("Resource_xjxpr"), SubResource("Resource_unwk3"), SubResource("Resource_b4h5p")])
+formSpeciesIDTable = Array[int]([94, 914, 1496])
+formChangeTable = Array[ExtResource("5_mje5y")]([SubResource("Resource_aacn6"), SubResource("Resource_tdxll"), SubResource("Resource_1rayf"), SubResource("Resource_obeap")])

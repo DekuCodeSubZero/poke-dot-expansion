@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bu8m78n5gjga3"]
+
+[ext_resource type="Texture2D" uid="uid://chnbmdfbjr0ar" path="res://graphics/pokemon/barbaracle/back.png" id="1_cwt7v"]
+[ext_resource type="Texture2D" uid="uid://c7lk2yt1fovlr" path="res://graphics/pokemon/barbaracle/back_shiny.png" id="2_t5ikh"]
+[ext_resource type="AudioStream" uid="uid://cmyyrmnph7vgj" path="res://sfx/se/cries/barbaracle.wav" id="3_5b4tn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_50isk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1gkc7"]
+[ext_resource type="Texture2D" uid="uid://brthda1qrt88q" path="res://graphics/pokemon/barbaracle/front.png" id="6_eaiat"]
+[ext_resource type="Texture2D" uid="uid://b6cuua4x6wy6g" path="res://graphics/pokemon/barbaracle/front_shiny.png" id="7_hukee"]
+[ext_resource type="Texture2D" uid="uid://dd1euse45fedq" path="res://graphics/pokemon/barbaracle/icon.png" id="8_13u53"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ccci8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_daxlv"]
+
+[sub_resource type="Resource" id="Resource_ldneq"]
+script = ExtResource("5_1gkc7")
+metodo = 14
+especieDestino = 1546
+item = 849
+
+[sub_resource type="Resource" id="Resource_8x4gr"]
+script = ExtResource("5_1gkc7")
+metodo = 5
+especieDestino = 689
+
+[sub_resource type="Resource" id="Resource_cnpq6"]
+script = ExtResource("5_1gkc7")
+metodo = 7
+especieDestino = 689
+
+[sub_resource type="Resource" id="Resource_mpgts"]
+script = ExtResource("9_ccci8")
+moveID = 130
+
+[sub_resource type="Resource" id="Resource_8tcxt"]
+script = ExtResource("9_ccci8")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_ftbbn"]
+script = ExtResource("9_ccci8")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_85pyt"]
+script = ExtResource("9_ccci8")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_ght18"]
+script = ExtResource("9_ccci8")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_5bihp"]
+script = ExtResource("9_ccci8")
+nivel = 12
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_q0gx4"]
+script = ExtResource("9_ccci8")
+nivel = 16
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_rig73"]
+script = ExtResource("9_ccci8")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_clxu6"]
+script = ExtResource("9_ccci8")
+nivel = 24
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_lhk3v"]
+script = ExtResource("9_ccci8")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_myjwk"]
+script = ExtResource("9_ccci8")
+nivel = 32
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_pleqn"]
+script = ExtResource("9_ccci8")
+nivel = 36
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_lim18"]
+script = ExtResource("9_ccci8")
+nivel = 42
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_t4t5u"]
+script = ExtResource("9_ccci8")
+nivel = 48
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_oloye"]
+script = ExtResource("9_ccci8")
+nivel = 54
+moveID = 444
+
+[resource]
+script = ExtResource("10_daxlv")
+id = 689
+baseHP = 72
+baseAttack = 105
+baseDefense = 115
+baseSpeed = 68
+baseSpAttack = 54
+baseSpDefense = 86
+types = Array[int]([6, 12])
+catchRate = 45
+expYield = 175
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([181, 97, 124])
+categoryName = "Collective"
+speciesName = "Barbaracle"
+cryID = ExtResource("3_5b4tn")
+natDexNum = 689
+height = 1.3
+weight = 96.0
+description = "Barbaracle's legs and hands have minds
+of their own, and they will move
+independently. But they usually follow
+the head's orders."
+bodyColor = 5
+frontNormal = ExtResource("6_eaiat")
+frontShiny = ExtResource("7_hukee")
+backNormal = ExtResource("1_cwt7v")
+backShiny = ExtResource("2_t5ikh")
+icon = ExtResource("8_13u53")
+levelUpLearnset = Array[ExtResource("9_ccci8")]([SubResource("Resource_mpgts"), SubResource("Resource_8tcxt"), SubResource("Resource_ftbbn"), SubResource("Resource_85pyt"), SubResource("Resource_ght18"), SubResource("Resource_5bihp"), SubResource("Resource_q0gx4"), SubResource("Resource_rig73"), SubResource("Resource_clxu6"), SubResource("Resource_lhk3v"), SubResource("Resource_myjwk"), SubResource("Resource_pleqn"), SubResource("Resource_lim18"), SubResource("Resource_t4t5u"), SubResource("Resource_oloye")])
+formSpeciesIDTable = Array[int]([689, 1546])
+formChangeTable = Array[ExtResource("5_1gkc7")]([SubResource("Resource_ldneq"), SubResource("Resource_8x4gr"), SubResource("Resource_cnpq6")])

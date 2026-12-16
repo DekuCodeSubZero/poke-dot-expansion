@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bdw6rcvj2j5ec"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_nav5i"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_t5hyd"]
+
+[sub_resource type="Resource" id="Resource_6tbmg"]
+script = ExtResource("1_nav5i")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_t5hyd")
+id = 459
+moveName = "Roar of Time"
+description = "Powerful, but leaves the
+user immobile the next turn."
+type = 17
+category = 2
+power = 150
+accuracy = 90
+additionalEffects = Array[ExtResource("1_nav5i")]([SubResource("Resource_6tbmg")])

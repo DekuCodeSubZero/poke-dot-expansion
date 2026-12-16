@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b0fvfl4q8rgef"]
+
+[ext_resource type="Texture2D" uid="uid://cxha81h3mw48d" path="res://graphics/pokemon/kricketune/back.png" id="1_2r0o0"]
+[ext_resource type="Texture2D" uid="uid://c118xpb50eydg" path="res://graphics/pokemon/kricketune/back_shiny.png" id="2_aykrr"]
+[ext_resource type="AudioStream" uid="uid://yyc4qfl7ho7w" path="res://sfx/se/cries/kricketune.wav" id="3_j532l"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g7qhu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3ed10"]
+[ext_resource type="Texture2D" uid="uid://df6vtx73my6el" path="res://graphics/pokemon/kricketune/front.png" id="6_prcdy"]
+[ext_resource type="Texture2D" uid="uid://3fc4x3qrotg1" path="res://graphics/pokemon/kricketune/front_shiny.png" id="7_u6428"]
+[ext_resource type="Texture2D" uid="uid://bfo7mce0wtfsn" path="res://graphics/pokemon/kricketune/icon.png" id="8_lfh6s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gb727"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2mcco"]
+
+[sub_resource type="Resource" id="Resource_4vmd8"]
+script = ExtResource("9_gb727")
+nivel = 0
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_evak4"]
+script = ExtResource("9_gb727")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hr4eo"]
+script = ExtResource("9_gb727")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_l2aeg"]
+script = ExtResource("9_gb727")
+nivel = 14
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_uy0vb"]
+script = ExtResource("9_gb727")
+nivel = 18
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_k8uw1"]
+script = ExtResource("9_gb727")
+nivel = 22
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ef24h"]
+script = ExtResource("9_gb727")
+nivel = 26
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_kyxsj"]
+script = ExtResource("9_gb727")
+nivel = 30
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_xkume"]
+script = ExtResource("9_gb727")
+nivel = 34
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_okdeb"]
+script = ExtResource("9_gb727")
+nivel = 36
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_4el47"]
+script = ExtResource("9_gb727")
+nivel = 38
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_1ho4e"]
+script = ExtResource("9_gb727")
+nivel = 42
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_75f7l"]
+script = ExtResource("9_gb727")
+nivel = 44
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_sk3q5"]
+script = ExtResource("9_gb727")
+nivel = 46
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_s8r4s"]
+script = ExtResource("9_gb727")
+nivel = 50
+moveID = 195
+
+[resource]
+script = ExtResource("10_2mcco")
+id = 402
+baseHP = 77
+baseAttack = 85
+baseDefense = 51
+baseSpeed = 65
+baseSpAttack = 55
+baseSpDefense = 51
+types = Array[int]([7, 7])
+catchRate = 45
+evYieldAttack = 2
+itemRare = 483
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 101])
+categoryName = "Cricket"
+speciesName = "Kricketune"
+cryID = ExtResource("3_j532l")
+natDexNum = 402
+height = 1.0
+weight = 25.5
+description = "It signals its emotions with its melodies.
+There is a village that hosts a contest
+based on the amazingly variable cries
+of this Pokémon."
+frontNormal = ExtResource("6_prcdy")
+frontShiny = ExtResource("7_u6428")
+backNormal = ExtResource("1_2r0o0")
+backShiny = ExtResource("2_aykrr")
+icon = ExtResource("8_lfh6s")
+frontPicYOffset = 7
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_gb727")]([SubResource("Resource_4vmd8"), SubResource("Resource_evak4"), SubResource("Resource_hr4eo"), SubResource("Resource_l2aeg"), SubResource("Resource_uy0vb"), SubResource("Resource_k8uw1"), SubResource("Resource_ef24h"), SubResource("Resource_kyxsj"), SubResource("Resource_xkume"), SubResource("Resource_okdeb"), SubResource("Resource_4el47"), SubResource("Resource_1ho4e"), SubResource("Resource_75f7l"), SubResource("Resource_sk3q5"), SubResource("Resource_s8r4s")])

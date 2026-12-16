@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bh8n1nkrr86ii"]
+
+[ext_resource type="Texture2D" uid="uid://5inblbjm5ajb" path="res://graphics/pokemon/tepig/back.png" id="1_2o4ld"]
+[ext_resource type="Texture2D" uid="uid://cav7wk4aplmgo" path="res://graphics/pokemon/tepig/back_shiny.png" id="2_dn6ru"]
+[ext_resource type="AudioStream" uid="uid://bgl1lo3tp2i3v" path="res://sfx/se/cries/tepig.wav" id="3_6wock"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1b5r8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_arx6f"]
+[ext_resource type="Texture2D" uid="uid://d2m1m0pqbpnam" path="res://graphics/pokemon/tepig/front.png" id="6_0epah"]
+[ext_resource type="Texture2D" uid="uid://c1fp4wto5cksk" path="res://graphics/pokemon/tepig/front_shiny.png" id="7_mxhh2"]
+[ext_resource type="Texture2D" uid="uid://oqfiamwkkt5h" path="res://graphics/pokemon/tepig/icon.png" id="8_8atv2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rtyq2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x35me"]
+
+[sub_resource type="Resource" id="Resource_6tyj5"]
+script = ExtResource("4_1b5r8")
+metodo = 1
+param = 17
+especieDestino = 499
+
+[sub_resource type="Resource" id="Resource_3en40"]
+script = ExtResource("9_rtyq2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_nl4bf"]
+script = ExtResource("9_rtyq2")
+nivel = 3
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_gto0b"]
+script = ExtResource("9_rtyq2")
+nivel = 7
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_78mh7"]
+script = ExtResource("9_rtyq2")
+nivel = 9
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_16yuc"]
+script = ExtResource("9_rtyq2")
+nivel = 13
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_0vv6f"]
+script = ExtResource("9_rtyq2")
+nivel = 15
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_a7ose"]
+script = ExtResource("9_rtyq2")
+nivel = 19
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_qjjo8"]
+script = ExtResource("9_rtyq2")
+nivel = 21
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_qybva"]
+script = ExtResource("9_rtyq2")
+nivel = 25
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ti06x"]
+script = ExtResource("9_rtyq2")
+nivel = 27
+moveID = 535
+
+[sub_resource type="Resource" id="Resource_6o275"]
+script = ExtResource("9_rtyq2")
+nivel = 31
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_vyrqe"]
+script = ExtResource("9_rtyq2")
+nivel = 33
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_hp8bv"]
+script = ExtResource("9_rtyq2")
+nivel = 37
+moveID = 457
+
+[sub_resource type="Resource" id="Resource_xiitv"]
+script = ExtResource("9_rtyq2")
+nivel = 39
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_u33q6"]
+script = ExtResource("9_rtyq2")
+nivel = 43
+moveID = 394
+
+[resource]
+script = ExtResource("10_x35me")
+id = 498
+baseHP = 65
+baseAttack = 63
+baseDefense = 45
+baseSpeed = 45
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 62
+evYieldHP = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 47])
+categoryName = "Fire Pig"
+speciesName = "Tepig"
+cryID = ExtResource("3_6wock")
+natDexNum = 498
+height = 0.5
+weight = 9.9
+description = "It loves to eat roasted berries, but
+sometimes it gets too excited and burns
+them to a crisp. It blows fire through
+its nose."
+frontNormal = ExtResource("6_0epah")
+frontShiny = ExtResource("7_mxhh2")
+backNormal = ExtResource("1_2o4ld")
+backShiny = ExtResource("2_dn6ru")
+icon = ExtResource("8_8atv2")
+frontPicYOffset = 15
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_rtyq2")]([SubResource("Resource_3en40"), SubResource("Resource_nl4bf"), SubResource("Resource_gto0b"), SubResource("Resource_78mh7"), SubResource("Resource_16yuc"), SubResource("Resource_0vv6f"), SubResource("Resource_a7ose"), SubResource("Resource_qjjo8"), SubResource("Resource_qybva"), SubResource("Resource_ti06x"), SubResource("Resource_6o275"), SubResource("Resource_vyrqe"), SubResource("Resource_hp8bv"), SubResource("Resource_xiitv"), SubResource("Resource_u33q6")])
+evolutions = Array[ExtResource("4_1b5r8")]([SubResource("Resource_6tyj5")])

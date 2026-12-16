@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://badvbswv0hjd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3aejh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lh1qg"]
+
+[sub_resource type="Resource" id="Resource_2gyna"]
+script = ExtResource("1_3aejh")
+moveEffect = 17
+selfTarget = true
+
+[resource]
+script = ExtResource("2_lh1qg")
+id = 645
+moveName = "Burn Up"
+description = "Burns out the user fully
+removing the Fire type."
+effect = 215
+type = 11
+category = 2
+power = 130
+thawsUser = true
+argType = 11
+additionalEffects = Array[ExtResource("1_3aejh")]([SubResource("Resource_2gyna")])

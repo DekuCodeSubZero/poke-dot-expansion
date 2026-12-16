@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdeg818mpt8r2"]
+
+[ext_resource type="Texture2D" uid="uid://ct3okkq5xx6yn" path="res://graphics/pokemon/sawk/back.png" id="1_hj6jb"]
+[ext_resource type="Texture2D" uid="uid://vthol14jy6ui" path="res://graphics/pokemon/sawk/back_shiny.png" id="2_op7ve"]
+[ext_resource type="AudioStream" uid="uid://g4tecyumvskf" path="res://sfx/se/cries/sawk.wav" id="3_njdij"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r2ngs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xir6s"]
+[ext_resource type="Texture2D" uid="uid://dj2tcsqyrh5yw" path="res://graphics/pokemon/sawk/front.png" id="6_2qtyx"]
+[ext_resource type="Texture2D" uid="uid://dqg20plm4f01w" path="res://graphics/pokemon/sawk/front_shiny.png" id="7_qfq6t"]
+[ext_resource type="Texture2D" uid="uid://jvt13kd4ixse" path="res://graphics/pokemon/sawk/icon.png" id="8_st26h"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oeppi"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sjwdu"]
+
+[sub_resource type="Resource" id="Resource_qdgvj"]
+script = ExtResource("9_oeppi")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_jcgs3"]
+script = ExtResource("9_oeppi")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_c7wxt"]
+script = ExtResource("9_oeppi")
+nivel = 5
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_0baea"]
+script = ExtResource("9_oeppi")
+nivel = 10
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_c3sf1"]
+script = ExtResource("9_oeppi")
+nivel = 15
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_x0c5y"]
+script = ExtResource("9_oeppi")
+nivel = 20
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_qq24j"]
+script = ExtResource("9_oeppi")
+nivel = 25
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_apyob"]
+script = ExtResource("9_oeppi")
+nivel = 30
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_eqisa"]
+script = ExtResource("9_oeppi")
+nivel = 35
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_dtryw"]
+script = ExtResource("9_oeppi")
+nivel = 40
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_yusar"]
+script = ExtResource("9_oeppi")
+nivel = 45
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_vomm7"]
+script = ExtResource("9_oeppi")
+nivel = 50
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_d5lun"]
+script = ExtResource("9_oeppi")
+nivel = 55
+moveID = 370
+
+[resource]
+script = ExtResource("10_sjwdu")
+id = 539
+baseHP = 75
+baseAttack = 125
+baseDefense = 75
+baseSpeed = 85
+baseSpAttack = 30
+baseSpDefense = 75
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 163
+evYieldAttack = 2
+itemRare = 431
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([5, 39, 104])
+categoryName = "Karate"
+speciesName = "Sawk"
+cryID = ExtResource("3_njdij")
+natDexNum = 539
+height = 1.4
+weight = 51.0
+description = "The sound of Sawk punching boulders
+and trees can be heard all the way from
+the mountains where they train.
+Disturbing their training angers them."
+bodyColor = 1
+frontNormal = ExtResource("6_2qtyx")
+frontShiny = ExtResource("7_qfq6t")
+backNormal = ExtResource("1_hj6jb")
+backShiny = ExtResource("2_op7ve")
+icon = ExtResource("8_st26h")
+frontPicYOffset = 7
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_oeppi")]([SubResource("Resource_qdgvj"), SubResource("Resource_jcgs3"), SubResource("Resource_c7wxt"), SubResource("Resource_0baea"), SubResource("Resource_c3sf1"), SubResource("Resource_x0c5y"), SubResource("Resource_qq24j"), SubResource("Resource_apyob"), SubResource("Resource_eqisa"), SubResource("Resource_dtryw"), SubResource("Resource_yusar"), SubResource("Resource_vomm7"), SubResource("Resource_d5lun")])

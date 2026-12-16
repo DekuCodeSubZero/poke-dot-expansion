@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cb4t10x17ujar"]
+
+[ext_resource type="Texture2D" uid="uid://si0phb0hk5wt" path="res://graphics/pokemon/slowking/back.png" id="1_gngvs"]
+[ext_resource type="Texture2D" uid="uid://exy3igr7g6by" path="res://graphics/pokemon/slowking/back_shiny.png" id="2_or62k"]
+[ext_resource type="AudioStream" uid="uid://c33nt8fmp3rbt" path="res://sfx/se/cries/slowking.wav" id="3_2vdvu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5a5rl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f6fww"]
+[ext_resource type="Texture2D" uid="uid://dvt406b5mhsmf" path="res://graphics/pokemon/slowking/front.png" id="6_0w2lb"]
+[ext_resource type="Texture2D" uid="uid://duikh4cqywgh3" path="res://graphics/pokemon/slowking/front_shiny.png" id="7_ie2q1"]
+[ext_resource type="Texture2D" uid="uid://dynr70xb3hvvu" path="res://graphics/pokemon/slowking/icon.png" id="8_k3nph"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e7u2s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jh0my"]
+
+[sub_resource type="Resource" id="Resource_tnri8"]
+script = ExtResource("9_e7u2s")
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_slw0o"]
+script = ExtResource("9_e7u2s")
+moveID = 807
+
+[sub_resource type="Resource" id="Resource_pdadq"]
+script = ExtResource("9_e7u2s")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_q1uer"]
+script = ExtResource("9_e7u2s")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_f2ijp"]
+script = ExtResource("9_e7u2s")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_86rpv"]
+script = ExtResource("9_e7u2s")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_qyqvq"]
+script = ExtResource("9_e7u2s")
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_cfswu"]
+script = ExtResource("9_e7u2s")
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_ksfcr"]
+script = ExtResource("9_e7u2s")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_f5il6"]
+script = ExtResource("9_e7u2s")
+nivel = 9
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_jqdpg"]
+script = ExtResource("9_e7u2s")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_w8h1e"]
+script = ExtResource("9_e7u2s")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_71wnc"]
+script = ExtResource("9_e7u2s")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_slbh4"]
+script = ExtResource("9_e7u2s")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_fhwsr"]
+script = ExtResource("9_e7u2s")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_r8oln"]
+script = ExtResource("9_e7u2s")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_vkwb2"]
+script = ExtResource("9_e7u2s")
+nivel = 33
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_yj0m2"]
+script = ExtResource("9_e7u2s")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_qxi1f"]
+script = ExtResource("9_e7u2s")
+nivel = 39
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_5qveo"]
+script = ExtResource("9_e7u2s")
+nivel = 42
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_uvjdc"]
+script = ExtResource("9_e7u2s")
+nivel = 45
+moveID = 505
+
+[resource]
+script = ExtResource("10_jh0my")
+id = 199
+baseHP = 95
+baseAttack = 75
+baseDefense = 80
+baseSpeed = 30
+baseSpAttack = 100
+baseSpDefense = 110
+types = Array[int]([12, 15])
+catchRate = 70
+itemRare = 465
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([12, 20, 144])
+categoryName = "Royal"
+speciesName = "Slowking"
+cryID = ExtResource("3_2vdvu")
+natDexNum = 199
+height = 2.0
+weight = 79.5
+description = "It undertakes research every day to
+solve the mysteries of the world.
+However, it apparently forgets everything
+if the Shellder on its head comes off."
+bodyColor = 9
+frontNormal = ExtResource("6_0w2lb")
+frontShiny = ExtResource("7_ie2q1")
+backNormal = ExtResource("1_gngvs")
+backShiny = ExtResource("2_or62k")
+icon = ExtResource("8_k3nph")
+frontPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_e7u2s")]([SubResource("Resource_tnri8"), SubResource("Resource_slw0o"), SubResource("Resource_pdadq"), SubResource("Resource_q1uer"), SubResource("Resource_f2ijp"), SubResource("Resource_86rpv"), SubResource("Resource_qyqvq"), SubResource("Resource_cfswu"), SubResource("Resource_ksfcr"), SubResource("Resource_f5il6"), SubResource("Resource_jqdpg"), SubResource("Resource_w8h1e"), SubResource("Resource_71wnc"), SubResource("Resource_slbh4"), SubResource("Resource_fhwsr"), SubResource("Resource_r8oln"), SubResource("Resource_vkwb2"), SubResource("Resource_yj0m2"), SubResource("Resource_qxi1f"), SubResource("Resource_5qveo"), SubResource("Resource_uvjdc")])
+formSpeciesIDTable = Array[int]([199, 985])

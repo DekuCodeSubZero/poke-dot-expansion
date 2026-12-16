@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cerqxxghtnn0d"]
+
+[ext_resource type="Texture2D" uid="uid://4k044dw5nt56" path="res://graphics/pokemon/bergmite/back.png" id="1_qdl6p"]
+[ext_resource type="Texture2D" uid="uid://boqax74llko5e" path="res://graphics/pokemon/bergmite/back_shiny.png" id="2_0rrxr"]
+[ext_resource type="AudioStream" uid="uid://dihvrn6x8gt7e" path="res://sfx/se/cries/bergmite.wav" id="3_qebss"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kklb2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7awmi"]
+[ext_resource type="Texture2D" uid="uid://cvqnfpst7h6x4" path="res://graphics/pokemon/bergmite/front.png" id="6_n8icg"]
+[ext_resource type="Texture2D" uid="uid://d30pqrco0oqlh" path="res://graphics/pokemon/bergmite/front_shiny.png" id="7_ul7nu"]
+[ext_resource type="Texture2D" uid="uid://dk6dq2irkggw4" path="res://graphics/pokemon/bergmite/icon.png" id="8_24bxd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bffhw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m7p5r"]
+
+[sub_resource type="Resource" id="Resource_nafc8"]
+script = ExtResource("4_kklb2")
+metodo = 1
+param = 37
+especieDestino = 713
+
+[sub_resource type="Resource" id="Resource_d8q5s"]
+script = ExtResource("4_kklb2")
+metodo = 1
+param = 37
+especieDestino = 1007
+
+[sub_resource type="Resource" id="Resource_4m5ne"]
+script = ExtResource("9_bffhw")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_nvbuh"]
+script = ExtResource("9_bffhw")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_5rjoa"]
+script = ExtResource("9_bffhw")
+nivel = 3
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wmgh6"]
+script = ExtResource("9_bffhw")
+nivel = 6
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_dhmya"]
+script = ExtResource("9_bffhw")
+nivel = 9
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_qvkns"]
+script = ExtResource("9_bffhw")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_s6qr8"]
+script = ExtResource("9_bffhw")
+nivel = 15
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_42asn"]
+script = ExtResource("9_bffhw")
+nivel = 18
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_4y01q"]
+script = ExtResource("9_bffhw")
+nivel = 21
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_wxlpd"]
+script = ExtResource("9_bffhw")
+nivel = 24
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_43b5e"]
+script = ExtResource("9_bffhw")
+nivel = 27
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_4b4g6"]
+script = ExtResource("9_bffhw")
+nivel = 30
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_pbcvw"]
+script = ExtResource("9_bffhw")
+nivel = 33
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_y86k4"]
+script = ExtResource("9_bffhw")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_1vxhh"]
+script = ExtResource("9_bffhw")
+nivel = 39
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_lw5li"]
+script = ExtResource("9_bffhw")
+nivel = 42
+moveID = 38
+
+[resource]
+script = ExtResource("10_m7p5r")
+id = 712
+baseHP = 55
+baseAttack = 69
+baseDefense = 85
+baseSpeed = 28
+baseSpAttack = 32
+baseSpDefense = 35
+types = Array[int]([16, 16])
+catchRate = 190
+expYield = 61
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([20, 115, 5])
+categoryName = "Ice Chunk"
+speciesName = "Bergmite"
+cryID = ExtResource("3_qebss")
+natDexNum = 712
+height = 1.0
+weight = 99.5
+description = "It blocks opponents' attacks with the ice
+that shields its body. It uses cold air to
+repair any cracks with new ice. They live
+in herds on snowy mountains."
+bodyColor = 1
+frontNormal = ExtResource("6_n8icg")
+frontShiny = ExtResource("7_ul7nu")
+backNormal = ExtResource("1_qdl6p")
+backShiny = ExtResource("2_0rrxr")
+icon = ExtResource("8_24bxd")
+frontPicYOffset = 14
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_bffhw")]([SubResource("Resource_4m5ne"), SubResource("Resource_nvbuh"), SubResource("Resource_5rjoa"), SubResource("Resource_wmgh6"), SubResource("Resource_dhmya"), SubResource("Resource_qvkns"), SubResource("Resource_s6qr8"), SubResource("Resource_42asn"), SubResource("Resource_4y01q"), SubResource("Resource_wxlpd"), SubResource("Resource_43b5e"), SubResource("Resource_4b4g6"), SubResource("Resource_pbcvw"), SubResource("Resource_y86k4"), SubResource("Resource_1vxhh"), SubResource("Resource_lw5li")])
+evolutions = Array[ExtResource("4_kklb2")]([SubResource("Resource_nafc8"), SubResource("Resource_d8q5s")])

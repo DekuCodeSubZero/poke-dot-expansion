@@ -1,0 +1,88 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsymdohova5gb"]
+
+[ext_resource type="Texture2D" uid="uid://cqx7vr4w116o1" path="res://graphics/pokemon/pichu/back.png" id="1_nsg4w"]
+[ext_resource type="Texture2D" uid="uid://drtmsnkljpv2a" path="res://graphics/pokemon/pichu/back_shiny.png" id="2_mddfu"]
+[ext_resource type="AudioStream" uid="uid://doeb817l3x5xf" path="res://sfx/se/cries/pichu.wav" id="3_g3bla"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e5pec"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_51mom"]
+[ext_resource type="Texture2D" uid="uid://e6rhqwk4ooxb" path="res://graphics/pokemon/pichu/front.png" id="6_hky8g"]
+[ext_resource type="Texture2D" uid="uid://bmarg8iwpmfot" path="res://graphics/pokemon/pichu/front_shiny.png" id="7_itvvd"]
+[ext_resource type="Texture2D" uid="uid://kvdnbl2fcc5o" path="res://graphics/pokemon/pichu/icon.png" id="8_mnf2g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e8u80"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gkey7"]
+
+[sub_resource type="Resource" id="Resource_b0g3u"]
+script = ExtResource("4_e5pec")
+metodo = 1
+especieDestino = 25
+
+[sub_resource type="Resource" id="Resource_212mh"]
+script = ExtResource("9_e8u80")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_7usan"]
+script = ExtResource("9_e8u80")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_xgqrq"]
+script = ExtResource("9_e8u80")
+nivel = 4
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_buc7d"]
+script = ExtResource("9_e8u80")
+nivel = 8
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_fouq5"]
+script = ExtResource("9_e8u80")
+nivel = 12
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_fvaf5"]
+script = ExtResource("9_e8u80")
+nivel = 16
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_vjyuu"]
+script = ExtResource("9_e8u80")
+nivel = 20
+moveID = 204
+
+[resource]
+script = ExtResource("10_gkey7")
+id = 172
+baseHP = 20
+baseAttack = 40
+baseDefense = 15
+baseSpeed = 60
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([14, 14])
+catchRate = 190
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 10
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([9, 0, 31])
+categoryName = "Tiny Mouse"
+speciesName = "Pichu"
+cryID = ExtResource("3_g3bla")
+natDexNum = 172
+height = 0.3
+weight = 2.0
+description = "It is still inept at retaining electricity.
+When it is startled, it discharges power
+accidentally. It gets better at holding
+power as it grows older."
+bodyColor = 2
+frontNormal = ExtResource("6_hky8g")
+frontShiny = ExtResource("7_itvvd")
+backNormal = ExtResource("1_nsg4w")
+backShiny = ExtResource("2_mddfu")
+icon = ExtResource("8_mnf2g")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_e8u80")]([SubResource("Resource_212mh"), SubResource("Resource_7usan"), SubResource("Resource_xgqrq"), SubResource("Resource_buc7d"), SubResource("Resource_fouq5"), SubResource("Resource_fvaf5"), SubResource("Resource_vjyuu")])
+evolutions = Array[ExtResource("4_e5pec")]([SubResource("Resource_b0g3u")])
+formSpeciesIDTable = Array[int]([172, 1023])

@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cvnee1kmawgj1"]
+
+[ext_resource type="Texture2D" uid="uid://b4ohcx4vsjgrq" path="res://graphics/pokemon/carbink/back.png" id="1_4pbat"]
+[ext_resource type="Texture2D" uid="uid://cmydu26bfidss" path="res://graphics/pokemon/carbink/back_shiny.png" id="2_sb0l4"]
+[ext_resource type="AudioStream" uid="uid://b2s226vhsvdc4" path="res://sfx/se/cries/carbink.wav" id="3_ar4cg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mgexp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7uf7s"]
+[ext_resource type="Texture2D" uid="uid://c6mhi536po0tp" path="res://graphics/pokemon/carbink/front.png" id="6_3afew"]
+[ext_resource type="Texture2D" uid="uid://jycsljqa56nw" path="res://graphics/pokemon/carbink/front_shiny.png" id="7_xknny"]
+[ext_resource type="Texture2D" uid="uid://c1v5hafjcy4ku" path="res://graphics/pokemon/carbink/icon.png" id="8_ao10s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s52ij"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rhib2"]
+
+[sub_resource type="Resource" id="Resource_qr58a"]
+script = ExtResource("9_s52ij")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_iuxjw"]
+script = ExtResource("9_s52ij")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_o7hok"]
+script = ExtResource("9_s52ij")
+nivel = 5
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_2rvlr"]
+script = ExtResource("9_s52ij")
+nivel = 10
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_xqhhr"]
+script = ExtResource("9_s52ij")
+nivel = 15
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_ai5qx"]
+script = ExtResource("9_s52ij")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_aws38"]
+script = ExtResource("9_s52ij")
+nivel = 25
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_f8mbu"]
+script = ExtResource("9_s52ij")
+nivel = 30
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_xfvhe"]
+script = ExtResource("9_s52ij")
+nivel = 35
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_v2pkf"]
+script = ExtResource("9_s52ij")
+nivel = 40
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_evnl1"]
+script = ExtResource("9_s52ij")
+nivel = 45
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_ny5xf"]
+script = ExtResource("9_s52ij")
+nivel = 50
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_it37e"]
+script = ExtResource("9_s52ij")
+nivel = 55
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_c1tvo"]
+script = ExtResource("9_s52ij")
+nivel = 60
+moveID = 444
+
+[resource]
+script = ExtResource("10_rhib2")
+id = 703
+baseHP = 50
+baseAttack = 50
+baseDefense = 150
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 150
+types = Array[int]([6, 19])
+catchRate = 60
+expYield = 100
+evYieldDefense = 1
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([29, 0, 5])
+categoryName = "Jewel"
+speciesName = "Carbink"
+cryID = ExtResource("3_ar4cg")
+natDexNum = 703
+height = 0.3
+weight = 5.7
+description = "Born from the high temperatures and
+pressures deep underground, it defends
+itself by firing beams from the jewel part
+of its body."
+bodyColor = 7
+frontNormal = ExtResource("6_3afew")
+frontShiny = ExtResource("7_xknny")
+backNormal = ExtResource("1_4pbat")
+backShiny = ExtResource("2_sb0l4")
+icon = ExtResource("8_ao10s")
+frontPicYOffset = 10
+backPicYOffset = 7
+enemyMonElevation = 4
+levelUpLearnset = Array[ExtResource("9_s52ij")]([SubResource("Resource_qr58a"), SubResource("Resource_iuxjw"), SubResource("Resource_o7hok"), SubResource("Resource_2rvlr"), SubResource("Resource_xqhhr"), SubResource("Resource_ai5qx"), SubResource("Resource_aws38"), SubResource("Resource_f8mbu"), SubResource("Resource_xfvhe"), SubResource("Resource_v2pkf"), SubResource("Resource_evnl1"), SubResource("Resource_ny5xf"), SubResource("Resource_it37e"), SubResource("Resource_c1tvo")])

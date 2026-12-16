@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://76fn1t8jthrp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_86yh0"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bgwkp"]
+
+[sub_resource type="Resource" id="Resource_12awb"]
+script = ExtResource("1_86yh0")
+moveEffect = 15
+stageDef = 1
+
+[resource]
+script = ExtResource("2_bgwkp")
+id = 110
+moveName = "Withdraw"
+description = "Withdraws the body into its
+hard shell to raise Defense."
+effect = 2
+type = 12
+category = 3
+accuracy = 0
+target = 5
+pp = 40
+zMoveValue = 11
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_86yh0")]([SubResource("Resource_12awb")])

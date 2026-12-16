@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmjessrnkpsu2"]
+
+[ext_resource type="Texture2D" uid="uid://brripvyyscsdg" path="res://graphics/pokemon/palafin/back.png" id="1_lyjnn"]
+[ext_resource type="Texture2D" uid="uid://b1xoyj3q3ygsw" path="res://graphics/pokemon/palafin/back_shiny.png" id="2_auo6t"]
+[ext_resource type="AudioStream" uid="uid://dbnpva87m4f5v" path="res://sfx/se/cries/finizen.wav" id="3_xakj3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sow06"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_aibh4"]
+[ext_resource type="Texture2D" uid="uid://di0ofeyyxc7dm" path="res://graphics/pokemon/palafin/front.png" id="6_reiu1"]
+[ext_resource type="Texture2D" uid="uid://d3v6bwlgu721l" path="res://graphics/pokemon/palafin/front_shiny.png" id="7_ubu1k"]
+[ext_resource type="Texture2D" uid="uid://du026jb8ynm0w" path="res://graphics/pokemon/palafin/icon.png" id="8_p1dq3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ulk4m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5wsi4"]
+
+[sub_resource type="Resource" id="Resource_7gre0"]
+script = ExtResource("5_aibh4")
+metodo = 9
+especieDestino = 1353
+
+[sub_resource type="Resource" id="Resource_t63rh"]
+script = ExtResource("5_aibh4")
+metodo = 7
+especieDestino = 1352
+
+[sub_resource type="Resource" id="Resource_imwgg"]
+script = ExtResource("9_ulk4m")
+nivel = 0
+moveID = 740
+
+[sub_resource type="Resource" id="Resource_h8cnj"]
+script = ExtResource("9_ulk4m")
+moveID = 785
+
+[sub_resource type="Resource" id="Resource_j8nww"]
+script = ExtResource("9_ulk4m")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_487c0"]
+script = ExtResource("9_ulk4m")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ewvy0"]
+script = ExtResource("9_ulk4m")
+nivel = 7
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_na3yi"]
+script = ExtResource("9_ulk4m")
+nivel = 10
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_y4jfq"]
+script = ExtResource("9_ulk4m")
+nivel = 13
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_4nekp"]
+script = ExtResource("9_ulk4m")
+nivel = 17
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_o4803"]
+script = ExtResource("9_ulk4m")
+nivel = 21
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_b5jay"]
+script = ExtResource("9_ulk4m")
+nivel = 25
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_3n6em"]
+script = ExtResource("9_ulk4m")
+nivel = 29
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_nrcb6"]
+script = ExtResource("9_ulk4m")
+nivel = 34
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_youit"]
+script = ExtResource("9_ulk4m")
+nivel = 39
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_4cswh"]
+script = ExtResource("9_ulk4m")
+nivel = 44
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_8lwlq"]
+script = ExtResource("9_ulk4m")
+nivel = 50
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_id4n7"]
+script = ExtResource("9_ulk4m")
+nivel = 55
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_0mby7"]
+script = ExtResource("9_ulk4m")
+nivel = 61
+moveID = 762
+
+[resource]
+script = ExtResource("10_5wsi4")
+id = 1352
+baseHP = 100
+baseAttack = 70
+baseDefense = 72
+baseSpeed = 100
+baseSpAttack = 53
+baseSpDefense = 62
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 160
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([5, 12])
+abilities = Array[int]([278, 0, 0])
+categoryName = "Dolphin"
+speciesName = "Palafin"
+cryID = ExtResource("3_xakj3")
+natDexNum = 1352
+height = 1.3
+weight = 60.2
+description = "This Pokémon changes its appearance
+if it hears its allies calling for
+help. Palafin will never show
+anybody its moment of transformation."
+bodyColor = 1
+frontNormal = ExtResource("6_reiu1")
+frontShiny = ExtResource("7_ubu1k")
+backNormal = ExtResource("1_lyjnn")
+backShiny = ExtResource("2_auo6t")
+icon = ExtResource("8_p1dq3")
+frontPicYOffset = 7
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_ulk4m")]([SubResource("Resource_imwgg"), SubResource("Resource_h8cnj"), SubResource("Resource_j8nww"), SubResource("Resource_487c0"), SubResource("Resource_ewvy0"), SubResource("Resource_na3yi"), SubResource("Resource_y4jfq"), SubResource("Resource_4nekp"), SubResource("Resource_o4803"), SubResource("Resource_b5jay"), SubResource("Resource_3n6em"), SubResource("Resource_nrcb6"), SubResource("Resource_youit"), SubResource("Resource_4cswh"), SubResource("Resource_8lwlq"), SubResource("Resource_id4n7"), SubResource("Resource_0mby7")])
+formSpeciesIDTable = Array[int]([1352, 1353])
+formChangeTable = Array[ExtResource("5_aibh4")]([SubResource("Resource_7gre0"), SubResource("Resource_t63rh")])

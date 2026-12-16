@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bnagpkw4p3adq"]
+
+[ext_resource type="Texture2D" uid="uid://dpnfg1qt7h68s" path="res://graphics/pokemon/bagon/back.png" id="1_hqg8v"]
+[ext_resource type="Texture2D" uid="uid://yh3jghxqy20y" path="res://graphics/pokemon/bagon/back_shiny.png" id="2_64u1p"]
+[ext_resource type="AudioStream" uid="uid://cv1sqef88ib1r" path="res://sfx/se/cries/bagon.wav" id="3_eggm6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_skbll"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m1lnd"]
+[ext_resource type="Texture2D" uid="uid://bsbpdursfdffs" path="res://graphics/pokemon/bagon/front.png" id="6_dpy3s"]
+[ext_resource type="Texture2D" uid="uid://nnoy7jt4455p" path="res://graphics/pokemon/bagon/front_shiny.png" id="7_86te7"]
+[ext_resource type="Texture2D" uid="uid://tkboasq7hjc1" path="res://graphics/pokemon/bagon/icon.png" id="8_suems"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fou8p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vng2h"]
+
+[sub_resource type="Resource" id="Resource_qnxsb"]
+script = ExtResource("4_skbll")
+metodo = 1
+param = 30
+especieDestino = 372
+
+[sub_resource type="Resource" id="Resource_ejgs6"]
+script = ExtResource("9_fou8p")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_om5dk"]
+script = ExtResource("9_fou8p")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_8tv2n"]
+script = ExtResource("9_fou8p")
+nivel = 5
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_b6olb"]
+script = ExtResource("9_fou8p")
+nivel = 10
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_4xf00"]
+script = ExtResource("9_fou8p")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qmedp"]
+script = ExtResource("9_fou8p")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_wles3"]
+script = ExtResource("9_fou8p")
+nivel = 25
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_fdek0"]
+script = ExtResource("9_fou8p")
+nivel = 31
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_n155h"]
+script = ExtResource("9_fou8p")
+nivel = 35
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ji42x"]
+script = ExtResource("9_fou8p")
+nivel = 40
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ihsk8"]
+script = ExtResource("9_fou8p")
+nivel = 45
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_yjq74"]
+script = ExtResource("9_fou8p")
+nivel = 50
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_0w6qm"]
+script = ExtResource("9_fou8p")
+nivel = 55
+moveID = 38
+
+[resource]
+script = ExtResource("10_vng2h")
+id = 371
+baseHP = 45
+baseAttack = 75
+baseDefense = 60
+baseSpeed = 50
+baseSpAttack = 40
+baseSpDefense = 30
+types = Array[int]([17, 17])
+catchRate = 45
+evYieldAttack = 1
+itemRare = 439
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([69, 0, 125])
+categoryName = "Rock Head"
+speciesName = "Bagon"
+cryID = ExtResource("3_eggm6")
+natDexNum = 371
+height = 0.6
+weight = 42.1
+description = "Although it is small, this Pokémon is very
+powerful because its body is a bundle of
+muscles. It launches head-butts with its
+ironlike skull."
+bodyColor = 1
+frontNormal = ExtResource("6_dpy3s")
+frontShiny = ExtResource("7_86te7")
+backNormal = ExtResource("1_hqg8v")
+backShiny = ExtResource("2_64u1p")
+icon = ExtResource("8_suems")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_fou8p")]([SubResource("Resource_ejgs6"), SubResource("Resource_om5dk"), SubResource("Resource_8tv2n"), SubResource("Resource_b6olb"), SubResource("Resource_4xf00"), SubResource("Resource_qmedp"), SubResource("Resource_wles3"), SubResource("Resource_fdek0"), SubResource("Resource_n155h"), SubResource("Resource_ji42x"), SubResource("Resource_ihsk8"), SubResource("Resource_yjq74"), SubResource("Resource_0w6qm")])
+evolutions = Array[ExtResource("4_skbll")]([SubResource("Resource_qnxsb")])

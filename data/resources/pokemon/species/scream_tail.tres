@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1xkvq6o58xcm"]
+
+[ext_resource type="Texture2D" uid="uid://epblji8v27yc" path="res://graphics/pokemon/scream_tail/back.png" id="1_opvjr"]
+[ext_resource type="Texture2D" uid="uid://b4tcv31y53x4o" path="res://graphics/pokemon/scream_tail/back_shiny.png" id="2_hyytp"]
+[ext_resource type="AudioStream" uid="uid://drs42ehp024re" path="res://sfx/se/cries/scream_tail.wav" id="3_7gudr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_chnn5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0w7li"]
+[ext_resource type="Texture2D" uid="uid://jjikxsa6vjvo" path="res://graphics/pokemon/scream_tail/front.png" id="6_fckec"]
+[ext_resource type="Texture2D" uid="uid://c58vqsu6lu1mf" path="res://graphics/pokemon/scream_tail/front_shiny.png" id="7_mocea"]
+[ext_resource type="Texture2D" uid="uid://d30k7y83inrec" path="res://graphics/pokemon/scream_tail/icon.png" id="8_5a4cy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yihvg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6vgfx"]
+
+[sub_resource type="Resource" id="Resource_47btc"]
+script = ExtResource("9_yihvg")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_82stg"]
+script = ExtResource("9_yihvg")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_bh4oi"]
+script = ExtResource("9_yihvg")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_bdc6l"]
+script = ExtResource("9_yihvg")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_kjv5t"]
+script = ExtResource("9_yihvg")
+nivel = 7
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_7cyvc"]
+script = ExtResource("9_yihvg")
+nivel = 14
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_gvryo"]
+script = ExtResource("9_yihvg")
+nivel = 21
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_s4kv2"]
+script = ExtResource("9_yihvg")
+nivel = 28
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_p1647"]
+script = ExtResource("9_yihvg")
+nivel = 35
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_5vsaq"]
+script = ExtResource("9_yihvg")
+nivel = 42
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_bt2de"]
+script = ExtResource("9_yihvg")
+nivel = 49
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_mvbat"]
+script = ExtResource("9_yihvg")
+nivel = 56
+moveID = 660
+
+[sub_resource type="Resource" id="Resource_va6g6"]
+script = ExtResource("9_yihvg")
+nivel = 63
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_a0afx"]
+script = ExtResource("9_yihvg")
+nivel = 70
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_foqep"]
+script = ExtResource("9_yihvg")
+nivel = 77
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_nta80"]
+script = ExtResource("9_yihvg")
+nivel = 84
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_mb80d"]
+script = ExtResource("9_yihvg")
+nivel = 91
+moveID = 586
+
+[resource]
+script = ExtResource("10_6vgfx")
+id = 1377
+baseHP = 115
+baseAttack = 65
+baseDefense = 99
+baseSpeed = 111
+baseSpAttack = 65
+baseSpDefense = 115
+types = Array[int]([19, 15])
+catchRate = 50
+expYield = 285
+evYieldHP = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Scream Tail"
+cryID = ExtResource("3_7gudr")
+natDexNum = 1377
+height = 1.2
+weight = 8.0
+description = "There has been only one reported
+sighting of this Pokémon. It
+resembles a mysterious creature depicted
+in an old expedition journal."
+bodyColor = 9
+frontNormal = ExtResource("6_fckec")
+frontShiny = ExtResource("7_mocea")
+backNormal = ExtResource("1_opvjr")
+backShiny = ExtResource("2_hyytp")
+icon = ExtResource("8_5a4cy")
+frontPicYOffset = 10
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_yihvg")]([SubResource("Resource_47btc"), SubResource("Resource_82stg"), SubResource("Resource_bh4oi"), SubResource("Resource_bdc6l"), SubResource("Resource_kjv5t"), SubResource("Resource_7cyvc"), SubResource("Resource_gvryo"), SubResource("Resource_s4kv2"), SubResource("Resource_p1647"), SubResource("Resource_5vsaq"), SubResource("Resource_bt2de"), SubResource("Resource_mvbat"), SubResource("Resource_va6g6"), SubResource("Resource_a0afx"), SubResource("Resource_foqep"), SubResource("Resource_nta80"), SubResource("Resource_mb80d")])
+isParadox = true

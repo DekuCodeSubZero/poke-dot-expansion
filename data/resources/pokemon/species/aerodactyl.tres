@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2j4l5gcavgum"]
+
+[ext_resource type="Texture2D" uid="uid://c4ib6o6tket6a" path="res://graphics/pokemon/aerodactyl/back.png" id="1_k3ksl"]
+[ext_resource type="Texture2D" uid="uid://dcw0aubnlxx4f" path="res://graphics/pokemon/aerodactyl/back_shiny.png" id="2_skfse"]
+[ext_resource type="AudioStream" uid="uid://44r5t1cqngxd" path="res://sfx/se/cries/aerodactyl.wav" id="3_eyxxk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_iwm4d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_djsod"]
+[ext_resource type="Texture2D" uid="uid://betsyci1r78m0" path="res://graphics/pokemon/aerodactyl/front.png" id="6_7wiac"]
+[ext_resource type="Texture2D" uid="uid://cjhbcl0n172vk" path="res://graphics/pokemon/aerodactyl/front_shiny.png" id="7_ebx6p"]
+[ext_resource type="Texture2D" uid="uid://c8rmbga5fnog0" path="res://graphics/pokemon/aerodactyl/icon.png" id="8_x8fup"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yrtcg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0dl1h"]
+
+[sub_resource type="Resource" id="Resource_bhcoc"]
+script = ExtResource("5_djsod")
+metodo = 14
+especieDestino = 918
+item = 304
+
+[sub_resource type="Resource" id="Resource_80wds"]
+script = ExtResource("5_djsod")
+metodo = 5
+especieDestino = 142
+
+[sub_resource type="Resource" id="Resource_2qawy"]
+script = ExtResource("5_djsod")
+metodo = 7
+especieDestino = 142
+
+[sub_resource type="Resource" id="Resource_g5b5s"]
+script = ExtResource("9_yrtcg")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_y2o07"]
+script = ExtResource("9_yrtcg")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_sa0mu"]
+script = ExtResource("9_yrtcg")
+nivel = 5
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_ee4jw"]
+script = ExtResource("9_yrtcg")
+nivel = 10
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_bajin"]
+script = ExtResource("9_yrtcg")
+nivel = 15
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_tqrso"]
+script = ExtResource("9_yrtcg")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_dng41"]
+script = ExtResource("9_yrtcg")
+nivel = 25
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_u65ny"]
+script = ExtResource("9_yrtcg")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ldtbd"]
+script = ExtResource("9_yrtcg")
+nivel = 35
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_i28ml"]
+script = ExtResource("9_yrtcg")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_2al4s"]
+script = ExtResource("9_yrtcg")
+nivel = 45
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_oq0rc"]
+script = ExtResource("9_yrtcg")
+nivel = 50
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_1qaby"]
+script = ExtResource("9_yrtcg")
+nivel = 55
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_2sby3"]
+script = ExtResource("9_yrtcg")
+nivel = 60
+moveID = 416
+
+[resource]
+script = ExtResource("10_0dl1h")
+id = 142
+baseHP = 80
+baseAttack = 105
+baseDefense = 65
+baseSpeed = 130
+baseSpAttack = 60
+types = Array[int]([6, 3])
+catchRate = 45
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([69, 46, 127])
+categoryName = "Fossil"
+speciesName = "Aerodactyl"
+cryID = ExtResource("3_eyxxk")
+natDexNum = 142
+height = 1.8
+weight = 59.0
+description = "Aerodactyl is a Pokémon from the age
+of dinosaurs. It was regenerated from DNA
+extracted from amber. It is imagined to
+have been the king of the skies."
+bodyColor = 6
+frontNormal = ExtResource("6_7wiac")
+frontShiny = ExtResource("7_ebx6p")
+backNormal = ExtResource("1_k3ksl")
+backShiny = ExtResource("2_skfse")
+icon = ExtResource("8_x8fup")
+levelUpLearnset = Array[ExtResource("9_yrtcg")]([SubResource("Resource_g5b5s"), SubResource("Resource_y2o07"), SubResource("Resource_sa0mu"), SubResource("Resource_ee4jw"), SubResource("Resource_bajin"), SubResource("Resource_tqrso"), SubResource("Resource_dng41"), SubResource("Resource_u65ny"), SubResource("Resource_ldtbd"), SubResource("Resource_i28ml"), SubResource("Resource_2al4s"), SubResource("Resource_oq0rc"), SubResource("Resource_1qaby"), SubResource("Resource_2sby3")])
+formSpeciesIDTable = Array[int]([142, 918])
+formChangeTable = Array[ExtResource("5_djsod")]([SubResource("Resource_bhcoc"), SubResource("Resource_80wds"), SubResource("Resource_2qawy")])

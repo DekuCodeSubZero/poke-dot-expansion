@@ -1,0 +1,108 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sjkbbmnvuup7"]
+
+[ext_resource type="Texture2D" uid="uid://llt6gff1jjsu" path="res://graphics/pokemon/gholdengo/back.png" id="1_7f446"]
+[ext_resource type="Texture2D" uid="uid://bmpgt0gqtxsjr" path="res://graphics/pokemon/gholdengo/back_shiny.png" id="2_3qofr"]
+[ext_resource type="AudioStream" uid="uid://b8l3x16oebw5r" path="res://sfx/se/cries/gholdengo.wav" id="3_inhb6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgito"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bdwdf"]
+[ext_resource type="Texture2D" uid="uid://ketc1d7d1r43" path="res://graphics/pokemon/gholdengo/front.png" id="6_haung"]
+[ext_resource type="Texture2D" uid="uid://247witg848co" path="res://graphics/pokemon/gholdengo/front_shiny.png" id="7_bgq3m"]
+[ext_resource type="Texture2D" uid="uid://b3mhf0e8l5j2g" path="res://graphics/pokemon/gholdengo/icon.png" id="8_0kop1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0sx1o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wdtke"]
+
+[sub_resource type="Resource" id="Resource_3sds1"]
+script = ExtResource("9_0sx1o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_n5chg"]
+script = ExtResource("9_0sx1o")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_1cg0y"]
+script = ExtResource("9_0sx1o")
+nivel = 7
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_cj37f"]
+script = ExtResource("9_0sx1o")
+nivel = 14
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_xy0yx"]
+script = ExtResource("9_0sx1o")
+nivel = 21
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_7p4bh"]
+script = ExtResource("9_0sx1o")
+nivel = 28
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_jnklv"]
+script = ExtResource("9_0sx1o")
+nivel = 35
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_7aoiy"]
+script = ExtResource("9_0sx1o")
+nivel = 42
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_u8pcm"]
+script = ExtResource("9_0sx1o")
+nivel = 49
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_3uesg"]
+script = ExtResource("9_0sx1o")
+nivel = 56
+moveID = 802
+
+[sub_resource type="Resource" id="Resource_ounsg"]
+script = ExtResource("9_0sx1o")
+nivel = 63
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_6kmd4"]
+script = ExtResource("9_0sx1o")
+nivel = 70
+moveID = 262
+
+[resource]
+script = ExtResource("10_wdtke")
+id = 1393
+baseHP = 87
+baseAttack = 60
+baseDefense = 95
+baseSpeed = 84
+baseSpAttack = 133
+baseSpDefense = 91
+types = Array[int]([9, 8])
+catchRate = 45
+expYield = 275
+evYieldSpAttack = 2
+genderRatio = 255
+eggCycles = 50
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([283, 0, 0])
+categoryName = "Coin Entity"
+speciesName = "Gholdengo"
+cryID = ExtResource("3_inhb6")
+natDexNum = 1393
+height = 1.2
+weight = 30.0
+description = "It has a sturdy body made up of
+stacked coins. Gholdengo overwhelms
+its enemies by firing coin after coin
+at them in quick succession."
+bodyColor = 2
+frontNormal = ExtResource("6_haung")
+frontShiny = ExtResource("7_bgq3m")
+backNormal = ExtResource("1_7f446")
+backShiny = ExtResource("2_3qofr")
+icon = ExtResource("8_0kop1")
+frontPicYOffset = 1
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_0sx1o")]([SubResource("Resource_3sds1"), SubResource("Resource_n5chg"), SubResource("Resource_1cg0y"), SubResource("Resource_cj37f"), SubResource("Resource_xy0yx"), SubResource("Resource_7p4bh"), SubResource("Resource_jnklv"), SubResource("Resource_7aoiy"), SubResource("Resource_u8pcm"), SubResource("Resource_3uesg"), SubResource("Resource_ounsg"), SubResource("Resource_6kmd4")])

@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dk6nq00xd770r"]
+
+[ext_resource type="Texture2D" uid="uid://cintsf5pouqbd" path="res://graphics/pokemon/zigzagoon/back.png" id="1_qwnol"]
+[ext_resource type="Texture2D" uid="uid://0vdualrd37ks" path="res://graphics/pokemon/zigzagoon/back_shiny.png" id="2_ae4jw"]
+[ext_resource type="AudioStream" uid="uid://cvsv6nrnkttkm" path="res://sfx/se/cries/zigzagoon.wav" id="3_kkpkv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m4wam"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_67fty"]
+[ext_resource type="Texture2D" uid="uid://c68hwvncx1apv" path="res://graphics/pokemon/zigzagoon/front.png" id="6_dc8r7"]
+[ext_resource type="Texture2D" uid="uid://up77517ria1f" path="res://graphics/pokemon/zigzagoon/front_shiny.png" id="7_pegad"]
+[ext_resource type="Texture2D" uid="uid://dp8nwcirf4qky" path="res://graphics/pokemon/zigzagoon/icon.png" id="8_4yolp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_66sq7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o1qhp"]
+
+[sub_resource type="Resource" id="Resource_nlfsq"]
+script = ExtResource("4_m4wam")
+metodo = 1
+param = 20
+especieDestino = 264
+
+[sub_resource type="Resource" id="Resource_h3lt0"]
+script = ExtResource("9_66sq7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v73pf"]
+script = ExtResource("9_66sq7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_vnht5"]
+script = ExtResource("9_66sq7")
+nivel = 3
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_dfogv"]
+script = ExtResource("9_66sq7")
+nivel = 6
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_tyne5"]
+script = ExtResource("9_66sq7")
+nivel = 9
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_3jl0i"]
+script = ExtResource("9_66sq7")
+nivel = 12
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_4vftv"]
+script = ExtResource("9_66sq7")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_lb1q7"]
+script = ExtResource("9_66sq7")
+nivel = 18
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_7nn5m"]
+script = ExtResource("9_66sq7")
+nivel = 21
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_dqf27"]
+script = ExtResource("9_66sq7")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_tjrbt"]
+script = ExtResource("9_66sq7")
+nivel = 27
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_1vyk3"]
+script = ExtResource("9_66sq7")
+nivel = 30
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_24etf"]
+script = ExtResource("9_66sq7")
+nivel = 33
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_snpdd"]
+script = ExtResource("9_66sq7")
+nivel = 36
+moveID = 38
+
+[resource]
+script = ExtResource("10_o1qhp")
+id = 263
+baseHP = 38
+baseAttack = 30
+baseDefense = 41
+baseSpeed = 60
+baseSpAttack = 30
+baseSpDefense = 41
+types = Array[int]([1, 1])
+expYield = 56
+evYieldSpeed = 1
+itemCommon = 28
+itemRare = 33
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 82, 95])
+categoryName = "Tiny Raccoon"
+speciesName = "Zigzagoon"
+cryID = ExtResource("3_kkpkv")
+natDexNum = 263
+height = 0.4
+weight = 17.5
+description = "Rubbing its nose against the ground, it
+always wanders about back and forth in
+search of something. It is distinguished
+by the zigzag footprints it leaves."
+bodyColor = 5
+frontNormal = ExtResource("6_dc8r7")
+frontShiny = ExtResource("7_pegad")
+backNormal = ExtResource("1_qwnol")
+backShiny = ExtResource("2_ae4jw")
+icon = ExtResource("8_4yolp")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_66sq7")]([SubResource("Resource_h3lt0"), SubResource("Resource_v73pf"), SubResource("Resource_vnht5"), SubResource("Resource_dfogv"), SubResource("Resource_tyne5"), SubResource("Resource_3jl0i"), SubResource("Resource_4vftv"), SubResource("Resource_lb1q7"), SubResource("Resource_7nn5m"), SubResource("Resource_dqf27"), SubResource("Resource_tjrbt"), SubResource("Resource_1vyk3"), SubResource("Resource_24etf"), SubResource("Resource_snpdd")])
+evolutions = Array[ExtResource("4_m4wam")]([SubResource("Resource_nlfsq")])
+formSpeciesIDTable = Array[int]([263, 987])

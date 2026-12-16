@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bp0jwjrrt3vf1"]
+
+[ext_resource type="Texture2D" uid="uid://bdq4llnj0kewf" path="res://graphics/pokemon/corphish/back.png" id="1_0v7tp"]
+[ext_resource type="Texture2D" uid="uid://b2lw7qodf4qi2" path="res://graphics/pokemon/corphish/back_shiny.png" id="2_3cxd1"]
+[ext_resource type="AudioStream" uid="uid://2h3hjytpsa20" path="res://sfx/se/cries/corphish.wav" id="3_cf62o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aj4xt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ramo4"]
+[ext_resource type="Texture2D" uid="uid://cs6ubnobd8c61" path="res://graphics/pokemon/corphish/front.png" id="6_hgr6e"]
+[ext_resource type="Texture2D" uid="uid://dg7jgoxhdqbk7" path="res://graphics/pokemon/corphish/front_shiny.png" id="7_d3aeu"]
+[ext_resource type="Texture2D" uid="uid://1p8fl7xjbd6o" path="res://graphics/pokemon/corphish/icon.png" id="8_yhguw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tkvbr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g3rus"]
+
+[sub_resource type="Resource" id="Resource_a172i"]
+script = ExtResource("4_aj4xt")
+metodo = 1
+param = 30
+especieDestino = 342
+
+[sub_resource type="Resource" id="Resource_glkwg"]
+script = ExtResource("9_tkvbr")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xwq3r"]
+script = ExtResource("9_tkvbr")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_dp5nq"]
+script = ExtResource("9_tkvbr")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_7oon2"]
+script = ExtResource("9_tkvbr")
+nivel = 8
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_wkomy"]
+script = ExtResource("9_tkvbr")
+nivel = 12
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_jou0q"]
+script = ExtResource("9_tkvbr")
+nivel = 16
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_3trkk"]
+script = ExtResource("9_tkvbr")
+nivel = 20
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_ltyo6"]
+script = ExtResource("9_tkvbr")
+nivel = 24
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_lwqx3"]
+script = ExtResource("9_tkvbr")
+nivel = 28
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_23s4c"]
+script = ExtResource("9_tkvbr")
+nivel = 32
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_rs2l7"]
+script = ExtResource("9_tkvbr")
+nivel = 36
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_nkuop"]
+script = ExtResource("9_tkvbr")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_5l15x"]
+script = ExtResource("9_tkvbr")
+nivel = 44
+moveID = 152
+
+[sub_resource type="Resource" id="Resource_b3hyv"]
+script = ExtResource("9_tkvbr")
+nivel = 48
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_ufqn5"]
+script = ExtResource("9_tkvbr")
+nivel = 52
+moveID = 12
+
+[resource]
+script = ExtResource("10_g3rus")
+id = 341
+baseHP = 43
+baseAttack = 80
+baseDefense = 65
+baseSpeed = 35
+baseSpAttack = 50
+baseSpDefense = 35
+types = Array[int]([12, 12])
+catchRate = 205
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 2
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([52, 75, 91])
+categoryName = "Ruffian"
+speciesName = "Corphish"
+cryID = ExtResource("3_cf62o")
+natDexNum = 341
+height = 0.6
+weight = 11.5
+description = "Once it grips prey with its large pincers,
+it will never let go, no matter what.
+It is a hardy Pokémon that can thrive
+in any environment."
+frontNormal = ExtResource("6_hgr6e")
+frontShiny = ExtResource("7_d3aeu")
+backNormal = ExtResource("1_0v7tp")
+backShiny = ExtResource("2_3cxd1")
+icon = ExtResource("8_yhguw")
+levelUpLearnset = Array[ExtResource("9_tkvbr")]([SubResource("Resource_glkwg"), SubResource("Resource_xwq3r"), SubResource("Resource_dp5nq"), SubResource("Resource_7oon2"), SubResource("Resource_wkomy"), SubResource("Resource_jou0q"), SubResource("Resource_3trkk"), SubResource("Resource_ltyo6"), SubResource("Resource_lwqx3"), SubResource("Resource_23s4c"), SubResource("Resource_rs2l7"), SubResource("Resource_nkuop"), SubResource("Resource_5l15x"), SubResource("Resource_b3hyv"), SubResource("Resource_ufqn5")])
+evolutions = Array[ExtResource("4_aj4xt")]([SubResource("Resource_a172i")])

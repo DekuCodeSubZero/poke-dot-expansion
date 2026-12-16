@@ -1,0 +1,106 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://h6fqfkhjf7iw"]
+
+[ext_resource type="Texture2D" uid="uid://dasy1oylhcpe5" path="res://graphics/pokemon/lickilicky/back.png" id="1_jtuch"]
+[ext_resource type="Texture2D" uid="uid://dasekonr6wwmd" path="res://graphics/pokemon/lickilicky/back_shiny.png" id="2_gxkde"]
+[ext_resource type="AudioStream" uid="uid://ck3vas40v2ih" path="res://sfx/se/cries/lickilicky.wav" id="3_cxi8g"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cfgs7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_owm4l"]
+[ext_resource type="Texture2D" uid="uid://dc1tq1sxjek6e" path="res://graphics/pokemon/lickilicky/front.png" id="6_f074r"]
+[ext_resource type="Texture2D" uid="uid://fch2a078sej7" path="res://graphics/pokemon/lickilicky/front_shiny.png" id="7_lr7w3"]
+[ext_resource type="Texture2D" uid="uid://4len1ua0xfba" path="res://graphics/pokemon/lickilicky/icon.png" id="8_5l4b4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ioeal"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5j8u8"]
+
+[sub_resource type="Resource" id="Resource_c0srs"]
+script = ExtResource("9_ioeal")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_h0voa"]
+script = ExtResource("9_ioeal")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_x4phr"]
+script = ExtResource("9_ioeal")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_yc83o"]
+script = ExtResource("9_ioeal")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_n3aab"]
+script = ExtResource("9_ioeal")
+nivel = 18
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_g04ek"]
+script = ExtResource("9_ioeal")
+nivel = 24
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_i555v"]
+script = ExtResource("9_ioeal")
+nivel = 30
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_cnv85"]
+script = ExtResource("9_ioeal")
+nivel = 36
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_336xu"]
+script = ExtResource("9_ioeal")
+nivel = 42
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_w4uqq"]
+script = ExtResource("9_ioeal")
+nivel = 48
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_at1f8"]
+script = ExtResource("9_ioeal")
+nivel = 54
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_dvbb8"]
+script = ExtResource("9_ioeal")
+nivel = 60
+moveID = 187
+
+[resource]
+script = ExtResource("10_5j8u8")
+id = 463
+baseHP = 110
+baseAttack = 85
+baseDefense = 95
+baseSpeed = 50
+baseSpAttack = 80
+baseSpDefense = 95
+types = Array[int]([1, 1])
+catchRate = 30
+evYieldHP = 3
+itemRare = 485
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 1])
+abilities = Array[int]([20, 12, 13])
+categoryName = "Licking"
+speciesName = "Lickilicky"
+cryID = ExtResource("3_cxi8g")
+natDexNum = 463
+height = 1.7
+weight = 140.0
+description = "The long tongue is always soggy with
+slobber. The saliva contains a solvent
+that causes numbness. Getting too close
+to it will leave you soaked with drool."
+bodyColor = 9
+frontNormal = ExtResource("6_f074r")
+frontShiny = ExtResource("7_lr7w3")
+backNormal = ExtResource("1_jtuch")
+backShiny = ExtResource("2_gxkde")
+icon = ExtResource("8_5l4b4")
+frontPicYOffset = 2
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_ioeal")]([SubResource("Resource_c0srs"), SubResource("Resource_h0voa"), SubResource("Resource_x4phr"), SubResource("Resource_yc83o"), SubResource("Resource_n3aab"), SubResource("Resource_g04ek"), SubResource("Resource_i555v"), SubResource("Resource_cnv85"), SubResource("Resource_336xu"), SubResource("Resource_w4uqq"), SubResource("Resource_at1f8"), SubResource("Resource_dvbb8")])

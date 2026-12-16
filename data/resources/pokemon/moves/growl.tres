@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cf0d4hnxylqqy"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_t4nlo"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_h47f3"]
+
+[sub_resource type="Resource" id="Resource_7u1tk"]
+script = ExtResource("1_t4nlo")
+moveEffect = 16
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_h47f3")
+id = 45
+moveName = "Growl"
+description = "Growls cutely to lower the
+foes' Attack."
+effect = 2
+type = 1
+category = 3
+target = 4
+pp = 40
+zMoveValue = 11
+magicCoatAffected = true
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_t4nlo")]([SubResource("Resource_7u1tk")])

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://clqgl8n2ur2b0"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s8vfd"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_q5f1i"]
+
+[sub_resource type="Resource" id="Resource_1rwpl"]
+script = ExtResource("1_s8vfd")
+moveEffect = 16
+stageEvasion = 2
+
+[resource]
+script = ExtResource("2_q5f1i")
+id = 230
+moveName = "Sweet Scent"
+description = "Allures the foes to harshly
+lower evasiveness."
+effect = 2
+type = 1
+category = 3
+target = 4
+pp = 20
+zMoveValue = 23
+magicCoatAffected = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_s8vfd")]([SubResource("Resource_1rwpl")])

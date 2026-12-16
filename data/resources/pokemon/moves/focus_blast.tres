@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dkqsa1h337y4k"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_b0hni"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7lb08"]
+
+[sub_resource type="Resource" id="Resource_mlckn"]
+script = ExtResource("1_b0hni")
+moveEffect = 16
+chance = 10
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_7lb08")
+id = 411
+moveName = "Focus Blast"
+description = "Attacks at full power.
+May lower Sp. Def."
+type = 2
+category = 2
+power = 120
+accuracy = 70
+ballisticMove = true
+additionalEffects = Array[ExtResource("1_b0hni")]([SubResource("Resource_mlckn")])

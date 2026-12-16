@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c2t6bstd583lx"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qj6q7"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_vroau"]
+
+[sub_resource type="Resource" id="Resource_byh8b"]
+script = ExtResource("1_qj6q7")
+moveEffect = 16
+chance = 10
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_vroau")
+id = 405
+moveName = "Bug Buzz"
+description = "A damaging sound wave that
+may lower Sp. Def."
+type = 7
+category = 2
+power = 90
+pp = 10
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_qj6q7")]([SubResource("Resource_byh8b")])

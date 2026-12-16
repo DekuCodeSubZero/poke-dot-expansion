@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cxhsa7116q0n6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_qxgho"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ktg3h"]
+
+[sub_resource type="Resource" id="Resource_r351p"]
+script = ExtResource("1_qxgho")
+moveEffect = 15
+stageDef = 2
+
+[resource]
+script = ExtResource("2_ktg3h")
+id = 112
+moveName = "Barrier"
+description = "Creates a barrier that
+sharply raises Defense."
+effect = 2
+type = 15
+category = 3
+accuracy = 0
+target = 5
+pp = 20
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_qxgho")]([SubResource("Resource_r351p")])

@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b86reuxpg3r05"]
+
+[ext_resource type="Texture2D" uid="uid://dann6x8k8v1mw" path="res://graphics/pokemon/ducklett/back.png" id="1_w0ivy"]
+[ext_resource type="Texture2D" uid="uid://c6wxlx6u35roi" path="res://graphics/pokemon/ducklett/back_shiny.png" id="2_a85mn"]
+[ext_resource type="AudioStream" uid="uid://jt0q8lsw7i4s" path="res://sfx/se/cries/ducklett.wav" id="3_lumyw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ue0ow"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rvrwx"]
+[ext_resource type="Texture2D" uid="uid://bau3j2kehls5f" path="res://graphics/pokemon/ducklett/front.png" id="6_6rtn2"]
+[ext_resource type="Texture2D" uid="uid://c3ckhpp827ir2" path="res://graphics/pokemon/ducklett/front_shiny.png" id="7_6l71f"]
+[ext_resource type="Texture2D" uid="uid://c6mittjfiedw0" path="res://graphics/pokemon/ducklett/icon.png" id="8_06wk8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_drp1j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jt80d"]
+
+[sub_resource type="Resource" id="Resource_ggh2g"]
+script = ExtResource("4_ue0ow")
+metodo = 1
+param = 35
+especieDestino = 581
+
+[sub_resource type="Resource" id="Resource_ejxou"]
+script = ExtResource("9_drp1j")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_a8xqw"]
+script = ExtResource("9_drp1j")
+nivel = 6
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_wp01s"]
+script = ExtResource("9_drp1j")
+nivel = 9
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_6smya"]
+script = ExtResource("9_drp1j")
+nivel = 13
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_yx4vx"]
+script = ExtResource("9_drp1j")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_ghloh"]
+script = ExtResource("9_drp1j")
+nivel = 19
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_s1vde"]
+script = ExtResource("9_drp1j")
+nivel = 21
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_s8ixc"]
+script = ExtResource("9_drp1j")
+nivel = 24
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_qyl8h"]
+script = ExtResource("9_drp1j")
+nivel = 27
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_3d182"]
+script = ExtResource("9_drp1j")
+nivel = 30
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_s6orm"]
+script = ExtResource("9_drp1j")
+nivel = 34
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_qyuus"]
+script = ExtResource("9_drp1j")
+nivel = 37
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_j2ya8"]
+script = ExtResource("9_drp1j")
+nivel = 41
+moveID = 413
+
+[sub_resource type="Resource" id="Resource_qnilu"]
+script = ExtResource("9_drp1j")
+nivel = 46
+moveID = 542
+
+[resource]
+script = ExtResource("10_jt80d")
+id = 580
+baseHP = 62
+baseAttack = 44
+baseDefense = 50
+baseSpeed = 55
+baseSpAttack = 44
+baseSpDefense = 50
+types = Array[int]([12, 3])
+catchRate = 190
+expYield = 61
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 4])
+abilities = Array[int]([51, 145, 93])
+categoryName = "Water Bird"
+speciesName = "Ducklett"
+cryID = ExtResource("3_lumyw")
+natDexNum = 580
+height = 0.5
+weight = 5.5
+description = "These bird Pokémon are excellent divers.
+They are better at swimming than flying,
+and they happily eat their favorite food,
+peat moss, as they dive underwater."
+bodyColor = 1
+frontNormal = ExtResource("6_6rtn2")
+frontShiny = ExtResource("7_6l71f")
+backNormal = ExtResource("1_w0ivy")
+backShiny = ExtResource("2_a85mn")
+icon = ExtResource("8_06wk8")
+frontPicYOffset = 12
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_drp1j")]([SubResource("Resource_ejxou"), SubResource("Resource_a8xqw"), SubResource("Resource_wp01s"), SubResource("Resource_6smya"), SubResource("Resource_yx4vx"), SubResource("Resource_ghloh"), SubResource("Resource_s1vde"), SubResource("Resource_s8ixc"), SubResource("Resource_qyl8h"), SubResource("Resource_3d182"), SubResource("Resource_s6orm"), SubResource("Resource_qyuus"), SubResource("Resource_j2ya8"), SubResource("Resource_qnilu")])
+evolutions = Array[ExtResource("4_ue0ow")]([SubResource("Resource_ggh2g")])

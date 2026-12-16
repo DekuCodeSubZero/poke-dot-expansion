@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b1cljg0s8qabb"]
+
+[ext_resource type="Texture2D" uid="uid://byg0weskv76m0" path="res://graphics/pokemon/rellor/back.png" id="1_ksckt"]
+[ext_resource type="Texture2D" uid="uid://dabil0w2jrja8" path="res://graphics/pokemon/rellor/back_shiny.png" id="2_6ga8l"]
+[ext_resource type="AudioStream" uid="uid://bkkqqwjqbid12" path="res://sfx/se/cries/rellor.wav" id="3_cxoep"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x8wa5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k5q2o"]
+[ext_resource type="Texture2D" uid="uid://dsomfsl0u14x3" path="res://graphics/pokemon/rellor/front.png" id="6_3cv4j"]
+[ext_resource type="Texture2D" uid="uid://ddrrhrr6yxsgq" path="res://graphics/pokemon/rellor/front_shiny.png" id="7_rkcke"]
+[ext_resource type="Texture2D" uid="uid://dnwipndpeu1dh" path="res://graphics/pokemon/rellor/icon.png" id="8_l6563"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h6piu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3hhen"]
+
+[sub_resource type="Resource" id="Resource_nr80b"]
+script = ExtResource("4_x8wa5")
+metodo = 1
+especieDestino = 1342
+
+[sub_resource type="Resource" id="Resource_svr1j"]
+script = ExtResource("9_h6piu")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wfikk"]
+script = ExtResource("9_h6piu")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_mfs8m"]
+script = ExtResource("9_h6piu")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_o057s"]
+script = ExtResource("9_h6piu")
+nivel = 7
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_a0tk0"]
+script = ExtResource("9_h6piu")
+nivel = 11
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_nikk8"]
+script = ExtResource("9_h6piu")
+nivel = 15
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_w34kb"]
+script = ExtResource("9_h6piu")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_nk4bf"]
+script = ExtResource("9_h6piu")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_pgrma"]
+script = ExtResource("9_h6piu")
+nivel = 29
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_4mcpq"]
+script = ExtResource("9_h6piu")
+nivel = 35
+moveID = 642
+
+[resource]
+script = ExtResource("10_3hhen")
+id = 1341
+baseHP = 41
+baseAttack = 50
+baseDefense = 60
+baseSpeed = 30
+baseSpAttack = 31
+baseSpDefense = 58
+types = Array[int]([7, 7])
+catchRate = 190
+expYield = 54
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([14, 0, 61])
+categoryName = "Rolling"
+speciesName = "Rellor"
+cryID = ExtResource("3_cxoep")
+natDexNum = 1341
+height = 0.2
+weight = 1.0
+description = "This Pokémon creates a mud ball by
+mixing sand and dirt with psychic
+energy. It treasures its mud ball more
+than its own life."
+bodyColor = 5
+frontNormal = ExtResource("6_3cv4j")
+frontShiny = ExtResource("7_rkcke")
+backNormal = ExtResource("1_ksckt")
+backShiny = ExtResource("2_6ga8l")
+icon = ExtResource("8_l6563")
+frontPicYOffset = 17
+backPicYOffset = 11
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_h6piu")]([SubResource("Resource_svr1j"), SubResource("Resource_wfikk"), SubResource("Resource_mfs8m"), SubResource("Resource_o057s"), SubResource("Resource_a0tk0"), SubResource("Resource_nikk8"), SubResource("Resource_w34kb"), SubResource("Resource_nk4bf"), SubResource("Resource_pgrma"), SubResource("Resource_4mcpq")])
+evolutions = Array[ExtResource("4_x8wa5")]([SubResource("Resource_nr80b")])

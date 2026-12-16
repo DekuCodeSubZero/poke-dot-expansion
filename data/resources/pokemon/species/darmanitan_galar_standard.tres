@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2y64l3iab5nx"]
+
+[ext_resource type="Texture2D" uid="uid://bgdp7qj066wko" path="res://graphics/pokemon/darmanitan/galar_standard/back.png" id="1_eips7"]
+[ext_resource type="Texture2D" uid="uid://ppt1b4p76uli" path="res://graphics/pokemon/darmanitan/galar_standard/back_shiny.png" id="2_6c7j2"]
+[ext_resource type="AudioStream" uid="uid://dcj7l2jg37uq4" path="res://sfx/se/cries/darmanitan.wav" id="3_ata0x"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o10fu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vjsdl"]
+[ext_resource type="Texture2D" uid="uid://bia8kdqsal03y" path="res://graphics/pokemon/darmanitan/galar_standard/front.png" id="6_qm4ep"]
+[ext_resource type="Texture2D" uid="uid://bj4nsfmv5tlg4" path="res://graphics/pokemon/darmanitan/galar_standard/front_shiny.png" id="7_gotdj"]
+[ext_resource type="Texture2D" uid="uid://lel4a5kfxoge" path="res://graphics/pokemon/darmanitan/galar_standard/icon.png" id="8_8yi42"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wu05u"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gksb4"]
+
+[sub_resource type="Resource" id="Resource_ph6o5"]
+script = ExtResource("5_vjsdl")
+metodo = 11
+especieDestino = 990
+ability = 161
+
+[sub_resource type="Resource" id="Resource_cs2bj"]
+script = ExtResource("5_vjsdl")
+metodo = 11
+especieDestino = 1093
+ability = 161
+
+[sub_resource type="Resource" id="Resource_8muc4"]
+script = ExtResource("5_vjsdl")
+metodo = 9
+especieDestino = 990
+ability = 161
+
+[sub_resource type="Resource" id="Resource_qwnb3"]
+script = ExtResource("5_vjsdl")
+metodo = 5
+especieDestino = 990
+
+[sub_resource type="Resource" id="Resource_xo3j6"]
+script = ExtResource("5_vjsdl")
+metodo = 7
+especieDestino = 990
+
+[sub_resource type="Resource" id="Resource_1gobk"]
+script = ExtResource("9_wu05u")
+nivel = 0
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_g2s64"]
+script = ExtResource("9_wu05u")
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_wl6vd"]
+script = ExtResource("9_wu05u")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_2ks7r"]
+script = ExtResource("9_wu05u")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wc3lb"]
+script = ExtResource("9_wu05u")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_r5ywt"]
+script = ExtResource("9_wu05u")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_e7eq8"]
+script = ExtResource("9_wu05u")
+nivel = 12
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_rrm70"]
+script = ExtResource("9_wu05u")
+nivel = 16
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_n7oiu"]
+script = ExtResource("9_wu05u")
+nivel = 20
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_uucab"]
+script = ExtResource("9_wu05u")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_dqmks"]
+script = ExtResource("9_wu05u")
+nivel = 28
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_yyb2m"]
+script = ExtResource("9_wu05u")
+nivel = 32
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_nocdh"]
+script = ExtResource("9_wu05u")
+nivel = 38
+moveID = 187
+
+[sub_resource type="Resource" id="Resource_v71bx"]
+script = ExtResource("9_wu05u")
+nivel = 44
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_1mo6w"]
+script = ExtResource("9_wu05u")
+nivel = 50
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_ejo8k"]
+script = ExtResource("9_wu05u")
+nivel = 56
+moveID = 276
+
+[resource]
+script = ExtResource("10_gksb4")
+id = 990
+baseHP = 105
+baseAttack = 140
+baseDefense = 55
+baseSpeed = 95
+baseSpAttack = 30
+baseSpDefense = 55
+types = Array[int]([16, 16])
+catchRate = 60
+expYield = 168
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([255, 0, 161])
+categoryName = "Zen Charm"
+speciesName = "Darmanitan"
+cryID = ExtResource("3_ata0x")
+natDexNum = 555
+height = 1.7
+weight = 120.0
+description = "On days when blizzards blow
+through, it comes down to where people
+live. It stashes food in the snowball on
+its head, taking it home for later."
+bodyColor = 8
+frontNormal = ExtResource("6_qm4ep")
+frontShiny = ExtResource("7_gotdj")
+backNormal = ExtResource("1_eips7")
+backShiny = ExtResource("2_6c7j2")
+icon = ExtResource("8_8yi42")
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_wu05u")]([SubResource("Resource_1gobk"), SubResource("Resource_g2s64"), SubResource("Resource_wl6vd"), SubResource("Resource_2ks7r"), SubResource("Resource_wc3lb"), SubResource("Resource_r5ywt"), SubResource("Resource_e7eq8"), SubResource("Resource_rrm70"), SubResource("Resource_n7oiu"), SubResource("Resource_uucab"), SubResource("Resource_dqmks"), SubResource("Resource_yyb2m"), SubResource("Resource_nocdh"), SubResource("Resource_v71bx"), SubResource("Resource_1mo6w"), SubResource("Resource_ejo8k")])
+formSpeciesIDTable = Array[int]([555, 1092, 990, 1093])
+formChangeTable = Array[ExtResource("5_vjsdl")]([SubResource("Resource_ph6o5"), SubResource("Resource_cs2bj"), SubResource("Resource_8muc4"), SubResource("Resource_qwnb3"), SubResource("Resource_xo3j6")])
+isGalarianForm = true

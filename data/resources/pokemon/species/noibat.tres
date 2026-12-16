@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bv6yxr046j1xs"]
+
+[ext_resource type="Texture2D" uid="uid://bvu0jnrcnui6s" path="res://graphics/pokemon/noibat/back.png" id="1_4jw37"]
+[ext_resource type="Texture2D" uid="uid://7ne3vtne2pvo" path="res://graphics/pokemon/noibat/back_shiny.png" id="2_rwxin"]
+[ext_resource type="AudioStream" uid="uid://ti87w02ft5p4" path="res://sfx/se/cries/noibat.wav" id="3_pqnik"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dyqe6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oek4o"]
+[ext_resource type="Texture2D" uid="uid://l2578cyttelt" path="res://graphics/pokemon/noibat/front.png" id="6_3sq7v"]
+[ext_resource type="Texture2D" uid="uid://bhqbjbpgr3x33" path="res://graphics/pokemon/noibat/front_shiny.png" id="7_nafxq"]
+[ext_resource type="Texture2D" uid="uid://cl02lfd37um54" path="res://graphics/pokemon/noibat/icon.png" id="8_wdrnk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b7mwf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fpopc"]
+
+[sub_resource type="Resource" id="Resource_1t4hu"]
+script = ExtResource("4_dyqe6")
+metodo = 1
+param = 48
+especieDestino = 715
+
+[sub_resource type="Resource" id="Resource_8mbej"]
+script = ExtResource("9_b7mwf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_r4eft"]
+script = ExtResource("9_b7mwf")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_xx43k"]
+script = ExtResource("9_b7mwf")
+nivel = 4
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_pmdct"]
+script = ExtResource("9_b7mwf")
+nivel = 8
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_0f2ct"]
+script = ExtResource("9_b7mwf")
+nivel = 12
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_8kcmc"]
+script = ExtResource("9_b7mwf")
+nivel = 16
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_2q55y"]
+script = ExtResource("9_b7mwf")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_k4b7d"]
+script = ExtResource("9_b7mwf")
+nivel = 24
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_3ec6d"]
+script = ExtResource("9_b7mwf")
+nivel = 28
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_0nsjy"]
+script = ExtResource("9_b7mwf")
+nivel = 32
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_plki2"]
+script = ExtResource("9_b7mwf")
+nivel = 36
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_c3sa0"]
+script = ExtResource("9_b7mwf")
+nivel = 40
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_jg5e5"]
+script = ExtResource("9_b7mwf")
+nivel = 44
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_sgye2"]
+script = ExtResource("9_b7mwf")
+nivel = 49
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_cvw5y"]
+script = ExtResource("9_b7mwf")
+nivel = 52
+moveID = 542
+
+[resource]
+script = ExtResource("10_fpopc")
+id = 714
+baseHP = 40
+baseAttack = 30
+baseDefense = 35
+baseSpeed = 55
+baseSpAttack = 45
+baseSpDefense = 40
+types = Array[int]([3, 17])
+catchRate = 190
+expYield = 49
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([119, 151, 140])
+categoryName = "Sound Wave"
+speciesName = "Noibat"
+cryID = ExtResource("3_pqnik")
+natDexNum = 714
+height = 0.5
+weight = 8.0
+description = "They live in pitch-black caves. Even a
+robust wrestler will become dizzy and
+unable to stand when exposed to its
+200,000-hertz ultrasonic waves."
+bodyColor = 6
+frontNormal = ExtResource("6_3sq7v")
+frontShiny = ExtResource("7_nafxq")
+backNormal = ExtResource("1_4jw37")
+backShiny = ExtResource("2_rwxin")
+icon = ExtResource("8_wdrnk")
+frontPicYOffset = 8
+backPicYOffset = 7
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_b7mwf")]([SubResource("Resource_8mbej"), SubResource("Resource_r4eft"), SubResource("Resource_xx43k"), SubResource("Resource_pmdct"), SubResource("Resource_0f2ct"), SubResource("Resource_8kcmc"), SubResource("Resource_2q55y"), SubResource("Resource_k4b7d"), SubResource("Resource_3ec6d"), SubResource("Resource_0nsjy"), SubResource("Resource_plki2"), SubResource("Resource_c3sa0"), SubResource("Resource_jg5e5"), SubResource("Resource_sgye2"), SubResource("Resource_cvw5y")])
+evolutions = Array[ExtResource("4_dyqe6")]([SubResource("Resource_1t4hu")])

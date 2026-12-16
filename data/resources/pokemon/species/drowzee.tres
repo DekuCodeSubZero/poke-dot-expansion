@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6xc3xeqtn26t"]
+
+[ext_resource type="Texture2D" uid="uid://yu1vbkeqfrtp" path="res://graphics/pokemon/drowzee/back.png" id="1_nfm3e"]
+[ext_resource type="Texture2D" uid="uid://c23vjf7e56x5f" path="res://graphics/pokemon/drowzee/back_shiny.png" id="2_6mh87"]
+[ext_resource type="AudioStream" uid="uid://bd5pnsghl12rb" path="res://sfx/se/cries/drowzee.wav" id="3_wjf7i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yunxf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fkgcp"]
+[ext_resource type="Texture2D" uid="uid://cc14aowcu1dtx" path="res://graphics/pokemon/drowzee/front.png" id="6_65glw"]
+[ext_resource type="Texture2D" uid="uid://cqornidgaf8ck" path="res://graphics/pokemon/drowzee/front_shiny.png" id="7_6c1h2"]
+[ext_resource type="Texture2D" uid="uid://vt07oj0oigye" path="res://graphics/pokemon/drowzee/icon.png" id="8_4ljqt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hwnjx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lif0d"]
+
+[sub_resource type="Resource" id="Resource_e2gn4"]
+script = ExtResource("4_yunxf")
+metodo = 1
+param = 26
+especieDestino = 97
+
+[sub_resource type="Resource" id="Resource_8g1xr"]
+script = ExtResource("9_hwnjx")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_qf5yi"]
+script = ExtResource("9_hwnjx")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_3715a"]
+script = ExtResource("9_hwnjx")
+nivel = 5
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_qyesa"]
+script = ExtResource("9_hwnjx")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_gkk7g"]
+script = ExtResource("9_hwnjx")
+nivel = 13
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_hvmky"]
+script = ExtResource("9_hwnjx")
+nivel = 17
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_n86to"]
+script = ExtResource("9_hwnjx")
+nivel = 21
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_1laq0"]
+script = ExtResource("9_hwnjx")
+nivel = 25
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_m42lu"]
+script = ExtResource("9_hwnjx")
+nivel = 29
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_a43il"]
+script = ExtResource("9_hwnjx")
+nivel = 33
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_lyajq"]
+script = ExtResource("9_hwnjx")
+nivel = 37
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_xxpwr"]
+script = ExtResource("9_hwnjx")
+nivel = 41
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_e8u41"]
+script = ExtResource("9_hwnjx")
+nivel = 45
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_hc18l"]
+script = ExtResource("9_hwnjx")
+nivel = 49
+moveID = 248
+
+[resource]
+script = ExtResource("10_lif0d")
+id = 96
+baseHP = 60
+baseAttack = 48
+baseDefense = 45
+baseSpeed = 42
+baseSpDefense = 90
+types = Array[int]([15, 15])
+catchRate = 190
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([15, 108, 39])
+categoryName = "Hypnosis"
+speciesName = "Drowzee"
+cryID = ExtResource("3_wjf7i")
+natDexNum = 96
+height = 1.0
+weight = 32.4
+description = "If your nose becomes itchy while you are
+sleeping, it's a sure sign that a Drowzee is
+standing above your pillow and trying to
+eat your dream through your nostrils."
+bodyColor = 2
+frontNormal = ExtResource("6_65glw")
+frontShiny = ExtResource("7_6c1h2")
+backNormal = ExtResource("1_nfm3e")
+backShiny = ExtResource("2_6mh87")
+icon = ExtResource("8_4ljqt")
+frontPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_hwnjx")]([SubResource("Resource_8g1xr"), SubResource("Resource_qf5yi"), SubResource("Resource_3715a"), SubResource("Resource_qyesa"), SubResource("Resource_gkk7g"), SubResource("Resource_hvmky"), SubResource("Resource_n86to"), SubResource("Resource_1laq0"), SubResource("Resource_m42lu"), SubResource("Resource_a43il"), SubResource("Resource_lyajq"), SubResource("Resource_xxpwr"), SubResource("Resource_e8u41"), SubResource("Resource_hc18l")])
+evolutions = Array[ExtResource("4_yunxf")]([SubResource("Resource_e2gn4")])

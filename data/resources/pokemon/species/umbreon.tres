@@ -1,0 +1,156 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c24q0iha1v5c5"]
+
+[ext_resource type="Texture2D" uid="uid://bwf5embw2baey" path="res://graphics/pokemon/umbreon/back.png" id="1_rn68x"]
+[ext_resource type="Texture2D" uid="uid://owbj43mwo0os" path="res://graphics/pokemon/umbreon/back_shiny.png" id="2_66a80"]
+[ext_resource type="AudioStream" uid="uid://dp3vr484yobk" path="res://sfx/se/cries/umbreon.wav" id="3_f7kpq"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5f82t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rjw4j"]
+[ext_resource type="Texture2D" uid="uid://bjrt8ep2n7fn4" path="res://graphics/pokemon/umbreon/front.png" id="6_1ryi8"]
+[ext_resource type="Texture2D" uid="uid://ch6v866jo7g8l" path="res://graphics/pokemon/umbreon/front_shiny.png" id="7_j8qau"]
+[ext_resource type="Texture2D" uid="uid://cr327147ao1sm" path="res://graphics/pokemon/umbreon/icon.png" id="8_2j0dk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nhhyo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_foefc"]
+
+[sub_resource type="Resource" id="Resource_4ses4"]
+script = ExtResource("9_nhhyo")
+nivel = 0
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_3jfy2"]
+script = ExtResource("9_nhhyo")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_5kn73"]
+script = ExtResource("9_nhhyo")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_2hpb5"]
+script = ExtResource("9_nhhyo")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_pwbty"]
+script = ExtResource("9_nhhyo")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_od8vh"]
+script = ExtResource("9_nhhyo")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_d8xli"]
+script = ExtResource("9_nhhyo")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_mfedd"]
+script = ExtResource("9_nhhyo")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_e8fcw"]
+script = ExtResource("9_nhhyo")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_qrrej"]
+script = ExtResource("9_nhhyo")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_ksr4m"]
+script = ExtResource("9_nhhyo")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_cn5f2"]
+script = ExtResource("9_nhhyo")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_vaqgw"]
+script = ExtResource("9_nhhyo")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_a7pex"]
+script = ExtResource("9_nhhyo")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_vx24n"]
+script = ExtResource("9_nhhyo")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_n4ubd"]
+script = ExtResource("9_nhhyo")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_53kj7"]
+script = ExtResource("9_nhhyo")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_arqjv"]
+script = ExtResource("9_nhhyo")
+nivel = 25
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_ghjhe"]
+script = ExtResource("9_nhhyo")
+nivel = 30
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_dmu5w"]
+script = ExtResource("9_nhhyo")
+nivel = 35
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_0b833"]
+script = ExtResource("9_nhhyo")
+nivel = 40
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_ej1pe"]
+script = ExtResource("9_nhhyo")
+nivel = 45
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_v4bab"]
+script = ExtResource("9_nhhyo")
+nivel = 50
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_smiap"]
+script = ExtResource("9_nhhyo")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_foefc")
+id = 197
+baseHP = 95
+baseAttack = 65
+baseDefense = 110
+baseSpeed = 65
+baseSpAttack = 60
+baseSpDefense = 130
+types = Array[int]([18, 18])
+catchRate = 45
+evYieldSpDefense = 2
+genderRatio = 31
+eggCycles = 35
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([28, 28, 39])
+categoryName = "Moonlight"
+speciesName = "Umbreon"
+cryID = ExtResource("3_f7kpq")
+natDexNum = 197
+height = 1.0
+weight = 27.0
+description = "Umbreon evolved from exposure to the
+moon's energy pulses. It lurks in darkness
+and waits for its foes to move. The rings
+on its body glow when it leaps to attack."
+bodyColor = 4
+frontNormal = ExtResource("6_1ryi8")
+frontShiny = ExtResource("7_j8qau")
+backNormal = ExtResource("1_rn68x")
+backShiny = ExtResource("2_66a80")
+icon = ExtResource("8_2j0dk")
+levelUpLearnset = Array[ExtResource("9_nhhyo")]([SubResource("Resource_4ses4"), SubResource("Resource_3jfy2"), SubResource("Resource_5kn73"), SubResource("Resource_2hpb5"), SubResource("Resource_pwbty"), SubResource("Resource_od8vh"), SubResource("Resource_d8xli"), SubResource("Resource_mfedd"), SubResource("Resource_e8fcw"), SubResource("Resource_qrrej"), SubResource("Resource_ksr4m"), SubResource("Resource_cn5f2"), SubResource("Resource_vaqgw"), SubResource("Resource_a7pex"), SubResource("Resource_vx24n"), SubResource("Resource_n4ubd"), SubResource("Resource_53kj7"), SubResource("Resource_arqjv"), SubResource("Resource_ghjhe"), SubResource("Resource_dmu5w"), SubResource("Resource_0b833"), SubResource("Resource_ej1pe"), SubResource("Resource_v4bab"), SubResource("Resource_smiap")])

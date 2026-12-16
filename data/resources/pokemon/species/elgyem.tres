@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjrnkuu8tb21p"]
+
+[ext_resource type="Texture2D" uid="uid://csn4h1bdn5k17" path="res://graphics/pokemon/elgyem/back.png" id="1_s15u4"]
+[ext_resource type="Texture2D" uid="uid://5ktej4hpm4gx" path="res://graphics/pokemon/elgyem/back_shiny.png" id="2_kt6oq"]
+[ext_resource type="AudioStream" uid="uid://m47etfowv7ru" path="res://sfx/se/cries/elgyem.wav" id="3_x3i4q"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fxn2s"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6g57k"]
+[ext_resource type="Texture2D" uid="uid://bumrx5r7xhd7y" path="res://graphics/pokemon/elgyem/front.png" id="6_yb3bc"]
+[ext_resource type="Texture2D" uid="uid://1mbhsp8fkku3" path="res://graphics/pokemon/elgyem/front_shiny.png" id="7_680q2"]
+[ext_resource type="Texture2D" uid="uid://bigjhvem34qw1" path="res://graphics/pokemon/elgyem/icon.png" id="8_1uevf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0vbfk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oqn8i"]
+
+[sub_resource type="Resource" id="Resource_5vbe5"]
+script = ExtResource("4_fxn2s")
+metodo = 1
+param = 42
+especieDestino = 606
+
+[sub_resource type="Resource" id="Resource_0hqp5"]
+script = ExtResource("9_0vbfk")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_ybc21"]
+script = ExtResource("9_0vbfk")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_rb61y"]
+script = ExtResource("9_0vbfk")
+nivel = 6
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_tw6cd"]
+script = ExtResource("9_0vbfk")
+nivel = 12
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_73igm"]
+script = ExtResource("9_0vbfk")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ejjf0"]
+script = ExtResource("9_0vbfk")
+nivel = 24
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_w52uh"]
+script = ExtResource("9_0vbfk")
+nivel = 24
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_tsru0"]
+script = ExtResource("9_0vbfk")
+nivel = 30
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_xs63e"]
+script = ExtResource("9_0vbfk")
+nivel = 36
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_ntd14"]
+script = ExtResource("9_0vbfk")
+nivel = 43
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_r5inj"]
+script = ExtResource("9_0vbfk")
+nivel = 48
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_jxji8"]
+script = ExtResource("9_0vbfk")
+nivel = 54
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_pvbad"]
+script = ExtResource("9_0vbfk")
+nivel = 60
+moveID = 94
+
+[resource]
+script = ExtResource("10_oqn8i")
+id = 605
+baseHP = 55
+baseAttack = 55
+baseDefense = 55
+baseSpeed = 30
+baseSpAttack = 85
+baseSpDefense = 55
+types = Array[int]([15, 15])
+expYield = 67
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([140, 28, 148])
+categoryName = "Cerebral"
+speciesName = "Elgyem"
+cryID = ExtResource("3_x3i4q")
+natDexNum = 605
+height = 0.5
+weight = 9.0
+description = "It psychically squeezes the brain of
+its foe, causing unendurable headaches.
+Rumors of its origin are linked to a UFO
+crash site in the desert 50 years ago."
+bodyColor = 1
+frontNormal = ExtResource("6_yb3bc")
+frontShiny = ExtResource("7_680q2")
+backNormal = ExtResource("1_s15u4")
+backShiny = ExtResource("2_kt6oq")
+icon = ExtResource("8_1uevf")
+frontPicYOffset = 11
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_0vbfk")]([SubResource("Resource_0hqp5"), SubResource("Resource_ybc21"), SubResource("Resource_rb61y"), SubResource("Resource_tw6cd"), SubResource("Resource_73igm"), SubResource("Resource_ejjf0"), SubResource("Resource_w52uh"), SubResource("Resource_tsru0"), SubResource("Resource_xs63e"), SubResource("Resource_ntd14"), SubResource("Resource_r5inj"), SubResource("Resource_jxji8"), SubResource("Resource_pvbad")])
+evolutions = Array[ExtResource("4_fxn2s")]([SubResource("Resource_5vbe5")])

@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://jtgu25hohkmp"]
+
+[ext_resource type="Texture2D" uid="uid://e4sfoog21qt7" path="res://graphics/pokemon/trapinch/back.png" id="1_npwuh"]
+[ext_resource type="Texture2D" uid="uid://cdjcrfpearfu7" path="res://graphics/pokemon/trapinch/back_shiny.png" id="2_f2ufl"]
+[ext_resource type="AudioStream" uid="uid://c0nasdpk3tldf" path="res://sfx/se/cries/trapinch.wav" id="3_oegc8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6e18x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l7xgk"]
+[ext_resource type="Texture2D" uid="uid://bp5bq18fppi8c" path="res://graphics/pokemon/trapinch/front.png" id="6_kasvb"]
+[ext_resource type="Texture2D" uid="uid://cg1o6pobkm8p4" path="res://graphics/pokemon/trapinch/front_shiny.png" id="7_rjh0e"]
+[ext_resource type="Texture2D" uid="uid://dmplu26qdxdic" path="res://graphics/pokemon/trapinch/icon.png" id="8_oll7i"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fym2b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_62dlg"]
+
+[sub_resource type="Resource" id="Resource_p1v1r"]
+script = ExtResource("4_6e18x")
+metodo = 1
+param = 35
+especieDestino = 329
+
+[sub_resource type="Resource" id="Resource_nbt8h"]
+script = ExtResource("9_fym2b")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_6ju8r"]
+script = ExtResource("9_fym2b")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_feh6s"]
+script = ExtResource("9_fym2b")
+nivel = 8
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_3m55g"]
+script = ExtResource("9_fym2b")
+nivel = 12
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_vcbop"]
+script = ExtResource("9_fym2b")
+nivel = 16
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_a3ybi"]
+script = ExtResource("9_fym2b")
+nivel = 20
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_nh4jl"]
+script = ExtResource("9_fym2b")
+nivel = 24
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_atoeb"]
+script = ExtResource("9_fym2b")
+nivel = 28
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_p3gt4"]
+script = ExtResource("9_fym2b")
+nivel = 32
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_7ebmx"]
+script = ExtResource("9_fym2b")
+nivel = 36
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_ywwlt"]
+script = ExtResource("9_fym2b")
+nivel = 40
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_0kh3i"]
+script = ExtResource("9_fym2b")
+nivel = 44
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_gtiru"]
+script = ExtResource("9_fym2b")
+nivel = 48
+moveID = 90
+
+[resource]
+script = ExtResource("10_62dlg")
+id = 328
+baseHP = 45
+baseAttack = 100
+baseDefense = 45
+baseSpeed = 10
+baseSpAttack = 45
+baseSpDefense = 45
+types = Array[int]([5, 5])
+evYieldAttack = 1
+itemRare = 433
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([0, 0])
+abilities = Array[int]([52, 71, 125])
+categoryName = "Ant Pit"
+speciesName = "Trapinch"
+cryID = ExtResource("3_oegc8")
+natDexNum = 328
+height = 0.7
+weight = 15.0
+description = "Its big jaws crunch through boulders.
+Because its head is so big, it has a hard
+time getting back upright if it tips over
+onto its back."
+bodyColor = 5
+frontNormal = ExtResource("6_kasvb")
+frontShiny = ExtResource("7_rjh0e")
+backNormal = ExtResource("1_npwuh")
+backShiny = ExtResource("2_f2ufl")
+icon = ExtResource("8_oll7i")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_fym2b")]([SubResource("Resource_nbt8h"), SubResource("Resource_6ju8r"), SubResource("Resource_feh6s"), SubResource("Resource_3m55g"), SubResource("Resource_vcbop"), SubResource("Resource_a3ybi"), SubResource("Resource_nh4jl"), SubResource("Resource_atoeb"), SubResource("Resource_p3gt4"), SubResource("Resource_7ebmx"), SubResource("Resource_ywwlt"), SubResource("Resource_0kh3i"), SubResource("Resource_gtiru")])
+evolutions = Array[ExtResource("4_6e18x")]([SubResource("Resource_p1v1r")])

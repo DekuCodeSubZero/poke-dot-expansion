@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://1heehc8374hj"]
+
+[ext_resource type="Texture2D" uid="uid://cixklbb0i0w46" path="res://graphics/pokemon/porygon/back.png" id="1_oqpfw"]
+[ext_resource type="Texture2D" uid="uid://ceh6xd8hfhkv0" path="res://graphics/pokemon/porygon/back_shiny.png" id="2_erlek"]
+[ext_resource type="AudioStream" uid="uid://ckchmtstuvk5p" path="res://sfx/se/cries/porygon.wav" id="3_x1gv3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ny5u8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xtdso"]
+[ext_resource type="Texture2D" uid="uid://cat1dlj5jlwyn" path="res://graphics/pokemon/porygon/front.png" id="6_e6c1x"]
+[ext_resource type="Texture2D" uid="uid://bkgdyrk87tas6" path="res://graphics/pokemon/porygon/front_shiny.png" id="7_dof6q"]
+[ext_resource type="Texture2D" uid="uid://bm51kmkhkv0x7" path="res://graphics/pokemon/porygon/icon.png" id="8_yc3fp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mlrwv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0i3q3"]
+
+[sub_resource type="Resource" id="Resource_5uqie"]
+script = ExtResource("4_ny5u8")
+metodo = 2
+especieDestino = 233
+
+[sub_resource type="Resource" id="Resource_im75n"]
+script = ExtResource("4_ny5u8")
+metodo = 3
+param = 228
+especieDestino = 233
+
+[sub_resource type="Resource" id="Resource_bb8dx"]
+script = ExtResource("9_mlrwv")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0ehmy"]
+script = ExtResource("9_mlrwv")
+moveID = 160
+
+[sub_resource type="Resource" id="Resource_5adqy"]
+script = ExtResource("9_mlrwv")
+nivel = 5
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_gnnx5"]
+script = ExtResource("9_mlrwv")
+nivel = 10
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_2b2rk"]
+script = ExtResource("9_mlrwv")
+nivel = 15
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_vavsl"]
+script = ExtResource("9_mlrwv")
+nivel = 20
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_clldr"]
+script = ExtResource("9_mlrwv")
+nivel = 25
+moveID = 176
+
+[sub_resource type="Resource" id="Resource_2a7nd"]
+script = ExtResource("9_mlrwv")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_7alkx"]
+script = ExtResource("9_mlrwv")
+nivel = 35
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_rex6k"]
+script = ExtResource("9_mlrwv")
+nivel = 40
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_av0ek"]
+script = ExtResource("9_mlrwv")
+nivel = 45
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_fyp1n"]
+script = ExtResource("9_mlrwv")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_hb1vm"]
+script = ExtResource("9_mlrwv")
+nivel = 55
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_cuahl"]
+script = ExtResource("9_mlrwv")
+nivel = 60
+moveID = 192
+
+[resource]
+script = ExtResource("10_0i3q3")
+id = 137
+baseHP = 65
+baseAttack = 60
+baseDefense = 70
+baseSpeed = 40
+baseSpDefense = 75
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([36, 88, 148])
+categoryName = "Virtual"
+speciesName = "Porygon"
+cryID = ExtResource("3_x1gv3")
+natDexNum = 137
+height = 0.8
+weight = 36.5
+description = "It is capable of reverting itself entirely
+back to program data in order to enter
+cyberspace. A Porygon is copy-
+protected so it cannot be duplicated."
+bodyColor = 9
+frontNormal = ExtResource("6_e6c1x")
+frontShiny = ExtResource("7_dof6q")
+backNormal = ExtResource("1_oqpfw")
+backShiny = ExtResource("2_erlek")
+icon = ExtResource("8_yc3fp")
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_mlrwv")]([SubResource("Resource_bb8dx"), SubResource("Resource_0ehmy"), SubResource("Resource_5adqy"), SubResource("Resource_gnnx5"), SubResource("Resource_2b2rk"), SubResource("Resource_vavsl"), SubResource("Resource_clldr"), SubResource("Resource_2a7nd"), SubResource("Resource_7alkx"), SubResource("Resource_rex6k"), SubResource("Resource_av0ek"), SubResource("Resource_fyp1n"), SubResource("Resource_hb1vm"), SubResource("Resource_cuahl")])
+evolutions = Array[ExtResource("4_ny5u8")]([SubResource("Resource_5uqie"), SubResource("Resource_im75n")])

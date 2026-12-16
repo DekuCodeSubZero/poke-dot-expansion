@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dj0257xg3gq73"]
+
+[ext_resource type="Texture2D" uid="uid://dgjwxfhblq3up" path="res://graphics/pokemon/samurott/back.png" id="1_nxynv"]
+[ext_resource type="Texture2D" uid="uid://b1l88s8auhpyj" path="res://graphics/pokemon/samurott/back_shiny.png" id="2_ljxaf"]
+[ext_resource type="AudioStream" uid="uid://cf2p17u8h4f7v" path="res://sfx/se/cries/samurott.wav" id="3_n2xcp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s60pe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r74db"]
+[ext_resource type="Texture2D" uid="uid://v8np4req66fi" path="res://graphics/pokemon/samurott/front.png" id="6_lvvm2"]
+[ext_resource type="Texture2D" uid="uid://cl17ac7p2fkuv" path="res://graphics/pokemon/samurott/front_shiny.png" id="7_ivlev"]
+[ext_resource type="Texture2D" uid="uid://hdl3mqrm4nrj" path="res://graphics/pokemon/samurott/icon.png" id="8_my11r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fmc4l"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_p54di"]
+
+[sub_resource type="Resource" id="Resource_ehxce"]
+script = ExtResource("9_fmc4l")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_s85jp"]
+script = ExtResource("9_fmc4l")
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_vsgua"]
+script = ExtResource("9_fmc4l")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_burqq"]
+script = ExtResource("9_fmc4l")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ofejr"]
+script = ExtResource("9_fmc4l")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7v6dk"]
+script = ExtResource("9_fmc4l")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_hvwtl"]
+script = ExtResource("9_fmc4l")
+nivel = 13
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_tafud"]
+script = ExtResource("9_fmc4l")
+nivel = 18
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_8e5v3"]
+script = ExtResource("9_fmc4l")
+nivel = 21
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_cyv5m"]
+script = ExtResource("9_fmc4l")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_jf2ed"]
+script = ExtResource("9_fmc4l")
+nivel = 29
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_eifr2"]
+script = ExtResource("9_fmc4l")
+nivel = 34
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_ff3xl"]
+script = ExtResource("9_fmc4l")
+nivel = 39
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_7jrpq"]
+script = ExtResource("9_fmc4l")
+nivel = 46
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_350gl"]
+script = ExtResource("9_fmc4l")
+nivel = 51
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_mqk6p"]
+script = ExtResource("9_fmc4l")
+nivel = 58
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_651ph"]
+script = ExtResource("9_fmc4l")
+nivel = 63
+moveID = 56
+
+[resource]
+script = ExtResource("10_p54di")
+id = 503
+baseHP = 95
+baseAttack = 100
+baseDefense = 85
+baseSpeed = 70
+baseSpAttack = 108
+baseSpDefense = 70
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldSpAttack = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([67, 0, 75])
+categoryName = "Formidable"
+speciesName = "Samurott"
+cryID = ExtResource("3_n2xcp")
+natDexNum = 503
+height = 1.5
+weight = 94.6
+description = "One swing of the seamitars attached
+to its armor can fell an opponent.
+A simple glare from one of them is
+enough to intimidate most enemies."
+bodyColor = 1
+frontNormal = ExtResource("6_lvvm2")
+frontShiny = ExtResource("7_ivlev")
+backNormal = ExtResource("1_nxynv")
+backShiny = ExtResource("2_ljxaf")
+icon = ExtResource("8_my11r")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_fmc4l")]([SubResource("Resource_ehxce"), SubResource("Resource_s85jp"), SubResource("Resource_vsgua"), SubResource("Resource_burqq"), SubResource("Resource_ofejr"), SubResource("Resource_7v6dk"), SubResource("Resource_hvwtl"), SubResource("Resource_tafud"), SubResource("Resource_8e5v3"), SubResource("Resource_cyv5m"), SubResource("Resource_jf2ed"), SubResource("Resource_eifr2"), SubResource("Resource_ff3xl"), SubResource("Resource_7jrpq"), SubResource("Resource_350gl"), SubResource("Resource_mqk6p"), SubResource("Resource_651ph")])
+formSpeciesIDTable = Array[int]([503, 1000])

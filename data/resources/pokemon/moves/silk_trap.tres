@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bn1w4qam8bi5h"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hccjw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7c7xa"]
+
+[sub_resource type="Resource" id="Resource_s8pqi"]
+script = ExtResource("1_hccjw")
+moveEffect = 46
+
+[resource]
+script = ExtResource("2_7c7xa")
+id = 780
+moveName = "Silk Trap"
+description = "Protects itself, lowering
+Speed on contact."
+effect = 59
+type = 7
+category = 3
+accuracy = 0
+target = 5
+pp = 10
+priority = 4
+ignoresProtect = true
+mirrorMoveBanned = true
+metronomeBanned = true
+protectMethod = 7
+additionalEffects = Array[ExtResource("1_hccjw")]([SubResource("Resource_s8pqi")])

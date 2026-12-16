@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsdrbkviil5th"]
+
+[ext_resource type="Texture2D" uid="uid://bqmldggut553v" path="res://graphics/pokemon/dragonair/back.png" id="1_iut8o"]
+[ext_resource type="Texture2D" uid="uid://cvm8u68we6u0q" path="res://graphics/pokemon/dragonair/back_shiny.png" id="2_srb8o"]
+[ext_resource type="AudioStream" uid="uid://i775e4st8fq" path="res://sfx/se/cries/dragonair.wav" id="3_f8mik"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r2mun"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uguyu"]
+[ext_resource type="Texture2D" uid="uid://bmkp4qp4tpdcb" path="res://graphics/pokemon/dragonair/front.png" id="6_m4o6k"]
+[ext_resource type="Texture2D" uid="uid://y5h77kkq1suw" path="res://graphics/pokemon/dragonair/front_shiny.png" id="7_25gi1"]
+[ext_resource type="Texture2D" uid="uid://ofbgvt3j8lvv" path="res://graphics/pokemon/dragonair/icon.png" id="8_usdqx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r8cfy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2v4os"]
+
+[sub_resource type="Resource" id="Resource_jd1e6"]
+script = ExtResource("4_r2mun")
+metodo = 1
+param = 55
+especieDestino = 149
+
+[sub_resource type="Resource" id="Resource_m11e2"]
+script = ExtResource("9_r8cfy")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_xmvi7"]
+script = ExtResource("9_r8cfy")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vyunk"]
+script = ExtResource("9_r8cfy")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_43gqs"]
+script = ExtResource("9_r8cfy")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_xw15l"]
+script = ExtResource("9_r8cfy")
+nivel = 15
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_3hs5b"]
+script = ExtResource("9_r8cfy")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_4rvs1"]
+script = ExtResource("9_r8cfy")
+nivel = 25
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_6f2nf"]
+script = ExtResource("9_r8cfy")
+nivel = 33
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_xhlk1"]
+script = ExtResource("9_r8cfy")
+nivel = 39
+moveID = 407
+
+[sub_resource type="Resource" id="Resource_0ck2p"]
+script = ExtResource("9_r8cfy")
+nivel = 46
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_nay7s"]
+script = ExtResource("9_r8cfy")
+nivel = 53
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_dkol1"]
+script = ExtResource("9_r8cfy")
+nivel = 60
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_4k8wh"]
+script = ExtResource("9_r8cfy")
+nivel = 67
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_p2v50"]
+script = ExtResource("9_r8cfy")
+nivel = 74
+moveID = 63
+
+[resource]
+script = ExtResource("10_2v4os")
+id = 148
+baseHP = 61
+baseAttack = 84
+baseDefense = 65
+baseSpeed = 70
+baseSpAttack = 70
+baseSpDefense = 70
+types = Array[int]([17, 17])
+catchRate = 45
+evYieldAttack = 2
+itemRare = 227
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([61, 0, 63])
+categoryName = "Dragon"
+speciesName = "Dragonair"
+cryID = ExtResource("3_f8mik")
+natDexNum = 148
+height = 4.0
+weight = 16.5
+description = "A Dragonair stores an enormous amount of
+energy inside its body. It is said to alter
+the weather around it by loosing energy
+from the crystals on its neck and tail."
+bodyColor = 1
+frontNormal = ExtResource("6_m4o6k")
+frontShiny = ExtResource("7_25gi1")
+backNormal = ExtResource("1_iut8o")
+backShiny = ExtResource("2_srb8o")
+icon = ExtResource("8_usdqx")
+levelUpLearnset = Array[ExtResource("9_r8cfy")]([SubResource("Resource_m11e2"), SubResource("Resource_xmvi7"), SubResource("Resource_vyunk"), SubResource("Resource_43gqs"), SubResource("Resource_xw15l"), SubResource("Resource_3hs5b"), SubResource("Resource_4rvs1"), SubResource("Resource_6f2nf"), SubResource("Resource_xhlk1"), SubResource("Resource_0ck2p"), SubResource("Resource_nay7s"), SubResource("Resource_dkol1"), SubResource("Resource_4k8wh"), SubResource("Resource_p2v50")])
+evolutions = Array[ExtResource("4_r2mun")]([SubResource("Resource_jd1e6")])

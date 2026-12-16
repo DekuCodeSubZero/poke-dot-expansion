@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://drh6psa5mx3"]
+
+[ext_resource type="Texture2D" uid="uid://efa68vmgmobt" path="res://graphics/pokemon/yanmega/back.png" id="1_285st"]
+[ext_resource type="Texture2D" uid="uid://qsteagvsl6np" path="res://graphics/pokemon/yanmega/back_shiny.png" id="2_72ef6"]
+[ext_resource type="AudioStream" uid="uid://dldt0ertdnvut" path="res://sfx/se/cries/yanmega.wav" id="3_keybo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cna7g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4yg7c"]
+[ext_resource type="Texture2D" uid="uid://d2xr1o3rwcib0" path="res://graphics/pokemon/yanmega/front.png" id="6_k76qe"]
+[ext_resource type="Texture2D" uid="uid://b3h8ss60v5fkp" path="res://graphics/pokemon/yanmega/front_shiny.png" id="7_yjokb"]
+[ext_resource type="Texture2D" uid="uid://c7rnur4012q1w" path="res://graphics/pokemon/yanmega/icon.png" id="8_5e26y"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4bvgg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ptjk7"]
+
+[sub_resource type="Resource" id="Resource_blhsn"]
+script = ExtResource("9_4bvgg")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_i0od0"]
+script = ExtResource("9_4bvgg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qpm5k"]
+script = ExtResource("9_4bvgg")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_de24o"]
+script = ExtResource("9_4bvgg")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_fae2k"]
+script = ExtResource("9_4bvgg")
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_t2427"]
+script = ExtResource("9_4bvgg")
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_8rf4y"]
+script = ExtResource("9_4bvgg")
+nivel = 14
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_vskcq"]
+script = ExtResource("9_4bvgg")
+nivel = 17
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_8nka0"]
+script = ExtResource("9_4bvgg")
+nivel = 22
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_lfrua"]
+script = ExtResource("9_4bvgg")
+nivel = 27
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_q13bf"]
+script = ExtResource("9_4bvgg")
+nivel = 30
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_bobpq"]
+script = ExtResource("9_4bvgg")
+nivel = 33
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_iav2w"]
+script = ExtResource("9_4bvgg")
+nivel = 38
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_2oet2"]
+script = ExtResource("9_4bvgg")
+nivel = 43
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_mmepv"]
+script = ExtResource("9_4bvgg")
+nivel = 46
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_6n2vp"]
+script = ExtResource("9_4bvgg")
+nivel = 49
+moveID = 369
+
+[resource]
+script = ExtResource("10_ptjk7")
+id = 469
+baseHP = 86
+baseAttack = 76
+baseDefense = 86
+baseSpeed = 95
+baseSpAttack = 116
+baseSpDefense = 56
+types = Array[int]([7, 3])
+catchRate = 30
+evYieldAttack = 2
+itemRare = 474
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([3, 110, 119])
+categoryName = "Ogre Darner"
+speciesName = "Yanmega"
+cryID = ExtResource("3_keybo")
+natDexNum = 469
+height = 1.9
+weight = 51.5
+description = "This six-legged Pokémon is easily capable
+of transporting an adult in flight. It is
+adept at biting apart foes while flying
+by at high speed."
+bodyColor = 3
+frontNormal = ExtResource("6_k76qe")
+frontShiny = ExtResource("7_yjokb")
+backNormal = ExtResource("1_285st")
+backShiny = ExtResource("2_72ef6")
+icon = ExtResource("8_5e26y")
+frontPicYOffset = 5
+backPicYOffset = 6
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_4bvgg")]([SubResource("Resource_blhsn"), SubResource("Resource_i0od0"), SubResource("Resource_qpm5k"), SubResource("Resource_de24o"), SubResource("Resource_fae2k"), SubResource("Resource_t2427"), SubResource("Resource_8rf4y"), SubResource("Resource_vskcq"), SubResource("Resource_8nka0"), SubResource("Resource_lfrua"), SubResource("Resource_q13bf"), SubResource("Resource_bobpq"), SubResource("Resource_iav2w"), SubResource("Resource_2oet2"), SubResource("Resource_mmepv"), SubResource("Resource_6n2vp")])

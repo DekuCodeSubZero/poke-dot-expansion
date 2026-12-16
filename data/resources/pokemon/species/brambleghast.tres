@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b0cgqcflasqix"]
+
+[ext_resource type="Texture2D" uid="uid://celep2d45513p" path="res://graphics/pokemon/brambleghast/back.png" id="1_qg384"]
+[ext_resource type="Texture2D" uid="uid://cyygwur646lr0" path="res://graphics/pokemon/brambleghast/back_shiny.png" id="2_p0bjb"]
+[ext_resource type="AudioStream" uid="uid://mfpfv3aisflu" path="res://sfx/se/cries/brambleghast.wav" id="3_28i6d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q4tir"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_407xp"]
+[ext_resource type="Texture2D" uid="uid://vwlnth53njth" path="res://graphics/pokemon/brambleghast/front.png" id="6_kidy4"]
+[ext_resource type="Texture2D" uid="uid://bmiejfskkqiky" path="res://graphics/pokemon/brambleghast/front_shiny.png" id="7_l0p54"]
+[ext_resource type="Texture2D" uid="uid://7db4uargtcoe" path="res://graphics/pokemon/brambleghast/icon.png" id="8_q57v8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bo0su"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_u8it5"]
+
+[sub_resource type="Resource" id="Resource_llxy6"]
+script = ExtResource("9_bo0su")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_55afm"]
+script = ExtResource("9_bo0su")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_6la2b"]
+script = ExtResource("9_bo0su")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_1w5nl"]
+script = ExtResource("9_bo0su")
+nivel = 5
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_ylymi"]
+script = ExtResource("9_bo0su")
+nivel = 9
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_g2ruj"]
+script = ExtResource("9_bo0su")
+nivel = 13
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_1p5r6"]
+script = ExtResource("9_bo0su")
+nivel = 17
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_mitlr"]
+script = ExtResource("9_bo0su")
+nivel = 21
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_qbcju"]
+script = ExtResource("9_bo0su")
+nivel = 25
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_kord3"]
+script = ExtResource("9_bo0su")
+nivel = 29
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_i4nul"]
+script = ExtResource("9_bo0su")
+nivel = 35
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_i22ut"]
+script = ExtResource("9_bo0su")
+nivel = 40
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_87r4k"]
+script = ExtResource("9_bo0su")
+nivel = 45
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_k4n2m"]
+script = ExtResource("9_bo0su")
+nivel = 50
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_dbnhf"]
+script = ExtResource("9_bo0su")
+nivel = 55
+moveID = 438
+
+[resource]
+script = ExtResource("10_u8it5")
+id = 1335
+baseHP = 55
+baseAttack = 115
+baseDefense = 70
+baseSpeed = 90
+baseSpAttack = 80
+baseSpDefense = 70
+types = Array[int]([13, 8])
+catchRate = 45
+expYield = 168
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([274, 0, 151])
+categoryName = "Tumbleweed"
+speciesName = "Brambleghast"
+cryID = ExtResource("3_28i6d")
+natDexNum = 1335
+height = 1.2
+weight = 6.0
+description = "It will open the branches of its
+head to envelop its prey. Once it
+absorbs all the life energy it needs, it
+expels the prey and discards it."
+bodyColor = 5
+frontNormal = ExtResource("6_kidy4")
+frontShiny = ExtResource("7_l0p54")
+backNormal = ExtResource("1_qg384")
+backShiny = ExtResource("2_p0bjb")
+icon = ExtResource("8_q57v8")
+frontPicYOffset = 7
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_bo0su")]([SubResource("Resource_llxy6"), SubResource("Resource_55afm"), SubResource("Resource_6la2b"), SubResource("Resource_1w5nl"), SubResource("Resource_ylymi"), SubResource("Resource_g2ruj"), SubResource("Resource_1p5r6"), SubResource("Resource_mitlr"), SubResource("Resource_qbcju"), SubResource("Resource_kord3"), SubResource("Resource_i4nul"), SubResource("Resource_i22ut"), SubResource("Resource_87r4k"), SubResource("Resource_k4n2m"), SubResource("Resource_dbnhf")])

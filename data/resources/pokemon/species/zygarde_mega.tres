@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwx3hshw8h4vh"]
+
+[ext_resource type="Texture2D" uid="uid://blv7ebwmb8kfb" path="res://graphics/pokemon/zygarde/mega/back.png" id="1_620jo"]
+[ext_resource type="Texture2D" uid="uid://n8u2cd1wbrtk" path="res://graphics/pokemon/zygarde/mega/back_shiny.png" id="2_v3di7"]
+[ext_resource type="AudioStream" uid="uid://djg27one50cp8" path="res://sfx/se/cries/zygarde_mega.wav" id="3_aeqkx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5j1aw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8uwi7"]
+[ext_resource type="Texture2D" uid="uid://dkeft2jb7kc7v" path="res://graphics/pokemon/zygarde/mega/front.png" id="6_pq8hm"]
+[ext_resource type="Texture2D" uid="uid://dn5a7cm3k1xl0" path="res://graphics/pokemon/zygarde/mega/front_shiny.png" id="7_d3s7f"]
+[ext_resource type="Texture2D" uid="uid://cg3ah4fc2sedr" path="res://graphics/pokemon/zygarde/mega/icon.png" id="8_ruvb1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d1x0r"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2p4vp"]
+
+[sub_resource type="Resource" id="Resource_gqbxy"]
+script = ExtResource("5_8uwi7")
+metodo = 14
+especieDestino = 1547
+item = 852
+
+[sub_resource type="Resource" id="Resource_2c78u"]
+script = ExtResource("9_d1x0r")
+moveID = 614
+
+[sub_resource type="Resource" id="Resource_t4uo4"]
+script = ExtResource("9_d1x0r")
+moveID = 615
+
+[sub_resource type="Resource" id="Resource_ovt6v"]
+script = ExtResource("9_d1x0r")
+moveID = 650
+
+[sub_resource type="Resource" id="Resource_ry0ym"]
+script = ExtResource("9_d1x0r")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_jlh28"]
+script = ExtResource("9_d1x0r")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_ja7uj"]
+script = ExtResource("9_d1x0r")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_qlelr"]
+script = ExtResource("9_d1x0r")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_h507h"]
+script = ExtResource("9_d1x0r")
+nivel = 8
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_kbicp"]
+script = ExtResource("9_d1x0r")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_f5kbn"]
+script = ExtResource("9_d1x0r")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_ryqqo"]
+script = ExtResource("9_d1x0r")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_s8578"]
+script = ExtResource("9_d1x0r")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_a8kbv"]
+script = ExtResource("9_d1x0r")
+nivel = 48
+moveID = 616
+
+[sub_resource type="Resource" id="Resource_hmi0y"]
+script = ExtResource("9_d1x0r")
+nivel = 56
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_dvghc"]
+script = ExtResource("9_d1x0r")
+nivel = 64
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_5q1bn"]
+script = ExtResource("9_d1x0r")
+nivel = 72
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_c1l0c"]
+script = ExtResource("9_d1x0r")
+nivel = 80
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_gy4kf"]
+script = ExtResource("9_d1x0r")
+nivel = 88
+moveID = 200
+
+[resource]
+script = ExtResource("10_2p4vp")
+id = 1547
+baseHP = 216
+baseAttack = 70
+baseDefense = 91
+baseSpeed = 100
+baseSpAttack = 216
+baseSpDefense = 85
+types = Array[int]([17, 5])
+catchRate = 3
+expYield = 354
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([188, 0, 0])
+categoryName = "Order"
+speciesName = "Zygarde"
+cryID = ExtResource("3_aeqkx")
+natDexNum = 718
+height = 7.7
+weight = 610.0
+description = "In response to people's emotions
+during an unprecedented crisis,
+Zygarde Mega Evolves and calms the
+situation with its unmatched power."
+bodyColor = 3
+frontNormal = ExtResource("6_pq8hm")
+frontShiny = ExtResource("7_d3s7f")
+backNormal = ExtResource("1_620jo")
+backShiny = ExtResource("2_v3di7")
+icon = ExtResource("8_ruvb1")
+backPicYOffset = 15
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_d1x0r")]([SubResource("Resource_2c78u"), SubResource("Resource_t4uo4"), SubResource("Resource_ovt6v"), SubResource("Resource_ry0ym"), SubResource("Resource_jlh28"), SubResource("Resource_ja7uj"), SubResource("Resource_qlelr"), SubResource("Resource_h507h"), SubResource("Resource_kbicp"), SubResource("Resource_f5kbn"), SubResource("Resource_ryqqo"), SubResource("Resource_s8578"), SubResource("Resource_a8kbv"), SubResource("Resource_hmi0y"), SubResource("Resource_dvghc"), SubResource("Resource_5q1bn"), SubResource("Resource_c1l0c"), SubResource("Resource_gy4kf")])
+formSpeciesIDTable = Array[int]([718, 1164, 1165, 1166, 1167, 1547])
+formChangeTable = Array[ExtResource("5_8uwi7")]([SubResource("Resource_gqbxy")])
+isRestrictedLegendary = true
+isMegaEvolution = true

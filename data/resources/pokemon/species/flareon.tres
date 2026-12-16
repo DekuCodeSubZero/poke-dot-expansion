@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dewkcko1nqmos"]
+
+[ext_resource type="Texture2D" uid="uid://bdbsd87px5xgn" path="res://graphics/pokemon/flareon/back.png" id="1_blpcg"]
+[ext_resource type="Texture2D" uid="uid://52k8nqwtg3oo" path="res://graphics/pokemon/flareon/back_shiny.png" id="2_cg276"]
+[ext_resource type="AudioStream" uid="uid://0g4dlhkv1u48" path="res://sfx/se/cries/flareon.wav" id="3_dp236"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dr80j"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7u8ag"]
+[ext_resource type="Texture2D" uid="uid://7sqmcnocfi54" path="res://graphics/pokemon/flareon/front.png" id="6_mhga8"]
+[ext_resource type="Texture2D" uid="uid://b0e100vg5xfpr" path="res://graphics/pokemon/flareon/front_shiny.png" id="7_jf02v"]
+[ext_resource type="Texture2D" uid="uid://dde7ki3ckok0n" path="res://graphics/pokemon/flareon/icon.png" id="8_3rbf7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1nwc3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_12ai8"]
+
+[sub_resource type="Resource" id="Resource_xioow"]
+script = ExtResource("9_1nwc3")
+nivel = 0
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_dg3ty"]
+script = ExtResource("9_1nwc3")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_hxujv"]
+script = ExtResource("9_1nwc3")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_cgxxu"]
+script = ExtResource("9_1nwc3")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_43d5x"]
+script = ExtResource("9_1nwc3")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_rpo7w"]
+script = ExtResource("9_1nwc3")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_wsdf4"]
+script = ExtResource("9_1nwc3")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_mlvqr"]
+script = ExtResource("9_1nwc3")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_dyeip"]
+script = ExtResource("9_1nwc3")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_jw8eu"]
+script = ExtResource("9_1nwc3")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_cpvef"]
+script = ExtResource("9_1nwc3")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_66kpc"]
+script = ExtResource("9_1nwc3")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_2aeg7"]
+script = ExtResource("9_1nwc3")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_3gfr4"]
+script = ExtResource("9_1nwc3")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_cu45n"]
+script = ExtResource("9_1nwc3")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_p3uss"]
+script = ExtResource("9_1nwc3")
+nivel = 20
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_1eu0e"]
+script = ExtResource("9_1nwc3")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_fu6a2"]
+script = ExtResource("9_1nwc3")
+nivel = 30
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_ul6ps"]
+script = ExtResource("9_1nwc3")
+nivel = 35
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_4mcrb"]
+script = ExtResource("9_1nwc3")
+nivel = 40
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_abtnv"]
+script = ExtResource("9_1nwc3")
+nivel = 45
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_g8frt"]
+script = ExtResource("9_1nwc3")
+nivel = 50
+moveID = 394
+
+[sub_resource type="Resource" id="Resource_7uh83"]
+script = ExtResource("9_1nwc3")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_12ai8")
+id = 136
+baseHP = 65
+baseAttack = 130
+baseDefense = 60
+baseSpeed = 65
+baseSpDefense = 110
+types = Array[int]([11, 11])
+catchRate = 45
+evYieldAttack = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([18, 18, 62])
+categoryName = "Flame"
+speciesName = "Flareon"
+cryID = ExtResource("3_dp236")
+natDexNum = 136
+height = 0.9
+weight = 25.0
+description = "Flareon's fluffy fur releases heat into
+the air so that its body does not get
+excessively hot. Its body temperature can
+rise to a maximum of 1,650 degrees F."
+frontNormal = ExtResource("6_mhga8")
+frontShiny = ExtResource("7_jf02v")
+backNormal = ExtResource("1_blpcg")
+backShiny = ExtResource("2_cg276")
+icon = ExtResource("8_3rbf7")
+levelUpLearnset = Array[ExtResource("9_1nwc3")]([SubResource("Resource_xioow"), SubResource("Resource_dg3ty"), SubResource("Resource_hxujv"), SubResource("Resource_cgxxu"), SubResource("Resource_43d5x"), SubResource("Resource_rpo7w"), SubResource("Resource_wsdf4"), SubResource("Resource_mlvqr"), SubResource("Resource_dyeip"), SubResource("Resource_jw8eu"), SubResource("Resource_cpvef"), SubResource("Resource_66kpc"), SubResource("Resource_2aeg7"), SubResource("Resource_3gfr4"), SubResource("Resource_cu45n"), SubResource("Resource_p3uss"), SubResource("Resource_1eu0e"), SubResource("Resource_fu6a2"), SubResource("Resource_ul6ps"), SubResource("Resource_4mcrb"), SubResource("Resource_abtnv"), SubResource("Resource_g8frt"), SubResource("Resource_7uh83")])

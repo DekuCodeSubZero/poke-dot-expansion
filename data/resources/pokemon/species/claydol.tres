@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bd1olxxu6eo35"]
+
+[ext_resource type="Texture2D" uid="uid://keg78rampfv2" path="res://graphics/pokemon/claydol/back.png" id="1_vwjky"]
+[ext_resource type="Texture2D" uid="uid://bjcr1l0gwlqqd" path="res://graphics/pokemon/claydol/back_shiny.png" id="2_nr2cd"]
+[ext_resource type="AudioStream" uid="uid://bho7vrimmg4pe" path="res://sfx/se/cries/claydol.wav" id="3_sn2mf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qasqo"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a8vm4"]
+[ext_resource type="Texture2D" uid="uid://d2k4544s38cm0" path="res://graphics/pokemon/claydol/front.png" id="6_5emn0"]
+[ext_resource type="Texture2D" uid="uid://chp16n0es6jlg" path="res://graphics/pokemon/claydol/front_shiny.png" id="7_30w4j"]
+[ext_resource type="Texture2D" uid="uid://xjblyv2mlcws" path="res://graphics/pokemon/claydol/icon.png" id="8_b1432"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kik11"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s52cn"]
+
+[sub_resource type="Resource" id="Resource_yg4ci"]
+script = ExtResource("9_kik11")
+nivel = 0
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_gmv5e"]
+script = ExtResource("9_kik11")
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_5bewd"]
+script = ExtResource("9_kik11")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_8igco"]
+script = ExtResource("9_kik11")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_iqwj4"]
+script = ExtResource("9_kik11")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_d4mu6"]
+script = ExtResource("9_kik11")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_ocmgw"]
+script = ExtResource("9_kik11")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_7eiyo"]
+script = ExtResource("9_kik11")
+nivel = 9
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_rcdeu"]
+script = ExtResource("9_kik11")
+nivel = 12
+moveID = 379
+
+[sub_resource type="Resource" id="Resource_gbl70"]
+script = ExtResource("9_kik11")
+nivel = 15
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_edvos"]
+script = ExtResource("9_kik11")
+nivel = 18
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_62gvp"]
+script = ExtResource("9_kik11")
+nivel = 21
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_blqxl"]
+script = ExtResource("9_kik11")
+nivel = 24
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_ox5x7"]
+script = ExtResource("9_kik11")
+nivel = 27
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_k53v7"]
+script = ExtResource("9_kik11")
+nivel = 30
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_cofde"]
+script = ExtResource("9_kik11")
+nivel = 33
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_utplh"]
+script = ExtResource("9_kik11")
+nivel = 38
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_xnlwl"]
+script = ExtResource("9_kik11")
+nivel = 38
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_yu4v8"]
+script = ExtResource("9_kik11")
+nivel = 43
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_bi5hr"]
+script = ExtResource("9_kik11")
+nivel = 48
+moveID = 153
+
+[resource]
+script = ExtResource("10_s52cn")
+id = 344
+baseHP = 60
+baseAttack = 70
+baseDefense = 105
+baseSpeed = 75
+baseSpAttack = 70
+baseSpDefense = 120
+types = Array[int]([5, 15])
+catchRate = 90
+evYieldSpDefense = 2
+itemRare = 478
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Clay Doll"
+speciesName = "Claydol"
+cryID = ExtResource("3_sn2mf")
+natDexNum = 344
+height = 1.5
+weight = 108.0
+description = "A Claydol sleeps while hovering in midair.
+Its arms are separate from its body.
+They are kept floating by the Pokémon's
+manipulation of psychic power."
+bodyColor = 4
+frontNormal = ExtResource("6_5emn0")
+frontShiny = ExtResource("7_30w4j")
+backNormal = ExtResource("1_vwjky")
+backShiny = ExtResource("2_nr2cd")
+icon = ExtResource("8_b1432")
+backPicYOffset = 7
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_kik11")]([SubResource("Resource_yg4ci"), SubResource("Resource_gmv5e"), SubResource("Resource_5bewd"), SubResource("Resource_8igco"), SubResource("Resource_iqwj4"), SubResource("Resource_d4mu6"), SubResource("Resource_ocmgw"), SubResource("Resource_7eiyo"), SubResource("Resource_rcdeu"), SubResource("Resource_gbl70"), SubResource("Resource_edvos"), SubResource("Resource_62gvp"), SubResource("Resource_blqxl"), SubResource("Resource_ox5x7"), SubResource("Resource_k53v7"), SubResource("Resource_cofde"), SubResource("Resource_utplh"), SubResource("Resource_xnlwl"), SubResource("Resource_yu4v8"), SubResource("Resource_bi5hr")])

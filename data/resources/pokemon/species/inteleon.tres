@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://csjgd5esm8vhs"]
+
+[ext_resource type="Texture2D" uid="uid://d2uon3ecfdgfc" path="res://graphics/pokemon/inteleon/back.png" id="1_5oj5l"]
+[ext_resource type="Texture2D" uid="uid://b8hlakdaq5stw" path="res://graphics/pokemon/inteleon/back_shiny.png" id="2_13sim"]
+[ext_resource type="AudioStream" uid="uid://dnmrt43mcc0b4" path="res://sfx/se/cries/inteleon.wav" id="3_t7oob"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_niyk5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xgdsx"]
+[ext_resource type="Texture2D" uid="uid://b8ut8eca2qs57" path="res://graphics/pokemon/inteleon/front.png" id="6_ay6w2"]
+[ext_resource type="Texture2D" uid="uid://bffpsngnsxrs1" path="res://graphics/pokemon/inteleon/front_shiny.png" id="7_71pp1"]
+[ext_resource type="Texture2D" uid="uid://cefpnh7pms0x0" path="res://graphics/pokemon/inteleon/icon.png" id="8_qdfbi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mkqas"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ya3h4"]
+
+[sub_resource type="Resource" id="Resource_qgucg"]
+script = ExtResource("5_xgdsx")
+metodo = 20
+especieDestino = 1505
+
+[sub_resource type="Resource" id="Resource_j2yp7"]
+script = ExtResource("5_xgdsx")
+metodo = 5
+especieDestino = 818
+
+[sub_resource type="Resource" id="Resource_tpugl"]
+script = ExtResource("5_xgdsx")
+metodo = 7
+especieDestino = 818
+
+[sub_resource type="Resource" id="Resource_pdbsq"]
+script = ExtResource("9_mkqas")
+nivel = 0
+moveID = 691
+
+[sub_resource type="Resource" id="Resource_p35tb"]
+script = ExtResource("9_mkqas")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_e1toh"]
+script = ExtResource("9_mkqas")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_pbxom"]
+script = ExtResource("9_mkqas")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_dfqxt"]
+script = ExtResource("9_mkqas")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xccxu"]
+script = ExtResource("9_mkqas")
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_u6r1q"]
+script = ExtResource("9_mkqas")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_v35e1"]
+script = ExtResource("9_mkqas")
+nivel = 19
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_212w3"]
+script = ExtResource("9_mkqas")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_64mve"]
+script = ExtResource("9_mkqas")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_tq0bj"]
+script = ExtResource("9_mkqas")
+nivel = 38
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_y7vpe"]
+script = ExtResource("9_mkqas")
+nivel = 46
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_led0x"]
+script = ExtResource("9_mkqas")
+nivel = 54
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_nffqr"]
+script = ExtResource("9_mkqas")
+nivel = 62
+moveID = 56
+
+[resource]
+script = ExtResource("10_ya3h4")
+id = 818
+baseHP = 70
+baseAttack = 85
+baseDefense = 65
+baseSpeed = 120
+baseSpAttack = 125
+baseSpDefense = 65
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 265
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 97])
+categoryName = "Secret Agent"
+speciesName = "Inteleon"
+cryID = ExtResource("3_t7oob")
+natDexNum = 818
+height = 1.9
+weight = 45.2
+description = "It has many hidden capabilities, such as
+fingertips that can shoot water and a
+membrane on its back that it can use to
+glide through the air."
+bodyColor = 1
+frontNormal = ExtResource("6_ay6w2")
+frontShiny = ExtResource("7_71pp1")
+backNormal = ExtResource("1_5oj5l")
+backShiny = ExtResource("2_13sim")
+icon = ExtResource("8_qdfbi")
+frontPicYOffset = 1
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_mkqas")]([SubResource("Resource_pdbsq"), SubResource("Resource_p35tb"), SubResource("Resource_e1toh"), SubResource("Resource_pbxom"), SubResource("Resource_dfqxt"), SubResource("Resource_xccxu"), SubResource("Resource_u6r1q"), SubResource("Resource_v35e1"), SubResource("Resource_212w3"), SubResource("Resource_64mve"), SubResource("Resource_tq0bj"), SubResource("Resource_y7vpe"), SubResource("Resource_led0x"), SubResource("Resource_nffqr")])
+formSpeciesIDTable = Array[int]([818, 1505])
+formChangeTable = Array[ExtResource("5_xgdsx")]([SubResource("Resource_qgucg"), SubResource("Resource_j2yp7"), SubResource("Resource_tpugl")])

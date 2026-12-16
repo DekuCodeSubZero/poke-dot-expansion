@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d2cbx20twkwua"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_fbwce"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_rkibd"]
+
+[sub_resource type="Resource" id="Resource_klul4"]
+script = ExtResource("1_fbwce")
+moveEffect = 43
+chance = 100
+selfTarget = true
+
+[resource]
+script = ExtResource("2_rkibd")
+id = 784
+moveName = "Order Up"
+description = "Raises the user's stats
+depending on Tatsugiri."
+type = 17
+power = 80
+pp = 10
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_fbwce")]([SubResource("Resource_klul4")])

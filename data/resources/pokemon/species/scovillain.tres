@@ -1,0 +1,150 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cd7jo1qtxxeui"]
+
+[ext_resource type="Texture2D" uid="uid://b0vqexuvav18f" path="res://graphics/pokemon/scovillain/back.png" id="1_nim6c"]
+[ext_resource type="Texture2D" uid="uid://b7isse0xk1ei3" path="res://graphics/pokemon/scovillain/back_shiny.png" id="2_o4mhk"]
+[ext_resource type="AudioStream" uid="uid://bitcj2dmmmfeo" path="res://sfx/se/cries/scovillain.wav" id="3_vbb3k"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_iiqxq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a33h5"]
+[ext_resource type="Texture2D" uid="uid://1tf0y78iin66" path="res://graphics/pokemon/scovillain/front.png" id="6_ngwnq"]
+[ext_resource type="Texture2D" uid="uid://dgv4palta5qnb" path="res://graphics/pokemon/scovillain/front_shiny.png" id="7_1k7c6"]
+[ext_resource type="Texture2D" uid="uid://c8rhhe7ttciwd" path="res://graphics/pokemon/scovillain/icon.png" id="8_f7tvd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hagc4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_towhl"]
+
+[sub_resource type="Resource" id="Resource_fg4o3"]
+script = ExtResource("5_a33h5")
+metodo = 14
+especieDestino = 1567
+item = 870
+
+[sub_resource type="Resource" id="Resource_76tav"]
+script = ExtResource("5_a33h5")
+metodo = 5
+especieDestino = 1340
+
+[sub_resource type="Resource" id="Resource_f1juf"]
+script = ExtResource("5_a33h5")
+metodo = 7
+especieDestino = 1340
+
+[sub_resource type="Resource" id="Resource_hcx85"]
+script = ExtResource("9_hagc4")
+nivel = 0
+moveID = 786
+
+[sub_resource type="Resource" id="Resource_wkj0w"]
+script = ExtResource("9_hagc4")
+nivel = 0
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_ycb2b"]
+script = ExtResource("9_hagc4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_okfdg"]
+script = ExtResource("9_hagc4")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_gfr3j"]
+script = ExtResource("9_hagc4")
+moveID = 633
+
+[sub_resource type="Resource" id="Resource_isw7g"]
+script = ExtResource("9_hagc4")
+nivel = 4
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_yhqb7"]
+script = ExtResource("9_hagc4")
+nivel = 10
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_xs8kh"]
+script = ExtResource("9_hagc4")
+nivel = 13
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_4lyh1"]
+script = ExtResource("9_hagc4")
+nivel = 17
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_55im0"]
+script = ExtResource("9_hagc4")
+nivel = 21
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_or1jw"]
+script = ExtResource("9_hagc4")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qalo0"]
+script = ExtResource("9_hagc4")
+nivel = 28
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_yw7rr"]
+script = ExtResource("9_hagc4")
+nivel = 33
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_fieqw"]
+script = ExtResource("9_hagc4")
+nivel = 38
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ep42t"]
+script = ExtResource("9_hagc4")
+nivel = 44
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_evmwn"]
+script = ExtResource("9_hagc4")
+nivel = 48
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_vpo3a"]
+script = ExtResource("9_hagc4")
+nivel = 48
+moveID = 315
+
+[resource]
+script = ExtResource("10_towhl")
+id = 1340
+baseHP = 65
+baseAttack = 108
+baseDefense = 65
+baseSpeed = 75
+baseSpAttack = 108
+baseSpDefense = 65
+types = Array[int]([13, 11])
+catchRate = 75
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 15, 141])
+categoryName = "Spicy Pepper"
+speciesName = "Scovillain"
+cryID = ExtResource("3_vbb3k")
+natDexNum = 1340
+height = 0.9
+weight = 15.0
+description = "The green head has turned vicious
+due to the spicy chemicals
+stimulating its brain. Once it goes on a
+rampage, there is no stopping it."
+bodyColor = 3
+frontNormal = ExtResource("6_ngwnq")
+frontShiny = ExtResource("7_1k7c6")
+backNormal = ExtResource("1_nim6c")
+backShiny = ExtResource("2_o4mhk")
+icon = ExtResource("8_f7tvd")
+frontPicYOffset = 3
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_hagc4")]([SubResource("Resource_hcx85"), SubResource("Resource_wkj0w"), SubResource("Resource_ycb2b"), SubResource("Resource_okfdg"), SubResource("Resource_gfr3j"), SubResource("Resource_isw7g"), SubResource("Resource_yhqb7"), SubResource("Resource_xs8kh"), SubResource("Resource_4lyh1"), SubResource("Resource_55im0"), SubResource("Resource_or1jw"), SubResource("Resource_qalo0"), SubResource("Resource_yw7rr"), SubResource("Resource_fieqw"), SubResource("Resource_ep42t"), SubResource("Resource_evmwn"), SubResource("Resource_vpo3a")])
+formSpeciesIDTable = Array[int]([1340, 1567])
+formChangeTable = Array[ExtResource("5_a33h5")]([SubResource("Resource_fg4o3"), SubResource("Resource_76tav"), SubResource("Resource_f1juf")])

@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0i53o0duu0ot"]
+
+[ext_resource type="Texture2D" uid="uid://d0c2q30a4wgyf" path="res://graphics/pokemon/pyroar/mega/back.png" id="1_0kak5"]
+[ext_resource type="Texture2D" uid="uid://ba64qype78wsg" path="res://graphics/pokemon/pyroar/mega/back_shiny.png" id="2_g8tsm"]
+[ext_resource type="AudioStream" uid="uid://gffp3dtpsox4" path="res://sfx/se/cries/pyroar_mega.wav" id="3_6j1mv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ap8b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ydmaa"]
+[ext_resource type="Texture2D" uid="uid://cxrjtrvbc405p" path="res://graphics/pokemon/pyroar/mega/front.png" id="6_8bcpf"]
+[ext_resource type="Texture2D" uid="uid://bxhablk8ngtq7" path="res://graphics/pokemon/pyroar/mega/front_shiny.png" id="7_fuqvx"]
+[ext_resource type="Texture2D" uid="uid://c036xwl0xlwdh" path="res://graphics/pokemon/pyroar/mega/icon.png" id="8_7gag6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c56pl"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_udlh4"]
+
+[sub_resource type="Resource" id="Resource_dfn0t"]
+script = ExtResource("5_ydmaa")
+metodo = 14
+especieDestino = 1541
+item = 846
+
+[sub_resource type="Resource" id="Resource_vhefl"]
+script = ExtResource("5_ydmaa")
+metodo = 5
+especieDestino = 668
+
+[sub_resource type="Resource" id="Resource_e6mi2"]
+script = ExtResource("5_ydmaa")
+metodo = 7
+especieDestino = 668
+
+[sub_resource type="Resource" id="Resource_4kl5u"]
+script = ExtResource("9_c56pl")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qw6q8"]
+script = ExtResource("9_c56pl")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_xcky4"]
+script = ExtResource("9_c56pl")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_1c36g"]
+script = ExtResource("9_c56pl")
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_dpcdu"]
+script = ExtResource("9_c56pl")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_at078"]
+script = ExtResource("9_c56pl")
+nivel = 11
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qjcin"]
+script = ExtResource("9_c56pl")
+nivel = 15
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_03ah2"]
+script = ExtResource("9_c56pl")
+nivel = 20
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_3kcw5"]
+script = ExtResource("9_c56pl")
+nivel = 23
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_1vf8f"]
+script = ExtResource("9_c56pl")
+nivel = 28
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_s8qr2"]
+script = ExtResource("9_c56pl")
+nivel = 33
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_2ooau"]
+script = ExtResource("9_c56pl")
+nivel = 38
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_33eia"]
+script = ExtResource("9_c56pl")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_sk5xr"]
+script = ExtResource("9_c56pl")
+nivel = 48
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_glwq5"]
+script = ExtResource("9_c56pl")
+nivel = 51
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_parar"]
+script = ExtResource("9_c56pl")
+nivel = 57
+moveID = 315
+
+[resource]
+script = ExtResource("10_udlh4")
+id = 1541
+baseHP = 86
+baseAttack = 88
+baseDefense = 92
+baseSpeed = 126
+baseSpAttack = 129
+baseSpDefense = 86
+types = Array[int]([11, 1])
+catchRate = 65
+expYield = 177
+evYieldSpAttack = 2
+genderRatio = 223
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([316, 316, 316])
+categoryName = "Royal"
+speciesName = "Pyroar"
+cryID = ExtResource("3_6j1mv")
+natDexNum = 668
+height = 1.5
+weight = 93.3
+description = "This Pokémon spews flames hotter
+than 18,000 degrees Fahrenheit.
+It swings around its grand, blazing
+mane as it protects its allies."
+bodyColor = 5
+frontNormal = ExtResource("6_8bcpf")
+frontShiny = ExtResource("7_fuqvx")
+backNormal = ExtResource("1_0kak5")
+backShiny = ExtResource("2_g8tsm")
+icon = ExtResource("8_7gag6")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_c56pl")]([SubResource("Resource_4kl5u"), SubResource("Resource_qw6q8"), SubResource("Resource_xcky4"), SubResource("Resource_1c36g"), SubResource("Resource_dpcdu"), SubResource("Resource_at078"), SubResource("Resource_qjcin"), SubResource("Resource_03ah2"), SubResource("Resource_3kcw5"), SubResource("Resource_1vf8f"), SubResource("Resource_s8qr2"), SubResource("Resource_2ooau"), SubResource("Resource_33eia"), SubResource("Resource_sk5xr"), SubResource("Resource_glwq5"), SubResource("Resource_parar")])
+formSpeciesIDTable = Array[int]([668, 1541])
+formChangeTable = Array[ExtResource("5_ydmaa")]([SubResource("Resource_dfn0t"), SubResource("Resource_vhefl"), SubResource("Resource_e6mi2")])
+isMegaEvolution = true

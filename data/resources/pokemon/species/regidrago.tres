@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6md2cth8nqqp"]
+
+[ext_resource type="Texture2D" uid="uid://8etn826vrcgf" path="res://graphics/pokemon/regidrago/back.png" id="1_faaem"]
+[ext_resource type="Texture2D" uid="uid://dmx6o04sdwl1u" path="res://graphics/pokemon/regidrago/back_shiny.png" id="2_60bvh"]
+[ext_resource type="AudioStream" uid="uid://drwy0mnoy0wje" path="res://sfx/se/cries/regidrago.wav" id="3_w6y7o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fllu4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gilna"]
+[ext_resource type="Texture2D" uid="uid://t2vtvallyl28" path="res://graphics/pokemon/regidrago/front.png" id="6_rcul2"]
+[ext_resource type="Texture2D" uid="uid://dycvqd5um6g03" path="res://graphics/pokemon/regidrago/front_shiny.png" id="7_vq6l2"]
+[ext_resource type="Texture2D" uid="uid://14hhcprt5ajs" path="res://graphics/pokemon/regidrago/icon.png" id="8_8db72"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_koykv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k4h7x"]
+
+[sub_resource type="Resource" id="Resource_6q7k4"]
+script = ExtResource("9_koykv")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_2y6vm"]
+script = ExtResource("9_koykv")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_pu3ji"]
+script = ExtResource("9_koykv")
+nivel = 6
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_tyhg0"]
+script = ExtResource("9_koykv")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_yn0oh"]
+script = ExtResource("9_koykv")
+nivel = 18
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_nthsd"]
+script = ExtResource("9_koykv")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ib353"]
+script = ExtResource("9_koykv")
+nivel = 36
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_5awgy"]
+script = ExtResource("9_koykv")
+nivel = 42
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_rtcsj"]
+script = ExtResource("9_koykv")
+nivel = 48
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_o5ryb"]
+script = ExtResource("9_koykv")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_o0bi7"]
+script = ExtResource("9_koykv")
+nivel = 60
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_30g4x"]
+script = ExtResource("9_koykv")
+nivel = 66
+moveID = 748
+
+[sub_resource type="Resource" id="Resource_5gv35"]
+script = ExtResource("9_koykv")
+nivel = 72
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_1wsy4"]
+script = ExtResource("9_koykv")
+nivel = 78
+moveID = 153
+
+[resource]
+script = ExtResource("10_k4h7x")
+id = 895
+baseHP = 200
+baseAttack = 100
+baseDefense = 50
+baseSpeed = 80
+baseSpAttack = 100
+baseSpDefense = 50
+types = Array[int]([17, 17])
+catchRate = 3
+expYield = 290
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([263, 0, 0])
+categoryName = "Dragon Orb"
+speciesName = "Regidrago"
+cryID = ExtResource("3_w6y7o")
+natDexNum = 895
+height = 2.1
+weight = 200.0
+description = "An academic theory proposes that
+Regidrago's arms were once the head of an
+ancient dragon Pokémon. The theory
+remains unproven."
+bodyColor = 3
+frontNormal = ExtResource("6_rcul2")
+frontShiny = ExtResource("7_vq6l2")
+backNormal = ExtResource("1_faaem")
+backShiny = ExtResource("2_60bvh")
+icon = ExtResource("8_8db72")
+frontPicYOffset = 1
+backPicYOffset = 7
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_koykv")]([SubResource("Resource_6q7k4"), SubResource("Resource_2y6vm"), SubResource("Resource_pu3ji"), SubResource("Resource_tyhg0"), SubResource("Resource_yn0oh"), SubResource("Resource_nthsd"), SubResource("Resource_ib353"), SubResource("Resource_5awgy"), SubResource("Resource_rtcsj"), SubResource("Resource_o5ryb"), SubResource("Resource_o0bi7"), SubResource("Resource_30g4x"), SubResource("Resource_5gv35"), SubResource("Resource_1wsy4")])
+isSubLegendary = true

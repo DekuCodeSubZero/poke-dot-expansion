@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bj8j2wwid3led"]
+
+[ext_resource type="Texture2D" uid="uid://d2pm13g6dpxp7" path="res://graphics/pokemon/seismitoad/back.png" id="1_ohwxo"]
+[ext_resource type="Texture2D" uid="uid://dxwsh6rhn8xjq" path="res://graphics/pokemon/seismitoad/back_shiny.png" id="2_exhyi"]
+[ext_resource type="AudioStream" uid="uid://dluqt642pxv5e" path="res://sfx/se/cries/seismitoad.wav" id="3_5rkcv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nx734"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_at43b"]
+[ext_resource type="Texture2D" uid="uid://dg4w4slsgjwcx" path="res://graphics/pokemon/seismitoad/front.png" id="6_ctpct"]
+[ext_resource type="Texture2D" uid="uid://drs0t3rs4rxnc" path="res://graphics/pokemon/seismitoad/front_shiny.png" id="7_105q7"]
+[ext_resource type="Texture2D" uid="uid://bowxgktpar6j6" path="res://graphics/pokemon/seismitoad/icon.png" id="8_aos1a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h75qm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_npxau"]
+
+[sub_resource type="Resource" id="Resource_18f61"]
+script = ExtResource("9_h75qm")
+nivel = 0
+moveID = 409
+
+[sub_resource type="Resource" id="Resource_tftqx"]
+script = ExtResource("9_h75qm")
+moveID = 409
+
+[sub_resource type="Resource" id="Resource_s33eb"]
+script = ExtResource("9_h75qm")
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_vtxwl"]
+script = ExtResource("9_h75qm")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_vh2ec"]
+script = ExtResource("9_h75qm")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5x65b"]
+script = ExtResource("9_h75qm")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_rnha7"]
+script = ExtResource("9_h75qm")
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_1kw5q"]
+script = ExtResource("9_h75qm")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_voj7g"]
+script = ExtResource("9_h75qm")
+nivel = 16
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_eo78g"]
+script = ExtResource("9_h75qm")
+nivel = 20
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_ydcla"]
+script = ExtResource("9_h75qm")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_fgs0b"]
+script = ExtResource("9_h75qm")
+nivel = 30
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_e7jtw"]
+script = ExtResource("9_h75qm")
+nivel = 39
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_8eqod"]
+script = ExtResource("9_h75qm")
+nivel = 46
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_5dtpp"]
+script = ExtResource("9_h75qm")
+nivel = 54
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_e4p1d"]
+script = ExtResource("9_h75qm")
+nivel = 62
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_iexc7"]
+script = ExtResource("9_h75qm")
+nivel = 70
+moveID = 56
+
+[resource]
+script = ExtResource("10_npxau")
+id = 537
+baseHP = 105
+baseDefense = 75
+baseSpeed = 74
+baseSpAttack = 85
+baseSpDefense = 75
+types = Array[int]([12, 5])
+catchRate = 45
+expYield = 255
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([33, 143, 11])
+categoryName = "Vibration"
+speciesName = "Seismitoad"
+cryID = ExtResource("3_5rkcv")
+natDexNum = 537
+height = 1.5
+weight = 62.0
+description = "It increases the power of its punches
+by vibrating the bumps on its fists.
+They can also shoot paralyzing liquid
+from their head bumps."
+bodyColor = 1
+frontNormal = ExtResource("6_ctpct")
+frontShiny = ExtResource("7_105q7")
+backNormal = ExtResource("1_ohwxo")
+backShiny = ExtResource("2_exhyi")
+icon = ExtResource("8_aos1a")
+frontPicYOffset = 2
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_h75qm")]([SubResource("Resource_18f61"), SubResource("Resource_tftqx"), SubResource("Resource_s33eb"), SubResource("Resource_vtxwl"), SubResource("Resource_vh2ec"), SubResource("Resource_5x65b"), SubResource("Resource_rnha7"), SubResource("Resource_1kw5q"), SubResource("Resource_voj7g"), SubResource("Resource_eo78g"), SubResource("Resource_ydcla"), SubResource("Resource_fgs0b"), SubResource("Resource_e7jtw"), SubResource("Resource_8eqod"), SubResource("Resource_5dtpp"), SubResource("Resource_e4p1d"), SubResource("Resource_iexc7")])

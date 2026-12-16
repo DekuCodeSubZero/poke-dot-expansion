@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0e2q8vgqy67s"]
+
+[ext_resource type="Texture2D" uid="uid://b7jwpj12kayxp" path="res://graphics/pokemon/regirock/back.png" id="1_fv34x"]
+[ext_resource type="Texture2D" uid="uid://b3w0vnhnn0vle" path="res://graphics/pokemon/regirock/back_shiny.png" id="2_8umh4"]
+[ext_resource type="AudioStream" uid="uid://bcmeig6e1ewvo" path="res://sfx/se/cries/regirock.wav" id="3_kdbnw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o5mg4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uy2w6"]
+[ext_resource type="Texture2D" uid="uid://dhl0crwbtmfwe" path="res://graphics/pokemon/regirock/front.png" id="6_h8a70"]
+[ext_resource type="Texture2D" uid="uid://bm65fqqvkp604" path="res://graphics/pokemon/regirock/front_shiny.png" id="7_pt1j8"]
+[ext_resource type="Texture2D" uid="uid://qpp1qhjhjcfx" path="res://graphics/pokemon/regirock/icon.png" id="8_0ufaq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_adang"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s6c0c"]
+
+[sub_resource type="Resource" id="Resource_beyq0"]
+script = ExtResource("9_adang")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_dl8rp"]
+script = ExtResource("9_adang")
+moveID = 451
+
+[sub_resource type="Resource" id="Resource_n3dw8"]
+script = ExtResource("9_adang")
+nivel = 6
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_cnv62"]
+script = ExtResource("9_adang")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_bx73q"]
+script = ExtResource("9_adang")
+nivel = 18
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_bmt22"]
+script = ExtResource("9_adang")
+nivel = 24
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_t83xd"]
+script = ExtResource("9_adang")
+nivel = 30
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_r04um"]
+script = ExtResource("9_adang")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_kb66b"]
+script = ExtResource("9_adang")
+nivel = 42
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_ka42a"]
+script = ExtResource("9_adang")
+nivel = 48
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_pbkac"]
+script = ExtResource("9_adang")
+nivel = 54
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_paq75"]
+script = ExtResource("9_adang")
+nivel = 60
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_ypex7"]
+script = ExtResource("9_adang")
+nivel = 66
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_fv0xr"]
+script = ExtResource("9_adang")
+nivel = 72
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_vvgnb"]
+script = ExtResource("9_adang")
+nivel = 78
+moveID = 153
+
+[resource]
+script = ExtResource("10_s6c0c")
+id = 377
+baseHP = 80
+baseAttack = 100
+baseDefense = 200
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 100
+types = Array[int]([6, 6])
+catchRate = 3
+expYield = 290
+evYieldDefense = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([29, 0, 5])
+categoryName = "Rock Peak"
+speciesName = "Regirock"
+cryID = ExtResource("3_kdbnw")
+natDexNum = 377
+height = 1.7
+weight = 230.0
+description = "A Pokémon that is made entirely of rocks
+and boulders. If parts of its body chip off
+in battle, Regirock repairs itself by
+adding new rocks."
+bodyColor = 5
+frontNormal = ExtResource("6_h8a70")
+frontShiny = ExtResource("7_pt1j8")
+backNormal = ExtResource("1_fv34x")
+backShiny = ExtResource("2_8umh4")
+icon = ExtResource("8_0ufaq")
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_adang")]([SubResource("Resource_beyq0"), SubResource("Resource_dl8rp"), SubResource("Resource_n3dw8"), SubResource("Resource_cnv62"), SubResource("Resource_bx73q"), SubResource("Resource_bmt22"), SubResource("Resource_t83xd"), SubResource("Resource_r04um"), SubResource("Resource_kb66b"), SubResource("Resource_ka42a"), SubResource("Resource_pbkac"), SubResource("Resource_paq75"), SubResource("Resource_ypex7"), SubResource("Resource_fv0xr"), SubResource("Resource_vvgnb")])
+isSubLegendary = true

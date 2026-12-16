@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://87c1amfw3u5"]
+
+[ext_resource type="Texture2D" uid="uid://bwcyjkvmw0bv1" path="res://graphics/pokemon/duskull/back.png" id="1_kgdq0"]
+[ext_resource type="Texture2D" uid="uid://dggcs5d1wv4mu" path="res://graphics/pokemon/duskull/back_shiny.png" id="2_a5pii"]
+[ext_resource type="AudioStream" uid="uid://b22jcb1d47b4n" path="res://sfx/se/cries/duskull.wav" id="3_7mi2u"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3frrk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fjqfj"]
+[ext_resource type="Texture2D" uid="uid://ukc0ebgc0par" path="res://graphics/pokemon/duskull/front.png" id="6_828a0"]
+[ext_resource type="Texture2D" uid="uid://cs4j03hhb3u4x" path="res://graphics/pokemon/duskull/front_shiny.png" id="7_m23vp"]
+[ext_resource type="Texture2D" uid="uid://i5w511h153no" path="res://graphics/pokemon/duskull/icon.png" id="8_xorpe"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_l2c2y"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fmtt1"]
+
+[sub_resource type="Resource" id="Resource_3tfqn"]
+script = ExtResource("4_3frrk")
+metodo = 1
+param = 37
+especieDestino = 356
+
+[sub_resource type="Resource" id="Resource_gud8s"]
+script = ExtResource("9_l2c2y")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ydp8b"]
+script = ExtResource("9_l2c2y")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_4rvky"]
+script = ExtResource("9_l2c2y")
+nivel = 4
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_3qqwy"]
+script = ExtResource("9_l2c2y")
+nivel = 8
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_k5oqg"]
+script = ExtResource("9_l2c2y")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_m1iu0"]
+script = ExtResource("9_l2c2y")
+nivel = 16
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_iq2yi"]
+script = ExtResource("9_l2c2y")
+nivel = 20
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_andxo"]
+script = ExtResource("9_l2c2y")
+nivel = 24
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_qsjkf"]
+script = ExtResource("9_l2c2y")
+nivel = 28
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_pmb74"]
+script = ExtResource("9_l2c2y")
+nivel = 32
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_akhto"]
+script = ExtResource("9_l2c2y")
+nivel = 36
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_gk1gs"]
+script = ExtResource("9_l2c2y")
+nivel = 40
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_yhker"]
+script = ExtResource("9_l2c2y")
+nivel = 44
+moveID = 248
+
+[resource]
+script = ExtResource("10_fmtt1")
+id = 355
+baseHP = 20
+baseAttack = 40
+baseDefense = 90
+baseSpeed = 25
+baseSpAttack = 30
+baseSpDefense = 90
+types = Array[int]([8, 8])
+catchRate = 190
+evYieldSpDefense = 1
+itemRare = 438
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 119])
+categoryName = "Requiem"
+speciesName = "Duskull"
+cryID = ExtResource("3_7mi2u")
+natDexNum = 355
+height = 0.8
+weight = 15.0
+description = "A glare from its single scarlet eye makes
+even burly grown-ups freeze in utter fear.
+It is a nocturnal Pokémon that roams
+about under the cloak of darkness."
+bodyColor = 4
+frontNormal = ExtResource("6_828a0")
+frontShiny = ExtResource("7_m23vp")
+backNormal = ExtResource("1_kgdq0")
+backShiny = ExtResource("2_a5pii")
+icon = ExtResource("8_xorpe")
+levelUpLearnset = Array[ExtResource("9_l2c2y")]([SubResource("Resource_gud8s"), SubResource("Resource_ydp8b"), SubResource("Resource_4rvky"), SubResource("Resource_3qqwy"), SubResource("Resource_k5oqg"), SubResource("Resource_m1iu0"), SubResource("Resource_iq2yi"), SubResource("Resource_andxo"), SubResource("Resource_qsjkf"), SubResource("Resource_pmb74"), SubResource("Resource_akhto"), SubResource("Resource_gk1gs"), SubResource("Resource_yhker")])
+evolutions = Array[ExtResource("4_3frrk")]([SubResource("Resource_3tfqn")])

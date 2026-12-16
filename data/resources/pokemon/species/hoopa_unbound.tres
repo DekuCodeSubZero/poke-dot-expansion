@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b11udjd4plpe8"]
+
+[ext_resource type="Texture2D" uid="uid://bkk5upsyaw1y0" path="res://graphics/pokemon/hoopa/unbound/back.png" id="1_lrvdr"]
+[ext_resource type="Texture2D" uid="uid://clociia830fva" path="res://graphics/pokemon/hoopa/unbound/back_shiny.png" id="2_xt6sm"]
+[ext_resource type="AudioStream" uid="uid://do7yx8rtcfgrt" path="res://sfx/se/cries/hoopa_unbound.wav" id="3_1jvmk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fg7bs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_li8d4"]
+[ext_resource type="Texture2D" uid="uid://b8ma7h2sajra7" path="res://graphics/pokemon/hoopa/unbound/front.png" id="6_utc72"]
+[ext_resource type="Texture2D" uid="uid://cx1mwod1thoom" path="res://graphics/pokemon/hoopa/unbound/front_shiny.png" id="7_bmng3"]
+[ext_resource type="Texture2D" uid="uid://bnarxigebbhy4" path="res://graphics/pokemon/hoopa/unbound/icon.png" id="8_wajxs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d0wxb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dugnu"]
+
+[sub_resource type="Resource" id="Resource_3oj8b"]
+script = ExtResource("5_li8d4")
+metodo = 2
+especieDestino = 1168
+item = 699
+
+[sub_resource type="Resource" id="Resource_i3wsp"]
+script = ExtResource("5_li8d4")
+metodo = 4
+especieDestino = 720
+
+[sub_resource type="Resource" id="Resource_g3hth"]
+script = ExtResource("5_li8d4")
+metodo = 27
+especieDestino = 720
+
+[sub_resource type="Resource" id="Resource_50y2f"]
+script = ExtResource("9_d0wxb")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_q88ky"]
+script = ExtResource("9_d0wxb")
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_44g5f"]
+script = ExtResource("9_d0wxb")
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_688cf"]
+script = ExtResource("9_d0wxb")
+nivel = 6
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ejvsv"]
+script = ExtResource("9_d0wxb")
+nivel = 10
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_btjxm"]
+script = ExtResource("9_d0wxb")
+nivel = 15
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ulook"]
+script = ExtResource("9_d0wxb")
+nivel = 19
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_dqj2c"]
+script = ExtResource("9_d0wxb")
+nivel = 25
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_3h1c1"]
+script = ExtResource("9_d0wxb")
+nivel = 29
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_uyais"]
+script = ExtResource("9_d0wxb")
+nivel = 29
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_3ge7m"]
+script = ExtResource("9_d0wxb")
+nivel = 46
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_t15q2"]
+script = ExtResource("9_d0wxb")
+nivel = 50
+moveID = 433
+
+[sub_resource type="Resource" id="Resource_e2sq1"]
+script = ExtResource("9_d0wxb")
+nivel = 50
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_h35fm"]
+script = ExtResource("9_d0wxb")
+nivel = 55
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_3fytq"]
+script = ExtResource("9_d0wxb")
+nivel = 75
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_v4n35"]
+script = ExtResource("9_d0wxb")
+nivel = 85
+moveID = 621
+
+[resource]
+script = ExtResource("10_dugnu")
+id = 1168
+baseHP = 80
+baseAttack = 160
+baseDefense = 60
+baseSpeed = 80
+baseSpAttack = 170
+baseSpDefense = 130
+types = Array[int]([15, 18])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([170, 0, 0])
+categoryName = "Djinn"
+speciesName = "Hoopa"
+cryID = ExtResource("3_1jvmk")
+natDexNum = 720
+height = 6.5
+weight = 49.0
+description = "It is the true form of Hoopa, which has had
+its power sealed away. The rings it carries
+have the power to bend dimensions and are
+able to seize anything in the world."
+bodyColor = 6
+frontNormal = ExtResource("6_utc72")
+frontShiny = ExtResource("7_bmng3")
+backNormal = ExtResource("1_lrvdr")
+backShiny = ExtResource("2_xt6sm")
+icon = ExtResource("8_wajxs")
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_d0wxb")]([SubResource("Resource_50y2f"), SubResource("Resource_q88ky"), SubResource("Resource_44g5f"), SubResource("Resource_688cf"), SubResource("Resource_ejvsv"), SubResource("Resource_btjxm"), SubResource("Resource_ulook"), SubResource("Resource_dqj2c"), SubResource("Resource_3h1c1"), SubResource("Resource_uyais"), SubResource("Resource_3ge7m"), SubResource("Resource_t15q2"), SubResource("Resource_e2sq1"), SubResource("Resource_h35fm"), SubResource("Resource_3fytq"), SubResource("Resource_v4n35")])
+formSpeciesIDTable = Array[int]([720, 1168])
+formChangeTable = Array[ExtResource("5_li8d4")]([SubResource("Resource_3oj8b"), SubResource("Resource_i3wsp"), SubResource("Resource_g3hth")])
+isMythical = true
+isFrontierBanned = true

@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xfw3qyl6gitc"]
+
+[ext_resource type="Texture2D" uid="uid://bksn53wex0hr5" path="res://graphics/pokemon/sandslash/back.png" id="1_3tn8t"]
+[ext_resource type="Texture2D" uid="uid://ce8yx4gui4k15" path="res://graphics/pokemon/sandslash/back_shiny.png" id="2_crcte"]
+[ext_resource type="AudioStream" uid="uid://ofd4rwbp7csj" path="res://sfx/se/cries/sandslash.wav" id="3_s5eha"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4stsc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_whc78"]
+[ext_resource type="Texture2D" uid="uid://cp7255ru2pvlk" path="res://graphics/pokemon/sandslash/front.png" id="6_8ykr4"]
+[ext_resource type="Texture2D" uid="uid://b88dtusubs6av" path="res://graphics/pokemon/sandslash/front_shiny.png" id="7_622cn"]
+[ext_resource type="Texture2D" uid="uid://cgnyre01emwba" path="res://graphics/pokemon/sandslash/icon.png" id="8_dcksl"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_j6dm7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_672oj"]
+
+[sub_resource type="Resource" id="Resource_73yl7"]
+script = ExtResource("9_j6dm7")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_2rcu3"]
+script = ExtResource("9_j6dm7")
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_yirga"]
+script = ExtResource("9_j6dm7")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_04ax2"]
+script = ExtResource("9_j6dm7")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_sel7g"]
+script = ExtResource("9_j6dm7")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_vx7fi"]
+script = ExtResource("9_j6dm7")
+nivel = 9
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_1iw3x"]
+script = ExtResource("9_j6dm7")
+nivel = 12
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_2qdaa"]
+script = ExtResource("9_j6dm7")
+nivel = 15
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_etxx6"]
+script = ExtResource("9_j6dm7")
+nivel = 18
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_nxggt"]
+script = ExtResource("9_j6dm7")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_3varh"]
+script = ExtResource("9_j6dm7")
+nivel = 26
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_3eiru"]
+script = ExtResource("9_j6dm7")
+nivel = 31
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_u5cfg"]
+script = ExtResource("9_j6dm7")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_5ddvr"]
+script = ExtResource("9_j6dm7")
+nivel = 41
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_atp32"]
+script = ExtResource("9_j6dm7")
+nivel = 46
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_vewf8"]
+script = ExtResource("9_j6dm7")
+nivel = 51
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_d48dd"]
+script = ExtResource("9_j6dm7")
+nivel = 56
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_gjfui"]
+script = ExtResource("9_j6dm7")
+nivel = 61
+moveID = 89
+
+[resource]
+script = ExtResource("10_672oj")
+id = 28
+baseHP = 75
+baseAttack = 100
+baseDefense = 110
+baseSpeed = 65
+baseSpDefense = 55
+types = Array[int]([5, 5])
+catchRate = 90
+evYieldDefense = 2
+itemRare = 488
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 0, 146])
+categoryName = "Mouse"
+speciesName = "Sandslash"
+cryID = ExtResource("3_s5eha")
+natDexNum = 28
+height = 1.0
+weight = 29.5
+description = "It curls up in a ball to protect itself from
+enemy attacks. It also curls up to prevent
+heatstroke during the daytime when
+temperatures rise sharply."
+bodyColor = 2
+frontNormal = ExtResource("6_8ykr4")
+frontShiny = ExtResource("7_622cn")
+backNormal = ExtResource("1_3tn8t")
+backShiny = ExtResource("2_crcte")
+icon = ExtResource("8_dcksl")
+levelUpLearnset = Array[ExtResource("9_j6dm7")]([SubResource("Resource_73yl7"), SubResource("Resource_2rcu3"), SubResource("Resource_yirga"), SubResource("Resource_04ax2"), SubResource("Resource_sel7g"), SubResource("Resource_vx7fi"), SubResource("Resource_1iw3x"), SubResource("Resource_2qdaa"), SubResource("Resource_etxx6"), SubResource("Resource_nxggt"), SubResource("Resource_3varh"), SubResource("Resource_3eiru"), SubResource("Resource_u5cfg"), SubResource("Resource_5ddvr"), SubResource("Resource_atp32"), SubResource("Resource_vewf8"), SubResource("Resource_d48dd"), SubResource("Resource_gjfui")])
+formSpeciesIDTable = Array[int]([28, 960])

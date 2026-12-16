@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3ij38wt2xjju"]
+
+[ext_resource type="Texture2D" uid="uid://bm83wjo2toslm" path="res://graphics/pokemon/farfetchd/back.png" id="1_nw3s4"]
+[ext_resource type="Texture2D" uid="uid://coqauglrrapr6" path="res://graphics/pokemon/farfetchd/back_shiny.png" id="2_d3pms"]
+[ext_resource type="AudioStream" uid="uid://bwn7503wx037w" path="res://sfx/se/cries/farfetchd.wav" id="3_4aytm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3ravl"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a2hrq"]
+[ext_resource type="Texture2D" uid="uid://bxdlwqbmekd08" path="res://graphics/pokemon/farfetchd/front.png" id="6_bb776"]
+[ext_resource type="Texture2D" uid="uid://4jc6btlw4whk" path="res://graphics/pokemon/farfetchd/front_shiny.png" id="7_igovo"]
+[ext_resource type="Texture2D" uid="uid://cxyea3svefidh" path="res://graphics/pokemon/farfetchd/icon.png" id="8_g3qwu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cvxqt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yhati"]
+
+[sub_resource type="Resource" id="Resource_ak5yd"]
+script = ExtResource("9_cvxqt")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_qh2n4"]
+script = ExtResource("9_cvxqt")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_j0q30"]
+script = ExtResource("9_cvxqt")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_i41jr"]
+script = ExtResource("9_cvxqt")
+nivel = 10
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_pn35s"]
+script = ExtResource("9_cvxqt")
+nivel = 15
+moveID = 15
+
+[sub_resource type="Resource" id="Resource_d3aom"]
+script = ExtResource("9_cvxqt")
+nivel = 20
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_6ngws"]
+script = ExtResource("9_cvxqt")
+nivel = 25
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_xbq2k"]
+script = ExtResource("9_cvxqt")
+nivel = 30
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_egmoo"]
+script = ExtResource("9_cvxqt")
+nivel = 35
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_df3ft"]
+script = ExtResource("9_cvxqt")
+nivel = 40
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_rdor6"]
+script = ExtResource("9_cvxqt")
+nivel = 45
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_7lc2q"]
+script = ExtResource("9_cvxqt")
+nivel = 50
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_bu4q5"]
+script = ExtResource("9_cvxqt")
+nivel = 55
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_eftih"]
+script = ExtResource("9_cvxqt")
+nivel = 60
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_0ur8t"]
+script = ExtResource("9_cvxqt")
+nivel = 65
+moveID = 413
+
+[resource]
+script = ExtResource("10_yhati")
+id = 83
+baseHP = 52
+baseDefense = 55
+baseSpeed = 60
+baseSpAttack = 58
+types = Array[int]([1, 3])
+catchRate = 45
+expYield = 132
+evYieldAttack = 1
+itemRare = 393
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 5])
+abilities = Array[int]([51, 39, 128])
+categoryName = "Wild Duck"
+speciesName = "Farfetch'd"
+cryID = ExtResource("3_4aytm")
+natDexNum = 83
+height = 0.8
+weight = 15.0
+description = "It is always seen with a stick from a plant.
+Apparently, there are good sticks and bad
+sticks. This Pokémon occasionally fights
+with others over choice sticks."
+bodyColor = 5
+frontNormal = ExtResource("6_bb776")
+frontShiny = ExtResource("7_igovo")
+backNormal = ExtResource("1_nw3s4")
+backShiny = ExtResource("2_d3pms")
+icon = ExtResource("8_g3qwu")
+levelUpLearnset = Array[ExtResource("9_cvxqt")]([SubResource("Resource_ak5yd"), SubResource("Resource_qh2n4"), SubResource("Resource_j0q30"), SubResource("Resource_i41jr"), SubResource("Resource_pn35s"), SubResource("Resource_d3aom"), SubResource("Resource_6ngws"), SubResource("Resource_xbq2k"), SubResource("Resource_egmoo"), SubResource("Resource_df3ft"), SubResource("Resource_rdor6"), SubResource("Resource_7lc2q"), SubResource("Resource_bu4q5"), SubResource("Resource_eftih"), SubResource("Resource_0ur8t")])
+formSpeciesIDTable = Array[int]([83, 979])

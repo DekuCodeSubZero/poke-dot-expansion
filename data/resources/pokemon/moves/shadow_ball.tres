@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d4ggcm1ubkruk"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_tscgq"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_quamq"]
+
+[sub_resource type="Resource" id="Resource_8toxs"]
+script = ExtResource("1_tscgq")
+moveEffect = 16
+chance = 20
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_quamq")
+id = 247
+moveName = "Shadow Ball"
+description = "Hurls a black blob that may
+lower the foe's Sp. Def."
+type = 8
+category = 2
+power = 80
+pp = 15
+ballisticMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_tscgq")]([SubResource("Resource_8toxs")])

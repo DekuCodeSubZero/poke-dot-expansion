@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bfft8ilaf5lga"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ey48g"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_56xwp"]
+
+[sub_resource type="Resource" id="Resource_8mi2a"]
+script = ExtResource("1_ey48g")
+moveEffect = 15
+selfTarget = true
+onSide = true
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_56xwp")
+id = 887
+moveName = "Max Ooze"
+description = "Poison Dynamax attack.
+Raises allies' Sp. Atk."
+effect = 255
+type = 4
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_ey48g")]([SubResource("Resource_8mi2a")])

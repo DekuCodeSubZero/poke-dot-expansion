@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://kaef46s66s8s"]
+
+[ext_resource type="Texture2D" uid="uid://c7clmw1t584ew" path="res://graphics/pokemon/yamper/back.png" id="1_snkpw"]
+[ext_resource type="Texture2D" uid="uid://cwouw4iyseupr" path="res://graphics/pokemon/yamper/back_shiny.png" id="2_t7f3j"]
+[ext_resource type="AudioStream" uid="uid://da63psejbw5gv" path="res://sfx/se/cries/yamper.wav" id="3_4my3w"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ubedn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_eib31"]
+[ext_resource type="Texture2D" uid="uid://cuv5nh3ref0og" path="res://graphics/pokemon/yamper/front.png" id="6_s44cs"]
+[ext_resource type="Texture2D" uid="uid://bwqm4vnlfte80" path="res://graphics/pokemon/yamper/front_shiny.png" id="7_s1be6"]
+[ext_resource type="Texture2D" uid="uid://dbe60yl4nc2u8" path="res://graphics/pokemon/yamper/icon.png" id="8_fbfra"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x0364"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3hk6e"]
+
+[sub_resource type="Resource" id="Resource_o8g2n"]
+script = ExtResource("4_ubedn")
+metodo = 1
+param = 25
+especieDestino = 836
+
+[sub_resource type="Resource" id="Resource_c5q88"]
+script = ExtResource("9_x0364")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bgcc6"]
+script = ExtResource("9_x0364")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_eed05"]
+script = ExtResource("9_x0364")
+nivel = 5
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_luduy"]
+script = ExtResource("9_x0364")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_p2igo"]
+script = ExtResource("9_x0364")
+nivel = 15
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_xxclv"]
+script = ExtResource("9_x0364")
+nivel = 20
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_waoqc"]
+script = ExtResource("9_x0364")
+nivel = 26
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_lx1kv"]
+script = ExtResource("9_x0364")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_acdnq"]
+script = ExtResource("9_x0364")
+nivel = 35
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_onnl0"]
+script = ExtResource("9_x0364")
+nivel = 40
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_qa1hn"]
+script = ExtResource("9_x0364")
+nivel = 45
+moveID = 583
+
+[resource]
+script = ExtResource("10_3hk6e")
+id = 835
+baseHP = 59
+baseAttack = 45
+baseDefense = 50
+baseSpeed = 26
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([14, 14])
+expYield = 54
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([237, 0, 155])
+categoryName = "Puppy"
+speciesName = "Yamper"
+cryID = ExtResource("3_4my3w")
+natDexNum = 835
+height = 0.3
+weight = 13.5
+description = "This Pokémon is very popular as a
+herding dog in the Galar region. As it
+runs, it generates electricity from the
+base of its tail."
+bodyColor = 2
+frontNormal = ExtResource("6_s44cs")
+frontShiny = ExtResource("7_s1be6")
+backNormal = ExtResource("1_snkpw")
+backShiny = ExtResource("2_t7f3j")
+icon = ExtResource("8_fbfra")
+frontPicYOffset = 10
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_x0364")]([SubResource("Resource_c5q88"), SubResource("Resource_bgcc6"), SubResource("Resource_eed05"), SubResource("Resource_luduy"), SubResource("Resource_p2igo"), SubResource("Resource_xxclv"), SubResource("Resource_waoqc"), SubResource("Resource_lx1kv"), SubResource("Resource_acdnq"), SubResource("Resource_onnl0"), SubResource("Resource_qa1hn")])
+evolutions = Array[ExtResource("4_ubedn")]([SubResource("Resource_o8g2n")])

@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bd2kfgw3c2oqc"]
+
+[ext_resource type="Texture2D" uid="uid://cpqsegrje3pds" path="res://graphics/pokemon/florges/back.png" id="1_isdea"]
+[ext_resource type="Texture2D" uid="uid://cto3f4um6ile6" path="res://graphics/pokemon/florges/back_shiny.png" id="2_xj2gm"]
+[ext_resource type="AudioStream" uid="uid://7xmeiipr77f3" path="res://sfx/se/cries/florges.wav" id="3_jygdj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1oku3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yqo2i"]
+[ext_resource type="Texture2D" uid="uid://crb8bvj28i60r" path="res://graphics/pokemon/florges/front.png" id="6_qx6fd"]
+[ext_resource type="Texture2D" uid="uid://ssm1g4sm4ypu" path="res://graphics/pokemon/florges/front_shiny.png" id="7_vsba4"]
+[ext_resource type="Texture2D" uid="uid://ce5iijsj1iort" path="res://graphics/pokemon/florges/icon.png" id="8_jy1vm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t1ji8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tne5e"]
+
+[sub_resource type="Resource" id="Resource_k4xk7"]
+script = ExtResource("9_t1ji8")
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_2qj4e"]
+script = ExtResource("9_t1ji8")
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_fkx2i"]
+script = ExtResource("9_t1ji8")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_wqbcp"]
+script = ExtResource("9_t1ji8")
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_yc5lt"]
+script = ExtResource("9_t1ji8")
+moveID = 273
+
+[sub_resource type="Resource" id="Resource_r26tk"]
+script = ExtResource("9_t1ji8")
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_r2udb"]
+script = ExtResource("9_t1ji8")
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_iat7f"]
+script = ExtResource("9_t1ji8")
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_bkyc7"]
+script = ExtResource("9_t1ji8")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_jc03e"]
+script = ExtResource("9_t1ji8")
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_6rbw2"]
+script = ExtResource("9_t1ji8")
+moveID = 581
+
+[sub_resource type="Resource" id="Resource_tfj33"]
+script = ExtResource("9_t1ji8")
+nivel = 5
+moveID = 585
+
+[resource]
+script = ExtResource("10_tne5e")
+id = 1143
+baseHP = 78
+baseAttack = 65
+baseDefense = 68
+baseSpeed = 75
+baseSpAttack = 112
+baseSpDefense = 154
+types = Array[int]([19, 19])
+catchRate = 45
+evYieldSpDefense = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([166, 0, 180])
+categoryName = "Garden"
+speciesName = "Florges"
+cryID = ExtResource("3_jygdj")
+natDexNum = 671
+height = 1.1
+weight = 10.0
+description = "In times long past, castle
+governors would lovingly raise Florges to
+care for their castles' exquisite
+gardens."
+bodyColor = 8
+frontNormal = ExtResource("6_qx6fd")
+frontShiny = ExtResource("7_vsba4")
+backNormal = ExtResource("1_isdea")
+backShiny = ExtResource("2_xj2gm")
+icon = ExtResource("8_jy1vm")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_t1ji8")]([SubResource("Resource_k4xk7"), SubResource("Resource_2qj4e"), SubResource("Resource_fkx2i"), SubResource("Resource_wqbcp"), SubResource("Resource_yc5lt"), SubResource("Resource_r26tk"), SubResource("Resource_r2udb"), SubResource("Resource_iat7f"), SubResource("Resource_bkyc7"), SubResource("Resource_jc03e"), SubResource("Resource_6rbw2"), SubResource("Resource_tfj33")])
+formSpeciesIDTable = Array[int]([671, 1142, 1143, 1144, 1145])

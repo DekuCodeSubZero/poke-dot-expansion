@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bdjvi7mlhl7sr"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_yw1rh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_jwnqq"]
+
+[sub_resource type="Resource" id="Resource_heo32"]
+script = ExtResource("1_yw1rh")
+moveEffect = 15
+chance = 70
+selfTarget = true
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_jwnqq")
+id = 451
+moveName = "Charge Beam"
+description = "Fires a beam of electricity.
+May raise Sp. Atk."
+type = 14
+category = 2
+power = 50
+accuracy = 90
+pp = 10
+additionalEffects = Array[ExtResource("1_yw1rh")]([SubResource("Resource_heo32")])

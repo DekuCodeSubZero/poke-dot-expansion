@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bx4e6r2x3l2cf"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_0ap8b"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_pkuly"]
+
+[sub_resource type="Resource" id="Resource_swmoh"]
+script = ExtResource("1_0ap8b")
+moveEffect = 16
+stageSpeed = 1
+
+[sub_resource type="Resource" id="Resource_iisfb"]
+script = ExtResource("1_0ap8b")
+moveEffect = 15
+stageAtk = 1
+stageDef = 1
+
+[sub_resource type="Resource" id="Resource_w5qy5"]
+script = ExtResource("1_0ap8b")
+moveEffect = 22
+
+[resource]
+script = ExtResource("2_pkuly")
+id = 174
+moveName = "Curse"
+description = "A move that functions
+differently for Ghosts."
+effect = 56
+type = 8
+category = 3
+accuracy = 0
+pp = 10
+zMoveValue = 5
+ignoresProtect = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_0ap8b")]([SubResource("Resource_swmoh"), SubResource("Resource_iisfb"), SubResource("Resource_w5qy5")])

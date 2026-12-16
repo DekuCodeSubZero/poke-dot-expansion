@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://diyepku7ahln7"]
+
+[ext_resource type="Texture2D" uid="uid://02iwgj5d02ep" path="res://graphics/pokemon/deoxys/attack/back.png" id="1_07w1k"]
+[ext_resource type="Texture2D" uid="uid://csbky8i4ls1xc" path="res://graphics/pokemon/deoxys/attack/back_shiny.png" id="2_px6ok"]
+[ext_resource type="AudioStream" uid="uid://d0swbgab1kyxk" path="res://sfx/se/cries/deoxys.wav" id="3_f0pmk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4hp8t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6bw58"]
+[ext_resource type="Texture2D" uid="uid://b0hg3hbb08lau" path="res://graphics/pokemon/deoxys/attack/front.png" id="6_32p5g"]
+[ext_resource type="Texture2D" uid="uid://nbhh0mb2qvk8" path="res://graphics/pokemon/deoxys/attack/front_shiny.png" id="7_kyq0l"]
+[ext_resource type="Texture2D" uid="uid://esmc6tfft4xc" path="res://graphics/pokemon/deoxys/attack/icon.png" id="8_5asf6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fkbl4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nwwhy"]
+
+[sub_resource type="Resource" id="Resource_2xwm3"]
+script = ExtResource("5_6bw58")
+metodo = 2
+especieDestino = 1055
+item = 743
+
+[sub_resource type="Resource" id="Resource_stea5"]
+script = ExtResource("9_fkbl4")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_qt5j2"]
+script = ExtResource("9_fkbl4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_88l1u"]
+script = ExtResource("9_fkbl4")
+nivel = 7
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_8rfis"]
+script = ExtResource("9_fkbl4")
+nivel = 13
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_s1x45"]
+script = ExtResource("9_fkbl4")
+nivel = 19
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_0p7p5"]
+script = ExtResource("9_fkbl4")
+nivel = 25
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_5mhgq"]
+script = ExtResource("9_fkbl4")
+nivel = 31
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_ji2uj"]
+script = ExtResource("9_fkbl4")
+nivel = 37
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_1scjx"]
+script = ExtResource("9_fkbl4")
+nivel = 43
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_1dyq5"]
+script = ExtResource("9_fkbl4")
+nivel = 49
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_xbkja"]
+script = ExtResource("9_fkbl4")
+nivel = 55
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_n80d4"]
+script = ExtResource("9_fkbl4")
+nivel = 61
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_fis01"]
+script = ExtResource("9_fkbl4")
+nivel = 67
+moveID = 354
+
+[sub_resource type="Resource" id="Resource_orr4q"]
+script = ExtResource("9_fkbl4")
+nivel = 73
+moveID = 63
+
+[resource]
+script = ExtResource("10_nwwhy")
+id = 1054
+baseHP = 50
+baseAttack = 180
+baseDefense = 20
+baseSpeed = 150
+baseSpAttack = 180
+baseSpDefense = 20
+types = Array[int]([15, 15])
+catchRate = 3
+evYieldAttack = 2
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 0])
+categoryName = "DNA"
+speciesName = "Deoxys"
+cryID = ExtResource("3_f0pmk")
+natDexNum = 386
+height = 1.7
+weight = 60.8
+description = "This Deoxys has transformed into its
+aggressive guise. It can fool enemies
+by altering its appearance."
+frontNormal = ExtResource("6_32p5g")
+frontShiny = ExtResource("7_kyq0l")
+backNormal = ExtResource("1_07w1k")
+backShiny = ExtResource("2_px6ok")
+icon = ExtResource("8_5asf6")
+levelUpLearnset = Array[ExtResource("9_fkbl4")]([SubResource("Resource_stea5"), SubResource("Resource_qt5j2"), SubResource("Resource_88l1u"), SubResource("Resource_8rfis"), SubResource("Resource_s1x45"), SubResource("Resource_0p7p5"), SubResource("Resource_5mhgq"), SubResource("Resource_ji2uj"), SubResource("Resource_1scjx"), SubResource("Resource_1dyq5"), SubResource("Resource_xbkja"), SubResource("Resource_n80d4"), SubResource("Resource_fis01"), SubResource("Resource_orr4q")])
+formSpeciesIDTable = Array[int]([386, 1054, 1055, 1056])
+formChangeTable = Array[ExtResource("5_6bw58")]([SubResource("Resource_2xwm3")])
+isMythical = true
+isFrontierBanned = true

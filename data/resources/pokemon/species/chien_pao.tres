@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnnwdtvvr42bx"]
+
+[ext_resource type="Texture2D" uid="uid://tnjcg13wtii4" path="res://graphics/pokemon/chien_pao/back.png" id="1_hbr7h"]
+[ext_resource type="Texture2D" uid="uid://cejr0n6irred1" path="res://graphics/pokemon/chien_pao/back_shiny.png" id="2_opuim"]
+[ext_resource type="AudioStream" uid="uid://cc1pdftypo1jq" path="res://sfx/se/cries/chien_pao.wav" id="3_ks3fo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8aqx7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hbvol"]
+[ext_resource type="Texture2D" uid="uid://f5j7e43vd411" path="res://graphics/pokemon/chien_pao/front.png" id="6_60e2y"]
+[ext_resource type="Texture2D" uid="uid://n01r0uuex744" path="res://graphics/pokemon/chien_pao/front_shiny.png" id="7_r1av1"]
+[ext_resource type="Texture2D" uid="uid://bl0sbeutfpir7" path="res://graphics/pokemon/chien_pao/icon.png" id="8_qejyc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bh2us"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_14bha"]
+
+[sub_resource type="Resource" id="Resource_scctf"]
+script = ExtResource("9_bh2us")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_0qbeo"]
+script = ExtResource("9_bh2us")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_q40nv"]
+script = ExtResource("9_bh2us")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_siy7w"]
+script = ExtResource("9_bh2us")
+nivel = 5
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_jt84x"]
+script = ExtResource("9_bh2us")
+nivel = 10
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_maumt"]
+script = ExtResource("9_bh2us")
+nivel = 15
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_gq7sx"]
+script = ExtResource("9_bh2us")
+nivel = 15
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_gjbtd"]
+script = ExtResource("9_bh2us")
+nivel = 20
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_am0qd"]
+script = ExtResource("9_bh2us")
+nivel = 25
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_68vba"]
+script = ExtResource("9_bh2us")
+nivel = 30
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_bnxkh"]
+script = ExtResource("9_bh2us")
+nivel = 35
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_1yyh7"]
+script = ExtResource("9_bh2us")
+nivel = 40
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_nm8ye"]
+script = ExtResource("9_bh2us")
+nivel = 45
+moveID = 556
+
+[sub_resource type="Resource" id="Resource_i505i"]
+script = ExtResource("9_bh2us")
+nivel = 50
+moveID = 803
+
+[sub_resource type="Resource" id="Resource_acul5"]
+script = ExtResource("9_bh2us")
+nivel = 55
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_5tjv7"]
+script = ExtResource("9_bh2us")
+nivel = 60
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_id8rr"]
+script = ExtResource("9_bh2us")
+nivel = 65
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_u5b1e"]
+script = ExtResource("9_bh2us")
+nivel = 70
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_hgs8c"]
+script = ExtResource("9_bh2us")
+nivel = 75
+moveID = 329
+
+[resource]
+script = ExtResource("10_14bha")
+id = 1395
+baseHP = 80
+baseAttack = 120
+baseDefense = 80
+baseSpeed = 135
+baseSpAttack = 90
+baseSpDefense = 65
+types = Array[int]([18, 16])
+catchRate = 6
+expYield = 285
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([285, 0, 0])
+categoryName = "Ruinous"
+speciesName = "Chien-Pao"
+cryID = ExtResource("3_ks3fo")
+natDexNum = 1395
+height = 1.9
+weight = 152.2
+description = "This Pokémon can control 100 tons
+of fallen snow. It plays around
+innocently by leaping in and out of
+avalanches it has caused."
+bodyColor = 8
+frontNormal = ExtResource("6_60e2y")
+frontShiny = ExtResource("7_r1av1")
+backNormal = ExtResource("1_hbr7h")
+backShiny = ExtResource("2_opuim")
+icon = ExtResource("8_qejyc")
+frontPicYOffset = 5
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_bh2us")]([SubResource("Resource_scctf"), SubResource("Resource_0qbeo"), SubResource("Resource_q40nv"), SubResource("Resource_siy7w"), SubResource("Resource_jt84x"), SubResource("Resource_maumt"), SubResource("Resource_gq7sx"), SubResource("Resource_gjbtd"), SubResource("Resource_am0qd"), SubResource("Resource_68vba"), SubResource("Resource_bnxkh"), SubResource("Resource_1yyh7"), SubResource("Resource_nm8ye"), SubResource("Resource_i505i"), SubResource("Resource_acul5"), SubResource("Resource_5tjv7"), SubResource("Resource_id8rr"), SubResource("Resource_u5b1e"), SubResource("Resource_hgs8c")])
+isSubLegendary = true

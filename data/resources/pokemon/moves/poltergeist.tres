@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bjyblrtky8e3d"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_y02r8"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7qeam"]
+
+[sub_resource type="Resource" id="Resource_6bjy0"]
+script = ExtResource("1_y02r8")
+moveEffect = 175
+preAttackEffect = true
+
+[resource]
+script = ExtResource("2_7qeam")
+id = 737
+moveName = "Poltergeist"
+description = "Control foe's item to attack.
+Fails if foe has no item."
+effect = 235
+type = 8
+power = 110
+accuracy = 90
+additionalEffects = Array[ExtResource("1_y02r8")]([SubResource("Resource_6bjy0")])

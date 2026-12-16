@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cds0mg7qxuugg"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_vabgd"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_irmsi"]
+
+[sub_resource type="Resource" id="Resource_kue7n"]
+script = ExtResource("1_vabgd")
+moveEffect = 169
+
+[resource]
+script = ExtResource("2_irmsi")
+id = 927
+moveName = "G-Max Centiferno"
+description = "G-Max Centiskorch attack.
+Traps the foe in flames."
+effect = 255
+type = 11
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_vabgd")]([SubResource("Resource_kue7n")])

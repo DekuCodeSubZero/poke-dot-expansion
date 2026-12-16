@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c04yw2xgu4160"]
+
+[ext_resource type="Texture2D" uid="uid://my5uyt6dhs3y" path="res://graphics/pokemon/luxray/back.png" id="1_6pj5m"]
+[ext_resource type="Texture2D" uid="uid://b8kqvaventhnd" path="res://graphics/pokemon/luxray/back_shiny.png" id="2_8oelo"]
+[ext_resource type="AudioStream" uid="uid://by4p5d6ccmdo1" path="res://sfx/se/cries/luxray.wav" id="3_u4k4c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_u30n0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mn5v2"]
+[ext_resource type="Texture2D" uid="uid://biyfhym3qkq0k" path="res://graphics/pokemon/luxray/front.png" id="6_apl42"]
+[ext_resource type="Texture2D" uid="uid://dau8al8y5w0wo" path="res://graphics/pokemon/luxray/front_shiny.png" id="7_ib05w"]
+[ext_resource type="Texture2D" uid="uid://jjsxckvtfaob" path="res://graphics/pokemon/luxray/icon.png" id="8_xitmt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kl856"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h75pa"]
+
+[sub_resource type="Resource" id="Resource_4lg0o"]
+script = ExtResource("9_kl856")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_x72b0"]
+script = ExtResource("9_kl856")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_of827"]
+script = ExtResource("9_kl856")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_sfrcm"]
+script = ExtResource("9_kl856")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_puxpe"]
+script = ExtResource("9_kl856")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_xmdid"]
+script = ExtResource("9_kl856")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_opbvv"]
+script = ExtResource("9_kl856")
+nivel = 18
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_eaf7d"]
+script = ExtResource("9_kl856")
+nivel = 24
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_f6nh7"]
+script = ExtResource("9_kl856")
+nivel = 33
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_u0u34"]
+script = ExtResource("9_kl856")
+nivel = 40
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_4ibr7"]
+script = ExtResource("9_kl856")
+nivel = 48
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_ik51s"]
+script = ExtResource("9_kl856")
+nivel = 56
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0ru7s"]
+script = ExtResource("9_kl856")
+nivel = 64
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_5cuam"]
+script = ExtResource("9_kl856")
+nivel = 72
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_e2bvq"]
+script = ExtResource("9_kl856")
+nivel = 80
+moveID = 528
+
+[resource]
+script = ExtResource("10_h75pa")
+id = 405
+baseHP = 80
+baseAttack = 120
+baseDefense = 79
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 79
+types = Array[int]([14, 14])
+catchRate = 45
+expYield = 262
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([79, 22, 62])
+categoryName = "Gleam Eyes"
+speciesName = "Luxray"
+cryID = ExtResource("3_u4k4c")
+natDexNum = 405
+height = 1.4
+weight = 42.0
+description = "It has eyes which can see through
+anything. Luxray's ability to see
+through objects comes in handy when
+it's scouting for danger."
+bodyColor = 1
+frontNormal = ExtResource("6_apl42")
+frontShiny = ExtResource("7_ib05w")
+backNormal = ExtResource("1_6pj5m")
+backShiny = ExtResource("2_8oelo")
+icon = ExtResource("8_xitmt")
+frontPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_kl856")]([SubResource("Resource_4lg0o"), SubResource("Resource_x72b0"), SubResource("Resource_of827"), SubResource("Resource_sfrcm"), SubResource("Resource_puxpe"), SubResource("Resource_xmdid"), SubResource("Resource_opbvv"), SubResource("Resource_eaf7d"), SubResource("Resource_f6nh7"), SubResource("Resource_u0u34"), SubResource("Resource_4ibr7"), SubResource("Resource_ik51s"), SubResource("Resource_0ru7s"), SubResource("Resource_5cuam"), SubResource("Resource_e2bvq")])

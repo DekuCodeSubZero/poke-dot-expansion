@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dr0joppyy73t8"]
+
+[ext_resource type="Texture2D" uid="uid://bgav62gwqiehj" path="res://graphics/pokemon/pidgeot/back.png" id="1_cy0r5"]
+[ext_resource type="Texture2D" uid="uid://bv680o0s0goqj" path="res://graphics/pokemon/pidgeot/back_shiny.png" id="2_8g2n4"]
+[ext_resource type="AudioStream" uid="uid://c7c0713220yy2" path="res://sfx/se/cries/pidgeot.wav" id="3_tdj1i"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kiwwh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sbp88"]
+[ext_resource type="Texture2D" uid="uid://b8nwwfd7x321i" path="res://graphics/pokemon/pidgeot/front.png" id="6_2rjwb"]
+[ext_resource type="Texture2D" uid="uid://c24p13crgclcr" path="res://graphics/pokemon/pidgeot/front_shiny.png" id="7_1rn17"]
+[ext_resource type="Texture2D" uid="uid://ch3sldp3koqyb" path="res://graphics/pokemon/pidgeot/icon.png" id="8_pvii7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k62kf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0biq4"]
+
+[sub_resource type="Resource" id="Resource_a05vb"]
+script = ExtResource("5_sbp88")
+metodo = 14
+especieDestino = 911
+item = 297
+
+[sub_resource type="Resource" id="Resource_dlkur"]
+script = ExtResource("5_sbp88")
+metodo = 5
+especieDestino = 18
+
+[sub_resource type="Resource" id="Resource_7xqqd"]
+script = ExtResource("5_sbp88")
+metodo = 7
+especieDestino = 18
+
+[sub_resource type="Resource" id="Resource_4moxj"]
+script = ExtResource("9_k62kf")
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_67w5l"]
+script = ExtResource("9_k62kf")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hx6uw"]
+script = ExtResource("9_k62kf")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_ppmkk"]
+script = ExtResource("9_k62kf")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_d4u4k"]
+script = ExtResource("9_k62kf")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_75us6"]
+script = ExtResource("9_k62kf")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_gcm0p"]
+script = ExtResource("9_k62kf")
+nivel = 9
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_61kui"]
+script = ExtResource("9_k62kf")
+nivel = 13
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_xdw44"]
+script = ExtResource("9_k62kf")
+nivel = 17
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_7rawr"]
+script = ExtResource("9_k62kf")
+nivel = 22
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_4whoo"]
+script = ExtResource("9_k62kf")
+nivel = 27
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_phgdu"]
+script = ExtResource("9_k62kf")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_u8nwf"]
+script = ExtResource("9_k62kf")
+nivel = 38
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_x067i"]
+script = ExtResource("9_k62kf")
+nivel = 44
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_tcork"]
+script = ExtResource("9_k62kf")
+nivel = 50
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_6hwd5"]
+script = ExtResource("9_k62kf")
+nivel = 56
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_4ve5a"]
+script = ExtResource("9_k62kf")
+nivel = 62
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_4i4r3"]
+script = ExtResource("9_k62kf")
+nivel = 68
+moveID = 542
+
+[resource]
+script = ExtResource("10_0biq4")
+id = 18
+baseHP = 83
+baseAttack = 80
+baseDefense = 75
+baseSpAttack = 70
+baseSpDefense = 70
+types = Array[int]([1, 3])
+catchRate = 45
+expYield = 240
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([51, 77, 145])
+categoryName = "Bird"
+speciesName = "Pidgeot"
+cryID = ExtResource("3_tdj1i")
+natDexNum = 18
+height = 1.5
+weight = 39.5
+description = "This Pokémon has gorgeous, glossy
+feathers. Many Trainers are so captivated
+by the beautiful feathers on its head that
+they choose Pidgeot as their Pokémon."
+bodyColor = 5
+frontNormal = ExtResource("6_2rjwb")
+frontShiny = ExtResource("7_1rn17")
+backNormal = ExtResource("1_cy0r5")
+backShiny = ExtResource("2_8g2n4")
+icon = ExtResource("8_pvii7")
+levelUpLearnset = Array[ExtResource("9_k62kf")]([SubResource("Resource_4moxj"), SubResource("Resource_67w5l"), SubResource("Resource_hx6uw"), SubResource("Resource_ppmkk"), SubResource("Resource_d4u4k"), SubResource("Resource_75us6"), SubResource("Resource_gcm0p"), SubResource("Resource_61kui"), SubResource("Resource_xdw44"), SubResource("Resource_7rawr"), SubResource("Resource_4whoo"), SubResource("Resource_phgdu"), SubResource("Resource_u8nwf"), SubResource("Resource_x067i"), SubResource("Resource_tcork"), SubResource("Resource_6hwd5"), SubResource("Resource_4ve5a"), SubResource("Resource_4i4r3")])
+formSpeciesIDTable = Array[int]([18, 911])
+formChangeTable = Array[ExtResource("5_sbp88")]([SubResource("Resource_a05vb"), SubResource("Resource_dlkur"), SubResource("Resource_7xqqd")])

@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b48v8jy34h1rp"]
+
+[ext_resource type="Texture2D" uid="uid://cl6q3m6yimmob" path="res://graphics/pokemon/iron_leaves/back.png" id="1_uayo4"]
+[ext_resource type="Texture2D" uid="uid://bo3jlockjwimc" path="res://graphics/pokemon/iron_leaves/back_shiny.png" id="2_15x2x"]
+[ext_resource type="AudioStream" uid="uid://cplsycefr5ep2" path="res://sfx/se/cries/iron_leaves.wav" id="3_2f4kn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_x4inx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mpcep"]
+[ext_resource type="Texture2D" uid="uid://cojq1a2coi5nt" path="res://graphics/pokemon/iron_leaves/front.png" id="6_i7aeq"]
+[ext_resource type="Texture2D" uid="uid://ufi56p77huq3" path="res://graphics/pokemon/iron_leaves/front_shiny.png" id="7_xq7a6"]
+[ext_resource type="Texture2D" uid="uid://bgsvt8yvt8yqa" path="res://graphics/pokemon/iron_leaves/icon.png" id="8_5odfn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rkwad"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fcyyn"]
+
+[sub_resource type="Resource" id="Resource_3jeft"]
+script = ExtResource("9_rkwad")
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_tpjx1"]
+script = ExtResource("9_rkwad")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_721s0"]
+script = ExtResource("9_rkwad")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_nim5b"]
+script = ExtResource("9_rkwad")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_p1h4u"]
+script = ExtResource("9_rkwad")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_bq6u3"]
+script = ExtResource("9_rkwad")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_tt5j1"]
+script = ExtResource("9_rkwad")
+nivel = 7
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_pu7ix"]
+script = ExtResource("9_rkwad")
+nivel = 14
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_533hf"]
+script = ExtResource("9_rkwad")
+nivel = 21
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_th8j3"]
+script = ExtResource("9_rkwad")
+nivel = 28
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_4m6ia"]
+script = ExtResource("9_rkwad")
+nivel = 35
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_dc2hg"]
+script = ExtResource("9_rkwad")
+nivel = 42
+moveID = 533
+
+[sub_resource type="Resource" id="Resource_4ykcy"]
+script = ExtResource("9_rkwad")
+nivel = 49
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_qelk2"]
+script = ExtResource("9_rkwad")
+nivel = 56
+moveID = 827
+
+[sub_resource type="Resource" id="Resource_d5i16"]
+script = ExtResource("9_rkwad")
+nivel = 63
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_dvowx"]
+script = ExtResource("9_rkwad")
+nivel = 70
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_7cdp5"]
+script = ExtResource("9_rkwad")
+nivel = 77
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_wxqcw"]
+script = ExtResource("9_rkwad")
+nivel = 84
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_mq06e"]
+script = ExtResource("9_rkwad")
+nivel = 91
+moveID = 632
+
+[resource]
+script = ExtResource("10_fcyyn")
+id = 1407
+baseHP = 90
+baseAttack = 130
+baseDefense = 88
+baseSpeed = 104
+baseSpAttack = 70
+baseSpDefense = 108
+types = Array[int]([13, 15])
+catchRate = 5
+expYield = 295
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Leaves"
+cryID = ExtResource("3_2f4kn")
+natDexNum = 1407
+height = 1.5
+weight = 125.0
+description = "According to the few eyewitness accounts
+that exist, it used its shining blades
+to julienne large trees and boulders."
+bodyColor = 3
+frontNormal = ExtResource("6_i7aeq")
+frontShiny = ExtResource("7_xq7a6")
+backNormal = ExtResource("1_uayo4")
+backShiny = ExtResource("2_15x2x")
+icon = ExtResource("8_5odfn")
+frontPicYOffset = 2
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_rkwad")]([SubResource("Resource_3jeft"), SubResource("Resource_tpjx1"), SubResource("Resource_721s0"), SubResource("Resource_nim5b"), SubResource("Resource_p1h4u"), SubResource("Resource_bq6u3"), SubResource("Resource_tt5j1"), SubResource("Resource_pu7ix"), SubResource("Resource_533hf"), SubResource("Resource_th8j3"), SubResource("Resource_4m6ia"), SubResource("Resource_dc2hg"), SubResource("Resource_4ykcy"), SubResource("Resource_qelk2"), SubResource("Resource_d5i16"), SubResource("Resource_dvowx"), SubResource("Resource_7cdp5"), SubResource("Resource_wxqcw"), SubResource("Resource_mq06e")])
+isParadox = true

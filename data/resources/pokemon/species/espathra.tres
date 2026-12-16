@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y3awtv4rbfv4"]
+
+[ext_resource type="Texture2D" uid="uid://dtddf48uf7ipq" path="res://graphics/pokemon/espathra/back.png" id="1_hvt6j"]
+[ext_resource type="Texture2D" uid="uid://60rfjc0wqtvy" path="res://graphics/pokemon/espathra/back_shiny.png" id="2_ykf28"]
+[ext_resource type="AudioStream" uid="uid://crm8rykfgut53" path="res://sfx/se/cries/espathra.wav" id="3_k33na"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8r1wi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o74wi"]
+[ext_resource type="Texture2D" uid="uid://quwtlp50tx25" path="res://graphics/pokemon/espathra/front.png" id="6_33aod"]
+[ext_resource type="Texture2D" uid="uid://q8420061y4xe" path="res://graphics/pokemon/espathra/front_shiny.png" id="7_mth1j"]
+[ext_resource type="Texture2D" uid="uid://d0wb5ob3yd8gi" path="res://graphics/pokemon/espathra/icon.png" id="8_w21c6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eckgk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mcynn"]
+
+[sub_resource type="Resource" id="Resource_8vexg"]
+script = ExtResource("9_eckgk")
+nivel = 0
+moveID = 783
+
+[sub_resource type="Resource" id="Resource_d76rr"]
+script = ExtResource("9_eckgk")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gf2wp"]
+script = ExtResource("9_eckgk")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_twhkh"]
+script = ExtResource("9_eckgk")
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_6gi7v"]
+script = ExtResource("9_eckgk")
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_x17gm"]
+script = ExtResource("9_eckgk")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_kkuo7"]
+script = ExtResource("9_eckgk")
+nivel = 8
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_7b141"]
+script = ExtResource("9_eckgk")
+nivel = 11
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_wonll"]
+script = ExtResource("9_eckgk")
+nivel = 15
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_hl65i"]
+script = ExtResource("9_eckgk")
+nivel = 19
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_2d56x"]
+script = ExtResource("9_eckgk")
+nivel = 24
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_nfp0c"]
+script = ExtResource("9_eckgk")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ujpq6"]
+script = ExtResource("9_eckgk")
+nivel = 34
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_2de1y"]
+script = ExtResource("9_eckgk")
+nivel = 43
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_7vg2a"]
+script = ExtResource("9_eckgk")
+nivel = 49
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_6d1ms"]
+script = ExtResource("9_eckgk")
+nivel = 54
+moveID = 387
+
+[resource]
+script = ExtResource("10_mcynn")
+id = 1344
+baseHP = 95
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 105
+baseSpAttack = 101
+baseSpDefense = 60
+types = Array[int]([15, 15])
+catchRate = 60
+expYield = 168
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([290, 119, 3])
+categoryName = "Ostrich"
+speciesName = "Espathra"
+cryID = ExtResource("3_k33na")
+natDexNum = 1344
+height = 1.9
+weight = 90.0
+description = "It immobilizes opponents by
+bathing them in psychic power from its
+large eyes. Despite its appearance, it
+has a vicious temperament."
+bodyColor = 2
+frontNormal = ExtResource("6_33aod")
+frontShiny = ExtResource("7_mth1j")
+backNormal = ExtResource("1_hvt6j")
+backShiny = ExtResource("2_ykf28")
+icon = ExtResource("8_w21c6")
+frontPicYOffset = 2
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_eckgk")]([SubResource("Resource_8vexg"), SubResource("Resource_d76rr"), SubResource("Resource_gf2wp"), SubResource("Resource_twhkh"), SubResource("Resource_6gi7v"), SubResource("Resource_x17gm"), SubResource("Resource_kkuo7"), SubResource("Resource_7b141"), SubResource("Resource_wonll"), SubResource("Resource_hl65i"), SubResource("Resource_2d56x"), SubResource("Resource_nfp0c"), SubResource("Resource_ujpq6"), SubResource("Resource_2de1y"), SubResource("Resource_7vg2a"), SubResource("Resource_6d1ms")])

@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b1ll8wy4aap1j"]
+
+[ext_resource type="Texture2D" uid="uid://cd5bsngslixfb" path="res://graphics/pokemon/rotom/fan/back.png" id="1_hlux6"]
+[ext_resource type="Texture2D" uid="uid://cfgq8yw8c2rv2" path="res://graphics/pokemon/rotom/fan/back_shiny.png" id="2_cigah"]
+[ext_resource type="AudioStream" uid="uid://dl3hw7amaq78a" path="res://sfx/se/cries/rotom.wav" id="3_yhdvj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fjgqk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yjow1"]
+[ext_resource type="Texture2D" uid="uid://b12jddn6dqr7m" path="res://graphics/pokemon/rotom/fan/front.png" id="6_yqryw"]
+[ext_resource type="Texture2D" uid="uid://cajfws8tttd34" path="res://graphics/pokemon/rotom/fan/front_shiny.png" id="7_8wkvk"]
+[ext_resource type="Texture2D" uid="uid://kpwt22skn6vx" path="res://graphics/pokemon/rotom/fan/icon.png" id="8_di7sf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_udpto"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gox80"]
+
+[sub_resource type="Resource" id="Resource_o4ftf"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 479
+item = 694
+
+[sub_resource type="Resource" id="Resource_vr2ar"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 1064
+item = 694
+
+[sub_resource type="Resource" id="Resource_f13ut"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 1065
+item = 694
+
+[sub_resource type="Resource" id="Resource_7w7we"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 1066
+item = 694
+
+[sub_resource type="Resource" id="Resource_a0bru"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 1067
+item = 694
+
+[sub_resource type="Resource" id="Resource_s4xen"]
+script = ExtResource("5_yjow1")
+metodo = 22
+especieDestino = 1068
+item = 694
+
+[sub_resource type="Resource" id="Resource_hbke6"]
+script = ExtResource("9_udpto")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_bqybk"]
+script = ExtResource("9_udpto")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_dqwti"]
+script = ExtResource("9_udpto")
+nivel = 5
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_d716q"]
+script = ExtResource("9_udpto")
+nivel = 10
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_bulai"]
+script = ExtResource("9_udpto")
+nivel = 15
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_wtvhb"]
+script = ExtResource("9_udpto")
+nivel = 20
+moveID = 486
+
+[sub_resource type="Resource" id="Resource_n4tnl"]
+script = ExtResource("9_udpto")
+nivel = 25
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_55xc3"]
+script = ExtResource("9_udpto")
+nivel = 30
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_mai5h"]
+script = ExtResource("9_udpto")
+nivel = 35
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_2lqqi"]
+script = ExtResource("9_udpto")
+nivel = 40
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_4yreh"]
+script = ExtResource("9_udpto")
+nivel = 45
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_m42pd"]
+script = ExtResource("9_udpto")
+nivel = 50
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_x56jq"]
+script = ExtResource("9_udpto")
+nivel = 55
+moveID = 253
+
+[resource]
+script = ExtResource("10_gox80")
+id = 1067
+baseHP = 50
+baseAttack = 65
+baseDefense = 107
+baseSpeed = 86
+baseSpAttack = 105
+baseSpDefense = 107
+types = Array[int]([14, 3])
+catchRate = 45
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Plasma"
+speciesName = "Rotom"
+cryID = ExtResource("3_yhdvj")
+natDexNum = 479
+height = 0.3
+weight = 0.3
+description = "The first appliance developed that Rotom
+coud inspirit was the electric fan. It uses
+its power over wind in its pranks, happily
+blowing any important documents it finds."
+frontNormal = ExtResource("6_yqryw")
+frontShiny = ExtResource("7_8wkvk")
+backNormal = ExtResource("1_hlux6")
+backShiny = ExtResource("2_cigah")
+icon = ExtResource("8_di7sf")
+frontPicYOffset = 8
+backPicYOffset = 8
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_udpto")]([SubResource("Resource_hbke6"), SubResource("Resource_bqybk"), SubResource("Resource_dqwti"), SubResource("Resource_d716q"), SubResource("Resource_bulai"), SubResource("Resource_wtvhb"), SubResource("Resource_n4tnl"), SubResource("Resource_55xc3"), SubResource("Resource_mai5h"), SubResource("Resource_2lqqi"), SubResource("Resource_4yreh"), SubResource("Resource_m42pd"), SubResource("Resource_x56jq")])
+formSpeciesIDTable = Array[int]([479, 1064, 1065, 1066, 1067, 1068])
+formChangeTable = Array[ExtResource("5_yjow1")]([SubResource("Resource_o4ftf"), SubResource("Resource_vr2ar"), SubResource("Resource_f13ut"), SubResource("Resource_7w7we"), SubResource("Resource_a0bru"), SubResource("Resource_s4xen")])

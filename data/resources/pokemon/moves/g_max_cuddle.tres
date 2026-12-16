@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cwfjddc3c4re6"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5nrxh"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_or33t"]
+
+[sub_resource type="Resource" id="Resource_gxfb1"]
+script = ExtResource("1_5nrxh")
+moveEffect = 75
+onSide = true
+
+[resource]
+script = ExtResource("2_or33t")
+id = 912
+moveName = "G-Max Cuddle"
+description = "G-Max Eevee attack.
+Infatuates opponents."
+effect = 255
+type = 1
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_5nrxh")]([SubResource("Resource_gxfb1")])

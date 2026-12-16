@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ba37e8n75u8e5"]
+
+[ext_resource type="Texture2D" uid="uid://c6jr48ofb3chp" path="res://graphics/pokemon/spinda/back.png" id="1_wh4ci"]
+[ext_resource type="Texture2D" uid="uid://c2in4jmhxhoyy" path="res://graphics/pokemon/spinda/back_shiny.png" id="2_aeu8y"]
+[ext_resource type="AudioStream" uid="uid://bagvrm84q2n7r" path="res://sfx/se/cries/spinda.wav" id="3_qjqgn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4krg7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ysyb2"]
+[ext_resource type="Texture2D" uid="uid://nkhde5m287b2" path="res://graphics/pokemon/spinda/front.png" id="6_151e6"]
+[ext_resource type="Texture2D" uid="uid://4fbr172dbrwe" path="res://graphics/pokemon/spinda/front_shiny.png" id="7_tixjj"]
+[ext_resource type="Texture2D" uid="uid://d3wreyghudy2m" path="res://graphics/pokemon/spinda/icon.png" id="8_tukr0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0tugc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5t3yh"]
+
+[sub_resource type="Resource" id="Resource_3afmc"]
+script = ExtResource("9_0tugc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1x2qe"]
+script = ExtResource("9_0tugc")
+nivel = 5
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_y0g1k"]
+script = ExtResource("9_0tugc")
+nivel = 14
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_rx036"]
+script = ExtResource("9_0tugc")
+nivel = 19
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_i6bfn"]
+script = ExtResource("9_0tugc")
+nivel = 21
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_55ssp"]
+script = ExtResource("9_0tugc")
+nivel = 23
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_afi1a"]
+script = ExtResource("9_0tugc")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_2o62h"]
+script = ExtResource("9_0tugc")
+nivel = 37
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_pwagh"]
+script = ExtResource("9_0tugc")
+nivel = 41
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_8btcd"]
+script = ExtResource("9_0tugc")
+nivel = 46
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_mf18a"]
+script = ExtResource("9_0tugc")
+nivel = 50
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_jqsqe"]
+script = ExtResource("9_0tugc")
+nivel = 55
+moveID = 37
+
+[resource]
+script = ExtResource("10_5t3yh")
+id = 327
+baseHP = 60
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 60
+baseSpAttack = 60
+baseSpDefense = 60
+types = Array[int]([1, 1])
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 4
+eggGroups = Array[int]([5, 8])
+abilities = Array[int]([20, 77, 126])
+categoryName = "Spot Panda"
+speciesName = "Spinda"
+cryID = ExtResource("3_qjqgn")
+natDexNum = 327
+height = 1.1
+weight = 5.0
+description = "It is distinguished by a pattern of
+spots that is always different. Its
+unsteady, tottering walk has the
+effect of fouling its foe's aim."
+bodyColor = 5
+frontNormal = ExtResource("6_151e6")
+frontShiny = ExtResource("7_tixjj")
+backNormal = ExtResource("1_wh4ci")
+backShiny = ExtResource("2_aeu8y")
+icon = ExtResource("8_tukr0")
+frontPicYOffset = 8
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_0tugc")]([SubResource("Resource_3afmc"), SubResource("Resource_1x2qe"), SubResource("Resource_y0g1k"), SubResource("Resource_rx036"), SubResource("Resource_i6bfn"), SubResource("Resource_55ssp"), SubResource("Resource_afi1a"), SubResource("Resource_2o62h"), SubResource("Resource_pwagh"), SubResource("Resource_8btcd"), SubResource("Resource_mf18a"), SubResource("Resource_jqsqe")])

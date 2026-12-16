@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwtpruwxi4xke"]
+
+[ext_resource type="Texture2D" uid="uid://cy0wn3ffyc3pn" path="res://graphics/pokemon/pawmi/back.png" id="1_m3opd"]
+[ext_resource type="Texture2D" uid="uid://uthu1ost47ht" path="res://graphics/pokemon/pawmi/back_shiny.png" id="2_pm33v"]
+[ext_resource type="AudioStream" uid="uid://csv5lkxftp0tt" path="res://sfx/se/cries/pawmi.wav" id="3_mr2eb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jhia2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vvixx"]
+[ext_resource type="Texture2D" uid="uid://v45luf6yso1t" path="res://graphics/pokemon/pawmi/front.png" id="6_bokrg"]
+[ext_resource type="Texture2D" uid="uid://pqofxlxuvndf" path="res://graphics/pokemon/pawmi/front_shiny.png" id="7_kj1ta"]
+[ext_resource type="Texture2D" uid="uid://bd82vwfj6lpfm" path="res://graphics/pokemon/pawmi/icon.png" id="8_a4exs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y2t52"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t60qx"]
+
+[sub_resource type="Resource" id="Resource_dwqhh"]
+script = ExtResource("4_jhia2")
+metodo = 1
+param = 18
+especieDestino = 1306
+
+[sub_resource type="Resource" id="Resource_hru7b"]
+script = ExtResource("9_y2t52")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_8smy8"]
+script = ExtResource("9_y2t52")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_qe14f"]
+script = ExtResource("9_y2t52")
+nivel = 3
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_2cx40"]
+script = ExtResource("9_y2t52")
+nivel = 6
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_0g60g"]
+script = ExtResource("9_y2t52")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_6asdp"]
+script = ExtResource("9_y2t52")
+nivel = 12
+moveID = 609
+
+[sub_resource type="Resource" id="Resource_hwffh"]
+script = ExtResource("9_y2t52")
+nivel = 15
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_ig2hf"]
+script = ExtResource("9_y2t52")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_4x3n3"]
+script = ExtResource("9_y2t52")
+nivel = 23
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_h60k1"]
+script = ExtResource("9_y2t52")
+nivel = 27
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_ugi58"]
+script = ExtResource("9_y2t52")
+nivel = 31
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_flaym"]
+script = ExtResource("9_y2t52")
+nivel = 35
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_dttd5"]
+script = ExtResource("9_y2t52")
+nivel = 38
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_eh1ld"]
+script = ExtResource("9_y2t52")
+nivel = 40
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ki7yp"]
+script = ExtResource("9_y2t52")
+nivel = 44
+moveID = 528
+
+[resource]
+script = ExtResource("10_t60qx")
+id = 1305
+baseHP = 45
+baseAttack = 50
+baseDefense = 20
+baseSpeed = 60
+baseSpAttack = 40
+baseSpDefense = 25
+types = Array[int]([14, 14])
+catchRate = 190
+expYield = 48
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([9, 30, 89])
+categoryName = "Mouse"
+speciesName = "Pawmi"
+cryID = ExtResource("3_mr2eb")
+natDexNum = 1305
+height = 0.3
+weight = 2.5
+description = "The pads of its paws are electricity-
+discharging organs. Pawmi fires
+electricity from its forepaws while
+standing unsteadily on its hind legs."
+bodyColor = 2
+frontNormal = ExtResource("6_bokrg")
+frontShiny = ExtResource("7_kj1ta")
+backNormal = ExtResource("1_m3opd")
+backShiny = ExtResource("2_pm33v")
+icon = ExtResource("8_a4exs")
+frontPicYOffset = 10
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_y2t52")]([SubResource("Resource_hru7b"), SubResource("Resource_8smy8"), SubResource("Resource_qe14f"), SubResource("Resource_2cx40"), SubResource("Resource_0g60g"), SubResource("Resource_6asdp"), SubResource("Resource_hwffh"), SubResource("Resource_ig2hf"), SubResource("Resource_4x3n3"), SubResource("Resource_h60k1"), SubResource("Resource_ugi58"), SubResource("Resource_flaym"), SubResource("Resource_dttd5"), SubResource("Resource_eh1ld"), SubResource("Resource_ki7yp")])
+evolutions = Array[ExtResource("4_jhia2")]([SubResource("Resource_dwqhh")])

@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmwr6io5gofi1"]
+
+[ext_resource type="Texture2D" uid="uid://ih1ctd3ww0po" path="res://graphics/pokemon/chewtle/back.png" id="1_vtetx"]
+[ext_resource type="Texture2D" uid="uid://c6jy84u0hxc1i" path="res://graphics/pokemon/chewtle/back_shiny.png" id="2_jynoi"]
+[ext_resource type="AudioStream" uid="uid://bojhvaxc4jqvh" path="res://sfx/se/cries/chewtle.wav" id="3_j255h"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mv62c"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qubae"]
+[ext_resource type="Texture2D" uid="uid://bdsiddlit8nwo" path="res://graphics/pokemon/chewtle/front.png" id="6_ut7js"]
+[ext_resource type="Texture2D" uid="uid://umv6oal5w4hx" path="res://graphics/pokemon/chewtle/front_shiny.png" id="7_ijuhc"]
+[ext_resource type="Texture2D" uid="uid://dvl3mstuwg824" path="res://graphics/pokemon/chewtle/icon.png" id="8_8rga5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1qn0o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wvthw"]
+
+[sub_resource type="Resource" id="Resource_a3r2r"]
+script = ExtResource("4_mv62c")
+metodo = 1
+param = 22
+especieDestino = 834
+
+[sub_resource type="Resource" id="Resource_j2ff5"]
+script = ExtResource("9_1qn0o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sej2q"]
+script = ExtResource("9_1qn0o")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_email"]
+script = ExtResource("9_1qn0o")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_33462"]
+script = ExtResource("9_1qn0o")
+nivel = 14
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_esysh"]
+script = ExtResource("9_1qn0o")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_1216m"]
+script = ExtResource("9_1qn0o")
+nivel = 28
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_o76ku"]
+script = ExtResource("9_1qn0o")
+nivel = 35
+moveID = 692
+
+[sub_resource type="Resource" id="Resource_2vt7v"]
+script = ExtResource("9_1qn0o")
+nivel = 42
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_sdy2x"]
+script = ExtResource("9_1qn0o")
+nivel = 49
+moveID = 34
+
+[resource]
+script = ExtResource("10_wvthw")
+id = 833
+baseHP = 50
+baseAttack = 64
+baseDefense = 50
+baseSpeed = 44
+baseSpAttack = 38
+baseSpDefense = 38
+types = Array[int]([12, 12])
+expYield = 57
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([173, 75, 33])
+categoryName = "Snapping"
+speciesName = "Chewtle"
+cryID = ExtResource("3_j255h")
+natDexNum = 833
+height = 0.3
+weight = 8.5
+description = "Apparently the itch of its teething
+impels it to snap its jaws at anything
+in front of it."
+bodyColor = 3
+frontNormal = ExtResource("6_ut7js")
+frontShiny = ExtResource("7_ijuhc")
+backNormal = ExtResource("1_vtetx")
+backShiny = ExtResource("2_jynoi")
+icon = ExtResource("8_8rga5")
+frontPicYOffset = 13
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_1qn0o")]([SubResource("Resource_j2ff5"), SubResource("Resource_sej2q"), SubResource("Resource_email"), SubResource("Resource_33462"), SubResource("Resource_esysh"), SubResource("Resource_1216m"), SubResource("Resource_o76ku"), SubResource("Resource_2vt7v"), SubResource("Resource_sdy2x")])
+evolutions = Array[ExtResource("4_mv62c")]([SubResource("Resource_a3r2r")])

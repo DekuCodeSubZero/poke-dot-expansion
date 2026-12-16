@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://rwu2iqeupnjp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_x2kil"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_qq3ys"]
+
+[sub_resource type="Resource" id="Resource_klm6d"]
+script = ExtResource("1_x2kil")
+moveEffect = 9
+chance = 30
+
+[resource]
+script = ExtResource("2_qq3ys")
+id = 689
+moveName = "Double Iron Bash"
+description = "The user spins and hits with
+its arms. May cause flinch."
+type = 9
+power = 60
+strikeCount = 2
+makesContact = true
+punchingMove = true
+minimizeDoubleDamage = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_x2kil")]([SubResource("Resource_klm6d")])

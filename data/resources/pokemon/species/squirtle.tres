@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dk0skaj2hy0j2"]
+
+[ext_resource type="Texture2D" uid="uid://wf6w8yc1y4ml" path="res://graphics/pokemon/squirtle/back.png" id="1_sfx4p"]
+[ext_resource type="Texture2D" uid="uid://dsqwxjg1n3hy3" path="res://graphics/pokemon/squirtle/back_shiny.png" id="2_koxtl"]
+[ext_resource type="AudioStream" uid="uid://cgx3aioxwfkw7" path="res://sfx/se/cries/squirtle.wav" id="3_ynbpe"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rk0v7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jdvyt"]
+[ext_resource type="Texture2D" uid="uid://bs28rarc6pns3" path="res://graphics/pokemon/squirtle/front.png" id="6_6xbb7"]
+[ext_resource type="Texture2D" uid="uid://bjudanvel2ro7" path="res://graphics/pokemon/squirtle/front_shiny.png" id="7_djjxj"]
+[ext_resource type="Texture2D" uid="uid://cuof57mnfiaay" path="res://graphics/pokemon/squirtle/icon.png" id="8_yutjt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bik1c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_w5vyr"]
+
+[sub_resource type="Resource" id="Resource_whpua"]
+script = ExtResource("4_rk0v7")
+metodo = 1
+param = 16
+especieDestino = 8
+
+[sub_resource type="Resource" id="Resource_2vk75"]
+script = ExtResource("9_bik1c")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_id34w"]
+script = ExtResource("9_bik1c")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_0bio8"]
+script = ExtResource("9_bik1c")
+nivel = 3
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ri276"]
+script = ExtResource("9_bik1c")
+nivel = 6
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_tqh8w"]
+script = ExtResource("9_bik1c")
+nivel = 9
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_eirhc"]
+script = ExtResource("9_bik1c")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_e1ry1"]
+script = ExtResource("9_bik1c")
+nivel = 15
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_dwkc5"]
+script = ExtResource("9_bik1c")
+nivel = 18
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_u4h1w"]
+script = ExtResource("9_bik1c")
+nivel = 21
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_ypevp"]
+script = ExtResource("9_bik1c")
+nivel = 24
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_6ndtp"]
+script = ExtResource("9_bik1c")
+nivel = 27
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_wmoc8"]
+script = ExtResource("9_bik1c")
+nivel = 30
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_gill8"]
+script = ExtResource("9_bik1c")
+nivel = 33
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_e7jck"]
+script = ExtResource("9_bik1c")
+nivel = 36
+moveID = 762
+
+[resource]
+script = ExtResource("10_w5vyr")
+id = 7
+baseHP = 44
+baseAttack = 48
+baseDefense = 65
+baseSpeed = 43
+baseSpAttack = 50
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 44])
+categoryName = "Tiny Turtle"
+speciesName = "Squirtle"
+cryID = ExtResource("3_ynbpe")
+natDexNum = 7
+height = 0.5
+weight = 9.0
+description = "Its shell is not just for protection.
+Its rounded shape and the grooves on its
+surface minimize resistance in water,
+enabling Squirtle to swim at high speeds."
+bodyColor = 1
+frontNormal = ExtResource("6_6xbb7")
+frontShiny = ExtResource("7_djjxj")
+backNormal = ExtResource("1_sfx4p")
+backShiny = ExtResource("2_koxtl")
+icon = ExtResource("8_yutjt")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_bik1c")]([SubResource("Resource_2vk75"), SubResource("Resource_id34w"), SubResource("Resource_0bio8"), SubResource("Resource_ri276"), SubResource("Resource_tqh8w"), SubResource("Resource_eirhc"), SubResource("Resource_e1ry1"), SubResource("Resource_dwkc5"), SubResource("Resource_u4h1w"), SubResource("Resource_ypevp"), SubResource("Resource_6ndtp"), SubResource("Resource_wmoc8"), SubResource("Resource_gill8"), SubResource("Resource_e7jck")])
+evolutions = Array[ExtResource("4_rk0v7")]([SubResource("Resource_whpua")])

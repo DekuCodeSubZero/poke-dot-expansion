@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b41vbtmog7pfl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_6rk1j"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_d40q7"]
+
+[sub_resource type="Resource" id="Resource_107n3"]
+script = ExtResource("1_6rk1j")
+moveEffect = 3
+
+[resource]
+script = ExtResource("2_d40q7")
+id = 682
+moveName = "Sizzly Slide"
+description = "Cloaks in fire and charges.
+This always inflicts a burn."
+type = 11
+power = 60
+pp = 20
+makesContact = true
+thawsUser = true
+mirrorMoveBanned = true
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_6rk1j")]([SubResource("Resource_107n3")])

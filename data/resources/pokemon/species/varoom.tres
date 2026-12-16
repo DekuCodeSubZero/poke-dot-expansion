@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://nx170bpumxlo"]
+
+[ext_resource type="Texture2D" uid="uid://cqkmwm2rb3pl" path="res://graphics/pokemon/varoom/back.png" id="1_6ydkn"]
+[ext_resource type="Texture2D" uid="uid://bd4l1cn4l0oka" path="res://graphics/pokemon/varoom/back_shiny.png" id="2_rf2x1"]
+[ext_resource type="AudioStream" uid="uid://dfdy7dsv4ka2b" path="res://sfx/se/cries/varoom.wav" id="3_5tkva"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ef5gk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a1uu4"]
+[ext_resource type="Texture2D" uid="uid://ctxhiaib655fa" path="res://graphics/pokemon/varoom/front.png" id="6_ya3ob"]
+[ext_resource type="Texture2D" uid="uid://7ylnqpmknifw" path="res://graphics/pokemon/varoom/front_shiny.png" id="7_j4166"]
+[ext_resource type="Texture2D" uid="uid://bcayu6m2asee5" path="res://graphics/pokemon/varoom/icon.png" id="8_qwi8a"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ekyau"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pa0dc"]
+
+[sub_resource type="Resource" id="Resource_dptvi"]
+script = ExtResource("4_ef5gk")
+metodo = 1
+param = 40
+especieDestino = 1355
+
+[sub_resource type="Resource" id="Resource_ie3o3"]
+script = ExtResource("9_ekyau")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_y6beq"]
+script = ExtResource("9_ekyau")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_rgyu1"]
+script = ExtResource("9_ekyau")
+nivel = 4
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_s6ykn"]
+script = ExtResource("9_ekyau")
+nivel = 7
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fna5n"]
+script = ExtResource("9_ekyau")
+nivel = 10
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_jwrst"]
+script = ExtResource("9_ekyau")
+nivel = 13
+moveID = 124
+
+[sub_resource type="Resource" id="Resource_giai2"]
+script = ExtResource("9_ekyau")
+nivel = 17
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_yo8jh"]
+script = ExtResource("9_ekyau")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_3jfqd"]
+script = ExtResource("9_ekyau")
+nivel = 25
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_ppe0f"]
+script = ExtResource("9_ekyau")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_ctvb5"]
+script = ExtResource("9_ekyau")
+nivel = 32
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_wnc61"]
+script = ExtResource("9_ekyau")
+nivel = 36
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_lfkpd"]
+script = ExtResource("9_ekyau")
+nivel = 41
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_i8d10"]
+script = ExtResource("9_ekyau")
+nivel = 46
+moveID = 787
+
+[sub_resource type="Resource" id="Resource_jp5pv"]
+script = ExtResource("9_ekyau")
+nivel = 50
+moveID = 441
+
+[resource]
+script = ExtResource("10_pa0dc")
+id = 1354
+baseHP = 45
+baseAttack = 70
+baseDefense = 63
+baseSpeed = 47
+baseSpAttack = 30
+baseSpDefense = 45
+types = Array[int]([9, 4])
+catchRate = 190
+expYield = 60
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([142, 0, 112])
+categoryName = "Single-Cyl"
+speciesName = "Varoom"
+cryID = ExtResource("3_5tkva")
+natDexNum = 1354
+height = 1.0
+weight = 35.0
+description = "The steel section is Varoom's
+actual body. This Pokémon clings to
+rocks and converts the minerals within
+into energy to fuel its activities."
+bodyColor = 7
+frontNormal = ExtResource("6_ya3ob")
+frontShiny = ExtResource("7_j4166")
+backNormal = ExtResource("1_6ydkn")
+backShiny = ExtResource("2_rf2x1")
+icon = ExtResource("8_qwi8a")
+frontPicYOffset = 14
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_ekyau")]([SubResource("Resource_ie3o3"), SubResource("Resource_y6beq"), SubResource("Resource_rgyu1"), SubResource("Resource_s6ykn"), SubResource("Resource_fna5n"), SubResource("Resource_jwrst"), SubResource("Resource_giai2"), SubResource("Resource_yo8jh"), SubResource("Resource_3jfqd"), SubResource("Resource_ppe0f"), SubResource("Resource_ctvb5"), SubResource("Resource_wnc61"), SubResource("Resource_lfkpd"), SubResource("Resource_i8d10"), SubResource("Resource_jp5pv")])
+evolutions = Array[ExtResource("4_ef5gk")]([SubResource("Resource_dptvi")])

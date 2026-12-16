@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bkbepf0n8uexi"]
+
+[ext_resource type="Texture2D" uid="uid://0omo3bw2cyu7" path="res://graphics/pokemon/oddish/back.png" id="1_cdv03"]
+[ext_resource type="Texture2D" uid="uid://4rb8fno87hsc" path="res://graphics/pokemon/oddish/back_shiny.png" id="2_6hyq3"]
+[ext_resource type="AudioStream" uid="uid://dja1p5nbxu7js" path="res://sfx/se/cries/oddish.wav" id="3_bligr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0425d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7471m"]
+[ext_resource type="Texture2D" uid="uid://bkuuei3hg64jf" path="res://graphics/pokemon/oddish/front.png" id="6_kji4v"]
+[ext_resource type="Texture2D" uid="uid://beq30sgof2q4" path="res://graphics/pokemon/oddish/front_shiny.png" id="7_2i553"]
+[ext_resource type="Texture2D" uid="uid://w5yh6g2jkgjh" path="res://graphics/pokemon/oddish/icon.png" id="8_2xa41"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y0qjj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qrcce"]
+
+[sub_resource type="Resource" id="Resource_s47x2"]
+script = ExtResource("4_0425d")
+metodo = 1
+param = 21
+especieDestino = 44
+
+[sub_resource type="Resource" id="Resource_lec24"]
+script = ExtResource("9_y0qjj")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_wk0fo"]
+script = ExtResource("9_y0qjj")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_3p5ok"]
+script = ExtResource("9_y0qjj")
+nivel = 4
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_qft1t"]
+script = ExtResource("9_y0qjj")
+nivel = 8
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_6v3xm"]
+script = ExtResource("9_y0qjj")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_hcavg"]
+script = ExtResource("9_y0qjj")
+nivel = 14
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_dpksr"]
+script = ExtResource("9_y0qjj")
+nivel = 16
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_1hdd0"]
+script = ExtResource("9_y0qjj")
+nivel = 18
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_6xc0u"]
+script = ExtResource("9_y0qjj")
+nivel = 20
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_u4h60"]
+script = ExtResource("9_y0qjj")
+nivel = 24
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_hirhj"]
+script = ExtResource("9_y0qjj")
+nivel = 28
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_u238v"]
+script = ExtResource("9_y0qjj")
+nivel = 32
+moveID = 580
+
+[sub_resource type="Resource" id="Resource_sxpr3"]
+script = ExtResource("9_y0qjj")
+nivel = 36
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_2cv4h"]
+script = ExtResource("9_y0qjj")
+nivel = 40
+moveID = 80
+
+[resource]
+script = ExtResource("10_qrcce")
+id = 43
+baseHP = 45
+baseAttack = 50
+baseDefense = 55
+baseSpeed = 30
+baseSpAttack = 75
+types = Array[int]([13, 4])
+evYieldSpAttack = 1
+itemRare = 455
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([34, 0, 50])
+categoryName = "Weed"
+speciesName = "Oddish"
+cryID = ExtResource("3_bligr")
+natDexNum = 43
+height = 0.5
+weight = 5.4
+description = "This Pokémon grows by absorbing moonlight.
+During the daytime, it buries itself in the
+ground, leaving only its leaves exposed to
+avoid detection by its enemies."
+bodyColor = 1
+frontNormal = ExtResource("6_kji4v")
+frontShiny = ExtResource("7_2i553")
+backNormal = ExtResource("1_cdv03")
+backShiny = ExtResource("2_6hyq3")
+icon = ExtResource("8_2xa41")
+frontPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_y0qjj")]([SubResource("Resource_lec24"), SubResource("Resource_wk0fo"), SubResource("Resource_3p5ok"), SubResource("Resource_qft1t"), SubResource("Resource_6v3xm"), SubResource("Resource_hcavg"), SubResource("Resource_dpksr"), SubResource("Resource_1hdd0"), SubResource("Resource_6xc0u"), SubResource("Resource_u4h60"), SubResource("Resource_hirhj"), SubResource("Resource_u238v"), SubResource("Resource_sxpr3"), SubResource("Resource_2cv4h")])
+evolutions = Array[ExtResource("4_0425d")]([SubResource("Resource_s47x2")])

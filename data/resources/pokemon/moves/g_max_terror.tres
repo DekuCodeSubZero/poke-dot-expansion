@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b2r7bik387bqq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_rq6np"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ihivu"]
+
+[sub_resource type="Resource" id="Resource_8ywx3"]
+script = ExtResource("1_rq6np")
+moveEffect = 20
+onSide = true
+
+[resource]
+script = ExtResource("2_ihivu")
+id = 909
+moveName = "G-Max Terror"
+description = "G-Max Gengar attack.
+Prevents the foe's escape."
+effect = 255
+type = 8
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_rq6np")]([SubResource("Resource_8ywx3")])

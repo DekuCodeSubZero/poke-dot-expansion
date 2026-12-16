@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ocsx5t6d6cbi"]
+
+[ext_resource type="Texture2D" uid="uid://h4uejc3a5uim" path="res://graphics/pokemon/urshifu/rapid_strike_gmax/back.png" id="1_x37s1"]
+[ext_resource type="Texture2D" uid="uid://bquy7t7ut4lv0" path="res://graphics/pokemon/urshifu/rapid_strike_gmax/back_shiny.png" id="2_t8qjx"]
+[ext_resource type="AudioStream" uid="uid://rv2ayjo6oqtl" path="res://sfx/se/cries/urshifu_rapid_strike.wav" id="3_ylcut"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lli66"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q0qov"]
+[ext_resource type="Texture2D" uid="uid://btlakawqlc0dx" path="res://graphics/pokemon/urshifu/rapid_strike_gmax/front.png" id="6_aaxym"]
+[ext_resource type="Texture2D" uid="uid://dkmne64dj5vbf" path="res://graphics/pokemon/urshifu/rapid_strike_gmax/front_shiny.png" id="7_v5ui2"]
+[ext_resource type="Texture2D" uid="uid://k8ykc2quhpvy" path="res://graphics/pokemon/urshifu/rapid_strike_gmax/icon.png" id="8_lksnd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uu4wx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k2wm7"]
+
+[sub_resource type="Resource" id="Resource_nsqgb"]
+script = ExtResource("5_q0qov")
+metodo = 20
+especieDestino = 1522
+
+[sub_resource type="Resource" id="Resource_sw33n"]
+script = ExtResource("5_q0qov")
+metodo = 5
+especieDestino = 1230
+
+[sub_resource type="Resource" id="Resource_yimm3"]
+script = ExtResource("5_q0qov")
+metodo = 7
+especieDestino = 1230
+
+[sub_resource type="Resource" id="Resource_thw7f"]
+script = ExtResource("9_uu4wx")
+nivel = 0
+moveID = 746
+
+[sub_resource type="Resource" id="Resource_3kbsy"]
+script = ExtResource("9_uu4wx")
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_6bi60"]
+script = ExtResource("9_uu4wx")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_rxib3"]
+script = ExtResource("9_uu4wx")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_p2v1s"]
+script = ExtResource("9_uu4wx")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_wxx2g"]
+script = ExtResource("9_uu4wx")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_7wrv0"]
+script = ExtResource("9_uu4wx")
+nivel = 12
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_i5ddp"]
+script = ExtResource("9_uu4wx")
+nivel = 16
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_khse2"]
+script = ExtResource("9_uu4wx")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_rx78v"]
+script = ExtResource("9_uu4wx")
+nivel = 24
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_hwjkw"]
+script = ExtResource("9_uu4wx")
+nivel = 28
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_ktnk8"]
+script = ExtResource("9_uu4wx")
+nivel = 32
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_sdkct"]
+script = ExtResource("9_uu4wx")
+nivel = 36
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_11n0t"]
+script = ExtResource("9_uu4wx")
+nivel = 40
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_7kwpc"]
+script = ExtResource("9_uu4wx")
+nivel = 44
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_2gmih"]
+script = ExtResource("9_uu4wx")
+nivel = 48
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_qwwhq"]
+script = ExtResource("9_uu4wx")
+nivel = 52
+moveID = 264
+
+[resource]
+script = ExtResource("10_k2wm7")
+id = 1522
+baseHP = 100
+baseAttack = 130
+baseDefense = 100
+baseSpeed = 97
+baseSpAttack = 63
+baseSpDefense = 60
+types = Array[int]([2, 12])
+catchRate = 3
+expYield = 275
+evYieldAttack = 3
+genderRatio = 31
+eggCycles = 120
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([260, 0, 0])
+categoryName = "Wushu"
+speciesName = "Urshifu"
+cryID = ExtResource("3_ylcut")
+natDexNum = 892
+height = 26.0
+description = "As it waits for the right moment to
+unleash its Gigantamax power, this
+Pokémon maintains a perfect one-
+legged stance. It won't even twitch."
+bodyColor = 7
+frontNormal = ExtResource("6_aaxym")
+frontShiny = ExtResource("7_v5ui2")
+backNormal = ExtResource("1_x37s1")
+backShiny = ExtResource("2_t8qjx")
+icon = ExtResource("8_lksnd")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_uu4wx")]([SubResource("Resource_thw7f"), SubResource("Resource_3kbsy"), SubResource("Resource_6bi60"), SubResource("Resource_rxib3"), SubResource("Resource_p2v1s"), SubResource("Resource_wxx2g"), SubResource("Resource_7wrv0"), SubResource("Resource_i5ddp"), SubResource("Resource_khse2"), SubResource("Resource_rx78v"), SubResource("Resource_hwjkw"), SubResource("Resource_ktnk8"), SubResource("Resource_sdkct"), SubResource("Resource_11n0t"), SubResource("Resource_7kwpc"), SubResource("Resource_2gmih"), SubResource("Resource_qwwhq")])
+formSpeciesIDTable = Array[int]([892, 1230, 1521, 1522])
+formChangeTable = Array[ExtResource("5_q0qov")]([SubResource("Resource_nsqgb"), SubResource("Resource_sw33n"), SubResource("Resource_yimm3")])
+isSubLegendary = true
+isGigantamax = true

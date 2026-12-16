@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxjxekjs7c0yc"]
+
+[ext_resource type="Texture2D" uid="uid://db04gdaeolfkf" path="res://graphics/pokemon/metagross/back.png" id="1_141u6"]
+[ext_resource type="Texture2D" uid="uid://csfb7vsp7efju" path="res://graphics/pokemon/metagross/back_shiny.png" id="2_ew721"]
+[ext_resource type="AudioStream" uid="uid://c7ra4oifclewa" path="res://sfx/se/cries/metagross.wav" id="3_11oif"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gnx0g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nidxv"]
+[ext_resource type="Texture2D" uid="uid://cry4wre8tewnq" path="res://graphics/pokemon/metagross/front.png" id="6_uuwyx"]
+[ext_resource type="Texture2D" uid="uid://esbxd0ymo11n" path="res://graphics/pokemon/metagross/front_shiny.png" id="7_oihm4"]
+[ext_resource type="Texture2D" uid="uid://yjguq63bbus2" path="res://graphics/pokemon/metagross/icon.png" id="8_fap4p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ati10"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lv65g"]
+
+[sub_resource type="Resource" id="Resource_j8xpo"]
+script = ExtResource("5_nidxv")
+metodo = 14
+especieDestino = 943
+item = 329
+
+[sub_resource type="Resource" id="Resource_r6nkp"]
+script = ExtResource("5_nidxv")
+metodo = 5
+especieDestino = 376
+
+[sub_resource type="Resource" id="Resource_gsayd"]
+script = ExtResource("5_nidxv")
+metodo = 7
+especieDestino = 376
+
+[sub_resource type="Resource" id="Resource_ha5oa"]
+script = ExtResource("9_ati10")
+nivel = 0
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_buyi7"]
+script = ExtResource("9_ati10")
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_utjbt"]
+script = ExtResource("9_ati10")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_yg7a1"]
+script = ExtResource("9_ati10")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_aa5o2"]
+script = ExtResource("9_ati10")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_tsuvl"]
+script = ExtResource("9_ati10")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_beq3l"]
+script = ExtResource("9_ati10")
+moveID = 418
+
+[sub_resource type="Resource" id="Resource_wfl4x"]
+script = ExtResource("9_ati10")
+nivel = 6
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_5q2ju"]
+script = ExtResource("9_ati10")
+nivel = 12
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_u3fqr"]
+script = ExtResource("9_ati10")
+nivel = 16
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_bsf6m"]
+script = ExtResource("9_ati10")
+nivel = 26
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_fdglr"]
+script = ExtResource("9_ati10")
+nivel = 34
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_oplwc"]
+script = ExtResource("9_ati10")
+nivel = 42
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_kegdb"]
+script = ExtResource("9_ati10")
+nivel = 52
+moveID = 309
+
+[sub_resource type="Resource" id="Resource_lpdcy"]
+script = ExtResource("9_ati10")
+nivel = 62
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_q8eml"]
+script = ExtResource("9_ati10")
+nivel = 72
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ly527"]
+script = ExtResource("9_ati10")
+nivel = 82
+moveID = 63
+
+[resource]
+script = ExtResource("10_lv65g")
+id = 376
+baseHP = 80
+baseAttack = 135
+baseDefense = 130
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 90
+types = Array[int]([9, 15])
+catchRate = 3
+expYield = 300
+evYieldDefense = 3
+itemRare = 441
+genderRatio = 255
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([29, 0, 135])
+categoryName = "Iron Leg"
+speciesName = "Metagross"
+cryID = ExtResource("3_11oif")
+natDexNum = 376
+height = 1.6
+weight = 550.0
+description = "Metagross has four brains that are joined
+by a complex neural network. As a result of
+integration, this Pokémon is smarter than
+a supercomputer."
+bodyColor = 1
+frontNormal = ExtResource("6_uuwyx")
+frontShiny = ExtResource("7_oihm4")
+backNormal = ExtResource("1_141u6")
+backShiny = ExtResource("2_ew721")
+icon = ExtResource("8_fap4p")
+levelUpLearnset = Array[ExtResource("9_ati10")]([SubResource("Resource_ha5oa"), SubResource("Resource_buyi7"), SubResource("Resource_utjbt"), SubResource("Resource_yg7a1"), SubResource("Resource_aa5o2"), SubResource("Resource_tsuvl"), SubResource("Resource_beq3l"), SubResource("Resource_wfl4x"), SubResource("Resource_5q2ju"), SubResource("Resource_u3fqr"), SubResource("Resource_bsf6m"), SubResource("Resource_fdglr"), SubResource("Resource_oplwc"), SubResource("Resource_kegdb"), SubResource("Resource_lpdcy"), SubResource("Resource_q8eml"), SubResource("Resource_ly527")])
+formSpeciesIDTable = Array[int]([376, 943])
+formChangeTable = Array[ExtResource("5_nidxv")]([SubResource("Resource_j8xpo"), SubResource("Resource_r6nkp"), SubResource("Resource_gsayd")])

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://83v7u0bwsenm"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_783yt"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7cp1o"]
+
+[sub_resource type="Resource" id="Resource_wu6do"]
+script = ExtResource("1_783yt")
+moveEffect = 5
+chance = 100
+
+[resource]
+script = ExtResource("2_7cp1o")
+id = 868
+moveName = "Stoked Sparksurfer"
+description = "Alolan Raichu attacks with
+full force. Causes paralysis."
+type = 14
+category = 2
+power = 175
+accuracy = 0
+pp = 1
+additionalEffects = Array[ExtResource("1_783yt")]([SubResource("Resource_wu6do")])

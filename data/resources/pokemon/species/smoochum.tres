@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyva1fb2mgl1n"]
+
+[ext_resource type="Texture2D" uid="uid://b8ws4v7rfr1my" path="res://graphics/pokemon/smoochum/back.png" id="1_kwfni"]
+[ext_resource type="Texture2D" uid="uid://ci8hb86um0nwf" path="res://graphics/pokemon/smoochum/back_shiny.png" id="2_4leoi"]
+[ext_resource type="AudioStream" uid="uid://daw3cj4h5agdj" path="res://sfx/se/cries/smoochum.wav" id="3_hstjt"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d30dc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lk0ag"]
+[ext_resource type="Texture2D" uid="uid://j0aqvvhr1kn1" path="res://graphics/pokemon/smoochum/front.png" id="6_otgxj"]
+[ext_resource type="Texture2D" uid="uid://dc3e7nd72u7gj" path="res://graphics/pokemon/smoochum/front_shiny.png" id="7_wcmr1"]
+[ext_resource type="Texture2D" uid="uid://pdlleeud36gv" path="res://graphics/pokemon/smoochum/icon.png" id="8_uh0yb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gomcm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lhvsd"]
+
+[sub_resource type="Resource" id="Resource_gdudp"]
+script = ExtResource("4_d30dc")
+metodo = 1
+param = 30
+especieDestino = 124
+
+[sub_resource type="Resource" id="Resource_kbgsy"]
+script = ExtResource("9_gomcm")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_r8vrx"]
+script = ExtResource("9_gomcm")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_2ep5t"]
+script = ExtResource("9_gomcm")
+nivel = 4
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_on6to"]
+script = ExtResource("9_gomcm")
+nivel = 8
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_iaqkv"]
+script = ExtResource("9_gomcm")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_eiwf3"]
+script = ExtResource("9_gomcm")
+nivel = 16
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_v4w1u"]
+script = ExtResource("9_gomcm")
+nivel = 20
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_cuwwu"]
+script = ExtResource("9_gomcm")
+nivel = 24
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_8x8l3"]
+script = ExtResource("9_gomcm")
+nivel = 28
+moveID = 8
+
+[sub_resource type="Resource" id="Resource_k7o6l"]
+script = ExtResource("9_gomcm")
+nivel = 32
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_wf7pn"]
+script = ExtResource("9_gomcm")
+nivel = 36
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_jbd45"]
+script = ExtResource("9_gomcm")
+nivel = 40
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_jitxj"]
+script = ExtResource("9_gomcm")
+nivel = 44
+moveID = 195
+
+[sub_resource type="Resource" id="Resource_2r376"]
+script = ExtResource("9_gomcm")
+nivel = 48
+moveID = 59
+
+[resource]
+script = ExtResource("10_lhvsd")
+id = 238
+baseHP = 45
+baseAttack = 30
+baseDefense = 15
+baseSpeed = 65
+baseSpAttack = 85
+baseSpDefense = 65
+types = Array[int]([16, 15])
+catchRate = 45
+evYieldSpAttack = 1
+genderRatio = 254
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([12, 108, 93])
+categoryName = "Kiss"
+speciesName = "Smoochum"
+cryID = ExtResource("3_hstjt")
+natDexNum = 238
+height = 0.4
+weight = 6.0
+description = "It actively runs about, but also falls
+often. Whenever it falls, it will check its
+reflection on a lake's surface to make
+sure its face hasn't become dirty."
+bodyColor = 9
+frontNormal = ExtResource("6_otgxj")
+frontShiny = ExtResource("7_wcmr1")
+backNormal = ExtResource("1_kwfni")
+backShiny = ExtResource("2_4leoi")
+icon = ExtResource("8_uh0yb")
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_gomcm")]([SubResource("Resource_kbgsy"), SubResource("Resource_r8vrx"), SubResource("Resource_2ep5t"), SubResource("Resource_on6to"), SubResource("Resource_iaqkv"), SubResource("Resource_eiwf3"), SubResource("Resource_v4w1u"), SubResource("Resource_cuwwu"), SubResource("Resource_8x8l3"), SubResource("Resource_k7o6l"), SubResource("Resource_wf7pn"), SubResource("Resource_jbd45"), SubResource("Resource_jitxj"), SubResource("Resource_2r376")])
+evolutions = Array[ExtResource("4_d30dc")]([SubResource("Resource_gdudp")])

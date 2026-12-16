@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dlcpqjbsbqqls"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_c0dmq"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_dtd14"]
+
+[sub_resource type="Resource" id="Resource_ad6l7"]
+script = ExtResource("1_c0dmq")
+moveEffect = 51
+chance = 100
+
+[resource]
+script = ExtResource("2_dtd14")
+id = 754
+moveName = "Eerie Spell"
+description = "Attacks with psychic power.
+Foe's last move has 3 PP cut."
+type = 15
+category = 2
+power = 80
+soundMove = true
+ignoresSubstitute = true
+additionalEffects = Array[ExtResource("1_c0dmq")]([SubResource("Resource_ad6l7")])

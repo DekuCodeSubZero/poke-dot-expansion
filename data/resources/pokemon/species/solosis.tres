@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cceqnn203ey42"]
+
+[ext_resource type="Texture2D" uid="uid://4rfngb1vepv" path="res://graphics/pokemon/solosis/back.png" id="1_odn8d"]
+[ext_resource type="Texture2D" uid="uid://cnukj8gwhl784" path="res://graphics/pokemon/solosis/back_shiny.png" id="2_f5m5i"]
+[ext_resource type="AudioStream" uid="uid://cpi6o60r3sv6m" path="res://sfx/se/cries/solosis.wav" id="3_5oana"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ke2d5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6ruoy"]
+[ext_resource type="Texture2D" uid="uid://1hoav670no2e" path="res://graphics/pokemon/solosis/front.png" id="6_87vwf"]
+[ext_resource type="Texture2D" uid="uid://cchjys3ebe30d" path="res://graphics/pokemon/solosis/front_shiny.png" id="7_6y3m4"]
+[ext_resource type="Texture2D" uid="uid://bda25mcf3jgkg" path="res://graphics/pokemon/solosis/icon.png" id="8_ic24o"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x31br"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_uyshn"]
+
+[sub_resource type="Resource" id="Resource_vubii"]
+script = ExtResource("4_ke2d5")
+metodo = 1
+param = 32
+especieDestino = 578
+
+[sub_resource type="Resource" id="Resource_47pci"]
+script = ExtResource("9_x31br")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_o0don"]
+script = ExtResource("9_x31br")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_yxljo"]
+script = ExtResource("9_x31br")
+nivel = 4
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_c4mll"]
+script = ExtResource("9_x31br")
+nivel = 8
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_jwmgi"]
+script = ExtResource("9_x31br")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_1e53f"]
+script = ExtResource("9_x31br")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_st6s2"]
+script = ExtResource("9_x31br")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_nac5b"]
+script = ExtResource("9_x31br")
+nivel = 24
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_yxons"]
+script = ExtResource("9_x31br")
+nivel = 24
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_t20i6"]
+script = ExtResource("9_x31br")
+nivel = 28
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_4gmls"]
+script = ExtResource("9_x31br")
+nivel = 33
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_wrssm"]
+script = ExtResource("9_x31br")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_hrr37"]
+script = ExtResource("9_x31br")
+nivel = 40
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_egpcb"]
+script = ExtResource("9_x31br")
+nivel = 44
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_tgqpw"]
+script = ExtResource("9_x31br")
+nivel = 48
+moveID = 472
+
+[resource]
+script = ExtResource("10_uyshn")
+id = 577
+baseHP = 45
+baseAttack = 30
+baseDefense = 40
+baseSpeed = 20
+baseSpAttack = 105
+baseSpDefense = 50
+types = Array[int]([15, 15])
+catchRate = 200
+expYield = 58
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([142, 98, 144])
+categoryName = "Cell"
+speciesName = "Solosis"
+cryID = ExtResource("3_5oana")
+natDexNum = 577
+height = 0.3
+weight = 1.0
+description = "Because their bodies are enveloped
+in a special liquid, they are fine in any
+environment, no matter how severe. They
+can use telepathy to talk with others."
+bodyColor = 3
+frontNormal = ExtResource("6_87vwf")
+frontShiny = ExtResource("7_6y3m4")
+backNormal = ExtResource("1_odn8d")
+backShiny = ExtResource("2_f5m5i")
+icon = ExtResource("8_ic24o")
+frontPicYOffset = 17
+backPicYOffset = 19
+enemyMonElevation = 14
+levelUpLearnset = Array[ExtResource("9_x31br")]([SubResource("Resource_47pci"), SubResource("Resource_o0don"), SubResource("Resource_yxljo"), SubResource("Resource_c4mll"), SubResource("Resource_jwmgi"), SubResource("Resource_1e53f"), SubResource("Resource_st6s2"), SubResource("Resource_nac5b"), SubResource("Resource_yxons"), SubResource("Resource_t20i6"), SubResource("Resource_4gmls"), SubResource("Resource_wrssm"), SubResource("Resource_hrr37"), SubResource("Resource_egpcb"), SubResource("Resource_tgqpw")])
+evolutions = Array[ExtResource("4_ke2d5")]([SubResource("Resource_vubii")])

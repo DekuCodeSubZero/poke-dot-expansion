@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dw28j7md6jkf"]
+
+[ext_resource type="Texture2D" uid="uid://b2h4cgd5jfpfw" path="res://graphics/pokemon/machamp/gmax/back.png" id="1_6pseo"]
+[ext_resource type="Texture2D" uid="uid://c42krawa82e5c" path="res://graphics/pokemon/machamp/gmax/back_shiny.png" id="2_gcvdh"]
+[ext_resource type="AudioStream" uid="uid://dhyo6bg2meok7" path="res://sfx/se/cries/machamp.wav" id="3_sb0ii"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1wl8y"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m507n"]
+[ext_resource type="Texture2D" uid="uid://uf51eunl2mdf" path="res://graphics/pokemon/machamp/gmax/front.png" id="6_ckoln"]
+[ext_resource type="Texture2D" uid="uid://bcdfysmukw2ui" path="res://graphics/pokemon/machamp/gmax/front_shiny.png" id="7_4vkt1"]
+[ext_resource type="Texture2D" uid="uid://k2r7yivakol5" path="res://graphics/pokemon/machamp/gmax/icon.png" id="8_lsspw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_p7ir4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wi8it"]
+
+[sub_resource type="Resource" id="Resource_ajexq"]
+script = ExtResource("5_m507n")
+metodo = 20
+especieDestino = 1495
+
+[sub_resource type="Resource" id="Resource_6gi2s"]
+script = ExtResource("5_m507n")
+metodo = 5
+especieDestino = 68
+
+[sub_resource type="Resource" id="Resource_5808k"]
+script = ExtResource("5_m507n")
+metodo = 7
+especieDestino = 68
+
+[sub_resource type="Resource" id="Resource_tqx10"]
+script = ExtResource("9_p7ir4")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_yxkgs"]
+script = ExtResource("9_p7ir4")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_7t840"]
+script = ExtResource("9_p7ir4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_err16"]
+script = ExtResource("9_p7ir4")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_d4o80"]
+script = ExtResource("9_p7ir4")
+moveID = 279
+
+[sub_resource type="Resource" id="Resource_jpdla"]
+script = ExtResource("9_p7ir4")
+nivel = 12
+moveID = 490
+
+[sub_resource type="Resource" id="Resource_eyqxt"]
+script = ExtResource("9_p7ir4")
+nivel = 16
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_m0m4o"]
+script = ExtResource("9_p7ir4")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1233r"]
+script = ExtResource("9_p7ir4")
+nivel = 24
+moveID = 233
+
+[sub_resource type="Resource" id="Resource_le4ne"]
+script = ExtResource("9_p7ir4")
+nivel = 31
+moveID = 70
+
+[sub_resource type="Resource" id="Resource_hnvna"]
+script = ExtResource("9_p7ir4")
+nivel = 36
+moveID = 530
+
+[sub_resource type="Resource" id="Resource_4asnn"]
+script = ExtResource("9_p7ir4")
+nivel = 42
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_4tjgu"]
+script = ExtResource("9_p7ir4")
+nivel = 48
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_m1t0j"]
+script = ExtResource("9_p7ir4")
+nivel = 54
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_o2oil"]
+script = ExtResource("9_p7ir4")
+nivel = 60
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_qdvtj"]
+script = ExtResource("9_p7ir4")
+nivel = 66
+moveID = 38
+
+[resource]
+script = ExtResource("10_wi8it")
+id = 1495
+baseHP = 90
+baseAttack = 130
+baseDefense = 80
+baseSpeed = 55
+baseSpAttack = 65
+types = Array[int]([2, 2])
+catchRate = 45
+evYieldAttack = 3
+itemRare = 469
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 99, 80])
+categoryName = "Superpower"
+speciesName = "Machamp"
+cryID = ExtResource("3_sb0ii")
+natDexNum = 68
+height = 25.0
+description = "One of these Pokémon once used
+its immeasurable strength to lift a
+large ship that was in trouble. It
+then carried the ship to port."
+bodyColor = 7
+frontNormal = ExtResource("6_ckoln")
+frontShiny = ExtResource("7_4vkt1")
+backNormal = ExtResource("1_6pseo")
+backShiny = ExtResource("2_gcvdh")
+icon = ExtResource("8_lsspw")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_p7ir4")]([SubResource("Resource_tqx10"), SubResource("Resource_yxkgs"), SubResource("Resource_7t840"), SubResource("Resource_err16"), SubResource("Resource_d4o80"), SubResource("Resource_jpdla"), SubResource("Resource_eyqxt"), SubResource("Resource_m0m4o"), SubResource("Resource_1233r"), SubResource("Resource_le4ne"), SubResource("Resource_hnvna"), SubResource("Resource_4asnn"), SubResource("Resource_4tjgu"), SubResource("Resource_m1t0j"), SubResource("Resource_o2oil"), SubResource("Resource_qdvtj")])
+formSpeciesIDTable = Array[int]([68, 1495])
+formChangeTable = Array[ExtResource("5_m507n")]([SubResource("Resource_ajexq"), SubResource("Resource_6gi2s"), SubResource("Resource_5808k")])
+isGigantamax = true

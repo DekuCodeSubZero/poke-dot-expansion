@@ -1,0 +1,74 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ctx4u54woek0h"]
+
+[ext_resource type="Texture2D" uid="uid://mnqsx3v5s6ck" path="res://graphics/pokemon/tynamo/back.png" id="1_nigjm"]
+[ext_resource type="Texture2D" uid="uid://dsjqk0laii5ro" path="res://graphics/pokemon/tynamo/back_shiny.png" id="2_jinq0"]
+[ext_resource type="AudioStream" uid="uid://dfk8cxmhmvmqr" path="res://sfx/se/cries/tynamo.wav" id="3_tythy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vr1lu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hpmx4"]
+[ext_resource type="Texture2D" uid="uid://b7al4t3vxatyi" path="res://graphics/pokemon/tynamo/front.png" id="6_odxqn"]
+[ext_resource type="Texture2D" uid="uid://bj5b6mr2q0myl" path="res://graphics/pokemon/tynamo/front_shiny.png" id="7_ernqh"]
+[ext_resource type="Texture2D" uid="uid://dunfwxcbpbola" path="res://graphics/pokemon/tynamo/icon.png" id="8_esdjy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_84cmq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qyji7"]
+
+[sub_resource type="Resource" id="Resource_wg1b1"]
+script = ExtResource("4_vr1lu")
+metodo = 1
+param = 39
+especieDestino = 603
+
+[sub_resource type="Resource" id="Resource_2sqa1"]
+script = ExtResource("9_84cmq")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_r7xxo"]
+script = ExtResource("9_84cmq")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_mqbj5"]
+script = ExtResource("9_84cmq")
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_7txxe"]
+script = ExtResource("9_84cmq")
+moveID = 451
+
+[resource]
+script = ExtResource("10_qyji7")
+id = 602
+baseHP = 35
+baseAttack = 55
+baseDefense = 40
+baseSpeed = 60
+baseSpAttack = 45
+baseSpDefense = 40
+types = Array[int]([14, 14])
+catchRate = 190
+expYield = 55
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "EleFish"
+speciesName = "Tynamo"
+cryID = ExtResource("3_tythy")
+natDexNum = 602
+height = 0.2
+weight = 0.3
+description = "These Pokémon move in schools.
+One alone can emit only a trickle of
+electricity, so a group of them gathers
+to unleash a powerful electric shock."
+bodyColor = 8
+frontNormal = ExtResource("6_odxqn")
+frontShiny = ExtResource("7_ernqh")
+backNormal = ExtResource("1_nigjm")
+backShiny = ExtResource("2_jinq0")
+icon = ExtResource("8_esdjy")
+frontPicYOffset = 22
+backPicYOffset = 21
+enemyMonElevation = 16
+levelUpLearnset = Array[ExtResource("9_84cmq")]([SubResource("Resource_2sqa1"), SubResource("Resource_r7xxo"), SubResource("Resource_mqbj5"), SubResource("Resource_7txxe")])
+evolutions = Array[ExtResource("4_vr1lu")]([SubResource("Resource_wg1b1")])

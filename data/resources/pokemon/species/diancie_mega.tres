@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bhphsmxwxkg6o"]
+
+[ext_resource type="Texture2D" uid="uid://skrstbckkd51" path="res://graphics/pokemon/diancie/mega/back.png" id="1_ivj6s"]
+[ext_resource type="Texture2D" uid="uid://cllkbejyw5qab" path="res://graphics/pokemon/diancie/mega/back_shiny.png" id="2_5jagv"]
+[ext_resource type="AudioStream" uid="uid://cyjq5x0m13m22" path="res://sfx/se/cries/diancie_mega.wav" id="3_fqnql"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7i18w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ibbrt"]
+[ext_resource type="Texture2D" uid="uid://mkm58icperni" path="res://graphics/pokemon/diancie/mega/front.png" id="6_w3udc"]
+[ext_resource type="Texture2D" uid="uid://csth1dkyl1eau" path="res://graphics/pokemon/diancie/mega/front_shiny.png" id="7_a1an7"]
+[ext_resource type="Texture2D" uid="uid://dn3mkh21w64dn" path="res://graphics/pokemon/diancie/mega/icon.png" id="8_5c03n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kiwko"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5wryg"]
+
+[sub_resource type="Resource" id="Resource_4p3n4"]
+script = ExtResource("5_ibbrt")
+metodo = 14
+especieDestino = 952
+item = 338
+
+[sub_resource type="Resource" id="Resource_yjt7q"]
+script = ExtResource("5_ibbrt")
+metodo = 5
+especieDestino = 719
+
+[sub_resource type="Resource" id="Resource_7hod4"]
+script = ExtResource("5_ibbrt")
+metodo = 7
+especieDestino = 719
+
+[sub_resource type="Resource" id="Resource_rksyw"]
+script = ExtResource("9_kiwko")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_8yom0"]
+script = ExtResource("9_kiwko")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_k3g2q"]
+script = ExtResource("9_kiwko")
+moveID = 591
+
+[sub_resource type="Resource" id="Resource_2njwb"]
+script = ExtResource("9_kiwko")
+nivel = 7
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_knenw"]
+script = ExtResource("9_kiwko")
+nivel = 14
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_voifw"]
+script = ExtResource("9_kiwko")
+nivel = 21
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_4w08b"]
+script = ExtResource("9_kiwko")
+nivel = 28
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_24dxn"]
+script = ExtResource("9_kiwko")
+nivel = 35
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_uax1o"]
+script = ExtResource("9_kiwko")
+nivel = 42
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_k82i0"]
+script = ExtResource("9_kiwko")
+nivel = 49
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_1a3il"]
+script = ExtResource("9_kiwko")
+nivel = 56
+moveID = 285
+
+[sub_resource type="Resource" id="Resource_8h841"]
+script = ExtResource("9_kiwko")
+nivel = 63
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_fmhag"]
+script = ExtResource("9_kiwko")
+nivel = 70
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_rubt7"]
+script = ExtResource("9_kiwko")
+nivel = 77
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_1aa6m"]
+script = ExtResource("9_kiwko")
+nivel = 84
+moveID = 444
+
+[resource]
+script = ExtResource("10_5wryg")
+id = 952
+baseHP = 50
+baseAttack = 160
+baseDefense = 110
+baseSpeed = 110
+baseSpAttack = 160
+baseSpDefense = 110
+types = Array[int]([6, 19])
+catchRate = 3
+evYieldDefense = 1
+evYieldSpDefense = 2
+genderRatio = 255
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([156, 156, 156])
+categoryName = "Jewel"
+speciesName = "Diancie"
+cryID = ExtResource("3_fqnql")
+natDexNum = 719
+height = 1.1
+weight = 27.8
+description = "The impurities upon its body's surface
+have fallen away, sparkling so brilliantly
+that cannot be observed directly.
+It is known as “the Royal Pink Princess”."
+bodyColor = 9
+frontNormal = ExtResource("6_w3udc")
+frontShiny = ExtResource("7_a1an7")
+backNormal = ExtResource("1_ivj6s")
+backShiny = ExtResource("2_5jagv")
+icon = ExtResource("8_5c03n")
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_kiwko")]([SubResource("Resource_rksyw"), SubResource("Resource_8yom0"), SubResource("Resource_k3g2q"), SubResource("Resource_2njwb"), SubResource("Resource_knenw"), SubResource("Resource_voifw"), SubResource("Resource_4w08b"), SubResource("Resource_24dxn"), SubResource("Resource_uax1o"), SubResource("Resource_k82i0"), SubResource("Resource_1a3il"), SubResource("Resource_8h841"), SubResource("Resource_fmhag"), SubResource("Resource_rubt7"), SubResource("Resource_1aa6m")])
+formSpeciesIDTable = Array[int]([719, 952])
+formChangeTable = Array[ExtResource("5_ibbrt")]([SubResource("Resource_4p3n4"), SubResource("Resource_yjt7q"), SubResource("Resource_7hod4")])
+isMythical = true
+isMegaEvolution = true
+isFrontierBanned = true

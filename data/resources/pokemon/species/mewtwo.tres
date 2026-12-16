@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://y1sfpv5yr4xy"]
+
+[ext_resource type="Texture2D" uid="uid://dravwqlvt6j3g" path="res://graphics/pokemon/mewtwo/back.png" id="1_jm4p1"]
+[ext_resource type="Texture2D" uid="uid://ii8uvajuvbss" path="res://graphics/pokemon/mewtwo/back_shiny.png" id="2_5j4jr"]
+[ext_resource type="AudioStream" uid="uid://blc0sm5vdhi3v" path="res://sfx/se/cries/mewtwo.wav" id="3_ud8ao"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4lolk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2vukn"]
+[ext_resource type="Texture2D" uid="uid://c8e8m5xhg6lg1" path="res://graphics/pokemon/mewtwo/front.png" id="6_4kjh6"]
+[ext_resource type="Texture2D" uid="uid://h1wd54kgqjhd" path="res://graphics/pokemon/mewtwo/front_shiny.png" id="7_7whgd"]
+[ext_resource type="Texture2D" uid="uid://c674nfjmdc07u" path="res://graphics/pokemon/mewtwo/icon.png" id="8_iyjyu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fxhmg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v026l"]
+
+[sub_resource type="Resource" id="Resource_6xqck"]
+script = ExtResource("5_2vukn")
+metodo = 14
+especieDestino = 919
+item = 305
+
+[sub_resource type="Resource" id="Resource_3d06e"]
+script = ExtResource("5_2vukn")
+metodo = 14
+especieDestino = 920
+item = 306
+
+[sub_resource type="Resource" id="Resource_lxfwh"]
+script = ExtResource("5_2vukn")
+metodo = 5
+especieDestino = 150
+
+[sub_resource type="Resource" id="Resource_wkokx"]
+script = ExtResource("5_2vukn")
+metodo = 7
+especieDestino = 150
+
+[sub_resource type="Resource" id="Resource_4ld1a"]
+script = ExtResource("9_fxhmg")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_3o6go"]
+script = ExtResource("9_fxhmg")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_jker1"]
+script = ExtResource("9_fxhmg")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_h2lid"]
+script = ExtResource("9_fxhmg")
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_02owy"]
+script = ExtResource("9_fxhmg")
+nivel = 8
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_pkfaf"]
+script = ExtResource("9_fxhmg")
+nivel = 16
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_s5hmt"]
+script = ExtResource("9_fxhmg")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_g5npf"]
+script = ExtResource("9_fxhmg")
+nivel = 32
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_gmekn"]
+script = ExtResource("9_fxhmg")
+nivel = 40
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_8ae4t"]
+script = ExtResource("9_fxhmg")
+nivel = 48
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_yh5l3"]
+script = ExtResource("9_fxhmg")
+nivel = 56
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_sn4hp"]
+script = ExtResource("9_fxhmg")
+nivel = 56
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_dtspp"]
+script = ExtResource("9_fxhmg")
+nivel = 64
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_y8iml"]
+script = ExtResource("9_fxhmg")
+nivel = 72
+moveID = 540
+
+[sub_resource type="Resource" id="Resource_r4wef"]
+script = ExtResource("9_fxhmg")
+nivel = 80
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_rxhy6"]
+script = ExtResource("9_fxhmg")
+nivel = 88
+moveID = 248
+
+[resource]
+script = ExtResource("10_v026l")
+id = 150
+baseHP = 106
+baseAttack = 110
+baseDefense = 90
+baseSpeed = 130
+baseSpAttack = 154
+types = Array[int]([15, 15])
+catchRate = 3
+expYield = 340
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 127])
+categoryName = "Genetic"
+speciesName = "Mewtwo"
+cryID = ExtResource("3_ud8ao")
+natDexNum = 150
+height = 2.0
+weight = 122.0
+description = "A Pokémon that was created by genetic
+manipulation. However, even though the
+scientific power of humans made its body,
+they failed to give it a warm heart."
+bodyColor = 6
+frontNormal = ExtResource("6_4kjh6")
+frontShiny = ExtResource("7_7whgd")
+backNormal = ExtResource("1_jm4p1")
+backShiny = ExtResource("2_5j4jr")
+icon = ExtResource("8_iyjyu")
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_fxhmg")]([SubResource("Resource_4ld1a"), SubResource("Resource_3o6go"), SubResource("Resource_jker1"), SubResource("Resource_h2lid"), SubResource("Resource_02owy"), SubResource("Resource_pkfaf"), SubResource("Resource_s5hmt"), SubResource("Resource_g5npf"), SubResource("Resource_gmekn"), SubResource("Resource_8ae4t"), SubResource("Resource_yh5l3"), SubResource("Resource_sn4hp"), SubResource("Resource_dtspp"), SubResource("Resource_y8iml"), SubResource("Resource_r4wef"), SubResource("Resource_rxhy6")])
+formSpeciesIDTable = Array[int]([150, 919, 920])
+formChangeTable = Array[ExtResource("5_2vukn")]([SubResource("Resource_6xqck"), SubResource("Resource_3d06e"), SubResource("Resource_lxfwh"), SubResource("Resource_wkokx")])
+isRestrictedLegendary = true
+isFrontierBanned = true

@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c10ce48w5cmg0"]
+
+[ext_resource type="Texture2D" uid="uid://dpcy27lwefljo" path="res://graphics/pokemon/pumpkaboo/back.png" id="1_e2nys"]
+[ext_resource type="Texture2D" uid="uid://cx3pnguc35yhy" path="res://graphics/pokemon/pumpkaboo/back_shiny.png" id="2_agobe"]
+[ext_resource type="AudioStream" uid="uid://cc2txv22q0ucj" path="res://sfx/se/cries/pumpkaboo.wav" id="3_wyvdb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ctgq0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ckehe"]
+[ext_resource type="Texture2D" uid="uid://n46qxv02hf3c" path="res://graphics/pokemon/pumpkaboo/front.png" id="6_3go7d"]
+[ext_resource type="Texture2D" uid="uid://c5jo1aypn2tv4" path="res://graphics/pokemon/pumpkaboo/front_shiny.png" id="7_057ja"]
+[ext_resource type="Texture2D" uid="uid://2yllqhikitxf" path="res://graphics/pokemon/pumpkaboo/icon.png" id="8_5txv5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2ea6s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_poduv"]
+
+[sub_resource type="Resource" id="Resource_yad7x"]
+script = ExtResource("4_ctgq0")
+metodo = 2
+especieDestino = 711
+
+[sub_resource type="Resource" id="Resource_8myef"]
+script = ExtResource("4_ctgq0")
+metodo = 3
+param = 796
+especieDestino = 711
+
+[sub_resource type="Resource" id="Resource_sfein"]
+script = ExtResource("9_2ea6s")
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_c50ov"]
+script = ExtResource("9_2ea6s")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_cagsr"]
+script = ExtResource("9_2ea6s")
+nivel = 4
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_pp4nr"]
+script = ExtResource("9_2ea6s")
+nivel = 8
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_4lq8o"]
+script = ExtResource("9_2ea6s")
+nivel = 12
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_uvcl8"]
+script = ExtResource("9_2ea6s")
+nivel = 16
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_tfthe"]
+script = ExtResource("9_2ea6s")
+nivel = 20
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_5ve43"]
+script = ExtResource("9_2ea6s")
+nivel = 24
+moveID = 567
+
+[sub_resource type="Resource" id="Resource_0plqp"]
+script = ExtResource("9_2ea6s")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_wtupv"]
+script = ExtResource("9_2ea6s")
+nivel = 28
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_hrgdw"]
+script = ExtResource("9_2ea6s")
+nivel = 32
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_owwu5"]
+script = ExtResource("9_2ea6s")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_mi01j"]
+script = ExtResource("9_2ea6s")
+nivel = 40
+moveID = 271
+
+[sub_resource type="Resource" id="Resource_x77m3"]
+script = ExtResource("9_2ea6s")
+nivel = 44
+moveID = 220
+
+[resource]
+script = ExtResource("10_poduv")
+id = 710
+baseHP = 49
+baseAttack = 66
+baseDefense = 70
+baseSpeed = 51
+baseSpAttack = 44
+baseSpDefense = 55
+types = Array[int]([8, 13])
+catchRate = 120
+expYield = 67
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([53, 119, 15])
+categoryName = "Pumpkin"
+speciesName = "Pumpkaboo"
+cryID = ExtResource("3_wyvdb")
+natDexNum = 710
+height = 0.4
+weight = 5.0
+description = "The light that streams out from
+the holes in the pumpkin can
+hypnotize and control the people and
+Pokémon that see it."
+bodyColor = 5
+frontNormal = ExtResource("6_3go7d")
+frontShiny = ExtResource("7_057ja")
+backNormal = ExtResource("1_e2nys")
+backShiny = ExtResource("2_agobe")
+icon = ExtResource("8_5txv5")
+frontPicYOffset = 13
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_2ea6s")]([SubResource("Resource_sfein"), SubResource("Resource_c50ov"), SubResource("Resource_cagsr"), SubResource("Resource_pp4nr"), SubResource("Resource_4lq8o"), SubResource("Resource_uvcl8"), SubResource("Resource_tfthe"), SubResource("Resource_5ve43"), SubResource("Resource_0plqp"), SubResource("Resource_wtupv"), SubResource("Resource_hrgdw"), SubResource("Resource_owwu5"), SubResource("Resource_mi01j"), SubResource("Resource_x77m3")])
+evolutions = Array[ExtResource("4_ctgq0")]([SubResource("Resource_yad7x"), SubResource("Resource_8myef")])
+formSpeciesIDTable = Array[int]([710, 1157, 1158, 1159])

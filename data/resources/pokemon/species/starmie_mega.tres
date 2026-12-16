@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bchycwtfk7s68"]
+
+[ext_resource type="Texture2D" uid="uid://byydus12wy4fb" path="res://graphics/pokemon/starmie/mega/back.png" id="1_vytxr"]
+[ext_resource type="Texture2D" uid="uid://p2brp0lomopa" path="res://graphics/pokemon/starmie/mega/back_shiny.png" id="2_wjibj"]
+[ext_resource type="AudioStream" uid="uid://cg378je4hucq2" path="res://sfx/se/cries/starmie_mega.wav" id="3_uspwv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b3i75"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8ri2n"]
+[ext_resource type="Texture2D" uid="uid://chirgxkraykeq" path="res://graphics/pokemon/starmie/mega/front.png" id="6_vqgsv"]
+[ext_resource type="Texture2D" uid="uid://bd8pud7ljhk80" path="res://graphics/pokemon/starmie/mega/front_shiny.png" id="7_58poi"]
+[ext_resource type="Texture2D" uid="uid://cb5oybhqp440l" path="res://graphics/pokemon/starmie/mega/icon.png" id="8_g72gf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1okn4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t1bhr"]
+
+[sub_resource type="Resource" id="Resource_5uluo"]
+script = ExtResource("5_8ri2n")
+metodo = 14
+especieDestino = 1526
+item = 831
+
+[sub_resource type="Resource" id="Resource_c5mc0"]
+script = ExtResource("5_8ri2n")
+metodo = 5
+especieDestino = 121
+
+[sub_resource type="Resource" id="Resource_ovbrr"]
+script = ExtResource("5_8ri2n")
+metodo = 7
+especieDestino = 121
+
+[sub_resource type="Resource" id="Resource_s2tmy"]
+script = ExtResource("9_1okn4")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_o5jb5"]
+script = ExtResource("9_1okn4")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_lpyh0"]
+script = ExtResource("9_1okn4")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_786on"]
+script = ExtResource("9_1okn4")
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_75cim"]
+script = ExtResource("9_1okn4")
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_jl7co"]
+script = ExtResource("9_1okn4")
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_ycr7a"]
+script = ExtResource("9_1okn4")
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_ej5oo"]
+script = ExtResource("9_1okn4")
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_a82kb"]
+script = ExtResource("9_1okn4")
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_rso47"]
+script = ExtResource("9_1okn4")
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_w3wg2"]
+script = ExtResource("9_1okn4")
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_i1xnj"]
+script = ExtResource("9_1okn4")
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_wxj2q"]
+script = ExtResource("9_1okn4")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hec6d"]
+script = ExtResource("9_1okn4")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_cqtrp"]
+script = ExtResource("9_1okn4")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_uyp84"]
+script = ExtResource("9_1okn4")
+moveID = 109
+
+[resource]
+script = ExtResource("10_t1bhr")
+id = 1526
+baseHP = 60
+baseAttack = 100
+baseDefense = 105
+baseSpeed = 120
+baseSpAttack = 130
+baseSpDefense = 105
+types = Array[int]([12, 15])
+catchRate = 60
+expYield = 182
+evYieldSpeed = 2
+itemCommon = 143
+itemRare = 144
+genderRatio = 255
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([37, 37, 37])
+categoryName = "Mysterious"
+speciesName = "Starmie"
+cryID = ExtResource("3_uspwv")
+natDexNum = 121
+height = 2.3
+weight = 80.0
+description = "Its movements have become more
+humanlike. Whether it's simply
+trying to communicate or wants to
+supplant humanity is unclear."
+bodyColor = 6
+frontNormal = ExtResource("6_vqgsv")
+frontShiny = ExtResource("7_58poi")
+backNormal = ExtResource("1_vytxr")
+backShiny = ExtResource("2_wjibj")
+icon = ExtResource("8_g72gf")
+levelUpLearnset = Array[ExtResource("9_1okn4")]([SubResource("Resource_s2tmy"), SubResource("Resource_o5jb5"), SubResource("Resource_lpyh0"), SubResource("Resource_786on"), SubResource("Resource_75cim"), SubResource("Resource_jl7co"), SubResource("Resource_ycr7a"), SubResource("Resource_ej5oo"), SubResource("Resource_a82kb"), SubResource("Resource_rso47"), SubResource("Resource_w3wg2"), SubResource("Resource_i1xnj"), SubResource("Resource_wxj2q"), SubResource("Resource_hec6d"), SubResource("Resource_cqtrp"), SubResource("Resource_uyp84")])
+formSpeciesIDTable = Array[int]([121, 1526])
+formChangeTable = Array[ExtResource("5_8ri2n")]([SubResource("Resource_5uluo"), SubResource("Resource_c5mc0"), SubResource("Resource_ovbrr")])
+isMegaEvolution = true

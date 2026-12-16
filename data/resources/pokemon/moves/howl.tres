@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dqwge7fspaoad"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_yki3i"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_wsxmf"]
+
+[sub_resource type="Resource" id="Resource_jebau"]
+script = ExtResource("1_yki3i")
+moveEffect = 15
+stageAtk = 1
+
+[resource]
+script = ExtResource("2_wsxmf")
+id = 336
+moveName = "Howl"
+description = "Howls to raise the spirit
+and raises allies' Attack."
+effect = 2
+type = 1
+category = 3
+accuracy = 0
+target = 8
+pp = 40
+zMoveValue = 8
+ignoresProtect = true
+snatchAffected = true
+soundMove = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_yki3i")]([SubResource("Resource_jebau")])

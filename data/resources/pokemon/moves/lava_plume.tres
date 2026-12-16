@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b6x6yh5bu6sg2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jn2qu"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_j81la"]
+
+[sub_resource type="Resource" id="Resource_480ui"]
+script = ExtResource("1_jn2qu")
+moveEffect = 3
+chance = 30
+
+[resource]
+script = ExtResource("2_j81la")
+id = 436
+moveName = "Lava Plume"
+description = "Torches all others with
+scarlet flames. May burn."
+type = 11
+category = 2
+power = 80
+target = 6
+pp = 15
+additionalEffects = Array[ExtResource("1_jn2qu")]([SubResource("Resource_480ui")])

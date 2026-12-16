@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsupjkfyq2i84"]
+
+[ext_resource type="Texture2D" uid="uid://v8ej0plg6jlf" path="res://graphics/pokemon/litwick/back.png" id="1_kjsm5"]
+[ext_resource type="Texture2D" uid="uid://4y1f1gtvjo5i" path="res://graphics/pokemon/litwick/back_shiny.png" id="2_uemil"]
+[ext_resource type="AudioStream" uid="uid://c13v0cdgeb8ac" path="res://sfx/se/cries/litwick.wav" id="3_pq3k4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o1dxd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7xhlb"]
+[ext_resource type="Texture2D" uid="uid://be2rrxrmwrbv3" path="res://graphics/pokemon/litwick/front.png" id="6_bq1pc"]
+[ext_resource type="Texture2D" uid="uid://cd5dpe45mkg1v" path="res://graphics/pokemon/litwick/front_shiny.png" id="7_cptsr"]
+[ext_resource type="Texture2D" uid="uid://dlilhrhgm848x" path="res://graphics/pokemon/litwick/icon.png" id="8_kriof"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5goyq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_heyfr"]
+
+[sub_resource type="Resource" id="Resource_mupy5"]
+script = ExtResource("4_o1dxd")
+metodo = 1
+param = 41
+especieDestino = 608
+
+[sub_resource type="Resource" id="Resource_ljnqm"]
+script = ExtResource("9_5goyq")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_8kvej"]
+script = ExtResource("9_5goyq")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_24uas"]
+script = ExtResource("9_5goyq")
+nivel = 4
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_nu8ro"]
+script = ExtResource("9_5goyq")
+nivel = 8
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_yixd7"]
+script = ExtResource("9_5goyq")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_1ahiu"]
+script = ExtResource("9_5goyq")
+nivel = 16
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_slina"]
+script = ExtResource("9_5goyq")
+nivel = 20
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_swqun"]
+script = ExtResource("9_5goyq")
+nivel = 24
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_6jnjx"]
+script = ExtResource("9_5goyq")
+nivel = 28
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_gec0k"]
+script = ExtResource("9_5goyq")
+nivel = 32
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_attjj"]
+script = ExtResource("9_5goyq")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_opgl2"]
+script = ExtResource("9_5goyq")
+nivel = 40
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_2rxbl"]
+script = ExtResource("9_5goyq")
+nivel = 44
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_iyjqm"]
+script = ExtResource("9_5goyq")
+nivel = 48
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_nua6y"]
+script = ExtResource("9_5goyq")
+nivel = 52
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_voqch"]
+script = ExtResource("9_5goyq")
+nivel = 56
+moveID = 262
+
+[resource]
+script = ExtResource("10_heyfr")
+id = 607
+baseHP = 50
+baseAttack = 30
+baseDefense = 55
+baseSpeed = 20
+baseSpAttack = 65
+baseSpDefense = 55
+types = Array[int]([8, 11])
+catchRate = 190
+expYield = 55
+evYieldSpAttack = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([18, 49, 151])
+categoryName = "Candle"
+speciesName = "Litwick"
+cryID = ExtResource("3_pq3k4")
+natDexNum = 607
+height = 0.3
+weight = 3.1
+description = "While Litwick shines a light and pretends
+to be a guide, it absorbs the life force of
+any who follow it, which becomes the fuel
+that it burns."
+bodyColor = 8
+frontNormal = ExtResource("6_bq1pc")
+frontShiny = ExtResource("7_cptsr")
+backNormal = ExtResource("1_kjsm5")
+backShiny = ExtResource("2_uemil")
+icon = ExtResource("8_kriof")
+frontPicYOffset = 14
+backPicYOffset = 14
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_5goyq")]([SubResource("Resource_ljnqm"), SubResource("Resource_8kvej"), SubResource("Resource_24uas"), SubResource("Resource_nu8ro"), SubResource("Resource_yixd7"), SubResource("Resource_1ahiu"), SubResource("Resource_slina"), SubResource("Resource_swqun"), SubResource("Resource_6jnjx"), SubResource("Resource_gec0k"), SubResource("Resource_attjj"), SubResource("Resource_opgl2"), SubResource("Resource_2rxbl"), SubResource("Resource_iyjqm"), SubResource("Resource_nua6y"), SubResource("Resource_voqch")])
+evolutions = Array[ExtResource("4_o1dxd")]([SubResource("Resource_mupy5")])

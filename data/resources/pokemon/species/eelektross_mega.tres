@@ -1,0 +1,110 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2qr8qba22kro"]
+
+[ext_resource type="Texture2D" uid="uid://ddwfjkvm7w4py" path="res://graphics/pokemon/eelektross/mega/back.png" id="1_s7f8w"]
+[ext_resource type="Texture2D" uid="uid://dt4wxikxkim5j" path="res://graphics/pokemon/eelektross/mega/back_shiny.png" id="2_bisv3"]
+[ext_resource type="AudioStream" uid="uid://dxd7e1fiygghk" path="res://sfx/se/cries/eelektross_mega.wav" id="3_77nj2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r6hyr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hrnhm"]
+[ext_resource type="Texture2D" uid="uid://l1v75bakrhpu" path="res://graphics/pokemon/eelektross/mega/front.png" id="6_bhcpn"]
+[ext_resource type="Texture2D" uid="uid://dq5dyw62hsadq" path="res://graphics/pokemon/eelektross/mega/front_shiny.png" id="7_7vb57"]
+[ext_resource type="Texture2D" uid="uid://qhu2dvxjgdvx" path="res://graphics/pokemon/eelektross/mega/icon.png" id="8_cbha4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_do58d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nra07"]
+
+[sub_resource type="Resource" id="Resource_u8bj2"]
+script = ExtResource("5_hrnhm")
+metodo = 14
+especieDestino = 1536
+item = 841
+
+[sub_resource type="Resource" id="Resource_uj3kw"]
+script = ExtResource("5_hrnhm")
+metodo = 5
+especieDestino = 604
+
+[sub_resource type="Resource" id="Resource_d6o02"]
+script = ExtResource("5_hrnhm")
+metodo = 7
+especieDestino = 604
+
+[sub_resource type="Resource" id="Resource_vx6ri"]
+script = ExtResource("9_do58d")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_t2nwl"]
+script = ExtResource("9_do58d")
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_a8lk6"]
+script = ExtResource("9_do58d")
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_qqqns"]
+script = ExtResource("9_do58d")
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_vlkby"]
+script = ExtResource("9_do58d")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_bjldx"]
+script = ExtResource("9_do58d")
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_blv2h"]
+script = ExtResource("9_do58d")
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_hos4h"]
+script = ExtResource("9_do58d")
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_fj66h"]
+script = ExtResource("9_do58d")
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_rnly0"]
+script = ExtResource("9_do58d")
+nivel = 5
+moveID = 528
+
+[resource]
+script = ExtResource("10_nra07")
+id = 1536
+baseHP = 85
+baseAttack = 145
+baseDefense = 80
+baseSpeed = 80
+baseSpAttack = 135
+baseSpDefense = 90
+types = Array[int]([14, 14])
+catchRate = 30
+expYield = 258
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([313, 313, 313])
+categoryName = "EleFish"
+speciesName = "Eelektross"
+cryID = ExtResource("3_77nj2")
+natDexNum = 604
+height = 3.0
+weight = 180.0
+description = "It now generates 10 times the
+electricity it did before Mega
+Evolving. It discharges this energy
+from its false Eelektrik made of mucus."
+bodyColor = 1
+frontNormal = ExtResource("6_bhcpn")
+frontShiny = ExtResource("7_7vb57")
+backNormal = ExtResource("1_s7f8w")
+backShiny = ExtResource("2_bisv3")
+icon = ExtResource("8_cbha4")
+frontPicYOffset = 1
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_do58d")]([SubResource("Resource_vx6ri"), SubResource("Resource_t2nwl"), SubResource("Resource_a8lk6"), SubResource("Resource_qqqns"), SubResource("Resource_vlkby"), SubResource("Resource_bjldx"), SubResource("Resource_blv2h"), SubResource("Resource_hos4h"), SubResource("Resource_fj66h"), SubResource("Resource_rnly0")])
+formSpeciesIDTable = Array[int]([604, 1536])
+formChangeTable = Array[ExtResource("5_hrnhm")]([SubResource("Resource_u8bj2"), SubResource("Resource_uj3kw"), SubResource("Resource_d6o02")])
+isMegaEvolution = true

@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://chgnim2hmwqy3"]
+
+[ext_resource type="Texture2D" uid="uid://bmbwrgj83kyki" path="res://graphics/pokemon/eevee/back.png" id="1_60m3f"]
+[ext_resource type="Texture2D" uid="uid://swc7a4dqy0cr" path="res://graphics/pokemon/eevee/back_shiny.png" id="2_72oej"]
+[ext_resource type="AudioStream" uid="uid://d32bgqtn3qb4w" path="res://sfx/se/cries/eevee.wav" id="3_1kg5m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_80446"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ygfb0"]
+[ext_resource type="Texture2D" uid="uid://u7doctbdfuhr" path="res://graphics/pokemon/eevee/front.png" id="6_nn4vc"]
+[ext_resource type="Texture2D" uid="uid://bpuiqo12t8or8" path="res://graphics/pokemon/eevee/front_shiny.png" id="7_jb5gu"]
+[ext_resource type="Texture2D" uid="uid://dwe50sg1sfxdt" path="res://graphics/pokemon/eevee/icon.png" id="8_sist8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1fdhb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_w36y6"]
+
+[sub_resource type="Resource" id="Resource_0pdje"]
+script = ExtResource("9_1fdhb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_mjut7"]
+script = ExtResource("9_1fdhb")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_plxsr"]
+script = ExtResource("9_1fdhb")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_g78ap"]
+script = ExtResource("9_1fdhb")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ugxgm"]
+script = ExtResource("9_1fdhb")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_h8fa7"]
+script = ExtResource("9_1fdhb")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_oxtma"]
+script = ExtResource("9_1fdhb")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_t7a6b"]
+script = ExtResource("9_1fdhb")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_1l3bd"]
+script = ExtResource("9_1fdhb")
+nivel = 20
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_08b2d"]
+script = ExtResource("9_1fdhb")
+nivel = 25
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_gram0"]
+script = ExtResource("9_1fdhb")
+nivel = 30
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_mjyqo"]
+script = ExtResource("9_1fdhb")
+nivel = 35
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_03alo"]
+script = ExtResource("9_1fdhb")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_bp07h"]
+script = ExtResource("9_1fdhb")
+nivel = 45
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ghjw4"]
+script = ExtResource("9_1fdhb")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xm58p"]
+script = ExtResource("9_1fdhb")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_w36y6")
+id = 1488
+baseHP = 65
+baseAttack = 75
+baseDefense = 70
+baseSpeed = 75
+baseSpAttack = 65
+baseSpDefense = 85
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 87
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([50, 91, 107])
+categoryName = "Evolution"
+speciesName = "Eevee"
+cryID = ExtResource("3_1kg5m")
+natDexNum = 133
+height = 0.3
+weight = 6.5
+description = "An Eevee has an unstable genetic makeup
+that suddenly mutates due to its
+environment. Radiation from various
+Stones causes this Pokémon to evolve."
+bodyColor = 5
+frontNormal = ExtResource("6_nn4vc")
+frontShiny = ExtResource("7_jb5gu")
+backNormal = ExtResource("1_60m3f")
+backShiny = ExtResource("2_72oej")
+icon = ExtResource("8_sist8")
+frontPicYOffset = 11
+backPicYOffset = 10
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_1fdhb")]([SubResource("Resource_0pdje"), SubResource("Resource_mjut7"), SubResource("Resource_plxsr"), SubResource("Resource_g78ap"), SubResource("Resource_ugxgm"), SubResource("Resource_h8fa7"), SubResource("Resource_oxtma"), SubResource("Resource_t7a6b"), SubResource("Resource_1l3bd"), SubResource("Resource_08b2d"), SubResource("Resource_gram0"), SubResource("Resource_mjyqo"), SubResource("Resource_03alo"), SubResource("Resource_bp07h"), SubResource("Resource_ghjw4"), SubResource("Resource_xm58p")])
+formSpeciesIDTable = Array[int]([133, 1499, 1488])
+cannotBeTraded = true

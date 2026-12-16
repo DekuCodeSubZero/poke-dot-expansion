@@ -1,0 +1,157 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b47r7f000twq4"]
+
+[ext_resource type="Texture2D" uid="uid://ddfn2sul3sxbp" path="res://graphics/pokemon/genesect/back.png" id="1_bedri"]
+[ext_resource type="Texture2D" uid="uid://bgc5gby56ykos" path="res://graphics/pokemon/genesect/back_shiny.png" id="2_a1p4q"]
+[ext_resource type="AudioStream" uid="uid://xb81kabmhpsr" path="res://sfx/se/cries/genesect.wav" id="3_mqoy0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c4wce"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cpxqa"]
+[ext_resource type="Texture2D" uid="uid://dnamras3p6bah" path="res://graphics/pokemon/genesect/front.png" id="6_3m7ec"]
+[ext_resource type="Texture2D" uid="uid://dwgdsuqcomtv1" path="res://graphics/pokemon/genesect/front_shiny.png" id="7_a8xpy"]
+[ext_resource type="Texture2D" uid="uid://bwnr5rv5k5j51" path="res://graphics/pokemon/genesect/icon.png" id="8_q2shv"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_afm78"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_miubc"]
+
+[sub_resource type="Resource" id="Resource_cx1a8"]
+script = ExtResource("5_cpxqa")
+metodo = 1
+especieDestino = 649
+
+[sub_resource type="Resource" id="Resource_tn1qa"]
+script = ExtResource("5_cpxqa")
+metodo = 1
+especieDestino = 1108
+item = 267
+
+[sub_resource type="Resource" id="Resource_e2ivn"]
+script = ExtResource("5_cpxqa")
+metodo = 1
+especieDestino = 1109
+item = 268
+
+[sub_resource type="Resource" id="Resource_keeri"]
+script = ExtResource("5_cpxqa")
+metodo = 1
+especieDestino = 1110
+item = 269
+
+[sub_resource type="Resource" id="Resource_d7hfv"]
+script = ExtResource("5_cpxqa")
+metodo = 1
+especieDestino = 1111
+item = 270
+
+[sub_resource type="Resource" id="Resource_7synk"]
+script = ExtResource("9_afm78")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_igykm"]
+script = ExtResource("9_afm78")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_yddkr"]
+script = ExtResource("9_afm78")
+nivel = 7
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_5by3m"]
+script = ExtResource("9_afm78")
+nivel = 14
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_bcark"]
+script = ExtResource("9_afm78")
+nivel = 21
+moveID = 565
+
+[sub_resource type="Resource" id="Resource_yebg8"]
+script = ExtResource("9_afm78")
+nivel = 28
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_jg45b"]
+script = ExtResource("9_afm78")
+nivel = 35
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_18gee"]
+script = ExtResource("9_afm78")
+nivel = 42
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_la0o8"]
+script = ExtResource("9_afm78")
+nivel = 49
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_jr2qg"]
+script = ExtResource("9_afm78")
+nivel = 56
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_m4jj0"]
+script = ExtResource("9_afm78")
+nivel = 63
+moveID = 493
+
+[sub_resource type="Resource" id="Resource_ygmca"]
+script = ExtResource("9_afm78")
+nivel = 70
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_tbahr"]
+script = ExtResource("9_afm78")
+nivel = 77
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_3f1md"]
+script = ExtResource("9_afm78")
+nivel = 84
+moveID = 546
+
+[sub_resource type="Resource" id="Resource_b3dsw"]
+script = ExtResource("9_afm78")
+nivel = 91
+moveID = 120
+
+[resource]
+script = ExtResource("10_miubc")
+id = 1110
+baseHP = 71
+baseAttack = 120
+baseDefense = 95
+baseSpeed = 99
+baseSpAttack = 120
+baseSpDefense = 95
+types = Array[int]([7, 9])
+catchRate = 3
+evYieldAttack = 1
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([88, 0, 0])
+categoryName = "Paleozoic"
+speciesName = "Genesect"
+cryID = ExtResource("3_mqoy0")
+natDexNum = 649
+height = 1.5
+weight = 82.5
+description = "Over 300 million years ago, it was
+feared as the strongest of hunters.
+Team Plasma altered it and attached
+a cannon to its back."
+bodyColor = 6
+frontNormal = ExtResource("6_3m7ec")
+frontShiny = ExtResource("7_a8xpy")
+backNormal = ExtResource("1_bedri")
+backShiny = ExtResource("2_a1p4q")
+icon = ExtResource("8_q2shv")
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_afm78")]([SubResource("Resource_7synk"), SubResource("Resource_igykm"), SubResource("Resource_yddkr"), SubResource("Resource_5by3m"), SubResource("Resource_bcark"), SubResource("Resource_yebg8"), SubResource("Resource_jg45b"), SubResource("Resource_18gee"), SubResource("Resource_la0o8"), SubResource("Resource_jr2qg"), SubResource("Resource_m4jj0"), SubResource("Resource_ygmca"), SubResource("Resource_tbahr"), SubResource("Resource_3f1md"), SubResource("Resource_b3dsw")])
+formSpeciesIDTable = Array[int]([649, 1108, 1109, 1110, 1111])
+formChangeTable = Array[ExtResource("5_cpxqa")]([SubResource("Resource_cx1a8"), SubResource("Resource_tn1qa"), SubResource("Resource_e2ivn"), SubResource("Resource_keeri"), SubResource("Resource_d7hfv")])
+isMythical = true
+isFrontierBanned = true

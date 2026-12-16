@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c271buebnnha8"]
+
+[ext_resource type="Texture2D" uid="uid://dky7g1kfwluxg" path="res://graphics/pokemon/mimikyu/back.png" id="1_h18cw"]
+[ext_resource type="Texture2D" uid="uid://lxs7jf6jrig4" path="res://graphics/pokemon/mimikyu/back_shiny.png" id="2_h5i7t"]
+[ext_resource type="AudioStream" uid="uid://chrxms54nhjnm" path="res://sfx/se/cries/mimikyu.wav" id="3_cxfe8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dxaxq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t373w"]
+[ext_resource type="Texture2D" uid="uid://d0cjvsfpbko4u" path="res://graphics/pokemon/mimikyu/front.png" id="6_qn3ro"]
+[ext_resource type="Texture2D" uid="uid://dckil4int6irr" path="res://graphics/pokemon/mimikyu/front_shiny.png" id="7_12aqj"]
+[ext_resource type="Texture2D" uid="uid://gbfkr1t4kxw4" path="res://graphics/pokemon/mimikyu/icon.png" id="8_pcld6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ubwbu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8ip51"]
+
+[sub_resource type="Resource" id="Resource_kc8hg"]
+script = ExtResource("5_t373w")
+metodo = 25
+especieDestino = 1523
+ability = 209
+
+[sub_resource type="Resource" id="Resource_kov3b"]
+script = ExtResource("5_t373w")
+metodo = 24
+especieDestino = 1523
+ability = 209
+
+[sub_resource type="Resource" id="Resource_e6cxk"]
+script = ExtResource("5_t373w")
+metodo = 24
+especieDestino = 1523
+ability = 209
+
+[sub_resource type="Resource" id="Resource_if3o6"]
+script = ExtResource("5_t373w")
+metodo = 7
+especieDestino = 1481
+
+[sub_resource type="Resource" id="Resource_mspqu"]
+script = ExtResource("9_ubwbu")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_yeown"]
+script = ExtResource("9_ubwbu")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_7lwhx"]
+script = ExtResource("9_ubwbu")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ijuxx"]
+script = ExtResource("9_ubwbu")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_jhjbg"]
+script = ExtResource("9_ubwbu")
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_7wrmn"]
+script = ExtResource("9_ubwbu")
+nivel = 6
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_dsb4c"]
+script = ExtResource("9_ubwbu")
+nivel = 12
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_0ahyf"]
+script = ExtResource("9_ubwbu")
+nivel = 18
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_02qfi"]
+script = ExtResource("9_ubwbu")
+nivel = 24
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_et4kl"]
+script = ExtResource("9_ubwbu")
+nivel = 30
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_vujus"]
+script = ExtResource("9_ubwbu")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_qsgqq"]
+script = ExtResource("9_ubwbu")
+nivel = 42
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_mxd83"]
+script = ExtResource("9_ubwbu")
+nivel = 48
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ikusr"]
+script = ExtResource("9_ubwbu")
+nivel = 54
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_8fjul"]
+script = ExtResource("9_ubwbu")
+nivel = 60
+moveID = 220
+
+[resource]
+script = ExtResource("10_8ip51")
+id = 1523
+baseHP = 55
+baseAttack = 90
+baseDefense = 80
+baseSpeed = 96
+baseSpAttack = 50
+baseSpDefense = 105
+types = Array[int]([8, 19])
+catchRate = 45
+expYield = 167
+evYieldSpDefense = 2
+itemRare = 515
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([209, 0, 0])
+categoryName = "Disguise"
+speciesName = "Mimikyu"
+cryID = ExtResource("3_cxfe8")
+natDexNum = 778
+height = 2.4
+weight = 2.8
+description = "After going to all the effort of
+disguising itself, its neck was
+broken. Whatever is inside is probably
+unharmed, but it's still feeling sad."
+bodyColor = 2
+frontNormal = ExtResource("6_qn3ro")
+frontShiny = ExtResource("7_12aqj")
+backNormal = ExtResource("1_h18cw")
+backShiny = ExtResource("2_h5i7t")
+icon = ExtResource("8_pcld6")
+frontPicYOffset = 12
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_ubwbu")]([SubResource("Resource_mspqu"), SubResource("Resource_yeown"), SubResource("Resource_7lwhx"), SubResource("Resource_ijuxx"), SubResource("Resource_jhjbg"), SubResource("Resource_7wrmn"), SubResource("Resource_dsb4c"), SubResource("Resource_0ahyf"), SubResource("Resource_02qfi"), SubResource("Resource_et4kl"), SubResource("Resource_vujus"), SubResource("Resource_qsgqq"), SubResource("Resource_mxd83"), SubResource("Resource_ikusr"), SubResource("Resource_8fjul")])
+formSpeciesIDTable = Array[int]([778, 1206, 1481, 1523])
+formChangeTable = Array[ExtResource("5_t373w")]([SubResource("Resource_kc8hg"), SubResource("Resource_kov3b"), SubResource("Resource_e6cxk"), SubResource("Resource_if3o6")])
+isTotem = true

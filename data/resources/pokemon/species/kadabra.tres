@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bw7a30xh0jp3n"]
+
+[ext_resource type="Texture2D" uid="uid://bvx6lv0unijn6" path="res://graphics/pokemon/kadabra/back.png" id="1_471ut"]
+[ext_resource type="Texture2D" uid="uid://clwpiu6qpalgt" path="res://graphics/pokemon/kadabra/back_shiny.png" id="2_b4rk4"]
+[ext_resource type="AudioStream" uid="uid://d1htdr30tl5wo" path="res://sfx/se/cries/kadabra.wav" id="3_tmq6m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_s8kty"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_btyqj"]
+[ext_resource type="Texture2D" uid="uid://63q1wecv2ack" path="res://graphics/pokemon/kadabra/front.png" id="6_swuki"]
+[ext_resource type="Texture2D" uid="uid://irenfkr52c3a" path="res://graphics/pokemon/kadabra/front_shiny.png" id="7_e3kbu"]
+[ext_resource type="Texture2D" uid="uid://cpy6iw6cbb6wy" path="res://graphics/pokemon/kadabra/icon.png" id="8_8t6ab"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1bkp8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4026p"]
+
+[sub_resource type="Resource" id="Resource_47jd3"]
+script = ExtResource("4_s8kty")
+metodo = 2
+especieDestino = 65
+
+[sub_resource type="Resource" id="Resource_phmcm"]
+script = ExtResource("4_s8kty")
+metodo = 3
+param = 796
+especieDestino = 65
+
+[sub_resource type="Resource" id="Resource_5skkp"]
+script = ExtResource("9_1bkp8")
+nivel = 0
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_rcugv"]
+script = ExtResource("9_1bkp8")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_g6tnp"]
+script = ExtResource("9_1bkp8")
+moveID = 134
+
+[sub_resource type="Resource" id="Resource_5gcl7"]
+script = ExtResource("9_1bkp8")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_n0jl2"]
+script = ExtResource("9_1bkp8")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_73unx"]
+script = ExtResource("9_1bkp8")
+nivel = 5
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_64o31"]
+script = ExtResource("9_1bkp8")
+nivel = 10
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_gbuso"]
+script = ExtResource("9_1bkp8")
+nivel = 15
+moveID = 502
+
+[sub_resource type="Resource" id="Resource_7lxrj"]
+script = ExtResource("9_1bkp8")
+nivel = 20
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_bhcrb"]
+script = ExtResource("9_1bkp8")
+nivel = 25
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_2emut"]
+script = ExtResource("9_1bkp8")
+nivel = 30
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_t6bb6"]
+script = ExtResource("9_1bkp8")
+nivel = 35
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_kqmni"]
+script = ExtResource("9_1bkp8")
+nivel = 40
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_bcsiu"]
+script = ExtResource("9_1bkp8")
+nivel = 45
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_43fsr"]
+script = ExtResource("9_1bkp8")
+nivel = 50
+moveID = 347
+
+[resource]
+script = ExtResource("10_4026p")
+id = 64
+baseHP = 40
+baseAttack = 35
+baseDefense = 30
+baseSpeed = 105
+baseSpAttack = 120
+types = Array[int]([15, 15])
+catchRate = 100
+evYieldSpAttack = 2
+itemRare = 435
+genderRatio = 63
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([28, 39, 98])
+categoryName = "Psi"
+speciesName = "Kadabra"
+cryID = ExtResource("3_tmq6m")
+natDexNum = 64
+height = 1.3
+weight = 56.5
+description = "It is rumored that a boy with psychic
+abilities suddenly transformed into
+Kadabra while he was assisting research
+into extrasensory powers."
+bodyColor = 5
+frontNormal = ExtResource("6_swuki")
+frontShiny = ExtResource("7_e3kbu")
+backNormal = ExtResource("1_471ut")
+backShiny = ExtResource("2_b4rk4")
+icon = ExtResource("8_8t6ab")
+frontPicYOffset = 5
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_1bkp8")]([SubResource("Resource_5skkp"), SubResource("Resource_rcugv"), SubResource("Resource_g6tnp"), SubResource("Resource_5gcl7"), SubResource("Resource_n0jl2"), SubResource("Resource_73unx"), SubResource("Resource_64o31"), SubResource("Resource_gbuso"), SubResource("Resource_7lxrj"), SubResource("Resource_bhcrb"), SubResource("Resource_2emut"), SubResource("Resource_t6bb6"), SubResource("Resource_kqmni"), SubResource("Resource_bcsiu"), SubResource("Resource_43fsr")])
+evolutions = Array[ExtResource("4_s8kty")]([SubResource("Resource_47jd3"), SubResource("Resource_phmcm")])

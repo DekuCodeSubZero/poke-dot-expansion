@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cd103kdjg4jnr"]
+
+[ext_resource type="Texture2D" uid="uid://evgvswaaayr" path="res://graphics/pokemon/frogadier/back.png" id="1_8yq3p"]
+[ext_resource type="Texture2D" uid="uid://dieriyqe2ss2b" path="res://graphics/pokemon/frogadier/back_shiny.png" id="2_oykfk"]
+[ext_resource type="AudioStream" uid="uid://msrkkx2isrly" path="res://sfx/se/cries/frogadier.wav" id="3_4f0n3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_difhb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ygh11"]
+[ext_resource type="Texture2D" uid="uid://c1ahikm3wuk5a" path="res://graphics/pokemon/frogadier/front.png" id="6_s2sgb"]
+[ext_resource type="Texture2D" uid="uid://3i4xjimtq3yh" path="res://graphics/pokemon/frogadier/front_shiny.png" id="7_1jpd2"]
+[ext_resource type="Texture2D" uid="uid://bxc2a4y2axr2c" path="res://graphics/pokemon/frogadier/icon.png" id="8_y6x4x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x7nq7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xuqax"]
+
+[sub_resource type="Resource" id="Resource_wxjqj"]
+script = ExtResource("4_difhb")
+metodo = 1
+param = 36
+especieDestino = 658
+
+[sub_resource type="Resource" id="Resource_cnscv"]
+script = ExtResource("9_x7nq7")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_tmg6c"]
+script = ExtResource("9_x7nq7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_cq4db"]
+script = ExtResource("9_x7nq7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_r1pql"]
+script = ExtResource("9_x7nq7")
+nivel = 8
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_x8bib"]
+script = ExtResource("9_x7nq7")
+nivel = 10
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_7eadt"]
+script = ExtResource("9_x7nq7")
+nivel = 14
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_v0v1r"]
+script = ExtResource("9_x7nq7")
+nivel = 19
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_pujpb"]
+script = ExtResource("9_x7nq7")
+nivel = 23
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_iy11m"]
+script = ExtResource("9_x7nq7")
+nivel = 28
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_gptj5"]
+script = ExtResource("9_x7nq7")
+nivel = 33
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_kdbyw"]
+script = ExtResource("9_x7nq7")
+nivel = 40
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_sg1w7"]
+script = ExtResource("9_x7nq7")
+nivel = 45
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_ckibq"]
+script = ExtResource("9_x7nq7")
+nivel = 50
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_uq10m"]
+script = ExtResource("9_x7nq7")
+nivel = 56
+moveID = 56
+
+[resource]
+script = ExtResource("10_xuqax")
+id = 657
+baseHP = 54
+baseAttack = 63
+baseDefense = 52
+baseSpeed = 97
+baseSpAttack = 83
+baseSpDefense = 56
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 142
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([67, 0, 168])
+categoryName = "Bubble Frog"
+speciesName = "Frogadier"
+cryID = ExtResource("3_4f0n3")
+natDexNum = 657
+height = 0.6
+weight = 10.9
+description = "It can throw bubble-covered pebbles with
+precise control, hitting empty cans up to
+a hundred feet away. Frogadier's swiftness
+is unparalleled."
+bodyColor = 1
+frontNormal = ExtResource("6_s2sgb")
+frontShiny = ExtResource("7_1jpd2")
+backNormal = ExtResource("1_8yq3p")
+backShiny = ExtResource("2_oykfk")
+icon = ExtResource("8_y6x4x")
+frontPicYOffset = 8
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_x7nq7")]([SubResource("Resource_cnscv"), SubResource("Resource_tmg6c"), SubResource("Resource_cq4db"), SubResource("Resource_r1pql"), SubResource("Resource_x8bib"), SubResource("Resource_7eadt"), SubResource("Resource_v0v1r"), SubResource("Resource_pujpb"), SubResource("Resource_iy11m"), SubResource("Resource_gptj5"), SubResource("Resource_kdbyw"), SubResource("Resource_sg1w7"), SubResource("Resource_ckibq"), SubResource("Resource_uq10m")])
+evolutions = Array[ExtResource("4_difhb")]([SubResource("Resource_wxjqj")])

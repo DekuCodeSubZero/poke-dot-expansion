@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2lqqp1nq8wpo"]
+
+[ext_resource type="Texture2D" uid="uid://bnxiiwpjxemlq" path="res://graphics/pokemon/vaporeon/back.png" id="1_aoqn8"]
+[ext_resource type="Texture2D" uid="uid://dfcitdxe8p3yl" path="res://graphics/pokemon/vaporeon/back_shiny.png" id="2_a2pmg"]
+[ext_resource type="AudioStream" uid="uid://cuivxxqhta1dq" path="res://sfx/se/cries/vaporeon.wav" id="3_vwxdl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xeb7h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_duked"]
+[ext_resource type="Texture2D" uid="uid://8t8h881moct" path="res://graphics/pokemon/vaporeon/front.png" id="6_qbps4"]
+[ext_resource type="Texture2D" uid="uid://cp6pijkgm4rw2" path="res://graphics/pokemon/vaporeon/front_shiny.png" id="7_r2uj5"]
+[ext_resource type="Texture2D" uid="uid://bhlvjrjbx6hyv" path="res://graphics/pokemon/vaporeon/icon.png" id="8_1n6f7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kmse7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b7v6d"]
+
+[sub_resource type="Resource" id="Resource_h3dmq"]
+script = ExtResource("9_kmse7")
+nivel = 0
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_fnf5a"]
+script = ExtResource("9_kmse7")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_a4i3t"]
+script = ExtResource("9_kmse7")
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_dash6"]
+script = ExtResource("9_kmse7")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_lqgq4"]
+script = ExtResource("9_kmse7")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_iinpi"]
+script = ExtResource("9_kmse7")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_dq0ud"]
+script = ExtResource("9_kmse7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_0suqo"]
+script = ExtResource("9_kmse7")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_v5aax"]
+script = ExtResource("9_kmse7")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_0ujya"]
+script = ExtResource("9_kmse7")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_x7b2o"]
+script = ExtResource("9_kmse7")
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_27rhl"]
+script = ExtResource("9_kmse7")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_ki6pv"]
+script = ExtResource("9_kmse7")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_sra7a"]
+script = ExtResource("9_kmse7")
+nivel = 5
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_qkqyv"]
+script = ExtResource("9_kmse7")
+nivel = 10
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_7nk13"]
+script = ExtResource("9_kmse7")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_sqhpi"]
+script = ExtResource("9_kmse7")
+nivel = 20
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_dfe3o"]
+script = ExtResource("9_kmse7")
+nivel = 25
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_2uvi2"]
+script = ExtResource("9_kmse7")
+nivel = 30
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_5iqbn"]
+script = ExtResource("9_kmse7")
+nivel = 35
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_q0oro"]
+script = ExtResource("9_kmse7")
+nivel = 40
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_7fd4y"]
+script = ExtResource("9_kmse7")
+nivel = 45
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_gxta2"]
+script = ExtResource("9_kmse7")
+nivel = 50
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_q3uvi"]
+script = ExtResource("9_kmse7")
+nivel = 55
+moveID = 387
+
+[resource]
+script = ExtResource("10_b7v6d")
+id = 134
+baseHP = 130
+baseAttack = 65
+baseDefense = 60
+baseSpeed = 65
+baseSpAttack = 110
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldHP = 2
+genderRatio = 31
+eggCycles = 35
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([11, 11, 93])
+categoryName = "Bubble Jet"
+speciesName = "Vaporeon"
+cryID = ExtResource("3_vwxdl")
+natDexNum = 134
+height = 1.0
+weight = 29.0
+description = "Vaporeon underwent a spontaneous
+mutation and grew fins and gills that
+allow them to live underwater. They have
+the ability to freely control water."
+bodyColor = 1
+frontNormal = ExtResource("6_qbps4")
+frontShiny = ExtResource("7_r2uj5")
+backNormal = ExtResource("1_aoqn8")
+backShiny = ExtResource("2_a2pmg")
+icon = ExtResource("8_1n6f7")
+levelUpLearnset = Array[ExtResource("9_kmse7")]([SubResource("Resource_h3dmq"), SubResource("Resource_fnf5a"), SubResource("Resource_a4i3t"), SubResource("Resource_dash6"), SubResource("Resource_lqgq4"), SubResource("Resource_iinpi"), SubResource("Resource_dq0ud"), SubResource("Resource_0suqo"), SubResource("Resource_v5aax"), SubResource("Resource_0ujya"), SubResource("Resource_x7b2o"), SubResource("Resource_27rhl"), SubResource("Resource_ki6pv"), SubResource("Resource_sra7a"), SubResource("Resource_qkqyv"), SubResource("Resource_7nk13"), SubResource("Resource_sqhpi"), SubResource("Resource_dfe3o"), SubResource("Resource_2uvi2"), SubResource("Resource_5iqbn"), SubResource("Resource_q0oro"), SubResource("Resource_7fd4y"), SubResource("Resource_gxta2"), SubResource("Resource_q3uvi")])

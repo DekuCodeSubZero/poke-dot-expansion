@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://y730s0dv0ogo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_t6kdn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_or1qa"]
+
+[sub_resource type="Resource" id="Resource_6irbi"]
+script = ExtResource("1_t6kdn")
+moveEffect = 18
+selfTarget = true
+
+[resource]
+script = ExtResource("2_or1qa")
+id = 723
+moveName = "Eternabeam"
+description = "Eternatus' strongest move.
+The user rests next turn."
+type = 17
+category = 2
+power = 160
+accuracy = 90
+metronomeBanned = true
+additionalEffects = Array[ExtResource("1_t6kdn")]([SubResource("Resource_6irbi")])

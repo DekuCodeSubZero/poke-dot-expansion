@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bqxa6kfhduue7"]
+
+[ext_resource type="Texture2D" uid="uid://dqt06318g7e2e" path="res://graphics/pokemon/sandshrew/back.png" id="1_3w8eo"]
+[ext_resource type="Texture2D" uid="uid://cl1pr2fuhen4t" path="res://graphics/pokemon/sandshrew/back_shiny.png" id="2_gg8te"]
+[ext_resource type="AudioStream" uid="uid://dcb3kli0ck6kx" path="res://sfx/se/cries/sandshrew.wav" id="3_oi4wo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mw1ty"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dbwwd"]
+[ext_resource type="Texture2D" uid="uid://cw1yv5k1wyhtl" path="res://graphics/pokemon/sandshrew/front.png" id="6_3wea7"]
+[ext_resource type="Texture2D" uid="uid://dd2m36rwhkb2m" path="res://graphics/pokemon/sandshrew/front_shiny.png" id="7_hkhh5"]
+[ext_resource type="Texture2D" uid="uid://dpnr3lrrql5eh" path="res://graphics/pokemon/sandshrew/icon.png" id="8_xog4r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cdao6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1chkd"]
+
+[sub_resource type="Resource" id="Resource_geg15"]
+script = ExtResource("4_mw1ty")
+metodo = 1
+param = 22
+especieDestino = 28
+
+[sub_resource type="Resource" id="Resource_jg87m"]
+script = ExtResource("9_cdao6")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_d4vdl"]
+script = ExtResource("9_cdao6")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_34cm8"]
+script = ExtResource("9_cdao6")
+nivel = 3
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_x4w4t"]
+script = ExtResource("9_cdao6")
+nivel = 6
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_qir7s"]
+script = ExtResource("9_cdao6")
+nivel = 9
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_4ttsh"]
+script = ExtResource("9_cdao6")
+nivel = 12
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_o3xpp"]
+script = ExtResource("9_cdao6")
+nivel = 15
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_5186s"]
+script = ExtResource("9_cdao6")
+nivel = 18
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_sxx17"]
+script = ExtResource("9_cdao6")
+nivel = 21
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_tomh6"]
+script = ExtResource("9_cdao6")
+nivel = 24
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_bs5fe"]
+script = ExtResource("9_cdao6")
+nivel = 27
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_5wghe"]
+script = ExtResource("9_cdao6")
+nivel = 30
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_cy6rg"]
+script = ExtResource("9_cdao6")
+nivel = 33
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_873tb"]
+script = ExtResource("9_cdao6")
+nivel = 36
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_2usec"]
+script = ExtResource("9_cdao6")
+nivel = 39
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_gpuh0"]
+script = ExtResource("9_cdao6")
+nivel = 42
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_jyu4w"]
+script = ExtResource("9_cdao6")
+nivel = 45
+moveID = 89
+
+[resource]
+script = ExtResource("10_1chkd")
+id = 27
+baseHP = 50
+baseAttack = 75
+baseDefense = 85
+baseSpeed = 40
+baseSpDefense = 30
+types = Array[int]([5, 5])
+evYieldDefense = 1
+itemRare = 488
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([8, 0, 146])
+categoryName = "Mouse"
+speciesName = "Sandshrew"
+cryID = ExtResource("3_oi4wo")
+natDexNum = 27
+height = 0.6
+weight = 12.0
+description = "When it curls up in a ball, it can make any
+attack bounce off harmlessly. Its hide has
+turned tough and solid as a result of
+living in the desert."
+bodyColor = 2
+frontNormal = ExtResource("6_3wea7")
+frontShiny = ExtResource("7_hkhh5")
+backNormal = ExtResource("1_3w8eo")
+backShiny = ExtResource("2_gg8te")
+icon = ExtResource("8_xog4r")
+backPicYOffset = 13
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_cdao6")]([SubResource("Resource_jg87m"), SubResource("Resource_d4vdl"), SubResource("Resource_34cm8"), SubResource("Resource_x4w4t"), SubResource("Resource_qir7s"), SubResource("Resource_4ttsh"), SubResource("Resource_o3xpp"), SubResource("Resource_5186s"), SubResource("Resource_sxx17"), SubResource("Resource_tomh6"), SubResource("Resource_bs5fe"), SubResource("Resource_5wghe"), SubResource("Resource_cy6rg"), SubResource("Resource_873tb"), SubResource("Resource_2usec"), SubResource("Resource_gpuh0"), SubResource("Resource_jyu4w")])
+evolutions = Array[ExtResource("4_mw1ty")]([SubResource("Resource_geg15")])
+formSpeciesIDTable = Array[int]([27, 959])

@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bn40awpjhm5k4"]
+
+[ext_resource type="Texture2D" uid="uid://bpdx0y4pporyr" path="res://graphics/pokemon/regieleki/back.png" id="1_kphl1"]
+[ext_resource type="Texture2D" uid="uid://dtfd3phaa1246" path="res://graphics/pokemon/regieleki/back_shiny.png" id="2_rvmcq"]
+[ext_resource type="AudioStream" uid="uid://bpepeek34t822" path="res://sfx/se/cries/regieleki.wav" id="3_506um"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_prwvu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_18m02"]
+[ext_resource type="Texture2D" uid="uid://6x61iehg40ca" path="res://graphics/pokemon/regieleki/front.png" id="6_n8e3o"]
+[ext_resource type="Texture2D" uid="uid://jg1wiabl6nfh" path="res://graphics/pokemon/regieleki/front_shiny.png" id="7_30fsq"]
+[ext_resource type="Texture2D" uid="uid://bjia3iwu14tjf" path="res://graphics/pokemon/regieleki/icon.png" id="8_wj73r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_54e82"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5js42"]
+
+[sub_resource type="Resource" id="Resource_x62cv"]
+script = ExtResource("9_54e82")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_wo4qk"]
+script = ExtResource("9_54e82")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_i4wln"]
+script = ExtResource("9_54e82")
+nivel = 6
+moveID = 527
+
+[sub_resource type="Resource" id="Resource_3d8t4"]
+script = ExtResource("9_54e82")
+nivel = 12
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_44oai"]
+script = ExtResource("9_54e82")
+nivel = 18
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_oadhd"]
+script = ExtResource("9_54e82")
+nivel = 24
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_sqxo7"]
+script = ExtResource("9_54e82")
+nivel = 30
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_8jwv0"]
+script = ExtResource("9_54e82")
+nivel = 36
+moveID = 747
+
+[sub_resource type="Resource" id="Resource_0kotc"]
+script = ExtResource("9_54e82")
+nivel = 42
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_t7wj3"]
+script = ExtResource("9_54e82")
+nivel = 48
+moveID = 393
+
+[sub_resource type="Resource" id="Resource_ofvq7"]
+script = ExtResource("9_54e82")
+nivel = 54
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_ygk7c"]
+script = ExtResource("9_54e82")
+nivel = 60
+moveID = 199
+
+[sub_resource type="Resource" id="Resource_2j7bc"]
+script = ExtResource("9_54e82")
+nivel = 66
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_nydq3"]
+script = ExtResource("9_54e82")
+nivel = 72
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_dxjn8"]
+script = ExtResource("9_54e82")
+nivel = 78
+moveID = 153
+
+[resource]
+script = ExtResource("10_5js42")
+id = 894
+baseHP = 80
+baseAttack = 100
+baseDefense = 50
+baseSpeed = 200
+baseSpAttack = 100
+baseSpDefense = 50
+types = Array[int]([14, 14])
+catchRate = 3
+expYield = 290
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([262, 0, 0])
+categoryName = "Electron"
+speciesName = "Regieleki"
+cryID = ExtResource("3_506um")
+natDexNum = 894
+height = 1.2
+weight = 145.0
+description = "This Pokémon is a cluster of electrical
+energy. It's said that removing the rings
+on Regieleki's body will unleash the
+Pokémon's latent power."
+bodyColor = 2
+frontNormal = ExtResource("6_n8e3o")
+frontShiny = ExtResource("7_30fsq")
+backNormal = ExtResource("1_kphl1")
+backShiny = ExtResource("2_rvmcq")
+icon = ExtResource("8_wj73r")
+frontPicYOffset = 5
+backPicYOffset = 9
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_54e82")]([SubResource("Resource_x62cv"), SubResource("Resource_wo4qk"), SubResource("Resource_i4wln"), SubResource("Resource_3d8t4"), SubResource("Resource_44oai"), SubResource("Resource_oadhd"), SubResource("Resource_sqxo7"), SubResource("Resource_8jwv0"), SubResource("Resource_0kotc"), SubResource("Resource_t7wj3"), SubResource("Resource_ofvq7"), SubResource("Resource_ygk7c"), SubResource("Resource_2j7bc"), SubResource("Resource_nydq3"), SubResource("Resource_dxjn8")])
+isSubLegendary = true

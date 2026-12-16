@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cmhpgph3r3fb0"]
+
+[ext_resource type="Texture2D" uid="uid://cb08vj7xc6e88" path="res://graphics/pokemon/ferroseed/back.png" id="1_yru87"]
+[ext_resource type="Texture2D" uid="uid://dwjqnmr2k7lg1" path="res://graphics/pokemon/ferroseed/back_shiny.png" id="2_qbs2y"]
+[ext_resource type="AudioStream" uid="uid://mi3uev4rl5h3" path="res://sfx/se/cries/ferroseed.wav" id="3_miipu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_774jh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_gldry"]
+[ext_resource type="Texture2D" uid="uid://defgiw0q77xhp" path="res://graphics/pokemon/ferroseed/front.png" id="6_hkhqf"]
+[ext_resource type="Texture2D" uid="uid://cty0ht85utmy4" path="res://graphics/pokemon/ferroseed/front_shiny.png" id="7_fqeye"]
+[ext_resource type="Texture2D" uid="uid://cbyignxkcr4iq" path="res://graphics/pokemon/ferroseed/icon.png" id="8_cykbp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_d1rhn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hqttb"]
+
+[sub_resource type="Resource" id="Resource_tcyut"]
+script = ExtResource("4_774jh")
+metodo = 1
+param = 40
+especieDestino = 598
+
+[sub_resource type="Resource" id="Resource_b31eg"]
+script = ExtResource("9_d1rhn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hb6h3"]
+script = ExtResource("9_d1rhn")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_rdt1v"]
+script = ExtResource("9_d1rhn")
+nivel = 5
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_6vfxw"]
+script = ExtResource("9_d1rhn")
+nivel = 10
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_dvw2y"]
+script = ExtResource("9_d1rhn")
+nivel = 15
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_akcrw"]
+script = ExtResource("9_d1rhn")
+nivel = 20
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_grwk1"]
+script = ExtResource("9_d1rhn")
+nivel = 25
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_qiqeg"]
+script = ExtResource("9_d1rhn")
+nivel = 30
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_q2gy4"]
+script = ExtResource("9_d1rhn")
+nivel = 35
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_rkqtm"]
+script = ExtResource("9_d1rhn")
+nivel = 41
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_s5gms"]
+script = ExtResource("9_d1rhn")
+nivel = 45
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_4m87v"]
+script = ExtResource("9_d1rhn")
+nivel = 50
+moveID = 153
+
+[resource]
+script = ExtResource("10_hqttb")
+id = 597
+baseHP = 44
+baseAttack = 50
+baseDefense = 91
+baseSpeed = 10
+baseSpAttack = 24
+baseSpDefense = 86
+types = Array[int]([13, 9])
+expYield = 61
+evYieldDefense = 1
+itemRare = 489
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 10])
+abilities = Array[int]([160, 0, 0])
+categoryName = "Thorn Seed"
+speciesName = "Ferroseed"
+cryID = ExtResource("3_miipu")
+natDexNum = 597
+height = 0.6
+weight = 18.8
+description = "It absorbs the iron it finds in the rock
+while clinging to the ceiling of caves.
+When threatened, it attacks by shooting
+a barrage of spikes."
+bodyColor = 7
+frontNormal = ExtResource("6_hkhqf")
+frontShiny = ExtResource("7_fqeye")
+backNormal = ExtResource("1_yru87")
+backShiny = ExtResource("2_qbs2y")
+icon = ExtResource("8_cykbp")
+frontPicYOffset = 12
+backPicYOffset = 15
+levelUpLearnset = Array[ExtResource("9_d1rhn")]([SubResource("Resource_b31eg"), SubResource("Resource_hb6h3"), SubResource("Resource_rdt1v"), SubResource("Resource_6vfxw"), SubResource("Resource_dvw2y"), SubResource("Resource_akcrw"), SubResource("Resource_grwk1"), SubResource("Resource_qiqeg"), SubResource("Resource_q2gy4"), SubResource("Resource_rkqtm"), SubResource("Resource_s5gms"), SubResource("Resource_4m87v")])
+evolutions = Array[ExtResource("4_774jh")]([SubResource("Resource_tcyut")])

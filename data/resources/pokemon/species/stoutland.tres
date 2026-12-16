@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d0l16s11lfo0e"]
+
+[ext_resource type="Texture2D" uid="uid://dgiogkvia3om3" path="res://graphics/pokemon/stoutland/back.png" id="1_idgvl"]
+[ext_resource type="Texture2D" uid="uid://btqb2k0yhai0h" path="res://graphics/pokemon/stoutland/back_shiny.png" id="2_gx74m"]
+[ext_resource type="AudioStream" uid="uid://brmf4xbtoi7w6" path="res://sfx/se/cries/stoutland.wav" id="3_7sgnh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3c4hs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6btpx"]
+[ext_resource type="Texture2D" uid="uid://bjrfk3j7hbwgn" path="res://graphics/pokemon/stoutland/front.png" id="6_3otrl"]
+[ext_resource type="Texture2D" uid="uid://bpw8qifomjm3l" path="res://graphics/pokemon/stoutland/front_shiny.png" id="7_eq2my"]
+[ext_resource type="Texture2D" uid="uid://bw2456yv5ogmo" path="res://graphics/pokemon/stoutland/icon.png" id="8_bxl4f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fqg20"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b4pxk"]
+
+[sub_resource type="Resource" id="Resource_qasd5"]
+script = ExtResource("9_fqg20")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_x1hws"]
+script = ExtResource("9_fqg20")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_ltslx"]
+script = ExtResource("9_fqg20")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_mi7td"]
+script = ExtResource("9_fqg20")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_b5e1t"]
+script = ExtResource("9_fqg20")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_dgc3c"]
+script = ExtResource("9_fqg20")
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_e01sq"]
+script = ExtResource("9_fqg20")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_6ijpl"]
+script = ExtResource("9_fqg20")
+nivel = 12
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_cf5gc"]
+script = ExtResource("9_fqg20")
+nivel = 19
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_acie7"]
+script = ExtResource("9_fqg20")
+nivel = 24
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_okgop"]
+script = ExtResource("9_fqg20")
+nivel = 30
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_ti8od"]
+script = ExtResource("9_fqg20")
+nivel = 38
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_m4db3"]
+script = ExtResource("9_fqg20")
+nivel = 46
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_7hsmk"]
+script = ExtResource("9_fqg20")
+nivel = 54
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_n02bn"]
+script = ExtResource("9_fqg20")
+nivel = 62
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_2i3i0"]
+script = ExtResource("9_fqg20")
+nivel = 70
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_2qhq3"]
+script = ExtResource("9_fqg20")
+nivel = 78
+moveID = 416
+
+[resource]
+script = ExtResource("10_b4pxk")
+id = 508
+baseHP = 85
+baseDefense = 90
+baseSpeed = 80
+baseSpAttack = 45
+baseSpDefense = 90
+types = Array[int]([1, 1])
+catchRate = 45
+expYield = 250
+evYieldAttack = 3
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([22, 146, 113])
+categoryName = "Big-Hearted"
+speciesName = "Stoutland"
+cryID = ExtResource("3_7sgnh")
+natDexNum = 508
+height = 1.2
+weight = 61.0
+description = "Intelligent, good-natured, and valiant,
+there could be no concern that it would
+ever attack people. Some parents even
+trust it to babysit."
+bodyColor = 7
+frontNormal = ExtResource("6_3otrl")
+frontShiny = ExtResource("7_eq2my")
+backNormal = ExtResource("1_idgvl")
+backShiny = ExtResource("2_gx74m")
+icon = ExtResource("8_bxl4f")
+frontPicYOffset = 1
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_fqg20")]([SubResource("Resource_qasd5"), SubResource("Resource_x1hws"), SubResource("Resource_ltslx"), SubResource("Resource_mi7td"), SubResource("Resource_b5e1t"), SubResource("Resource_dgc3c"), SubResource("Resource_e01sq"), SubResource("Resource_6ijpl"), SubResource("Resource_cf5gc"), SubResource("Resource_acie7"), SubResource("Resource_okgop"), SubResource("Resource_ti8od"), SubResource("Resource_m4db3"), SubResource("Resource_7hsmk"), SubResource("Resource_n02bn"), SubResource("Resource_2i3i0"), SubResource("Resource_2qhq3")])

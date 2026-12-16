@@ -1,0 +1,159 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dbt0uax17c7v0"]
+
+[ext_resource type="Texture2D" uid="uid://dto4dah0bahfo" path="res://graphics/pokemon/gyarados/mega/back.png" id="1_dqgtc"]
+[ext_resource type="Texture2D" uid="uid://dua15d5pw5x2j" path="res://graphics/pokemon/gyarados/mega/back_shiny.png" id="2_0pwaj"]
+[ext_resource type="AudioStream" uid="uid://xcxot28f0ean" path="res://sfx/se/cries/gyarados_mega.wav" id="3_wuso8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ddyy6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_51pox"]
+[ext_resource type="Texture2D" uid="uid://cgx0j4cefhwms" path="res://graphics/pokemon/gyarados/mega/front.png" id="6_n61su"]
+[ext_resource type="Texture2D" uid="uid://cykx3thjql16d" path="res://graphics/pokemon/gyarados/mega/front_shiny.png" id="7_q4epi"]
+[ext_resource type="Texture2D" uid="uid://cjmqk0m4fmfcq" path="res://graphics/pokemon/gyarados/mega/icon.png" id="8_be82v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xumtk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7xno1"]
+
+[sub_resource type="Resource" id="Resource_hpnrm"]
+script = ExtResource("5_51pox")
+metodo = 14
+especieDestino = 917
+item = 303
+
+[sub_resource type="Resource" id="Resource_uu5gt"]
+script = ExtResource("5_51pox")
+metodo = 5
+especieDestino = 130
+
+[sub_resource type="Resource" id="Resource_q3pox"]
+script = ExtResource("5_51pox")
+metodo = 7
+especieDestino = 130
+
+[sub_resource type="Resource" id="Resource_emaoj"]
+script = ExtResource("9_xumtk")
+nivel = 0
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_gbe5c"]
+script = ExtResource("9_xumtk")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_urr3f"]
+script = ExtResource("9_xumtk")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_agdx1"]
+script = ExtResource("9_xumtk")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_v07he"]
+script = ExtResource("9_xumtk")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_hbvka"]
+script = ExtResource("9_xumtk")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_23wtw"]
+script = ExtResource("9_xumtk")
+nivel = 4
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_f2xg2"]
+script = ExtResource("9_xumtk")
+nivel = 8
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_t2d7s"]
+script = ExtResource("9_xumtk")
+nivel = 12
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_5x6s8"]
+script = ExtResource("9_xumtk")
+nivel = 16
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_wuvfu"]
+script = ExtResource("9_xumtk")
+nivel = 21
+moveID = 127
+
+[sub_resource type="Resource" id="Resource_xkod0"]
+script = ExtResource("9_xumtk")
+nivel = 24
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_1b1hv"]
+script = ExtResource("9_xumtk")
+nivel = 28
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_x3u6k"]
+script = ExtResource("9_xumtk")
+nivel = 32
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_2l8yj"]
+script = ExtResource("9_xumtk")
+nivel = 36
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_344v6"]
+script = ExtResource("9_xumtk")
+nivel = 40
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_ax1lf"]
+script = ExtResource("9_xumtk")
+nivel = 44
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_et5hw"]
+script = ExtResource("9_xumtk")
+nivel = 48
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_14lhy"]
+script = ExtResource("9_xumtk")
+nivel = 52
+moveID = 63
+
+[resource]
+script = ExtResource("10_7xno1")
+id = 917
+baseHP = 95
+baseAttack = 155
+baseDefense = 109
+baseSpeed = 81
+baseSpAttack = 70
+baseSpDefense = 130
+types = Array[int]([12, 18])
+catchRate = 45
+expYield = 224
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 5
+growthRate = 5
+eggGroups = Array[int]([12, 14])
+abilities = Array[int]([104, 104, 104])
+categoryName = "Atrocious"
+speciesName = "Gyarados"
+cryID = ExtResource("3_wuso8")
+natDexNum = 130
+height = 6.5
+weight = 305.0
+description = "Although it obeys its instinctive drive to
+destroy everything within its reach, it
+will respond to orders from a Trainer it
+truly trusts."
+bodyColor = 1
+frontNormal = ExtResource("6_n61su")
+frontShiny = ExtResource("7_q4epi")
+backNormal = ExtResource("1_dqgtc")
+backShiny = ExtResource("2_0pwaj")
+icon = ExtResource("8_be82v")
+backPicYOffset = 2
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_xumtk")]([SubResource("Resource_emaoj"), SubResource("Resource_gbe5c"), SubResource("Resource_urr3f"), SubResource("Resource_agdx1"), SubResource("Resource_v07he"), SubResource("Resource_hbvka"), SubResource("Resource_23wtw"), SubResource("Resource_f2xg2"), SubResource("Resource_t2d7s"), SubResource("Resource_5x6s8"), SubResource("Resource_wuvfu"), SubResource("Resource_xkod0"), SubResource("Resource_1b1hv"), SubResource("Resource_x3u6k"), SubResource("Resource_2l8yj"), SubResource("Resource_344v6"), SubResource("Resource_ax1lf"), SubResource("Resource_et5hw"), SubResource("Resource_14lhy")])
+formSpeciesIDTable = Array[int]([130, 917])
+formChangeTable = Array[ExtResource("5_51pox")]([SubResource("Resource_hpnrm"), SubResource("Resource_uu5gt"), SubResource("Resource_q3pox")])
+isMegaEvolution = true

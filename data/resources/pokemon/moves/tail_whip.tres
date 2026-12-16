@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dh7axqs4vpueu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ed55m"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ktuer"]
+
+[sub_resource type="Resource" id="Resource_quyyc"]
+script = ExtResource("1_ed55m")
+moveEffect = 16
+stageDef = 1
+
+[resource]
+script = ExtResource("2_ktuer")
+id = 39
+moveName = "Tail Whip"
+description = "Wags the tail to lower the
+foes' Defense."
+effect = 2
+type = 1
+category = 3
+target = 4
+pp = 30
+zMoveValue = 8
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_ed55m")]([SubResource("Resource_quyyc")])

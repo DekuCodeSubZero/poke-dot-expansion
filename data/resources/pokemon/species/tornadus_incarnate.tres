@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bug3gb0emtkl8"]
+
+[ext_resource type="Texture2D" uid="uid://cu78tr2y6ox2l" path="res://graphics/pokemon/tornadus/back.png" id="1_n3eib"]
+[ext_resource type="Texture2D" uid="uid://cj6jr4sbdapj6" path="res://graphics/pokemon/tornadus/back_shiny.png" id="2_m30lk"]
+[ext_resource type="AudioStream" uid="uid://ohjjqlbcdo4a" path="res://sfx/se/cries/tornadus_incarnate.wav" id="3_c412f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g4hmc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_07x02"]
+[ext_resource type="Texture2D" uid="uid://cinpbla6u0wtv" path="res://graphics/pokemon/tornadus/front.png" id="6_gxqdm"]
+[ext_resource type="Texture2D" uid="uid://i40euvieqhpg" path="res://graphics/pokemon/tornadus/front_shiny.png" id="7_glxib"]
+[ext_resource type="Texture2D" uid="uid://02200fxegxpy" path="res://graphics/pokemon/tornadus/icon.png" id="8_6t3gc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m45ff"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2s0wp"]
+
+[sub_resource type="Resource" id="Resource_xp02e"]
+script = ExtResource("5_07x02")
+metodo = 2
+especieDestino = 1100
+item = 696
+
+[sub_resource type="Resource" id="Resource_s6fha"]
+script = ExtResource("5_07x02")
+metodo = 2
+especieDestino = 641
+item = 696
+
+[sub_resource type="Resource" id="Resource_rbvwo"]
+script = ExtResource("9_m45ff")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_d1smo"]
+script = ExtResource("9_m45ff")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7cofw"]
+script = ExtResource("9_m45ff")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_frdj0"]
+script = ExtResource("9_m45ff")
+nivel = 10
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_beyy8"]
+script = ExtResource("9_m45ff")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_b25j5"]
+script = ExtResource("9_m45ff")
+nivel = 20
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_i1eti"]
+script = ExtResource("9_m45ff")
+nivel = 25
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_xpwp5"]
+script = ExtResource("9_m45ff")
+nivel = 30
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_pqqdr"]
+script = ExtResource("9_m45ff")
+nivel = 35
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_24lnd"]
+script = ExtResource("9_m45ff")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_v8rix"]
+script = ExtResource("9_m45ff")
+nivel = 45
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_sw3h4"]
+script = ExtResource("9_m45ff")
+nivel = 50
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_rfji6"]
+script = ExtResource("9_m45ff")
+nivel = 55
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_n7lp3"]
+script = ExtResource("9_m45ff")
+nivel = 60
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_ctl7v"]
+script = ExtResource("9_m45ff")
+nivel = 65
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_5vlr2"]
+script = ExtResource("9_m45ff")
+nivel = 70
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_muxy2"]
+script = ExtResource("9_m45ff")
+nivel = 77
+moveID = 774
+
+[resource]
+script = ExtResource("10_2s0wp")
+id = 641
+baseHP = 79
+baseAttack = 115
+baseDefense = 70
+baseSpeed = 111
+baseSpAttack = 125
+baseSpDefense = 80
+types = Array[int]([3, 3])
+catchRate = 3
+evYieldAttack = 3
+eggCycles = 120
+friendship = 90
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([158, 0, 128])
+categoryName = "Cyclone"
+speciesName = "Tornadus"
+cryID = ExtResource("3_c412f")
+natDexNum = 641
+height = 1.5
+weight = 63.0
+description = "Tornadus expels massive energy from
+its tail, causing severe storms.
+Its power can blow entire houses away.
+It zooms through the sky at 200 mph."
+bodyColor = 3
+frontNormal = ExtResource("6_gxqdm")
+frontShiny = ExtResource("7_glxib")
+backNormal = ExtResource("1_n3eib")
+backShiny = ExtResource("2_m30lk")
+icon = ExtResource("8_6t3gc")
+frontPicYOffset = 1
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_m45ff")]([SubResource("Resource_rbvwo"), SubResource("Resource_d1smo"), SubResource("Resource_7cofw"), SubResource("Resource_frdj0"), SubResource("Resource_beyy8"), SubResource("Resource_b25j5"), SubResource("Resource_i1eti"), SubResource("Resource_xpwp5"), SubResource("Resource_pqqdr"), SubResource("Resource_24lnd"), SubResource("Resource_v8rix"), SubResource("Resource_sw3h4"), SubResource("Resource_rfji6"), SubResource("Resource_n7lp3"), SubResource("Resource_ctl7v"), SubResource("Resource_5vlr2"), SubResource("Resource_muxy2")])
+formSpeciesIDTable = Array[int]([641, 1100])
+formChangeTable = Array[ExtResource("5_07x02")]([SubResource("Resource_xp02e"), SubResource("Resource_s6fha")])
+isSubLegendary = true

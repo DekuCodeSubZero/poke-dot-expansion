@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://g7bx58eupkau"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1c2cv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_x5meu"]
+
+[sub_resource type="Resource" id="Resource_2gmsy"]
+script = ExtResource("1_1c2cv")
+moveEffect = 15
+stageAtk = 1
+stageSpAtk = 1
+
+[resource]
+script = ExtResource("2_x5meu")
+id = 637
+moveName = "Gear Up"
+description = "Raises the offenses of
+those with Plus or Minus."
+effect = 212
+type = 9
+category = 3
+accuracy = 0
+target = 8
+pp = 20
+zMoveValue = 17
+ignoresProtect = true
+snatchAffected = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_1c2cv")]([SubResource("Resource_2gmsy")])

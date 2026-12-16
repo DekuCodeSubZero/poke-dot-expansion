@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://00202dhma768"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_mbeac"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_p3s3i"]
+
+[sub_resource type="Resource" id="Resource_chd4t"]
+script = ExtResource("1_mbeac")
+moveEffect = 11
+chance = 20
+efectosAleatorios = Array[int]([3, 5, 7])
+
+[resource]
+script = ExtResource("2_p3s3i")
+id = 161
+moveName = "Tri Attack"
+description = "Fires three types of beams.
+May burn/parlyz/frostbite."
+type = 1
+category = 2
+power = 80
+pp = 10
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_mbeac")]([SubResource("Resource_chd4t")])

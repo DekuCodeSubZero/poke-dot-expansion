@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwqeotvqqcohr"]
+
+[ext_resource type="Texture2D" uid="uid://cmq1f5nq3dpua" path="res://graphics/pokemon/aipom/back.png" id="1_1cue3"]
+[ext_resource type="Texture2D" uid="uid://upa7mydbb32" path="res://graphics/pokemon/aipom/back_shiny.png" id="2_6deku"]
+[ext_resource type="AudioStream" uid="uid://dqysk43n7io2u" path="res://sfx/se/cries/aipom.wav" id="3_syuhx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_m61ns"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0oot1"]
+[ext_resource type="Texture2D" uid="uid://clxg33ee0jrda" path="res://graphics/pokemon/aipom/front.png" id="6_dxhqu"]
+[ext_resource type="Texture2D" uid="uid://do3vly8pegtqj" path="res://graphics/pokemon/aipom/front_shiny.png" id="7_uqfdn"]
+[ext_resource type="Texture2D" uid="uid://04iteqal15ce" path="res://graphics/pokemon/aipom/icon.png" id="8_vwx3b"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tqe6s"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h7e3x"]
+
+[sub_resource type="Resource" id="Resource_1cue3"]
+script = ExtResource("4_m61ns")
+metodo = 1
+especieDestino = 424
+
+[sub_resource type="Resource" id="Resource_6deku"]
+script = ExtResource("9_tqe6s")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_syuhx"]
+script = ExtResource("9_tqe6s")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_m61ns"]
+script = ExtResource("9_tqe6s")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_0oot1"]
+script = ExtResource("9_tqe6s")
+nivel = 8
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_dxhqu"]
+script = ExtResource("9_tqe6s")
+nivel = 11
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_uqfdn"]
+script = ExtResource("9_tqe6s")
+nivel = 15
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_vwx3b"]
+script = ExtResource("9_tqe6s")
+nivel = 18
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_tqe6s"]
+script = ExtResource("9_tqe6s")
+nivel = 22
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_h7e3x"]
+script = ExtResource("9_tqe6s")
+nivel = 25
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_eoblj"]
+script = ExtResource("9_tqe6s")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_uebfg"]
+script = ExtResource("9_tqe6s")
+nivel = 32
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_2w6f2"]
+script = ExtResource("9_tqe6s")
+nivel = 36
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_gptkl"]
+script = ExtResource("9_tqe6s")
+nivel = 39
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_qx65a"]
+script = ExtResource("9_tqe6s")
+nivel = 43
+moveID = 387
+
+[resource]
+script = ExtResource("10_h7e3x")
+id = 190
+baseHP = 55
+baseAttack = 70
+baseDefense = 55
+baseSpeed = 85
+baseSpAttack = 40
+baseSpDefense = 55
+types = Array[int]([1, 1])
+catchRate = 45
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 53, 92])
+categoryName = "Long Tail"
+speciesName = "Aipom"
+cryID = ExtResource("3_syuhx")
+natDexNum = 190
+height = 0.8
+weight = 11.5
+description = "Its tail ends with a dexterous, handlike
+appendage. However, because it uses the
+tail so much, Aipom's real hands have
+become rather clumsy."
+bodyColor = 6
+frontNormal = ExtResource("6_dxhqu")
+frontShiny = ExtResource("7_uqfdn")
+backNormal = ExtResource("1_1cue3")
+backShiny = ExtResource("2_6deku")
+icon = ExtResource("8_vwx3b")
+levelUpLearnset = Array[ExtResource("9_tqe6s")]([SubResource("Resource_6deku"), SubResource("Resource_syuhx"), SubResource("Resource_m61ns"), SubResource("Resource_0oot1"), SubResource("Resource_dxhqu"), SubResource("Resource_uqfdn"), SubResource("Resource_vwx3b"), SubResource("Resource_tqe6s"), SubResource("Resource_h7e3x"), SubResource("Resource_eoblj"), SubResource("Resource_uebfg"), SubResource("Resource_2w6f2"), SubResource("Resource_gptkl"), SubResource("Resource_qx65a")])
+evolutions = Array[ExtResource("4_m61ns")]([SubResource("Resource_1cue3")])

@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://derpa5v7dtetm"]
+
+[ext_resource type="Texture2D" uid="uid://5yh5trirc60k" path="res://graphics/pokemon/arctibax/back.png" id="1_pfxti"]
+[ext_resource type="Texture2D" uid="uid://dutpsfsh3j3pj" path="res://graphics/pokemon/arctibax/back_shiny.png" id="2_tincg"]
+[ext_resource type="AudioStream" uid="uid://dmsq4s5jli3g" path="res://sfx/se/cries/arctibax.wav" id="3_7eda5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b7ysj"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2s6ix"]
+[ext_resource type="Texture2D" uid="uid://bx4oxmwg71rek" path="res://graphics/pokemon/arctibax/front.png" id="6_ge0mq"]
+[ext_resource type="Texture2D" uid="uid://dleaejcw6wmy3" path="res://graphics/pokemon/arctibax/front_shiny.png" id="7_yt04s"]
+[ext_resource type="Texture2D" uid="uid://4vfy3a6x8mnv" path="res://graphics/pokemon/arctibax/icon.png" id="8_obd8e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6f3f8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5t0rt"]
+
+[sub_resource type="Resource" id="Resource_udutm"]
+script = ExtResource("4_b7ysj")
+metodo = 1
+param = 54
+especieDestino = 1390
+
+[sub_resource type="Resource" id="Resource_kwa3l"]
+script = ExtResource("9_6f3f8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_5ajgo"]
+script = ExtResource("9_6f3f8")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_78l3y"]
+script = ExtResource("9_6f3f8")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_qneqg"]
+script = ExtResource("9_6f3f8")
+nivel = 6
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_kub7n"]
+script = ExtResource("9_6f3f8")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_sxaes"]
+script = ExtResource("9_6f3f8")
+nivel = 18
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_opg12"]
+script = ExtResource("9_6f3f8")
+nivel = 24
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_rkcky"]
+script = ExtResource("9_6f3f8")
+nivel = 29
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_qg1a2"]
+script = ExtResource("9_6f3f8")
+nivel = 40
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_naqa5"]
+script = ExtResource("9_6f3f8")
+nivel = 45
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_qcqo7"]
+script = ExtResource("9_6f3f8")
+nivel = 50
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_w4qt6"]
+script = ExtResource("9_6f3f8")
+nivel = 55
+moveID = 556
+
+[resource]
+script = ExtResource("10_5t0rt")
+id = 1389
+baseHP = 90
+baseAttack = 95
+baseDefense = 66
+baseSpeed = 62
+baseSpAttack = 45
+baseSpDefense = 65
+types = Array[int]([17, 16])
+catchRate = 25
+expYield = 148
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([14, 10])
+abilities = Array[int]([270, 0, 115])
+categoryName = "Ice Fin"
+speciesName = "Arctibax"
+cryID = ExtResource("3_7eda5")
+natDexNum = 1389
+height = 0.8
+weight = 30.0
+description = "Arctibax freezes the air around it,
+protecting its face with an ice
+mask and turning its dorsal fin into a
+blade of ice."
+bodyColor = 1
+frontNormal = ExtResource("6_ge0mq")
+frontShiny = ExtResource("7_yt04s")
+backNormal = ExtResource("1_pfxti")
+backShiny = ExtResource("2_tincg")
+icon = ExtResource("8_obd8e")
+frontPicYOffset = 6
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_6f3f8")]([SubResource("Resource_kwa3l"), SubResource("Resource_5ajgo"), SubResource("Resource_78l3y"), SubResource("Resource_qneqg"), SubResource("Resource_kub7n"), SubResource("Resource_sxaes"), SubResource("Resource_opg12"), SubResource("Resource_rkcky"), SubResource("Resource_qg1a2"), SubResource("Resource_naqa5"), SubResource("Resource_qcqo7"), SubResource("Resource_w4qt6")])
+evolutions = Array[ExtResource("4_b7ysj")]([SubResource("Resource_udutm")])

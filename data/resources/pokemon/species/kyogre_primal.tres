@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://yufqrth0ckpd"]
+
+[ext_resource type="Texture2D" uid="uid://b814ob1uc5cov" path="res://graphics/pokemon/kyogre/primal/back.png" id="1_obfgk"]
+[ext_resource type="Texture2D" uid="uid://dme6jn2odbji3" path="res://graphics/pokemon/kyogre/primal/back_shiny.png" id="2_an7y6"]
+[ext_resource type="AudioStream" uid="uid://ctct2w626fqtk" path="res://sfx/se/cries/kyogre_primal.wav" id="3_l3o5s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hgjde"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_63ult"]
+[ext_resource type="Texture2D" uid="uid://d3n0ral31b77d" path="res://graphics/pokemon/kyogre/primal/front.png" id="6_dkmpo"]
+[ext_resource type="Texture2D" uid="uid://br5prrgc3qyq4" path="res://graphics/pokemon/kyogre/primal/front_shiny.png" id="7_kukbi"]
+[ext_resource type="Texture2D" uid="uid://brsodrkve3wcg" path="res://graphics/pokemon/kyogre/primal/icon.png" id="8_4fg24"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_te7qa"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vc5iu"]
+
+[sub_resource type="Resource" id="Resource_yeav5"]
+script = ExtResource("5_63ult")
+metodo = 16
+especieDestino = 954
+item = 291
+
+[sub_resource type="Resource" id="Resource_81ajc"]
+script = ExtResource("5_63ult")
+metodo = 7
+especieDestino = 382
+
+[sub_resource type="Resource" id="Resource_v7wln"]
+script = ExtResource("9_te7qa")
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_uxxhl"]
+script = ExtResource("9_te7qa")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_fus7m"]
+script = ExtResource("9_te7qa")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_fkb7r"]
+script = ExtResource("9_te7qa")
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_wu7el"]
+script = ExtResource("9_te7qa")
+moveID = 618
+
+[sub_resource type="Resource" id="Resource_1b8fr"]
+script = ExtResource("9_te7qa")
+nivel = 9
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_d221m"]
+script = ExtResource("9_te7qa")
+nivel = 18
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_t6sfp"]
+script = ExtResource("9_te7qa")
+nivel = 27
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_cehay"]
+script = ExtResource("9_te7qa")
+nivel = 36
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_6q4vo"]
+script = ExtResource("9_te7qa")
+nivel = 45
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_bkbqr"]
+script = ExtResource("9_te7qa")
+nivel = 54
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_hbbhw"]
+script = ExtResource("9_te7qa")
+nivel = 72
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_6r242"]
+script = ExtResource("9_te7qa")
+nivel = 81
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_vg574"]
+script = ExtResource("9_te7qa")
+nivel = 90
+moveID = 323
+
+[resource]
+script = ExtResource("10_vc5iu")
+id = 954
+baseHP = 100
+baseAttack = 150
+baseDefense = 90
+baseSpeed = 90
+baseSpAttack = 180
+baseSpDefense = 160
+types = Array[int]([12, 12])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([189, 189, 0])
+categoryName = "Sea Basin"
+speciesName = "Kyogre"
+cryID = ExtResource("3_l3o5s")
+natDexNum = 382
+height = 9.8
+weight = 430.0
+description = "When Kyogre roared, water poured forth
+and the seas spread outward.
+Dark clouds enshrouded the world,
+and the deluge fell upon all…"
+bodyColor = 1
+frontNormal = ExtResource("6_dkmpo")
+frontShiny = ExtResource("7_kukbi")
+backNormal = ExtResource("1_obfgk")
+backShiny = ExtResource("2_an7y6")
+icon = ExtResource("8_4fg24")
+backPicYOffset = 18
+levelUpLearnset = Array[ExtResource("9_te7qa")]([SubResource("Resource_v7wln"), SubResource("Resource_uxxhl"), SubResource("Resource_fus7m"), SubResource("Resource_fkb7r"), SubResource("Resource_wu7el"), SubResource("Resource_1b8fr"), SubResource("Resource_d221m"), SubResource("Resource_t6sfp"), SubResource("Resource_cehay"), SubResource("Resource_6q4vo"), SubResource("Resource_bkbqr"), SubResource("Resource_hbbhw"), SubResource("Resource_6r242"), SubResource("Resource_vg574")])
+formSpeciesIDTable = Array[int]([382, 954])
+formChangeTable = Array[ExtResource("5_63ult")]([SubResource("Resource_yeav5"), SubResource("Resource_81ajc")])
+isRestrictedLegendary = true
+isPrimalReversion = true
+isFrontierBanned = true

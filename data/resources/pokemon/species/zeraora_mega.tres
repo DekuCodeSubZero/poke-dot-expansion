@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1p65fgugcuvl"]
+
+[ext_resource type="Texture2D" uid="uid://bgfqjpgrx2y2y" path="res://graphics/pokemon/zeraora/mega/back.png" id="1_i1ugt"]
+[ext_resource type="Texture2D" uid="uid://eldd8xyvpe5o" path="res://graphics/pokemon/zeraora/mega/back_shiny.png" id="2_yces1"]
+[ext_resource type="AudioStream" uid="uid://melcb8hbhk6f" path="res://sfx/se/cries/zeraora_mega.wav" id="3_abfe0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_easaq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y0i3r"]
+[ext_resource type="Texture2D" uid="uid://cm0qeqhe6p1f6" path="res://graphics/pokemon/zeraora/mega/front.png" id="6_x6rl0"]
+[ext_resource type="Texture2D" uid="uid://7v2ytf2u684y" path="res://graphics/pokemon/zeraora/mega/front_shiny.png" id="7_joq8f"]
+[ext_resource type="Texture2D" uid="uid://e5amadb14cr4" path="res://graphics/pokemon/zeraora/mega/icon.png" id="8_y2jg1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3goks"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m5wn0"]
+
+[sub_resource type="Resource" id="Resource_rxrsp"]
+script = ExtResource("5_y0i3r")
+metodo = 14
+especieDestino = 1552
+item = 857
+
+[sub_resource type="Resource" id="Resource_wa3mx"]
+script = ExtResource("5_y0i3r")
+metodo = 5
+especieDestino = 807
+
+[sub_resource type="Resource" id="Resource_l0nq8"]
+script = ExtResource("5_y0i3r")
+metodo = 7
+especieDestino = 807
+
+[sub_resource type="Resource" id="Resource_u3mbr"]
+script = ExtResource("9_3goks")
+moveID = 612
+
+[sub_resource type="Resource" id="Resource_dgvbi"]
+script = ExtResource("9_3goks")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_b40jo"]
+script = ExtResource("9_3goks")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_2tghp"]
+script = ExtResource("9_3goks")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_rqcj6"]
+script = ExtResource("9_3goks")
+moveID = 555
+
+[sub_resource type="Resource" id="Resource_kqn4e"]
+script = ExtResource("9_3goks")
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_syw37"]
+script = ExtResource("9_3goks")
+nivel = 8
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_flwa5"]
+script = ExtResource("9_3goks")
+nivel = 16
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_sxhoh"]
+script = ExtResource("9_3goks")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_xft24"]
+script = ExtResource("9_3goks")
+nivel = 32
+moveID = 521
+
+[sub_resource type="Resource" id="Resource_7ed00"]
+script = ExtResource("9_3goks")
+nivel = 40
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_av5ua"]
+script = ExtResource("9_3goks")
+nivel = 48
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_lha44"]
+script = ExtResource("9_3goks")
+nivel = 56
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_8mudv"]
+script = ExtResource("9_3goks")
+nivel = 64
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_sv6av"]
+script = ExtResource("9_3goks")
+nivel = 72
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_4bakb"]
+script = ExtResource("9_3goks")
+nivel = 80
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_avvs2"]
+script = ExtResource("9_3goks")
+nivel = 88
+moveID = 674
+
+[sub_resource type="Resource" id="Resource_ddb80"]
+script = ExtResource("9_3goks")
+nivel = 96
+moveID = 370
+
+[resource]
+script = ExtResource("10_m5wn0")
+id = 1552
+baseHP = 88
+baseAttack = 157
+baseDefense = 75
+baseSpeed = 153
+baseSpAttack = 147
+baseSpDefense = 80
+types = Array[int]([14, 14])
+catchRate = 3
+evYieldSpeed = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([10, 0, 0])
+categoryName = "Thunderclap"
+speciesName = "Zeraora"
+cryID = ExtResource("3_abfe0")
+natDexNum = 807
+height = 1.5
+weight = 44.5
+description = "It stores up 10 lightning strikes' worth
+of electricity. When it stops limiting
+itself, it's in the strongest class of
+electric Pokémon."
+bodyColor = 4
+frontNormal = ExtResource("6_x6rl0")
+frontShiny = ExtResource("7_joq8f")
+backNormal = ExtResource("1_i1ugt")
+backShiny = ExtResource("2_yces1")
+icon = ExtResource("8_y2jg1")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_3goks")]([SubResource("Resource_u3mbr"), SubResource("Resource_dgvbi"), SubResource("Resource_b40jo"), SubResource("Resource_2tghp"), SubResource("Resource_rqcj6"), SubResource("Resource_kqn4e"), SubResource("Resource_syw37"), SubResource("Resource_flwa5"), SubResource("Resource_sxhoh"), SubResource("Resource_xft24"), SubResource("Resource_7ed00"), SubResource("Resource_av5ua"), SubResource("Resource_lha44"), SubResource("Resource_8mudv"), SubResource("Resource_sv6av"), SubResource("Resource_4bakb"), SubResource("Resource_avvs2"), SubResource("Resource_ddb80")])
+formSpeciesIDTable = Array[int]([807, 1552])
+formChangeTable = Array[ExtResource("5_y0i3r")]([SubResource("Resource_rxrsp"), SubResource("Resource_wa3mx"), SubResource("Resource_l0nq8")])
+isMythical = true
+isMegaEvolution = true
+isFrontierBanned = true

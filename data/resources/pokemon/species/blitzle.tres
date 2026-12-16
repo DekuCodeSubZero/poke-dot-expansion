@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxp6u2hqn72fu"]
+
+[ext_resource type="Texture2D" uid="uid://c2mcnscrcqpby" path="res://graphics/pokemon/blitzle/back.png" id="1_qydgr"]
+[ext_resource type="Texture2D" uid="uid://bflask2pm2gq2" path="res://graphics/pokemon/blitzle/back_shiny.png" id="2_xpfi0"]
+[ext_resource type="AudioStream" uid="uid://d15qafmdaqmyo" path="res://sfx/se/cries/blitzle.wav" id="3_rniq5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hj6wf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_inq4e"]
+[ext_resource type="Texture2D" uid="uid://by4gi2gmbm7q" path="res://graphics/pokemon/blitzle/front.png" id="6_mt3nh"]
+[ext_resource type="Texture2D" uid="uid://3ctcku4q1iqr" path="res://graphics/pokemon/blitzle/front_shiny.png" id="7_syvjh"]
+[ext_resource type="Texture2D" uid="uid://mvksvd2p2xay" path="res://graphics/pokemon/blitzle/icon.png" id="8_jyet2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i5d60"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n553w"]
+
+[sub_resource type="Resource" id="Resource_nkair"]
+script = ExtResource("4_hj6wf")
+metodo = 1
+param = 27
+especieDestino = 523
+
+[sub_resource type="Resource" id="Resource_bk56l"]
+script = ExtResource("9_i5d60")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_3n8lo"]
+script = ExtResource("9_i5d60")
+nivel = 4
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_23008"]
+script = ExtResource("9_i5d60")
+nivel = 8
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_svffw"]
+script = ExtResource("9_i5d60")
+nivel = 11
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_syeqb"]
+script = ExtResource("9_i5d60")
+nivel = 15
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_q11tm"]
+script = ExtResource("9_i5d60")
+nivel = 18
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_lccxn"]
+script = ExtResource("9_i5d60")
+nivel = 22
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_8autv"]
+script = ExtResource("9_i5d60")
+nivel = 25
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_57cc6"]
+script = ExtResource("9_i5d60")
+nivel = 29
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_vd4s4"]
+script = ExtResource("9_i5d60")
+nivel = 33
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_qwoee"]
+script = ExtResource("9_i5d60")
+nivel = 35
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_0fidu"]
+script = ExtResource("9_i5d60")
+nivel = 40
+moveID = 37
+
+[resource]
+script = ExtResource("10_n553w")
+id = 522
+baseHP = 45
+baseAttack = 60
+baseDefense = 32
+baseSpeed = 76
+baseSpAttack = 50
+baseSpDefense = 32
+types = Array[int]([14, 14])
+catchRate = 190
+expYield = 59
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([31, 78, 157])
+categoryName = "Electrified"
+speciesName = "Blitzle"
+cryID = ExtResource("3_rniq5")
+natDexNum = 522
+height = 0.8
+weight = 29.8
+description = "Its mane shines when it discharges
+electricity. They use the frequency and
+rhythm of these flashes to communicate
+with one another."
+bodyColor = 4
+frontNormal = ExtResource("6_mt3nh")
+frontShiny = ExtResource("7_syvjh")
+backNormal = ExtResource("1_qydgr")
+backShiny = ExtResource("2_xpfi0")
+icon = ExtResource("8_jyet2")
+frontPicYOffset = 5
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_i5d60")]([SubResource("Resource_bk56l"), SubResource("Resource_3n8lo"), SubResource("Resource_23008"), SubResource("Resource_svffw"), SubResource("Resource_syeqb"), SubResource("Resource_q11tm"), SubResource("Resource_lccxn"), SubResource("Resource_8autv"), SubResource("Resource_57cc6"), SubResource("Resource_vd4s4"), SubResource("Resource_qwoee"), SubResource("Resource_0fidu")])
+evolutions = Array[ExtResource("4_hj6wf")]([SubResource("Resource_nkair")])

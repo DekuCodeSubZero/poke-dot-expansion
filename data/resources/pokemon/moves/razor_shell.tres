@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://is3t0x15h7j2"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_3y5gl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_n4res"]
+
+[sub_resource type="Resource" id="Resource_1dcbw"]
+script = ExtResource("1_3y5gl")
+moveEffect = 16
+chance = 50
+stageDef = -1
+
+[resource]
+script = ExtResource("2_n4res")
+id = 534
+moveName = "Razor Shell"
+description = "Tears at the foe with sharp
+shells. May lower Defense."
+type = 12
+power = 75
+accuracy = 95
+pp = 10
+makesContact = true
+slicingMove = true
+additionalEffects = Array[ExtResource("1_3y5gl")]([SubResource("Resource_1dcbw")])

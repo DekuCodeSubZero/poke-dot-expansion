@@ -1,0 +1,144 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bxajkdqjusuiu"]
+
+[ext_resource type="Texture2D" uid="uid://sjehpq1skemk" path="res://graphics/pokemon/mr_mime/back.png" id="1_8eyvh"]
+[ext_resource type="Texture2D" uid="uid://7ij8u6s3vhug" path="res://graphics/pokemon/mr_mime/back_shiny.png" id="2_nqprk"]
+[ext_resource type="AudioStream" uid="uid://2e2fupi3fhnj" path="res://sfx/se/cries/mr_mime.wav" id="3_8cnvl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n56nx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0cmn1"]
+[ext_resource type="Texture2D" uid="uid://c7bnc55xvfq51" path="res://graphics/pokemon/mr_mime/front.png" id="6_4efoh"]
+[ext_resource type="Texture2D" uid="uid://cen4xguks3xbq" path="res://graphics/pokemon/mr_mime/front_shiny.png" id="7_lfmmt"]
+[ext_resource type="Texture2D" uid="uid://bv2gotv1vndet" path="res://graphics/pokemon/mr_mime/icon.png" id="8_pgq7x"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6xu57"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mc66u"]
+
+[sub_resource type="Resource" id="Resource_m4hmo"]
+script = ExtResource("9_6xu57")
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_okk2k"]
+script = ExtResource("9_6xu57")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_atwse"]
+script = ExtResource("9_6xu57")
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_vo84e"]
+script = ExtResource("9_6xu57")
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_gurho"]
+script = ExtResource("9_6xu57")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_eesog"]
+script = ExtResource("9_6xu57")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_lj1g3"]
+script = ExtResource("9_6xu57")
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_kxph7"]
+script = ExtResource("9_6xu57")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_d1ah6"]
+script = ExtResource("9_6xu57")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_6u4jc"]
+script = ExtResource("9_6xu57")
+nivel = 16
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_eyfk4"]
+script = ExtResource("9_6xu57")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_f8erf"]
+script = ExtResource("9_6xu57")
+nivel = 24
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_mrevt"]
+script = ExtResource("9_6xu57")
+nivel = 28
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_a6snc"]
+script = ExtResource("9_6xu57")
+nivel = 32
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_3eujq"]
+script = ExtResource("9_6xu57")
+nivel = 36
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_5hnjk"]
+script = ExtResource("9_6xu57")
+nivel = 36
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_hycu6"]
+script = ExtResource("9_6xu57")
+nivel = 36
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_g2rku"]
+script = ExtResource("9_6xu57")
+nivel = 40
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_gte1i"]
+script = ExtResource("9_6xu57")
+nivel = 44
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_krdt4"]
+script = ExtResource("9_6xu57")
+nivel = 48
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_bruam"]
+script = ExtResource("9_6xu57")
+nivel = 52
+moveID = 298
+
+[resource]
+script = ExtResource("10_mc66u")
+id = 122
+baseHP = 40
+baseAttack = 45
+baseDefense = 65
+baseSpeed = 90
+baseSpAttack = 100
+types = Array[int]([15, 19])
+catchRate = 45
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([43, 111, 101])
+categoryName = "Barrier"
+speciesName = "Mr. Mime"
+cryID = ExtResource("3_8cnvl")
+natDexNum = 122
+height = 1.3
+weight = 54.5
+description = "A Mr. Mime is a master of pantomime. It can
+convince others that something unseeable
+actually exists. Once believed, the
+imaginary object does become real."
+bodyColor = 9
+frontNormal = ExtResource("6_4efoh")
+frontShiny = ExtResource("7_lfmmt")
+backNormal = ExtResource("1_8eyvh")
+backShiny = ExtResource("2_nqprk")
+icon = ExtResource("8_pgq7x")
+levelUpLearnset = Array[ExtResource("9_6xu57")]([SubResource("Resource_m4hmo"), SubResource("Resource_okk2k"), SubResource("Resource_atwse"), SubResource("Resource_vo84e"), SubResource("Resource_gurho"), SubResource("Resource_eesog"), SubResource("Resource_lj1g3"), SubResource("Resource_kxph7"), SubResource("Resource_d1ah6"), SubResource("Resource_6u4jc"), SubResource("Resource_eyfk4"), SubResource("Resource_f8erf"), SubResource("Resource_mrevt"), SubResource("Resource_a6snc"), SubResource("Resource_3eujq"), SubResource("Resource_5hnjk"), SubResource("Resource_hycu6"), SubResource("Resource_g2rku"), SubResource("Resource_gte1i"), SubResource("Resource_krdt4"), SubResource("Resource_bruam")])
+formSpeciesIDTable = Array[int]([122, 981])

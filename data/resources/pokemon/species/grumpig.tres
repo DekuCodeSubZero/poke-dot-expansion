@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cs25qgsqn54ej"]
+
+[ext_resource type="Texture2D" uid="uid://b51w3l3w4qai8" path="res://graphics/pokemon/grumpig/back.png" id="1_corcq"]
+[ext_resource type="Texture2D" uid="uid://dinmt41fo0e6p" path="res://graphics/pokemon/grumpig/back_shiny.png" id="2_y45jc"]
+[ext_resource type="AudioStream" uid="uid://bc60ybtn5oyle" path="res://sfx/se/cries/grumpig.wav" id="3_s6ar3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rancw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pculd"]
+[ext_resource type="Texture2D" uid="uid://bwfa56vvei267" path="res://graphics/pokemon/grumpig/front.png" id="6_lqype"]
+[ext_resource type="Texture2D" uid="uid://bbcied1i4n542" path="res://graphics/pokemon/grumpig/front_shiny.png" id="7_46yt7"]
+[ext_resource type="Texture2D" uid="uid://bgengearue4o0" path="res://graphics/pokemon/grumpig/icon.png" id="8_fy8yr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x0ffr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3i4au"]
+
+[sub_resource type="Resource" id="Resource_rj8k6"]
+script = ExtResource("9_x0ffr")
+nivel = 0
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_ejc47"]
+script = ExtResource("9_x0ffr")
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_7m663"]
+script = ExtResource("9_x0ffr")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_qm0ig"]
+script = ExtResource("9_x0ffr")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_kcavg"]
+script = ExtResource("9_x0ffr")
+moveID = 562
+
+[sub_resource type="Resource" id="Resource_f81a0"]
+script = ExtResource("9_x0ffr")
+nivel = 18
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_pyji5"]
+script = ExtResource("9_x0ffr")
+nivel = 22
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_bxgi3"]
+script = ExtResource("9_x0ffr")
+nivel = 26
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_vvgvj"]
+script = ExtResource("9_x0ffr")
+nivel = 29
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_2ytbr"]
+script = ExtResource("9_x0ffr")
+nivel = 35
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_i34vr"]
+script = ExtResource("9_x0ffr")
+nivel = 35
+moveID = 173
+
+[sub_resource type="Resource" id="Resource_p6bi1"]
+script = ExtResource("9_x0ffr")
+nivel = 42
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_rg48l"]
+script = ExtResource("9_x0ffr")
+nivel = 46
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_nh5vl"]
+script = ExtResource("9_x0ffr")
+nivel = 52
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_dd4mf"]
+script = ExtResource("9_x0ffr")
+nivel = 60
+moveID = 340
+
+[resource]
+script = ExtResource("10_3i4au")
+id = 326
+baseHP = 80
+baseAttack = 45
+baseDefense = 65
+baseSpeed = 80
+baseSpAttack = 90
+baseSpDefense = 110
+types = Array[int]([15, 15])
+catchRate = 60
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([47, 20, 82])
+categoryName = "Manipulate"
+speciesName = "Grumpig"
+cryID = ExtResource("3_s6ar3")
+natDexNum = 326
+height = 0.9
+weight = 71.5
+description = "It stores power in the black pearls on its
+forehead. When it uses psychic power, it
+performs an odd dance step. Its style of
+dancing became hugely popular overseas."
+bodyColor = 6
+frontNormal = ExtResource("6_lqype")
+frontShiny = ExtResource("7_46yt7")
+backNormal = ExtResource("1_corcq")
+backShiny = ExtResource("2_y45jc")
+icon = ExtResource("8_fy8yr")
+levelUpLearnset = Array[ExtResource("9_x0ffr")]([SubResource("Resource_rj8k6"), SubResource("Resource_ejc47"), SubResource("Resource_7m663"), SubResource("Resource_qm0ig"), SubResource("Resource_kcavg"), SubResource("Resource_f81a0"), SubResource("Resource_pyji5"), SubResource("Resource_bxgi3"), SubResource("Resource_vvgvj"), SubResource("Resource_2ytbr"), SubResource("Resource_i34vr"), SubResource("Resource_p6bi1"), SubResource("Resource_rg48l"), SubResource("Resource_nh5vl"), SubResource("Resource_dd4mf")])

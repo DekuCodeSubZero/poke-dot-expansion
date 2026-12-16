@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ql4e5vhrl2nl"]
+
+[ext_resource type="Texture2D" uid="uid://c3uokfs0k6u65" path="res://graphics/pokemon/iron_treads/back.png" id="1_elr2t"]
+[ext_resource type="Texture2D" uid="uid://d2v8ltl0aclfv" path="res://graphics/pokemon/iron_treads/back_shiny.png" id="2_nep2y"]
+[ext_resource type="AudioStream" uid="uid://b3bllkmidakdi" path="res://sfx/se/cries/iron_treads.wav" id="3_gkbrj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sllh7"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_76k0y"]
+[ext_resource type="Texture2D" uid="uid://b7nqstkqcp64b" path="res://graphics/pokemon/iron_treads/front.png" id="6_bcq2l"]
+[ext_resource type="Texture2D" uid="uid://vug4rbltvrgc" path="res://graphics/pokemon/iron_treads/front_shiny.png" id="7_26jib"]
+[ext_resource type="Texture2D" uid="uid://2tiqqldcwlsc" path="res://graphics/pokemon/iron_treads/icon.png" id="8_olxfq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gtyyg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_d424k"]
+
+[sub_resource type="Resource" id="Resource_ejk7i"]
+script = ExtResource("9_gtyyg")
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_i8t83"]
+script = ExtResource("9_gtyyg")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_e62vu"]
+script = ExtResource("9_gtyyg")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_u1l4f"]
+script = ExtResource("9_gtyyg")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_372es"]
+script = ExtResource("9_gtyyg")
+nivel = 7
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_yrofs"]
+script = ExtResource("9_gtyyg")
+nivel = 21
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_413ox"]
+script = ExtResource("9_gtyyg")
+nivel = 28
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_ct8j6"]
+script = ExtResource("9_gtyyg")
+nivel = 35
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_gk4of"]
+script = ExtResource("9_gtyyg")
+nivel = 42
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_youft"]
+script = ExtResource("9_gtyyg")
+nivel = 49
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_le23l"]
+script = ExtResource("9_gtyyg")
+nivel = 56
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_01wx8"]
+script = ExtResource("9_gtyyg")
+nivel = 63
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_n0sg7"]
+script = ExtResource("9_gtyyg")
+nivel = 70
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_dfcx7"]
+script = ExtResource("9_gtyyg")
+nivel = 77
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_6g5ic"]
+script = ExtResource("9_gtyyg")
+nivel = 84
+moveID = 416
+
+[sub_resource type="Resource" id="Resource_k1ygs"]
+script = ExtResource("9_gtyyg")
+nivel = 91
+moveID = 726
+
+[resource]
+script = ExtResource("10_d424k")
+id = 1382
+baseHP = 90
+baseAttack = 112
+baseDefense = 120
+baseSpeed = 106
+baseSpAttack = 72
+baseSpDefense = 70
+types = Array[int]([5, 9])
+catchRate = 30
+expYield = 285
+evYieldDefense = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Treads"
+cryID = ExtResource("3_gkbrj")
+natDexNum = 1382
+height = 0.9
+weight = 240.0
+description = "Sightings of this Pokémon have
+occurred in recent years. It resembles
+a mysterious object described in an
+old expedition journal."
+bodyColor = 7
+frontNormal = ExtResource("6_bcq2l")
+frontShiny = ExtResource("7_26jib")
+backNormal = ExtResource("1_elr2t")
+backShiny = ExtResource("2_nep2y")
+icon = ExtResource("8_olxfq")
+frontPicYOffset = 9
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_gtyyg")]([SubResource("Resource_ejk7i"), SubResource("Resource_i8t83"), SubResource("Resource_e62vu"), SubResource("Resource_u1l4f"), SubResource("Resource_372es"), SubResource("Resource_yrofs"), SubResource("Resource_413ox"), SubResource("Resource_ct8j6"), SubResource("Resource_gk4of"), SubResource("Resource_youft"), SubResource("Resource_le23l"), SubResource("Resource_01wx8"), SubResource("Resource_n0sg7"), SubResource("Resource_dfcx7"), SubResource("Resource_6g5ic"), SubResource("Resource_k1ygs")])
+isParadox = true

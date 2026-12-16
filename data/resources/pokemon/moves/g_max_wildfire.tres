@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bc2ci3oiuqfde"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_r4xxg"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ynhyt"]
+
+[sub_resource type="Resource" id="Resource_y606e"]
+script = ExtResource("1_r4xxg")
+moveEffect = 158
+
+[resource]
+script = ExtResource("2_ynhyt")
+id = 903
+moveName = "G-Max Wildfire"
+description = "G-Max Charizard attack.
+Hurts non-Fire for 4 turns."
+effect = 255
+type = 11
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_r4xxg")]([SubResource("Resource_y606e")])

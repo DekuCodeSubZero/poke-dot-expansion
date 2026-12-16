@@ -1,0 +1,149 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cocqwjpvqpppx"]
+
+[ext_resource type="Texture2D" uid="uid://lt1gi32b2gry" path="res://graphics/pokemon/chansey/back.png" id="1_u6lw3"]
+[ext_resource type="Texture2D" uid="uid://ce5j5kgu50lyb" path="res://graphics/pokemon/chansey/back_shiny.png" id="2_mghsn"]
+[ext_resource type="AudioStream" uid="uid://dqsr7pbfxe7iq" path="res://sfx/se/cries/chansey.wav" id="3_fy25y"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vin75"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ov7wl"]
+[ext_resource type="Texture2D" uid="uid://w6mo3cfqiga4" path="res://graphics/pokemon/chansey/front.png" id="6_ncrdd"]
+[ext_resource type="Texture2D" uid="uid://chyh4n7pn4gac" path="res://graphics/pokemon/chansey/front_shiny.png" id="7_utyun"]
+[ext_resource type="Texture2D" uid="uid://cu24v58isxob3" path="res://graphics/pokemon/chansey/icon.png" id="8_r1bwq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_l5o5d"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k61uo"]
+
+[sub_resource type="Resource" id="Resource_5323i"]
+script = ExtResource("4_vin75")
+metodo = 1
+especieDestino = 242
+
+[sub_resource type="Resource" id="Resource_2ooca"]
+script = ExtResource("9_l5o5d")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_h2wpc"]
+script = ExtResource("9_l5o5d")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_ekuwt"]
+script = ExtResource("9_l5o5d")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_32wx8"]
+script = ExtResource("9_l5o5d")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_7upwl"]
+script = ExtResource("9_l5o5d")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_5n3e7"]
+script = ExtResource("9_l5o5d")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_adqpi"]
+script = ExtResource("9_l5o5d")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_gxw3w"]
+script = ExtResource("9_l5o5d")
+nivel = 4
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_doc0b"]
+script = ExtResource("9_l5o5d")
+nivel = 8
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_v1mcb"]
+script = ExtResource("9_l5o5d")
+nivel = 12
+moveID = 719
+
+[sub_resource type="Resource" id="Resource_kfy3j"]
+script = ExtResource("9_l5o5d")
+nivel = 16
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_f264s"]
+script = ExtResource("9_l5o5d")
+nivel = 20
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_sh2m7"]
+script = ExtResource("9_l5o5d")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_y2een"]
+script = ExtResource("9_l5o5d")
+nivel = 28
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_x1hak"]
+script = ExtResource("9_l5o5d")
+nivel = 32
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_mn0u4"]
+script = ExtResource("9_l5o5d")
+nivel = 36
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_fnjaw"]
+script = ExtResource("9_l5o5d")
+nivel = 40
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_1284h"]
+script = ExtResource("9_l5o5d")
+nivel = 44
+moveID = 135
+
+[sub_resource type="Resource" id="Resource_n1o1b"]
+script = ExtResource("9_l5o5d")
+nivel = 48
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_eyecp"]
+script = ExtResource("9_l5o5d")
+nivel = 52
+moveID = 361
+
+[resource]
+script = ExtResource("10_k61uo")
+id = 113
+baseHP = 250
+baseAttack = 5
+baseDefense = 5
+baseSpeed = 50
+baseSpDefense = 105
+types = Array[int]([1, 1])
+catchRate = 30
+evYieldHP = 2
+itemCommon = 237
+genderRatio = 254
+eggCycles = 40
+friendship = 140
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([30, 32, 131])
+categoryName = "Egg"
+speciesName = "Chansey"
+cryID = ExtResource("3_fy25y")
+natDexNum = 113
+height = 1.1
+weight = 34.6
+description = "Chansey lay nutritionally excellent eggs
+every day. The eggs are so delicious, they
+are eagerly devoured by even those people
+who have lost their appetite."
+bodyColor = 9
+frontNormal = ExtResource("6_ncrdd")
+frontShiny = ExtResource("7_utyun")
+backNormal = ExtResource("1_u6lw3")
+backShiny = ExtResource("2_mghsn")
+icon = ExtResource("8_r1bwq")
+frontPicYOffset = 9
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_l5o5d")]([SubResource("Resource_2ooca"), SubResource("Resource_h2wpc"), SubResource("Resource_ekuwt"), SubResource("Resource_32wx8"), SubResource("Resource_7upwl"), SubResource("Resource_5n3e7"), SubResource("Resource_adqpi"), SubResource("Resource_gxw3w"), SubResource("Resource_doc0b"), SubResource("Resource_v1mcb"), SubResource("Resource_kfy3j"), SubResource("Resource_f264s"), SubResource("Resource_sh2m7"), SubResource("Resource_y2een"), SubResource("Resource_x1hak"), SubResource("Resource_mn0u4"), SubResource("Resource_fnjaw"), SubResource("Resource_1284h"), SubResource("Resource_n1o1b"), SubResource("Resource_eyecp")])
+evolutions = Array[ExtResource("4_vin75")]([SubResource("Resource_5323i")])

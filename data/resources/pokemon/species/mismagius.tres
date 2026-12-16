@@ -1,0 +1,80 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4l2xn4nbf8es"]
+
+[ext_resource type="Texture2D" uid="uid://3j4q7ptrbhek" path="res://graphics/pokemon/mismagius/back.png" id="1_guwtc"]
+[ext_resource type="Texture2D" uid="uid://we8iesqcmxml" path="res://graphics/pokemon/mismagius/back_shiny.png" id="2_j4dp3"]
+[ext_resource type="AudioStream" uid="uid://ds4mggklm80i" path="res://sfx/se/cries/mismagius.wav" id="3_cur8e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nx0v1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hu1pu"]
+[ext_resource type="Texture2D" uid="uid://6nut1bdybxfx" path="res://graphics/pokemon/mismagius/front.png" id="6_24x5r"]
+[ext_resource type="Texture2D" uid="uid://cx0dh2mq5sws6" path="res://graphics/pokemon/mismagius/front_shiny.png" id="7_21wga"]
+[ext_resource type="Texture2D" uid="uid://ccbd41w6dn8uw" path="res://graphics/pokemon/mismagius/icon.png" id="8_4belp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6i1f7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_iff0r"]
+
+[sub_resource type="Resource" id="Resource_ocrn3"]
+script = ExtResource("9_6i1f7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_cmdbu"]
+script = ExtResource("9_6i1f7")
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_kql5g"]
+script = ExtResource("9_6i1f7")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_dd3uh"]
+script = ExtResource("9_6i1f7")
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_4ll75"]
+script = ExtResource("9_6i1f7")
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_awykc"]
+script = ExtResource("9_6i1f7")
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_urqkh"]
+script = ExtResource("9_6i1f7")
+moveID = 595
+
+[resource]
+script = ExtResource("10_iff0r")
+id = 429
+baseHP = 60
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 105
+baseSpAttack = 105
+baseSpDefense = 105
+types = Array[int]([8, 8])
+catchRate = 45
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 25
+friendship = 35
+growthRate = 4
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Magical"
+speciesName = "Mismagius"
+cryID = ExtResource("3_cur8e")
+natDexNum = 429
+height = 0.9
+weight = 4.4
+description = "Its cries sound like incantations.
+Those hearing it are tormented by
+headaches and hallucinations.
+It appears where you least expect it."
+bodyColor = 6
+frontNormal = ExtResource("6_24x5r")
+frontShiny = ExtResource("7_21wga")
+backNormal = ExtResource("1_guwtc")
+backShiny = ExtResource("2_j4dp3")
+icon = ExtResource("8_4belp")
+frontPicYOffset = 3
+backPicYOffset = 3
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_6i1f7")]([SubResource("Resource_ocrn3"), SubResource("Resource_cmdbu"), SubResource("Resource_kql5g"), SubResource("Resource_dd3uh"), SubResource("Resource_4ll75"), SubResource("Resource_awykc"), SubResource("Resource_urqkh")])

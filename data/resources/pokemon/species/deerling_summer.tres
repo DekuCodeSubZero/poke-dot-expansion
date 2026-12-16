@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bx1kgwcmrqq3h"]
+
+[ext_resource type="Texture2D" uid="uid://cqtn18sxt70xt" path="res://graphics/pokemon/deerling/back.png" id="1_2jbne"]
+[ext_resource type="Texture2D" uid="uid://dxof283by2pqf" path="res://graphics/pokemon/deerling/back_shiny.png" id="2_xeotg"]
+[ext_resource type="AudioStream" uid="uid://bu8l34m0dhqt3" path="res://sfx/se/cries/deerling.wav" id="3_n8wcu"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xdxus"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vw8l4"]
+[ext_resource type="Texture2D" uid="uid://cavigneln8752" path="res://graphics/pokemon/deerling/front.png" id="6_ra4iq"]
+[ext_resource type="Texture2D" uid="uid://c2ya6a44bfwxo" path="res://graphics/pokemon/deerling/front_shiny.png" id="7_nubiw"]
+[ext_resource type="Texture2D" uid="uid://b81uge418w3hp" path="res://graphics/pokemon/deerling/icon.png" id="8_o2sgc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qa8tc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2616d"]
+
+[sub_resource type="Resource" id="Resource_jr16d"]
+script = ExtResource("4_xdxus")
+metodo = 1
+param = 34
+especieDestino = 1097
+
+[sub_resource type="Resource" id="Resource_b3mac"]
+script = ExtResource("9_qa8tc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_a7la8"]
+script = ExtResource("9_qa8tc")
+nivel = 4
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_4qw5d"]
+script = ExtResource("9_qa8tc")
+nivel = 7
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_8g2vj"]
+script = ExtResource("9_qa8tc")
+nivel = 10
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_s0rn7"]
+script = ExtResource("9_qa8tc")
+nivel = 13
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_kgtgb"]
+script = ExtResource("9_qa8tc")
+nivel = 16
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_x8ugb"]
+script = ExtResource("9_qa8tc")
+nivel = 20
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ils1d"]
+script = ExtResource("9_qa8tc")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_2b8ta"]
+script = ExtResource("9_qa8tc")
+nivel = 28
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_0opd2"]
+script = ExtResource("9_qa8tc")
+nivel = 32
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_yitdl"]
+script = ExtResource("9_qa8tc")
+nivel = 37
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ujs34"]
+script = ExtResource("9_qa8tc")
+nivel = 42
+moveID = 76
+
+[resource]
+script = ExtResource("10_2616d")
+id = 1094
+baseHP = 60
+baseAttack = 60
+baseDefense = 50
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([1, 13])
+catchRate = 190
+expYield = 67
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([34, 157, 32])
+categoryName = "Season"
+speciesName = "Deerling"
+cryID = ExtResource("3_n8wcu")
+natDexNum = 585
+height = 0.6
+weight = 19.5
+description = "To prevent Deerling from entering
+their fields, many farmers will have
+several Lycanroc stand guard, as
+they are its natural enemy."
+bodyColor = 3
+frontNormal = ExtResource("6_ra4iq")
+frontShiny = ExtResource("7_nubiw")
+backNormal = ExtResource("1_2jbne")
+backShiny = ExtResource("2_xeotg")
+icon = ExtResource("8_o2sgc")
+frontPicYOffset = 11
+backPicYOffset = 9
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_qa8tc")]([SubResource("Resource_b3mac"), SubResource("Resource_a7la8"), SubResource("Resource_4qw5d"), SubResource("Resource_8g2vj"), SubResource("Resource_s0rn7"), SubResource("Resource_kgtgb"), SubResource("Resource_x8ugb"), SubResource("Resource_ils1d"), SubResource("Resource_2b8ta"), SubResource("Resource_0opd2"), SubResource("Resource_yitdl"), SubResource("Resource_ujs34")])
+evolutions = Array[ExtResource("4_xdxus")]([SubResource("Resource_jr16d")])
+formSpeciesIDTable = Array[int]([585, 1094, 1095, 1096])

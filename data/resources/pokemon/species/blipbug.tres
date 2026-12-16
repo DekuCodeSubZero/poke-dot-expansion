@@ -1,0 +1,60 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sws0dt7xvm4g"]
+
+[ext_resource type="Texture2D" uid="uid://b67pmka3bbtue" path="res://graphics/pokemon/blipbug/back.png" id="1_pr2fa"]
+[ext_resource type="Texture2D" uid="uid://b6a685b2behnj" path="res://graphics/pokemon/blipbug/back_shiny.png" id="2_874fi"]
+[ext_resource type="AudioStream" uid="uid://b08a36qaaliak" path="res://sfx/se/cries/blipbug.wav" id="3_a0d1m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vr4fn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x3o5q"]
+[ext_resource type="Texture2D" uid="uid://b4plvtei0yq63" path="res://graphics/pokemon/blipbug/front.png" id="6_fowrr"]
+[ext_resource type="Texture2D" uid="uid://d2upqdilf4mm0" path="res://graphics/pokemon/blipbug/front_shiny.png" id="7_puxhf"]
+[ext_resource type="Texture2D" uid="uid://rdvk51ls8ed2" path="res://graphics/pokemon/blipbug/icon.png" id="8_q8s6v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8srqy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hbu50"]
+
+[sub_resource type="Resource" id="Resource_a1ms8"]
+script = ExtResource("4_vr4fn")
+metodo = 1
+param = 10
+especieDestino = 825
+
+[sub_resource type="Resource" id="Resource_y4s12"]
+script = ExtResource("9_8srqy")
+moveID = 522
+
+[resource]
+script = ExtResource("10_hbu50")
+id = 824
+baseHP = 25
+baseAttack = 20
+baseDefense = 20
+baseSpeed = 45
+baseSpAttack = 25
+baseSpDefense = 45
+types = Array[int]([7, 7])
+expYield = 36
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 14, 140])
+categoryName = "Larva"
+speciesName = "Blipbug"
+cryID = ExtResource("3_a0d1m")
+natDexNum = 824
+height = 0.4
+weight = 8.0
+description = "A constant collector of information,
+this Pokémon is very smart. Very strong
+is what it isn't."
+bodyColor = 1
+frontNormal = ExtResource("6_fowrr")
+frontShiny = ExtResource("7_puxhf")
+backNormal = ExtResource("1_pr2fa")
+backShiny = ExtResource("2_874fi")
+icon = ExtResource("8_q8s6v")
+frontPicYOffset = 12
+backPicYOffset = 7
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_8srqy")]([SubResource("Resource_y4s12")])
+evolutions = Array[ExtResource("4_vr4fn")]([SubResource("Resource_a1ms8")])

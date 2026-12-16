@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b5elvm7bb6r80"]
+
+[ext_resource type="Texture2D" uid="uid://dxrkkmb7yjd4v" path="res://graphics/pokemon/heracross/mega/back.png" id="1_s4n0f"]
+[ext_resource type="Texture2D" uid="uid://dd4k8fhi8kjmo" path="res://graphics/pokemon/heracross/mega/back_shiny.png" id="2_vjjp2"]
+[ext_resource type="AudioStream" uid="uid://deltvv3x3lpqr" path="res://sfx/se/cries/heracross_mega.wav" id="3_4ugs4"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n6s5w"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mu7li"]
+[ext_resource type="Texture2D" uid="uid://d36oxan1hu8hm" path="res://graphics/pokemon/heracross/mega/front.png" id="6_cm5mf"]
+[ext_resource type="Texture2D" uid="uid://cxdooj8sh3yiw" path="res://graphics/pokemon/heracross/mega/front_shiny.png" id="7_frfin"]
+[ext_resource type="Texture2D" uid="uid://djs6kx474l7w1" path="res://graphics/pokemon/heracross/mega/icon.png" id="8_yspnn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gtkm8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ymoxf"]
+
+[sub_resource type="Resource" id="Resource_xq5ih"]
+script = ExtResource("5_mu7li")
+metodo = 14
+especieDestino = 924
+item = 310
+
+[sub_resource type="Resource" id="Resource_l2ko4"]
+script = ExtResource("5_mu7li")
+metodo = 5
+especieDestino = 214
+
+[sub_resource type="Resource" id="Resource_v61t8"]
+script = ExtResource("5_mu7li")
+metodo = 7
+especieDestino = 214
+
+[sub_resource type="Resource" id="Resource_swkbv"]
+script = ExtResource("9_gtkm8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ku7m8"]
+script = ExtResource("9_gtkm8")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ta6tb"]
+script = ExtResource("9_gtkm8")
+moveID = 292
+
+[sub_resource type="Resource" id="Resource_hks4g"]
+script = ExtResource("9_gtkm8")
+nivel = 5
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_kbryt"]
+script = ExtResource("9_gtkm8")
+nivel = 10
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_3jyc1"]
+script = ExtResource("9_gtkm8")
+nivel = 15
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_1d567"]
+script = ExtResource("9_gtkm8")
+nivel = 20
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_82nl8"]
+script = ExtResource("9_gtkm8")
+nivel = 25
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_gcxxo"]
+script = ExtResource("9_gtkm8")
+nivel = 30
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_a7ogs"]
+script = ExtResource("9_gtkm8")
+nivel = 35
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_reikw"]
+script = ExtResource("9_gtkm8")
+nivel = 40
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_4n6ah"]
+script = ExtResource("9_gtkm8")
+nivel = 45
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_eoxv0"]
+script = ExtResource("9_gtkm8")
+nivel = 50
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_xcx1j"]
+script = ExtResource("9_gtkm8")
+nivel = 55
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_amc2u"]
+script = ExtResource("9_gtkm8")
+nivel = 60
+moveID = 370
+
+[resource]
+script = ExtResource("10_ymoxf")
+id = 924
+baseHP = 80
+baseAttack = 185
+baseDefense = 115
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 105
+types = Array[int]([7, 2])
+catchRate = 45
+expYield = 210
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([92, 92, 92])
+categoryName = "Single Horn"
+speciesName = "Heracross"
+cryID = ExtResource("3_4ugs4")
+natDexNum = 214
+height = 1.7
+weight = 62.5
+description = "A tremendous influx of energy builds it up,
+but when Mega Evolution ends, Heracross
+is bothered by terrible soreness in its
+muscles."
+bodyColor = 1
+frontNormal = ExtResource("6_cm5mf")
+frontShiny = ExtResource("7_frfin")
+backNormal = ExtResource("1_s4n0f")
+backShiny = ExtResource("2_vjjp2")
+icon = ExtResource("8_yspnn")
+levelUpLearnset = Array[ExtResource("9_gtkm8")]([SubResource("Resource_swkbv"), SubResource("Resource_ku7m8"), SubResource("Resource_ta6tb"), SubResource("Resource_hks4g"), SubResource("Resource_kbryt"), SubResource("Resource_3jyc1"), SubResource("Resource_1d567"), SubResource("Resource_82nl8"), SubResource("Resource_gcxxo"), SubResource("Resource_a7ogs"), SubResource("Resource_reikw"), SubResource("Resource_4n6ah"), SubResource("Resource_eoxv0"), SubResource("Resource_xcx1j"), SubResource("Resource_amc2u")])
+formSpeciesIDTable = Array[int]([214, 924])
+formChangeTable = Array[ExtResource("5_mu7li")]([SubResource("Resource_xq5ih"), SubResource("Resource_l2ko4"), SubResource("Resource_v61t8")])
+isMegaEvolution = true

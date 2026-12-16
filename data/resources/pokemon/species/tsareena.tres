@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bo71gllqiwwt2"]
+
+[ext_resource type="Texture2D" uid="uid://c1r4438o83bc8" path="res://graphics/pokemon/tsareena/back.png" id="1_72ysr"]
+[ext_resource type="Texture2D" uid="uid://bt16pwl5fwl44" path="res://graphics/pokemon/tsareena/back_shiny.png" id="2_ol681"]
+[ext_resource type="AudioStream" uid="uid://cmucsn2c1msed" path="res://sfx/se/cries/tsareena.wav" id="3_ehc7v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e86xm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_padv0"]
+[ext_resource type="Texture2D" uid="uid://pbdf61bpj2fi" path="res://graphics/pokemon/tsareena/front.png" id="6_pnixt"]
+[ext_resource type="Texture2D" uid="uid://b1c10yu4voux5" path="res://graphics/pokemon/tsareena/front_shiny.png" id="7_ui0yd"]
+[ext_resource type="Texture2D" uid="uid://bxc8w1ax1ilyc" path="res://graphics/pokemon/tsareena/icon.png" id="8_4rtvq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cecvd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_uqhga"]
+
+[sub_resource type="Resource" id="Resource_to2np"]
+script = ExtResource("9_cecvd")
+nivel = 0
+moveID = 651
+
+[sub_resource type="Resource" id="Resource_st3wi"]
+script = ExtResource("9_cecvd")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_yo5t7"]
+script = ExtResource("9_cecvd")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_5oo3c"]
+script = ExtResource("9_cecvd")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_f4oh8"]
+script = ExtResource("9_cecvd")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_8dr00"]
+script = ExtResource("9_cecvd")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_3uu8d"]
+script = ExtResource("9_cecvd")
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_n782x"]
+script = ExtResource("9_cecvd")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_7w1bt"]
+script = ExtResource("9_cecvd")
+nivel = 16
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_8w3je"]
+script = ExtResource("9_cecvd")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_7h3y3"]
+script = ExtResource("9_cecvd")
+nivel = 28
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_3s10f"]
+script = ExtResource("9_cecvd")
+nivel = 34
+moveID = 298
+
+[sub_resource type="Resource" id="Resource_qwrot"]
+script = ExtResource("9_cecvd")
+nivel = 40
+moveID = 597
+
+[sub_resource type="Resource" id="Resource_txvtm"]
+script = ExtResource("9_cecvd")
+nivel = 46
+moveID = 437
+
+[sub_resource type="Resource" id="Resource_38u0k"]
+script = ExtResource("9_cecvd")
+nivel = 58
+moveID = 136
+
+[resource]
+script = ExtResource("10_uqhga")
+id = 763
+baseHP = 72
+baseAttack = 120
+baseDefense = 98
+baseSpeed = 72
+baseSpAttack = 50
+baseSpDefense = 98
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldAttack = 3
+itemCommon = 454
+genderRatio = 254
+eggCycles = 20
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([102, 214, 175])
+categoryName = "Fruit"
+speciesName = "Tsareena"
+cryID = ExtResource("3_ehc7v")
+natDexNum = 763
+height = 1.2
+weight = 21.4
+description = "Its long, striking legs aren't just for
+show but to be used to kick with skill.
+In victory, it shows off by kicking the
+defeated, laughing boisterously."
+bodyColor = 6
+frontNormal = ExtResource("6_pnixt")
+frontShiny = ExtResource("7_ui0yd")
+backNormal = ExtResource("1_72ysr")
+backShiny = ExtResource("2_ol681")
+icon = ExtResource("8_4rtvq")
+frontPicYOffset = 1
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_cecvd")]([SubResource("Resource_to2np"), SubResource("Resource_st3wi"), SubResource("Resource_yo5t7"), SubResource("Resource_5oo3c"), SubResource("Resource_f4oh8"), SubResource("Resource_8dr00"), SubResource("Resource_3uu8d"), SubResource("Resource_n782x"), SubResource("Resource_7w1bt"), SubResource("Resource_8w3je"), SubResource("Resource_7h3y3"), SubResource("Resource_3s10f"), SubResource("Resource_qwrot"), SubResource("Resource_txvtm"), SubResource("Resource_38u0k")])

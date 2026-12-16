@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ba4182vm3lpye"]
+
+[ext_resource type="Texture2D" uid="uid://3rgclvgikx6m" path="res://graphics/pokemon/falinks/mega/back.png" id="1_oc853"]
+[ext_resource type="Texture2D" uid="uid://kxl3lafsqspa" path="res://graphics/pokemon/falinks/mega/back_shiny.png" id="2_af3ms"]
+[ext_resource type="AudioStream" uid="uid://b373gbnib6nur" path="res://sfx/se/cries/falinks_mega.wav" id="3_dmya2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_heram"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_i0fnx"]
+[ext_resource type="Texture2D" uid="uid://dq3vv5vf71o6f" path="res://graphics/pokemon/falinks/mega/front.png" id="6_jfbhk"]
+[ext_resource type="Texture2D" uid="uid://b8kbat8rqvnnk" path="res://graphics/pokemon/falinks/mega/front_shiny.png" id="7_2grfd"]
+[ext_resource type="Texture2D" uid="uid://dy4rdfdbvenvy" path="res://graphics/pokemon/falinks/mega/icon.png" id="8_0e86w"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g0vrp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kfxrh"]
+
+[sub_resource type="Resource" id="Resource_cniri"]
+script = ExtResource("5_i0fnx")
+metodo = 14
+especieDestino = 1549
+item = 854
+
+[sub_resource type="Resource" id="Resource_mufga"]
+script = ExtResource("5_i0fnx")
+metodo = 5
+especieDestino = 870
+
+[sub_resource type="Resource" id="Resource_amgmc"]
+script = ExtResource("5_i0fnx")
+metodo = 7
+especieDestino = 870
+
+[sub_resource type="Resource" id="Resource_223so"]
+script = ExtResource("9_g0vrp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_sqjod"]
+script = ExtResource("9_g0vrp")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_7kh2g"]
+script = ExtResource("9_g0vrp")
+nivel = 5
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_spise"]
+script = ExtResource("9_g0vrp")
+nivel = 10
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_7t1an"]
+script = ExtResource("9_g0vrp")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_1xqnb"]
+script = ExtResource("9_g0vrp")
+nivel = 20
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_77wd7"]
+script = ExtResource("9_g0vrp")
+nivel = 25
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_aksiq"]
+script = ExtResource("9_g0vrp")
+nivel = 30
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_1e08p"]
+script = ExtResource("9_g0vrp")
+nivel = 35
+moveID = 623
+
+[sub_resource type="Resource" id="Resource_dccwc"]
+script = ExtResource("9_g0vrp")
+nivel = 40
+moveID = 694
+
+[sub_resource type="Resource" id="Resource_rsrbd"]
+script = ExtResource("9_g0vrp")
+nivel = 45
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_hlqvw"]
+script = ExtResource("9_g0vrp")
+nivel = 50
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_tlhkn"]
+script = ExtResource("9_g0vrp")
+nivel = 55
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_akfpl"]
+script = ExtResource("9_g0vrp")
+nivel = 60
+moveID = 68
+
+[resource]
+script = ExtResource("10_kfxrh")
+id = 1549
+baseHP = 65
+baseAttack = 135
+baseDefense = 135
+baseSpeed = 100
+baseSpAttack = 70
+baseSpDefense = 65
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 165
+evYieldAttack = 2
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([4, 0, 128])
+categoryName = "Formation"
+speciesName = "Falinks"
+cryID = ExtResource("3_dmya2")
+natDexNum = 870
+height = 1.6
+weight = 99.0
+description = "Mega Falinks has taken on the
+ultimate battle formation, which
+can be achieved only if the troopers
+and brass have the strongest of bonds."
+bodyColor = 2
+frontNormal = ExtResource("6_jfbhk")
+frontShiny = ExtResource("7_2grfd")
+backNormal = ExtResource("1_oc853")
+backShiny = ExtResource("2_af3ms")
+icon = ExtResource("8_0e86w")
+frontPicYOffset = 1
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_g0vrp")]([SubResource("Resource_223so"), SubResource("Resource_sqjod"), SubResource("Resource_7kh2g"), SubResource("Resource_spise"), SubResource("Resource_7t1an"), SubResource("Resource_1xqnb"), SubResource("Resource_77wd7"), SubResource("Resource_aksiq"), SubResource("Resource_1e08p"), SubResource("Resource_dccwc"), SubResource("Resource_rsrbd"), SubResource("Resource_hlqvw"), SubResource("Resource_tlhkn"), SubResource("Resource_akfpl")])
+formSpeciesIDTable = Array[int]([870, 1549])
+formChangeTable = Array[ExtResource("5_i0fnx")]([SubResource("Resource_cniri"), SubResource("Resource_mufga"), SubResource("Resource_amgmc")])
+isMegaEvolution = true

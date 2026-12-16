@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://8y4lfl3gvrdu"]
+
+[ext_resource type="Texture2D" uid="uid://d4g3178tg8qe1" path="res://graphics/pokemon/salamence/back.png" id="1_bum54"]
+[ext_resource type="Texture2D" uid="uid://de6au67ue6mog" path="res://graphics/pokemon/salamence/back_shiny.png" id="2_i16r7"]
+[ext_resource type="AudioStream" uid="uid://dscjw5lvfkq5n" path="res://sfx/se/cries/salamence.wav" id="3_3k6md"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r1n3k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q6qxs"]
+[ext_resource type="Texture2D" uid="uid://qjmiqlc3gthi" path="res://graphics/pokemon/salamence/front.png" id="6_mqdu4"]
+[ext_resource type="Texture2D" uid="uid://dax6dww36fkwb" path="res://graphics/pokemon/salamence/front_shiny.png" id="7_3unvi"]
+[ext_resource type="Texture2D" uid="uid://76hhvnfpkhsr" path="res://graphics/pokemon/salamence/icon.png" id="8_cjdho"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nsl4e"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_17l1w"]
+
+[sub_resource type="Resource" id="Resource_f3p3r"]
+script = ExtResource("5_q6qxs")
+metodo = 14
+especieDestino = 942
+item = 328
+
+[sub_resource type="Resource" id="Resource_tb4e4"]
+script = ExtResource("5_q6qxs")
+metodo = 5
+especieDestino = 373
+
+[sub_resource type="Resource" id="Resource_meh7e"]
+script = ExtResource("5_q6qxs")
+metodo = 7
+especieDestino = 373
+
+[sub_resource type="Resource" id="Resource_8nrmg"]
+script = ExtResource("9_nsl4e")
+nivel = 0
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_ux46y"]
+script = ExtResource("9_nsl4e")
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_kclb1"]
+script = ExtResource("9_nsl4e")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_wmjdr"]
+script = ExtResource("9_nsl4e")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_cdx24"]
+script = ExtResource("9_nsl4e")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_a10n6"]
+script = ExtResource("9_nsl4e")
+moveID = 742
+
+[sub_resource type="Resource" id="Resource_mi1ya"]
+script = ExtResource("9_nsl4e")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_47ohj"]
+script = ExtResource("9_nsl4e")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_evihk"]
+script = ExtResource("9_nsl4e")
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_041jb"]
+script = ExtResource("9_nsl4e")
+nivel = 15
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_qis7x"]
+script = ExtResource("9_nsl4e")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_bl8wc"]
+script = ExtResource("9_nsl4e")
+nivel = 25
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_i3d1c"]
+script = ExtResource("9_nsl4e")
+nivel = 33
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_45jwc"]
+script = ExtResource("9_nsl4e")
+nivel = 39
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_yyw5a"]
+script = ExtResource("9_nsl4e")
+nivel = 46
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_f4ru4"]
+script = ExtResource("9_nsl4e")
+nivel = 55
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_osgeg"]
+script = ExtResource("9_nsl4e")
+nivel = 73
+moveID = 38
+
+[resource]
+script = ExtResource("10_17l1w")
+id = 373
+baseHP = 95
+baseAttack = 135
+baseDefense = 80
+baseSpeed = 100
+baseSpAttack = 110
+baseSpDefense = 80
+types = Array[int]([17, 3])
+catchRate = 45
+expYield = 300
+evYieldAttack = 3
+itemRare = 439
+genderRatio = 127
+eggCycles = 40
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([14, 14])
+abilities = Array[int]([22, 0, 153])
+categoryName = "Dragon"
+speciesName = "Salamence"
+cryID = ExtResource("3_3k6md")
+natDexNum = 373
+height = 1.5
+weight = 102.6
+description = "After many long years, its cellular
+structure underwent a sudden mutation to
+grow wings. When angered, it loses all
+thought and rampages out of control."
+bodyColor = 1
+frontNormal = ExtResource("6_mqdu4")
+frontShiny = ExtResource("7_3unvi")
+backNormal = ExtResource("1_bum54")
+backShiny = ExtResource("2_i16r7")
+icon = ExtResource("8_cjdho")
+levelUpLearnset = Array[ExtResource("9_nsl4e")]([SubResource("Resource_8nrmg"), SubResource("Resource_ux46y"), SubResource("Resource_kclb1"), SubResource("Resource_wmjdr"), SubResource("Resource_cdx24"), SubResource("Resource_a10n6"), SubResource("Resource_mi1ya"), SubResource("Resource_47ohj"), SubResource("Resource_evihk"), SubResource("Resource_041jb"), SubResource("Resource_qis7x"), SubResource("Resource_bl8wc"), SubResource("Resource_i3d1c"), SubResource("Resource_45jwc"), SubResource("Resource_yyw5a"), SubResource("Resource_f4ru4"), SubResource("Resource_osgeg")])
+formSpeciesIDTable = Array[int]([373, 942])
+formChangeTable = Array[ExtResource("5_q6qxs")]([SubResource("Resource_f3p3r"), SubResource("Resource_tb4e4"), SubResource("Resource_meh7e")])

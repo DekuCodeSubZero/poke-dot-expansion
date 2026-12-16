@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://5tdt4qesl4nk"]
+
+[ext_resource type="Texture2D" uid="uid://c23qxhjtuo6pt" path="res://graphics/pokemon/wailord/back.png" id="1_8md3g"]
+[ext_resource type="Texture2D" uid="uid://4jma750nmiru" path="res://graphics/pokemon/wailord/back_shiny.png" id="2_h3i7p"]
+[ext_resource type="AudioStream" uid="uid://yhdob466ea6n" path="res://sfx/se/cries/wailord.wav" id="3_71d2a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3xtkr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b81gn"]
+[ext_resource type="Texture2D" uid="uid://f7uj5riteg78" path="res://graphics/pokemon/wailord/front.png" id="6_x1q3n"]
+[ext_resource type="Texture2D" uid="uid://bsw153uqyfod8" path="res://graphics/pokemon/wailord/front_shiny.png" id="7_fvhuh"]
+[ext_resource type="Texture2D" uid="uid://v4eu7wc20xgh" path="res://graphics/pokemon/wailord/icon.png" id="8_6235v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4ppvr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4qu5x"]
+
+[sub_resource type="Resource" id="Resource_u473m"]
+script = ExtResource("9_4ppvr")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_fkuao"]
+script = ExtResource("9_4ppvr")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_j2fws"]
+script = ExtResource("9_4ppvr")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_a8yp3"]
+script = ExtResource("9_4ppvr")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_khhxa"]
+script = ExtResource("9_4ppvr")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_7sv44"]
+script = ExtResource("9_4ppvr")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_0gyyh"]
+script = ExtResource("9_4ppvr")
+nivel = 15
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_28sfh"]
+script = ExtResource("9_4ppvr")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_o1reo"]
+script = ExtResource("9_4ppvr")
+nivel = 21
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_vcy27"]
+script = ExtResource("9_4ppvr")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_e34c4"]
+script = ExtResource("9_4ppvr")
+nivel = 27
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_7y6ms"]
+script = ExtResource("9_4ppvr")
+nivel = 30
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_hhl07"]
+script = ExtResource("9_4ppvr")
+nivel = 33
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_5qqpw"]
+script = ExtResource("9_4ppvr")
+nivel = 36
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_555yl"]
+script = ExtResource("9_4ppvr")
+nivel = 39
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_nrt54"]
+script = ExtResource("9_4ppvr")
+nivel = 44
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_qufo3"]
+script = ExtResource("9_4ppvr")
+nivel = 49
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_qr8f1"]
+script = ExtResource("9_4ppvr")
+nivel = 54
+moveID = 323
+
+[resource]
+script = ExtResource("10_4qu5x")
+id = 321
+baseHP = 170
+baseAttack = 90
+baseDefense = 45
+baseSpeed = 60
+baseSpAttack = 90
+baseSpDefense = 45
+types = Array[int]([12, 12])
+catchRate = 60
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 40
+growthRate = 2
+eggGroups = Array[int]([5, 12])
+abilities = Array[int]([41, 12, 46])
+categoryName = "Float Whale"
+speciesName = "Wailord"
+cryID = ExtResource("3_71d2a")
+natDexNum = 321
+height = 14.5
+weight = 398.0
+description = "It breathes through nostrils that it
+raises above the sea. By inhaling to its
+maximum capacity, a Wailord can dive close
+to 10,000 feet beneath the waves."
+bodyColor = 1
+frontNormal = ExtResource("6_x1q3n")
+frontShiny = ExtResource("7_fvhuh")
+backNormal = ExtResource("1_8md3g")
+backShiny = ExtResource("2_h3i7p")
+icon = ExtResource("8_6235v")
+levelUpLearnset = Array[ExtResource("9_4ppvr")]([SubResource("Resource_u473m"), SubResource("Resource_fkuao"), SubResource("Resource_j2fws"), SubResource("Resource_a8yp3"), SubResource("Resource_khhxa"), SubResource("Resource_7sv44"), SubResource("Resource_0gyyh"), SubResource("Resource_28sfh"), SubResource("Resource_o1reo"), SubResource("Resource_vcy27"), SubResource("Resource_e34c4"), SubResource("Resource_7y6ms"), SubResource("Resource_hhl07"), SubResource("Resource_5qqpw"), SubResource("Resource_555yl"), SubResource("Resource_nrt54"), SubResource("Resource_qufo3"), SubResource("Resource_qr8f1")])

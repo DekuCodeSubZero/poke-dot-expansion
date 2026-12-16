@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://du4gc1qu7i82q"]
+
+[ext_resource type="Texture2D" uid="uid://ed2li3qygkxk" path="res://graphics/pokemon/snubbull/back.png" id="1_vbkd1"]
+[ext_resource type="Texture2D" uid="uid://ewi2awemr1lp" path="res://graphics/pokemon/snubbull/back_shiny.png" id="2_5mhis"]
+[ext_resource type="AudioStream" uid="uid://bmmuymaapyu34" path="res://sfx/se/cries/snubbull.wav" id="3_pgrsh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4apku"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kgirj"]
+[ext_resource type="Texture2D" uid="uid://cpn2h875ugpjt" path="res://graphics/pokemon/snubbull/front.png" id="6_qfxjj"]
+[ext_resource type="Texture2D" uid="uid://cjypa2gxjrlkk" path="res://graphics/pokemon/snubbull/front_shiny.png" id="7_b8iid"]
+[ext_resource type="Texture2D" uid="uid://bf8uj18cgbkcw" path="res://graphics/pokemon/snubbull/icon.png" id="8_wjp2c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b4g5o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lixyj"]
+
+[sub_resource type="Resource" id="Resource_otx3t"]
+script = ExtResource("4_4apku")
+metodo = 1
+param = 23
+especieDestino = 210
+
+[sub_resource type="Resource" id="Resource_2qga0"]
+script = ExtResource("9_b4g5o")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_yc1bm"]
+script = ExtResource("9_b4g5o")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_rx141"]
+script = ExtResource("9_b4g5o")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_vjogi"]
+script = ExtResource("9_b4g5o")
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_t7xdf"]
+script = ExtResource("9_b4g5o")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_bt7fd"]
+script = ExtResource("9_b4g5o")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_pts1x"]
+script = ExtResource("9_b4g5o")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_qy6v3"]
+script = ExtResource("9_b4g5o")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_dg18a"]
+script = ExtResource("9_b4g5o")
+nivel = 7
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_cbw2e"]
+script = ExtResource("9_b4g5o")
+nivel = 13
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_7aeu8"]
+script = ExtResource("9_b4g5o")
+nivel = 19
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_7xcma"]
+script = ExtResource("9_b4g5o")
+nivel = 25
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_woj8x"]
+script = ExtResource("9_b4g5o")
+nivel = 31
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_murco"]
+script = ExtResource("9_b4g5o")
+nivel = 37
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_f673g"]
+script = ExtResource("9_b4g5o")
+nivel = 43
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_htn84"]
+script = ExtResource("9_b4g5o")
+nivel = 49
+moveID = 242
+
+[resource]
+script = ExtResource("10_lixyj")
+id = 209
+baseHP = 60
+baseAttack = 80
+baseDefense = 50
+baseSpeed = 30
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([19, 19])
+catchRate = 190
+evYieldAttack = 1
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([5, 6])
+abilities = Array[int]([22, 50, 155])
+categoryName = "Fairy"
+speciesName = "Snubbull"
+cryID = ExtResource("3_pgrsh")
+natDexNum = 209
+height = 0.6
+weight = 7.8
+description = "By baring its fangs and making a scary
+face, it sends smaller Pokémon scurrying
+in terror. The Snubbull does seem a
+little sad at making its foes flee."
+bodyColor = 9
+frontNormal = ExtResource("6_qfxjj")
+frontShiny = ExtResource("7_b8iid")
+backNormal = ExtResource("1_vbkd1")
+backShiny = ExtResource("2_5mhis")
+icon = ExtResource("8_wjp2c")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_b4g5o")]([SubResource("Resource_2qga0"), SubResource("Resource_yc1bm"), SubResource("Resource_rx141"), SubResource("Resource_vjogi"), SubResource("Resource_t7xdf"), SubResource("Resource_bt7fd"), SubResource("Resource_pts1x"), SubResource("Resource_qy6v3"), SubResource("Resource_dg18a"), SubResource("Resource_cbw2e"), SubResource("Resource_7aeu8"), SubResource("Resource_7xcma"), SubResource("Resource_woj8x"), SubResource("Resource_murco"), SubResource("Resource_f673g"), SubResource("Resource_htn84")])
+evolutions = Array[ExtResource("4_4apku")]([SubResource("Resource_otx3t")])

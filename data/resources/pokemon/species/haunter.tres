@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bvav0vjeall8t"]
+
+[ext_resource type="Texture2D" uid="uid://dg64vjg8vmu3x" path="res://graphics/pokemon/haunter/back.png" id="1_uak4i"]
+[ext_resource type="Texture2D" uid="uid://cn2bwxuiyifma" path="res://graphics/pokemon/haunter/back_shiny.png" id="2_xjqw8"]
+[ext_resource type="AudioStream" uid="uid://f38h5kbka2r1" path="res://sfx/se/cries/haunter.wav" id="3_jy4ks"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f8jc2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uq6wk"]
+[ext_resource type="Texture2D" uid="uid://d007mo42j6mwe" path="res://graphics/pokemon/haunter/front.png" id="6_qn1nn"]
+[ext_resource type="Texture2D" uid="uid://bdwkvsciswmfc" path="res://graphics/pokemon/haunter/front_shiny.png" id="7_n8q2a"]
+[ext_resource type="Texture2D" uid="uid://cxfm8agm02uai" path="res://graphics/pokemon/haunter/icon.png" id="8_e8k4s"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ycjgu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qvirs"]
+
+[sub_resource type="Resource" id="Resource_ntbos"]
+script = ExtResource("4_f8jc2")
+metodo = 2
+especieDestino = 94
+
+[sub_resource type="Resource" id="Resource_bj4ww"]
+script = ExtResource("4_f8jc2")
+metodo = 3
+param = 796
+especieDestino = 94
+
+[sub_resource type="Resource" id="Resource_tj1ko"]
+script = ExtResource("9_ycjgu")
+nivel = 0
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_0sax8"]
+script = ExtResource("9_ycjgu")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_rs38i"]
+script = ExtResource("9_ycjgu")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_rlusc"]
+script = ExtResource("9_ycjgu")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_qp2fp"]
+script = ExtResource("9_ycjgu")
+moveID = 212
+
+[sub_resource type="Resource" id="Resource_1s42l"]
+script = ExtResource("9_ycjgu")
+nivel = 12
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_klmyu"]
+script = ExtResource("9_ycjgu")
+nivel = 16
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_ajbxi"]
+script = ExtResource("9_ycjgu")
+nivel = 20
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_5xg7m"]
+script = ExtResource("9_ycjgu")
+nivel = 24
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_knrlq"]
+script = ExtResource("9_ycjgu")
+nivel = 30
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_tggm7"]
+script = ExtResource("9_ycjgu")
+nivel = 36
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_hxydk"]
+script = ExtResource("9_ycjgu")
+nivel = 42
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_lreer"]
+script = ExtResource("9_ycjgu")
+nivel = 48
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ks43q"]
+script = ExtResource("9_ycjgu")
+nivel = 54
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_5cu3y"]
+script = ExtResource("9_ycjgu")
+nivel = 60
+moveID = 138
+
+[resource]
+script = ExtResource("10_qvirs")
+id = 93
+baseHP = 45
+baseAttack = 50
+baseDefense = 45
+baseSpeed = 95
+baseSpAttack = 115
+types = Array[int]([8, 4])
+catchRate = 90
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Gas"
+speciesName = "Haunter"
+cryID = ExtResource("3_jy4ks")
+natDexNum = 93
+height = 1.6
+weight = 0.1
+description = "If a Haunter beckons you while it is
+floating in darkness, don't approach it.
+This Pokémon will try to lick you with its
+tongue and steal your life away."
+bodyColor = 6
+frontNormal = ExtResource("6_qn1nn")
+frontShiny = ExtResource("7_n8q2a")
+backNormal = ExtResource("1_uak4i")
+backShiny = ExtResource("2_xjqw8")
+icon = ExtResource("8_e8k4s")
+levelUpLearnset = Array[ExtResource("9_ycjgu")]([SubResource("Resource_tj1ko"), SubResource("Resource_0sax8"), SubResource("Resource_rs38i"), SubResource("Resource_rlusc"), SubResource("Resource_qp2fp"), SubResource("Resource_1s42l"), SubResource("Resource_klmyu"), SubResource("Resource_ajbxi"), SubResource("Resource_5xg7m"), SubResource("Resource_knrlq"), SubResource("Resource_tggm7"), SubResource("Resource_hxydk"), SubResource("Resource_lreer"), SubResource("Resource_ks43q"), SubResource("Resource_5cu3y")])
+evolutions = Array[ExtResource("4_f8jc2")]([SubResource("Resource_ntbos"), SubResource("Resource_bj4ww")])

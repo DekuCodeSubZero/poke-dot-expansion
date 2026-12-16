@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://5xr0y313stj"]
+
+[ext_resource type="Texture2D" uid="uid://bn7qljjvaiokh" path="res://graphics/pokemon/quilladin/back.png" id="1_qiibx"]
+[ext_resource type="Texture2D" uid="uid://bdqhnttujlx45" path="res://graphics/pokemon/quilladin/back_shiny.png" id="2_hi8ry"]
+[ext_resource type="AudioStream" uid="uid://bsvwdnducfxlq" path="res://sfx/se/cries/quilladin.wav" id="3_dfge8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wbg8t"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_otaxm"]
+[ext_resource type="Texture2D" uid="uid://bq6inm0pummx1" path="res://graphics/pokemon/quilladin/front.png" id="6_18kp8"]
+[ext_resource type="Texture2D" uid="uid://cpcpsjuni71gf" path="res://graphics/pokemon/quilladin/front_shiny.png" id="7_278pm"]
+[ext_resource type="Texture2D" uid="uid://xpjy4hj2hyv3" path="res://graphics/pokemon/quilladin/icon.png" id="8_gpdxc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qokb7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_76i6q"]
+
+[sub_resource type="Resource" id="Resource_hmcpp"]
+script = ExtResource("4_wbg8t")
+metodo = 1
+param = 36
+especieDestino = 652
+
+[sub_resource type="Resource" id="Resource_8jm0b"]
+script = ExtResource("9_qokb7")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_c6alh"]
+script = ExtResource("9_qokb7")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_6irbp"]
+script = ExtResource("9_qokb7")
+nivel = 8
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_o451i"]
+script = ExtResource("9_qokb7")
+nivel = 11
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_rgqsb"]
+script = ExtResource("9_qokb7")
+nivel = 15
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_hv07g"]
+script = ExtResource("9_qokb7")
+nivel = 20
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_fn0gt"]
+script = ExtResource("9_qokb7")
+nivel = 24
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_awth2"]
+script = ExtResource("9_qokb7")
+nivel = 29
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_17l0h"]
+script = ExtResource("9_qokb7")
+nivel = 34
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_jghcu"]
+script = ExtResource("9_qokb7")
+nivel = 38
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_efiur"]
+script = ExtResource("9_qokb7")
+nivel = 43
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_jwav8"]
+script = ExtResource("9_qokb7")
+nivel = 47
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_j8lxd"]
+script = ExtResource("9_qokb7")
+nivel = 53
+moveID = 452
+
+[resource]
+script = ExtResource("10_76i6q")
+id = 651
+baseHP = 61
+baseAttack = 78
+baseDefense = 95
+baseSpeed = 57
+baseSpAttack = 56
+baseSpDefense = 58
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 142
+evYieldDefense = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([65, 0, 171])
+categoryName = "Spiny Armor"
+speciesName = "Quilladin"
+cryID = ExtResource("3_dfge8")
+natDexNum = 651
+height = 0.7
+weight = 29.0
+description = "They strengthen the sturdy shell covering
+their bodies by running into one another.
+They are very kind and won't start fights,
+but will counterattack with sharp quills."
+bodyColor = 3
+frontNormal = ExtResource("6_18kp8")
+frontShiny = ExtResource("7_278pm")
+backNormal = ExtResource("1_qiibx")
+backShiny = ExtResource("2_hi8ry")
+icon = ExtResource("8_gpdxc")
+frontPicYOffset = 10
+backPicYOffset = 9
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_qokb7")]([SubResource("Resource_8jm0b"), SubResource("Resource_c6alh"), SubResource("Resource_6irbp"), SubResource("Resource_o451i"), SubResource("Resource_rgqsb"), SubResource("Resource_hv07g"), SubResource("Resource_fn0gt"), SubResource("Resource_awth2"), SubResource("Resource_17l0h"), SubResource("Resource_jghcu"), SubResource("Resource_efiur"), SubResource("Resource_jwav8"), SubResource("Resource_j8lxd")])
+evolutions = Array[ExtResource("4_wbg8t")]([SubResource("Resource_hmcpp")])

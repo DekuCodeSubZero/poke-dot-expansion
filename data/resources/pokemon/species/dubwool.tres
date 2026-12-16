@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d3k80w1lxqk3s"]
+
+[ext_resource type="Texture2D" uid="uid://di1l3h4hvlh3e" path="res://graphics/pokemon/dubwool/back.png" id="1_tdphr"]
+[ext_resource type="Texture2D" uid="uid://b42xfbj44ey81" path="res://graphics/pokemon/dubwool/back_shiny.png" id="2_a3x6k"]
+[ext_resource type="AudioStream" uid="uid://cerjkaq3efiqk" path="res://sfx/se/cries/dubwool.wav" id="3_vy454"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f511i"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xhgmr"]
+[ext_resource type="Texture2D" uid="uid://c3gf0h835c8gd" path="res://graphics/pokemon/dubwool/front.png" id="6_1bcr8"]
+[ext_resource type="Texture2D" uid="uid://b1tx5j8dqpop0" path="res://graphics/pokemon/dubwool/front_shiny.png" id="7_sl2j6"]
+[ext_resource type="Texture2D" uid="uid://bay6ds8r1lr3y" path="res://graphics/pokemon/dubwool/icon.png" id="8_vl2sa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dlp07"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jsijd"]
+
+[sub_resource type="Resource" id="Resource_vfubd"]
+script = ExtResource("9_dlp07")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_h3k3q"]
+script = ExtResource("9_dlp07")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_66l0x"]
+script = ExtResource("9_dlp07")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_a64so"]
+script = ExtResource("9_dlp07")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_mfxy8"]
+script = ExtResource("9_dlp07")
+nivel = 12
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_mgjef"]
+script = ExtResource("9_dlp07")
+nivel = 16
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_087tb"]
+script = ExtResource("9_dlp07")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_u3u22"]
+script = ExtResource("9_dlp07")
+nivel = 27
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ywwv8"]
+script = ExtResource("9_dlp07")
+nivel = 32
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_t55dt"]
+script = ExtResource("9_dlp07")
+nivel = 38
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_nw4l1"]
+script = ExtResource("9_dlp07")
+nivel = 44
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_2f66q"]
+script = ExtResource("9_dlp07")
+nivel = 50
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_5133h"]
+script = ExtResource("9_dlp07")
+nivel = 56
+moveID = 387
+
+[resource]
+script = ExtResource("10_jsijd")
+id = 832
+baseHP = 72
+baseAttack = 80
+baseDefense = 100
+baseSpeed = 88
+baseSpAttack = 60
+baseSpDefense = 90
+types = Array[int]([1, 1])
+catchRate = 127
+expYield = 172
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([218, 80, 171])
+categoryName = "Sheep"
+speciesName = "Dubwool"
+cryID = ExtResource("3_vy454")
+natDexNum = 832
+height = 1.3
+weight = 43.0
+description = "Weave a carpet from its springy wool,
+and you end up with something closer to
+a trampoline. You'll start to bounce the
+moment you set foot on it."
+bodyColor = 8
+frontNormal = ExtResource("6_1bcr8")
+frontShiny = ExtResource("7_sl2j6")
+backNormal = ExtResource("1_tdphr")
+backShiny = ExtResource("2_a3x6k")
+icon = ExtResource("8_vl2sa")
+frontPicYOffset = 5
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_dlp07")]([SubResource("Resource_vfubd"), SubResource("Resource_h3k3q"), SubResource("Resource_66l0x"), SubResource("Resource_a64so"), SubResource("Resource_mfxy8"), SubResource("Resource_mgjef"), SubResource("Resource_087tb"), SubResource("Resource_u3u22"), SubResource("Resource_ywwv8"), SubResource("Resource_t55dt"), SubResource("Resource_nw4l1"), SubResource("Resource_2f66q"), SubResource("Resource_5133h")])

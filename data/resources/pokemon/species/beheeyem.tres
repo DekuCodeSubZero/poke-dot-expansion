@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dpf2u8bd2ctk3"]
+
+[ext_resource type="Texture2D" uid="uid://cho28t50gykcs" path="res://graphics/pokemon/beheeyem/back.png" id="1_1yhac"]
+[ext_resource type="Texture2D" uid="uid://dk8t1bl5b7wy6" path="res://graphics/pokemon/beheeyem/back_shiny.png" id="2_8f3dd"]
+[ext_resource type="AudioStream" uid="uid://7e50x07nfvwp" path="res://sfx/se/cries/beheeyem.wav" id="3_smo8v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kq8sy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pce8l"]
+[ext_resource type="Texture2D" uid="uid://5onpkthwj3aa" path="res://graphics/pokemon/beheeyem/front.png" id="6_7f5vx"]
+[ext_resource type="Texture2D" uid="uid://dfv58l1bnfbtr" path="res://graphics/pokemon/beheeyem/front_shiny.png" id="7_vfcpl"]
+[ext_resource type="Texture2D" uid="uid://dvg8acbcxhibu" path="res://graphics/pokemon/beheeyem/icon.png" id="8_bccfb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_m3ftu"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ufakr"]
+
+[sub_resource type="Resource" id="Resource_frixt"]
+script = ExtResource("9_m3ftu")
+moveID = 641
+
+[sub_resource type="Resource" id="Resource_wi6lb"]
+script = ExtResource("9_m3ftu")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_3ui0y"]
+script = ExtResource("9_m3ftu")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_7eye6"]
+script = ExtResource("9_m3ftu")
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_86ch6"]
+script = ExtResource("9_m3ftu")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_21n5x"]
+script = ExtResource("9_m3ftu")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_7n361"]
+script = ExtResource("9_m3ftu")
+nivel = 24
+moveID = 471
+
+[sub_resource type="Resource" id="Resource_o2qb8"]
+script = ExtResource("9_m3ftu")
+nivel = 24
+moveID = 470
+
+[sub_resource type="Resource" id="Resource_r4hma"]
+script = ExtResource("9_m3ftu")
+nivel = 30
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_37vhv"]
+script = ExtResource("9_m3ftu")
+nivel = 36
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_vx84f"]
+script = ExtResource("9_m3ftu")
+nivel = 45
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_7yewe"]
+script = ExtResource("9_m3ftu")
+nivel = 52
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_4etjq"]
+script = ExtResource("9_m3ftu")
+nivel = 60
+moveID = 472
+
+[sub_resource type="Resource" id="Resource_e412e"]
+script = ExtResource("9_m3ftu")
+nivel = 68
+moveID = 94
+
+[resource]
+script = ExtResource("10_ufakr")
+id = 606
+baseHP = 75
+baseAttack = 75
+baseDefense = 75
+baseSpeed = 40
+baseSpAttack = 125
+baseSpDefense = 95
+types = Array[int]([15, 15])
+catchRate = 90
+expYield = 170
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([140, 28, 148])
+categoryName = "Cerebral"
+speciesName = "Beheeyem"
+cryID = ExtResource("3_smo8v")
+natDexNum = 606
+height = 1.0
+weight = 34.5
+description = "It can manipulate an opponent's memory.
+Apparently, it communicates by flashing
+its three fingers, but those patterns
+haven't been decoded. "
+bodyColor = 5
+frontNormal = ExtResource("6_7f5vx")
+frontShiny = ExtResource("7_vfcpl")
+backNormal = ExtResource("1_1yhac")
+backShiny = ExtResource("2_8f3dd")
+icon = ExtResource("8_bccfb")
+frontPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_m3ftu")]([SubResource("Resource_frixt"), SubResource("Resource_wi6lb"), SubResource("Resource_3ui0y"), SubResource("Resource_7eye6"), SubResource("Resource_86ch6"), SubResource("Resource_21n5x"), SubResource("Resource_7n361"), SubResource("Resource_o2qb8"), SubResource("Resource_r4hma"), SubResource("Resource_37vhv"), SubResource("Resource_vx84f"), SubResource("Resource_7yewe"), SubResource("Resource_4etjq"), SubResource("Resource_e412e")])

@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://8tedk4k6mkwa"]
+
+[ext_resource type="Texture2D" uid="uid://dp8au3gda6qos" path="res://graphics/pokemon/iron_valiant/back.png" id="1_yxgbg"]
+[ext_resource type="Texture2D" uid="uid://bqtkviypmphkf" path="res://graphics/pokemon/iron_valiant/back_shiny.png" id="2_lhkr1"]
+[ext_resource type="AudioStream" uid="uid://6ivl7v6bf2jf" path="res://sfx/se/cries/iron_valiant.wav" id="3_loujx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vd4ax"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_31c1d"]
+[ext_resource type="Texture2D" uid="uid://cibw4i7ch2us6" path="res://graphics/pokemon/iron_valiant/front.png" id="6_kvh2u"]
+[ext_resource type="Texture2D" uid="uid://wddiunk1he8x" path="res://graphics/pokemon/iron_valiant/front_shiny.png" id="7_dhdk6"]
+[ext_resource type="Texture2D" uid="uid://ctsjc7ed4hvjc" path="res://graphics/pokemon/iron_valiant/icon.png" id="8_ds0t4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mp7v1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4o1ph"]
+
+[sub_resource type="Resource" id="Resource_hfqsh"]
+script = ExtResource("9_mp7v1")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_t6hky"]
+script = ExtResource("9_mp7v1")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_ivbkf"]
+script = ExtResource("9_mp7v1")
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_rj4ra"]
+script = ExtResource("9_mp7v1")
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_jhfjt"]
+script = ExtResource("9_mp7v1")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_uimf0"]
+script = ExtResource("9_mp7v1")
+nivel = 7
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_1gpef"]
+script = ExtResource("9_mp7v1")
+nivel = 14
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_km8iw"]
+script = ExtResource("9_mp7v1")
+nivel = 21
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_3jlgx"]
+script = ExtResource("9_mp7v1")
+nivel = 28
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_ss0q7"]
+script = ExtResource("9_mp7v1")
+nivel = 35
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_43q8y"]
+script = ExtResource("9_mp7v1")
+nivel = 42
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_slhc3"]
+script = ExtResource("9_mp7v1")
+nivel = 49
+moveID = 348
+
+[sub_resource type="Resource" id="Resource_dp3ok"]
+script = ExtResource("9_mp7v1")
+nivel = 56
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_ll6y0"]
+script = ExtResource("9_mp7v1")
+nivel = 63
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_imd0a"]
+script = ExtResource("9_mp7v1")
+nivel = 70
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_difn4"]
+script = ExtResource("9_mp7v1")
+nivel = 77
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_f1u7r"]
+script = ExtResource("9_mp7v1")
+nivel = 84
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_gvryo"]
+script = ExtResource("9_mp7v1")
+nivel = 84
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_wlyre"]
+script = ExtResource("9_mp7v1")
+nivel = 91
+moveID = 717
+
+[resource]
+script = ExtResource("10_4o1ph")
+id = 1399
+baseHP = 74
+baseAttack = 130
+baseDefense = 90
+baseSpeed = 116
+baseSpAttack = 120
+baseSpDefense = 60
+types = Array[int]([19, 2])
+catchRate = 10
+expYield = 295
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Valiant"
+cryID = ExtResource("3_loujx")
+natDexNum = 1399
+height = 1.4
+weight = 35.0
+description = "It has some similarities to a mad
+scientist's invention covered in a
+paranormal magazine."
+bodyColor = 8
+frontNormal = ExtResource("6_kvh2u")
+frontShiny = ExtResource("7_dhdk6")
+backNormal = ExtResource("1_yxgbg")
+backShiny = ExtResource("2_lhkr1")
+icon = ExtResource("8_ds0t4")
+levelUpLearnset = Array[ExtResource("9_mp7v1")]([SubResource("Resource_hfqsh"), SubResource("Resource_t6hky"), SubResource("Resource_ivbkf"), SubResource("Resource_rj4ra"), SubResource("Resource_jhfjt"), SubResource("Resource_uimf0"), SubResource("Resource_1gpef"), SubResource("Resource_km8iw"), SubResource("Resource_3jlgx"), SubResource("Resource_ss0q7"), SubResource("Resource_43q8y"), SubResource("Resource_slhc3"), SubResource("Resource_dp3ok"), SubResource("Resource_ll6y0"), SubResource("Resource_imd0a"), SubResource("Resource_difn4"), SubResource("Resource_f1u7r"), SubResource("Resource_gvryo"), SubResource("Resource_wlyre")])
+isParadox = true

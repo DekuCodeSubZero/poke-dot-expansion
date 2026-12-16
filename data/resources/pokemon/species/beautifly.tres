@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cqtwuyoc32mhc"]
+
+[ext_resource type="Texture2D" uid="uid://bgp5erf81k34m" path="res://graphics/pokemon/beautifly/back.png" id="1_at1xb"]
+[ext_resource type="Texture2D" uid="uid://jeirsxjd1std" path="res://graphics/pokemon/beautifly/back_shiny.png" id="2_rsyr3"]
+[ext_resource type="AudioStream" uid="uid://70m7t0m5x3ff" path="res://sfx/se/cries/beautifly.wav" id="3_w2jwj"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jroct"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0dof7"]
+[ext_resource type="Texture2D" uid="uid://rpod75urh1xg" path="res://graphics/pokemon/beautifly/front.png" id="6_ptfvt"]
+[ext_resource type="Texture2D" uid="uid://cwbj3xegewwnm" path="res://graphics/pokemon/beautifly/front_shiny.png" id="7_edfji"]
+[ext_resource type="Texture2D" uid="uid://cvaiev7vtvbn4" path="res://graphics/pokemon/beautifly/icon.png" id="8_ke4xr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ixjn2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ygehj"]
+
+[sub_resource type="Resource" id="Resource_5wvs7"]
+script = ExtResource("9_ixjn2")
+nivel = 0
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_8q6gu"]
+script = ExtResource("9_ixjn2")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_wwjkd"]
+script = ExtResource("9_ixjn2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ar7yx"]
+script = ExtResource("9_ixjn2")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_d10co"]
+script = ExtResource("9_ixjn2")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_jcgqn"]
+script = ExtResource("9_ixjn2")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_uqars"]
+script = ExtResource("9_ixjn2")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_q05q2"]
+script = ExtResource("9_ixjn2")
+nivel = 12
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_1ngtb"]
+script = ExtResource("9_ixjn2")
+nivel = 15
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_3fkme"]
+script = ExtResource("9_ixjn2")
+nivel = 17
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_y2huw"]
+script = ExtResource("9_ixjn2")
+nivel = 20
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_o3cwx"]
+script = ExtResource("9_ixjn2")
+nivel = 22
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_jvisb"]
+script = ExtResource("9_ixjn2")
+nivel = 25
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_fl71g"]
+script = ExtResource("9_ixjn2")
+nivel = 27
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_twht4"]
+script = ExtResource("9_ixjn2")
+nivel = 30
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_62g72"]
+script = ExtResource("9_ixjn2")
+nivel = 32
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_656g0"]
+script = ExtResource("9_ixjn2")
+nivel = 35
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_6wrwu"]
+script = ExtResource("9_ixjn2")
+nivel = 37
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_orptr"]
+script = ExtResource("9_ixjn2")
+nivel = 40
+moveID = 483
+
+[resource]
+script = ExtResource("10_ygehj")
+id = 267
+baseHP = 60
+baseAttack = 70
+baseDefense = 50
+baseSpeed = 65
+baseSpDefense = 50
+types = Array[int]([7, 3])
+catchRate = 45
+expYield = 198
+evYieldSpAttack = 3
+itemRare = 490
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 79])
+categoryName = "Butterfly"
+speciesName = "Beautifly"
+cryID = ExtResource("3_w2jwj")
+natDexNum = 267
+height = 1.0
+weight = 28.4
+description = "Its colorfully patterned wings are its
+most prominent feature. It flies through
+flower-covered fields collecting pollen.
+It attacks ferociously when angered."
+bodyColor = 2
+frontNormal = ExtResource("6_ptfvt")
+frontShiny = ExtResource("7_edfji")
+backNormal = ExtResource("1_at1xb")
+backShiny = ExtResource("2_rsyr3")
+icon = ExtResource("8_ke4xr")
+frontPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_ixjn2")]([SubResource("Resource_5wvs7"), SubResource("Resource_8q6gu"), SubResource("Resource_wwjkd"), SubResource("Resource_ar7yx"), SubResource("Resource_d10co"), SubResource("Resource_jcgqn"), SubResource("Resource_uqars"), SubResource("Resource_q05q2"), SubResource("Resource_1ngtb"), SubResource("Resource_3fkme"), SubResource("Resource_y2huw"), SubResource("Resource_o3cwx"), SubResource("Resource_jvisb"), SubResource("Resource_fl71g"), SubResource("Resource_twht4"), SubResource("Resource_62g72"), SubResource("Resource_656g0"), SubResource("Resource_6wrwu"), SubResource("Resource_orptr")])

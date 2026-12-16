@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bi7ukakudijl0"]
+
+[ext_resource type="Texture2D" uid="uid://bgwjjuidxdmnp" path="res://graphics/pokemon/bellibolt/back.png" id="1_hv6v4"]
+[ext_resource type="Texture2D" uid="uid://cvxlkdplrjy34" path="res://graphics/pokemon/bellibolt/back_shiny.png" id="2_t83dr"]
+[ext_resource type="AudioStream" uid="uid://cdrkenyqdqis4" path="res://sfx/se/cries/bellibolt.wav" id="3_lclor"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_484kp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1t438"]
+[ext_resource type="Texture2D" uid="uid://1prkn07t6ow7" path="res://graphics/pokemon/bellibolt/front.png" id="6_1u2oi"]
+[ext_resource type="Texture2D" uid="uid://ceq386uqjt70o" path="res://graphics/pokemon/bellibolt/front_shiny.png" id="7_g0m4g"]
+[ext_resource type="Texture2D" uid="uid://wtg3w0n5hedr" path="res://graphics/pokemon/bellibolt/icon.png" id="8_w0th3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_70rri"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hm4cr"]
+
+[sub_resource type="Resource" id="Resource_r48c6"]
+script = ExtResource("9_70rri")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_1babe"]
+script = ExtResource("9_70rri")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_et523"]
+script = ExtResource("9_70rri")
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_a7bvw"]
+script = ExtResource("9_70rri")
+nivel = 7
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_ywo66"]
+script = ExtResource("9_70rri")
+nivel = 11
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_q53dt"]
+script = ExtResource("9_70rri")
+nivel = 17
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_uwkls"]
+script = ExtResource("9_70rri")
+nivel = 21
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_0di5u"]
+script = ExtResource("9_70rri")
+nivel = 24
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_583rl"]
+script = ExtResource("9_70rri")
+nivel = 25
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_sjqxn"]
+script = ExtResource("9_70rri")
+nivel = 32
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_xqy0r"]
+script = ExtResource("9_70rri")
+nivel = 36
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_xkg56"]
+script = ExtResource("9_70rri")
+nivel = 40
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_xrp75"]
+script = ExtResource("9_70rri")
+nivel = 45
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_mgfyr"]
+script = ExtResource("9_70rri")
+nivel = 50
+moveID = 192
+
+[resource]
+script = ExtResource("10_hm4cr")
+id = 1327
+baseHP = 109
+baseAttack = 64
+baseDefense = 91
+baseSpeed = 45
+baseSpAttack = 103
+baseSpDefense = 83
+types = Array[int]([14, 14])
+catchRate = 50
+expYield = 173
+evYieldHP = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([280, 9, 6])
+categoryName = "EleFrog"
+speciesName = "Bellibolt"
+cryID = ExtResource("3_lclor")
+natDexNum = 1327
+height = 1.2
+weight = 113.0
+description = "When this Pokémon expands and
+contracts its wobbly body, the belly-
+button dynamo in its stomach
+produces a huge amount of electricity."
+bodyColor = 3
+frontNormal = ExtResource("6_1u2oi")
+frontShiny = ExtResource("7_g0m4g")
+backNormal = ExtResource("1_hv6v4")
+backShiny = ExtResource("2_t83dr")
+icon = ExtResource("8_w0th3")
+frontPicYOffset = 7
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_70rri")]([SubResource("Resource_r48c6"), SubResource("Resource_1babe"), SubResource("Resource_et523"), SubResource("Resource_a7bvw"), SubResource("Resource_ywo66"), SubResource("Resource_q53dt"), SubResource("Resource_uwkls"), SubResource("Resource_0di5u"), SubResource("Resource_583rl"), SubResource("Resource_sjqxn"), SubResource("Resource_xqy0r"), SubResource("Resource_xkg56"), SubResource("Resource_xrp75"), SubResource("Resource_mgfyr")])

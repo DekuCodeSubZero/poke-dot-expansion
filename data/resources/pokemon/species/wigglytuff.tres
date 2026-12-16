@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2tbwykp60uuv"]
+
+[ext_resource type="Texture2D" uid="uid://dduuuse8j1l34" path="res://graphics/pokemon/wigglytuff/back.png" id="1_u07qj"]
+[ext_resource type="Texture2D" uid="uid://5ops7wmvijfa" path="res://graphics/pokemon/wigglytuff/back_shiny.png" id="2_yw6wj"]
+[ext_resource type="AudioStream" uid="uid://w0f64cgmkkxl" path="res://sfx/se/cries/wigglytuff.wav" id="3_q35rd"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgn3p"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n2k0s"]
+[ext_resource type="Texture2D" uid="uid://6et8x0ndw0uy" path="res://graphics/pokemon/wigglytuff/front.png" id="6_5udod"]
+[ext_resource type="Texture2D" uid="uid://klyjyjmamhdj" path="res://graphics/pokemon/wigglytuff/front_shiny.png" id="7_eiyim"]
+[ext_resource type="Texture2D" uid="uid://dodbu8hkugj0x" path="res://graphics/pokemon/wigglytuff/icon.png" id="8_nr2xo"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_k7mcc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_molap"]
+
+[sub_resource type="Resource" id="Resource_328pw"]
+script = ExtResource("9_k7mcc")
+moveID = 254
+
+[sub_resource type="Resource" id="Resource_k6rya"]
+script = ExtResource("9_k7mcc")
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_5oduh"]
+script = ExtResource("9_k7mcc")
+moveID = 496
+
+[sub_resource type="Resource" id="Resource_tiqge"]
+script = ExtResource("9_k7mcc")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_nacqw"]
+script = ExtResource("9_k7mcc")
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_4cr57"]
+script = ExtResource("9_k7mcc")
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_e2dws"]
+script = ExtResource("9_k7mcc")
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_61sw2"]
+script = ExtResource("9_k7mcc")
+moveID = 256
+
+[sub_resource type="Resource" id="Resource_o3jgx"]
+script = ExtResource("9_k7mcc")
+moveID = 255
+
+[sub_resource type="Resource" id="Resource_67in5"]
+script = ExtResource("9_k7mcc")
+moveID = 574
+
+[sub_resource type="Resource" id="Resource_j1y83"]
+script = ExtResource("9_k7mcc")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_hoie5"]
+script = ExtResource("9_k7mcc")
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_lr76u"]
+script = ExtResource("9_k7mcc")
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_td54s"]
+script = ExtResource("9_k7mcc")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_aevu0"]
+script = ExtResource("9_k7mcc")
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_qu7mu"]
+script = ExtResource("9_k7mcc")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_fgse2"]
+script = ExtResource("9_k7mcc")
+moveID = 47
+
+[sub_resource type="Resource" id="Resource_f842a"]
+script = ExtResource("9_k7mcc")
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_qo2f7"]
+script = ExtResource("9_k7mcc")
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_qm6b5"]
+script = ExtResource("9_k7mcc")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_6hwi0"]
+script = ExtResource("9_k7mcc")
+nivel = 5
+moveID = 583
+
+[resource]
+script = ExtResource("10_molap")
+id = 40
+baseHP = 140
+baseAttack = 70
+baseDefense = 45
+baseSpeed = 45
+baseSpDefense = 50
+types = Array[int]([0, 0])
+catchRate = 50
+expYield = 218
+evYieldHP = 3
+itemRare = 217
+genderRatio = 191
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([56, 172, 119])
+categoryName = "Balloon"
+speciesName = "Wigglytuff"
+cryID = ExtResource("3_q35rd")
+natDexNum = 40
+height = 1.0
+weight = 12.0
+description = "Its fur is the ultimate in luxuriousness.
+Sleeping alongside a Wigglytuff is simply
+divine. Its body expands seemingly without
+end when it inhales."
+bodyColor = 9
+frontNormal = ExtResource("6_5udod")
+frontShiny = ExtResource("7_eiyim")
+backNormal = ExtResource("1_u07qj")
+backShiny = ExtResource("2_yw6wj")
+icon = ExtResource("8_nr2xo")
+levelUpLearnset = Array[ExtResource("9_k7mcc")]([SubResource("Resource_328pw"), SubResource("Resource_k6rya"), SubResource("Resource_5oduh"), SubResource("Resource_tiqge"), SubResource("Resource_nacqw"), SubResource("Resource_4cr57"), SubResource("Resource_e2dws"), SubResource("Resource_61sw2"), SubResource("Resource_o3jgx"), SubResource("Resource_67in5"), SubResource("Resource_j1y83"), SubResource("Resource_hoie5"), SubResource("Resource_lr76u"), SubResource("Resource_td54s"), SubResource("Resource_aevu0"), SubResource("Resource_qu7mu"), SubResource("Resource_fgse2"), SubResource("Resource_f842a"), SubResource("Resource_qo2f7"), SubResource("Resource_qm6b5"), SubResource("Resource_6hwi0")])

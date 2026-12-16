@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d2lf1rxnd4hkj"]
+
+[ext_resource type="Texture2D" uid="uid://bufnts36c36yo" path="res://graphics/pokemon/phanpy/back.png" id="1_ud7n2"]
+[ext_resource type="Texture2D" uid="uid://bk3opakyaxxoc" path="res://graphics/pokemon/phanpy/back_shiny.png" id="2_wq4pi"]
+[ext_resource type="AudioStream" uid="uid://q8twghrv4an" path="res://sfx/se/cries/phanpy.wav" id="3_4epba"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yatts"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_quyoc"]
+[ext_resource type="Texture2D" uid="uid://dwq55kle5ygw3" path="res://graphics/pokemon/phanpy/front.png" id="6_16h86"]
+[ext_resource type="Texture2D" uid="uid://c2wwn28mwbobj" path="res://graphics/pokemon/phanpy/front_shiny.png" id="7_sjpre"]
+[ext_resource type="Texture2D" uid="uid://d2aht2ru87f43" path="res://graphics/pokemon/phanpy/icon.png" id="8_bfrkt"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nox4j"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hid8p"]
+
+[sub_resource type="Resource" id="Resource_inq4o"]
+script = ExtResource("4_yatts")
+metodo = 1
+param = 25
+especieDestino = 232
+
+[sub_resource type="Resource" id="Resource_7qjkc"]
+script = ExtResource("9_nox4j")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_qr81c"]
+script = ExtResource("9_nox4j")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_i8pum"]
+script = ExtResource("9_nox4j")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_7of7k"]
+script = ExtResource("9_nox4j")
+nivel = 6
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_g31ax"]
+script = ExtResource("9_nox4j")
+nivel = 10
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_awbq6"]
+script = ExtResource("9_nox4j")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_yttos"]
+script = ExtResource("9_nox4j")
+nivel = 19
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_c2pm1"]
+script = ExtResource("9_nox4j")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_p8ba1"]
+script = ExtResource("9_nox4j")
+nivel = 28
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_kdkoi"]
+script = ExtResource("9_nox4j")
+nivel = 33
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_biafs"]
+script = ExtResource("9_nox4j")
+nivel = 37
+moveID = 387
+
+[sub_resource type="Resource" id="Resource_pbxxm"]
+script = ExtResource("9_nox4j")
+nivel = 42
+moveID = 38
+
+[resource]
+script = ExtResource("10_hid8p")
+id = 231
+baseHP = 90
+baseAttack = 60
+baseDefense = 60
+baseSpeed = 40
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([5, 5])
+catchRate = 120
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 0, 8])
+categoryName = "Long Nose"
+speciesName = "Phanpy"
+cryID = ExtResource("3_4epba")
+natDexNum = 231
+height = 0.5
+weight = 33.5
+description = "Phanpy's big ears serve as broad fans.
+When it becomes hot, it flaps the ears
+busily to cool down. Even the young are
+very strong."
+bodyColor = 1
+frontNormal = ExtResource("6_16h86")
+frontShiny = ExtResource("7_sjpre")
+backNormal = ExtResource("1_ud7n2")
+backShiny = ExtResource("2_wq4pi")
+icon = ExtResource("8_bfrkt")
+frontPicYOffset = 16
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_nox4j")]([SubResource("Resource_7qjkc"), SubResource("Resource_qr81c"), SubResource("Resource_i8pum"), SubResource("Resource_7of7k"), SubResource("Resource_g31ax"), SubResource("Resource_awbq6"), SubResource("Resource_yttos"), SubResource("Resource_c2pm1"), SubResource("Resource_p8ba1"), SubResource("Resource_kdkoi"), SubResource("Resource_biafs"), SubResource("Resource_pbxxm")])
+evolutions = Array[ExtResource("4_yatts")]([SubResource("Resource_inq4o")])

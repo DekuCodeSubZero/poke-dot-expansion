@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://xk7t3hk18fc3"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_m7nsn"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_yubtb"]
+
+[sub_resource type="Resource" id="Resource_rytol"]
+script = ExtResource("1_m7nsn")
+moveEffect = 16
+onSide = true
+stageDef = -1
+
+[resource]
+script = ExtResource("2_yubtb")
+id = 891
+moveName = "Max Phantasm"
+description = "Ghost Dynamax attack.
+Lowers foes' Defense."
+effect = 255
+type = 8
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_m7nsn")]([SubResource("Resource_rytol")])

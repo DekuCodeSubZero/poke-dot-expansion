@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bb7fdjsdam8v"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_o5xyl"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_0ei0o"]
+
+[sub_resource type="Resource" id="Resource_ek6vq"]
+script = ExtResource("1_o5xyl")
+moveEffect = 16
+onSide = true
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_0ei0o")
+id = 900
+moveName = "Max Darkness"
+description = "Dark Dynamax attack.
+Lowers foes' Sp. Def."
+effect = 255
+type = 18
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_o5xyl")]([SubResource("Resource_ek6vq")])

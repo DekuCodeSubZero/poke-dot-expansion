@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://crq43ct4bk5ag"]
+
+[ext_resource type="Texture2D" uid="uid://c45fcmyhebw77" path="res://graphics/pokemon/nosepass/back.png" id="1_qoemv"]
+[ext_resource type="Texture2D" uid="uid://b4bvs5flyesuv" path="res://graphics/pokemon/nosepass/back_shiny.png" id="2_grfix"]
+[ext_resource type="AudioStream" uid="uid://dfe0q2lhjay6j" path="res://sfx/se/cries/nosepass.wav" id="3_mmju8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vyqp2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7htnq"]
+[ext_resource type="Texture2D" uid="uid://c8t0l6wy8xntm" path="res://graphics/pokemon/nosepass/front.png" id="6_mnxci"]
+[ext_resource type="Texture2D" uid="uid://dwuudo480og3q" path="res://graphics/pokemon/nosepass/front_shiny.png" id="7_g084s"]
+[ext_resource type="Texture2D" uid="uid://v1gbihisp6qy" path="res://graphics/pokemon/nosepass/icon.png" id="8_jaeqd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2xp3m"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dbd36"]
+
+[sub_resource type="Resource" id="Resource_xbsm5"]
+script = ExtResource("4_vyqp2")
+metodo = 1
+especieDestino = 476
+
+[sub_resource type="Resource" id="Resource_nwtxo"]
+script = ExtResource("4_vyqp2")
+metodo = 3
+param = 213
+especieDestino = 476
+
+[sub_resource type="Resource" id="Resource_alcyn"]
+script = ExtResource("9_2xp3m")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ndpcw"]
+script = ExtResource("9_2xp3m")
+nivel = 4
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_f7w0l"]
+script = ExtResource("9_2xp3m")
+nivel = 7
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_uo32o"]
+script = ExtResource("9_2xp3m")
+nivel = 10
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_73ff3"]
+script = ExtResource("9_2xp3m")
+nivel = 13
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_8jlx1"]
+script = ExtResource("9_2xp3m")
+nivel = 16
+moveID = 156
+
+[sub_resource type="Resource" id="Resource_fpkj7"]
+script = ExtResource("9_2xp3m")
+nivel = 19
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_xdr50"]
+script = ExtResource("9_2xp3m")
+nivel = 22
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_tkmwj"]
+script = ExtResource("9_2xp3m")
+nivel = 25
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_xh0y6"]
+script = ExtResource("9_2xp3m")
+nivel = 28
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_tvyig"]
+script = ExtResource("9_2xp3m")
+nivel = 31
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_5g1ii"]
+script = ExtResource("9_2xp3m")
+nivel = 34
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_pm41d"]
+script = ExtResource("9_2xp3m")
+nivel = 37
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_yafrg"]
+script = ExtResource("9_2xp3m")
+nivel = 40
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_x81bc"]
+script = ExtResource("9_2xp3m")
+nivel = 43
+moveID = 192
+
+[sub_resource type="Resource" id="Resource_k63hw"]
+script = ExtResource("9_2xp3m")
+nivel = 43
+moveID = 199
+
+[resource]
+script = ExtResource("10_dbd36")
+id = 299
+baseHP = 30
+baseAttack = 45
+baseDefense = 135
+baseSpeed = 30
+baseSpAttack = 45
+baseSpDefense = 90
+types = Array[int]([6, 6])
+evYieldDefense = 1
+itemRare = 428
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 42, 159])
+categoryName = "Compass"
+speciesName = "Nosepass"
+cryID = ExtResource("3_mmju8")
+natDexNum = 299
+height = 1.0
+weight = 97.0
+description = "Its body emits a powerful magnetism.
+It feeds on prey that is pulled in by the
+force. Its magnetism is stronger in cold
+seasons."
+bodyColor = 7
+frontNormal = ExtResource("6_mnxci")
+frontShiny = ExtResource("7_g084s")
+backNormal = ExtResource("1_qoemv")
+backShiny = ExtResource("2_grfix")
+icon = ExtResource("8_jaeqd")
+levelUpLearnset = Array[ExtResource("9_2xp3m")]([SubResource("Resource_alcyn"), SubResource("Resource_ndpcw"), SubResource("Resource_f7w0l"), SubResource("Resource_uo32o"), SubResource("Resource_73ff3"), SubResource("Resource_8jlx1"), SubResource("Resource_fpkj7"), SubResource("Resource_xdr50"), SubResource("Resource_tkmwj"), SubResource("Resource_xh0y6"), SubResource("Resource_tvyig"), SubResource("Resource_5g1ii"), SubResource("Resource_pm41d"), SubResource("Resource_yafrg"), SubResource("Resource_x81bc"), SubResource("Resource_k63hw")])
+evolutions = Array[ExtResource("4_vyqp2")]([SubResource("Resource_xbsm5"), SubResource("Resource_nwtxo")])

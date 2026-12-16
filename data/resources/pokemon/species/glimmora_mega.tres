@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c0662seiw4ywu"]
+
+[ext_resource type="Texture2D" uid="uid://542hp8fhj67n" path="res://graphics/pokemon/glimmora/mega/back.png" id="1_jha1u"]
+[ext_resource type="Texture2D" uid="uid://brw7v8tfnaiou" path="res://graphics/pokemon/glimmora/mega/back_shiny.png" id="2_llphc"]
+[ext_resource type="AudioStream" uid="uid://b1q8r1h2yght8" path="res://sfx/se/cries/glimmora_mega.wav" id="3_x0x8k"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_fbe8e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a66pu"]
+[ext_resource type="Texture2D" uid="uid://cejk5qobm687l" path="res://graphics/pokemon/glimmora/mega/front.png" id="6_7ykvb"]
+[ext_resource type="Texture2D" uid="uid://c3o4jyo2r73me" path="res://graphics/pokemon/glimmora/mega/front_shiny.png" id="7_d2t5a"]
+[ext_resource type="Texture2D" uid="uid://11myjtvnkpct" path="res://graphics/pokemon/glimmora/mega/icon.png" id="8_hiesw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3us8c"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_06mjv"]
+
+[sub_resource type="Resource" id="Resource_kinjn"]
+script = ExtResource("5_a66pu")
+metodo = 14
+especieDestino = 1572
+item = 873
+
+[sub_resource type="Resource" id="Resource_5o0hp"]
+script = ExtResource("5_a66pu")
+metodo = 5
+especieDestino = 1359
+
+[sub_resource type="Resource" id="Resource_bbwm6"]
+script = ExtResource("5_a66pu")
+metodo = 7
+especieDestino = 1359
+
+[sub_resource type="Resource" id="Resource_aydfd"]
+script = ExtResource("9_3us8c")
+nivel = 0
+moveID = 794
+
+[sub_resource type="Resource" id="Resource_1ybm5"]
+script = ExtResource("9_3us8c")
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_twclu"]
+script = ExtResource("9_3us8c")
+moveID = 596
+
+[sub_resource type="Resource" id="Resource_egmwd"]
+script = ExtResource("9_3us8c")
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_2ybfy"]
+script = ExtResource("9_3us8c")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_q0lwu"]
+script = ExtResource("9_3us8c")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_fb7kl"]
+script = ExtResource("9_3us8c")
+nivel = 7
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_w5b4d"]
+script = ExtResource("9_3us8c")
+nivel = 11
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_48ngp"]
+script = ExtResource("9_3us8c")
+nivel = 15
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_fnu4c"]
+script = ExtResource("9_3us8c")
+nivel = 18
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_70hpo"]
+script = ExtResource("9_3us8c")
+nivel = 22
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_lik6w"]
+script = ExtResource("9_3us8c")
+nivel = 26
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_f20fx"]
+script = ExtResource("9_3us8c")
+nivel = 29
+moveID = 120
+
+[sub_resource type="Resource" id="Resource_b5kfs"]
+script = ExtResource("9_3us8c")
+nivel = 33
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_xpwjr"]
+script = ExtResource("9_3us8c")
+nivel = 39
+moveID = 408
+
+[sub_resource type="Resource" id="Resource_8t8gb"]
+script = ExtResource("9_3us8c")
+nivel = 44
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_3pdt2"]
+script = ExtResource("9_3us8c")
+nivel = 50
+moveID = 482
+
+[resource]
+script = ExtResource("10_06mjv")
+id = 1572
+baseHP = 83
+baseAttack = 90
+baseDefense = 105
+baseSpeed = 101
+baseSpAttack = 150
+baseSpDefense = 96
+types = Array[int]([6, 4])
+catchRate = 25
+expYield = 184
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 30
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([91, 91, 91])
+categoryName = "Ore"
+speciesName = "Glimmora"
+cryID = ExtResource("3_x0x8k")
+natDexNum = 1359
+height = 1.5
+weight = 45.0
+description = "Glimmora's petals-now larger and
+separated from its main body-rotate
+around it to provide defense while
+cattering poisonous fragments."
+bodyColor = 1
+frontNormal = ExtResource("6_7ykvb")
+frontShiny = ExtResource("7_d2t5a")
+backNormal = ExtResource("1_jha1u")
+backShiny = ExtResource("2_llphc")
+icon = ExtResource("8_hiesw")
+backPicYOffset = 12
+enemyMonElevation = 7
+levelUpLearnset = Array[ExtResource("9_3us8c")]([SubResource("Resource_aydfd"), SubResource("Resource_1ybm5"), SubResource("Resource_twclu"), SubResource("Resource_egmwd"), SubResource("Resource_2ybfy"), SubResource("Resource_q0lwu"), SubResource("Resource_fb7kl"), SubResource("Resource_w5b4d"), SubResource("Resource_48ngp"), SubResource("Resource_fnu4c"), SubResource("Resource_70hpo"), SubResource("Resource_lik6w"), SubResource("Resource_f20fx"), SubResource("Resource_b5kfs"), SubResource("Resource_xpwjr"), SubResource("Resource_8t8gb"), SubResource("Resource_3pdt2")])
+formSpeciesIDTable = Array[int]([1359, 1572])
+formChangeTable = Array[ExtResource("5_a66pu")]([SubResource("Resource_kinjn"), SubResource("Resource_5o0hp"), SubResource("Resource_bbwm6")])
+isMegaEvolution = true

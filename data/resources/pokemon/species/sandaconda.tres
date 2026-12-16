@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bhifa2ubwnawq"]
+
+[ext_resource type="Texture2D" uid="uid://dp3s05a0ulmdn" path="res://graphics/pokemon/sandaconda/back.png" id="1_exjal"]
+[ext_resource type="Texture2D" uid="uid://bx26aq4gveaju" path="res://graphics/pokemon/sandaconda/back_shiny.png" id="2_5rbi7"]
+[ext_resource type="AudioStream" uid="uid://cvmspkfcjogi5" path="res://sfx/se/cries/sandaconda.wav" id="3_o0eh7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3hog4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_328fl"]
+[ext_resource type="Texture2D" uid="uid://cp4411xn3asq" path="res://graphics/pokemon/sandaconda/front.png" id="6_boy1q"]
+[ext_resource type="Texture2D" uid="uid://c3pajflgbh6bo" path="res://graphics/pokemon/sandaconda/front_shiny.png" id="7_f5bjj"]
+[ext_resource type="Texture2D" uid="uid://by1jtowvjrq7n" path="res://graphics/pokemon/sandaconda/icon.png" id="8_gy8p4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rmg04"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xbwci"]
+
+[sub_resource type="Resource" id="Resource_ahopb"]
+script = ExtResource("5_328fl")
+metodo = 20
+especieDestino = 1512
+
+[sub_resource type="Resource" id="Resource_ce402"]
+script = ExtResource("5_328fl")
+metodo = 5
+especieDestino = 844
+
+[sub_resource type="Resource" id="Resource_mvyy3"]
+script = ExtResource("5_328fl")
+metodo = 7
+especieDestino = 844
+
+[sub_resource type="Resource" id="Resource_0gyoo"]
+script = ExtResource("9_rmg04")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_24kcn"]
+script = ExtResource("9_rmg04")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_6dmob"]
+script = ExtResource("9_rmg04")
+moveID = 107
+
+[sub_resource type="Resource" id="Resource_7piki"]
+script = ExtResource("9_rmg04")
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_d0rxi"]
+script = ExtResource("9_rmg04")
+nivel = 15
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_jxn3h"]
+script = ExtResource("9_rmg04")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_fo2gy"]
+script = ExtResource("9_rmg04")
+nivel = 25
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_y3lgf"]
+script = ExtResource("9_rmg04")
+nivel = 30
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_x4myq"]
+script = ExtResource("9_rmg04")
+nivel = 35
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_g1hyf"]
+script = ExtResource("9_rmg04")
+nivel = 42
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_elxpt"]
+script = ExtResource("9_rmg04")
+nivel = 49
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_0t1m3"]
+script = ExtResource("9_rmg04")
+nivel = 51
+moveID = 328
+
+[resource]
+script = ExtResource("10_xbwci")
+id = 844
+baseHP = 72
+baseAttack = 107
+baseDefense = 125
+baseSpeed = 71
+baseSpAttack = 65
+baseSpDefense = 70
+types = Array[int]([5, 5])
+catchRate = 120
+expYield = 179
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([245, 61, 8])
+categoryName = "Sand Snake"
+speciesName = "Sandaconda"
+cryID = ExtResource("3_o0eh7")
+natDexNum = 844
+height = 3.8
+weight = 65.5
+description = "When it contracts its body, over 220
+pounds of sand sprays from its nose. If
+it ever runs out of sand, it becomes
+disheartened."
+bodyColor = 3
+frontNormal = ExtResource("6_boy1q")
+frontShiny = ExtResource("7_f5bjj")
+backNormal = ExtResource("1_exjal")
+backShiny = ExtResource("2_5rbi7")
+icon = ExtResource("8_gy8p4")
+frontPicYOffset = 12
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_rmg04")]([SubResource("Resource_0gyoo"), SubResource("Resource_24kcn"), SubResource("Resource_6dmob"), SubResource("Resource_7piki"), SubResource("Resource_d0rxi"), SubResource("Resource_jxn3h"), SubResource("Resource_fo2gy"), SubResource("Resource_y3lgf"), SubResource("Resource_x4myq"), SubResource("Resource_g1hyf"), SubResource("Resource_elxpt"), SubResource("Resource_0t1m3")])
+formSpeciesIDTable = Array[int]([844, 1512])
+formChangeTable = Array[ExtResource("5_328fl")]([SubResource("Resource_ahopb"), SubResource("Resource_ce402"), SubResource("Resource_mvyy3")])

@@ -1,0 +1,143 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cf5m6l5nwn8ot"]
+
+[ext_resource type="Texture2D" uid="uid://jkjy8biy4et0" path="res://graphics/pokemon/skarmory/mega/back.png" id="1_cn6m7"]
+[ext_resource type="Texture2D" uid="uid://ces581pt2kwrp" path="res://graphics/pokemon/skarmory/mega/back_shiny.png" id="2_uchju"]
+[ext_resource type="AudioStream" uid="uid://cupd21fmxd7d2" path="res://sfx/se/cries/skarmory_mega.wav" id="3_0xbn0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4tn2l"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c5ure"]
+[ext_resource type="Texture2D" uid="uid://camv0gok6pmbs" path="res://graphics/pokemon/skarmory/mega/front.png" id="6_uq3vn"]
+[ext_resource type="Texture2D" uid="uid://6iaohl1shesw" path="res://graphics/pokemon/skarmory/mega/front_shiny.png" id="7_ptaxu"]
+[ext_resource type="Texture2D" uid="uid://d0y4kur6pch32" path="res://graphics/pokemon/skarmory/mega/icon.png" id="8_s8i7n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_56nhk"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bfmlf"]
+
+[sub_resource type="Resource" id="Resource_wj6uw"]
+script = ExtResource("5_c5ure")
+metodo = 14
+especieDestino = 1530
+item = 835
+
+[sub_resource type="Resource" id="Resource_w18p7"]
+script = ExtResource("5_c5ure")
+metodo = 5
+especieDestino = 227
+
+[sub_resource type="Resource" id="Resource_pe3to"]
+script = ExtResource("5_c5ure")
+metodo = 7
+especieDestino = 227
+
+[sub_resource type="Resource" id="Resource_rp7y4"]
+script = ExtResource("9_56nhk")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_rddww"]
+script = ExtResource("9_56nhk")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_mo3jg"]
+script = ExtResource("9_56nhk")
+nivel = 4
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_ts4gx"]
+script = ExtResource("9_56nhk")
+nivel = 8
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_wdcxv"]
+script = ExtResource("9_56nhk")
+nivel = 12
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_2h7yq"]
+script = ExtResource("9_56nhk")
+nivel = 16
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_kvlui"]
+script = ExtResource("9_56nhk")
+nivel = 20
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_gpnbk"]
+script = ExtResource("9_56nhk")
+nivel = 24
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_p1chh"]
+script = ExtResource("9_56nhk")
+nivel = 28
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_030m7"]
+script = ExtResource("9_56nhk")
+nivel = 32
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_f4l5j"]
+script = ExtResource("9_56nhk")
+nivel = 36
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_uyi0y"]
+script = ExtResource("9_56nhk")
+nivel = 40
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_e0owd"]
+script = ExtResource("9_56nhk")
+nivel = 44
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_ranpu"]
+script = ExtResource("9_56nhk")
+nivel = 48
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_xpfeb"]
+script = ExtResource("9_56nhk")
+nivel = 52
+moveID = 413
+
+[resource]
+script = ExtResource("10_bfmlf")
+id = 1530
+baseHP = 65
+baseAttack = 140
+baseDefense = 110
+baseSpeed = 110
+baseSpAttack = 40
+baseSpDefense = 100
+types = Array[int]([9, 3])
+catchRate = 25
+expYield = 163
+evYieldDefense = 2
+itemRare = 441
+genderRatio = 127
+eggCycles = 25
+growthRate = 5
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([242, 242, 242])
+categoryName = "Armor Bird"
+speciesName = "Skarmory"
+cryID = ExtResource("3_0xbn0")
+natDexNum = 227
+height = 1.7
+weight = 40.4
+description = "Due to the effects of Mega Evolution,
+its pincers have taken a more
+diabolical form, ripping anything
+they pierce to shreds."
+bodyColor = 2
+frontNormal = ExtResource("6_uq3vn")
+frontShiny = ExtResource("7_ptaxu")
+backNormal = ExtResource("1_cn6m7")
+backShiny = ExtResource("2_uchju")
+icon = ExtResource("8_s8i7n")
+backPicYOffset = 1
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_56nhk")]([SubResource("Resource_rp7y4"), SubResource("Resource_rddww"), SubResource("Resource_mo3jg"), SubResource("Resource_ts4gx"), SubResource("Resource_wdcxv"), SubResource("Resource_2h7yq"), SubResource("Resource_kvlui"), SubResource("Resource_gpnbk"), SubResource("Resource_p1chh"), SubResource("Resource_030m7"), SubResource("Resource_f4l5j"), SubResource("Resource_uyi0y"), SubResource("Resource_e0owd"), SubResource("Resource_ranpu"), SubResource("Resource_xpfeb")])
+formSpeciesIDTable = Array[int]([227, 1530])
+formChangeTable = Array[ExtResource("5_c5ure")]([SubResource("Resource_wj6uw"), SubResource("Resource_w18p7"), SubResource("Resource_pe3to")])
+isMegaEvolution = true

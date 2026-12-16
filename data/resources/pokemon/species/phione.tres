@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dwyjc8ssc467x"]
+
+[ext_resource type="Texture2D" uid="uid://bmloe34bmnbt1" path="res://graphics/pokemon/phione/back.png" id="1_qon2s"]
+[ext_resource type="Texture2D" uid="uid://xjii2wkyxa3b" path="res://graphics/pokemon/phione/back_shiny.png" id="2_qlrxh"]
+[ext_resource type="AudioStream" uid="uid://bbhassk3lgxwg" path="res://sfx/se/cries/phione.wav" id="3_p5qa3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_888ll"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3rlhn"]
+[ext_resource type="Texture2D" uid="uid://bgwpmlx4j4dje" path="res://graphics/pokemon/phione/front.png" id="6_6o0ho"]
+[ext_resource type="Texture2D" uid="uid://dcg3dwvs82u0o" path="res://graphics/pokemon/phione/front_shiny.png" id="7_ow2vf"]
+[ext_resource type="Texture2D" uid="uid://b5br7f5pydffa" path="res://graphics/pokemon/phione/icon.png" id="8_vmn1c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rl4c7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8trxg"]
+
+[sub_resource type="Resource" id="Resource_270t6"]
+script = ExtResource("9_rl4c7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_mhxcb"]
+script = ExtResource("9_rl4c7")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_0xxm2"]
+script = ExtResource("9_rl4c7")
+nivel = 16
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_jfbsb"]
+script = ExtResource("9_rl4c7")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_4xbxw"]
+script = ExtResource("9_rl4c7")
+nivel = 31
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_6j04l"]
+script = ExtResource("9_rl4c7")
+nivel = 39
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_75vxq"]
+script = ExtResource("9_rl4c7")
+nivel = 46
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_ujrhk"]
+script = ExtResource("9_rl4c7")
+nivel = 54
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_d0dut"]
+script = ExtResource("9_rl4c7")
+nivel = 61
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_rqm45"]
+script = ExtResource("9_rl4c7")
+nivel = 69
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_1h7wt"]
+script = ExtResource("9_rl4c7")
+nivel = 75
+moveID = 778
+
+[resource]
+script = ExtResource("10_8trxg")
+id = 489
+baseHP = 80
+baseAttack = 80
+baseDefense = 80
+baseSpeed = 80
+baseSpAttack = 80
+baseSpDefense = 80
+types = Array[int]([12, 12])
+catchRate = 30
+expYield = 240
+evYieldHP = 1
+genderRatio = 255
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([2, 6])
+abilities = Array[int]([93, 0, 0])
+categoryName = "Sea Drifter"
+speciesName = "Phione"
+cryID = ExtResource("3_p5qa3")
+natDexNum = 489
+height = 0.4
+weight = 3.1
+description = "When the water warms, they inflate the
+flotation sac on their heads and drift
+languidly on the sea in packs.
+It always returns to where it was born."
+bodyColor = 1
+frontNormal = ExtResource("6_6o0ho")
+frontShiny = ExtResource("7_ow2vf")
+backNormal = ExtResource("1_qon2s")
+backShiny = ExtResource("2_qlrxh")
+icon = ExtResource("8_vmn1c")
+frontPicYOffset = 12
+backPicYOffset = 9
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_rl4c7")]([SubResource("Resource_270t6"), SubResource("Resource_mhxcb"), SubResource("Resource_0xxm2"), SubResource("Resource_jfbsb"), SubResource("Resource_4xbxw"), SubResource("Resource_6j04l"), SubResource("Resource_75vxq"), SubResource("Resource_ujrhk"), SubResource("Resource_d0dut"), SubResource("Resource_rqm45"), SubResource("Resource_1h7wt")])
+isMythical = true
+isFrontierBanned = true

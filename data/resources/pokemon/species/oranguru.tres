@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://vch8f523a26t"]
+
+[ext_resource type="Texture2D" uid="uid://d3435spmd4kf2" path="res://graphics/pokemon/oranguru/back.png" id="1_yhew8"]
+[ext_resource type="Texture2D" uid="uid://bglnbxweknft3" path="res://graphics/pokemon/oranguru/back_shiny.png" id="2_0ycni"]
+[ext_resource type="AudioStream" uid="uid://7jkh1xxm5pun" path="res://sfx/se/cries/oranguru.wav" id="3_4i7mx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gwlht"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mp821"]
+[ext_resource type="Texture2D" uid="uid://bng5c0csc64bb" path="res://graphics/pokemon/oranguru/front.png" id="6_xx7ju"]
+[ext_resource type="Texture2D" uid="uid://dafedlcvtdr0b" path="res://graphics/pokemon/oranguru/front_shiny.png" id="7_4bsqf"]
+[ext_resource type="Texture2D" uid="uid://xip8qix3lp00" path="res://graphics/pokemon/oranguru/icon.png" id="8_i7ys4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wyi4b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g16pr"]
+
+[sub_resource type="Resource" id="Resource_c75w1"]
+script = ExtResource("9_wyi4b")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_8fuc1"]
+script = ExtResource("9_wyi4b")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_fvfx0"]
+script = ExtResource("9_wyi4b")
+nivel = 5
+moveID = 495
+
+[sub_resource type="Resource" id="Resource_tlu8d"]
+script = ExtResource("9_wyi4b")
+nivel = 10
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_8lw0a"]
+script = ExtResource("9_wyi4b")
+nivel = 15
+moveID = 500
+
+[sub_resource type="Resource" id="Resource_f3tqk"]
+script = ExtResource("9_wyi4b")
+nivel = 20
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_h313m"]
+script = ExtResource("9_wyi4b")
+nivel = 25
+moveID = 511
+
+[sub_resource type="Resource" id="Resource_wjvhp"]
+script = ExtResource("9_wyi4b")
+nivel = 30
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_w8og8"]
+script = ExtResource("9_wyi4b")
+nivel = 35
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_v4gj5"]
+script = ExtResource("9_wyi4b")
+nivel = 40
+moveID = 433
+
+[sub_resource type="Resource" id="Resource_mscmk"]
+script = ExtResource("9_wyi4b")
+nivel = 45
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_8mtog"]
+script = ExtResource("9_wyi4b")
+nivel = 50
+moveID = 652
+
+[sub_resource type="Resource" id="Resource_t32ir"]
+script = ExtResource("9_wyi4b")
+nivel = 55
+moveID = 492
+
+[sub_resource type="Resource" id="Resource_gt85q"]
+script = ExtResource("9_wyi4b")
+nivel = 60
+moveID = 248
+
+[resource]
+script = ExtResource("10_g16pr")
+id = 765
+baseHP = 90
+baseAttack = 60
+baseDefense = 80
+baseSpeed = 60
+baseSpAttack = 90
+baseSpDefense = 110
+types = Array[int]([1, 15])
+catchRate = 45
+expYield = 172
+evYieldSpDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([39, 140, 180])
+categoryName = "Sage"
+speciesName = "Oranguru"
+cryID = ExtResource("3_4i7mx")
+natDexNum = 765
+height = 1.5
+weight = 76.0
+description = "Deep in the jungle, high in the lofty
+canopy, this Pokémon abides. On rare
+occasions, it shows up at the beach to
+match wits with Slowking."
+bodyColor = 8
+frontNormal = ExtResource("6_xx7ju")
+frontShiny = ExtResource("7_4bsqf")
+backNormal = ExtResource("1_yhew8")
+backShiny = ExtResource("2_0ycni")
+icon = ExtResource("8_i7ys4")
+frontPicYOffset = 5
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_wyi4b")]([SubResource("Resource_c75w1"), SubResource("Resource_8fuc1"), SubResource("Resource_fvfx0"), SubResource("Resource_tlu8d"), SubResource("Resource_8lw0a"), SubResource("Resource_f3tqk"), SubResource("Resource_h313m"), SubResource("Resource_wjvhp"), SubResource("Resource_w8og8"), SubResource("Resource_v4gj5"), SubResource("Resource_mscmk"), SubResource("Resource_8mtog"), SubResource("Resource_t32ir"), SubResource("Resource_gt85q")])

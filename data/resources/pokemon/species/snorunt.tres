@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dccp7m4xaa8mx"]
+
+[ext_resource type="Texture2D" uid="uid://bc0bj71qpv5u7" path="res://graphics/pokemon/snorunt/back.png" id="1_nbtaa"]
+[ext_resource type="Texture2D" uid="uid://bmdlwdcb2o3ww" path="res://graphics/pokemon/snorunt/back_shiny.png" id="2_lfuqp"]
+[ext_resource type="AudioStream" uid="uid://bib1rc8cf4vgl" path="res://sfx/se/cries/snorunt.wav" id="3_ct8cl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xywqn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_q83ne"]
+[ext_resource type="Texture2D" uid="uid://deqpnmr0ims28" path="res://graphics/pokemon/snorunt/front.png" id="6_qw44m"]
+[ext_resource type="Texture2D" uid="uid://dop4k4eiebsoa" path="res://graphics/pokemon/snorunt/front_shiny.png" id="7_e6x2n"]
+[ext_resource type="Texture2D" uid="uid://2sy1l6ejgnpy" path="res://graphics/pokemon/snorunt/icon.png" id="8_1nunr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nvkxt"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6g30i"]
+
+[sub_resource type="Resource" id="Resource_3qitr"]
+script = ExtResource("4_xywqn")
+metodo = 1
+param = 42
+especieDestino = 362
+
+[sub_resource type="Resource" id="Resource_7dvm8"]
+script = ExtResource("4_xywqn")
+metodo = 3
+param = 220
+especieDestino = 478
+
+[sub_resource type="Resource" id="Resource_mm6tm"]
+script = ExtResource("9_nvkxt")
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_mp4bk"]
+script = ExtResource("9_nvkxt")
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_vo20v"]
+script = ExtResource("9_nvkxt")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_oj7qo"]
+script = ExtResource("9_nvkxt")
+nivel = 5
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_33ncv"]
+script = ExtResource("9_nvkxt")
+nivel = 10
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_6kge5"]
+script = ExtResource("9_nvkxt")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_7fqkn"]
+script = ExtResource("9_nvkxt")
+nivel = 20
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_wd6xo"]
+script = ExtResource("9_nvkxt")
+nivel = 25
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_l4fug"]
+script = ExtResource("9_nvkxt")
+nivel = 30
+moveID = 524
+
+[sub_resource type="Resource" id="Resource_luv6q"]
+script = ExtResource("9_nvkxt")
+nivel = 35
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_eomlk"]
+script = ExtResource("9_nvkxt")
+nivel = 40
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_rrcbl"]
+script = ExtResource("9_nvkxt")
+nivel = 45
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_qj733"]
+script = ExtResource("9_nvkxt")
+nivel = 50
+moveID = 311
+
+[sub_resource type="Resource" id="Resource_5qmu0"]
+script = ExtResource("9_nvkxt")
+nivel = 55
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_7oe5x"]
+script = ExtResource("9_nvkxt")
+nivel = 60
+moveID = 59
+
+[resource]
+script = ExtResource("10_6g30i")
+id = 361
+baseHP = 50
+baseAttack = 50
+baseDefense = 50
+baseSpeed = 50
+baseSpAttack = 50
+baseSpDefense = 50
+types = Array[int]([16, 16])
+catchRate = 190
+evYieldHP = 1
+itemRare = 458
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([6, 10])
+abilities = Array[int]([39, 115, 141])
+categoryName = "Snow Hat"
+speciesName = "Snorunt"
+cryID = ExtResource("3_ct8cl")
+natDexNum = 361
+height = 0.7
+weight = 16.8
+description = "They tend to move about in groups of
+around five Snorunt. In snowy regions,
+it is said that when they are seen late at
+night, snowfall will arrive by morning."
+bodyColor = 7
+frontNormal = ExtResource("6_qw44m")
+frontShiny = ExtResource("7_e6x2n")
+backNormal = ExtResource("1_nbtaa")
+backShiny = ExtResource("2_lfuqp")
+icon = ExtResource("8_1nunr")
+backPicYOffset = 10
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_nvkxt")]([SubResource("Resource_mm6tm"), SubResource("Resource_mp4bk"), SubResource("Resource_vo20v"), SubResource("Resource_oj7qo"), SubResource("Resource_33ncv"), SubResource("Resource_6kge5"), SubResource("Resource_7fqkn"), SubResource("Resource_wd6xo"), SubResource("Resource_l4fug"), SubResource("Resource_luv6q"), SubResource("Resource_eomlk"), SubResource("Resource_rrcbl"), SubResource("Resource_qj733"), SubResource("Resource_5qmu0"), SubResource("Resource_7oe5x")])
+evolutions = Array[ExtResource("4_xywqn")]([SubResource("Resource_3qitr"), SubResource("Resource_7dvm8")])

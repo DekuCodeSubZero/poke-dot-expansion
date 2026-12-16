@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsx46d2hevywi"]
+
+[ext_resource type="Texture2D" uid="uid://d0ji4bqql10ks" path="res://graphics/pokemon/iron_moth/back.png" id="1_6ha32"]
+[ext_resource type="Texture2D" uid="uid://c2hpfc2sglrtf" path="res://graphics/pokemon/iron_moth/back_shiny.png" id="2_1bmm3"]
+[ext_resource type="AudioStream" uid="uid://ulxrn0o7xmgv" path="res://sfx/se/cries/iron_moth.wav" id="3_r1iv8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ohp1u"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_p7tpe"]
+[ext_resource type="Texture2D" uid="uid://bwytiso5d6ptg" path="res://graphics/pokemon/iron_moth/front.png" id="6_uhdrq"]
+[ext_resource type="Texture2D" uid="uid://b8s71elwyf1jq" path="res://graphics/pokemon/iron_moth/front_shiny.png" id="7_bg5ar"]
+[ext_resource type="Texture2D" uid="uid://bcv26u0pief52" path="res://graphics/pokemon/iron_moth/icon.png" id="8_kagot"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_juck7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xqgoh"]
+
+[sub_resource type="Resource" id="Resource_g1fum"]
+script = ExtResource("9_juck7")
+moveID = 604
+
+[sub_resource type="Resource" id="Resource_rafwn"]
+script = ExtResource("9_juck7")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_gi0tu"]
+script = ExtResource("9_juck7")
+moveID = 18
+
+[sub_resource type="Resource" id="Resource_cdomr"]
+script = ExtResource("9_juck7")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_2mnpx"]
+script = ExtResource("9_juck7")
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_ehk6l"]
+script = ExtResource("9_juck7")
+nivel = 7
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_me0la"]
+script = ExtResource("9_juck7")
+nivel = 14
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_gemdc"]
+script = ExtResource("9_juck7")
+nivel = 21
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_dr3ie"]
+script = ExtResource("9_juck7")
+nivel = 28
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_m2xno"]
+script = ExtResource("9_juck7")
+nivel = 35
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_pyhth"]
+script = ExtResource("9_juck7")
+nivel = 42
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_fyq58"]
+script = ExtResource("9_juck7")
+nivel = 49
+moveID = 482
+
+[sub_resource type="Resource" id="Resource_aixnu"]
+script = ExtResource("9_juck7")
+nivel = 56
+moveID = 552
+
+[sub_resource type="Resource" id="Resource_8r4vb"]
+script = ExtResource("9_juck7")
+nivel = 63
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_0do4j"]
+script = ExtResource("9_juck7")
+nivel = 70
+moveID = 234
+
+[sub_resource type="Resource" id="Resource_dc4w2"]
+script = ExtResource("9_juck7")
+nivel = 77
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_54h4y"]
+script = ExtResource("9_juck7")
+nivel = 84
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_k5m4l"]
+script = ExtResource("9_juck7")
+nivel = 91
+moveID = 315
+
+[resource]
+script = ExtResource("10_xqgoh")
+id = 1386
+baseHP = 80
+baseAttack = 70
+baseDefense = 60
+baseSpeed = 110
+baseSpAttack = 140
+baseSpDefense = 110
+types = Array[int]([11, 4])
+catchRate = 30
+expYield = 285
+evYieldSpAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([282, 0, 0])
+categoryName = "Paradox"
+speciesName = "Iron Moth"
+cryID = ExtResource("3_r1iv8")
+natDexNum = 1386
+height = 1.2
+weight = 36.0
+description = "No records exist of this species
+being caught. Data is lacking, but
+the Pokémon's traits match up with an
+object described in an old book."
+bodyColor = 8
+frontNormal = ExtResource("6_uhdrq")
+frontShiny = ExtResource("7_bg5ar")
+backNormal = ExtResource("1_6ha32")
+backShiny = ExtResource("2_1bmm3")
+icon = ExtResource("8_kagot")
+frontPicYOffset = 5
+backPicYOffset = 3
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_juck7")]([SubResource("Resource_g1fum"), SubResource("Resource_rafwn"), SubResource("Resource_gi0tu"), SubResource("Resource_cdomr"), SubResource("Resource_2mnpx"), SubResource("Resource_ehk6l"), SubResource("Resource_me0la"), SubResource("Resource_gemdc"), SubResource("Resource_dr3ie"), SubResource("Resource_m2xno"), SubResource("Resource_pyhth"), SubResource("Resource_fyq58"), SubResource("Resource_aixnu"), SubResource("Resource_8r4vb"), SubResource("Resource_0do4j"), SubResource("Resource_dc4w2"), SubResource("Resource_54h4y"), SubResource("Resource_k5m4l")])
+isParadox = true

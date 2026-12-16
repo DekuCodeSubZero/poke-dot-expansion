@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://w747hsvqkei0"]
+
+[ext_resource type="Texture2D" uid="uid://bgmp4jwt8ri3k" path="res://graphics/pokemon/riolu/back.png" id="1_ghxje"]
+[ext_resource type="Texture2D" uid="uid://d0nysxt7pnasc" path="res://graphics/pokemon/riolu/back_shiny.png" id="2_rjayv"]
+[ext_resource type="AudioStream" uid="uid://bnopucpd6ml3w" path="res://sfx/se/cries/riolu.wav" id="3_wr51c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2lbb4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jw3v2"]
+[ext_resource type="Texture2D" uid="uid://cbb5o0qjr74rh" path="res://graphics/pokemon/riolu/front.png" id="6_2wnsl"]
+[ext_resource type="Texture2D" uid="uid://c7hg20uttyliy" path="res://graphics/pokemon/riolu/front_shiny.png" id="7_fkk5q"]
+[ext_resource type="Texture2D" uid="uid://bh3q5xyfg3cu0" path="res://graphics/pokemon/riolu/icon.png" id="8_g6bm1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pxlx3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3cnp4"]
+
+[sub_resource type="Resource" id="Resource_fujxj"]
+script = ExtResource("4_2lbb4")
+metodo = 1
+especieDestino = 448
+
+[sub_resource type="Resource" id="Resource_2rlcp"]
+script = ExtResource("9_pxlx3")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_isb88"]
+script = ExtResource("9_pxlx3")
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_okswe"]
+script = ExtResource("9_pxlx3")
+nivel = 4
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_rpm7d"]
+script = ExtResource("9_pxlx3")
+nivel = 8
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_nu817"]
+script = ExtResource("9_pxlx3")
+nivel = 12
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_hkx3y"]
+script = ExtResource("9_pxlx3")
+nivel = 16
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_bpeao"]
+script = ExtResource("9_pxlx3")
+nivel = 20
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_vqu3o"]
+script = ExtResource("9_pxlx3")
+nivel = 24
+moveID = 410
+
+[sub_resource type="Resource" id="Resource_ol734"]
+script = ExtResource("9_pxlx3")
+nivel = 28
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_74102"]
+script = ExtResource("9_pxlx3")
+nivel = 32
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_xlxrr"]
+script = ExtResource("9_pxlx3")
+nivel = 36
+moveID = 395
+
+[sub_resource type="Resource" id="Resource_p7w60"]
+script = ExtResource("9_pxlx3")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_rn7b2"]
+script = ExtResource("9_pxlx3")
+nivel = 44
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_60hno"]
+script = ExtResource("9_pxlx3")
+nivel = 48
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_jox8m"]
+script = ExtResource("9_pxlx3")
+nivel = 52
+moveID = 515
+
+[sub_resource type="Resource" id="Resource_ltk3b"]
+script = ExtResource("9_pxlx3")
+nivel = 56
+moveID = 179
+
+[resource]
+script = ExtResource("10_3cnp4")
+id = 447
+baseHP = 40
+baseAttack = 70
+baseDefense = 40
+baseSpeed = 60
+baseSpAttack = 35
+baseSpDefense = 40
+types = Array[int]([2, 2])
+catchRate = 75
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 25
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([80, 39, 158])
+categoryName = "Emanation"
+speciesName = "Riolu"
+cryID = ExtResource("3_wr51c")
+natDexNum = 447
+height = 0.7
+weight = 20.2
+description = "It can discern the physical and emotional
+states of people, Pokémon, and other
+natural things from the shape of their
+aura waves."
+bodyColor = 1
+frontNormal = ExtResource("6_2wnsl")
+frontShiny = ExtResource("7_fkk5q")
+backNormal = ExtResource("1_ghxje")
+backShiny = ExtResource("2_rjayv")
+icon = ExtResource("8_g6bm1")
+frontPicYOffset = 10
+backPicYOffset = 8
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_pxlx3")]([SubResource("Resource_2rlcp"), SubResource("Resource_isb88"), SubResource("Resource_okswe"), SubResource("Resource_rpm7d"), SubResource("Resource_nu817"), SubResource("Resource_hkx3y"), SubResource("Resource_bpeao"), SubResource("Resource_vqu3o"), SubResource("Resource_ol734"), SubResource("Resource_74102"), SubResource("Resource_xlxrr"), SubResource("Resource_p7w60"), SubResource("Resource_rn7b2"), SubResource("Resource_60hno"), SubResource("Resource_jox8m"), SubResource("Resource_ltk3b")])
+evolutions = Array[ExtResource("4_2lbb4")]([SubResource("Resource_fujxj")])

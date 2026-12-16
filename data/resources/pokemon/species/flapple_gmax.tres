@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ffifn3kfpunc"]
+
+[ext_resource type="Texture2D" uid="uid://w706ct151f7h" path="res://graphics/pokemon/flapple/gmax/back.png" id="1_ksx48"]
+[ext_resource type="Texture2D" uid="uid://bobmsr7etalyn" path="res://graphics/pokemon/flapple/gmax/back_shiny.png" id="2_wgaep"]
+[ext_resource type="AudioStream" uid="uid://b6rb5pgaw4jj4" path="res://sfx/se/cries/flapple.wav" id="3_011hl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_c534k"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cjmfh"]
+[ext_resource type="Texture2D" uid="uid://bvo635q2q4jw6" path="res://graphics/pokemon/flapple/gmax/front.png" id="6_0f3m8"]
+[ext_resource type="Texture2D" uid="uid://bey5aey2oucoa" path="res://graphics/pokemon/flapple/gmax/front_shiny.png" id="7_46tx1"]
+[ext_resource type="Texture2D" uid="uid://cn70i27ldw2ub" path="res://graphics/pokemon/flapple/gmax/icon.png" id="8_676xj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_53jsn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ffswi"]
+
+[sub_resource type="Resource" id="Resource_8kmnk"]
+script = ExtResource("5_cjmfh")
+metodo = 20
+especieDestino = 1510
+
+[sub_resource type="Resource" id="Resource_s3hul"]
+script = ExtResource("5_cjmfh")
+metodo = 5
+especieDestino = 841
+
+[sub_resource type="Resource" id="Resource_yo5ra"]
+script = ExtResource("5_cjmfh")
+metodo = 7
+especieDestino = 841
+
+[sub_resource type="Resource" id="Resource_1x81i"]
+script = ExtResource("9_53jsn")
+nivel = 0
+moveID = 17
+
+[sub_resource type="Resource" id="Resource_l430c"]
+script = ExtResource("9_53jsn")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_mtvu4"]
+script = ExtResource("9_53jsn")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_cdqjc"]
+script = ExtResource("9_53jsn")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_s5ede"]
+script = ExtResource("9_53jsn")
+moveID = 278
+
+[sub_resource type="Resource" id="Resource_e2ofe"]
+script = ExtResource("9_53jsn")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_w5sf2"]
+script = ExtResource("9_53jsn")
+nivel = 4
+moveID = 491
+
+[sub_resource type="Resource" id="Resource_chxlj"]
+script = ExtResource("9_53jsn")
+nivel = 8
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_4fsq7"]
+script = ExtResource("9_53jsn")
+nivel = 12
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_ye07n"]
+script = ExtResource("9_53jsn")
+nivel = 16
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_joxab"]
+script = ExtResource("9_53jsn")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_iptux"]
+script = ExtResource("9_53jsn")
+nivel = 24
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_tuc77"]
+script = ExtResource("9_53jsn")
+nivel = 28
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_c0hxu"]
+script = ExtResource("9_53jsn")
+nivel = 32
+moveID = 716
+
+[sub_resource type="Resource" id="Resource_4y76a"]
+script = ExtResource("9_53jsn")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_62tx6"]
+script = ExtResource("9_53jsn")
+nivel = 40
+moveID = 19
+
+[sub_resource type="Resource" id="Resource_h85yk"]
+script = ExtResource("9_53jsn")
+nivel = 44
+moveID = 407
+
+[resource]
+script = ExtResource("10_ffswi")
+id = 1510
+baseHP = 70
+baseAttack = 110
+baseDefense = 80
+baseSpeed = 70
+baseSpAttack = 95
+baseSpDefense = 60
+types = Array[int]([13, 17])
+catchRate = 45
+expYield = 170
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([7, 14])
+abilities = Array[int]([247, 82, 55])
+categoryName = "Apple Wing"
+speciesName = "Flapple"
+cryID = ExtResource("3_011hl")
+natDexNum = 841
+height = 24.0
+description = "Under the influence of Gigantamax
+energy, it produces much more sweet
+nectar, and its shape has changed
+to resemble a giant apple."
+bodyColor = 3
+frontNormal = ExtResource("6_0f3m8")
+frontShiny = ExtResource("7_46tx1")
+backNormal = ExtResource("1_ksx48")
+backShiny = ExtResource("2_wgaep")
+icon = ExtResource("8_676xj")
+frontPicYOffset = 3
+backPicYOffset = 2
+levelUpLearnset = Array[ExtResource("9_53jsn")]([SubResource("Resource_1x81i"), SubResource("Resource_l430c"), SubResource("Resource_mtvu4"), SubResource("Resource_cdqjc"), SubResource("Resource_s5ede"), SubResource("Resource_e2ofe"), SubResource("Resource_w5sf2"), SubResource("Resource_chxlj"), SubResource("Resource_4fsq7"), SubResource("Resource_ye07n"), SubResource("Resource_joxab"), SubResource("Resource_iptux"), SubResource("Resource_tuc77"), SubResource("Resource_c0hxu"), SubResource("Resource_4y76a"), SubResource("Resource_62tx6"), SubResource("Resource_h85yk")])
+formSpeciesIDTable = Array[int]([841, 1510])
+formChangeTable = Array[ExtResource("5_cjmfh")]([SubResource("Resource_8kmnk"), SubResource("Resource_s3hul"), SubResource("Resource_yo5ra")])
+isGigantamax = true

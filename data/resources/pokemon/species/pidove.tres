@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bv17dls3me2dw"]
+
+[ext_resource type="Texture2D" uid="uid://vp1d4qwl7735" path="res://graphics/pokemon/pidove/back.png" id="1_tvk75"]
+[ext_resource type="Texture2D" uid="uid://c2c5hmsgpwcxj" path="res://graphics/pokemon/pidove/back_shiny.png" id="2_uax8g"]
+[ext_resource type="AudioStream" uid="uid://xacuaw0he67d" path="res://sfx/se/cries/pidove.wav" id="3_aj5el"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w6jcn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_lgoon"]
+[ext_resource type="Texture2D" uid="uid://b7qqp0dp27ayy" path="res://graphics/pokemon/pidove/front.png" id="6_6dp55"]
+[ext_resource type="Texture2D" uid="uid://bcoa7w8fsuvyf" path="res://graphics/pokemon/pidove/front_shiny.png" id="7_vvfxm"]
+[ext_resource type="Texture2D" uid="uid://bl7w4ulda1exn" path="res://graphics/pokemon/pidove/icon.png" id="8_8fl3r"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1004o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_15t22"]
+
+[sub_resource type="Resource" id="Resource_ed66c"]
+script = ExtResource("4_w6jcn")
+metodo = 1
+param = 21
+especieDestino = 520
+
+[sub_resource type="Resource" id="Resource_085e8"]
+script = ExtResource("9_1004o")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_h2l0x"]
+script = ExtResource("9_1004o")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_fu25t"]
+script = ExtResource("9_1004o")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_657y6"]
+script = ExtResource("9_1004o")
+nivel = 8
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_44epj"]
+script = ExtResource("9_1004o")
+nivel = 12
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_v0sja"]
+script = ExtResource("9_1004o")
+nivel = 16
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_2on2g"]
+script = ExtResource("9_1004o")
+nivel = 20
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_n4wl6"]
+script = ExtResource("9_1004o")
+nivel = 24
+moveID = 297
+
+[sub_resource type="Resource" id="Resource_57h0s"]
+script = ExtResource("9_1004o")
+nivel = 28
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_g667m"]
+script = ExtResource("9_1004o")
+nivel = 32
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_4kvxk"]
+script = ExtResource("9_1004o")
+nivel = 36
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_u32kk"]
+script = ExtResource("9_1004o")
+nivel = 40
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_u5ar4"]
+script = ExtResource("9_1004o")
+nivel = 44
+moveID = 143
+
+[resource]
+script = ExtResource("10_15t22")
+id = 519
+baseHP = 50
+baseAttack = 55
+baseDefense = 50
+baseSpeed = 43
+baseSpAttack = 36
+baseSpDefense = 30
+types = Array[int]([1, 3])
+expYield = 53
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([145, 105, 79])
+categoryName = "Tiny Pigeon"
+speciesName = "Pidove"
+cryID = ExtResource("3_aj5el")
+natDexNum = 519
+height = 0.3
+weight = 2.1
+description = "This very forgetful Pokémon will wait for
+a new order from its Trainer even though
+it already has one. Flocks often gather
+in parks and plazas."
+bodyColor = 7
+frontNormal = ExtResource("6_6dp55")
+frontShiny = ExtResource("7_vvfxm")
+backNormal = ExtResource("1_tvk75")
+backShiny = ExtResource("2_uax8g")
+icon = ExtResource("8_8fl3r")
+frontPicYOffset = 12
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_1004o")]([SubResource("Resource_085e8"), SubResource("Resource_h2l0x"), SubResource("Resource_fu25t"), SubResource("Resource_657y6"), SubResource("Resource_44epj"), SubResource("Resource_v0sja"), SubResource("Resource_2on2g"), SubResource("Resource_n4wl6"), SubResource("Resource_57h0s"), SubResource("Resource_g667m"), SubResource("Resource_4kvxk"), SubResource("Resource_u32kk"), SubResource("Resource_u5ar4")])
+evolutions = Array[ExtResource("4_w6jcn")]([SubResource("Resource_ed66c")])

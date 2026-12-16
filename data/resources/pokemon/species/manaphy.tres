@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://brobiuwrbfqtt"]
+
+[ext_resource type="Texture2D" uid="uid://bxwbia07b4n8r" path="res://graphics/pokemon/manaphy/back.png" id="1_4c4nd"]
+[ext_resource type="Texture2D" uid="uid://k33sbathknyu" path="res://graphics/pokemon/manaphy/back_shiny.png" id="2_vr1h0"]
+[ext_resource type="AudioStream" uid="uid://bhebblm843fe3" path="res://sfx/se/cries/manaphy.wav" id="3_ehsf3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o8vx6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vkqw3"]
+[ext_resource type="Texture2D" uid="uid://s3di0512u4qe" path="res://graphics/pokemon/manaphy/front.png" id="6_i7xu7"]
+[ext_resource type="Texture2D" uid="uid://b7orl1eclpbsm" path="res://graphics/pokemon/manaphy/front_shiny.png" id="7_87kc8"]
+[ext_resource type="Texture2D" uid="uid://spiw7a13xs7b" path="res://graphics/pokemon/manaphy/icon.png" id="8_vvbgu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w2aus"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qmthp"]
+
+[sub_resource type="Resource" id="Resource_gdl5m"]
+script = ExtResource("9_w2aus")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_u0p4j"]
+script = ExtResource("9_w2aus")
+moveID = 294
+
+[sub_resource type="Resource" id="Resource_jul5p"]
+script = ExtResource("9_w2aus")
+moveID = 391
+
+[sub_resource type="Resource" id="Resource_7aymj"]
+script = ExtResource("9_w2aus")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_jh556"]
+script = ExtResource("9_w2aus")
+nivel = 16
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_l0qdf"]
+script = ExtResource("9_w2aus")
+nivel = 24
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_7p4iv"]
+script = ExtResource("9_w2aus")
+nivel = 31
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_ryleu"]
+script = ExtResource("9_w2aus")
+nivel = 39
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_5qo7n"]
+script = ExtResource("9_w2aus")
+nivel = 46
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_5njcj"]
+script = ExtResource("9_w2aus")
+nivel = 54
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_w5s3m"]
+script = ExtResource("9_w2aus")
+nivel = 61
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_v3uuj"]
+script = ExtResource("9_w2aus")
+nivel = 69
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_cru6g"]
+script = ExtResource("9_w2aus")
+nivel = 76
+moveID = 778
+
+[resource]
+script = ExtResource("10_qmthp")
+id = 490
+baseHP = 100
+baseAttack = 100
+baseDefense = 100
+baseSpeed = 100
+baseSpAttack = 100
+baseSpDefense = 100
+types = Array[int]([12, 12])
+catchRate = 3
+expYield = 300
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 10
+growthRate = 5
+eggGroups = Array[int]([2, 6])
+abilities = Array[int]([93, 0, 0])
+categoryName = "Seafaring"
+speciesName = "Manaphy"
+cryID = ExtResource("3_ehsf3")
+natDexNum = 490
+height = 0.3
+weight = 1.4
+description = "Water makes up 80% of its body.
+It starts its life with a wondrous power
+that permits it to bond with any kind
+of Pokémon."
+bodyColor = 1
+frontNormal = ExtResource("6_i7xu7")
+frontShiny = ExtResource("7_87kc8")
+backNormal = ExtResource("1_4c4nd")
+backShiny = ExtResource("2_vr1h0")
+icon = ExtResource("8_vvbgu")
+frontPicYOffset = 13
+backPicYOffset = 10
+enemyMonElevation = 10
+levelUpLearnset = Array[ExtResource("9_w2aus")]([SubResource("Resource_gdl5m"), SubResource("Resource_u0p4j"), SubResource("Resource_jul5p"), SubResource("Resource_7aymj"), SubResource("Resource_jh556"), SubResource("Resource_l0qdf"), SubResource("Resource_7p4iv"), SubResource("Resource_ryleu"), SubResource("Resource_5qo7n"), SubResource("Resource_5njcj"), SubResource("Resource_w5s3m"), SubResource("Resource_v3uuj"), SubResource("Resource_cru6g")])
+isMythical = true
+isFrontierBanned = true

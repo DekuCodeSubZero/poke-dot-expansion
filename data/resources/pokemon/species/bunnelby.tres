@@ -1,0 +1,129 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bj4swwjm0fn13"]
+
+[ext_resource type="Texture2D" uid="uid://cibl8clap7g7k" path="res://graphics/pokemon/bunnelby/back.png" id="1_fb84x"]
+[ext_resource type="Texture2D" uid="uid://caqegh5ckm0d8" path="res://graphics/pokemon/bunnelby/back_shiny.png" id="2_urjxr"]
+[ext_resource type="AudioStream" uid="uid://bqgj86ur6eq7k" path="res://sfx/se/cries/bunnelby.wav" id="3_f1cey"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vdov5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tv6fm"]
+[ext_resource type="Texture2D" uid="uid://bv0pp4agwwwh0" path="res://graphics/pokemon/bunnelby/front.png" id="6_ibscq"]
+[ext_resource type="Texture2D" uid="uid://bicxi4xcj1tbq" path="res://graphics/pokemon/bunnelby/front_shiny.png" id="7_gshxb"]
+[ext_resource type="Texture2D" uid="uid://rqd11v1p05ai" path="res://graphics/pokemon/bunnelby/icon.png" id="8_bukt4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8td74"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_aa266"]
+
+[sub_resource type="Resource" id="Resource_86toi"]
+script = ExtResource("4_vdov5")
+metodo = 1
+param = 20
+especieDestino = 660
+
+[sub_resource type="Resource" id="Resource_xlh38"]
+script = ExtResource("9_8td74")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_q7f03"]
+script = ExtResource("9_8td74")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_iktdr"]
+script = ExtResource("9_8td74")
+nivel = 3
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_0bqq2"]
+script = ExtResource("9_8td74")
+nivel = 6
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_dsy23"]
+script = ExtResource("9_8td74")
+nivel = 9
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_3s825"]
+script = ExtResource("9_8td74")
+nivel = 12
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_oo4su"]
+script = ExtResource("9_8td74")
+nivel = 15
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_abson"]
+script = ExtResource("9_8td74")
+nivel = 18
+moveID = 24
+
+[sub_resource type="Resource" id="Resource_eu1kr"]
+script = ExtResource("9_8td74")
+nivel = 21
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_lxm1y"]
+script = ExtResource("9_8td74")
+nivel = 24
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_jqv0y"]
+script = ExtResource("9_8td74")
+nivel = 27
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_t2xvn"]
+script = ExtResource("9_8td74")
+nivel = 30
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_e6il8"]
+script = ExtResource("9_8td74")
+nivel = 33
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_5avlx"]
+script = ExtResource("9_8td74")
+nivel = 36
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_casrd"]
+script = ExtResource("9_8td74")
+nivel = 39
+moveID = 162
+
+[resource]
+script = ExtResource("10_aa266")
+id = 659
+baseHP = 38
+baseAttack = 36
+baseDefense = 38
+baseSpeed = 57
+baseSpAttack = 32
+baseSpDefense = 36
+types = Array[int]([1, 1])
+expYield = 47
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([53, 167, 37])
+categoryName = "Digging"
+speciesName = "Bunnelby"
+cryID = ExtResource("3_f1cey")
+natDexNum = 659
+height = 0.4
+weight = 5.0
+description = "It has ears like shovels. Digging holes
+strengthens its ears so much that they
+can sever thick roots effortlessly.
+Bunnelby dig the whole night through."
+bodyColor = 5
+frontNormal = ExtResource("6_ibscq")
+frontShiny = ExtResource("7_gshxb")
+backNormal = ExtResource("1_fb84x")
+backShiny = ExtResource("2_urjxr")
+icon = ExtResource("8_bukt4")
+frontPicYOffset = 5
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_8td74")]([SubResource("Resource_xlh38"), SubResource("Resource_q7f03"), SubResource("Resource_iktdr"), SubResource("Resource_0bqq2"), SubResource("Resource_dsy23"), SubResource("Resource_3s825"), SubResource("Resource_oo4su"), SubResource("Resource_abson"), SubResource("Resource_eu1kr"), SubResource("Resource_lxm1y"), SubResource("Resource_jqv0y"), SubResource("Resource_t2xvn"), SubResource("Resource_e6il8"), SubResource("Resource_5avlx"), SubResource("Resource_casrd")])
+evolutions = Array[ExtResource("4_vdov5")]([SubResource("Resource_86toi")])

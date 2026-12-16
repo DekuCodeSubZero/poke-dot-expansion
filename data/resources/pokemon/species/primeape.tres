@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dit14ctarob2n"]
+
+[ext_resource type="Texture2D" uid="uid://vptgs5n418kp" path="res://graphics/pokemon/primeape/back.png" id="1_khvyr"]
+[ext_resource type="Texture2D" uid="uid://bkdc5kribhgqm" path="res://graphics/pokemon/primeape/back_shiny.png" id="2_0qmd7"]
+[ext_resource type="AudioStream" uid="uid://gd0hsegf4c56" path="res://sfx/se/cries/primeape.wav" id="3_6pjpc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rk0g2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_57375"]
+[ext_resource type="Texture2D" uid="uid://c06qrwof5wp77" path="res://graphics/pokemon/primeape/front.png" id="6_2hoa1"]
+[ext_resource type="Texture2D" uid="uid://domb1fufn8gc7" path="res://graphics/pokemon/primeape/front_shiny.png" id="7_c6wdf"]
+[ext_resource type="Texture2D" uid="uid://c6kkxrtpvwt8w" path="res://graphics/pokemon/primeape/icon.png" id="8_jp3q1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_g440g"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x2hvc"]
+
+[sub_resource type="Resource" id="Resource_kgg4c"]
+script = ExtResource("4_rk0g2")
+metodo = 1
+especieDestino = 1370
+
+[sub_resource type="Resource" id="Resource_ko4uv"]
+script = ExtResource("9_g440g")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_yto2b"]
+script = ExtResource("9_g440g")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_h0ceb"]
+script = ExtResource("9_g440g")
+moveID = 374
+
+[sub_resource type="Resource" id="Resource_jnydm"]
+script = ExtResource("9_g440g")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_a3mav"]
+script = ExtResource("9_g440g")
+nivel = 5
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_hnkko"]
+script = ExtResource("9_g440g")
+nivel = 8
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_ub16d"]
+script = ExtResource("9_g440g")
+nivel = 15
+moveID = 69
+
+[sub_resource type="Resource" id="Resource_o2y0r"]
+script = ExtResource("9_g440g")
+nivel = 17
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_mee2e"]
+script = ExtResource("9_g440g")
+nivel = 22
+moveID = 238
+
+[sub_resource type="Resource" id="Resource_7jjvi"]
+script = ExtResource("9_g440g")
+nivel = 26
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_f8yx8"]
+script = ExtResource("9_g440g")
+nivel = 30
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_ykw0n"]
+script = ExtResource("9_g440g")
+nivel = 35
+moveID = 815
+
+[sub_resource type="Resource" id="Resource_m7b1t"]
+script = ExtResource("9_g440g")
+nivel = 39
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_fi2tk"]
+script = ExtResource("9_g440g")
+nivel = 44
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_epwgl"]
+script = ExtResource("9_g440g")
+nivel = 48
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_3tq2u"]
+script = ExtResource("9_g440g")
+nivel = 53
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_fi34d"]
+script = ExtResource("9_g440g")
+nivel = 57
+moveID = 515
+
+[resource]
+script = ExtResource("10_x2hvc")
+id = 57
+baseHP = 65
+baseAttack = 105
+baseDefense = 60
+baseSpeed = 95
+baseSpAttack = 60
+types = Array[int]([2, 2])
+catchRate = 75
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([72, 83, 128])
+categoryName = "Pig Monkey"
+speciesName = "Primeape"
+cryID = ExtResource("3_6pjpc")
+natDexNum = 57
+height = 1.0
+weight = 32.0
+description = "When it becomes furious, its blood
+circulation becomes more robust, and
+its muscles are made stronger. But it
+also becomes much less intelligent."
+bodyColor = 5
+frontNormal = ExtResource("6_2hoa1")
+frontShiny = ExtResource("7_c6wdf")
+backNormal = ExtResource("1_khvyr")
+backShiny = ExtResource("2_0qmd7")
+icon = ExtResource("8_jp3q1")
+levelUpLearnset = Array[ExtResource("9_g440g")]([SubResource("Resource_ko4uv"), SubResource("Resource_yto2b"), SubResource("Resource_h0ceb"), SubResource("Resource_jnydm"), SubResource("Resource_a3mav"), SubResource("Resource_hnkko"), SubResource("Resource_ub16d"), SubResource("Resource_o2y0r"), SubResource("Resource_mee2e"), SubResource("Resource_7jjvi"), SubResource("Resource_f8yx8"), SubResource("Resource_ykw0n"), SubResource("Resource_m7b1t"), SubResource("Resource_fi2tk"), SubResource("Resource_epwgl"), SubResource("Resource_3tq2u"), SubResource("Resource_fi34d")])
+evolutions = Array[ExtResource("4_rk0g2")]([SubResource("Resource_kgg4c")])

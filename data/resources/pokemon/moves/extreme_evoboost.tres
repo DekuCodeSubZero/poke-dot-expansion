@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dgoroocisvjrt"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_gneqr"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_6e5gh"]
+
+[sub_resource type="Resource" id="Resource_7djn2"]
+script = ExtResource("1_gneqr")
+moveEffect = 15
+stageAtk = 2
+stageDef = 2
+stageSpAtk = 2
+stageSpDef = 2
+stageSpeed = 2
+
+[resource]
+script = ExtResource("2_6e5gh")
+id = 869
+moveName = "Extreme Evoboost"
+description = "Eevee gets energy from its
+friends. Raises all stats."
+effect = 244
+type = 1
+category = 3
+accuracy = 0
+target = 5
+pp = 1
+ignoresProtect = true
+snatchAffected = true
+mirrorMoveBanned = true
+additionalEffects = Array[ExtResource("1_gneqr")]([SubResource("Resource_7djn2")])

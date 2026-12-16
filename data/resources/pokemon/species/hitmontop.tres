@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bfsymxf0703sm"]
+
+[ext_resource type="Texture2D" uid="uid://bfccpefietccu" path="res://graphics/pokemon/hitmontop/back.png" id="1_wgbm4"]
+[ext_resource type="Texture2D" uid="uid://cn2235pcpxkjk" path="res://graphics/pokemon/hitmontop/back_shiny.png" id="2_ul3j3"]
+[ext_resource type="AudioStream" uid="uid://kfw8lhumlxgv" path="res://sfx/se/cries/hitmontop.wav" id="3_7xbyw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1l82e"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uqsgj"]
+[ext_resource type="Texture2D" uid="uid://djl0y7f2tqp38" path="res://graphics/pokemon/hitmontop/front.png" id="6_bnqd1"]
+[ext_resource type="Texture2D" uid="uid://b0qctgtlwy1xv" path="res://graphics/pokemon/hitmontop/front_shiny.png" id="7_k6dtv"]
+[ext_resource type="Texture2D" uid="uid://cv3elo7pdfalo" path="res://graphics/pokemon/hitmontop/icon.png" id="8_nae03"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ha1dm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cqr6g"]
+
+[sub_resource type="Resource" id="Resource_4nkue"]
+script = ExtResource("9_ha1dm")
+nivel = 0
+moveID = 167
+
+[sub_resource type="Resource" id="Resource_ppa5t"]
+script = ExtResource("9_ha1dm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_eane6"]
+script = ExtResource("9_ha1dm")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_gveio"]
+script = ExtResource("9_ha1dm")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_7ui5q"]
+script = ExtResource("9_ha1dm")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_7n6g5"]
+script = ExtResource("9_ha1dm")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_atuj3"]
+script = ExtResource("9_ha1dm")
+nivel = 4
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_wla07"]
+script = ExtResource("9_ha1dm")
+nivel = 8
+moveID = 360
+
+[sub_resource type="Resource" id="Resource_gn47m"]
+script = ExtResource("9_ha1dm")
+nivel = 12
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_o8x8s"]
+script = ExtResource("9_ha1dm")
+nivel = 16
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_8lrik"]
+script = ExtResource("9_ha1dm")
+nivel = 21
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_nfrpp"]
+script = ExtResource("9_ha1dm")
+nivel = 21
+moveID = 501
+
+[sub_resource type="Resource" id="Resource_itiqf"]
+script = ExtResource("9_ha1dm")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_otkkq"]
+script = ExtResource("9_ha1dm")
+nivel = 28
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_pwx2g"]
+script = ExtResource("9_ha1dm")
+nivel = 32
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_3uhyp"]
+script = ExtResource("9_ha1dm")
+nivel = 36
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_p4vhs"]
+script = ExtResource("9_ha1dm")
+nivel = 40
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_y7nh5"]
+script = ExtResource("9_ha1dm")
+nivel = 44
+moveID = 283
+
+[resource]
+script = ExtResource("10_cqr6g")
+id = 237
+baseHP = 50
+baseAttack = 95
+baseDefense = 95
+baseSpeed = 70
+baseSpAttack = 35
+baseSpDefense = 110
+types = Array[int]([2, 2])
+catchRate = 45
+evYieldSpDefense = 2
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([22, 101, 80])
+categoryName = "Handstand"
+speciesName = "Hitmontop"
+cryID = ExtResource("3_7xbyw")
+natDexNum = 237
+height = 1.4
+weight = 48.0
+description = "Its technique of kicking while spinning is
+a remarkable mix of both offense and
+defense. Hitmontop travel faster
+spinning than they do walking."
+bodyColor = 5
+frontNormal = ExtResource("6_bnqd1")
+frontShiny = ExtResource("7_k6dtv")
+backNormal = ExtResource("1_wgbm4")
+backShiny = ExtResource("2_ul3j3")
+icon = ExtResource("8_nae03")
+levelUpLearnset = Array[ExtResource("9_ha1dm")]([SubResource("Resource_4nkue"), SubResource("Resource_ppa5t"), SubResource("Resource_eane6"), SubResource("Resource_gveio"), SubResource("Resource_7ui5q"), SubResource("Resource_7n6g5"), SubResource("Resource_atuj3"), SubResource("Resource_wla07"), SubResource("Resource_gn47m"), SubResource("Resource_o8x8s"), SubResource("Resource_8lrik"), SubResource("Resource_nfrpp"), SubResource("Resource_itiqf"), SubResource("Resource_otkkq"), SubResource("Resource_pwx2g"), SubResource("Resource_3uhyp"), SubResource("Resource_p4vhs"), SubResource("Resource_y7nh5")])

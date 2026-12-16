@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c0oie07w6u2pp"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_a4qiv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_fmyc6"]
+
+[sub_resource type="Resource" id="Resource_dgsq3"]
+script = ExtResource("1_a4qiv")
+moveEffect = 99
+
+[resource]
+script = ExtResource("2_fmyc6")
+id = 487
+moveName = "Soak"
+description = "Sprays water at the foe,
+changing it to a Water-type."
+effect = 182
+type = 12
+category = 3
+pp = 20
+zMoveValue = 17
+magicCoatAffected = true
+argType = 12
+additionalEffects = Array[ExtResource("1_a4qiv")]([SubResource("Resource_dgsq3")])

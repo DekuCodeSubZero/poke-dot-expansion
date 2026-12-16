@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://crwt38t4d88vj"]
+
+[ext_resource type="Texture2D" uid="uid://b8p7t6ft4g0q4" path="res://graphics/pokemon/comfey/back.png" id="1_rr7e8"]
+[ext_resource type="Texture2D" uid="uid://df8c3f3vo1gsb" path="res://graphics/pokemon/comfey/back_shiny.png" id="2_178g5"]
+[ext_resource type="AudioStream" uid="uid://kx0t1p3rbj7c" path="res://sfx/se/cries/comfey.wav" id="3_h8gl8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w0o8h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l2ncp"]
+[ext_resource type="Texture2D" uid="uid://cjvgt714w5trq" path="res://graphics/pokemon/comfey/front.png" id="6_7hxsb"]
+[ext_resource type="Texture2D" uid="uid://bf5egemtwdgsx" path="res://graphics/pokemon/comfey/front_shiny.png" id="7_6fu2d"]
+[ext_resource type="Texture2D" uid="uid://ckmfayrplwl6s" path="res://graphics/pokemon/comfey/icon.png" id="8_04r7c"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_goysq"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_de7ai"]
+
+[sub_resource type="Resource" id="Resource_ududy"]
+script = ExtResource("9_goysq")
+moveID = 35
+
+[sub_resource type="Resource" id="Resource_admmu"]
+script = ExtResource("9_goysq")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_bdf5e"]
+script = ExtResource("9_goysq")
+nivel = 3
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_6o8fd"]
+script = ExtResource("9_goysq")
+nivel = 6
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_yqip6"]
+script = ExtResource("9_goysq")
+nivel = 9
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_8l8gn"]
+script = ExtResource("9_goysq")
+nivel = 12
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_o0vxg"]
+script = ExtResource("9_goysq")
+nivel = 15
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_nyyqf"]
+script = ExtResource("9_goysq")
+nivel = 18
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_fy5uk"]
+script = ExtResource("9_goysq")
+nivel = 21
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_hgt8r"]
+script = ExtResource("9_goysq")
+nivel = 24
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_ph3el"]
+script = ExtResource("9_goysq")
+nivel = 27
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_rughc"]
+script = ExtResource("9_goysq")
+nivel = 30
+moveID = 629
+
+[sub_resource type="Resource" id="Resource_qdxcg"]
+script = ExtResource("9_goysq")
+nivel = 33
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_m661o"]
+script = ExtResource("9_goysq")
+nivel = 36
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_1e77f"]
+script = ExtResource("9_goysq")
+nivel = 39
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_67uv1"]
+script = ExtResource("9_goysq")
+nivel = 42
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_i6pok"]
+script = ExtResource("9_goysq")
+nivel = 45
+moveID = 80
+
+[sub_resource type="Resource" id="Resource_rcrwj"]
+script = ExtResource("9_goysq")
+nivel = 48
+moveID = 580
+
+[resource]
+script = ExtResource("10_de7ai")
+id = 764
+baseHP = 51
+baseAttack = 52
+baseDefense = 90
+baseSpeed = 100
+baseSpAttack = 82
+baseSpDefense = 110
+types = Array[int]([19, 19])
+catchRate = 60
+expYield = 170
+evYieldSpDefense = 2
+itemRare = 453
+genderRatio = 191
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([166, 205, 30])
+categoryName = "Posy Picker"
+speciesName = "Comfey"
+cryID = ExtResource("3_h8gl8")
+natDexNum = 764
+height = 0.1
+weight = 0.3
+description = "It attaches flowers to its nutritious
+vine. Baths prepared with the flowers
+from its vine have a relaxing effect, so
+this Pokémon is a hit with many people."
+bodyColor = 3
+frontNormal = ExtResource("6_7hxsb")
+frontShiny = ExtResource("7_6fu2d")
+backNormal = ExtResource("1_rr7e8")
+backShiny = ExtResource("2_178g5")
+icon = ExtResource("8_04r7c")
+frontPicYOffset = 9
+backPicYOffset = 11
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_goysq")]([SubResource("Resource_ududy"), SubResource("Resource_admmu"), SubResource("Resource_bdf5e"), SubResource("Resource_6o8fd"), SubResource("Resource_yqip6"), SubResource("Resource_8l8gn"), SubResource("Resource_o0vxg"), SubResource("Resource_nyyqf"), SubResource("Resource_fy5uk"), SubResource("Resource_hgt8r"), SubResource("Resource_ph3el"), SubResource("Resource_rughc"), SubResource("Resource_qdxcg"), SubResource("Resource_m661o"), SubResource("Resource_1e77f"), SubResource("Resource_67uv1"), SubResource("Resource_i6pok"), SubResource("Resource_rcrwj")])

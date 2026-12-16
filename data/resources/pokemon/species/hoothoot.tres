@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bf8akacd2ktti"]
+
+[ext_resource type="Texture2D" uid="uid://ckb2bqfxbw0bi" path="res://graphics/pokemon/hoothoot/back.png" id="1_wj7op"]
+[ext_resource type="Texture2D" uid="uid://d3li3ijpwmncb" path="res://graphics/pokemon/hoothoot/back_shiny.png" id="2_8fi82"]
+[ext_resource type="AudioStream" uid="uid://backsdwkc3g01" path="res://sfx/se/cries/hoothoot.wav" id="3_6m7cs"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tpmfp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3ew1r"]
+[ext_resource type="Texture2D" uid="uid://7of4npvad7pd" path="res://graphics/pokemon/hoothoot/front.png" id="6_plmww"]
+[ext_resource type="Texture2D" uid="uid://by834g5id8e4y" path="res://graphics/pokemon/hoothoot/front_shiny.png" id="7_k0mep"]
+[ext_resource type="Texture2D" uid="uid://0bhj7mo6nlma" path="res://graphics/pokemon/hoothoot/icon.png" id="8_ghpgj"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7djko"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_heode"]
+
+[sub_resource type="Resource" id="Resource_wc7i5"]
+script = ExtResource("4_tpmfp")
+metodo = 1
+param = 20
+especieDestino = 164
+
+[sub_resource type="Resource" id="Resource_wv56i"]
+script = ExtResource("9_7djko")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_dy8x1"]
+script = ExtResource("9_7djko")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_1nbqf"]
+script = ExtResource("9_7djko")
+nivel = 3
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_v23wr"]
+script = ExtResource("9_7djko")
+nivel = 6
+moveID = 497
+
+[sub_resource type="Resource" id="Resource_om1o0"]
+script = ExtResource("9_7djko")
+nivel = 9
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_q5aoh"]
+script = ExtResource("9_7djko")
+nivel = 12
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_w715m"]
+script = ExtResource("9_7djko")
+nivel = 15
+moveID = 432
+
+[sub_resource type="Resource" id="Resource_gr1xo"]
+script = ExtResource("9_7djko")
+nivel = 18
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_elfoc"]
+script = ExtResource("9_7djko")
+nivel = 21
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_86e75"]
+script = ExtResource("9_7djko")
+nivel = 24
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_ucxp7"]
+script = ExtResource("9_7djko")
+nivel = 27
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_kgicu"]
+script = ExtResource("9_7djko")
+nivel = 30
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_joixb"]
+script = ExtResource("9_7djko")
+nivel = 33
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_mj0po"]
+script = ExtResource("9_7djko")
+nivel = 36
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_qsloe"]
+script = ExtResource("9_7djko")
+nivel = 39
+moveID = 138
+
+[resource]
+script = ExtResource("10_heode")
+id = 163
+baseHP = 60
+baseAttack = 30
+baseDefense = 30
+baseSpeed = 50
+baseSpAttack = 36
+baseSpDefense = 56
+types = Array[int]([1, 3])
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([15, 51, 110])
+categoryName = "Owl"
+speciesName = "Hoothoot"
+cryID = ExtResource("3_6m7cs")
+natDexNum = 163
+height = 0.7
+weight = 21.2
+description = "It has an internal organ that senses
+the earth's rotation. Using this special
+organ, a Hoothoot begins hooting at
+precisely the same time every day."
+bodyColor = 5
+frontNormal = ExtResource("6_plmww")
+frontShiny = ExtResource("7_k0mep")
+backNormal = ExtResource("1_wj7op")
+backShiny = ExtResource("2_8fi82")
+icon = ExtResource("8_ghpgj")
+levelUpLearnset = Array[ExtResource("9_7djko")]([SubResource("Resource_wv56i"), SubResource("Resource_dy8x1"), SubResource("Resource_1nbqf"), SubResource("Resource_v23wr"), SubResource("Resource_om1o0"), SubResource("Resource_q5aoh"), SubResource("Resource_w715m"), SubResource("Resource_gr1xo"), SubResource("Resource_elfoc"), SubResource("Resource_86e75"), SubResource("Resource_ucxp7"), SubResource("Resource_kgicu"), SubResource("Resource_joixb"), SubResource("Resource_mj0po"), SubResource("Resource_qsloe")])
+evolutions = Array[ExtResource("4_tpmfp")]([SubResource("Resource_wc7i5")])

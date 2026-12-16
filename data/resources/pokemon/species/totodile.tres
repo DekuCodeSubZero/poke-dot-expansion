@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4gbe8xnhndf6"]
+
+[ext_resource type="Texture2D" uid="uid://htujguth5lrq" path="res://graphics/pokemon/totodile/back.png" id="1_u4846"]
+[ext_resource type="Texture2D" uid="uid://dv55osbfk32oe" path="res://graphics/pokemon/totodile/back_shiny.png" id="2_nphco"]
+[ext_resource type="AudioStream" uid="uid://b1qvcss8jibjm" path="res://sfx/se/cries/totodile.wav" id="3_kdht8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pnoxm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o624f"]
+[ext_resource type="Texture2D" uid="uid://dd1wbq47ivesk" path="res://graphics/pokemon/totodile/front.png" id="6_nxrk8"]
+[ext_resource type="Texture2D" uid="uid://dwyala1jaotqt" path="res://graphics/pokemon/totodile/front_shiny.png" id="7_gdeop"]
+[ext_resource type="Texture2D" uid="uid://bn2g6orrf8kg4" path="res://graphics/pokemon/totodile/icon.png" id="8_hs8rm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_53ime"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_oo234"]
+
+[sub_resource type="Resource" id="Resource_voyrc"]
+script = ExtResource("4_pnoxm")
+metodo = 1
+param = 18
+especieDestino = 159
+
+[sub_resource type="Resource" id="Resource_dsndo"]
+script = ExtResource("9_53ime")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_ueawb"]
+script = ExtResource("9_53ime")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_fxy57"]
+script = ExtResource("9_53ime")
+nivel = 6
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_uaprr"]
+script = ExtResource("9_53ime")
+nivel = 9
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_dmco8"]
+script = ExtResource("9_53ime")
+nivel = 13
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_1jnt7"]
+script = ExtResource("9_53ime")
+nivel = 19
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_47kbw"]
+script = ExtResource("9_53ime")
+nivel = 22
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_ndit1"]
+script = ExtResource("9_53ime")
+nivel = 27
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_73dwn"]
+script = ExtResource("9_53ime")
+nivel = 30
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_e3p2g"]
+script = ExtResource("9_53ime")
+nivel = 33
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_4cy33"]
+script = ExtResource("9_53ime")
+nivel = 37
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_l24om"]
+script = ExtResource("9_53ime")
+nivel = 41
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_37g52"]
+script = ExtResource("9_53ime")
+nivel = 45
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_ohr21"]
+script = ExtResource("9_53ime")
+nivel = 50
+moveID = 56
+
+[resource]
+script = ExtResource("10_oo234")
+id = 158
+baseHP = 50
+baseAttack = 65
+baseDefense = 64
+baseSpeed = 43
+baseSpAttack = 44
+baseSpDefense = 48
+types = Array[int]([12, 12])
+catchRate = 45
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([67, 0, 125])
+categoryName = "Big Jaw"
+speciesName = "Totodile"
+cryID = ExtResource("3_kdht8")
+natDexNum = 158
+height = 0.6
+weight = 9.5
+description = "Despite its small body, Totodile's jaws
+are very powerful. While it may think it is
+just playfully nipping, its bite has enough
+strength to cause serious injury."
+bodyColor = 1
+frontNormal = ExtResource("6_nxrk8")
+frontShiny = ExtResource("7_gdeop")
+backNormal = ExtResource("1_u4846")
+backShiny = ExtResource("2_nphco")
+icon = ExtResource("8_hs8rm")
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_53ime")]([SubResource("Resource_dsndo"), SubResource("Resource_ueawb"), SubResource("Resource_fxy57"), SubResource("Resource_uaprr"), SubResource("Resource_dmco8"), SubResource("Resource_1jnt7"), SubResource("Resource_47kbw"), SubResource("Resource_ndit1"), SubResource("Resource_73dwn"), SubResource("Resource_e3p2g"), SubResource("Resource_4cy33"), SubResource("Resource_l24om"), SubResource("Resource_37g52"), SubResource("Resource_ohr21")])
+evolutions = Array[ExtResource("4_pnoxm")]([SubResource("Resource_voyrc")])

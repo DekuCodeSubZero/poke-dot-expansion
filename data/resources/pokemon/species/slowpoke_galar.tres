@@ -1,0 +1,148 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://comba3vy4kou"]
+
+[ext_resource type="Texture2D" uid="uid://ch2w784c0i7aa" path="res://graphics/pokemon/slowpoke/galar/back.png" id="1_pfjj7"]
+[ext_resource type="Texture2D" uid="uid://ifhid23qpm67" path="res://graphics/pokemon/slowpoke/galar/back_shiny.png" id="2_507ux"]
+[ext_resource type="AudioStream" uid="uid://dxr8bmb2xby15" path="res://sfx/se/cries/slowpoke_galar.wav" id="3_vk2op"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_suxx6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8ys84"]
+[ext_resource type="Texture2D" uid="uid://gq6jxaf272jc" path="res://graphics/pokemon/slowpoke/galar/front.png" id="6_wqso7"]
+[ext_resource type="Texture2D" uid="uid://bcy2dju7wsn4q" path="res://graphics/pokemon/slowpoke/galar/front_shiny.png" id="7_f33pt"]
+[ext_resource type="Texture2D" uid="uid://chgvih8lq4y6i" path="res://graphics/pokemon/slowpoke/galar/icon.png" id="8_p5uia"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r4vvx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_umhnw"]
+
+[sub_resource type="Resource" id="Resource_5ad8m"]
+script = ExtResource("4_suxx6")
+metodo = 3
+param = 225
+especieDestino = 978
+
+[sub_resource type="Resource" id="Resource_3ulia"]
+script = ExtResource("4_suxx6")
+metodo = 3
+param = 226
+especieDestino = 985
+
+[sub_resource type="Resource" id="Resource_4a8lo"]
+script = ExtResource("9_r4vvx")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hxwx5"]
+script = ExtResource("9_r4vvx")
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_lgk8j"]
+script = ExtResource("9_r4vvx")
+nivel = 3
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_elncv"]
+script = ExtResource("9_r4vvx")
+nivel = 6
+moveID = 51
+
+[sub_resource type="Resource" id="Resource_exsys"]
+script = ExtResource("9_r4vvx")
+nivel = 9
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_30npc"]
+script = ExtResource("9_r4vvx")
+nivel = 12
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_nf24m"]
+script = ExtResource("9_r4vvx")
+nivel = 15
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_203vf"]
+script = ExtResource("9_r4vvx")
+nivel = 18
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_uas4m"]
+script = ExtResource("9_r4vvx")
+nivel = 21
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_vt1np"]
+script = ExtResource("9_r4vvx")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_3lyrj"]
+script = ExtResource("9_r4vvx")
+nivel = 27
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_y3bi3"]
+script = ExtResource("9_r4vvx")
+nivel = 30
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_pv06x"]
+script = ExtResource("9_r4vvx")
+nivel = 33
+moveID = 303
+
+[sub_resource type="Resource" id="Resource_08u7o"]
+script = ExtResource("9_r4vvx")
+nivel = 36
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_rnf0m"]
+script = ExtResource("9_r4vvx")
+nivel = 39
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_hychc"]
+script = ExtResource("9_r4vvx")
+nivel = 42
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_2bxey"]
+script = ExtResource("9_r4vvx")
+nivel = 45
+moveID = 505
+
+[resource]
+script = ExtResource("10_umhnw")
+id = 977
+baseHP = 90
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 15
+baseSpAttack = 40
+baseSpDefense = 40
+types = Array[int]([15, 15])
+catchRate = 190
+expYield = 63
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([82, 20, 144])
+categoryName = "Dopey"
+speciesName = "Slowpoke"
+cryID = ExtResource("3_vk2op")
+natDexNum = 79
+height = 1.2
+weight = 36.0
+description = "Although it is normally zoned out, its
+expression abruptly sharpens on occasion.
+The cause seems to lie in Slowpoke's diet,
+which also give their tails a spicy flavor."
+bodyColor = 9
+frontNormal = ExtResource("6_wqso7")
+frontShiny = ExtResource("7_f33pt")
+backNormal = ExtResource("1_pfjj7")
+backShiny = ExtResource("2_507ux")
+icon = ExtResource("8_p5uia")
+frontPicYOffset = 19
+backPicYOffset = 13
+levelUpLearnset = Array[ExtResource("9_r4vvx")]([SubResource("Resource_4a8lo"), SubResource("Resource_hxwx5"), SubResource("Resource_lgk8j"), SubResource("Resource_elncv"), SubResource("Resource_exsys"), SubResource("Resource_30npc"), SubResource("Resource_nf24m"), SubResource("Resource_203vf"), SubResource("Resource_uas4m"), SubResource("Resource_vt1np"), SubResource("Resource_3lyrj"), SubResource("Resource_y3bi3"), SubResource("Resource_pv06x"), SubResource("Resource_08u7o"), SubResource("Resource_rnf0m"), SubResource("Resource_hychc"), SubResource("Resource_2bxey")])
+evolutions = Array[ExtResource("4_suxx6")]([SubResource("Resource_5ad8m"), SubResource("Resource_3ulia")])
+formSpeciesIDTable = Array[int]([79, 977])
+isGalarianForm = true

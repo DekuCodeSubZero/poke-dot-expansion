@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdf6yfk5piqlt"]
+
+[ext_resource type="Texture2D" uid="uid://duukw8tekrfep" path="res://graphics/pokemon/simisear/back.png" id="1_bpam6"]
+[ext_resource type="Texture2D" uid="uid://cvsqsrubsgj5r" path="res://graphics/pokemon/simisear/back_shiny.png" id="2_hg8g3"]
+[ext_resource type="AudioStream" uid="uid://by0xit2re77fk" path="res://sfx/se/cries/simisear.wav" id="3_ubbj2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_onko5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8p1e5"]
+[ext_resource type="Texture2D" uid="uid://ciguojpr0ous5" path="res://graphics/pokemon/simisear/front.png" id="6_4jc4f"]
+[ext_resource type="Texture2D" uid="uid://bym441rihdu8r" path="res://graphics/pokemon/simisear/front_shiny.png" id="7_dgl01"]
+[ext_resource type="Texture2D" uid="uid://fxjhkof2pact" path="res://graphics/pokemon/simisear/icon.png" id="8_1ttb2"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1exph"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_i85pn"]
+
+[sub_resource type="Resource" id="Resource_ui50i"]
+script = ExtResource("9_1exph")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_jrebh"]
+script = ExtResource("9_1exph")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_erg02"]
+script = ExtResource("9_1exph")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_5jtiv"]
+script = ExtResource("9_1exph")
+moveID = 481
+
+[resource]
+script = ExtResource("10_i85pn")
+id = 514
+baseHP = 75
+baseAttack = 98
+baseDefense = 63
+baseSpeed = 101
+baseSpAttack = 98
+baseSpDefense = 63
+types = Array[int]([11, 11])
+catchRate = 75
+expYield = 174
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 0, 66])
+categoryName = "Ember"
+speciesName = "Simisear"
+cryID = ExtResource("3_ubbj2")
+natDexNum = 514
+height = 1.0
+weight = 28.0
+description = "It loves sweets because they become
+energy for the fire burning inside its
+body. It scatters embers from its head
+and tail to sear its opponents."
+frontNormal = ExtResource("6_4jc4f")
+frontShiny = ExtResource("7_dgl01")
+backNormal = ExtResource("1_bpam6")
+backShiny = ExtResource("2_hg8g3")
+icon = ExtResource("8_1ttb2")
+frontPicYOffset = 6
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_1exph")]([SubResource("Resource_ui50i"), SubResource("Resource_jrebh"), SubResource("Resource_erg02"), SubResource("Resource_5jtiv")])

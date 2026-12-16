@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://oprfdpw1qi15"]
+
+[ext_resource type="Texture2D" uid="uid://cbvnj0x0xsu32" path="res://graphics/pokemon/roselia/back.png" id="1_4kmt6"]
+[ext_resource type="Texture2D" uid="uid://dt1dvos7ycusf" path="res://graphics/pokemon/roselia/back_shiny.png" id="2_mb4n0"]
+[ext_resource type="AudioStream" uid="uid://ddpxjo3c5ty0h" path="res://sfx/se/cries/roselia.wav" id="3_t5jms"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7is0i"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_58nyj"]
+[ext_resource type="Texture2D" uid="uid://cyqjv6yu0a6ey" path="res://graphics/pokemon/roselia/front.png" id="6_giebp"]
+[ext_resource type="Texture2D" uid="uid://lwi2mjydexra" path="res://graphics/pokemon/roselia/front_shiny.png" id="7_562cy"]
+[ext_resource type="Texture2D" uid="uid://cd42t25g7tu27" path="res://graphics/pokemon/roselia/icon.png" id="8_1xcix"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_twk8f"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y22c7"]
+
+[sub_resource type="Resource" id="Resource_r47r0"]
+script = ExtResource("4_7is0i")
+metodo = 3
+param = 218
+especieDestino = 407
+
+[sub_resource type="Resource" id="Resource_c1h5c"]
+script = ExtResource("9_twk8f")
+nivel = 0
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_yfith"]
+script = ExtResource("9_twk8f")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_mw3e5"]
+script = ExtResource("9_twk8f")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_sxgpx"]
+script = ExtResource("9_twk8f")
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_4gsep"]
+script = ExtResource("9_twk8f")
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_jdnp8"]
+script = ExtResource("9_twk8f")
+moveID = 388
+
+[sub_resource type="Resource" id="Resource_qpye0"]
+script = ExtResource("9_twk8f")
+nivel = 5
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_emdkn"]
+script = ExtResource("9_twk8f")
+nivel = 10
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_x58of"]
+script = ExtResource("9_twk8f")
+nivel = 15
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_58qnn"]
+script = ExtResource("9_twk8f")
+nivel = 20
+moveID = 390
+
+[sub_resource type="Resource" id="Resource_hofhl"]
+script = ExtResource("9_twk8f")
+nivel = 25
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_1i4b0"]
+script = ExtResource("9_twk8f")
+nivel = 30
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_dimj0"]
+script = ExtResource("9_twk8f")
+nivel = 35
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_ysodl"]
+script = ExtResource("9_twk8f")
+nivel = 40
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_2lp2v"]
+script = ExtResource("9_twk8f")
+nivel = 45
+moveID = 572
+
+[sub_resource type="Resource" id="Resource_g73up"]
+script = ExtResource("9_twk8f")
+nivel = 50
+moveID = 312
+
+[sub_resource type="Resource" id="Resource_jsnyb"]
+script = ExtResource("9_twk8f")
+nivel = 55
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_7pg4i"]
+script = ExtResource("9_twk8f")
+nivel = 60
+moveID = 80
+
+[resource]
+script = ExtResource("10_y22c7")
+id = 315
+baseHP = 50
+baseAttack = 60
+baseDefense = 45
+baseSpeed = 65
+baseSpAttack = 100
+baseSpDefense = 80
+types = Array[int]([13, 4])
+catchRate = 150
+itemRare = 432
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([6, 7])
+abilities = Array[int]([30, 38, 102])
+categoryName = "Thorn"
+speciesName = "Roselia"
+cryID = ExtResource("3_t5jms")
+natDexNum = 315
+height = 0.3
+weight = 2.0
+description = "A Roselia that drinks nutritionally rich
+springwater blooms with lovely flowers.
+The fragrance of its flowers has the
+effect of making its foes careless."
+bodyColor = 3
+frontNormal = ExtResource("6_giebp")
+frontShiny = ExtResource("7_562cy")
+backNormal = ExtResource("1_4kmt6")
+backShiny = ExtResource("2_mb4n0")
+icon = ExtResource("8_1xcix")
+backPicYOffset = 8
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_twk8f")]([SubResource("Resource_c1h5c"), SubResource("Resource_yfith"), SubResource("Resource_mw3e5"), SubResource("Resource_sxgpx"), SubResource("Resource_4gsep"), SubResource("Resource_jdnp8"), SubResource("Resource_qpye0"), SubResource("Resource_emdkn"), SubResource("Resource_x58of"), SubResource("Resource_58qnn"), SubResource("Resource_hofhl"), SubResource("Resource_1i4b0"), SubResource("Resource_dimj0"), SubResource("Resource_ysodl"), SubResource("Resource_2lp2v"), SubResource("Resource_g73up"), SubResource("Resource_jsnyb"), SubResource("Resource_7pg4i")])
+evolutions = Array[ExtResource("4_7is0i")]([SubResource("Resource_r47r0")])

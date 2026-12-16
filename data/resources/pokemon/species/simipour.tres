@@ -1,0 +1,66 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cat5l1suyaqot"]
+
+[ext_resource type="Texture2D" uid="uid://dbh0xuv2ehrp4" path="res://graphics/pokemon/simipour/back.png" id="1_2f6pn"]
+[ext_resource type="Texture2D" uid="uid://feyus1jdydfd" path="res://graphics/pokemon/simipour/back_shiny.png" id="2_ua3sl"]
+[ext_resource type="AudioStream" uid="uid://dccvtk4hiqoxg" path="res://sfx/se/cries/simipour.wav" id="3_kij6r"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jtu5a"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_j22d5"]
+[ext_resource type="Texture2D" uid="uid://dwvuqd7643q73" path="res://graphics/pokemon/simipour/front.png" id="6_i046e"]
+[ext_resource type="Texture2D" uid="uid://cqxyilckfi1do" path="res://graphics/pokemon/simipour/front_shiny.png" id="7_w67s0"]
+[ext_resource type="Texture2D" uid="uid://7wcl10etdxat" path="res://graphics/pokemon/simipour/icon.png" id="8_ivccg"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pjlx7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_umrge"]
+
+[sub_resource type="Resource" id="Resource_5lc4b"]
+script = ExtResource("9_pjlx7")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_hcmbh"]
+script = ExtResource("9_pjlx7")
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_edb16"]
+script = ExtResource("9_pjlx7")
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_lfvhv"]
+script = ExtResource("9_pjlx7")
+moveID = 503
+
+[resource]
+script = ExtResource("10_umrge")
+id = 516
+baseHP = 75
+baseAttack = 98
+baseDefense = 63
+baseSpeed = 101
+baseSpAttack = 98
+baseSpDefense = 63
+types = Array[int]([12, 12])
+catchRate = 75
+expYield = 174
+evYieldSpeed = 2
+genderRatio = 31
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 0, 67])
+categoryName = "Geyser"
+speciesName = "Simipour"
+cryID = ExtResource("3_kij6r")
+natDexNum = 516
+height = 1.0
+weight = 29.0
+description = "It can shoot highly-pressurised water
+from its tail with enough power to
+break through a solid concrete wall.
+It prefers places with clean water."
+bodyColor = 1
+frontNormal = ExtResource("6_i046e")
+frontShiny = ExtResource("7_w67s0")
+backNormal = ExtResource("1_2f6pn")
+backShiny = ExtResource("2_ua3sl")
+icon = ExtResource("8_ivccg")
+frontPicYOffset = 6
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_pjlx7")]([SubResource("Resource_5lc4b"), SubResource("Resource_hcmbh"), SubResource("Resource_edb16"), SubResource("Resource_lfvhv")])

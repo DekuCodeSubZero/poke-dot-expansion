@@ -1,0 +1,74 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xa75ta3rdwo1"]
+
+[ext_resource type="Texture2D" uid="uid://bqt3v8gafhq4g" path="res://graphics/pokemon/dreepy/back.png" id="1_0dsmc"]
+[ext_resource type="Texture2D" uid="uid://beell5i3y7p2n" path="res://graphics/pokemon/dreepy/back_shiny.png" id="2_lm5r1"]
+[ext_resource type="AudioStream" uid="uid://0h4rgiuom03h" path="res://sfx/se/cries/dreepy.wav" id="3_u7pmg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i6og1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0gti8"]
+[ext_resource type="Texture2D" uid="uid://400eu71udfja" path="res://graphics/pokemon/dreepy/front.png" id="6_lvvha"]
+[ext_resource type="Texture2D" uid="uid://c3q1llb1hcmwt" path="res://graphics/pokemon/dreepy/front_shiny.png" id="7_lsnkk"]
+[ext_resource type="Texture2D" uid="uid://c1yaae45y40tp" path="res://graphics/pokemon/dreepy/icon.png" id="8_t688j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5dl6o"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_no4up"]
+
+[sub_resource type="Resource" id="Resource_r3ks0"]
+script = ExtResource("4_i6og1")
+metodo = 1
+param = 50
+especieDestino = 886
+
+[sub_resource type="Resource" id="Resource_uk33w"]
+script = ExtResource("9_5dl6o")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_276dk"]
+script = ExtResource("9_5dl6o")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_64rfn"]
+script = ExtResource("9_5dl6o")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_4cdod"]
+script = ExtResource("9_5dl6o")
+moveID = 611
+
+[resource]
+script = ExtResource("10_no4up")
+id = 885
+baseHP = 28
+baseAttack = 60
+baseDefense = 30
+baseSpeed = 82
+baseSpAttack = 40
+baseSpDefense = 30
+types = Array[int]([17, 8])
+catchRate = 45
+expYield = 54
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 40
+growthRate = 5
+eggGroups = Array[int]([11, 14])
+abilities = Array[int]([29, 151, 130])
+categoryName = "Lingering"
+speciesName = "Dreepy"
+cryID = ExtResource("3_u7pmg")
+natDexNum = 885
+height = 0.5
+weight = 2.0
+description = "After being reborn as a ghost Pokémon,
+Dreepy wanders the areas it used to
+inhabit back when it was alive in
+prehistoric seas."
+bodyColor = 3
+frontNormal = ExtResource("6_lvvha")
+frontShiny = ExtResource("7_lsnkk")
+backNormal = ExtResource("1_0dsmc")
+backShiny = ExtResource("2_lm5r1")
+icon = ExtResource("8_t688j")
+frontPicYOffset = 14
+backPicYOffset = 15
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_5dl6o")]([SubResource("Resource_uk33w"), SubResource("Resource_276dk"), SubResource("Resource_64rfn"), SubResource("Resource_4cdod")])
+evolutions = Array[ExtResource("4_i6og1")]([SubResource("Resource_r3ks0")])

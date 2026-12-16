@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hmfous2rru2p"]
+
+[ext_resource type="Texture2D" uid="uid://sgcry1tlty4j" path="res://graphics/pokemon/timburr/back.png" id="1_fvugy"]
+[ext_resource type="Texture2D" uid="uid://bny02biq6qkhg" path="res://graphics/pokemon/timburr/back_shiny.png" id="2_asd1o"]
+[ext_resource type="AudioStream" uid="uid://ce3r0erw8orqk" path="res://sfx/se/cries/timburr.wav" id="3_mo8kh"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1h6gx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fk6me"]
+[ext_resource type="Texture2D" uid="uid://bwo8sqob5rk4m" path="res://graphics/pokemon/timburr/front.png" id="6_60mn1"]
+[ext_resource type="Texture2D" uid="uid://bbbpddima0gwe" path="res://graphics/pokemon/timburr/front_shiny.png" id="7_kfq2j"]
+[ext_resource type="Texture2D" uid="uid://bqhhoip655nx1" path="res://graphics/pokemon/timburr/icon.png" id="8_woka3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_v2k5v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5lk50"]
+
+[sub_resource type="Resource" id="Resource_g3bq8"]
+script = ExtResource("4_1h6gx")
+metodo = 1
+param = 25
+especieDestino = 533
+
+[sub_resource type="Resource" id="Resource_8fj1v"]
+script = ExtResource("9_v2k5v")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_g0prd"]
+script = ExtResource("9_v2k5v")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_k4t1c"]
+script = ExtResource("9_v2k5v")
+nivel = 4
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_03jnk"]
+script = ExtResource("9_v2k5v")
+nivel = 8
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_cvf7e"]
+script = ExtResource("9_v2k5v")
+nivel = 12
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_n1ly0"]
+script = ExtResource("9_v2k5v")
+nivel = 16
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_frv0o"]
+script = ExtResource("9_v2k5v")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_ry5a0"]
+script = ExtResource("9_v2k5v")
+nivel = 24
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_v3dia"]
+script = ExtResource("9_v2k5v")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_mxorc"]
+script = ExtResource("9_v2k5v")
+nivel = 32
+moveID = 223
+
+[sub_resource type="Resource" id="Resource_ypktk"]
+script = ExtResource("9_v2k5v")
+nivel = 36
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_wgufr"]
+script = ExtResource("9_v2k5v")
+nivel = 40
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_nowfr"]
+script = ExtResource("9_v2k5v")
+nivel = 44
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_36qur"]
+script = ExtResource("9_v2k5v")
+nivel = 48
+moveID = 264
+
+[resource]
+script = ExtResource("10_5lk50")
+id = 532
+baseHP = 75
+baseAttack = 80
+baseDefense = 55
+baseSpeed = 35
+baseSpAttack = 25
+baseSpDefense = 35
+types = Array[int]([2, 2])
+catchRate = 180
+expYield = 61
+evYieldAttack = 1
+genderRatio = 63
+eggCycles = 20
+friendship = 70
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([62, 125, 89])
+categoryName = "Muscular"
+speciesName = "Timburr"
+cryID = ExtResource("3_mo8kh")
+natDexNum = 532
+height = 0.6
+weight = 12.5
+description = "These Pokémon appear at building
+sites and help out with construction.
+They always carry squared logs.
+As they grow, they carry bigger logs."
+bodyColor = 7
+frontNormal = ExtResource("6_60mn1")
+frontShiny = ExtResource("7_kfq2j")
+backNormal = ExtResource("1_fvugy")
+backShiny = ExtResource("2_asd1o")
+icon = ExtResource("8_woka3")
+frontPicYOffset = 12
+backPicYOffset = 15
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_v2k5v")]([SubResource("Resource_8fj1v"), SubResource("Resource_g0prd"), SubResource("Resource_k4t1c"), SubResource("Resource_03jnk"), SubResource("Resource_cvf7e"), SubResource("Resource_n1ly0"), SubResource("Resource_frv0o"), SubResource("Resource_ry5a0"), SubResource("Resource_v3dia"), SubResource("Resource_mxorc"), SubResource("Resource_ypktk"), SubResource("Resource_wgufr"), SubResource("Resource_nowfr"), SubResource("Resource_36qur")])
+evolutions = Array[ExtResource("4_1h6gx")]([SubResource("Resource_g3bq8")])

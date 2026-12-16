@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bhaydj5lkdulc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_l7ser"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ib287"]
+
+[sub_resource type="Resource" id="Resource_dm43b"]
+script = ExtResource("1_l7ser")
+moveEffect = 96
+
+[resource]
+script = ExtResource("2_ib287")
+id = 478
+moveName = "Magic Room"
+description = "Held items lose their
+effects for 5 turns."
+effect = 157
+type = 15
+category = 3
+accuracy = 0
+target = 9
+pp = 10
+zMoveValue = 20
+ignoresProtect = true
+additionalEffects = Array[ExtResource("1_l7ser")]([SubResource("Resource_dm43b")])

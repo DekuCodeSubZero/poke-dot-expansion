@@ -1,0 +1,77 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://0uijq05vau17"]
+
+[ext_resource type="Texture2D" uid="uid://cyelspgv0s7ta" path="res://graphics/pokemon/cosmoem/back.png" id="1_0bmh8"]
+[ext_resource type="Texture2D" uid="uid://3ivm23kenygf" path="res://graphics/pokemon/cosmoem/back_shiny.png" id="2_uo437"]
+[ext_resource type="AudioStream" uid="uid://deo761p1i6itc" path="res://sfx/se/cries/cosmoem.wav" id="3_2p55r"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jsgfx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_o73cm"]
+[ext_resource type="Texture2D" uid="uid://d2nr1tmd2v5wu" path="res://graphics/pokemon/cosmoem/front.png" id="6_7hhpa"]
+[ext_resource type="Texture2D" uid="uid://dvlvwa3mktna0" path="res://graphics/pokemon/cosmoem/front_shiny.png" id="7_wmf6b"]
+[ext_resource type="Texture2D" uid="uid://b40dx4kc2j4iv" path="res://graphics/pokemon/cosmoem/icon.png" id="8_77obx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wy4p7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2b21y"]
+
+[sub_resource type="Resource" id="Resource_t75sc"]
+script = ExtResource("4_jsgfx")
+metodo = 1
+param = 53
+especieDestino = 791
+
+[sub_resource type="Resource" id="Resource_a7m7r"]
+script = ExtResource("4_jsgfx")
+metodo = 1
+param = 53
+especieDestino = 792
+
+[sub_resource type="Resource" id="Resource_w1pw3"]
+script = ExtResource("9_wy4p7")
+nivel = 0
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_glvnl"]
+script = ExtResource("9_wy4p7")
+moveID = 100
+
+[resource]
+script = ExtResource("10_2b21y")
+id = 790
+baseHP = 43
+baseAttack = 29
+baseDefense = 131
+baseSpeed = 37
+baseSpAttack = 29
+baseSpDefense = 131
+types = Array[int]([15, 15])
+catchRate = 3
+expYield = 140
+evYieldDefense = 1
+evYieldSpDefense = 1
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([5, 0, 0])
+categoryName = "Protostar"
+speciesName = "Cosmoem"
+cryID = ExtResource("3_2p55r")
+natDexNum = 790
+height = 0.1
+weight = 999.9
+description = "Motionless as if dead, its body is faintly
+warm to the touch. There's something
+accumulating around the black core
+within its hard shell."
+bodyColor = 1
+frontNormal = ExtResource("6_7hhpa")
+frontShiny = ExtResource("7_wmf6b")
+backNormal = ExtResource("1_0bmh8")
+backShiny = ExtResource("2_uo437")
+icon = ExtResource("8_77obx")
+frontPicYOffset = 9
+backPicYOffset = 17
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_wy4p7")]([SubResource("Resource_w1pw3"), SubResource("Resource_glvnl")])
+evolutions = Array[ExtResource("4_jsgfx")]([SubResource("Resource_t75sc"), SubResource("Resource_a7m7r")])
+isRestrictedLegendary = true
+isFrontierBanned = true

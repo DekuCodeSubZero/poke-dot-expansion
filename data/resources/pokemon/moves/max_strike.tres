@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bnexsimuybuxc"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_5sg2l"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_ik1r6"]
+
+[sub_resource type="Resource" id="Resource_2ou48"]
+script = ExtResource("1_5sg2l")
+moveEffect = 16
+onSide = true
+stageSpeed = -1
+
+[resource]
+script = ExtResource("2_ik1r6")
+id = 884
+moveName = "Max Strike"
+description = "Normal Dynamax attack.
+Lowers foes' Speed."
+effect = 255
+type = 1
+power = 1
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_5sg2l")]([SubResource("Resource_2ou48")])

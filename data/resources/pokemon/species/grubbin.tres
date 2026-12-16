@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dh52qtpelk2cm"]
+
+[ext_resource type="Texture2D" uid="uid://iqvvn84yh65u" path="res://graphics/pokemon/grubbin/back.png" id="1_38dxl"]
+[ext_resource type="Texture2D" uid="uid://ckebhu62ll03e" path="res://graphics/pokemon/grubbin/back_shiny.png" id="2_aotqk"]
+[ext_resource type="AudioStream" uid="uid://kcwua6xy4e25" path="res://sfx/se/cries/grubbin.wav" id="3_2to7a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pk1f3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ns6lt"]
+[ext_resource type="Texture2D" uid="uid://dpnatcb8o3ury" path="res://graphics/pokemon/grubbin/front.png" id="6_oa2cp"]
+[ext_resource type="Texture2D" uid="uid://b7w8sym8a2k0d" path="res://graphics/pokemon/grubbin/front_shiny.png" id="7_750vb"]
+[ext_resource type="Texture2D" uid="uid://bmlqetf6n8me2" path="res://graphics/pokemon/grubbin/icon.png" id="8_b23oi"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2dv0w"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2j7nw"]
+
+[sub_resource type="Resource" id="Resource_or85m"]
+script = ExtResource("4_pk1f3")
+metodo = 1
+param = 20
+especieDestino = 737
+
+[sub_resource type="Resource" id="Resource_copgb"]
+script = ExtResource("9_2dv0w")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_6kbsp"]
+script = ExtResource("9_2dv0w")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_c3be0"]
+script = ExtResource("9_2dv0w")
+nivel = 5
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_3oi24"]
+script = ExtResource("9_2dv0w")
+nivel = 10
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_0phsl"]
+script = ExtResource("9_2dv0w")
+nivel = 15
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_1j6ea"]
+script = ExtResource("9_2dv0w")
+nivel = 21
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_egnap"]
+script = ExtResource("9_2dv0w")
+nivel = 25
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_l3wl1"]
+script = ExtResource("9_2dv0w")
+nivel = 30
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_ynkyv"]
+script = ExtResource("9_2dv0w")
+nivel = 35
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_cde0y"]
+script = ExtResource("9_2dv0w")
+nivel = 40
+moveID = 91
+
+[resource]
+script = ExtResource("10_2j7nw")
+id = 736
+baseHP = 47
+baseAttack = 62
+baseDefense = 45
+baseSpeed = 46
+baseSpAttack = 55
+baseSpDefense = 45
+types = Array[int]([7, 7])
+expYield = 60
+evYieldAttack = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([68, 0, 0])
+categoryName = "Larva"
+speciesName = "Grubbin"
+cryID = ExtResource("3_2to7a")
+natDexNum = 736
+height = 0.4
+weight = 4.4
+description = "They often gather near places frequented
+by electric Pokémon in order to avoid being
+attacked by bird Pokémon, though it
+normally lives underground."
+bodyColor = 7
+frontNormal = ExtResource("6_oa2cp")
+frontShiny = ExtResource("7_750vb")
+backNormal = ExtResource("1_38dxl")
+backShiny = ExtResource("2_aotqk")
+icon = ExtResource("8_b23oi")
+frontPicYOffset = 17
+backPicYOffset = 16
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_2dv0w")]([SubResource("Resource_copgb"), SubResource("Resource_6kbsp"), SubResource("Resource_c3be0"), SubResource("Resource_3oi24"), SubResource("Resource_0phsl"), SubResource("Resource_1j6ea"), SubResource("Resource_egnap"), SubResource("Resource_l3wl1"), SubResource("Resource_ynkyv"), SubResource("Resource_cde0y")])
+evolutions = Array[ExtResource("4_pk1f3")]([SubResource("Resource_or85m")])

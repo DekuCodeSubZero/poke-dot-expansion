@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bqrmf4shv11jd"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_ifdbw"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_m3lhv"]
+
+[sub_resource type="Resource" id="Resource_oraxv"]
+script = ExtResource("1_ifdbw")
+moveEffect = 8
+chance = 100
+
+[resource]
+script = ExtResource("2_m3lhv")
+id = 448
+moveName = "Chatter"
+description = "Attacks with a sound wave
+that causes confusion."
+type = 3
+category = 2
+power = 65
+pp = 20
+soundMove = true
+ignoresSubstitute = true
+mirrorMoveBanned = true
+mimicBanned = true
+metronomeBanned = true
+copycatBanned = true
+assistBanned = true
+sleepTalkBanned = true
+instructBanned = true
+sketchBanned = true
+additionalEffects = Array[ExtResource("1_ifdbw")]([SubResource("Resource_oraxv")])

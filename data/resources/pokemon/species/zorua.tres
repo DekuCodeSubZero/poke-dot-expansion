@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ln6qxyt1dpmk"]
+
+[ext_resource type="Texture2D" uid="uid://stkmhlngpvg8" path="res://graphics/pokemon/zorua/back.png" id="1_m3qr1"]
+[ext_resource type="Texture2D" uid="uid://e1uuiwa7m184" path="res://graphics/pokemon/zorua/back_shiny.png" id="2_47ml8"]
+[ext_resource type="AudioStream" uid="uid://cai1fwmbar1pu" path="res://sfx/se/cries/zorua.wav" id="3_6t44a"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3xvgu"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ydwec"]
+[ext_resource type="Texture2D" uid="uid://bepnxg7nv7tfb" path="res://graphics/pokemon/zorua/front.png" id="6_esivh"]
+[ext_resource type="Texture2D" uid="uid://bvg4hqumxfm3d" path="res://graphics/pokemon/zorua/front_shiny.png" id="7_r4ofh"]
+[ext_resource type="Texture2D" uid="uid://cpm7cb4u7e27r" path="res://graphics/pokemon/zorua/icon.png" id="8_gb6wr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_6s1g1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n27nr"]
+
+[sub_resource type="Resource" id="Resource_edyi1"]
+script = ExtResource("4_3xvgu")
+metodo = 1
+param = 30
+especieDestino = 571
+
+[sub_resource type="Resource" id="Resource_s6j71"]
+script = ExtResource("9_6s1g1")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_b7nxx"]
+script = ExtResource("9_6s1g1")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ggmef"]
+script = ExtResource("9_6s1g1")
+nivel = 4
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_4qbpy"]
+script = ExtResource("9_6s1g1")
+nivel = 8
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_sfppk"]
+script = ExtResource("9_6s1g1")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_onhsm"]
+script = ExtResource("9_6s1g1")
+nivel = 16
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_r4sfk"]
+script = ExtResource("9_6s1g1")
+nivel = 20
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_u2gux"]
+script = ExtResource("9_6s1g1")
+nivel = 24
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_nbeyu"]
+script = ExtResource("9_6s1g1")
+nivel = 28
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_a44wi"]
+script = ExtResource("9_6s1g1")
+nivel = 32
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_hxy3x"]
+script = ExtResource("9_6s1g1")
+nivel = 36
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_xrk08"]
+script = ExtResource("9_6s1g1")
+nivel = 40
+moveID = 539
+
+[sub_resource type="Resource" id="Resource_1unia"]
+script = ExtResource("9_6s1g1")
+nivel = 44
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_q6pal"]
+script = ExtResource("9_6s1g1")
+nivel = 48
+moveID = 492
+
+[resource]
+script = ExtResource("10_n27nr")
+id = 570
+baseHP = 40
+baseAttack = 65
+baseDefense = 40
+baseSpeed = 65
+baseSpAttack = 80
+baseSpDefense = 40
+types = Array[int]([18, 18])
+catchRate = 75
+expYield = 66
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 25
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([149, 0, 0])
+categoryName = "Tricky Fox"
+speciesName = "Zorua"
+cryID = ExtResource("3_6t44a")
+natDexNum = 570
+height = 0.7
+weight = 12.5
+description = "To protect themselves from danger, they
+hide their true identities by transforming
+into people and Pokémon. Apparently, it
+often transforms into a silent child."
+bodyColor = 7
+frontNormal = ExtResource("6_esivh")
+frontShiny = ExtResource("7_r4ofh")
+backNormal = ExtResource("1_m3qr1")
+backShiny = ExtResource("2_47ml8")
+icon = ExtResource("8_gb6wr")
+frontPicYOffset = 11
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_6s1g1")]([SubResource("Resource_s6j71"), SubResource("Resource_b7nxx"), SubResource("Resource_ggmef"), SubResource("Resource_4qbpy"), SubResource("Resource_sfppk"), SubResource("Resource_onhsm"), SubResource("Resource_r4sfk"), SubResource("Resource_u2gux"), SubResource("Resource_nbeyu"), SubResource("Resource_a44wi"), SubResource("Resource_hxy3x"), SubResource("Resource_xrk08"), SubResource("Resource_1unia"), SubResource("Resource_q6pal")])
+evolutions = Array[ExtResource("4_3xvgu")]([SubResource("Resource_edyi1")])
+formSpeciesIDTable = Array[int]([570, 1002])

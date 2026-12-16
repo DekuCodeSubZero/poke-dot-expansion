@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://d1bvkrba8cvjj"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_2oqjv"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hp3ec"]
+
+[sub_resource type="Resource" id="Resource_ner2t"]
+script = ExtResource("1_2oqjv")
+moveEffect = 168
+
+[resource]
+script = ExtResource("2_hp3ec")
+id = 921
+moveName = "G-Max Stonesurge"
+description = "G-Max Drednaw attack.
+Scatters sharp rocks."
+effect = 255
+type = 12
+power = 10
+accuracy = 0
+pp = 10
+additionalEffects = Array[ExtResource("1_2oqjv")]([SubResource("Resource_ner2t")])

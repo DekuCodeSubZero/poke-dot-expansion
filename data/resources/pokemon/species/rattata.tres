@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbd03bcad33p8"]
+
+[ext_resource type="Texture2D" uid="uid://dso6hcdol5euk" path="res://graphics/pokemon/rattata/back.png" id="1_mk1mk"]
+[ext_resource type="Texture2D" uid="uid://bai3ei3ci3hrw" path="res://graphics/pokemon/rattata/back_shiny.png" id="2_1hylb"]
+[ext_resource type="AudioStream" uid="uid://dt6elsdlf03nv" path="res://sfx/se/cries/rattata.wav" id="3_62bsm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_02r7x"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uvdd1"]
+[ext_resource type="Texture2D" uid="uid://cj0lx4d0glpi4" path="res://graphics/pokemon/rattata/front.png" id="6_v5flm"]
+[ext_resource type="Texture2D" uid="uid://buglh0l0gy56r" path="res://graphics/pokemon/rattata/front_shiny.png" id="7_5qbee"]
+[ext_resource type="Texture2D" uid="uid://bkjhvgyjwbc2q" path="res://graphics/pokemon/rattata/icon.png" id="8_ldihs"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_s1moe"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yjp77"]
+
+[sub_resource type="Resource" id="Resource_ouam0"]
+script = ExtResource("4_02r7x")
+metodo = 1
+param = 20
+especieDestino = 20
+
+[sub_resource type="Resource" id="Resource_tmt7d"]
+script = ExtResource("9_s1moe")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_64w5t"]
+script = ExtResource("9_s1moe")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_qplfe"]
+script = ExtResource("9_s1moe")
+nivel = 4
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_lkk1x"]
+script = ExtResource("9_s1moe")
+nivel = 7
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_05ywc"]
+script = ExtResource("9_s1moe")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_6ua0u"]
+script = ExtResource("9_s1moe")
+nivel = 13
+moveID = 636
+
+[sub_resource type="Resource" id="Resource_q07oe"]
+script = ExtResource("9_s1moe")
+nivel = 16
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_dchmn"]
+script = ExtResource("9_s1moe")
+nivel = 19
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_48wga"]
+script = ExtResource("9_s1moe")
+nivel = 22
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_aagyk"]
+script = ExtResource("9_s1moe")
+nivel = 25
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_8rwhl"]
+script = ExtResource("9_s1moe")
+nivel = 28
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_01a2g"]
+script = ExtResource("9_s1moe")
+nivel = 31
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_um4cm"]
+script = ExtResource("9_s1moe")
+nivel = 34
+moveID = 283
+
+[resource]
+script = ExtResource("10_yjp77")
+id = 19
+baseHP = 30
+baseAttack = 56
+baseDefense = 35
+baseSpeed = 72
+baseSpAttack = 25
+types = Array[int]([1, 1])
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([50, 62, 55])
+categoryName = "Mouse"
+speciesName = "Rattata"
+cryID = ExtResource("3_62bsm")
+natDexNum = 19
+height = 0.3
+weight = 3.5
+description = "A Rattata is cautious in the extreme.
+Even while it is asleep, it constantly
+moves its ears and listens for danger.
+It will make its nest anywhere."
+bodyColor = 6
+frontNormal = ExtResource("6_v5flm")
+frontShiny = ExtResource("7_5qbee")
+backNormal = ExtResource("1_mk1mk")
+backShiny = ExtResource("2_1hylb")
+icon = ExtResource("8_ldihs")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_s1moe")]([SubResource("Resource_tmt7d"), SubResource("Resource_64w5t"), SubResource("Resource_qplfe"), SubResource("Resource_lkk1x"), SubResource("Resource_05ywc"), SubResource("Resource_6ua0u"), SubResource("Resource_q07oe"), SubResource("Resource_dchmn"), SubResource("Resource_48wga"), SubResource("Resource_aagyk"), SubResource("Resource_8rwhl"), SubResource("Resource_01a2g"), SubResource("Resource_um4cm")])
+evolutions = Array[ExtResource("4_02r7x")]([SubResource("Resource_ouam0")])
+formSpeciesIDTable = Array[int]([19, 956])

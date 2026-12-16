@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bort16x4oefl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hobhs"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_38l1n"]
+
+[sub_resource type="Resource" id="Resource_ejxps"]
+script = ExtResource("1_hobhs")
+moveEffect = 16
+selfTarget = true
+stageDef = -1
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_38l1n")
+id = 766
+moveName = "Headlong Rush"
+description = "A full-body tackle. Lowers
+the user's defensive stats."
+type = 5
+power = 120
+makesContact = true
+punchingMove = true
+additionalEffects = Array[ExtResource("1_hobhs")]([SubResource("Resource_ejxps")])

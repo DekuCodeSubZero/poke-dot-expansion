@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bbp61f0apmtc7"]
+
+[ext_resource type="Texture2D" uid="uid://byamoj7dlel46" path="res://graphics/pokemon/nuzleaf/back.png" id="1_cxy2d"]
+[ext_resource type="Texture2D" uid="uid://4sw0urob3iwm" path="res://graphics/pokemon/nuzleaf/back_shiny.png" id="2_4jamg"]
+[ext_resource type="AudioStream" uid="uid://b4hqdxd5ji3wv" path="res://sfx/se/cries/nuzleaf.wav" id="3_skbnm"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d37wh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sswko"]
+[ext_resource type="Texture2D" uid="uid://tra8uy5lt613" path="res://graphics/pokemon/nuzleaf/front.png" id="6_e1p0h"]
+[ext_resource type="Texture2D" uid="uid://ct5kd5k8puv47" path="res://graphics/pokemon/nuzleaf/front_shiny.png" id="7_4dn3o"]
+[ext_resource type="Texture2D" uid="uid://dtsqp05dr8o7l" path="res://graphics/pokemon/nuzleaf/icon.png" id="8_ealfc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ckyq5"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_28oih"]
+
+[sub_resource type="Resource" id="Resource_fpfce"]
+script = ExtResource("4_d37wh")
+metodo = 3
+param = 214
+especieDestino = 275
+
+[sub_resource type="Resource" id="Resource_rw3c6"]
+script = ExtResource("9_ckyq5")
+nivel = 0
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_rt4to"]
+script = ExtResource("9_ckyq5")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_f5ro8"]
+script = ExtResource("9_ckyq5")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_blqvl"]
+script = ExtResource("9_ckyq5")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_uynmt"]
+script = ExtResource("9_ckyq5")
+moveID = 153
+
+[sub_resource type="Resource" id="Resource_5um16"]
+script = ExtResource("9_ckyq5")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_xsl6h"]
+script = ExtResource("9_ckyq5")
+moveID = 314
+
+[sub_resource type="Resource" id="Resource_abp5g"]
+script = ExtResource("9_ckyq5")
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_s7x10"]
+script = ExtResource("9_ckyq5")
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_lsv6d"]
+script = ExtResource("9_ckyq5")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_63eda"]
+script = ExtResource("9_ckyq5")
+nivel = 9
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_768js"]
+script = ExtResource("9_ckyq5")
+nivel = 12
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_4ul6m"]
+script = ExtResource("9_ckyq5")
+nivel = 18
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_db852"]
+script = ExtResource("9_ckyq5")
+nivel = 24
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_tg6ce"]
+script = ExtResource("9_ckyq5")
+nivel = 30
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_mb14n"]
+script = ExtResource("9_ckyq5")
+nivel = 36
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_npd4d"]
+script = ExtResource("9_ckyq5")
+nivel = 43
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_fngd8"]
+script = ExtResource("9_ckyq5")
+nivel = 50
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_xeic0"]
+script = ExtResource("9_ckyq5")
+nivel = 57
+moveID = 348
+
+[resource]
+script = ExtResource("10_28oih")
+id = 274
+baseHP = 70
+baseAttack = 70
+baseDefense = 40
+baseSpeed = 60
+baseSpAttack = 60
+baseSpDefense = 40
+types = Array[int]([13, 18])
+catchRate = 120
+evYieldAttack = 2
+itemRare = 480
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([5, 7])
+abilities = Array[int]([34, 48, 124])
+categoryName = "Wily"
+speciesName = "Nuzleaf"
+cryID = ExtResource("3_skbnm")
+natDexNum = 274
+height = 1.0
+weight = 28.0
+description = "A forest-dwelling Pokémon that is skilled
+at climbing trees. Its long and pointed
+nose is its weak point. It loses power if
+the nose is gripped."
+bodyColor = 5
+frontNormal = ExtResource("6_e1p0h")
+frontShiny = ExtResource("7_4dn3o")
+backNormal = ExtResource("1_cxy2d")
+backShiny = ExtResource("2_4jamg")
+icon = ExtResource("8_ealfc")
+levelUpLearnset = Array[ExtResource("9_ckyq5")]([SubResource("Resource_rw3c6"), SubResource("Resource_rt4to"), SubResource("Resource_f5ro8"), SubResource("Resource_blqvl"), SubResource("Resource_uynmt"), SubResource("Resource_5um16"), SubResource("Resource_xsl6h"), SubResource("Resource_abp5g"), SubResource("Resource_s7x10"), SubResource("Resource_lsv6d"), SubResource("Resource_63eda"), SubResource("Resource_768js"), SubResource("Resource_4ul6m"), SubResource("Resource_db852"), SubResource("Resource_tg6ce"), SubResource("Resource_mb14n"), SubResource("Resource_npd4d"), SubResource("Resource_fngd8"), SubResource("Resource_xeic0")])
+evolutions = Array[ExtResource("4_d37wh")]([SubResource("Resource_fpfce")])

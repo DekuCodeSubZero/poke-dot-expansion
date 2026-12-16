@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c2k8to1y2go22"]
+
+[ext_resource type="Texture2D" uid="uid://cu4efcrlh14on" path="res://graphics/pokemon/electivire/back.png" id="1_hw53l"]
+[ext_resource type="Texture2D" uid="uid://6ys082h6how1" path="res://graphics/pokemon/electivire/back_shiny.png" id="2_c28tb"]
+[ext_resource type="AudioStream" uid="uid://dxuromdt6e6or" path="res://sfx/se/cries/electivire.wav" id="3_vfu73"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vb0we"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d4mto"]
+[ext_resource type="Texture2D" uid="uid://bjft8xnlsjoo2" path="res://graphics/pokemon/electivire/front.png" id="6_xxv8a"]
+[ext_resource type="Texture2D" uid="uid://d0skvf1fa8n7q" path="res://graphics/pokemon/electivire/front_shiny.png" id="7_pjgsq"]
+[ext_resource type="Texture2D" uid="uid://c14as0n370psd" path="res://graphics/pokemon/electivire/icon.png" id="8_5yw33"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ggd0a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wihem"]
+
+[sub_resource type="Resource" id="Resource_eq4ff"]
+script = ExtResource("9_ggd0a")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_0j0tq"]
+script = ExtResource("9_ggd0a")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_dgxlc"]
+script = ExtResource("9_ggd0a")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jg7gn"]
+script = ExtResource("9_ggd0a")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_ybg7w"]
+script = ExtResource("9_ggd0a")
+nivel = 12
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_ehgqb"]
+script = ExtResource("9_ggd0a")
+nivel = 16
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_st470"]
+script = ExtResource("9_ggd0a")
+nivel = 20
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_4cy1n"]
+script = ExtResource("9_ggd0a")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_r8b1f"]
+script = ExtResource("9_ggd0a")
+nivel = 28
+moveID = 9
+
+[sub_resource type="Resource" id="Resource_k5gr5"]
+script = ExtResource("9_ggd0a")
+nivel = 34
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_mm0ah"]
+script = ExtResource("9_ggd0a")
+nivel = 40
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_0fy3n"]
+script = ExtResource("9_ggd0a")
+nivel = 46
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_m5vsw"]
+script = ExtResource("9_ggd0a")
+nivel = 52
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_xsvtk"]
+script = ExtResource("9_ggd0a")
+nivel = 58
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_qahap"]
+script = ExtResource("9_ggd0a")
+nivel = 64
+moveID = 416
+
+[resource]
+script = ExtResource("10_wihem")
+id = 466
+baseHP = 75
+baseAttack = 123
+baseDefense = 67
+baseSpeed = 95
+baseSpAttack = 95
+baseSpDefense = 85
+types = Array[int]([14, 14])
+catchRate = 30
+expYield = 270
+evYieldAttack = 3
+itemRare = 230
+genderRatio = 63
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([78, 0, 72])
+categoryName = "Thunderbolt"
+speciesName = "Electivire"
+cryID = ExtResource("3_vfu73")
+natDexNum = 466
+height = 1.8
+weight = 138.6
+description = "When it gets excited, it thumps its chest.
+With every thud, thunder roars, electric
+sparks shower all around and blue sparks
+begin to crackle between its horns."
+bodyColor = 2
+frontNormal = ExtResource("6_xxv8a")
+frontShiny = ExtResource("7_pjgsq")
+backNormal = ExtResource("1_hw53l")
+backShiny = ExtResource("2_c28tb")
+icon = ExtResource("8_5yw33")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_ggd0a")]([SubResource("Resource_eq4ff"), SubResource("Resource_0j0tq"), SubResource("Resource_dgxlc"), SubResource("Resource_jg7gn"), SubResource("Resource_ybg7w"), SubResource("Resource_ehgqb"), SubResource("Resource_st470"), SubResource("Resource_4cy1n"), SubResource("Resource_r8b1f"), SubResource("Resource_k5gr5"), SubResource("Resource_mm0ah"), SubResource("Resource_0fy3n"), SubResource("Resource_m5vsw"), SubResource("Resource_xsvtk"), SubResource("Resource_qahap")])

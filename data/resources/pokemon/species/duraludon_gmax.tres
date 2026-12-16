@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bvjy48mxtdk27"]
+
+[ext_resource type="Texture2D" uid="uid://kqybtsq6r8rx" path="res://graphics/pokemon/duraludon/gmax/back.png" id="1_3tytq"]
+[ext_resource type="Texture2D" uid="uid://ctgd42rgaepxv" path="res://graphics/pokemon/duraludon/gmax/back_shiny.png" id="2_5ec0g"]
+[ext_resource type="AudioStream" uid="uid://dudd5pfifuoii" path="res://sfx/se/cries/duraludon.wav" id="3_wkjto"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qrf6o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xajd4"]
+[ext_resource type="Texture2D" uid="uid://dqolcht3x7pln" path="res://graphics/pokemon/duraludon/gmax/front.png" id="6_dg852"]
+[ext_resource type="Texture2D" uid="uid://cx5uwwjmmytmv" path="res://graphics/pokemon/duraludon/gmax/front_shiny.png" id="7_ypo4r"]
+[ext_resource type="Texture2D" uid="uid://barxan6tt7nom" path="res://graphics/pokemon/duraludon/gmax/icon.png" id="8_rau2n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_84ft4"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rsfy5"]
+
+[sub_resource type="Resource" id="Resource_jqc20"]
+script = ExtResource("5_xajd4")
+metodo = 20
+especieDestino = 1520
+
+[sub_resource type="Resource" id="Resource_ri5ho"]
+script = ExtResource("5_xajd4")
+metodo = 5
+especieDestino = 884
+
+[sub_resource type="Resource" id="Resource_am2s2"]
+script = ExtResource("5_xajd4")
+metodo = 7
+especieDestino = 884
+
+[sub_resource type="Resource" id="Resource_qw4tg"]
+script = ExtResource("9_84ft4")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_3kxe8"]
+script = ExtResource("9_84ft4")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_knr10"]
+script = ExtResource("9_84ft4")
+nivel = 6
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_1v2q8"]
+script = ExtResource("9_84ft4")
+nivel = 12
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_k4026"]
+script = ExtResource("9_84ft4")
+nivel = 18
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_rlyhp"]
+script = ExtResource("9_84ft4")
+nivel = 24
+moveID = 712
+
+[sub_resource type="Resource" id="Resource_sx07b"]
+script = ExtResource("9_84ft4")
+nivel = 30
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_g7heo"]
+script = ExtResource("9_84ft4")
+nivel = 36
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_drwth"]
+script = ExtResource("9_84ft4")
+nivel = 42
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_6f83w"]
+script = ExtResource("9_84ft4")
+nivel = 48
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_ime28"]
+script = ExtResource("9_84ft4")
+nivel = 54
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_rlsb1"]
+script = ExtResource("9_84ft4")
+nivel = 60
+moveID = 368
+
+[sub_resource type="Resource" id="Resource_rypjv"]
+script = ExtResource("9_84ft4")
+nivel = 66
+moveID = 63
+
+[resource]
+script = ExtResource("10_rsfy5")
+id = 1520
+baseHP = 70
+baseAttack = 95
+baseDefense = 115
+baseSpeed = 85
+baseSpAttack = 120
+baseSpDefense = 50
+types = Array[int]([9, 17])
+catchRate = 45
+expYield = 187
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 30
+growthRate = 0
+eggGroups = Array[int]([10, 14])
+abilities = Array[int]([135, 134, 242])
+categoryName = "Alloy"
+speciesName = "Duraludon"
+cryID = ExtResource("3_wkjto")
+natDexNum = 884
+height = 43.0
+description = "The hardness of its cells is
+exceptional, even among Steel types. It
+also has a body structure that's
+resistant to earthquakes."
+bodyColor = 8
+frontNormal = ExtResource("6_dg852")
+frontShiny = ExtResource("7_ypo4r")
+backNormal = ExtResource("1_3tytq")
+backShiny = ExtResource("2_5ec0g")
+icon = ExtResource("8_rau2n")
+levelUpLearnset = Array[ExtResource("9_84ft4")]([SubResource("Resource_qw4tg"), SubResource("Resource_3kxe8"), SubResource("Resource_knr10"), SubResource("Resource_1v2q8"), SubResource("Resource_k4026"), SubResource("Resource_rlyhp"), SubResource("Resource_sx07b"), SubResource("Resource_g7heo"), SubResource("Resource_drwth"), SubResource("Resource_6f83w"), SubResource("Resource_ime28"), SubResource("Resource_rlsb1"), SubResource("Resource_rypjv")])
+formSpeciesIDTable = Array[int]([884, 1520])
+formChangeTable = Array[ExtResource("5_xajd4")]([SubResource("Resource_jqc20"), SubResource("Resource_ri5ho"), SubResource("Resource_am2s2")])
+isGigantamax = true

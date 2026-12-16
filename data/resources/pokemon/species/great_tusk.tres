@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://epw0kxnehoop"]
+
+[ext_resource type="Texture2D" uid="uid://bmxnlxcc8vbq1" path="res://graphics/pokemon/great_tusk/back.png" id="1_fw01u"]
+[ext_resource type="Texture2D" uid="uid://i1wrh7ili7g7" path="res://graphics/pokemon/great_tusk/back_shiny.png" id="2_p4fti"]
+[ext_resource type="AudioStream" uid="uid://dsmukteb1ghhy" path="res://sfx/se/cries/great_tusk.wav" id="3_8hdbx"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4octw"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_nuy5x"]
+[ext_resource type="Texture2D" uid="uid://b7c7wghpgy5b2" path="res://graphics/pokemon/great_tusk/front.png" id="6_sismr"]
+[ext_resource type="Texture2D" uid="uid://2mlrhuyt0k43" path="res://graphics/pokemon/great_tusk/front_shiny.png" id="7_ghrqd"]
+[ext_resource type="Texture2D" uid="uid://m033ithev5ha" path="res://graphics/pokemon/great_tusk/icon.png" id="8_dmqme"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4ltad"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_h85nw"]
+
+[sub_resource type="Resource" id="Resource_vvsl4"]
+script = ExtResource("9_4ltad")
+moveID = 30
+
+[sub_resource type="Resource" id="Resource_d04hh"]
+script = ExtResource("9_4ltad")
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_oag0f"]
+script = ExtResource("9_4ltad")
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_7yuol"]
+script = ExtResource("9_4ltad")
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_2bu02"]
+script = ExtResource("9_4ltad")
+nivel = 7
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_0hn3v"]
+script = ExtResource("9_4ltad")
+nivel = 14
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_bfr4r"]
+script = ExtResource("9_4ltad")
+nivel = 21
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_6gbro"]
+script = ExtResource("9_4ltad")
+nivel = 28
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_jr4xw"]
+script = ExtResource("9_4ltad")
+nivel = 35
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_8ld84"]
+script = ExtResource("9_4ltad")
+nivel = 42
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_6q54m"]
+script = ExtResource("9_4ltad")
+nivel = 49
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_uvc87"]
+script = ExtResource("9_4ltad")
+nivel = 56
+moveID = 416
+
+[sub_resource type="Resource" id="Resource_ammfy"]
+script = ExtResource("9_4ltad")
+nivel = 63
+moveID = 370
+
+[sub_resource type="Resource" id="Resource_wk5ru"]
+script = ExtResource("9_4ltad")
+nivel = 70
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_vyhc5"]
+script = ExtResource("9_4ltad")
+nivel = 77
+moveID = 224
+
+[sub_resource type="Resource" id="Resource_sebqu"]
+script = ExtResource("9_4ltad")
+nivel = 84
+moveID = 457
+
+[sub_resource type="Resource" id="Resource_wud3c"]
+script = ExtResource("9_4ltad")
+nivel = 91
+moveID = 766
+
+[resource]
+script = ExtResource("10_h85nw")
+id = 1376
+baseHP = 115
+baseAttack = 131
+baseDefense = 131
+baseSpeed = 87
+baseSpAttack = 53
+baseSpDefense = 53
+types = Array[int]([5, 2])
+catchRate = 30
+expYield = 285
+evYieldAttack = 3
+itemRare = 764
+genderRatio = 255
+eggCycles = 50
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([281, 0, 0])
+categoryName = "Paradox"
+speciesName = "Great Tusk"
+cryID = ExtResource("3_8hdbx")
+natDexNum = 1376
+height = 2.2
+weight = 320.0
+description = "Sightings of this Pokémon have
+occurred in recent years. The name
+Great Tusk was taken from a creature
+listed in a certain book."
+bodyColor = 6
+frontNormal = ExtResource("6_sismr")
+frontShiny = ExtResource("7_ghrqd")
+backNormal = ExtResource("1_fw01u")
+backShiny = ExtResource("2_p4fti")
+icon = ExtResource("8_dmqme")
+backPicYOffset = 9
+levelUpLearnset = Array[ExtResource("9_4ltad")]([SubResource("Resource_vvsl4"), SubResource("Resource_d04hh"), SubResource("Resource_oag0f"), SubResource("Resource_7yuol"), SubResource("Resource_2bu02"), SubResource("Resource_0hn3v"), SubResource("Resource_bfr4r"), SubResource("Resource_6gbro"), SubResource("Resource_jr4xw"), SubResource("Resource_8ld84"), SubResource("Resource_6q54m"), SubResource("Resource_uvc87"), SubResource("Resource_ammfy"), SubResource("Resource_wk5ru"), SubResource("Resource_vyhc5"), SubResource("Resource_sebqu"), SubResource("Resource_wud3c")])
+isParadox = true

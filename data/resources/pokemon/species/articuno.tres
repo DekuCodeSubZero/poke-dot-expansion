@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmwm41qpft2so"]
+
+[ext_resource type="Texture2D" uid="uid://c5cmnq05rvqkh" path="res://graphics/pokemon/articuno/back.png" id="1_5cpo2"]
+[ext_resource type="Texture2D" uid="uid://c0i7whee78jly" path="res://graphics/pokemon/articuno/back_shiny.png" id="2_f5miq"]
+[ext_resource type="AudioStream" uid="uid://mj7wuv26f7qp" path="res://sfx/se/cries/articuno.wav" id="3_anlkg"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0l13o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_d4lcd"]
+[ext_resource type="Texture2D" uid="uid://bcrc52jwouk7f" path="res://graphics/pokemon/articuno/front.png" id="6_u4bpm"]
+[ext_resource type="Texture2D" uid="uid://dblrhadtgcc8x" path="res://graphics/pokemon/articuno/front_shiny.png" id="7_letqo"]
+[ext_resource type="Texture2D" uid="uid://uaed8gxx0rcd" path="res://graphics/pokemon/articuno/icon.png" id="8_ytjwy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4u1gy"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8iniy"]
+
+[sub_resource type="Resource" id="Resource_alpqv"]
+script = ExtResource("9_4u1gy")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_205o3"]
+script = ExtResource("9_4u1gy")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_ygb0a"]
+script = ExtResource("9_4u1gy")
+nivel = 5
+moveID = 181
+
+[sub_resource type="Resource" id="Resource_ayy1d"]
+script = ExtResource("9_4u1gy")
+nivel = 10
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_k11vd"]
+script = ExtResource("9_4u1gy")
+nivel = 15
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_d7ifv"]
+script = ExtResource("9_4u1gy")
+nivel = 20
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_evcyw"]
+script = ExtResource("9_4u1gy")
+nivel = 25
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_vgdn0"]
+script = ExtResource("9_4u1gy")
+nivel = 30
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_3itto"]
+script = ExtResource("9_4u1gy")
+nivel = 35
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_4h2vc"]
+script = ExtResource("9_4u1gy")
+nivel = 40
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_v67m1"]
+script = ExtResource("9_4u1gy")
+nivel = 45
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_gjupt"]
+script = ExtResource("9_4u1gy")
+nivel = 50
+moveID = 809
+
+[sub_resource type="Resource" id="Resource_kpdt6"]
+script = ExtResource("9_4u1gy")
+nivel = 55
+moveID = 542
+
+[sub_resource type="Resource" id="Resource_p1xpl"]
+script = ExtResource("9_4u1gy")
+nivel = 60
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_kdokl"]
+script = ExtResource("9_4u1gy")
+nivel = 65
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_naeyb"]
+script = ExtResource("9_4u1gy")
+nivel = 70
+moveID = 329
+
+[resource]
+script = ExtResource("10_8iniy")
+id = 144
+baseHP = 90
+baseAttack = 85
+baseDefense = 100
+baseSpeed = 85
+baseSpDefense = 125
+types = Array[int]([16, 3])
+catchRate = 3
+expYield = 290
+evYieldSpDefense = 3
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 81])
+categoryName = "Freeze"
+speciesName = "Articuno"
+cryID = ExtResource("3_anlkg")
+natDexNum = 144
+height = 1.7
+weight = 55.4
+description = "Articuno is a legendary bird Pokémon that
+can control ice. The flapping of its wings
+chills the air. As a result, it is said that
+when this Pokémon flies, snow will fall."
+bodyColor = 1
+frontNormal = ExtResource("6_u4bpm")
+frontShiny = ExtResource("7_letqo")
+backNormal = ExtResource("1_5cpo2")
+backShiny = ExtResource("2_f5miq")
+icon = ExtResource("8_ytjwy")
+levelUpLearnset = Array[ExtResource("9_4u1gy")]([SubResource("Resource_alpqv"), SubResource("Resource_205o3"), SubResource("Resource_ygb0a"), SubResource("Resource_ayy1d"), SubResource("Resource_k11vd"), SubResource("Resource_d7ifv"), SubResource("Resource_evcyw"), SubResource("Resource_vgdn0"), SubResource("Resource_3itto"), SubResource("Resource_4h2vc"), SubResource("Resource_v67m1"), SubResource("Resource_gjupt"), SubResource("Resource_kpdt6"), SubResource("Resource_p1xpl"), SubResource("Resource_kdokl"), SubResource("Resource_naeyb")])
+formSpeciesIDTable = Array[int]([144, 982])
+isSubLegendary = true

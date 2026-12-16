@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c1vq34ywblshy"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1d3s0"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_hq4iy"]
+
+[sub_resource type="Resource" id="Resource_i5sub"]
+script = ExtResource("1_1d3s0")
+moveEffect = 31
+
+[resource]
+script = ExtResource("2_hq4iy")
+id = 650
+moveName = "Core Enforcer"
+description = "Hits with a ray that
+nullifies the foe's Ability."
+type = 17
+category = 2
+power = 100
+target = 4
+pp = 10
+zMoveValue = 140
+additionalEffects = Array[ExtResource("1_1d3s0")]([SubResource("Resource_i5sub")])

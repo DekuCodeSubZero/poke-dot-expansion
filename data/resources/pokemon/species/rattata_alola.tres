@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddvh341jnoj1s"]
+
+[ext_resource type="Texture2D" uid="uid://bllnwi4p7sga6" path="res://graphics/pokemon/rattata/alola/back.png" id="1_e552p"]
+[ext_resource type="Texture2D" uid="uid://cvjl4ad1wj27e" path="res://graphics/pokemon/rattata/alola/back_shiny.png" id="2_2alep"]
+[ext_resource type="AudioStream" uid="uid://dt6elsdlf03nv" path="res://sfx/se/cries/rattata.wav" id="3_eagky"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4kyje"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0slnh"]
+[ext_resource type="Texture2D" uid="uid://ho5tx2b2cegk" path="res://graphics/pokemon/rattata/alola/front.png" id="6_emcss"]
+[ext_resource type="Texture2D" uid="uid://blumetgu152kd" path="res://graphics/pokemon/rattata/alola/front_shiny.png" id="7_u8b1y"]
+[ext_resource type="Texture2D" uid="uid://bmwje4ujd6ma1" path="res://graphics/pokemon/rattata/alola/icon.png" id="8_et0f3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_2pjb8"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hp6ax"]
+
+[sub_resource type="Resource" id="Resource_3mhch"]
+script = ExtResource("4_4kyje")
+metodo = 1
+param = 20
+especieDestino = 957
+
+[sub_resource type="Resource" id="Resource_73sun"]
+script = ExtResource("4_4kyje")
+especieDestino = 1476
+
+[sub_resource type="Resource" id="Resource_lylrx"]
+script = ExtResource("9_2pjb8")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_wjvko"]
+script = ExtResource("9_2pjb8")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_hjj1q"]
+script = ExtResource("9_2pjb8")
+nivel = 4
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_uy3pc"]
+script = ExtResource("9_2pjb8")
+nivel = 7
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_qu6bx"]
+script = ExtResource("9_2pjb8")
+nivel = 10
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_fytlt"]
+script = ExtResource("9_2pjb8")
+nivel = 13
+moveID = 228
+
+[sub_resource type="Resource" id="Resource_dv3yo"]
+script = ExtResource("9_2pjb8")
+nivel = 16
+moveID = 158
+
+[sub_resource type="Resource" id="Resource_5advw"]
+script = ExtResource("9_2pjb8")
+nivel = 19
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_sad3y"]
+script = ExtResource("9_2pjb8")
+nivel = 22
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_70co8"]
+script = ExtResource("9_2pjb8")
+nivel = 25
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_2st3j"]
+script = ExtResource("9_2pjb8")
+nivel = 28
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_7e1j0"]
+script = ExtResource("9_2pjb8")
+nivel = 31
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_4gu1s"]
+script = ExtResource("9_2pjb8")
+nivel = 34
+moveID = 283
+
+[resource]
+script = ExtResource("10_hp6ax")
+id = 956
+baseHP = 30
+baseAttack = 56
+baseDefense = 35
+baseSpeed = 72
+baseSpAttack = 25
+baseSpDefense = 35
+types = Array[int]([18, 1])
+expYield = 51
+evYieldSpeed = 1
+itemRare = 516
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([82, 55, 47])
+categoryName = "Mouse"
+speciesName = "Rattata"
+cryID = ExtResource("3_eagky")
+natDexNum = 19
+height = 0.3
+weight = 3.8
+description = "With its incisors, it gnaws through doors
+and infiltrates people's homes.
+Then, with a twitch of its whiskers,
+it steals whatever food it finds."
+bodyColor = 4
+frontNormal = ExtResource("6_emcss")
+frontShiny = ExtResource("7_u8b1y")
+backNormal = ExtResource("1_e552p")
+backShiny = ExtResource("2_2alep")
+icon = ExtResource("8_et0f3")
+frontPicYOffset = 11
+backPicYOffset = 7
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_2pjb8")]([SubResource("Resource_lylrx"), SubResource("Resource_wjvko"), SubResource("Resource_hjj1q"), SubResource("Resource_uy3pc"), SubResource("Resource_qu6bx"), SubResource("Resource_fytlt"), SubResource("Resource_dv3yo"), SubResource("Resource_5advw"), SubResource("Resource_sad3y"), SubResource("Resource_70co8"), SubResource("Resource_2st3j"), SubResource("Resource_7e1j0"), SubResource("Resource_4gu1s")])
+evolutions = Array[ExtResource("4_4kyje")]([SubResource("Resource_3mhch"), SubResource("Resource_73sun")])
+formSpeciesIDTable = Array[int]([19, 956])
+isAlolanForm = true

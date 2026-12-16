@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://t273w3n4l55"]
+
+[ext_resource type="Texture2D" uid="uid://dbf4r208gwdxw" path="res://graphics/pokemon/clawitzer/back.png" id="1_s7g8g"]
+[ext_resource type="Texture2D" uid="uid://sa0q6tdnvohd" path="res://graphics/pokemon/clawitzer/back_shiny.png" id="2_ryeuc"]
+[ext_resource type="AudioStream" uid="uid://cqb7yrh1bsq8t" path="res://sfx/se/cries/clawitzer.wav" id="3_ejbly"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rrnum"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x7mb0"]
+[ext_resource type="Texture2D" uid="uid://b3y06kvc3ol1t" path="res://graphics/pokemon/clawitzer/front.png" id="6_ua8t6"]
+[ext_resource type="Texture2D" uid="uid://moqhemt5tec2" path="res://graphics/pokemon/clawitzer/front_shiny.png" id="7_77r3v"]
+[ext_resource type="Texture2D" uid="uid://bt80ache56oue" path="res://graphics/pokemon/clawitzer/icon.png" id="8_gd1hf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xp3q2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_dg5mc"]
+
+[sub_resource type="Resource" id="Resource_bmws0"]
+script = ExtResource("9_xp3q2")
+moveID = 11
+
+[sub_resource type="Resource" id="Resource_6sb5p"]
+script = ExtResource("9_xp3q2")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xldjo"]
+script = ExtResource("9_xp3q2")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_k48r6"]
+script = ExtResource("9_xp3q2")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_djdpd"]
+script = ExtResource("9_xp3q2")
+moveID = 399
+
+[sub_resource type="Resource" id="Resource_gnk6c"]
+script = ExtResource("9_xp3q2")
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_rlxct"]
+script = ExtResource("9_xp3q2")
+moveID = 505
+
+[sub_resource type="Resource" id="Resource_oqhj6"]
+script = ExtResource("9_xp3q2")
+nivel = 15
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_d1056"]
+script = ExtResource("9_xp3q2")
+nivel = 20
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_g57ff"]
+script = ExtResource("9_xp3q2")
+nivel = 25
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_ebum5"]
+script = ExtResource("9_xp3q2")
+nivel = 30
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_36q43"]
+script = ExtResource("9_xp3q2")
+nivel = 35
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_rlq6l"]
+script = ExtResource("9_xp3q2")
+nivel = 42
+moveID = 396
+
+[sub_resource type="Resource" id="Resource_7ieu1"]
+script = ExtResource("9_xp3q2")
+nivel = 49
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_cxoqy"]
+script = ExtResource("9_xp3q2")
+nivel = 56
+moveID = 330
+
+[sub_resource type="Resource" id="Resource_4jcs6"]
+script = ExtResource("9_xp3q2")
+nivel = 63
+moveID = 152
+
+[resource]
+script = ExtResource("10_dg5mc")
+id = 693
+baseHP = 71
+baseAttack = 73
+baseDefense = 88
+baseSpeed = 59
+baseSpAttack = 120
+baseSpDefense = 89
+types = Array[int]([12, 12])
+catchRate = 55
+expYield = 100
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 5
+eggGroups = Array[int]([2, 9])
+abilities = Array[int]([178, 0, 0])
+categoryName = "Howitzer"
+speciesName = "Clawitzer"
+cryID = ExtResource("3_ejbly")
+natDexNum = 693
+height = 1.3
+weight = 35.3
+description = "By expelling water from the nozzle in the
+back of its enormous claw, it can move
+at a speed of 60 knots. They launch
+cannonballs made of water."
+bodyColor = 1
+frontNormal = ExtResource("6_ua8t6")
+frontShiny = ExtResource("7_77r3v")
+backNormal = ExtResource("1_s7g8g")
+backShiny = ExtResource("2_ryeuc")
+icon = ExtResource("8_gd1hf")
+frontPicYOffset = 10
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_xp3q2")]([SubResource("Resource_bmws0"), SubResource("Resource_6sb5p"), SubResource("Resource_xldjo"), SubResource("Resource_k48r6"), SubResource("Resource_djdpd"), SubResource("Resource_gnk6c"), SubResource("Resource_rlxct"), SubResource("Resource_oqhj6"), SubResource("Resource_d1056"), SubResource("Resource_g57ff"), SubResource("Resource_ebum5"), SubResource("Resource_36q43"), SubResource("Resource_rlq6l"), SubResource("Resource_7ieu1"), SubResource("Resource_cxoqy"), SubResource("Resource_4jcs6")])

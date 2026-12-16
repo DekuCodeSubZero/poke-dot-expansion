@@ -1,0 +1,140 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dilh76t05lbe4"]
+
+[ext_resource type="Texture2D" uid="uid://dth5vs20leyrs" path="res://graphics/pokemon/excadrill/back.png" id="1_gbnmb"]
+[ext_resource type="Texture2D" uid="uid://dpmncqr5iv8gi" path="res://graphics/pokemon/excadrill/back_shiny.png" id="2_pj4d6"]
+[ext_resource type="AudioStream" uid="uid://c08qpn1tawhdd" path="res://sfx/se/cries/excadrill.wav" id="3_3tk14"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dl0l6"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uicn8"]
+[ext_resource type="Texture2D" uid="uid://cyh2q3vqdioy1" path="res://graphics/pokemon/excadrill/front.png" id="6_nsfjo"]
+[ext_resource type="Texture2D" uid="uid://bl2f28mkmukj" path="res://graphics/pokemon/excadrill/front_shiny.png" id="7_unjt8"]
+[ext_resource type="Texture2D" uid="uid://vukei1a35olf" path="res://graphics/pokemon/excadrill/icon.png" id="8_kelkf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nyu3v"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jtrdq"]
+
+[sub_resource type="Resource" id="Resource_2ow7w"]
+script = ExtResource("5_uicn8")
+metodo = 14
+especieDestino = 1533
+item = 838
+
+[sub_resource type="Resource" id="Resource_uc8vu"]
+script = ExtResource("5_uicn8")
+metodo = 5
+especieDestino = 530
+
+[sub_resource type="Resource" id="Resource_ic3mm"]
+script = ExtResource("5_uicn8")
+metodo = 7
+especieDestino = 530
+
+[sub_resource type="Resource" id="Resource_gh0a7"]
+script = ExtResource("9_nyu3v")
+nivel = 0
+moveID = 32
+
+[sub_resource type="Resource" id="Resource_ibhpa"]
+script = ExtResource("9_nyu3v")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_c6w3u"]
+script = ExtResource("9_nyu3v")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_nu02i"]
+script = ExtResource("9_nyu3v")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_upnx8"]
+script = ExtResource("9_nyu3v")
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_lh6lg"]
+script = ExtResource("9_nyu3v")
+nivel = 12
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_ndvd4"]
+script = ExtResource("9_nyu3v")
+nivel = 16
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_yuale"]
+script = ExtResource("9_nyu3v")
+nivel = 20
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_rqco8"]
+script = ExtResource("9_nyu3v")
+nivel = 24
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_vsq5p"]
+script = ExtResource("9_nyu3v")
+nivel = 28
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_b2pdr"]
+script = ExtResource("9_nyu3v")
+nivel = 34
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_yvqfr"]
+script = ExtResource("9_nyu3v")
+nivel = 40
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_0p1i3"]
+script = ExtResource("9_nyu3v")
+nivel = 46
+moveID = 529
+
+[sub_resource type="Resource" id="Resource_bbida"]
+script = ExtResource("9_nyu3v")
+nivel = 52
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_6tcr8"]
+script = ExtResource("9_nyu3v")
+nivel = 58
+moveID = 90
+
+[resource]
+script = ExtResource("10_jtrdq")
+id = 530
+baseHP = 110
+baseAttack = 135
+baseDefense = 60
+baseSpeed = 88
+baseSpAttack = 50
+baseSpDefense = 65
+types = Array[int]([5, 9])
+catchRate = 60
+expYield = 178
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([146, 159, 104])
+categoryName = "Subterrene"
+speciesName = "Excadrill"
+cryID = ExtResource("3_3tk14")
+natDexNum = 530
+height = 0.7
+weight = 40.4
+description = "More than 300 feet below the surface,
+they build mazelike nests. Their activity
+can be destructive to subway tunnels,
+but it can also help with construction."
+bodyColor = 7
+frontNormal = ExtResource("6_nsfjo")
+frontShiny = ExtResource("7_unjt8")
+backNormal = ExtResource("1_gbnmb")
+backShiny = ExtResource("2_pj4d6")
+icon = ExtResource("8_kelkf")
+frontPicYOffset = 5
+backPicYOffset = 11
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_nyu3v")]([SubResource("Resource_gh0a7"), SubResource("Resource_ibhpa"), SubResource("Resource_c6w3u"), SubResource("Resource_nu02i"), SubResource("Resource_upnx8"), SubResource("Resource_lh6lg"), SubResource("Resource_ndvd4"), SubResource("Resource_yuale"), SubResource("Resource_rqco8"), SubResource("Resource_vsq5p"), SubResource("Resource_b2pdr"), SubResource("Resource_yvqfr"), SubResource("Resource_0p1i3"), SubResource("Resource_bbida"), SubResource("Resource_6tcr8")])
+formSpeciesIDTable = Array[int]([530, 1533])
+formChangeTable = Array[ExtResource("5_uicn8")]([SubResource("Resource_2ow7w"), SubResource("Resource_uc8vu"), SubResource("Resource_ic3mm")])

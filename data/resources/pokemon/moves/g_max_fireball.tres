@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dqnkygeyuhiq"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_k2dqr"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_lwf0s"]
+
+[sub_resource type="Resource" id="Resource_pi74c"]
+script = ExtResource("1_k2dqr")
+moveEffect = 171
+
+[resource]
+script = ExtResource("2_lwf0s")
+id = 917
+moveName = "G-Max Fireball"
+description = "G-Max Cinderace attack.
+Ignores target's Ability."
+effect = 255
+type = 11
+power = 10
+accuracy = 0
+pp = 10
+ignoresTargetAbility = true
+additionalEffects = Array[ExtResource("1_k2dqr")]([SubResource("Resource_pi74c")])

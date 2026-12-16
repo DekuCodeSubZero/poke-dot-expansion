@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://digxe5bibm0rq"]
+
+[ext_resource type="Texture2D" uid="uid://nwjimnaeggsd" path="res://graphics/pokemon/magmortar/back.png" id="1_54iy0"]
+[ext_resource type="Texture2D" uid="uid://dpcnbhd41bjov" path="res://graphics/pokemon/magmortar/back_shiny.png" id="2_wj8e7"]
+[ext_resource type="AudioStream" uid="uid://grnhorrxmqdt" path="res://sfx/se/cries/magmortar.wav" id="3_eaiud"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2537b"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_iwxkf"]
+[ext_resource type="Texture2D" uid="uid://c67llcgcupnnx" path="res://graphics/pokemon/magmortar/front.png" id="6_xbxdc"]
+[ext_resource type="Texture2D" uid="uid://jcrsk7fjfg0d" path="res://graphics/pokemon/magmortar/front_shiny.png" id="7_s0kc5"]
+[ext_resource type="Texture2D" uid="uid://cdwsuxnxsjvfv" path="res://graphics/pokemon/magmortar/icon.png" id="8_86wls"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_p3rll"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5u013"]
+
+[sub_resource type="Resource" id="Resource_ydvm1"]
+script = ExtResource("9_p3rll")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ctprk"]
+script = ExtResource("9_p3rll")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_0y3n0"]
+script = ExtResource("9_p3rll")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_e6gps"]
+script = ExtResource("9_p3rll")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_fqknd"]
+script = ExtResource("9_p3rll")
+nivel = 12
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_xgs38"]
+script = ExtResource("9_p3rll")
+nivel = 16
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_1t3fu"]
+script = ExtResource("9_p3rll")
+nivel = 20
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_wulc5"]
+script = ExtResource("9_p3rll")
+nivel = 24
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_y43sm"]
+script = ExtResource("9_p3rll")
+nivel = 28
+moveID = 7
+
+[sub_resource type="Resource" id="Resource_8d427"]
+script = ExtResource("9_p3rll")
+nivel = 34
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_4j560"]
+script = ExtResource("9_p3rll")
+nivel = 40
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_08dko"]
+script = ExtResource("9_p3rll")
+nivel = 46
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_umfx6"]
+script = ExtResource("9_p3rll")
+nivel = 52
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_3cfeo"]
+script = ExtResource("9_p3rll")
+nivel = 58
+moveID = 126
+
+[sub_resource type="Resource" id="Resource_364xo"]
+script = ExtResource("9_p3rll")
+nivel = 64
+moveID = 63
+
+[resource]
+script = ExtResource("10_5u013")
+id = 467
+baseHP = 75
+baseAttack = 95
+baseDefense = 67
+baseSpeed = 83
+baseSpAttack = 125
+baseSpDefense = 95
+types = Array[int]([11, 11])
+catchRate = 30
+expYield = 270
+evYieldSpAttack = 3
+itemRare = 231
+genderRatio = 63
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([49, 0, 72])
+categoryName = "Blast"
+speciesName = "Magmortar"
+cryID = ExtResource("3_eaiud")
+natDexNum = 467
+height = 1.6
+weight = 68.0
+description = "According to what is known, a single pair
+of male and female Magmortar lives in
+one volcano. From its arm, it launches
+fireballs hotter than 3,600ºF."
+frontNormal = ExtResource("6_xbxdc")
+frontShiny = ExtResource("7_s0kc5")
+backNormal = ExtResource("1_54iy0")
+backShiny = ExtResource("2_wj8e7")
+icon = ExtResource("8_86wls")
+backPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_p3rll")]([SubResource("Resource_ydvm1"), SubResource("Resource_ctprk"), SubResource("Resource_0y3n0"), SubResource("Resource_e6gps"), SubResource("Resource_fqknd"), SubResource("Resource_xgs38"), SubResource("Resource_1t3fu"), SubResource("Resource_wulc5"), SubResource("Resource_y43sm"), SubResource("Resource_8d427"), SubResource("Resource_4j560"), SubResource("Resource_08dko"), SubResource("Resource_umfx6"), SubResource("Resource_3cfeo"), SubResource("Resource_364xo")])

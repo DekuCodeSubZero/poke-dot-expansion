@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://p5x24ep4jl2k"]
+
+[ext_resource type="Texture2D" uid="uid://c0vkt0ww1uvu3" path="res://graphics/pokemon/inteleon/gmax/back.png" id="1_4j6kl"]
+[ext_resource type="Texture2D" uid="uid://bs504ok165voy" path="res://graphics/pokemon/inteleon/gmax/back_shiny.png" id="2_g7mpj"]
+[ext_resource type="AudioStream" uid="uid://dnmrt43mcc0b4" path="res://sfx/se/cries/inteleon.wav" id="3_sdlte"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3fxhy"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bou3f"]
+[ext_resource type="Texture2D" uid="uid://c6k3dqw3nqyd3" path="res://graphics/pokemon/inteleon/gmax/front.png" id="6_nq5i8"]
+[ext_resource type="Texture2D" uid="uid://bkoki5k1ksjnw" path="res://graphics/pokemon/inteleon/gmax/front_shiny.png" id="7_e50f7"]
+[ext_resource type="Texture2D" uid="uid://ju2yww4bbpes" path="res://graphics/pokemon/inteleon/gmax/icon.png" id="8_ootcu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y61rd"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_i8i1g"]
+
+[sub_resource type="Resource" id="Resource_qgucg"]
+script = ExtResource("5_bou3f")
+metodo = 20
+especieDestino = 1505
+
+[sub_resource type="Resource" id="Resource_j2yp7"]
+script = ExtResource("5_bou3f")
+metodo = 5
+especieDestino = 818
+
+[sub_resource type="Resource" id="Resource_tpugl"]
+script = ExtResource("5_bou3f")
+metodo = 7
+especieDestino = 818
+
+[sub_resource type="Resource" id="Resource_pdbsq"]
+script = ExtResource("9_y61rd")
+nivel = 0
+moveID = 691
+
+[sub_resource type="Resource" id="Resource_p35tb"]
+script = ExtResource("9_y61rd")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_e1toh"]
+script = ExtResource("9_y61rd")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_pbxom"]
+script = ExtResource("9_y61rd")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_dfqxt"]
+script = ExtResource("9_y61rd")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xccxu"]
+script = ExtResource("9_y61rd")
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_u6r1q"]
+script = ExtResource("9_y61rd")
+nivel = 12
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_v35e1"]
+script = ExtResource("9_y61rd")
+nivel = 19
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_212w3"]
+script = ExtResource("9_y61rd")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_64mve"]
+script = ExtResource("9_y61rd")
+nivel = 30
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_tq0bj"]
+script = ExtResource("9_y61rd")
+nivel = 38
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_y7vpe"]
+script = ExtResource("9_y61rd")
+nivel = 46
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_led0x"]
+script = ExtResource("9_y61rd")
+nivel = 54
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_nffqr"]
+script = ExtResource("9_y61rd")
+nivel = 62
+moveID = 56
+
+[resource]
+script = ExtResource("10_i8i1g")
+id = 1505
+baseHP = 70
+baseAttack = 85
+baseDefense = 65
+baseSpeed = 120
+baseSpAttack = 125
+baseSpDefense = 65
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 265
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 5])
+abilities = Array[int]([67, 0, 97])
+categoryName = "Secret Agent"
+speciesName = "Inteleon"
+cryID = ExtResource("3_sdlte")
+natDexNum = 818
+height = 40.0
+description = "Gigantamax Inteleon's Water Gun
+move fires at Mach 7. As the Pokémon
+takes aim, it uses the crest on its
+head to gauge wind and temperature."
+bodyColor = 1
+frontNormal = ExtResource("6_nq5i8")
+frontShiny = ExtResource("7_e50f7")
+backNormal = ExtResource("1_4j6kl")
+backShiny = ExtResource("2_g7mpj")
+icon = ExtResource("8_ootcu")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_y61rd")]([SubResource("Resource_pdbsq"), SubResource("Resource_p35tb"), SubResource("Resource_e1toh"), SubResource("Resource_pbxom"), SubResource("Resource_dfqxt"), SubResource("Resource_xccxu"), SubResource("Resource_u6r1q"), SubResource("Resource_v35e1"), SubResource("Resource_212w3"), SubResource("Resource_64mve"), SubResource("Resource_tq0bj"), SubResource("Resource_y7vpe"), SubResource("Resource_led0x"), SubResource("Resource_nffqr")])
+formSpeciesIDTable = Array[int]([818, 1505])
+formChangeTable = Array[ExtResource("5_bou3f")]([SubResource("Resource_qgucg"), SubResource("Resource_j2yp7"), SubResource("Resource_tpugl")])
+isGigantamax = true

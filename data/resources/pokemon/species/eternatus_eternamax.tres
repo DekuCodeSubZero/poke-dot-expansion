@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bi27txjlpga32"]
+
+[ext_resource type="Texture2D" uid="uid://dqsaojalp5ghw" path="res://graphics/pokemon/eternatus/eternamax/back.png" id="1_mujyc"]
+[ext_resource type="Texture2D" uid="uid://0dq762y0gejk" path="res://graphics/pokemon/eternatus/eternamax/back_shiny.png" id="2_ejjb4"]
+[ext_resource type="AudioStream" uid="uid://b2o5mevgjbpf1" path="res://sfx/se/cries/eternatus_eternamax.wav" id="3_rcntr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1r7kh"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n8yf3"]
+[ext_resource type="Texture2D" uid="uid://bivn0xirklx04" path="res://graphics/pokemon/eternatus/eternamax/front.png" id="6_yx1cy"]
+[ext_resource type="Texture2D" uid="uid://cicw0h85t3c25" path="res://graphics/pokemon/eternatus/eternamax/front_shiny.png" id="7_xgaav"]
+[ext_resource type="Texture2D" uid="uid://cx888w7xv8kcm" path="res://graphics/pokemon/eternatus/eternamax/icon.png" id="8_y7qvd"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c2ibf"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kwogc"]
+
+[sub_resource type="Resource" id="Resource_rgab8"]
+script = ExtResource("9_c2ibf")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_tw3on"]
+script = ExtResource("9_c2ibf")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_6b7be"]
+script = ExtResource("9_c2ibf")
+moveID = 342
+
+[sub_resource type="Resource" id="Resource_7lbwp"]
+script = ExtResource("9_c2ibf")
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_s2eg6"]
+script = ExtResource("9_c2ibf")
+nivel = 8
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_4qpfl"]
+script = ExtResource("9_c2ibf")
+nivel = 16
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_kwv51"]
+script = ExtResource("9_c2ibf")
+nivel = 24
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_a6spv"]
+script = ExtResource("9_c2ibf")
+nivel = 32
+moveID = 440
+
+[sub_resource type="Resource" id="Resource_m1vvd"]
+script = ExtResource("9_c2ibf")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_iyvlo"]
+script = ExtResource("9_c2ibf")
+nivel = 48
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_u3ele"]
+script = ExtResource("9_c2ibf")
+nivel = 56
+moveID = 690
+
+[sub_resource type="Resource" id="Resource_kfsiq"]
+script = ExtResource("9_c2ibf")
+nivel = 64
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_dqovj"]
+script = ExtResource("9_c2ibf")
+nivel = 72
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_pa24j"]
+script = ExtResource("9_c2ibf")
+nivel = 80
+moveID = 63
+
+[sub_resource type="Resource" id="Resource_ac3fb"]
+script = ExtResource("9_c2ibf")
+nivel = 88
+moveID = 200
+
+[resource]
+script = ExtResource("10_kwogc")
+id = 1229
+baseHP = 255
+baseAttack = 115
+baseDefense = 250
+baseSpeed = 130
+baseSpAttack = 125
+baseSpDefense = 250
+types = Array[int]([4, 17])
+expYield = 563
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 0])
+categoryName = "Gigantic"
+speciesName = "Eternatus"
+cryID = ExtResource("3_rcntr")
+natDexNum = 890
+height = 100.0
+description = "As a result of Rose's meddling,
+Eternatus absorbed all the energy in
+the Galar region. It's now in a state
+of power overload."
+bodyColor = 6
+frontNormal = ExtResource("6_yx1cy")
+frontShiny = ExtResource("7_xgaav")
+backNormal = ExtResource("1_mujyc")
+backShiny = ExtResource("2_ejjb4")
+icon = ExtResource("8_y7qvd")
+frontPicYOffset = 3
+backPicYOffset = 7
+enemyMonElevation = 13
+levelUpLearnset = Array[ExtResource("9_c2ibf")]([SubResource("Resource_rgab8"), SubResource("Resource_tw3on"), SubResource("Resource_6b7be"), SubResource("Resource_7lbwp"), SubResource("Resource_s2eg6"), SubResource("Resource_4qpfl"), SubResource("Resource_kwv51"), SubResource("Resource_a6spv"), SubResource("Resource_m1vvd"), SubResource("Resource_iyvlo"), SubResource("Resource_u3ele"), SubResource("Resource_kfsiq"), SubResource("Resource_dqovj"), SubResource("Resource_pa24j"), SubResource("Resource_ac3fb")])
+formSpeciesIDTable = Array[int]([890, 1229])
+isRestrictedLegendary = true
+isFrontierBanned = true
+isDynamaxBanned = true

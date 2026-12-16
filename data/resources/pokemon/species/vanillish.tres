@@ -1,0 +1,124 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b5oniphin4aec"]
+
+[ext_resource type="Texture2D" uid="uid://wdj28ur8q043" path="res://graphics/pokemon/vanillish/back.png" id="1_7m8fu"]
+[ext_resource type="Texture2D" uid="uid://b0mgdkvsk8fp7" path="res://graphics/pokemon/vanillish/back_shiny.png" id="2_6j75i"]
+[ext_resource type="AudioStream" uid="uid://bux2lu621ywb4" path="res://sfx/se/cries/vanillish.wav" id="3_e3lpw"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7rw8g"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t0mx1"]
+[ext_resource type="Texture2D" uid="uid://epw7hhuhv5sl" path="res://graphics/pokemon/vanillish/front.png" id="6_lpk5l"]
+[ext_resource type="Texture2D" uid="uid://dn8khhd1wwem8" path="res://graphics/pokemon/vanillish/front_shiny.png" id="7_wo63l"]
+[ext_resource type="Texture2D" uid="uid://bh6ureb4inysa" path="res://graphics/pokemon/vanillish/icon.png" id="8_ejskm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0b8kb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nd2ea"]
+
+[sub_resource type="Resource" id="Resource_cdq1s"]
+script = ExtResource("4_7rw8g")
+metodo = 1
+param = 47
+especieDestino = 584
+
+[sub_resource type="Resource" id="Resource_e5ftv"]
+script = ExtResource("9_0b8kb")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_1uxgc"]
+script = ExtResource("9_0b8kb")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_8lhb4"]
+script = ExtResource("9_0b8kb")
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_or4ln"]
+script = ExtResource("9_0b8kb")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_kgbfl"]
+script = ExtResource("9_0b8kb")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_xvonc"]
+script = ExtResource("9_0b8kb")
+nivel = 16
+moveID = 419
+
+[sub_resource type="Resource" id="Resource_ryqev"]
+script = ExtResource("9_0b8kb")
+nivel = 20
+moveID = 258
+
+[sub_resource type="Resource" id="Resource_mvl07"]
+script = ExtResource("9_0b8kb")
+nivel = 24
+moveID = 333
+
+[sub_resource type="Resource" id="Resource_a0ga3"]
+script = ExtResource("9_0b8kb")
+nivel = 28
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_8m75p"]
+script = ExtResource("9_0b8kb")
+nivel = 32
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_a53tn"]
+script = ExtResource("9_0b8kb")
+nivel = 38
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_uwydh"]
+script = ExtResource("9_0b8kb")
+nivel = 44
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_mhnyp"]
+script = ExtResource("9_0b8kb")
+nivel = 50
+moveID = 59
+
+[sub_resource type="Resource" id="Resource_lx6ll"]
+script = ExtResource("9_0b8kb")
+nivel = 56
+moveID = 329
+
+[resource]
+script = ExtResource("10_nd2ea")
+id = 583
+baseHP = 51
+baseAttack = 65
+baseDefense = 65
+baseSpeed = 59
+baseSpAttack = 80
+baseSpDefense = 75
+types = Array[int]([16, 16])
+catchRate = 120
+expYield = 138
+evYieldSpAttack = 2
+itemRare = 430
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([115, 81, 133])
+categoryName = "Icy Snow"
+speciesName = "Vanillish"
+cryID = ExtResource("3_e3lpw")
+natDexNum = 583
+height = 1.1
+weight = 41.0
+description = "Vanillish has existed since the Ice Age.
+It controls particles of ice, freezes its
+opponents, and then shatters them with
+a headbutt."
+bodyColor = 8
+frontNormal = ExtResource("6_lpk5l")
+frontShiny = ExtResource("7_wo63l")
+backNormal = ExtResource("1_7m8fu")
+backShiny = ExtResource("2_6j75i")
+icon = ExtResource("8_ejskm")
+frontPicYOffset = 5
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_0b8kb")]([SubResource("Resource_e5ftv"), SubResource("Resource_1uxgc"), SubResource("Resource_8lhb4"), SubResource("Resource_or4ln"), SubResource("Resource_kgbfl"), SubResource("Resource_xvonc"), SubResource("Resource_ryqev"), SubResource("Resource_mvl07"), SubResource("Resource_a0ga3"), SubResource("Resource_8m75p"), SubResource("Resource_a53tn"), SubResource("Resource_uwydh"), SubResource("Resource_mhnyp"), SubResource("Resource_lx6ll")])
+evolutions = Array[ExtResource("4_7rw8g")]([SubResource("Resource_cdq1s")])

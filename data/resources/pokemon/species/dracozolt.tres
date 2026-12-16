@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8paq0rvlndcu"]
+
+[ext_resource type="Texture2D" uid="uid://b2sdd2codyjvu" path="res://graphics/pokemon/dracozolt/back.png" id="1_g1hqv"]
+[ext_resource type="Texture2D" uid="uid://bl6tlisoxljtc" path="res://graphics/pokemon/dracozolt/back_shiny.png" id="2_720j6"]
+[ext_resource type="AudioStream" uid="uid://kgk8pys76ji8" path="res://sfx/se/cries/dracozolt.wav" id="3_gmdyn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7vj0r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rswbt"]
+[ext_resource type="Texture2D" uid="uid://c304xhf0a6ivq" path="res://graphics/pokemon/dracozolt/front.png" id="6_eusg4"]
+[ext_resource type="Texture2D" uid="uid://dlp8yc3whx54k" path="res://graphics/pokemon/dracozolt/front_shiny.png" id="7_mwhav"]
+[ext_resource type="Texture2D" uid="uid://1bgs6dwlppmw" path="res://graphics/pokemon/dracozolt/icon.png" id="8_x1eyb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pug5a"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kvdkc"]
+
+[sub_resource type="Resource" id="Resource_1m2if"]
+script = ExtResource("9_pug5a")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_atshv"]
+script = ExtResource("9_pug5a")
+moveID = 84
+
+[sub_resource type="Resource" id="Resource_wcc5u"]
+script = ExtResource("9_pug5a")
+nivel = 7
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_3tqhm"]
+script = ExtResource("9_pug5a")
+nivel = 14
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_rtdtg"]
+script = ExtResource("9_pug5a")
+nivel = 21
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_vr26f"]
+script = ExtResource("9_pug5a")
+nivel = 28
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_dspj7"]
+script = ExtResource("9_pug5a")
+nivel = 35
+moveID = 525
+
+[sub_resource type="Resource" id="Resource_xq18d"]
+script = ExtResource("9_pug5a")
+nivel = 42
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_6cvla"]
+script = ExtResource("9_pug5a")
+nivel = 49
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_ewl3v"]
+script = ExtResource("9_pug5a")
+nivel = 56
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_ufc24"]
+script = ExtResource("9_pug5a")
+nivel = 63
+moveID = 700
+
+[sub_resource type="Resource" id="Resource_chhdj"]
+script = ExtResource("9_pug5a")
+nivel = 70
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_ig8yt"]
+script = ExtResource("9_pug5a")
+nivel = 77
+moveID = 407
+
+[resource]
+script = ExtResource("10_kvdkc")
+id = 880
+baseHP = 90
+baseAttack = 100
+baseDefense = 90
+baseSpeed = 75
+baseSpAttack = 80
+baseSpDefense = 70
+types = Array[int]([14, 17])
+catchRate = 45
+expYield = 177
+evYieldAttack = 2
+genderRatio = 255
+eggCycles = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([10, 55, 146])
+categoryName = "Fossil"
+speciesName = "Dracozolt"
+cryID = ExtResource("3_gmdyn")
+natDexNum = 880
+height = 1.8
+weight = 190.0
+description = "In ancient times, it was unbeatable thanks
+to its powerful lower body, but it went
+extinct anyway after it depleted all its
+plant-based food sources."
+bodyColor = 3
+frontNormal = ExtResource("6_eusg4")
+frontShiny = ExtResource("7_mwhav")
+backNormal = ExtResource("1_g1hqv")
+backShiny = ExtResource("2_720j6")
+icon = ExtResource("8_x1eyb")
+frontPicYOffset = 2
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_pug5a")]([SubResource("Resource_1m2if"), SubResource("Resource_atshv"), SubResource("Resource_wcc5u"), SubResource("Resource_3tqhm"), SubResource("Resource_rtdtg"), SubResource("Resource_vr26f"), SubResource("Resource_dspj7"), SubResource("Resource_xq18d"), SubResource("Resource_6cvla"), SubResource("Resource_ewl3v"), SubResource("Resource_ufc24"), SubResource("Resource_chhdj"), SubResource("Resource_ig8yt")])

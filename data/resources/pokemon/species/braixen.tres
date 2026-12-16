@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b4th0dwd37lt3"]
+
+[ext_resource type="Texture2D" uid="uid://c56e0q0417won" path="res://graphics/pokemon/braixen/back.png" id="1_tilx0"]
+[ext_resource type="Texture2D" uid="uid://c50k4o2c40k5l" path="res://graphics/pokemon/braixen/back_shiny.png" id="2_roym1"]
+[ext_resource type="AudioStream" uid="uid://dd7g570oebpnr" path="res://sfx/se/cries/braixen.wav" id="3_3gy6d"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mk87r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_byjtf"]
+[ext_resource type="Texture2D" uid="uid://4dgmscul24yj" path="res://graphics/pokemon/braixen/front.png" id="6_g5e57"]
+[ext_resource type="Texture2D" uid="uid://b2q35ovcyedq6" path="res://graphics/pokemon/braixen/front_shiny.png" id="7_q8pdf"]
+[ext_resource type="Texture2D" uid="uid://b20umgqm3oypj" path="res://graphics/pokemon/braixen/icon.png" id="8_xuxss"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_eg81b"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5s84u"]
+
+[sub_resource type="Resource" id="Resource_fppwd"]
+script = ExtResource("4_mk87r")
+metodo = 1
+param = 36
+especieDestino = 655
+
+[sub_resource type="Resource" id="Resource_7s168"]
+script = ExtResource("9_eg81b")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_vggs3"]
+script = ExtResource("9_eg81b")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_pl3ku"]
+script = ExtResource("9_eg81b")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_mhcb8"]
+script = ExtResource("9_eg81b")
+nivel = 11
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_8p10o"]
+script = ExtResource("9_eg81b")
+nivel = 14
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_c1c31"]
+script = ExtResource("9_eg81b")
+nivel = 18
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_nkv47"]
+script = ExtResource("9_eg81b")
+nivel = 22
+moveID = 83
+
+[sub_resource type="Resource" id="Resource_8s6hw"]
+script = ExtResource("9_eg81b")
+nivel = 28
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_jm8v2"]
+script = ExtResource("9_eg81b")
+nivel = 36
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_bw0ix"]
+script = ExtResource("9_eg81b")
+nivel = 41
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_u68de"]
+script = ExtResource("9_eg81b")
+nivel = 45
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_tqyvo"]
+script = ExtResource("9_eg81b")
+nivel = 49
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_8q3gk"]
+script = ExtResource("9_eg81b")
+nivel = 52
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_b2epv"]
+script = ExtResource("9_eg81b")
+nivel = 56
+moveID = 478
+
+[sub_resource type="Resource" id="Resource_6axnr"]
+script = ExtResource("9_eg81b")
+nivel = 59
+moveID = 126
+
+[resource]
+script = ExtResource("10_5s84u")
+id = 654
+baseHP = 59
+baseAttack = 59
+baseDefense = 58
+baseSpeed = 73
+baseSpAttack = 90
+baseSpDefense = 70
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 143
+evYieldSpAttack = 2
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 170])
+categoryName = "Fox"
+speciesName = "Braixen"
+cryID = ExtResource("3_3gy6d")
+natDexNum = 654
+height = 1.0
+weight = 14.5
+description = "Braixen has a twig stuck in its tail.
+When the twig is plucked from its tail,
+friction sets the twig alight. The flame
+is used to send signals to its allies."
+frontNormal = ExtResource("6_g5e57")
+frontShiny = ExtResource("7_q8pdf")
+backNormal = ExtResource("1_tilx0")
+backShiny = ExtResource("2_roym1")
+icon = ExtResource("8_xuxss")
+frontPicYOffset = 4
+backPicYOffset = 10
+levelUpLearnset = Array[ExtResource("9_eg81b")]([SubResource("Resource_7s168"), SubResource("Resource_vggs3"), SubResource("Resource_pl3ku"), SubResource("Resource_mhcb8"), SubResource("Resource_8p10o"), SubResource("Resource_c1c31"), SubResource("Resource_nkv47"), SubResource("Resource_8s6hw"), SubResource("Resource_jm8v2"), SubResource("Resource_bw0ix"), SubResource("Resource_u68de"), SubResource("Resource_tqyvo"), SubResource("Resource_8q3gk"), SubResource("Resource_b2epv"), SubResource("Resource_6axnr")])
+evolutions = Array[ExtResource("4_mk87r")]([SubResource("Resource_fppwd")])

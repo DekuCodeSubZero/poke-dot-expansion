@@ -1,0 +1,139 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://jfodcfjn74v3"]
+
+[ext_resource type="Texture2D" uid="uid://uh6adgic7as5" path="res://graphics/pokemon/feraligatr/mega/back.png" id="1_eg72r"]
+[ext_resource type="Texture2D" uid="uid://xdc0fs8rfqdn" path="res://graphics/pokemon/feraligatr/mega/back_shiny.png" id="2_7cr2p"]
+[ext_resource type="AudioStream" uid="uid://c60d0qw5ig7ik" path="res://sfx/se/cries/feraligatr_mega.wav" id="3_2u5w6"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qckiq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4rtve"]
+[ext_resource type="Texture2D" uid="uid://phn4k7i0861p" path="res://graphics/pokemon/feraligatr/mega/front.png" id="6_7l15p"]
+[ext_resource type="Texture2D" uid="uid://ccenw6dibbuuw" path="res://graphics/pokemon/feraligatr/mega/front_shiny.png" id="7_nyky8"]
+[ext_resource type="Texture2D" uid="uid://dlltiivrtnvfu" path="res://graphics/pokemon/feraligatr/mega/icon.png" id="8_bpks7"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7ldv7"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gqvpb"]
+
+[sub_resource type="Resource" id="Resource_tol7l"]
+script = ExtResource("5_4rtve")
+metodo = 14
+especieDestino = 1529
+item = 834
+
+[sub_resource type="Resource" id="Resource_vsu58"]
+script = ExtResource("5_4rtve")
+metodo = 5
+especieDestino = 160
+
+[sub_resource type="Resource" id="Resource_7mcx8"]
+script = ExtResource("5_4rtve")
+metodo = 7
+especieDestino = 160
+
+[sub_resource type="Resource" id="Resource_ldn8w"]
+script = ExtResource("9_7ldv7")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_ccy5o"]
+script = ExtResource("9_7ldv7")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_i8t20"]
+script = ExtResource("9_7ldv7")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_7mlai"]
+script = ExtResource("9_7ldv7")
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_7ofdk"]
+script = ExtResource("9_7ldv7")
+nivel = 13
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_36ags"]
+script = ExtResource("9_7ldv7")
+nivel = 15
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_qhpsk"]
+script = ExtResource("9_7ldv7")
+nivel = 21
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_cqtdg"]
+script = ExtResource("9_7ldv7")
+nivel = 24
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_sk1ky"]
+script = ExtResource("9_7ldv7")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_x8ely"]
+script = ExtResource("9_7ldv7")
+nivel = 37
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_fvl1k"]
+script = ExtResource("9_7ldv7")
+nivel = 44
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_gg6em"]
+script = ExtResource("9_7ldv7")
+nivel = 51
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_hhs47"]
+script = ExtResource("9_7ldv7")
+nivel = 59
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_m780x"]
+script = ExtResource("9_7ldv7")
+nivel = 65
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_3clqd"]
+script = ExtResource("9_7ldv7")
+nivel = 70
+moveID = 56
+
+[resource]
+script = ExtResource("10_gqvpb")
+id = 1529
+baseHP = 85
+baseAttack = 160
+baseDefense = 125
+baseSpeed = 78
+baseSpAttack = 89
+baseSpDefense = 93
+types = Array[int]([12, 17])
+catchRate = 45
+expYield = 265
+evYieldAttack = 2
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 2])
+abilities = Array[int]([312, 0, 312])
+categoryName = "Double Jaw"
+speciesName = "Feraligatr"
+cryID = ExtResource("3_2u5w6")
+natDexNum = 160
+height = 2.3
+weight = 108.8
+description = "With its arms and hoodlike fin, this
+Pokémon forms a gigantic set of jaws
+with a bite 10 times as powerful
+as Mega Feraligatr's actual jaws."
+bodyColor = 1
+frontNormal = ExtResource("6_7l15p")
+frontShiny = ExtResource("7_nyky8")
+backNormal = ExtResource("1_eg72r")
+backShiny = ExtResource("2_7cr2p")
+icon = ExtResource("8_bpks7")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_7ldv7")]([SubResource("Resource_ldn8w"), SubResource("Resource_ccy5o"), SubResource("Resource_i8t20"), SubResource("Resource_7mlai"), SubResource("Resource_7ofdk"), SubResource("Resource_36ags"), SubResource("Resource_qhpsk"), SubResource("Resource_cqtdg"), SubResource("Resource_sk1ky"), SubResource("Resource_x8ely"), SubResource("Resource_fvl1k"), SubResource("Resource_gg6em"), SubResource("Resource_hhs47"), SubResource("Resource_m780x"), SubResource("Resource_3clqd")])
+formSpeciesIDTable = Array[int]([160, 1529])
+formChangeTable = Array[ExtResource("5_4rtve")]([SubResource("Resource_tol7l"), SubResource("Resource_vsu58"), SubResource("Resource_7mcx8")])
+isMegaEvolution = true

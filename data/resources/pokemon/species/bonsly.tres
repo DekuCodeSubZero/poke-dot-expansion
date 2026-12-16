@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6bbpxsfeyuk8"]
+
+[ext_resource type="Texture2D" uid="uid://7sdp2va5cayq" path="res://graphics/pokemon/bonsly/back.png" id="1_438l3"]
+[ext_resource type="Texture2D" uid="uid://d167tgaewqm2h" path="res://graphics/pokemon/bonsly/back_shiny.png" id="2_irjy7"]
+[ext_resource type="AudioStream" uid="uid://bs33l6yya0b0" path="res://sfx/se/cries/bonsly.wav" id="3_ovrac"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xa7jv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xotbc"]
+[ext_resource type="Texture2D" uid="uid://dr552gf6j4kaw" path="res://graphics/pokemon/bonsly/front.png" id="6_a376x"]
+[ext_resource type="Texture2D" uid="uid://bhmsbgktnr5rb" path="res://graphics/pokemon/bonsly/front_shiny.png" id="7_8moyi"]
+[ext_resource type="Texture2D" uid="uid://cddb2iuac8ewl" path="res://graphics/pokemon/bonsly/icon.png" id="8_n4nil"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_aqmht"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ix8ys"]
+
+[sub_resource type="Resource" id="Resource_b1acd"]
+script = ExtResource("4_xa7jv")
+metodo = 1
+especieDestino = 185
+
+[sub_resource type="Resource" id="Resource_e2yr2"]
+script = ExtResource("9_aqmht")
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_at01h"]
+script = ExtResource("9_aqmht")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_bhjtc"]
+script = ExtResource("9_aqmht")
+nivel = 4
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_vo7rj"]
+script = ExtResource("9_aqmht")
+nivel = 8
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_m1thc"]
+script = ExtResource("9_aqmht")
+nivel = 12
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_kf4go"]
+script = ExtResource("9_aqmht")
+nivel = 16
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_54m8v"]
+script = ExtResource("9_aqmht")
+nivel = 20
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_3f7c3"]
+script = ExtResource("9_aqmht")
+nivel = 24
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_dc0ac"]
+script = ExtResource("9_aqmht")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_nrw7k"]
+script = ExtResource("9_aqmht")
+nivel = 32
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_gvxcc"]
+script = ExtResource("9_aqmht")
+nivel = 36
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_ca1y3"]
+script = ExtResource("9_aqmht")
+nivel = 40
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_sy01d"]
+script = ExtResource("9_aqmht")
+nivel = 44
+moveID = 38
+
+[resource]
+script = ExtResource("10_ix8ys")
+id = 438
+baseHP = 50
+baseAttack = 80
+baseDefense = 95
+baseSpeed = 10
+baseSpAttack = 10
+baseSpDefense = 45
+types = Array[int]([6, 6])
+evYieldDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([5, 69, 155])
+categoryName = "Bonsai"
+speciesName = "Bonsly"
+cryID = ExtResource("3_ovrac")
+natDexNum = 438
+height = 0.5
+weight = 15.0
+description = "Bonsly prefers an arid atmosphere.
+In order to adjust the level of fluids
+in its body, it exudes water from its eyes.
+This makes it appear to be crying."
+bodyColor = 5
+frontNormal = ExtResource("6_a376x")
+frontShiny = ExtResource("7_8moyi")
+backNormal = ExtResource("1_438l3")
+backShiny = ExtResource("2_irjy7")
+icon = ExtResource("8_n4nil")
+frontPicYOffset = 9
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_aqmht")]([SubResource("Resource_e2yr2"), SubResource("Resource_at01h"), SubResource("Resource_bhjtc"), SubResource("Resource_vo7rj"), SubResource("Resource_m1thc"), SubResource("Resource_kf4go"), SubResource("Resource_54m8v"), SubResource("Resource_3f7c3"), SubResource("Resource_dc0ac"), SubResource("Resource_nrw7k"), SubResource("Resource_gvxcc"), SubResource("Resource_ca1y3"), SubResource("Resource_sy01d")])
+evolutions = Array[ExtResource("4_xa7jv")]([SubResource("Resource_b1acd")])

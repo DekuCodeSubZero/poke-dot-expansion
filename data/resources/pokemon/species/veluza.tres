@@ -1,0 +1,114 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hvh8ekk3ote"]
+
+[ext_resource type="Texture2D" uid="uid://dyaqgm0ub1wqw" path="res://graphics/pokemon/veluza/back.png" id="1_41yvc"]
+[ext_resource type="Texture2D" uid="uid://bjocnlc1f388" path="res://graphics/pokemon/veluza/back_shiny.png" id="2_7h2wj"]
+[ext_resource type="AudioStream" uid="uid://dkosadk5wya1x" path="res://sfx/se/cries/veluza.wav" id="3_m317t"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i61q2"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_irury"]
+[ext_resource type="Texture2D" uid="uid://bvo42lg70qauk" path="res://graphics/pokemon/veluza/front.png" id="6_hk8us"]
+[ext_resource type="Texture2D" uid="uid://rp0cvar0ce72" path="res://graphics/pokemon/veluza/front_shiny.png" id="7_ifxuv"]
+[ext_resource type="Texture2D" uid="uid://b66cwhr8urmnw" path="res://graphics/pokemon/veluza/icon.png" id="8_4mpaa"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_j6ido"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_48cde"]
+
+[sub_resource type="Resource" id="Resource_2w4kf"]
+script = ExtResource("9_j6ido")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_jfkm6"]
+script = ExtResource("9_j6ido")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_jkye2"]
+script = ExtResource("9_j6ido")
+nivel = 7
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_yvbrt"]
+script = ExtResource("9_j6ido")
+nivel = 11
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_f06er"]
+script = ExtResource("9_j6ido")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_8yggf"]
+script = ExtResource("9_j6ido")
+nivel = 20
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_qxbmq"]
+script = ExtResource("9_j6ido")
+nivel = 25
+moveID = 821
+
+[sub_resource type="Resource" id="Resource_5qxt1"]
+script = ExtResource("9_j6ido")
+nivel = 30
+moveID = 796
+
+[sub_resource type="Resource" id="Resource_4dic0"]
+script = ExtResource("9_j6ido")
+nivel = 35
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_idk1v"]
+script = ExtResource("9_j6ido")
+nivel = 40
+moveID = 427
+
+[sub_resource type="Resource" id="Resource_j2h70"]
+script = ExtResource("9_j6ido")
+nivel = 45
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_xpfb4"]
+script = ExtResource("9_j6ido")
+nivel = 50
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_x7ecv"]
+script = ExtResource("9_j6ido")
+nivel = 55
+moveID = 515
+
+[resource]
+script = ExtResource("10_48cde")
+id = 1365
+baseHP = 90
+baseAttack = 102
+baseDefense = 73
+baseSpeed = 70
+baseSpAttack = 78
+baseSpDefense = 65
+types = Array[int]([12, 15])
+catchRate = 100
+expYield = 167
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 4
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([104, 0, 292])
+categoryName = "Jettison"
+speciesName = "Veluza"
+cryID = ExtResource("3_m317t")
+natDexNum = 1365
+height = 2.5
+weight = 90.0
+description = "Veluza has excellent regenerative
+capabilities. It sheds spare flesh
+from its body to boost its agility,
+then charges at its prey."
+bodyColor = 7
+frontNormal = ExtResource("6_hk8us")
+frontShiny = ExtResource("7_ifxuv")
+backNormal = ExtResource("1_41yvc")
+backShiny = ExtResource("2_7h2wj")
+icon = ExtResource("8_4mpaa")
+frontPicYOffset = 11
+backPicYOffset = 14
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_j6ido")]([SubResource("Resource_2w4kf"), SubResource("Resource_jfkm6"), SubResource("Resource_jkye2"), SubResource("Resource_yvbrt"), SubResource("Resource_f06er"), SubResource("Resource_8yggf"), SubResource("Resource_qxbmq"), SubResource("Resource_5qxt1"), SubResource("Resource_4dic0"), SubResource("Resource_idk1v"), SubResource("Resource_j2h70"), SubResource("Resource_xpfb4"), SubResource("Resource_x7ecv")])

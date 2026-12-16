@@ -1,0 +1,113 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://don54erwvc6ex"]
+
+[ext_resource type="Texture2D" uid="uid://bj3g75b7wani" path="res://graphics/pokemon/shiinotic/back.png" id="1_ppupw"]
+[ext_resource type="Texture2D" uid="uid://csr5tru44kvno" path="res://graphics/pokemon/shiinotic/back_shiny.png" id="2_whbrc"]
+[ext_resource type="AudioStream" uid="uid://26s6jk1ikae0" path="res://sfx/se/cries/shiinotic.wav" id="3_i3s5c"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ha1xd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ss3wa"]
+[ext_resource type="Texture2D" uid="uid://cyrt8kvlwc8oa" path="res://graphics/pokemon/shiinotic/front.png" id="6_744nk"]
+[ext_resource type="Texture2D" uid="uid://j0r8fksk3f7t" path="res://graphics/pokemon/shiinotic/front_shiny.png" id="7_8ciyh"]
+[ext_resource type="Texture2D" uid="uid://dgf1uimwi5e5m" path="res://graphics/pokemon/shiinotic/icon.png" id="8_rlb7e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4j0xv"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k0umc"]
+
+[sub_resource type="Resource" id="Resource_3qgdc"]
+script = ExtResource("9_4j0xv")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_utx2r"]
+script = ExtResource("9_4j0xv")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_asxvq"]
+script = ExtResource("9_4j0xv")
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_kkdea"]
+script = ExtResource("9_4j0xv")
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_0of4y"]
+script = ExtResource("9_4j0xv")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_y0pod"]
+script = ExtResource("9_4j0xv")
+nivel = 16
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_i62tc"]
+script = ExtResource("9_4j0xv")
+nivel = 20
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_6shu5"]
+script = ExtResource("9_4j0xv")
+nivel = 27
+moveID = 631
+
+[sub_resource type="Resource" id="Resource_lbwj7"]
+script = ExtResource("9_4j0xv")
+nivel = 32
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_5m5by"]
+script = ExtResource("9_4j0xv")
+nivel = 38
+moveID = 605
+
+[sub_resource type="Resource" id="Resource_wqmft"]
+script = ExtResource("9_4j0xv")
+nivel = 44
+moveID = 147
+
+[sub_resource type="Resource" id="Resource_yna18"]
+script = ExtResource("9_4j0xv")
+nivel = 50
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_rntuu"]
+script = ExtResource("9_4j0xv")
+nivel = 56
+moveID = 138
+
+[resource]
+script = ExtResource("10_k0umc")
+id = 756
+baseHP = 60
+baseAttack = 45
+baseDefense = 80
+baseSpeed = 30
+baseSpAttack = 90
+baseSpDefense = 100
+types = Array[int]([13, 19])
+catchRate = 75
+expYield = 142
+evYieldSpDefense = 2
+itemCommon = 137
+itemRare = 138
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 7])
+abilities = Array[int]([35, 27, 44])
+categoryName = "Illuminate"
+speciesName = "Shiinotic"
+cryID = ExtResource("3_i3s5c")
+natDexNum = 756
+height = 1.0
+weight = 11.5
+description = "Forests where Shiinotic live are
+treacherous to enter at night.
+People confused by its strange lights
+can never find their way home again."
+bodyColor = 6
+frontNormal = ExtResource("6_744nk")
+frontShiny = ExtResource("7_8ciyh")
+backNormal = ExtResource("1_ppupw")
+backShiny = ExtResource("2_whbrc")
+icon = ExtResource("8_rlb7e")
+frontPicYOffset = 4
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_4j0xv")]([SubResource("Resource_3qgdc"), SubResource("Resource_utx2r"), SubResource("Resource_asxvq"), SubResource("Resource_kkdea"), SubResource("Resource_0of4y"), SubResource("Resource_y0pod"), SubResource("Resource_i62tc"), SubResource("Resource_6shu5"), SubResource("Resource_lbwj7"), SubResource("Resource_5m5by"), SubResource("Resource_wqmft"), SubResource("Resource_yna18"), SubResource("Resource_rntuu")])

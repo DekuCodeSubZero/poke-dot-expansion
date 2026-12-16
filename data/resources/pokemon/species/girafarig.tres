@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://1aohosiedi2e"]
+
+[ext_resource type="Texture2D" uid="uid://c1gnxmobudgum" path="res://graphics/pokemon/girafarig/back.png" id="1_vf2kb"]
+[ext_resource type="Texture2D" uid="uid://usvfl00jccvs" path="res://graphics/pokemon/girafarig/back_shiny.png" id="2_4y0a5"]
+[ext_resource type="AudioStream" uid="uid://bhvlaowo4un0x" path="res://sfx/se/cries/girafarig.wav" id="3_wf8w0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_odn16"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x2bup"]
+[ext_resource type="Texture2D" uid="uid://fgw4mui0xpbx" path="res://graphics/pokemon/girafarig/front.png" id="6_kyti3"]
+[ext_resource type="Texture2D" uid="uid://bdcirpfksiuaw" path="res://graphics/pokemon/girafarig/front_shiny.png" id="7_kikn3"]
+[ext_resource type="Texture2D" uid="uid://c3sq5ck0yl2is" path="res://graphics/pokemon/girafarig/icon.png" id="8_34w1f"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8h5wr"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_o6n24"]
+
+[sub_resource type="Resource" id="Resource_e0wg5"]
+script = ExtResource("4_odn16")
+metodo = 1
+especieDestino = 1372
+
+[sub_resource type="Resource" id="Resource_l2yva"]
+script = ExtResource("9_8h5wr")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_hmh1r"]
+script = ExtResource("9_8h5wr")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_gqe3e"]
+script = ExtResource("9_8h5wr")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_u776y"]
+script = ExtResource("9_8h5wr")
+moveID = 384
+
+[sub_resource type="Resource" id="Resource_3aq1c"]
+script = ExtResource("9_8h5wr")
+moveID = 385
+
+[sub_resource type="Resource" id="Resource_pxk18"]
+script = ExtResource("9_8h5wr")
+nivel = 5
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_cgv5y"]
+script = ExtResource("9_8h5wr")
+nivel = 10
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_21ywr"]
+script = ExtResource("9_8h5wr")
+nivel = 14
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_n803t"]
+script = ExtResource("9_8h5wr")
+nivel = 19
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_xi3lr"]
+script = ExtResource("9_8h5wr")
+nivel = 23
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_bj30l"]
+script = ExtResource("9_8h5wr")
+nivel = 28
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_gxwiq"]
+script = ExtResource("9_8h5wr")
+nivel = 32
+moveID = 814
+
+[sub_resource type="Resource" id="Resource_6fy7x"]
+script = ExtResource("9_8h5wr")
+nivel = 37
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_807pi"]
+script = ExtResource("9_8h5wr")
+nivel = 41
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_iqvle"]
+script = ExtResource("9_8h5wr")
+nivel = 46
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_5k426"]
+script = ExtResource("9_8h5wr")
+nivel = 50
+moveID = 94
+
+[resource]
+script = ExtResource("10_o6n24")
+id = 203
+baseHP = 70
+baseAttack = 80
+baseDefense = 65
+baseSpeed = 85
+baseSpAttack = 90
+baseSpDefense = 65
+types = Array[int]([1, 15])
+catchRate = 60
+evYieldSpAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([39, 48, 157])
+categoryName = "Long Neck"
+speciesName = "Girafarig"
+cryID = ExtResource("3_wf8w0")
+natDexNum = 203
+height = 1.5
+weight = 41.5
+description = "A Girafarig is an herbivore--it eats
+grass and tree shoots. While it is eating,
+its tail makes chewing and swallowing
+motions as if it were also eating."
+bodyColor = 2
+frontNormal = ExtResource("6_kyti3")
+frontShiny = ExtResource("7_kikn3")
+backNormal = ExtResource("1_vf2kb")
+backShiny = ExtResource("2_4y0a5")
+icon = ExtResource("8_34w1f")
+levelUpLearnset = Array[ExtResource("9_8h5wr")]([SubResource("Resource_l2yva"), SubResource("Resource_hmh1r"), SubResource("Resource_gqe3e"), SubResource("Resource_u776y"), SubResource("Resource_3aq1c"), SubResource("Resource_pxk18"), SubResource("Resource_cgv5y"), SubResource("Resource_21ywr"), SubResource("Resource_n803t"), SubResource("Resource_xi3lr"), SubResource("Resource_bj30l"), SubResource("Resource_gxwiq"), SubResource("Resource_6fy7x"), SubResource("Resource_807pi"), SubResource("Resource_iqvle"), SubResource("Resource_5k426")])
+evolutions = Array[ExtResource("4_odn16")]([SubResource("Resource_e0wg5")])

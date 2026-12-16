@@ -1,0 +1,127 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7tcvptat5lhf"]
+
+[ext_resource type="Texture2D" uid="uid://b6vddfu566s7n" path="res://graphics/pokemon/croagunk/back.png" id="1_na4wb"]
+[ext_resource type="Texture2D" uid="uid://myxhflwnfc8w" path="res://graphics/pokemon/croagunk/back_shiny.png" id="2_vuvma"]
+[ext_resource type="AudioStream" uid="uid://cynmfqlllwron" path="res://sfx/se/cries/croagunk.wav" id="3_5lk1m"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ltpkd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uqec2"]
+[ext_resource type="Texture2D" uid="uid://cvblgijv4ri6b" path="res://graphics/pokemon/croagunk/front.png" id="6_kq2t2"]
+[ext_resource type="Texture2D" uid="uid://dfnb3nq6s0em8" path="res://graphics/pokemon/croagunk/front_shiny.png" id="7_smfj0"]
+[ext_resource type="Texture2D" uid="uid://cqcmgp8rqycm1" path="res://graphics/pokemon/croagunk/icon.png" id="8_nwn0e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_khb3n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_deibh"]
+
+[sub_resource type="Resource" id="Resource_x3oix"]
+script = ExtResource("4_ltpkd")
+metodo = 1
+param = 37
+especieDestino = 454
+
+[sub_resource type="Resource" id="Resource_7rfer"]
+script = ExtResource("9_khb3n")
+moveID = 40
+
+[sub_resource type="Resource" id="Resource_ibtx1"]
+script = ExtResource("9_khb3n")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_rccgr"]
+script = ExtResource("9_khb3n")
+nivel = 4
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_x6g16"]
+script = ExtResource("9_khb3n")
+nivel = 8
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_w0vkx"]
+script = ExtResource("9_khb3n")
+nivel = 12
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_mdaup"]
+script = ExtResource("9_khb3n")
+nivel = 16
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_86k5i"]
+script = ExtResource("9_khb3n")
+nivel = 20
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_wx6ip"]
+script = ExtResource("9_khb3n")
+nivel = 24
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_yl7u1"]
+script = ExtResource("9_khb3n")
+nivel = 28
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_nc81r"]
+script = ExtResource("9_khb3n")
+nivel = 32
+moveID = 398
+
+[sub_resource type="Resource" id="Resource_e7bfm"]
+script = ExtResource("9_khb3n")
+nivel = 36
+moveID = 92
+
+[sub_resource type="Resource" id="Resource_xextr"]
+script = ExtResource("9_khb3n")
+nivel = 40
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_c1ak8"]
+script = ExtResource("9_khb3n")
+nivel = 44
+moveID = 188
+
+[sub_resource type="Resource" id="Resource_64ni6"]
+script = ExtResource("9_khb3n")
+nivel = 48
+moveID = 562
+
+[resource]
+script = ExtResource("10_deibh")
+id = 453
+baseHP = 48
+baseAttack = 61
+baseDefense = 40
+baseSpeed = 50
+baseSpAttack = 61
+baseSpDefense = 40
+types = Array[int]([4, 2])
+catchRate = 140
+evYieldAttack = 1
+itemRare = 487
+genderRatio = 127
+eggCycles = 10
+friendship = 100
+growthRate = 0
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([107, 87, 143])
+categoryName = "Toxic Mouth"
+speciesName = "Croagunk"
+cryID = ExtResource("3_5lk1m")
+natDexNum = 453
+height = 0.7
+weight = 23.0
+description = "Croagunk rarely fights fairly. Inflating
+its poison sacs, it fills the area with
+an odd sound and hits flinching
+opponents with a poison jab."
+bodyColor = 1
+frontNormal = ExtResource("6_kq2t2")
+frontShiny = ExtResource("7_smfj0")
+backNormal = ExtResource("1_na4wb")
+backShiny = ExtResource("2_vuvma")
+icon = ExtResource("8_nwn0e")
+frontPicYOffset = 9
+backPicYOffset = 6
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_khb3n")]([SubResource("Resource_7rfer"), SubResource("Resource_ibtx1"), SubResource("Resource_rccgr"), SubResource("Resource_x6g16"), SubResource("Resource_w0vkx"), SubResource("Resource_mdaup"), SubResource("Resource_86k5i"), SubResource("Resource_wx6ip"), SubResource("Resource_yl7u1"), SubResource("Resource_nc81r"), SubResource("Resource_e7bfm"), SubResource("Resource_xextr"), SubResource("Resource_c1ak8"), SubResource("Resource_64ni6")])
+evolutions = Array[ExtResource("4_ltpkd")]([SubResource("Resource_x3oix")])

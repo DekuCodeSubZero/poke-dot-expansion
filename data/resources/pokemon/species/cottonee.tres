@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7kr5f5ul1c6w"]
+
+[ext_resource type="Texture2D" uid="uid://btej04yspwf56" path="res://graphics/pokemon/cottonee/back.png" id="1_sba2t"]
+[ext_resource type="Texture2D" uid="uid://u7fkmyrowni3" path="res://graphics/pokemon/cottonee/back_shiny.png" id="2_nc02p"]
+[ext_resource type="AudioStream" uid="uid://qxfgsbdue4t2" path="res://sfx/se/cries/cottonee.wav" id="3_tgl35"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2lf71"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wyub8"]
+[ext_resource type="Texture2D" uid="uid://bipqyurvmq61v" path="res://graphics/pokemon/cottonee/front.png" id="6_t77qj"]
+[ext_resource type="Texture2D" uid="uid://5g1tksuuxtqo" path="res://graphics/pokemon/cottonee/front_shiny.png" id="7_xe5lg"]
+[ext_resource type="Texture2D" uid="uid://bvdl3urvbwg45" path="res://graphics/pokemon/cottonee/icon.png" id="8_nnba8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8r440"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_68bhc"]
+
+[sub_resource type="Resource" id="Resource_w4ha8"]
+script = ExtResource("4_2lf71")
+metodo = 3
+param = 216
+especieDestino = 547
+
+[sub_resource type="Resource" id="Resource_hjsj0"]
+script = ExtResource("9_8r440")
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_ipe1u"]
+script = ExtResource("9_8r440")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_jjywx"]
+script = ExtResource("9_8r440")
+nivel = 3
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_hv201"]
+script = ExtResource("9_8r440")
+nivel = 6
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_psd7b"]
+script = ExtResource("9_8r440")
+nivel = 12
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_b682d"]
+script = ExtResource("9_8r440")
+nivel = 15
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_mqykg"]
+script = ExtResource("9_8r440")
+nivel = 18
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_pan77"]
+script = ExtResource("9_8r440")
+nivel = 21
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_negkb"]
+script = ExtResource("9_8r440")
+nivel = 24
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_6grb8"]
+script = ExtResource("9_8r440")
+nivel = 27
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_tbkwh"]
+script = ExtResource("9_8r440")
+nivel = 30
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_rcwx1"]
+script = ExtResource("9_8r440")
+nivel = 33
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_14ltx"]
+script = ExtResource("9_8r440")
+nivel = 36
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_b4asg"]
+script = ExtResource("9_8r440")
+nivel = 39
+moveID = 241
+
+[sub_resource type="Resource" id="Resource_xb7eo"]
+script = ExtResource("9_8r440")
+nivel = 42
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_l24im"]
+script = ExtResource("9_8r440")
+nivel = 45
+moveID = 538
+
+[sub_resource type="Resource" id="Resource_eppmw"]
+script = ExtResource("9_8r440")
+nivel = 48
+moveID = 76
+
+[resource]
+script = ExtResource("10_68bhc")
+id = 546
+baseHP = 40
+baseAttack = 27
+baseDefense = 60
+baseSpeed = 66
+baseSpAttack = 37
+baseSpDefense = 50
+types = Array[int]([13, 13])
+catchRate = 190
+expYield = 56
+evYieldSpeed = 1
+itemRare = 455
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 6])
+abilities = Array[int]([158, 151, 34])
+categoryName = "Cotton Puff"
+speciesName = "Cottonee"
+cryID = ExtResource("3_tgl35")
+natDexNum = 546
+height = 0.3
+weight = 0.6
+description = "When it finds others of its kind, they all
+stick together. When enough of them
+have collected, the mass resembles a
+cumulonimbus cloud."
+bodyColor = 3
+frontNormal = ExtResource("6_t77qj")
+frontShiny = ExtResource("7_xe5lg")
+backNormal = ExtResource("1_sba2t")
+backShiny = ExtResource("2_nc02p")
+icon = ExtResource("8_nnba8")
+frontPicYOffset = 18
+backPicYOffset = 18
+levelUpLearnset = Array[ExtResource("9_8r440")]([SubResource("Resource_hjsj0"), SubResource("Resource_ipe1u"), SubResource("Resource_jjywx"), SubResource("Resource_hv201"), SubResource("Resource_psd7b"), SubResource("Resource_b682d"), SubResource("Resource_mqykg"), SubResource("Resource_pan77"), SubResource("Resource_negkb"), SubResource("Resource_6grb8"), SubResource("Resource_tbkwh"), SubResource("Resource_rcwx1"), SubResource("Resource_14ltx"), SubResource("Resource_b4asg"), SubResource("Resource_xb7eo"), SubResource("Resource_l24im"), SubResource("Resource_eppmw")])
+evolutions = Array[ExtResource("4_2lf71")]([SubResource("Resource_w4ha8")])

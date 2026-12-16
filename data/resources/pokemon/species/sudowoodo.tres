@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c05gmtkmr5dha"]
+
+[ext_resource type="Texture2D" uid="uid://d22vl2lkxajy6" path="res://graphics/pokemon/sudowoodo/back.png" id="1_mjfcu"]
+[ext_resource type="Texture2D" uid="uid://d3uty3euvllsj" path="res://graphics/pokemon/sudowoodo/back_shiny.png" id="2_novop"]
+[ext_resource type="AudioStream" uid="uid://bjju0jakgarv4" path="res://sfx/se/cries/sudowoodo.wav" id="3_n1ikf"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w71cr"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xn4qb"]
+[ext_resource type="Texture2D" uid="uid://842mj61xroou" path="res://graphics/pokemon/sudowoodo/front.png" id="6_mrp8w"]
+[ext_resource type="Texture2D" uid="uid://cb7e6rkccbsob" path="res://graphics/pokemon/sudowoodo/front_shiny.png" id="7_n51ic"]
+[ext_resource type="Texture2D" uid="uid://8rdcv6p4sa3m" path="res://graphics/pokemon/sudowoodo/icon.png" id="8_ognyb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_veydh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_k1nma"]
+
+[sub_resource type="Resource" id="Resource_rl0tk"]
+script = ExtResource("9_veydh")
+nivel = 0
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_e8bfj"]
+script = ExtResource("9_veydh")
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_i5f0e"]
+script = ExtResource("9_veydh")
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_gqbqb"]
+script = ExtResource("9_veydh")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_yw0vr"]
+script = ExtResource("9_veydh")
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_chsas"]
+script = ExtResource("9_veydh")
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_iv6cs"]
+script = ExtResource("9_veydh")
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_mcjuj"]
+script = ExtResource("9_veydh")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_u8vr4"]
+script = ExtResource("9_veydh")
+nivel = 12
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_otinq"]
+script = ExtResource("9_veydh")
+nivel = 16
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_hujcf"]
+script = ExtResource("9_veydh")
+nivel = 20
+moveID = 317
+
+[sub_resource type="Resource" id="Resource_f4q4d"]
+script = ExtResource("9_veydh")
+nivel = 24
+moveID = 669
+
+[sub_resource type="Resource" id="Resource_wt8yq"]
+script = ExtResource("9_veydh")
+nivel = 28
+moveID = 389
+
+[sub_resource type="Resource" id="Resource_ivuyr"]
+script = ExtResource("9_veydh")
+nivel = 32
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_1pt4s"]
+script = ExtResource("9_veydh")
+nivel = 36
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_rljcg"]
+script = ExtResource("9_veydh")
+nivel = 40
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_g125f"]
+script = ExtResource("9_veydh")
+nivel = 44
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_70wl0"]
+script = ExtResource("9_veydh")
+nivel = 48
+moveID = 457
+
+[resource]
+script = ExtResource("10_k1nma")
+id = 185
+baseHP = 70
+baseAttack = 100
+baseDefense = 115
+baseSpeed = 30
+baseSpAttack = 30
+baseSpDefense = 65
+types = Array[int]([6, 6])
+catchRate = 65
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([5, 69, 155])
+categoryName = "Imitation"
+speciesName = "Sudowoodo"
+cryID = ExtResource("3_n1ikf")
+natDexNum = 185
+height = 1.2
+weight = 38.0
+description = "It mimics a tree to avoid being attacked
+by enemies. But since its forelegs
+remain green throughout the year, it is
+easily identified as a fake in the winter."
+bodyColor = 5
+frontNormal = ExtResource("6_mrp8w")
+frontShiny = ExtResource("7_n51ic")
+backNormal = ExtResource("1_mjfcu")
+backShiny = ExtResource("2_novop")
+icon = ExtResource("8_ognyb")
+levelUpLearnset = Array[ExtResource("9_veydh")]([SubResource("Resource_rl0tk"), SubResource("Resource_e8bfj"), SubResource("Resource_i5f0e"), SubResource("Resource_gqbqb"), SubResource("Resource_yw0vr"), SubResource("Resource_chsas"), SubResource("Resource_iv6cs"), SubResource("Resource_mcjuj"), SubResource("Resource_u8vr4"), SubResource("Resource_otinq"), SubResource("Resource_hujcf"), SubResource("Resource_f4q4d"), SubResource("Resource_wt8yq"), SubResource("Resource_ivuyr"), SubResource("Resource_1pt4s"), SubResource("Resource_rljcg"), SubResource("Resource_g125f"), SubResource("Resource_70wl0")])

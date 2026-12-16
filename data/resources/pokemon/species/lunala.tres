@@ -1,0 +1,128 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ceu8tb2yaixun"]
+
+[ext_resource type="Texture2D" uid="uid://bdovkdrm26dcc" path="res://graphics/pokemon/lunala/back.png" id="1_6tb5e"]
+[ext_resource type="Texture2D" uid="uid://yfbmyhscgw8" path="res://graphics/pokemon/lunala/back_shiny.png" id="2_ifysf"]
+[ext_resource type="AudioStream" uid="uid://cwjp0gmxxo3pj" path="res://sfx/se/cries/lunala.wav" id="3_be0r5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uukyi"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vxfkx"]
+[ext_resource type="Texture2D" uid="uid://rqmy0pdp1ab6" path="res://graphics/pokemon/lunala/front.png" id="6_yhjgg"]
+[ext_resource type="Texture2D" uid="uid://dd3l6gxihuk3j" path="res://graphics/pokemon/lunala/front_shiny.png" id="7_706wg"]
+[ext_resource type="Texture2D" uid="uid://cu5bhnd4tj71i" path="res://graphics/pokemon/lunala/icon.png" id="8_m5xt4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vbn1f"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0gr1e"]
+
+[sub_resource type="Resource" id="Resource_hlev6"]
+script = ExtResource("9_vbn1f")
+nivel = 0
+moveID = 668
+
+[sub_resource type="Resource" id="Resource_tlr6o"]
+script = ExtResource("9_vbn1f")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_ydb2s"]
+script = ExtResource("9_vbn1f")
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_f6r10"]
+script = ExtResource("9_vbn1f")
+moveID = 100
+
+[sub_resource type="Resource" id="Resource_g7hig"]
+script = ExtResource("9_vbn1f")
+moveID = 322
+
+[sub_resource type="Resource" id="Resource_3owty"]
+script = ExtResource("9_vbn1f")
+nivel = 7
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_kjlp6"]
+script = ExtResource("9_vbn1f")
+nivel = 14
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_280qn"]
+script = ExtResource("9_vbn1f")
+nivel = 21
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_ut8ec"]
+script = ExtResource("9_vbn1f")
+nivel = 28
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_y3lin"]
+script = ExtResource("9_vbn1f")
+nivel = 35
+moveID = 236
+
+[sub_resource type="Resource" id="Resource_4pvcd"]
+script = ExtResource("9_vbn1f")
+nivel = 42
+moveID = 539
+
+[sub_resource type="Resource" id="Resource_0yxbj"]
+script = ExtResource("9_vbn1f")
+nivel = 49
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_23mi1"]
+script = ExtResource("9_vbn1f")
+nivel = 56
+moveID = 585
+
+[sub_resource type="Resource" id="Resource_fda81"]
+script = ExtResource("9_vbn1f")
+nivel = 63
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_3gf4e"]
+script = ExtResource("9_vbn1f")
+nivel = 70
+moveID = 138
+
+[sub_resource type="Resource" id="Resource_ikfts"]
+script = ExtResource("9_vbn1f")
+nivel = 77
+moveID = 469
+
+[resource]
+script = ExtResource("10_0gr1e")
+id = 792
+baseHP = 137
+baseAttack = 113
+baseDefense = 89
+baseSpeed = 97
+baseSpAttack = 137
+baseSpDefense = 107
+types = Array[int]([15, 8])
+catchRate = 3
+evYieldSpAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([231, 0, 0])
+categoryName = "Moone"
+speciesName = "Lunala"
+cryID = ExtResource("3_be0r5")
+natDexNum = 792
+height = 4.0
+weight = 120.0
+description = "When its third eye activates, away it flies
+to another world. This Pokémon devours
+light, drawing the moonless dark veil of
+night over the brightness of day."
+bodyColor = 6
+frontNormal = ExtResource("6_yhjgg")
+frontShiny = ExtResource("7_706wg")
+backNormal = ExtResource("1_6tb5e")
+backShiny = ExtResource("2_ifysf")
+icon = ExtResource("8_m5xt4")
+backPicYOffset = 2
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_vbn1f")]([SubResource("Resource_hlev6"), SubResource("Resource_tlr6o"), SubResource("Resource_ydb2s"), SubResource("Resource_f6r10"), SubResource("Resource_g7hig"), SubResource("Resource_3owty"), SubResource("Resource_kjlp6"), SubResource("Resource_280qn"), SubResource("Resource_ut8ec"), SubResource("Resource_y3lin"), SubResource("Resource_4pvcd"), SubResource("Resource_0yxbj"), SubResource("Resource_23mi1"), SubResource("Resource_fda81"), SubResource("Resource_3gf4e"), SubResource("Resource_ikfts")])
+isRestrictedLegendary = true
+isFrontierBanned = true

@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://r2a5o75gst42"]
+
+[ext_resource type="Texture2D" uid="uid://mo02k7xb0uf0" path="res://graphics/pokemon/quilava/back.png" id="1_s4yva"]
+[ext_resource type="Texture2D" uid="uid://c4toirjy5qp34" path="res://graphics/pokemon/quilava/back_shiny.png" id="2_o2es0"]
+[ext_resource type="AudioStream" uid="uid://bkbedqwnorowq" path="res://sfx/se/cries/quilava.wav" id="3_d4ke0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rolqf"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f7oju"]
+[ext_resource type="Texture2D" uid="uid://d3xh3of45la2c" path="res://graphics/pokemon/quilava/front.png" id="6_4uie4"]
+[ext_resource type="Texture2D" uid="uid://cajbb81mh45h1" path="res://graphics/pokemon/quilava/front_shiny.png" id="7_khq4j"]
+[ext_resource type="Texture2D" uid="uid://dpmrka80tr2dl" path="res://graphics/pokemon/quilava/icon.png" id="8_3twmr"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0o4hm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yecjp"]
+
+[sub_resource type="Resource" id="Resource_b4r5o"]
+script = ExtResource("4_rolqf")
+metodo = 1
+param = 36
+especieDestino = 157
+
+[sub_resource type="Resource" id="Resource_b4nee"]
+script = ExtResource("4_rolqf")
+metodo = 1
+param = 36
+especieDestino = 997
+
+[sub_resource type="Resource" id="Resource_2pbsh"]
+script = ExtResource("9_0o4hm")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_iprok"]
+script = ExtResource("9_0o4hm")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ol0a1"]
+script = ExtResource("9_0o4hm")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_mxb82"]
+script = ExtResource("9_0o4hm")
+nivel = 10
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_6rmty"]
+script = ExtResource("9_0o4hm")
+nivel = 13
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_fa7y6"]
+script = ExtResource("9_0o4hm")
+nivel = 20
+moveID = 172
+
+[sub_resource type="Resource" id="Resource_ycsdq"]
+script = ExtResource("9_0o4hm")
+nivel = 24
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_g175i"]
+script = ExtResource("9_0o4hm")
+nivel = 31
+moveID = 129
+
+[sub_resource type="Resource" id="Resource_xwkb1"]
+script = ExtResource("9_0o4hm")
+nivel = 35
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_mx2ys"]
+script = ExtResource("9_0o4hm")
+nivel = 42
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_o8qw7"]
+script = ExtResource("9_0o4hm")
+nivel = 46
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_co400"]
+script = ExtResource("9_0o4hm")
+nivel = 53
+moveID = 517
+
+[sub_resource type="Resource" id="Resource_g57wx"]
+script = ExtResource("9_0o4hm")
+nivel = 57
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_p0cnr"]
+script = ExtResource("9_0o4hm")
+nivel = 64
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_4rynf"]
+script = ExtResource("9_0o4hm")
+nivel = 68
+moveID = 315
+
+[sub_resource type="Resource" id="Resource_q65nm"]
+script = ExtResource("9_0o4hm")
+nivel = 75
+moveID = 284
+
+[resource]
+script = ExtResource("10_yecjp")
+id = 156
+baseHP = 58
+baseAttack = 64
+baseDefense = 58
+baseSpeed = 80
+baseSpAttack = 80
+baseSpDefense = 65
+types = Array[int]([11, 11])
+catchRate = 45
+expYield = 142
+evYieldSpeed = 1
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([66, 0, 18])
+categoryName = "Volcano"
+speciesName = "Quilava"
+cryID = ExtResource("3_d4ke0")
+natDexNum = 156
+height = 0.9
+weight = 19.0
+description = "It intimidates foes with intense gusts of
+flames and superheated air. Its quick
+nimbleness lets it dodge attacks even
+while scorching an enemy."
+bodyColor = 2
+frontNormal = ExtResource("6_4uie4")
+frontShiny = ExtResource("7_khq4j")
+backNormal = ExtResource("1_s4yva")
+backShiny = ExtResource("2_o2es0")
+icon = ExtResource("8_3twmr")
+levelUpLearnset = Array[ExtResource("9_0o4hm")]([SubResource("Resource_2pbsh"), SubResource("Resource_iprok"), SubResource("Resource_ol0a1"), SubResource("Resource_mxb82"), SubResource("Resource_6rmty"), SubResource("Resource_fa7y6"), SubResource("Resource_ycsdq"), SubResource("Resource_g175i"), SubResource("Resource_xwkb1"), SubResource("Resource_mx2ys"), SubResource("Resource_o8qw7"), SubResource("Resource_co400"), SubResource("Resource_g57wx"), SubResource("Resource_p0cnr"), SubResource("Resource_4rynf"), SubResource("Resource_q65nm")])
+evolutions = Array[ExtResource("4_rolqf")]([SubResource("Resource_b4r5o"), SubResource("Resource_b4nee")])

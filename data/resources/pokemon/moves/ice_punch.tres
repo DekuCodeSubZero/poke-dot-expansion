@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://1kbjqjjal3su"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_snrls"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_cd0po"]
+
+[sub_resource type="Resource" id="Resource_ubsn2"]
+script = ExtResource("1_snrls")
+moveEffect = 7
+chance = 10
+
+[resource]
+script = ExtResource("2_cd0po")
+id = 8
+moveName = "Ice Punch"
+description = "An icy punch that may
+leave the foe with frostbite."
+type = 16
+power = 75
+pp = 15
+makesContact = true
+punchingMove = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_snrls")]([SubResource("Resource_ubsn2")])

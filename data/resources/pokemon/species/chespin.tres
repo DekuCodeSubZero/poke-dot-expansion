@@ -1,0 +1,115 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://xhwb3gwnkdc1"]
+
+[ext_resource type="Texture2D" uid="uid://bvug0priatb6s" path="res://graphics/pokemon/chespin/back.png" id="1_tw0yy"]
+[ext_resource type="Texture2D" uid="uid://bkuhsmjdaeueq" path="res://graphics/pokemon/chespin/back_shiny.png" id="2_ewt5c"]
+[ext_resource type="AudioStream" uid="uid://cjf8wk24pdmhy" path="res://sfx/se/cries/chespin.wav" id="3_h8re7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_i8r68"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_244ef"]
+[ext_resource type="Texture2D" uid="uid://cpots4tokcq38" path="res://graphics/pokemon/chespin/front.png" id="6_3gure"]
+[ext_resource type="Texture2D" uid="uid://b37b5ov5gihmc" path="res://graphics/pokemon/chespin/front_shiny.png" id="7_sljm7"]
+[ext_resource type="Texture2D" uid="uid://dkamu7exj061c" path="res://graphics/pokemon/chespin/icon.png" id="8_visel"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_i40ys"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_krwit"]
+
+[sub_resource type="Resource" id="Resource_chd1c"]
+script = ExtResource("4_i8r68")
+metodo = 1
+param = 16
+especieDestino = 651
+
+[sub_resource type="Resource" id="Resource_54jqj"]
+script = ExtResource("9_i40ys")
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_5x1ss"]
+script = ExtResource("9_i40ys")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_aryx7"]
+script = ExtResource("9_i40ys")
+nivel = 8
+moveID = 205
+
+[sub_resource type="Resource" id="Resource_q28qw"]
+script = ExtResource("9_i40ys")
+nivel = 11
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_et06g"]
+script = ExtResource("9_i40ys")
+nivel = 15
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_tesvd"]
+script = ExtResource("9_i40ys")
+nivel = 18
+moveID = 42
+
+[sub_resource type="Resource" id="Resource_in4hl"]
+script = ExtResource("9_i40ys")
+nivel = 27
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_y36cn"]
+script = ExtResource("9_i40ys")
+nivel = 32
+moveID = 402
+
+[sub_resource type="Resource" id="Resource_abrf4"]
+script = ExtResource("9_i40ys")
+nivel = 35
+moveID = 341
+
+[sub_resource type="Resource" id="Resource_0odt8"]
+script = ExtResource("9_i40ys")
+nivel = 42
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_m1n20"]
+script = ExtResource("9_i40ys")
+nivel = 45
+moveID = 220
+
+[sub_resource type="Resource" id="Resource_4q2rr"]
+script = ExtResource("9_i40ys")
+nivel = 48
+moveID = 452
+
+[resource]
+script = ExtResource("10_krwit")
+id = 650
+baseHP = 56
+baseAttack = 61
+baseDefense = 65
+baseSpeed = 38
+baseSpAttack = 48
+baseSpDefense = 45
+types = Array[int]([13, 13])
+catchRate = 45
+expYield = 63
+evYieldDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([65, 0, 171])
+categoryName = "Spiny Nut"
+speciesName = "Chespin"
+cryID = ExtResource("3_h8re7")
+natDexNum = 650
+height = 0.4
+weight = 9.0
+description = "The quills on its head are usually soft.
+When it flexes them, the points become
+so hard and sharp that they can pierce
+rock without any effort."
+bodyColor = 3
+frontNormal = ExtResource("6_3gure")
+frontShiny = ExtResource("7_sljm7")
+backNormal = ExtResource("1_tw0yy")
+backShiny = ExtResource("2_ewt5c")
+icon = ExtResource("8_visel")
+frontPicYOffset = 11
+backPicYOffset = 6
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_i40ys")]([SubResource("Resource_54jqj"), SubResource("Resource_5x1ss"), SubResource("Resource_aryx7"), SubResource("Resource_q28qw"), SubResource("Resource_et06g"), SubResource("Resource_tesvd"), SubResource("Resource_in4hl"), SubResource("Resource_y36cn"), SubResource("Resource_abrf4"), SubResource("Resource_0odt8"), SubResource("Resource_m1n20"), SubResource("Resource_4q2rr")])
+evolutions = Array[ExtResource("4_i8r68")]([SubResource("Resource_chd1c")])

@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rsa7ppt3av05"]
+
+[ext_resource type="Texture2D" uid="uid://c802hpudwp41" path="res://graphics/pokemon/basculegion/f/back.png" id="1_vkp08"]
+[ext_resource type="Texture2D" uid="uid://bcg0ixsdcu73n" path="res://graphics/pokemon/basculegion/f/back_shiny.png" id="2_ljapd"]
+[ext_resource type="AudioStream" uid="uid://ugvjfci2a7ta" path="res://sfx/se/cries/basculegion.wav" id="3_1bufv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nv2ga"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sj1sq"]
+[ext_resource type="Texture2D" uid="uid://draorke226fem" path="res://graphics/pokemon/basculegion/f/front.png" id="6_kdu8l"]
+[ext_resource type="Texture2D" uid="uid://kp3m1vuihgfb" path="res://graphics/pokemon/basculegion/f/front_shiny.png" id="7_cvsyl"]
+[ext_resource type="Texture2D" uid="uid://deynwhbqnvfrs" path="res://graphics/pokemon/basculegion/f/icon.png" id="8_0hb2v"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_43jub"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t62sk"]
+
+[sub_resource type="Resource" id="Resource_7hulg"]
+script = ExtResource("9_43jub")
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_bn7ea"]
+script = ExtResource("9_43jub")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_u7ymj"]
+script = ExtResource("9_43jub")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_a21mn"]
+script = ExtResource("9_43jub")
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_bmymj"]
+script = ExtResource("9_43jub")
+nivel = 4
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_or42h"]
+script = ExtResource("9_43jub")
+nivel = 8
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_gye6x"]
+script = ExtResource("9_43jub")
+nivel = 12
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_e8ipk"]
+script = ExtResource("9_43jub")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_qltum"]
+script = ExtResource("9_43jub")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_odmdk"]
+script = ExtResource("9_43jub")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_uasag"]
+script = ExtResource("9_43jub")
+nivel = 28
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_k1xba"]
+script = ExtResource("9_43jub")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_7d8xw"]
+script = ExtResource("9_43jub")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_cnfxv"]
+script = ExtResource("9_43jub")
+nivel = 40
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_gklsc"]
+script = ExtResource("9_43jub")
+nivel = 44
+moveID = 762
+
+[sub_resource type="Resource" id="Resource_527o8"]
+script = ExtResource("9_43jub")
+nivel = 48
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_0s0h5"]
+script = ExtResource("9_43jub")
+nivel = 52
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_ysegb"]
+script = ExtResource("9_43jub")
+nivel = 56
+moveID = 457
+
+[resource]
+script = ExtResource("10_t62sk")
+id = 1234
+baseHP = 120
+baseAttack = 92
+baseDefense = 65
+baseSpeed = 78
+baseSpAttack = 100
+baseSpDefense = 75
+types = Array[int]([12, 8])
+catchRate = 45
+expYield = 265
+evYieldHP = 3
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 91, 104])
+categoryName = "Big Fish"
+speciesName = "Basculegion"
+cryID = ExtResource("3_1bufv")
+natDexNum = 902
+height = 3.0
+weight = 110.0
+description = "The souls of its comrades cloak its
+body and propel it effortlessly
+through even raging rapids."
+bodyColor = 3
+frontNormal = ExtResource("6_kdu8l")
+frontShiny = ExtResource("7_cvsyl")
+backNormal = ExtResource("1_vkp08")
+backShiny = ExtResource("2_ljapd")
+icon = ExtResource("8_0hb2v")
+backPicYOffset = 8
+enemyMonElevation = 5
+levelUpLearnset = Array[ExtResource("9_43jub")]([SubResource("Resource_7hulg"), SubResource("Resource_bn7ea"), SubResource("Resource_u7ymj"), SubResource("Resource_a21mn"), SubResource("Resource_bmymj"), SubResource("Resource_or42h"), SubResource("Resource_gye6x"), SubResource("Resource_e8ipk"), SubResource("Resource_qltum"), SubResource("Resource_odmdk"), SubResource("Resource_uasag"), SubResource("Resource_k1xba"), SubResource("Resource_7d8xw"), SubResource("Resource_cnfxv"), SubResource("Resource_gklsc"), SubResource("Resource_527o8"), SubResource("Resource_0s0h5"), SubResource("Resource_ysegb")])
+formSpeciesIDTable = Array[int]([902, 1234])

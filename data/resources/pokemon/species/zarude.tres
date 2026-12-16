@@ -1,0 +1,137 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgtm234ttd32s"]
+
+[ext_resource type="Texture2D" uid="uid://2scn6grwpb26" path="res://graphics/pokemon/zarude/back.png" id="1_lc8mi"]
+[ext_resource type="Texture2D" uid="uid://dj7fwtp14tlvw" path="res://graphics/pokemon/zarude/back_shiny.png" id="2_3wbav"]
+[ext_resource type="AudioStream" uid="uid://cfktkxw0pa1ig" path="res://sfx/se/cries/zarude.wav" id="3_hr7c5"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_gsoqe"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6umjc"]
+[ext_resource type="Texture2D" uid="uid://6cx5vyajrlaw" path="res://graphics/pokemon/zarude/front.png" id="6_r5rp6"]
+[ext_resource type="Texture2D" uid="uid://wvcieu3pbnq7" path="res://graphics/pokemon/zarude/front_shiny.png" id="7_uyewg"]
+[ext_resource type="Texture2D" uid="uid://bnhn0ih4pn1vd" path="res://graphics/pokemon/zarude/icon.png" id="8_ufoxy"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ulta3"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_da6ec"]
+
+[sub_resource type="Resource" id="Resource_uiw0t"]
+script = ExtResource("9_ulta3")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_uenbj"]
+script = ExtResource("9_ulta3")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_gb74h"]
+script = ExtResource("9_ulta3")
+nivel = 6
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_cwwss"]
+script = ExtResource("9_ulta3")
+nivel = 12
+moveID = 22
+
+[sub_resource type="Resource" id="Resource_gfs78"]
+script = ExtResource("9_ulta3")
+nivel = 18
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_3e13d"]
+script = ExtResource("9_ulta3")
+nivel = 24
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_n6ma8"]
+script = ExtResource("9_ulta3")
+nivel = 30
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_7txcw"]
+script = ExtResource("9_ulta3")
+nivel = 36
+moveID = 447
+
+[sub_resource type="Resource" id="Resource_pmpp2"]
+script = ExtResource("9_ulta3")
+nivel = 42
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_sjbxc"]
+script = ExtResource("9_ulta3")
+nivel = 48
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_ssodc"]
+script = ExtResource("9_ulta3")
+nivel = 54
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_wbxod"]
+script = ExtResource("9_ulta3")
+nivel = 60
+moveID = 412
+
+[sub_resource type="Resource" id="Resource_jyane"]
+script = ExtResource("9_ulta3")
+nivel = 66
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_6e0qq"]
+script = ExtResource("9_ulta3")
+nivel = 72
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_hhfie"]
+script = ExtResource("9_ulta3")
+nivel = 78
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_sbsar"]
+script = ExtResource("9_ulta3")
+nivel = 84
+moveID = 438
+
+[sub_resource type="Resource" id="Resource_8a1ex"]
+script = ExtResource("9_ulta3")
+nivel = 90
+moveID = 744
+
+[resource]
+script = ExtResource("10_da6ec")
+id = 893
+baseHP = 105
+baseAttack = 120
+baseDefense = 105
+baseSpeed = 105
+baseSpAttack = 70
+baseSpDefense = 95
+types = Array[int]([18, 13])
+catchRate = 3
+expYield = 300
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([102, 0, 0])
+categoryName = "Rogue Monkey"
+speciesName = "Zarude"
+cryID = ExtResource("3_hr7c5")
+natDexNum = 893
+height = 1.8
+weight = 70.0
+description = "Within dense forests, this Pokémon lives
+in a pack with others of its kind. It's
+incredibly aggressive, and the other
+Pokémon of the forest fear it."
+bodyColor = 3
+frontNormal = ExtResource("6_r5rp6")
+frontShiny = ExtResource("7_uyewg")
+backNormal = ExtResource("1_lc8mi")
+backShiny = ExtResource("2_3wbav")
+icon = ExtResource("8_ufoxy")
+frontPicYOffset = 2
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_ulta3")]([SubResource("Resource_uiw0t"), SubResource("Resource_uenbj"), SubResource("Resource_gb74h"), SubResource("Resource_cwwss"), SubResource("Resource_gfs78"), SubResource("Resource_3e13d"), SubResource("Resource_n6ma8"), SubResource("Resource_7txcw"), SubResource("Resource_pmpp2"), SubResource("Resource_sjbxc"), SubResource("Resource_ssodc"), SubResource("Resource_wbxod"), SubResource("Resource_jyane"), SubResource("Resource_6e0qq"), SubResource("Resource_hhfie"), SubResource("Resource_sbsar"), SubResource("Resource_8a1ex")])
+formSpeciesIDTable = Array[int]([893, 1231])
+isMythical = true
+isFrontierBanned = true

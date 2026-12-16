@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dmh1sw5fbxnn4"]
+
+[ext_resource type="Texture2D" uid="uid://vfj023f5vawy" path="res://graphics/pokemon/basculin/white_striped/back.png" id="1_rj5t2"]
+[ext_resource type="Texture2D" uid="uid://tmfe7qjq1482" path="res://graphics/pokemon/basculin/white_striped/back_shiny.png" id="2_5iguq"]
+[ext_resource type="AudioStream" uid="uid://d3gr0sb5ky8vs" path="res://sfx/se/cries/basculin.wav" id="3_oax2j"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_aeprs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wgmtk"]
+[ext_resource type="Texture2D" uid="uid://nukwfbtwrhqq" path="res://graphics/pokemon/basculin/white_striped/front.png" id="6_bj6p3"]
+[ext_resource type="Texture2D" uid="uid://dn4q1qm5su2ii" path="res://graphics/pokemon/basculin/white_striped/front_shiny.png" id="7_wv0rx"]
+[ext_resource type="Texture2D" uid="uid://sqb184idmci3" path="res://graphics/pokemon/basculin/white_striped/icon.png" id="8_pmwwn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_03x5n"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_phurd"]
+
+[sub_resource type="Resource" id="Resource_ay5hp"]
+script = ExtResource("4_aeprs")
+metodo = 1
+especieDestino = 902
+
+[sub_resource type="Resource" id="Resource_dak2b"]
+script = ExtResource("4_aeprs")
+metodo = 1
+especieDestino = 1234
+
+[sub_resource type="Resource" id="Resource_rwhmh"]
+script = ExtResource("9_03x5n")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_i8gb5"]
+script = ExtResource("9_03x5n")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_i67hq"]
+script = ExtResource("9_03x5n")
+nivel = 4
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_o4dt7"]
+script = ExtResource("9_03x5n")
+nivel = 8
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_sat6f"]
+script = ExtResource("9_03x5n")
+nivel = 12
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_vyu7p"]
+script = ExtResource("9_03x5n")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_5481g"]
+script = ExtResource("9_03x5n")
+nivel = 20
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_nsj8n"]
+script = ExtResource("9_03x5n")
+nivel = 24
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_51v0y"]
+script = ExtResource("9_03x5n")
+nivel = 28
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_1x2b8"]
+script = ExtResource("9_03x5n")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_r1elv"]
+script = ExtResource("9_03x5n")
+nivel = 36
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_r7bqw"]
+script = ExtResource("9_03x5n")
+nivel = 40
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_6ld5g"]
+script = ExtResource("9_03x5n")
+nivel = 44
+moveID = 762
+
+[sub_resource type="Resource" id="Resource_l24ih"]
+script = ExtResource("9_03x5n")
+nivel = 48
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_fel5x"]
+script = ExtResource("9_03x5n")
+nivel = 52
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_pvgfa"]
+script = ExtResource("9_03x5n")
+nivel = 56
+moveID = 457
+
+[resource]
+script = ExtResource("10_phurd")
+id = 1091
+baseHP = 70
+baseAttack = 92
+baseDefense = 65
+baseSpeed = 98
+baseSpAttack = 80
+baseSpDefense = 55
+types = Array[int]([12, 12])
+catchRate = 190
+expYield = 161
+evYieldSpeed = 2
+itemRare = 398
+genderRatio = 127
+eggCycles = 40
+growthRate = 0
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([155, 91, 104])
+categoryName = "Mellow"
+speciesName = "Basculin"
+cryID = ExtResource("3_oax2j")
+natDexNum = 550
+height = 1.0
+weight = 18.0
+description = "While this ancient form of Basculin shares
+a vast array of qualities with other forms,
+it differs in several respects, including
+demeanor, being much gentler than others."
+bodyColor = 3
+frontNormal = ExtResource("6_bj6p3")
+frontShiny = ExtResource("7_wv0rx")
+backNormal = ExtResource("1_rj5t2")
+backShiny = ExtResource("2_5iguq")
+icon = ExtResource("8_pmwwn")
+frontPicYOffset = 12
+backPicYOffset = 16
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_03x5n")]([SubResource("Resource_rwhmh"), SubResource("Resource_i8gb5"), SubResource("Resource_i67hq"), SubResource("Resource_o4dt7"), SubResource("Resource_sat6f"), SubResource("Resource_vyu7p"), SubResource("Resource_5481g"), SubResource("Resource_nsj8n"), SubResource("Resource_51v0y"), SubResource("Resource_1x2b8"), SubResource("Resource_r1elv"), SubResource("Resource_r7bqw"), SubResource("Resource_6ld5g"), SubResource("Resource_l24ih"), SubResource("Resource_fel5x"), SubResource("Resource_pvgfa")])
+evolutions = Array[ExtResource("4_aeprs")]([SubResource("Resource_ay5hp"), SubResource("Resource_dak2b")])
+formSpeciesIDTable = Array[int]([550, 1090, 1091])

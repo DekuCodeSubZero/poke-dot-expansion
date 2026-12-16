@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b60tv4dthl4ca"]
+
+[ext_resource type="Texture2D" uid="uid://cke7hl67bk3pk" path="res://graphics/pokemon/scraggy/back.png" id="1_w4kl4"]
+[ext_resource type="Texture2D" uid="uid://c4plgs02lgewt" path="res://graphics/pokemon/scraggy/back_shiny.png" id="2_wtwe0"]
+[ext_resource type="AudioStream" uid="uid://d21n364wq030r" path="res://sfx/se/cries/scraggy.wav" id="3_yfu27"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7go7h"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_krpyn"]
+[ext_resource type="Texture2D" uid="uid://d20rfqt8asukk" path="res://graphics/pokemon/scraggy/front.png" id="6_ipl0a"]
+[ext_resource type="Texture2D" uid="uid://cfl6h7h1lvu2" path="res://graphics/pokemon/scraggy/front_shiny.png" id="7_r5qp6"]
+[ext_resource type="Texture2D" uid="uid://6xnubtt0cfp6" path="res://graphics/pokemon/scraggy/icon.png" id="8_7hobn"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_j7b25"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8f3b8"]
+
+[sub_resource type="Resource" id="Resource_shwu3"]
+script = ExtResource("4_7go7h")
+metodo = 1
+param = 39
+especieDestino = 560
+
+[sub_resource type="Resource" id="Resource_rslr5"]
+script = ExtResource("9_j7b25")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_vgkkt"]
+script = ExtResource("9_j7b25")
+moveID = 67
+
+[sub_resource type="Resource" id="Resource_y7but"]
+script = ExtResource("9_j7b25")
+nivel = 4
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_esl3v"]
+script = ExtResource("9_j7b25")
+nivel = 8
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_l38d1"]
+script = ExtResource("9_j7b25")
+nivel = 12
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_tufc2"]
+script = ExtResource("9_j7b25")
+nivel = 16
+moveID = 263
+
+[sub_resource type="Resource" id="Resource_bgsg7"]
+script = ExtResource("9_j7b25")
+nivel = 20
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_l1k2o"]
+script = ExtResource("9_j7b25")
+nivel = 24
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_hc33h"]
+script = ExtResource("9_j7b25")
+nivel = 28
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_ktnrl"]
+script = ExtResource("9_j7b25")
+nivel = 32
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_fuwnk"]
+script = ExtResource("9_j7b25")
+nivel = 36
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_s7mim"]
+script = ExtResource("9_j7b25")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_5iktb"]
+script = ExtResource("9_j7b25")
+nivel = 44
+moveID = 136
+
+[sub_resource type="Resource" id="Resource_ns3fb"]
+script = ExtResource("9_j7b25")
+nivel = 48
+moveID = 264
+
+[sub_resource type="Resource" id="Resource_12sx4"]
+script = ExtResource("9_j7b25")
+nivel = 52
+moveID = 457
+
+[resource]
+script = ExtResource("10_8f3b8")
+id = 559
+baseHP = 50
+baseAttack = 75
+baseDefense = 70
+baseSpeed = 48
+baseSpAttack = 35
+baseSpDefense = 70
+types = Array[int]([18, 2])
+catchRate = 180
+expYield = 70
+evYieldAttack = 1
+itemRare = 490
+genderRatio = 127
+eggCycles = 15
+friendship = 35
+growthRate = 0
+eggGroups = Array[int]([5, 14])
+abilities = Array[int]([61, 153, 22])
+categoryName = "Shedding"
+speciesName = "Scraggy"
+cryID = ExtResource("3_yfu27")
+natDexNum = 559
+height = 0.6
+weight = 11.8
+description = "Its skin has a rubbery elasticity, so it
+can reduce damage by defensively
+pulling its skin up to its neck.
+Its skull is massively thick."
+bodyColor = 2
+frontNormal = ExtResource("6_ipl0a")
+frontShiny = ExtResource("7_r5qp6")
+backNormal = ExtResource("1_w4kl4")
+backShiny = ExtResource("2_wtwe0")
+icon = ExtResource("8_7hobn")
+frontPicYOffset = 11
+backPicYOffset = 7
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_j7b25")]([SubResource("Resource_rslr5"), SubResource("Resource_vgkkt"), SubResource("Resource_y7but"), SubResource("Resource_esl3v"), SubResource("Resource_l38d1"), SubResource("Resource_tufc2"), SubResource("Resource_bgsg7"), SubResource("Resource_l1k2o"), SubResource("Resource_hc33h"), SubResource("Resource_ktnrl"), SubResource("Resource_fuwnk"), SubResource("Resource_s7mim"), SubResource("Resource_5iktb"), SubResource("Resource_ns3fb"), SubResource("Resource_12sx4")])
+evolutions = Array[ExtResource("4_7go7h")]([SubResource("Resource_shwu3")])

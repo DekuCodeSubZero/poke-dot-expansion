@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://7wch452o715j"]
+
+[ext_resource type="Texture2D" uid="uid://cwdpbcum0uovv" path="res://graphics/pokemon/oshawott/back.png" id="1_rdqnt"]
+[ext_resource type="Texture2D" uid="uid://br48hwgqeovae" path="res://graphics/pokemon/oshawott/back_shiny.png" id="2_nyiy0"]
+[ext_resource type="AudioStream" uid="uid://brg214lmgv46s" path="res://sfx/se/cries/oshawott.wav" id="3_r2068"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7q0ib"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fyfsn"]
+[ext_resource type="Texture2D" uid="uid://dhem36jalcfco" path="res://graphics/pokemon/oshawott/front.png" id="6_t37cx"]
+[ext_resource type="Texture2D" uid="uid://bhko0al5s4upn" path="res://graphics/pokemon/oshawott/front_shiny.png" id="7_l25ah"]
+[ext_resource type="Texture2D" uid="uid://bp751yeoo6jhj" path="res://graphics/pokemon/oshawott/icon.png" id="8_7132g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4ouyj"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_e0603"]
+
+[sub_resource type="Resource" id="Resource_o4mu6"]
+script = ExtResource("4_7q0ib")
+metodo = 1
+param = 17
+especieDestino = 502
+
+[sub_resource type="Resource" id="Resource_olljm"]
+script = ExtResource("9_4ouyj")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_tquq0"]
+script = ExtResource("9_4ouyj")
+nivel = 5
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_160f7"]
+script = ExtResource("9_4ouyj")
+nivel = 7
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_xms6q"]
+script = ExtResource("9_4ouyj")
+nivel = 11
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_ssy43"]
+script = ExtResource("9_4ouyj")
+nivel = 13
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_cjekp"]
+script = ExtResource("9_4ouyj")
+nivel = 17
+moveID = 534
+
+[sub_resource type="Resource" id="Resource_8ofng"]
+script = ExtResource("9_4ouyj")
+nivel = 19
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_0srq0"]
+script = ExtResource("9_4ouyj")
+nivel = 23
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_jg2d0"]
+script = ExtResource("9_4ouyj")
+nivel = 25
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_meojx"]
+script = ExtResource("9_4ouyj")
+nivel = 29
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_fpis7"]
+script = ExtResource("9_4ouyj")
+nivel = 31
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_4cpfo"]
+script = ExtResource("9_4ouyj")
+nivel = 35
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_qww1x"]
+script = ExtResource("9_4ouyj")
+nivel = 37
+moveID = 514
+
+[sub_resource type="Resource" id="Resource_2rt18"]
+script = ExtResource("9_4ouyj")
+nivel = 41
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_u0hdi"]
+script = ExtResource("9_4ouyj")
+nivel = 43
+moveID = 56
+
+[resource]
+script = ExtResource("10_e0603")
+id = 501
+baseHP = 55
+baseAttack = 55
+baseDefense = 45
+baseSpeed = 45
+baseSpAttack = 63
+baseSpDefense = 45
+types = Array[int]([12, 12])
+catchRate = 45
+expYield = 62
+evYieldSpAttack = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([67, 0, 75])
+categoryName = "Sea Otter"
+speciesName = "Oshawott"
+cryID = ExtResource("3_r2068")
+natDexNum = 501
+height = 0.5
+weight = 5.9
+description = "The scalchop on its stomach isn't just
+used for battle, it can be used to break
+open hard berries as well. It is made
+from the same element as its claws."
+bodyColor = 1
+frontNormal = ExtResource("6_t37cx")
+frontShiny = ExtResource("7_l25ah")
+backNormal = ExtResource("1_rdqnt")
+backShiny = ExtResource("2_nyiy0")
+icon = ExtResource("8_7132g")
+frontPicYOffset = 14
+backPicYOffset = 14
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_4ouyj")]([SubResource("Resource_olljm"), SubResource("Resource_tquq0"), SubResource("Resource_160f7"), SubResource("Resource_xms6q"), SubResource("Resource_ssy43"), SubResource("Resource_cjekp"), SubResource("Resource_8ofng"), SubResource("Resource_0srq0"), SubResource("Resource_jg2d0"), SubResource("Resource_meojx"), SubResource("Resource_fpis7"), SubResource("Resource_4cpfo"), SubResource("Resource_qww1x"), SubResource("Resource_2rt18"), SubResource("Resource_u0hdi")])
+evolutions = Array[ExtResource("4_7q0ib")]([SubResource("Resource_o4mu6")])

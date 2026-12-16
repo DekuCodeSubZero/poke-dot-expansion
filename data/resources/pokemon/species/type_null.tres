@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dvcbsls1opqc1"]
+
+[ext_resource type="Texture2D" uid="uid://cfxccmis5r1eb" path="res://graphics/pokemon/type_null/back.png" id="1_jspgk"]
+[ext_resource type="Texture2D" uid="uid://brd74tmi5dqje" path="res://graphics/pokemon/type_null/back_shiny.png" id="2_y3ecp"]
+[ext_resource type="AudioStream" uid="uid://wbocrdw67oxy" path="res://sfx/se/cries/type_null.wav" id="3_f4fjc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_g4wqs"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_33poo"]
+[ext_resource type="Texture2D" uid="uid://cru1757b8tix4" path="res://graphics/pokemon/type_null/front.png" id="6_1b8pf"]
+[ext_resource type="Texture2D" uid="uid://njbiilfwqift" path="res://graphics/pokemon/type_null/front_shiny.png" id="7_h06fs"]
+[ext_resource type="Texture2D" uid="uid://jmhyftcaj3yj" path="res://graphics/pokemon/type_null/icon.png" id="8_1tebc"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vhoa2"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4qgkn"]
+
+[sub_resource type="Resource" id="Resource_b3tld"]
+script = ExtResource("4_g4wqs")
+metodo = 1
+especieDestino = 773
+
+[sub_resource type="Resource" id="Resource_j7kld"]
+script = ExtResource("9_vhoa2")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_bscrb"]
+script = ExtResource("9_vhoa2")
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_ca2qp"]
+script = ExtResource("9_vhoa2")
+nivel = 5
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_frsdq"]
+script = ExtResource("9_vhoa2")
+nivel = 10
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_nq68n"]
+script = ExtResource("9_vhoa2")
+nivel = 15
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_7l86r"]
+script = ExtResource("9_vhoa2")
+nivel = 20
+moveID = 319
+
+[sub_resource type="Resource" id="Resource_rwwg0"]
+script = ExtResource("9_vhoa2")
+nivel = 25
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_b2qie"]
+script = ExtResource("9_vhoa2")
+nivel = 30
+moveID = 403
+
+[sub_resource type="Resource" id="Resource_smhtq"]
+script = ExtResource("9_vhoa2")
+nivel = 35
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_ssf7q"]
+script = ExtResource("9_vhoa2")
+nivel = 40
+moveID = 404
+
+[sub_resource type="Resource" id="Resource_x1ixd"]
+script = ExtResource("9_vhoa2")
+nivel = 45
+moveID = 442
+
+[sub_resource type="Resource" id="Resource_yf5h6"]
+script = ExtResource("9_vhoa2")
+nivel = 50
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_q4p2t"]
+script = ExtResource("9_vhoa2")
+nivel = 55
+moveID = 38
+
+[resource]
+script = ExtResource("10_4qgkn")
+id = 772
+baseHP = 95
+baseAttack = 95
+baseDefense = 95
+baseSpeed = 59
+baseSpAttack = 95
+baseSpDefense = 95
+types = Array[int]([1, 1])
+catchRate = 3
+expYield = 107
+evYieldHP = 2
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([4, 0, 0])
+categoryName = "Synthetic"
+speciesName = "Type: Null"
+cryID = ExtResource("3_f4fjc")
+natDexNum = 772
+height = 1.9
+weight = 120.5
+description = "Due to the danger that this synthetic
+Pokémon may go on a rampage, it wears a
+control mask to restrain its capabilities.
+It has some hidden special power."
+bodyColor = 7
+frontNormal = ExtResource("6_1b8pf")
+frontShiny = ExtResource("7_h06fs")
+backNormal = ExtResource("1_jspgk")
+backShiny = ExtResource("2_y3ecp")
+icon = ExtResource("8_1tebc")
+frontPicYOffset = 2
+backPicYOffset = 1
+levelUpLearnset = Array[ExtResource("9_vhoa2")]([SubResource("Resource_j7kld"), SubResource("Resource_bscrb"), SubResource("Resource_ca2qp"), SubResource("Resource_frsdq"), SubResource("Resource_nq68n"), SubResource("Resource_7l86r"), SubResource("Resource_rwwg0"), SubResource("Resource_b2qie"), SubResource("Resource_smhtq"), SubResource("Resource_ssf7q"), SubResource("Resource_x1ixd"), SubResource("Resource_yf5h6"), SubResource("Resource_q4p2t")])
+evolutions = Array[ExtResource("4_g4wqs")]([SubResource("Resource_b3tld")])
+isSubLegendary = true

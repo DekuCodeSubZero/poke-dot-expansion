@@ -1,0 +1,123 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b7arshc48tnc1"]
+
+[ext_resource type="Texture2D" uid="uid://du6mi5tfp7f0" path="res://graphics/pokemon/spidops/back.png" id="1_y6yjs"]
+[ext_resource type="Texture2D" uid="uid://dwb5wvk0vvvuq" path="res://graphics/pokemon/spidops/back_shiny.png" id="2_1olcv"]
+[ext_resource type="AudioStream" uid="uid://cfholeo87vhtb" path="res://sfx/se/cries/spidops.wav" id="3_u12ju"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0nvtb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ngysh"]
+[ext_resource type="Texture2D" uid="uid://bid0uxvny45hy" path="res://graphics/pokemon/spidops/front.png" id="6_l0vms"]
+[ext_resource type="Texture2D" uid="uid://1b2enqshqjlc" path="res://graphics/pokemon/spidops/front_shiny.png" id="7_l6isp"]
+[ext_resource type="Texture2D" uid="uid://caxg5wp0rmmmg" path="res://graphics/pokemon/spidops/icon.png" id="8_j4yqh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ghab1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kwl6j"]
+
+[sub_resource type="Resource" id="Resource_2gagj"]
+script = ExtResource("9_ghab1")
+nivel = 0
+moveID = 780
+
+[sub_resource type="Resource" id="Resource_rtkrp"]
+script = ExtResource("9_ghab1")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_dhs0s"]
+script = ExtResource("9_ghab1")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_go57b"]
+script = ExtResource("9_ghab1")
+nivel = 5
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_dkxjh"]
+script = ExtResource("9_ghab1")
+nivel = 8
+moveID = 372
+
+[sub_resource type="Resource" id="Resource_jg7kv"]
+script = ExtResource("9_ghab1")
+nivel = 11
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_aqiq0"]
+script = ExtResource("9_ghab1")
+nivel = 14
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_nnnon"]
+script = ExtResource("9_ghab1")
+nivel = 19
+moveID = 335
+
+[sub_resource type="Resource" id="Resource_miwju"]
+script = ExtResource("9_ghab1")
+nivel = 24
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_exbup"]
+script = ExtResource("9_ghab1")
+nivel = 28
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_uqud1"]
+script = ExtResource("9_ghab1")
+nivel = 33
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_bdqoa"]
+script = ExtResource("9_ghab1")
+nivel = 37
+moveID = 380
+
+[sub_resource type="Resource" id="Resource_c35pf"]
+script = ExtResource("9_ghab1")
+nivel = 41
+moveID = 509
+
+[sub_resource type="Resource" id="Resource_ad0mn"]
+script = ExtResource("9_ghab1")
+nivel = 45
+moveID = 638
+
+[sub_resource type="Resource" id="Resource_r2iso"]
+script = ExtResource("9_ghab1")
+nivel = 49
+moveID = 734
+
+[resource]
+script = ExtResource("10_kwl6j")
+id = 1302
+baseHP = 60
+baseAttack = 79
+baseDefense = 92
+baseSpeed = 35
+baseSpAttack = 52
+baseSpDefense = 86
+types = Array[int]([7, 7])
+catchRate = 120
+expYield = 141
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([15, 0, 198])
+categoryName = "Trap"
+speciesName = "Spidops"
+cryID = ExtResource("3_u12ju")
+natDexNum = 1302
+height = 1.0
+weight = 16.5
+description = "It clings to branches and ceilings
+using its threads and moves without
+a sound. It takes out its prey
+before the prey even notices it."
+bodyColor = 3
+frontNormal = ExtResource("6_l0vms")
+frontShiny = ExtResource("7_l6isp")
+backNormal = ExtResource("1_y6yjs")
+backShiny = ExtResource("2_1olcv")
+icon = ExtResource("8_j4yqh")
+frontPicYOffset = 5
+backPicYOffset = 11
+levelUpLearnset = Array[ExtResource("9_ghab1")]([SubResource("Resource_2gagj"), SubResource("Resource_rtkrp"), SubResource("Resource_dhs0s"), SubResource("Resource_go57b"), SubResource("Resource_dkxjh"), SubResource("Resource_jg7kv"), SubResource("Resource_aqiq0"), SubResource("Resource_nnnon"), SubResource("Resource_miwju"), SubResource("Resource_exbup"), SubResource("Resource_uqud1"), SubResource("Resource_bdqoa"), SubResource("Resource_c35pf"), SubResource("Resource_ad0mn"), SubResource("Resource_r2iso")])

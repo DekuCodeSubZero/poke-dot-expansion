@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ecnpompr8amf"]
+
+[ext_resource type="Texture2D" uid="uid://sskcy3nbvkwc" path="res://graphics/pokemon/venonat/back.png" id="1_oc0r6"]
+[ext_resource type="Texture2D" uid="uid://tknnvx6705m3" path="res://graphics/pokemon/venonat/back_shiny.png" id="2_y665v"]
+[ext_resource type="AudioStream" uid="uid://tiuqwg17tyre" path="res://sfx/se/cries/venonat.wav" id="3_27b8s"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5wtl8"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hg5xn"]
+[ext_resource type="Texture2D" uid="uid://d2iibc55gfr1" path="res://graphics/pokemon/venonat/front.png" id="6_802i4"]
+[ext_resource type="Texture2D" uid="uid://bd86n0wuaiff" path="res://graphics/pokemon/venonat/front_shiny.png" id="7_dydnq"]
+[ext_resource type="Texture2D" uid="uid://c4rmecm3olcst" path="res://graphics/pokemon/venonat/icon.png" id="8_pw260"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_oja3k"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lhici"]
+
+[sub_resource type="Resource" id="Resource_50fqh"]
+script = ExtResource("4_5wtl8")
+metodo = 1
+param = 31
+especieDestino = 49
+
+[sub_resource type="Resource" id="Resource_mhchf"]
+script = ExtResource("9_oja3k")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_da138"]
+script = ExtResource("9_oja3k")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_kudmm"]
+script = ExtResource("9_oja3k")
+nivel = 5
+moveID = 48
+
+[sub_resource type="Resource" id="Resource_xnaes"]
+script = ExtResource("9_oja3k")
+nivel = 11
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_718hk"]
+script = ExtResource("9_oja3k")
+nivel = 13
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_wte14"]
+script = ExtResource("9_oja3k")
+nivel = 17
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_vsbgt"]
+script = ExtResource("9_oja3k")
+nivel = 23
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_l7cg2"]
+script = ExtResource("9_oja3k")
+nivel = 25
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_8v2ki"]
+script = ExtResource("9_oja3k")
+nivel = 29
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_lqw47"]
+script = ExtResource("9_oja3k")
+nivel = 35
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_vi68u"]
+script = ExtResource("9_oja3k")
+nivel = 37
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_juogr"]
+script = ExtResource("9_oja3k")
+nivel = 41
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_n0oda"]
+script = ExtResource("9_oja3k")
+nivel = 47
+moveID = 94
+
+[resource]
+script = ExtResource("10_lhici")
+id = 48
+baseHP = 60
+baseAttack = 55
+baseDefense = 50
+baseSpeed = 45
+baseSpAttack = 40
+types = Array[int]([7, 4])
+catchRate = 190
+evYieldSpDefense = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([14, 110, 50])
+categoryName = "Insect"
+speciesName = "Venonat"
+cryID = ExtResource("3_27b8s")
+natDexNum = 48
+height = 1.0
+weight = 30.0
+description = "Its coat of thin, stiff hair that covers
+its entire body is said to have evolved
+for protection. Its large eyes never fail
+to spot even miniscule prey."
+bodyColor = 6
+frontNormal = ExtResource("6_802i4")
+frontShiny = ExtResource("7_dydnq")
+backNormal = ExtResource("1_oc0r6")
+backShiny = ExtResource("2_y665v")
+icon = ExtResource("8_pw260")
+frontPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_oja3k")]([SubResource("Resource_mhchf"), SubResource("Resource_da138"), SubResource("Resource_kudmm"), SubResource("Resource_xnaes"), SubResource("Resource_718hk"), SubResource("Resource_wte14"), SubResource("Resource_vsbgt"), SubResource("Resource_l7cg2"), SubResource("Resource_8v2ki"), SubResource("Resource_lqw47"), SubResource("Resource_vi68u"), SubResource("Resource_juogr"), SubResource("Resource_n0oda")])
+evolutions = Array[ExtResource("4_5wtl8")]([SubResource("Resource_50fqh")])

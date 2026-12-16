@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dthpqsdbeeast"]
+
+[ext_resource type="Texture2D" uid="uid://dx267ih7jfx8r" path="res://graphics/pokemon/anorith/back.png" id="1_031rg"]
+[ext_resource type="Texture2D" uid="uid://cooa3f1vxa4lv" path="res://graphics/pokemon/anorith/back_shiny.png" id="2_8x0jo"]
+[ext_resource type="AudioStream" uid="uid://bgypdhct1ntu0" path="res://sfx/se/cries/anorith.wav" id="3_mdu26"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wp8bk"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hx7nj"]
+[ext_resource type="Texture2D" uid="uid://cbi1gsx2g1j36" path="res://graphics/pokemon/anorith/front.png" id="6_hfgux"]
+[ext_resource type="Texture2D" uid="uid://bi0lghs35bwi3" path="res://graphics/pokemon/anorith/front_shiny.png" id="7_buav1"]
+[ext_resource type="Texture2D" uid="uid://1grpy6g01bhk" path="res://graphics/pokemon/anorith/icon.png" id="8_o2i5l"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x8t56"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4ebje"]
+
+[sub_resource type="Resource" id="Resource_d8gug"]
+script = ExtResource("4_wp8bk")
+metodo = 1
+param = 40
+especieDestino = 348
+
+[sub_resource type="Resource" id="Resource_ftub0"]
+script = ExtResource("9_x8t56")
+moveID = 210
+
+[sub_resource type="Resource" id="Resource_r36io"]
+script = ExtResource("9_x8t56")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_xrseb"]
+script = ExtResource("9_x8t56")
+nivel = 4
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_2v71d"]
+script = ExtResource("9_x8t56")
+nivel = 8
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_s50vx"]
+script = ExtResource("9_x8t56")
+nivel = 12
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_nd0yp"]
+script = ExtResource("9_x8t56")
+nivel = 16
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_hypi7"]
+script = ExtResource("9_x8t56")
+nivel = 20
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_o1nye"]
+script = ExtResource("9_x8t56")
+nivel = 24
+moveID = 362
+
+[sub_resource type="Resource" id="Resource_vyg8r"]
+script = ExtResource("9_x8t56")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_3emmh"]
+script = ExtResource("9_x8t56")
+nivel = 32
+moveID = 306
+
+[sub_resource type="Resource" id="Resource_3bhdk"]
+script = ExtResource("9_x8t56")
+nivel = 36
+moveID = 350
+
+[sub_resource type="Resource" id="Resource_yg2nd"]
+script = ExtResource("9_x8t56")
+nivel = 41
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_86y5c"]
+script = ExtResource("9_x8t56")
+nivel = 44
+moveID = 404
+
+[resource]
+script = ExtResource("10_4ebje")
+id = 347
+baseHP = 45
+baseAttack = 95
+baseDefense = 50
+baseSpeed = 75
+baseSpAttack = 40
+baseSpDefense = 50
+types = Array[int]([6, 7])
+catchRate = 45
+expYield = 71
+evYieldAttack = 1
+genderRatio = 31
+eggCycles = 30
+growthRate = 1
+eggGroups = Array[int]([9, 9])
+abilities = Array[int]([4, 0, 33])
+categoryName = "Old Shrimp"
+speciesName = "Anorith"
+cryID = ExtResource("3_mdu26")
+natDexNum = 347
+height = 0.7
+weight = 12.5
+description = "It was resurrected from a fossil using the
+power of science. It swims by undulating
+the eight wings at its sides. They were
+feet that adapted to life in the sea."
+bodyColor = 7
+frontNormal = ExtResource("6_hfgux")
+frontShiny = ExtResource("7_buav1")
+backNormal = ExtResource("1_031rg")
+backShiny = ExtResource("2_8x0jo")
+icon = ExtResource("8_o2i5l")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_x8t56")]([SubResource("Resource_ftub0"), SubResource("Resource_r36io"), SubResource("Resource_xrseb"), SubResource("Resource_2v71d"), SubResource("Resource_s50vx"), SubResource("Resource_nd0yp"), SubResource("Resource_hypi7"), SubResource("Resource_o1nye"), SubResource("Resource_vyg8r"), SubResource("Resource_3emmh"), SubResource("Resource_3bhdk"), SubResource("Resource_yg2nd"), SubResource("Resource_86y5c")])
+evolutions = Array[ExtResource("4_wp8bk")]([SubResource("Resource_d8gug")])

@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://duw8mprehpdfo"]
+
+[ext_resource type="Texture2D" uid="uid://cg4fa2m5004v3" path="res://graphics/pokemon/sharpedo/back.png" id="1_6soid"]
+[ext_resource type="Texture2D" uid="uid://briyyqlvhda1k" path="res://graphics/pokemon/sharpedo/back_shiny.png" id="2_dqmxn"]
+[ext_resource type="AudioStream" uid="uid://ig4g3casyda6" path="res://sfx/se/cries/sharpedo.wav" id="3_kaa1v"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_5atnp"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_70ugk"]
+[ext_resource type="Texture2D" uid="uid://dl7xgvcs51e0h" path="res://graphics/pokemon/sharpedo/front.png" id="6_htpwn"]
+[ext_resource type="Texture2D" uid="uid://dfo8txsnnbpy4" path="res://graphics/pokemon/sharpedo/front_shiny.png" id="7_q3n4t"]
+[ext_resource type="Texture2D" uid="uid://n84dga2pry1h" path="res://graphics/pokemon/sharpedo/icon.png" id="8_aled3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_q1e22"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ardbh"]
+
+[sub_resource type="Resource" id="Resource_qyamm"]
+script = ExtResource("5_70ugk")
+metodo = 14
+especieDestino = 936
+item = 322
+
+[sub_resource type="Resource" id="Resource_bift6"]
+script = ExtResource("5_70ugk")
+metodo = 5
+especieDestino = 319
+
+[sub_resource type="Resource" id="Resource_mvjae"]
+script = ExtResource("5_70ugk")
+metodo = 7
+especieDestino = 319
+
+[sub_resource type="Resource" id="Resource_voajp"]
+script = ExtResource("9_q1e22")
+nivel = 0
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_06n55"]
+script = ExtResource("9_q1e22")
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_8ohxt"]
+script = ExtResource("9_q1e22")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_5kfy5"]
+script = ExtResource("9_q1e22")
+moveID = 453
+
+[sub_resource type="Resource" id="Resource_geoel"]
+script = ExtResource("9_q1e22")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_t40p7"]
+script = ExtResource("9_q1e22")
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_w3g6s"]
+script = ExtResource("9_q1e22")
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_jmtey"]
+script = ExtResource("9_q1e22")
+nivel = 12
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_fmbiv"]
+script = ExtResource("9_q1e22")
+nivel = 16
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_tx4r5"]
+script = ExtResource("9_q1e22")
+nivel = 20
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_qhif6"]
+script = ExtResource("9_q1e22")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_hv8fq"]
+script = ExtResource("9_q1e22")
+nivel = 28
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_a21pu"]
+script = ExtResource("9_q1e22")
+nivel = 34
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_yh8kf"]
+script = ExtResource("9_q1e22")
+nivel = 40
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_qp3a2"]
+script = ExtResource("9_q1e22")
+nivel = 46
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_gm3wy"]
+script = ExtResource("9_q1e22")
+nivel = 52
+moveID = 36
+
+[resource]
+script = ExtResource("10_ardbh")
+id = 319
+baseHP = 70
+baseAttack = 120
+baseDefense = 40
+baseSpeed = 95
+baseSpAttack = 95
+baseSpDefense = 40
+types = Array[int]([12, 18])
+catchRate = 60
+evYieldAttack = 2
+itemRare = 399
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([24, 0, 3])
+categoryName = "Brutal"
+speciesName = "Sharpedo"
+cryID = ExtResource("3_kaa1v")
+natDexNum = 319
+height = 1.8
+weight = 88.8
+description = "The vicious and sly gangster of the sea.
+Its skin is specially textured to minimize
+drag in water. Its speed tops out at over
+75 miles per hour."
+bodyColor = 1
+frontNormal = ExtResource("6_htpwn")
+frontShiny = ExtResource("7_q3n4t")
+backNormal = ExtResource("1_6soid")
+backShiny = ExtResource("2_dqmxn")
+icon = ExtResource("8_aled3")
+levelUpLearnset = Array[ExtResource("9_q1e22")]([SubResource("Resource_voajp"), SubResource("Resource_06n55"), SubResource("Resource_8ohxt"), SubResource("Resource_5kfy5"), SubResource("Resource_geoel"), SubResource("Resource_t40p7"), SubResource("Resource_w3g6s"), SubResource("Resource_jmtey"), SubResource("Resource_fmbiv"), SubResource("Resource_tx4r5"), SubResource("Resource_qhif6"), SubResource("Resource_hv8fq"), SubResource("Resource_a21pu"), SubResource("Resource_yh8kf"), SubResource("Resource_qp3a2"), SubResource("Resource_gm3wy")])
+formSpeciesIDTable = Array[int]([319, 936])
+formChangeTable = Array[ExtResource("5_70ugk")]([SubResource("Resource_qyamm"), SubResource("Resource_bift6"), SubResource("Resource_mvjae")])

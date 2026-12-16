@@ -1,0 +1,130 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://buswc43l4is4f"]
+
+[ext_resource type="Texture2D" uid="uid://bvrefklkcmje2" path="res://graphics/pokemon/fidough/back.png" id="1_erlho"]
+[ext_resource type="Texture2D" uid="uid://bsqm4jctyhssw" path="res://graphics/pokemon/fidough/back_shiny.png" id="2_j0o3i"]
+[ext_resource type="AudioStream" uid="uid://cjew5ddigy3gy" path="res://sfx/se/cries/fidough.wav" id="3_q1es8"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hslji"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bql71"]
+[ext_resource type="Texture2D" uid="uid://db5g5irumw8in" path="res://graphics/pokemon/fidough/front.png" id="6_hm62p"]
+[ext_resource type="Texture2D" uid="uid://b40wqgmyjqn3b" path="res://graphics/pokemon/fidough/front_shiny.png" id="7_s7avf"]
+[ext_resource type="Texture2D" uid="uid://b6e2tquy5mmwj" path="res://graphics/pokemon/fidough/icon.png" id="8_qg8sf"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b5bdg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_mxxy3"]
+
+[sub_resource type="Resource" id="Resource_1n4fx"]
+script = ExtResource("4_hslji")
+metodo = 1
+param = 26
+especieDestino = 1312
+
+[sub_resource type="Resource" id="Resource_bwp32"]
+script = ExtResource("9_b5bdg")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_f6vxo"]
+script = ExtResource("9_b5bdg")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_64gge"]
+script = ExtResource("9_b5bdg")
+nivel = 3
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_iaqc4"]
+script = ExtResource("9_b5bdg")
+nivel = 6
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ll2up"]
+script = ExtResource("9_b5bdg")
+nivel = 8
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_m6y4u"]
+script = ExtResource("9_b5bdg")
+nivel = 11
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_t4e24"]
+script = ExtResource("9_b5bdg")
+nivel = 15
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_mv2xk"]
+script = ExtResource("9_b5bdg")
+nivel = 18
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_br0eh"]
+script = ExtResource("9_b5bdg")
+nivel = 22
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_dqhg6"]
+script = ExtResource("9_b5bdg")
+nivel = 26
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_5qroj"]
+script = ExtResource("9_b5bdg")
+nivel = 30
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_07dda"]
+script = ExtResource("9_b5bdg")
+nivel = 33
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_scssn"]
+script = ExtResource("9_b5bdg")
+nivel = 36
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_sl857"]
+script = ExtResource("9_b5bdg")
+nivel = 40
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0bf2a"]
+script = ExtResource("9_b5bdg")
+nivel = 45
+moveID = 387
+
+[resource]
+script = ExtResource("10_mxxy3")
+id = 1311
+baseHP = 37
+baseAttack = 55
+baseDefense = 70
+baseSpeed = 65
+baseSpAttack = 30
+baseSpDefense = 55
+types = Array[int]([19, 19])
+catchRate = 190
+expYield = 62
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([5, 10])
+abilities = Array[int]([20, 0, 103])
+categoryName = "Puppy"
+speciesName = "Fidough"
+cryID = ExtResource("3_q1es8")
+natDexNum = 1311
+height = 0.3
+weight = 10.9
+description = "This Pokémon is smooth and moist
+to the touch. Yeast in Fidough's
+breath induces fermentation in the
+Pokémon's vicinity."
+bodyColor = 2
+frontNormal = ExtResource("6_hm62p")
+frontShiny = ExtResource("7_s7avf")
+backNormal = ExtResource("1_erlho")
+backShiny = ExtResource("2_j0o3i")
+icon = ExtResource("8_qg8sf")
+frontPicYOffset = 13
+backPicYOffset = 12
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_b5bdg")]([SubResource("Resource_bwp32"), SubResource("Resource_f6vxo"), SubResource("Resource_64gge"), SubResource("Resource_iaqc4"), SubResource("Resource_ll2up"), SubResource("Resource_m6y4u"), SubResource("Resource_t4e24"), SubResource("Resource_mv2xk"), SubResource("Resource_br0eh"), SubResource("Resource_dqhg6"), SubResource("Resource_5qroj"), SubResource("Resource_07dda"), SubResource("Resource_scssn"), SubResource("Resource_sl857"), SubResource("Resource_0bf2a")])
+evolutions = Array[ExtResource("4_hslji")]([SubResource("Resource_1n4fx")])

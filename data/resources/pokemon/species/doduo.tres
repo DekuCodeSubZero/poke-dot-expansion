@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d0rsi2vrhb4v5"]
+
+[ext_resource type="Texture2D" uid="uid://dgljecoua1jpi" path="res://graphics/pokemon/doduo/back.png" id="1_xyuov"]
+[ext_resource type="Texture2D" uid="uid://dshokon1u1c2q" path="res://graphics/pokemon/doduo/back_shiny.png" id="2_dhjw1"]
+[ext_resource type="AudioStream" uid="uid://bs8ol5f31hki8" path="res://sfx/se/cries/doduo.wav" id="3_70fkc"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_p27it"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ql5ty"]
+[ext_resource type="Texture2D" uid="uid://dth6ba71vrqk2" path="res://graphics/pokemon/doduo/front.png" id="6_jj24j"]
+[ext_resource type="Texture2D" uid="uid://blmlycw40k46p" path="res://graphics/pokemon/doduo/front_shiny.png" id="7_50ua2"]
+[ext_resource type="Texture2D" uid="uid://da73f6e4n3poj" path="res://graphics/pokemon/doduo/icon.png" id="8_as0t6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r3qui"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2pgcw"]
+
+[sub_resource type="Resource" id="Resource_a55f8"]
+script = ExtResource("4_p27it")
+metodo = 1
+param = 31
+especieDestino = 85
+
+[sub_resource type="Resource" id="Resource_02fic"]
+script = ExtResource("9_r3qui")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_n16k1"]
+script = ExtResource("9_r3qui")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_sglx5"]
+script = ExtResource("9_r3qui")
+nivel = 5
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_2ybny"]
+script = ExtResource("9_r3qui")
+nivel = 9
+moveID = 31
+
+[sub_resource type="Resource" id="Resource_goe5s"]
+script = ExtResource("9_r3qui")
+nivel = 14
+moveID = 365
+
+[sub_resource type="Resource" id="Resource_21c61"]
+script = ExtResource("9_r3qui")
+nivel = 19
+moveID = 458
+
+[sub_resource type="Resource" id="Resource_t6a56"]
+script = ExtResource("9_r3qui")
+nivel = 23
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_h65kr"]
+script = ExtResource("9_r3qui")
+nivel = 27
+moveID = 253
+
+[sub_resource type="Resource" id="Resource_vlhgc"]
+script = ExtResource("9_r3qui")
+nivel = 30
+moveID = 367
+
+[sub_resource type="Resource" id="Resource_qtvmy"]
+script = ExtResource("9_r3qui")
+nivel = 33
+moveID = 14
+
+[sub_resource type="Resource" id="Resource_140oi"]
+script = ExtResource("9_r3qui")
+nivel = 36
+moveID = 65
+
+[sub_resource type="Resource" id="Resource_ln4lh"]
+script = ExtResource("9_r3qui")
+nivel = 39
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_gi4mn"]
+script = ExtResource("9_r3qui")
+nivel = 43
+moveID = 37
+
+[resource]
+script = ExtResource("10_2pgcw")
+id = 84
+baseHP = 35
+baseAttack = 85
+baseDefense = 45
+baseSpeed = 75
+baseSpAttack = 35
+baseSpDefense = 35
+types = Array[int]([1, 3])
+catchRate = 190
+evYieldAttack = 1
+itemRare = 434
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([50, 48, 77])
+categoryName = "Twin Bird"
+speciesName = "Doduo"
+cryID = ExtResource("3_70fkc")
+natDexNum = 84
+height = 1.4
+weight = 39.2
+description = "Even while eating or sleeping, one of the
+heads remains always vigilant for any sign
+of danger. When threatened, it flees at
+over 60 miles per hour."
+bodyColor = 5
+frontNormal = ExtResource("6_jj24j")
+frontShiny = ExtResource("7_50ua2")
+backNormal = ExtResource("1_xyuov")
+backShiny = ExtResource("2_dhjw1")
+icon = ExtResource("8_as0t6")
+levelUpLearnset = Array[ExtResource("9_r3qui")]([SubResource("Resource_02fic"), SubResource("Resource_n16k1"), SubResource("Resource_sglx5"), SubResource("Resource_2ybny"), SubResource("Resource_goe5s"), SubResource("Resource_21c61"), SubResource("Resource_t6a56"), SubResource("Resource_h65kr"), SubResource("Resource_vlhgc"), SubResource("Resource_qtvmy"), SubResource("Resource_140oi"), SubResource("Resource_ln4lh"), SubResource("Resource_gi4mn")])
+evolutions = Array[ExtResource("4_p27it")]([SubResource("Resource_a55f8")])

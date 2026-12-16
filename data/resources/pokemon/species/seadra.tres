@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d4drba6y4rkvh"]
+
+[ext_resource type="Texture2D" uid="uid://dja4ydg61aode" path="res://graphics/pokemon/seadra/back.png" id="1_erk6r"]
+[ext_resource type="Texture2D" uid="uid://boham6nq0gc45" path="res://graphics/pokemon/seadra/back_shiny.png" id="2_6pqll"]
+[ext_resource type="AudioStream" uid="uid://i3mqsk5n3wix" path="res://sfx/se/cries/seadra.wav" id="3_ltxs0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mn1ge"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_v4pbm"]
+[ext_resource type="Texture2D" uid="uid://db5wmx08xxmfl" path="res://graphics/pokemon/seadra/front.png" id="6_2beb0"]
+[ext_resource type="Texture2D" uid="uid://dunph311rswey" path="res://graphics/pokemon/seadra/front_shiny.png" id="7_tx1d8"]
+[ext_resource type="Texture2D" uid="uid://ckmu4nc7xbql3" path="res://graphics/pokemon/seadra/icon.png" id="8_gfkd1"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_66vtc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2qvvj"]
+
+[sub_resource type="Resource" id="Resource_lbsbw"]
+script = ExtResource("4_mn1ge")
+metodo = 2
+especieDestino = 230
+
+[sub_resource type="Resource" id="Resource_fd2kw"]
+script = ExtResource("4_mn1ge")
+metodo = 3
+param = 227
+especieDestino = 230
+
+[sub_resource type="Resource" id="Resource_muql6"]
+script = ExtResource("9_66vtc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_n71aj"]
+script = ExtResource("9_66vtc")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_b2sxq"]
+script = ExtResource("9_66vtc")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_n2ls8"]
+script = ExtResource("9_66vtc")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_mhxvv"]
+script = ExtResource("9_66vtc")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_ylyv5"]
+script = ExtResource("9_66vtc")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_plp5l"]
+script = ExtResource("9_66vtc")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_4b6xq"]
+script = ExtResource("9_66vtc")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_ktgsr"]
+script = ExtResource("9_66vtc")
+nivel = 37
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_f7nuu"]
+script = ExtResource("9_66vtc")
+nivel = 44
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_kic7r"]
+script = ExtResource("9_66vtc")
+nivel = 51
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_0ccmc"]
+script = ExtResource("9_66vtc")
+nivel = 58
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_ocmdb"]
+script = ExtResource("9_66vtc")
+nivel = 65
+moveID = 240
+
+[resource]
+script = ExtResource("10_2qvvj")
+id = 117
+baseHP = 55
+baseAttack = 65
+baseDefense = 95
+baseSpeed = 85
+baseSpAttack = 95
+types = Array[int]([12, 12])
+catchRate = 75
+evYieldDefense = 1
+evYieldSpAttack = 1
+itemRare = 227
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([38, 97, 6])
+categoryName = "Dragon"
+speciesName = "Seadra"
+cryID = ExtResource("3_ltxs0")
+natDexNum = 117
+height = 1.2
+weight = 25.0
+description = "The poisonous barbs all over its body are
+highly valued as ingredients for making
+traditional herbal medicine. It shows no
+mercy to anything approaching its nest."
+bodyColor = 1
+frontNormal = ExtResource("6_2beb0")
+frontShiny = ExtResource("7_tx1d8")
+backNormal = ExtResource("1_erk6r")
+backShiny = ExtResource("2_6pqll")
+icon = ExtResource("8_gfkd1")
+levelUpLearnset = Array[ExtResource("9_66vtc")]([SubResource("Resource_muql6"), SubResource("Resource_n71aj"), SubResource("Resource_b2sxq"), SubResource("Resource_n2ls8"), SubResource("Resource_mhxvv"), SubResource("Resource_ylyv5"), SubResource("Resource_plp5l"), SubResource("Resource_4b6xq"), SubResource("Resource_ktgsr"), SubResource("Resource_f7nuu"), SubResource("Resource_kic7r"), SubResource("Resource_0ccmc"), SubResource("Resource_ocmdb")])
+evolutions = Array[ExtResource("4_mn1ge")]([SubResource("Resource_lbsbw"), SubResource("Resource_fd2kw")])

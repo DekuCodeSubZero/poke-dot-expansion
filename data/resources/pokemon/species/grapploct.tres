@@ -1,0 +1,117 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://njov808f08ro"]
+
+[ext_resource type="Texture2D" uid="uid://sefj203hb4ot" path="res://graphics/pokemon/grapploct/back.png" id="1_v5ddf"]
+[ext_resource type="Texture2D" uid="uid://wco2nptc65my" path="res://graphics/pokemon/grapploct/back_shiny.png" id="2_k4jvd"]
+[ext_resource type="AudioStream" uid="uid://btjkx4hre0j3v" path="res://sfx/se/cries/grapploct.wav" id="3_tnwy0"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_enmyq"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_jir5x"]
+[ext_resource type="Texture2D" uid="uid://i3w4sxcwqegs" path="res://graphics/pokemon/grapploct/front.png" id="6_geqgx"]
+[ext_resource type="Texture2D" uid="uid://vnsxpqor7cno" path="res://graphics/pokemon/grapploct/front_shiny.png" id="7_qg7aa"]
+[ext_resource type="Texture2D" uid="uid://c21s6wgdp5300" path="res://graphics/pokemon/grapploct/icon.png" id="8_x1cpk"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_huwcx"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qlphx"]
+
+[sub_resource type="Resource" id="Resource_p2gf2"]
+script = ExtResource("9_huwcx")
+nivel = 0
+moveID = 699
+
+[sub_resource type="Resource" id="Resource_4qk4x"]
+script = ExtResource("9_huwcx")
+moveID = 699
+
+[sub_resource type="Resource" id="Resource_214m7"]
+script = ExtResource("9_huwcx")
+moveID = 190
+
+[sub_resource type="Resource" id="Resource_2snjx"]
+script = ExtResource("9_huwcx")
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_v1v1h"]
+script = ExtResource("9_huwcx")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_mltlr"]
+script = ExtResource("9_huwcx")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_4gfjs"]
+script = ExtResource("9_huwcx")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_4ibf7"]
+script = ExtResource("9_huwcx")
+nivel = 15
+moveID = 197
+
+[sub_resource type="Resource" id="Resource_xlxb0"]
+script = ExtResource("9_huwcx")
+nivel = 20
+moveID = 280
+
+[sub_resource type="Resource" id="Resource_7uogq"]
+script = ExtResource("9_huwcx")
+nivel = 25
+moveID = 339
+
+[sub_resource type="Resource" id="Resource_oamkh"]
+script = ExtResource("9_huwcx")
+nivel = 30
+moveID = 66
+
+[sub_resource type="Resource" id="Resource_s61e0"]
+script = ExtResource("9_huwcx")
+nivel = 35
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_emo2r"]
+script = ExtResource("9_huwcx")
+nivel = 40
+moveID = 179
+
+[sub_resource type="Resource" id="Resource_tiasm"]
+script = ExtResource("9_huwcx")
+nivel = 45
+moveID = 276
+
+[sub_resource type="Resource" id="Resource_re2xt"]
+script = ExtResource("9_huwcx")
+nivel = 50
+moveID = 576
+
+[resource]
+script = ExtResource("10_qlphx")
+id = 853
+baseHP = 80
+baseAttack = 118
+baseDefense = 90
+baseSpeed = 42
+baseSpAttack = 70
+baseSpDefense = 80
+types = Array[int]([2, 2])
+catchRate = 45
+expYield = 168
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 25
+eggGroups = Array[int]([2, 8])
+abilities = Array[int]([7, 0, 101])
+categoryName = "Jujitsu"
+speciesName = "Grapploct"
+cryID = ExtResource("3_tnwy0")
+natDexNum = 853
+height = 1.6
+weight = 39.0
+description = "A body made up of nothing but muscle makes
+the grappling moves this Pokémon performs
+with its tentacles tremendously powerful."
+bodyColor = 1
+frontNormal = ExtResource("6_geqgx")
+frontShiny = ExtResource("7_qg7aa")
+backNormal = ExtResource("1_v5ddf")
+backShiny = ExtResource("2_k4jvd")
+icon = ExtResource("8_x1cpk")
+frontPicYOffset = 5
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_huwcx")]([SubResource("Resource_p2gf2"), SubResource("Resource_4qk4x"), SubResource("Resource_214m7"), SubResource("Resource_2snjx"), SubResource("Resource_v1v1h"), SubResource("Resource_mltlr"), SubResource("Resource_4gfjs"), SubResource("Resource_4ibf7"), SubResource("Resource_xlxb0"), SubResource("Resource_7uogq"), SubResource("Resource_oamkh"), SubResource("Resource_s61e0"), SubResource("Resource_emo2r"), SubResource("Resource_tiasm"), SubResource("Resource_re2xt")])

@@ -1,0 +1,154 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2i7la7xgckuc"]
+
+[ext_resource type="Texture2D" uid="uid://ci2ruw8bosh8g" path="res://graphics/pokemon/zygarde/back.png" id="1_wwk0k"]
+[ext_resource type="Texture2D" uid="uid://ct2mjgwpe5iu7" path="res://graphics/pokemon/zygarde/back_shiny.png" id="2_bq4ih"]
+[ext_resource type="AudioStream" uid="uid://cwao2ijnatmv0" path="res://sfx/se/cries/zygarde_50.wav" id="3_yw1b3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vuuj4"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kapdi"]
+[ext_resource type="Texture2D" uid="uid://c422kh7so01jb" path="res://graphics/pokemon/zygarde/front.png" id="6_ngj83"]
+[ext_resource type="Texture2D" uid="uid://dsrw4g5gay4jo" path="res://graphics/pokemon/zygarde/front_shiny.png" id="7_t4hmm"]
+[ext_resource type="Texture2D" uid="uid://bpvfsio88icdp" path="res://graphics/pokemon/zygarde/icon.png" id="8_kera8"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7r406"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cpawh"]
+
+[sub_resource type="Resource" id="Resource_ippbf"]
+script = ExtResource("5_kapdi")
+metodo = 22
+especieDestino = 1165
+item = 698
+
+[sub_resource type="Resource" id="Resource_7kokm"]
+script = ExtResource("5_kapdi")
+metodo = 22
+especieDestino = 718
+item = 698
+
+[sub_resource type="Resource" id="Resource_52ncc"]
+script = ExtResource("5_kapdi")
+metodo = 11
+especieDestino = 1167
+ability = 211
+
+[sub_resource type="Resource" id="Resource_2c78u"]
+script = ExtResource("9_7r406")
+moveID = 614
+
+[sub_resource type="Resource" id="Resource_t4uo4"]
+script = ExtResource("9_7r406")
+moveID = 615
+
+[sub_resource type="Resource" id="Resource_ovt6v"]
+script = ExtResource("9_7r406")
+moveID = 650
+
+[sub_resource type="Resource" id="Resource_ry0ym"]
+script = ExtResource("9_7r406")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_jlh28"]
+script = ExtResource("9_7r406")
+moveID = 523
+
+[sub_resource type="Resource" id="Resource_ja7uj"]
+script = ExtResource("9_7r406")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_qlelr"]
+script = ExtResource("9_7r406")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_h507h"]
+script = ExtResource("9_7r406")
+nivel = 8
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_kbicp"]
+script = ExtResource("9_7r406")
+nivel = 16
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_f5kbn"]
+script = ExtResource("9_7r406")
+nivel = 24
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_ryqqo"]
+script = ExtResource("9_7r406")
+nivel = 32
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_s8578"]
+script = ExtResource("9_7r406")
+nivel = 40
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_a8kbv"]
+script = ExtResource("9_7r406")
+nivel = 48
+moveID = 616
+
+[sub_resource type="Resource" id="Resource_hmi0y"]
+script = ExtResource("9_7r406")
+nivel = 56
+moveID = 137
+
+[sub_resource type="Resource" id="Resource_dvghc"]
+script = ExtResource("9_7r406")
+nivel = 64
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_5q1bn"]
+script = ExtResource("9_7r406")
+nivel = 72
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_c1l0c"]
+script = ExtResource("9_7r406")
+nivel = 80
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_gy4kf"]
+script = ExtResource("9_7r406")
+nivel = 88
+moveID = 200
+
+[resource]
+script = ExtResource("10_cpawh")
+id = 1166
+baseHP = 108
+baseAttack = 100
+baseDefense = 121
+baseSpeed = 95
+baseSpAttack = 81
+baseSpDefense = 95
+types = Array[int]([17, 5])
+catchRate = 3
+evYieldHP = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([211, 0, 0])
+categoryName = "Order"
+speciesName = "Zygarde"
+cryID = ExtResource("3_yw1b3")
+natDexNum = 718
+height = 5.0
+weight = 305.0
+description = "It's said to be monitoring the ecosystem
+from deep in the caves where it lives.
+There are rumors that even greater power
+lies hidden within its cells."
+bodyColor = 3
+frontNormal = ExtResource("6_ngj83")
+frontShiny = ExtResource("7_t4hmm")
+backNormal = ExtResource("1_wwk0k")
+backShiny = ExtResource("2_bq4ih")
+icon = ExtResource("8_kera8")
+backPicYOffset = 4
+levelUpLearnset = Array[ExtResource("9_7r406")]([SubResource("Resource_2c78u"), SubResource("Resource_t4uo4"), SubResource("Resource_ovt6v"), SubResource("Resource_ry0ym"), SubResource("Resource_jlh28"), SubResource("Resource_ja7uj"), SubResource("Resource_qlelr"), SubResource("Resource_h507h"), SubResource("Resource_kbicp"), SubResource("Resource_f5kbn"), SubResource("Resource_ryqqo"), SubResource("Resource_s8578"), SubResource("Resource_a8kbv"), SubResource("Resource_hmi0y"), SubResource("Resource_dvghc"), SubResource("Resource_5q1bn"), SubResource("Resource_c1l0c"), SubResource("Resource_gy4kf")])
+formSpeciesIDTable = Array[int]([718, 1164, 1165, 1166, 1167, 1547])
+formChangeTable = Array[ExtResource("5_kapdi")]([SubResource("Resource_ippbf"), SubResource("Resource_7kokm"), SubResource("Resource_52ncc")])
+isRestrictedLegendary = true
+isFrontierBanned = true

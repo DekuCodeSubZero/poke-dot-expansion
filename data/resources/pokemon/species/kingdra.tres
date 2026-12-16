@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bhwhmqcti4i73"]
+
+[ext_resource type="Texture2D" uid="uid://bbrxrjrht2mpa" path="res://graphics/pokemon/kingdra/back.png" id="1_vxh5o"]
+[ext_resource type="Texture2D" uid="uid://bnn1khlm8i2q8" path="res://graphics/pokemon/kingdra/back_shiny.png" id="2_xdxmh"]
+[ext_resource type="AudioStream" uid="uid://bf0l2livor1wo" path="res://sfx/se/cries/kingdra.wav" id="3_13vou"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_iapm3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_344lf"]
+[ext_resource type="Texture2D" uid="uid://dnko7p8476n2h" path="res://graphics/pokemon/kingdra/front.png" id="6_dedc7"]
+[ext_resource type="Texture2D" uid="uid://dabfy4n4ouq0f" path="res://graphics/pokemon/kingdra/front_shiny.png" id="7_etb7c"]
+[ext_resource type="Texture2D" uid="uid://4qdifqixafrf" path="res://graphics/pokemon/kingdra/icon.png" id="8_xkttb"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_prq15"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1jqcf"]
+
+[sub_resource type="Resource" id="Resource_1cisg"]
+script = ExtResource("9_prq15")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_y0j6j"]
+script = ExtResource("9_prq15")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_ccf4n"]
+script = ExtResource("9_prq15")
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_xf1sn"]
+script = ExtResource("9_prq15")
+moveID = 239
+
+[sub_resource type="Resource" id="Resource_noqed"]
+script = ExtResource("9_prq15")
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_60nyx"]
+script = ExtResource("9_prq15")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_5ggyr"]
+script = ExtResource("9_prq15")
+nivel = 15
+moveID = 116
+
+[sub_resource type="Resource" id="Resource_xyjdm"]
+script = ExtResource("9_prq15")
+nivel = 20
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_nh7iu"]
+script = ExtResource("9_prq15")
+nivel = 25
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_8c8lu"]
+script = ExtResource("9_prq15")
+nivel = 30
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_62tgw"]
+script = ExtResource("9_prq15")
+nivel = 37
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_4cs2w"]
+script = ExtResource("9_prq15")
+nivel = 44
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_pkl8g"]
+script = ExtResource("9_prq15")
+nivel = 51
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_di26b"]
+script = ExtResource("9_prq15")
+nivel = 58
+moveID = 349
+
+[sub_resource type="Resource" id="Resource_mbtyc"]
+script = ExtResource("9_prq15")
+nivel = 65
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_6inqc"]
+script = ExtResource("9_prq15")
+nivel = 72
+moveID = 762
+
+[resource]
+script = ExtResource("10_1jqcf")
+id = 230
+baseHP = 75
+baseAttack = 95
+baseDefense = 95
+baseSpeed = 85
+baseSpAttack = 95
+baseSpDefense = 95
+types = Array[int]([12, 17])
+catchRate = 45
+expYield = 270
+evYieldAttack = 1
+evYieldSpAttack = 1
+evYieldSpDefense = 1
+itemRare = 227
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([2, 14])
+abilities = Array[int]([33, 97, 6])
+categoryName = "Dragon"
+speciesName = "Kingdra"
+cryID = ExtResource("3_13vou")
+natDexNum = 230
+height = 1.8
+weight = 152.0
+description = "It sleeps quietly, deep on the seafloor.
+When it comes up to the surface, it
+creates a huge whirlpool that can swallow
+even ships."
+bodyColor = 1
+frontNormal = ExtResource("6_dedc7")
+frontShiny = ExtResource("7_etb7c")
+backNormal = ExtResource("1_vxh5o")
+backShiny = ExtResource("2_xdxmh")
+icon = ExtResource("8_xkttb")
+levelUpLearnset = Array[ExtResource("9_prq15")]([SubResource("Resource_1cisg"), SubResource("Resource_y0j6j"), SubResource("Resource_ccf4n"), SubResource("Resource_xf1sn"), SubResource("Resource_noqed"), SubResource("Resource_60nyx"), SubResource("Resource_5ggyr"), SubResource("Resource_xyjdm"), SubResource("Resource_nh7iu"), SubResource("Resource_8c8lu"), SubResource("Resource_62tgw"), SubResource("Resource_4cs2w"), SubResource("Resource_pkl8g"), SubResource("Resource_di26b"), SubResource("Resource_mbtyc"), SubResource("Resource_6inqc")])

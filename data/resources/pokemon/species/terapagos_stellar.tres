@@ -1,0 +1,131 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dp82oqrtxgb2a"]
+
+[ext_resource type="Texture2D" uid="uid://cqe80303gsjlo" path="res://graphics/pokemon/terapagos/stellar/back.png" id="1_j6dsl"]
+[ext_resource type="Texture2D" uid="uid://ch4i5h5c04aas" path="res://graphics/pokemon/terapagos/stellar/back_shiny.png" id="2_kvxq7"]
+[ext_resource type="AudioStream" uid="uid://btng5yjahf63n" path="res://sfx/se/cries/terapagos.wav" id="3_tp3wo"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_r5557"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_touhb"]
+[ext_resource type="Texture2D" uid="uid://cpfw80s22sbj6" path="res://graphics/pokemon/terapagos/stellar/front.png" id="6_1fqux"]
+[ext_resource type="Texture2D" uid="uid://dlbdvm4q5oitv" path="res://graphics/pokemon/terapagos/stellar/front_shiny.png" id="7_eiohs"]
+[ext_resource type="Texture2D" uid="uid://4fiwewxp8rxr" path="res://graphics/pokemon/terapagos/stellar/icon.png" id="8_6u785"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_u7yeg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8q2o8"]
+
+[sub_resource type="Resource" id="Resource_hjflt"]
+script = ExtResource("5_touhb")
+metodo = 10
+especieDestino = 1432
+ability = 307
+
+[sub_resource type="Resource" id="Resource_n0h35"]
+script = ExtResource("5_touhb")
+metodo = 26
+especieDestino = 1433
+
+[sub_resource type="Resource" id="Resource_24nvy"]
+script = ExtResource("5_touhb")
+metodo = 5
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_7h8ao"]
+script = ExtResource("5_touhb")
+metodo = 7
+especieDestino = 1431
+
+[sub_resource type="Resource" id="Resource_dtjwu"]
+script = ExtResource("9_u7yeg")
+moveID = 110
+
+[sub_resource type="Resource" id="Resource_npavr"]
+script = ExtResource("9_u7yeg")
+moveID = 161
+
+[sub_resource type="Resource" id="Resource_v2yu8"]
+script = ExtResource("9_u7yeg")
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_fhrlq"]
+script = ExtResource("9_u7yeg")
+nivel = 10
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_l6s0v"]
+script = ExtResource("9_u7yeg")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_3qv3j"]
+script = ExtResource("9_u7yeg")
+nivel = 30
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_wnjxe"]
+script = ExtResource("9_u7yeg")
+nivel = 40
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_4fnmv"]
+script = ExtResource("9_u7yeg")
+nivel = 50
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_q8vvm"]
+script = ExtResource("9_u7yeg")
+nivel = 60
+moveID = 834
+
+[sub_resource type="Resource" id="Resource_fuixi"]
+script = ExtResource("9_u7yeg")
+nivel = 70
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_xnp0k"]
+script = ExtResource("9_u7yeg")
+nivel = 80
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_8tyv2"]
+script = ExtResource("9_u7yeg")
+nivel = 90
+moveID = 360
+
+[resource]
+script = ExtResource("10_8q2o8")
+id = 1433
+baseHP = 160
+baseAttack = 105
+baseDefense = 110
+baseSpeed = 85
+baseSpAttack = 130
+baseSpDefense = 110
+types = Array[int]([1, 1])
+forceTeraType = 20
+expYield = 140
+evYieldHP = 3
+genderRatio = 127
+eggCycles = 5
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([309, 0, 0])
+categoryName = "Tera"
+speciesName = "Terapagos"
+cryID = ExtResource("3_tp3wo")
+natDexNum = 1431
+height = 1.7
+weight = 77.0
+description = "An old expedition journal describes the
+sight of this Pokémon buried in the,
+depths of the earth as resembling a
+planet floating in space."
+bodyColor = 1
+frontNormal = ExtResource("6_1fqux")
+frontShiny = ExtResource("7_eiohs")
+backNormal = ExtResource("1_j6dsl")
+backShiny = ExtResource("2_kvxq7")
+icon = ExtResource("8_6u785")
+levelUpLearnset = Array[ExtResource("9_u7yeg")]([SubResource("Resource_dtjwu"), SubResource("Resource_npavr"), SubResource("Resource_v2yu8"), SubResource("Resource_fhrlq"), SubResource("Resource_l6s0v"), SubResource("Resource_3qv3j"), SubResource("Resource_wnjxe"), SubResource("Resource_4fnmv"), SubResource("Resource_q8vvm"), SubResource("Resource_fuixi"), SubResource("Resource_xnp0k"), SubResource("Resource_8tyv2")])
+formSpeciesIDTable = Array[int]([1431, 1432, 1433])
+formChangeTable = Array[ExtResource("5_touhb")]([SubResource("Resource_hjflt"), SubResource("Resource_n0h35"), SubResource("Resource_24nvy"), SubResource("Resource_7h8ao")])
+isRestrictedLegendary = true
+isTeraForm = true
+isFrontierBanned = true

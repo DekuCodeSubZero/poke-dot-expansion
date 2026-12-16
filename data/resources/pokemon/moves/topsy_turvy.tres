@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://b0sb3gyl02ocl"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_t6pse"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_fbh3r"]
+
+[sub_resource type="Resource" id="Resource_nyvba"]
+script = ExtResource("1_t6pse")
+moveEffect = 101
+
+[resource]
+script = ExtResource("2_fbh3r")
+id = 576
+moveName = "Topsy-Turvy"
+description = "Swaps all stat changes that
+affect the target."
+effect = 176
+type = 18
+category = 3
+accuracy = 0
+pp = 20
+zMoveValue = 8
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_t6pse")]([SubResource("Resource_nyvba")])

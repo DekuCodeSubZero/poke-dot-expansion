@@ -1,0 +1,179 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3xcbxqpqbu2t"]
+
+[ext_resource type="Texture2D" uid="uid://hf7m1ymq8760" path="res://graphics/pokemon/steelix/mega/back.png" id="1_vx6dl"]
+[ext_resource type="Texture2D" uid="uid://dhnaebicg6uar" path="res://graphics/pokemon/steelix/mega/back_shiny.png" id="2_ab8wy"]
+[ext_resource type="AudioStream" uid="uid://db3g12qy57olc" path="res://sfx/se/cries/steelix_mega.wav" id="3_vrokb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jyfpn"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_usk1t"]
+[ext_resource type="Texture2D" uid="uid://mw26chia8l1q" path="res://graphics/pokemon/steelix/mega/front.png" id="6_njox4"]
+[ext_resource type="Texture2D" uid="uid://dpdndtd46ihsh" path="res://graphics/pokemon/steelix/mega/front_shiny.png" id="7_1af1g"]
+[ext_resource type="Texture2D" uid="uid://d0m1jmweynb2o" path="res://graphics/pokemon/steelix/mega/icon.png" id="8_io2u5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_erghp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4xlua"]
+
+[sub_resource type="Resource" id="Resource_apn5l"]
+script = ExtResource("5_usk1t")
+metodo = 14
+especieDestino = 922
+item = 308
+
+[sub_resource type="Resource" id="Resource_p72yb"]
+script = ExtResource("5_usk1t")
+metodo = 5
+especieDestino = 208
+
+[sub_resource type="Resource" id="Resource_v7cir"]
+script = ExtResource("5_usk1t")
+metodo = 7
+especieDestino = 208
+
+[sub_resource type="Resource" id="Resource_su1g2"]
+script = ExtResource("9_erghp")
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_0p8yi"]
+script = ExtResource("9_erghp")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_hnsts"]
+script = ExtResource("9_erghp")
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_we4cg"]
+script = ExtResource("9_erghp")
+moveID = 424
+
+[sub_resource type="Resource" id="Resource_j68qq"]
+script = ExtResource("9_erghp")
+moveID = 397
+
+[sub_resource type="Resource" id="Resource_2ymfr"]
+script = ExtResource("9_erghp")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_4wsa3"]
+script = ExtResource("9_erghp")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_ak2tw"]
+script = ExtResource("9_erghp")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_kj4mx"]
+script = ExtResource("9_erghp")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_7mcsa"]
+script = ExtResource("9_erghp")
+nivel = 4
+moveID = 479
+
+[sub_resource type="Resource" id="Resource_n80yh"]
+script = ExtResource("9_erghp")
+nivel = 8
+moveID = 475
+
+[sub_resource type="Resource" id="Resource_myvk1"]
+script = ExtResource("9_erghp")
+nivel = 12
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_5nl24"]
+script = ExtResource("9_erghp")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_ai0tp"]
+script = ExtResource("9_erghp")
+nivel = 20
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_xw6yb"]
+script = ExtResource("9_erghp")
+nivel = 24
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_nbuob"]
+script = ExtResource("9_erghp")
+nivel = 28
+moveID = 328
+
+[sub_resource type="Resource" id="Resource_pflw8"]
+script = ExtResource("9_erghp")
+nivel = 32
+moveID = 446
+
+[sub_resource type="Resource" id="Resource_3bo6c"]
+script = ExtResource("9_erghp")
+nivel = 36
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_e0qet"]
+script = ExtResource("9_erghp")
+nivel = 40
+moveID = 201
+
+[sub_resource type="Resource" id="Resource_exlfe"]
+script = ExtResource("9_erghp")
+nivel = 44
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_hwpk6"]
+script = ExtResource("9_erghp")
+nivel = 48
+moveID = 231
+
+[sub_resource type="Resource" id="Resource_wpbnt"]
+script = ExtResource("9_erghp")
+nivel = 52
+moveID = 444
+
+[sub_resource type="Resource" id="Resource_ta30r"]
+script = ExtResource("9_erghp")
+nivel = 56
+moveID = 38
+
+[sub_resource type="Resource" id="Resource_psar1"]
+script = ExtResource("9_erghp")
+nivel = 60
+moveID = 393
+
+[resource]
+script = ExtResource("10_4xlua")
+id = 922
+baseHP = 75
+baseAttack = 125
+baseDefense = 230
+baseSpeed = 30
+baseSpAttack = 55
+baseSpDefense = 95
+types = Array[int]([9, 5])
+catchRate = 25
+expYield = 214
+evYieldDefense = 2
+itemRare = 441
+genderRatio = 127
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([159, 159, 159])
+categoryName = "Iron Snake"
+speciesName = "Steelix"
+cryID = ExtResource("3_vrokb")
+natDexNum = 208
+height = 10.5
+weight = 740.0
+description = "The cells within its body, crystallized by
+the energy produced from Mega Evolution,
+are stronger than any mineral and able
+to withstand any temperature."
+bodyColor = 7
+frontNormal = ExtResource("6_njox4")
+frontShiny = ExtResource("7_1af1g")
+backNormal = ExtResource("1_vx6dl")
+backShiny = ExtResource("2_ab8wy")
+icon = ExtResource("8_io2u5")
+levelUpLearnset = Array[ExtResource("9_erghp")]([SubResource("Resource_su1g2"), SubResource("Resource_0p8yi"), SubResource("Resource_hnsts"), SubResource("Resource_we4cg"), SubResource("Resource_j68qq"), SubResource("Resource_2ymfr"), SubResource("Resource_4wsa3"), SubResource("Resource_ak2tw"), SubResource("Resource_kj4mx"), SubResource("Resource_7mcsa"), SubResource("Resource_n80yh"), SubResource("Resource_myvk1"), SubResource("Resource_5nl24"), SubResource("Resource_ai0tp"), SubResource("Resource_xw6yb"), SubResource("Resource_nbuob"), SubResource("Resource_pflw8"), SubResource("Resource_3bo6c"), SubResource("Resource_e0qet"), SubResource("Resource_exlfe"), SubResource("Resource_hwpk6"), SubResource("Resource_wpbnt"), SubResource("Resource_ta30r"), SubResource("Resource_psar1")])
+formSpeciesIDTable = Array[int]([208, 922])
+formChangeTable = Array[ExtResource("5_usk1t")]([SubResource("Resource_apn5l"), SubResource("Resource_p72yb"), SubResource("Resource_v7cir")])
+isMegaEvolution = true

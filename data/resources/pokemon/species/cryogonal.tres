@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cyypf8nv5sv63"]
+
+[ext_resource type="Texture2D" uid="uid://byad8kcmpej8a" path="res://graphics/pokemon/cryogonal/back.png" id="1_01cyg"]
+[ext_resource type="Texture2D" uid="uid://nmf26y6heg35" path="res://graphics/pokemon/cryogonal/back_shiny.png" id="2_0ji5t"]
+[ext_resource type="AudioStream" uid="uid://dxldxm5gd1th2" path="res://sfx/se/cries/cryogonal.wav" id="3_53lx3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_td48r"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c0xnd"]
+[ext_resource type="Texture2D" uid="uid://c182agco4hq27" path="res://graphics/pokemon/cryogonal/front.png" id="6_diglk"]
+[ext_resource type="Texture2D" uid="uid://b7ptwami6kmig" path="res://graphics/pokemon/cryogonal/front_shiny.png" id="7_wqaif"]
+[ext_resource type="Texture2D" uid="uid://q7cex3t1yaxn" path="res://graphics/pokemon/cryogonal/icon.png" id="8_x3q8n"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_5yaid"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_r4eo7"]
+
+[sub_resource type="Resource" id="Resource_5m7b7"]
+script = ExtResource("9_5yaid")
+moveID = 20
+
+[sub_resource type="Resource" id="Resource_pa0ly"]
+script = ExtResource("9_5yaid")
+moveID = 420
+
+[sub_resource type="Resource" id="Resource_rmfsh"]
+script = ExtResource("9_5yaid")
+nivel = 4
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_t4vls"]
+script = ExtResource("9_5yaid")
+nivel = 8
+moveID = 229
+
+[sub_resource type="Resource" id="Resource_nspx4"]
+script = ExtResource("9_5yaid")
+nivel = 12
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_22ps8"]
+script = ExtResource("9_5yaid")
+nivel = 16
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_6frnu"]
+script = ExtResource("9_5yaid")
+nivel = 16
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_jupb1"]
+script = ExtResource("9_5yaid")
+nivel = 20
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_6qx36"]
+script = ExtResource("9_5yaid")
+nivel = 24
+moveID = 62
+
+[sub_resource type="Resource" id="Resource_5o68n"]
+script = ExtResource("9_5yaid")
+nivel = 28
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_kgwik"]
+script = ExtResource("9_5yaid")
+nivel = 32
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_6rgxv"]
+script = ExtResource("9_5yaid")
+nivel = 36
+moveID = 573
+
+[sub_resource type="Resource" id="Resource_vvqur"]
+script = ExtResource("9_5yaid")
+nivel = 40
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_nqhhv"]
+script = ExtResource("9_5yaid")
+nivel = 40
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_xvrtl"]
+script = ExtResource("9_5yaid")
+nivel = 44
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_v4gju"]
+script = ExtResource("9_5yaid")
+nivel = 48
+moveID = 58
+
+[sub_resource type="Resource" id="Resource_16a5o"]
+script = ExtResource("9_5yaid")
+nivel = 52
+moveID = 151
+
+[sub_resource type="Resource" id="Resource_6q205"]
+script = ExtResource("9_5yaid")
+nivel = 56
+moveID = 76
+
+[sub_resource type="Resource" id="Resource_2hmq2"]
+script = ExtResource("9_5yaid")
+nivel = 60
+moveID = 329
+
+[resource]
+script = ExtResource("10_r4eo7")
+id = 615
+baseAttack = 50
+baseSpeed = 105
+baseSpAttack = 95
+baseSpDefense = 135
+types = Array[int]([16, 16])
+catchRate = 25
+evYieldSpDefense = 2
+itemRare = 430
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([26, 0, 0])
+categoryName = "Crystallize"
+speciesName = "Cryogonal"
+cryID = ExtResource("3_53lx3")
+natDexNum = 615
+height = 1.1
+weight = 148.0
+description = "They are born in snow clouds. When
+its body temperature goes up, it turns
+into steam and vanishes. When its
+temperature lowers, it returns to ice."
+bodyColor = 1
+frontNormal = ExtResource("6_diglk")
+frontShiny = ExtResource("7_wqaif")
+backNormal = ExtResource("1_01cyg")
+backShiny = ExtResource("2_0ji5t")
+icon = ExtResource("8_x3q8n")
+backPicYOffset = 4
+enemyMonElevation = 3
+levelUpLearnset = Array[ExtResource("9_5yaid")]([SubResource("Resource_5m7b7"), SubResource("Resource_pa0ly"), SubResource("Resource_rmfsh"), SubResource("Resource_t4vls"), SubResource("Resource_nspx4"), SubResource("Resource_22ps8"), SubResource("Resource_6frnu"), SubResource("Resource_jupb1"), SubResource("Resource_6qx36"), SubResource("Resource_5o68n"), SubResource("Resource_kgwik"), SubResource("Resource_6rgxv"), SubResource("Resource_vvqur"), SubResource("Resource_nqhhv"), SubResource("Resource_xvrtl"), SubResource("Resource_v4gju"), SubResource("Resource_16a5o"), SubResource("Resource_6q205"), SubResource("Resource_2hmq2")])

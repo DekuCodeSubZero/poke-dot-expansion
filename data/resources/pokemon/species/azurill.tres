@@ -1,0 +1,91 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bil57hhj2ytbg"]
+
+[ext_resource type="Texture2D" uid="uid://b0fi5k4bmdcxl" path="res://graphics/pokemon/azurill/back.png" id="1_ui8f8"]
+[ext_resource type="Texture2D" uid="uid://rxldhm1ckdye" path="res://graphics/pokemon/azurill/back_shiny.png" id="2_6e0x7"]
+[ext_resource type="AudioStream" uid="uid://dxb32rn8euhj1" path="res://sfx/se/cries/azurill.wav" id="3_oih3t"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_34r8v"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hndw8"]
+[ext_resource type="Texture2D" uid="uid://dnoxc2qr4jum1" path="res://graphics/pokemon/azurill/front.png" id="6_yiq5h"]
+[ext_resource type="Texture2D" uid="uid://dnf6q5krw4cow" path="res://graphics/pokemon/azurill/front_shiny.png" id="7_iqt7e"]
+[ext_resource type="Texture2D" uid="uid://dn3asyp20p380" path="res://graphics/pokemon/azurill/icon.png" id="8_c2sbx"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e0hqm"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1gwq3"]
+
+[sub_resource type="Resource" id="Resource_0bp47"]
+script = ExtResource("4_34r8v")
+metodo = 1
+especieDestino = 183
+
+[sub_resource type="Resource" id="Resource_k8mbw"]
+script = ExtResource("9_e0hqm")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_tucct"]
+script = ExtResource("9_e0hqm")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_55h05"]
+script = ExtResource("9_e0hqm")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_xkxl0"]
+script = ExtResource("9_e0hqm")
+nivel = 3
+moveID = 270
+
+[sub_resource type="Resource" id="Resource_rtigl"]
+script = ExtResource("9_e0hqm")
+nivel = 6
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_fqxlu"]
+script = ExtResource("9_e0hqm")
+nivel = 9
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_y5b0x"]
+script = ExtResource("9_e0hqm")
+nivel = 12
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_vohcv"]
+script = ExtResource("9_e0hqm")
+nivel = 15
+moveID = 340
+
+[resource]
+script = ExtResource("10_1gwq3")
+id = 298
+baseHP = 50
+baseAttack = 20
+baseDefense = 40
+baseSpeed = 20
+baseSpAttack = 20
+baseSpDefense = 40
+types = Array[int]([1, 19])
+catchRate = 150
+evYieldHP = 1
+genderRatio = 191
+eggCycles = 10
+growthRate = 4
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([47, 37, 157])
+categoryName = "Polka Dot"
+speciesName = "Azurill"
+cryID = ExtResource("3_oih3t")
+natDexNum = 298
+height = 0.2
+weight = 2.0
+description = "Its tail, which is packed with nutrition,
+is very bouncy like a rubber ball. On sunny
+days they gather at the edge of water and
+splash about for fun."
+bodyColor = 1
+frontNormal = ExtResource("6_yiq5h")
+frontShiny = ExtResource("7_iqt7e")
+backNormal = ExtResource("1_ui8f8")
+backShiny = ExtResource("2_6e0x7")
+icon = ExtResource("8_c2sbx")
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_e0hqm")]([SubResource("Resource_k8mbw"), SubResource("Resource_tucct"), SubResource("Resource_55h05"), SubResource("Resource_xkxl0"), SubResource("Resource_rtigl"), SubResource("Resource_fqxlu"), SubResource("Resource_y5b0x"), SubResource("Resource_vohcv")])
+evolutions = Array[ExtResource("4_34r8v")]([SubResource("Resource_0bp47")])

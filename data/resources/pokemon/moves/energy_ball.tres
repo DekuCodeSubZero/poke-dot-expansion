@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://kb0d8f4krwjt"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_igjjm"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_5rqow"]
+
+[sub_resource type="Resource" id="Resource_grtc2"]
+script = ExtResource("1_igjjm")
+moveEffect = 16
+chance = 10
+stageSpDef = -1
+
+[resource]
+script = ExtResource("2_5rqow")
+id = 412
+moveName = "Energy Ball"
+description = "Draws power from nature to
+attack. May lower Sp. Def."
+type = 13
+category = 2
+power = 90
+pp = 10
+ballisticMove = true
+additionalEffects = Array[ExtResource("1_igjjm")]([SubResource("Resource_grtc2")])

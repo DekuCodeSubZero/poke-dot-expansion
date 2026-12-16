@@ -1,0 +1,147 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2wvehvlo4521"]
+
+[ext_resource type="Texture2D" uid="uid://dky7g1kfwluxg" path="res://graphics/pokemon/mimikyu/back.png" id="1_4nehf"]
+[ext_resource type="Texture2D" uid="uid://lxs7jf6jrig4" path="res://graphics/pokemon/mimikyu/back_shiny.png" id="2_r4ax6"]
+[ext_resource type="AudioStream" uid="uid://chrxms54nhjnm" path="res://sfx/se/cries/mimikyu.wav" id="3_8xmly"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2lexd"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wbqte"]
+[ext_resource type="Texture2D" uid="uid://d0cjvsfpbko4u" path="res://graphics/pokemon/mimikyu/front.png" id="6_yfqao"]
+[ext_resource type="Texture2D" uid="uid://dckil4int6irr" path="res://graphics/pokemon/mimikyu/front_shiny.png" id="7_yjhtl"]
+[ext_resource type="Texture2D" uid="uid://gbfkr1t4kxw4" path="res://graphics/pokemon/mimikyu/icon.png" id="8_mb18g"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_seoi0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ienn6"]
+
+[sub_resource type="Resource" id="Resource_icfl8"]
+script = ExtResource("5_wbqte")
+metodo = 25
+especieDestino = 1206
+ability = 209
+
+[sub_resource type="Resource" id="Resource_du0eu"]
+script = ExtResource("5_wbqte")
+metodo = 24
+especieDestino = 1206
+ability = 209
+
+[sub_resource type="Resource" id="Resource_o8kow"]
+script = ExtResource("5_wbqte")
+metodo = 24
+especieDestino = 1206
+ability = 209
+
+[sub_resource type="Resource" id="Resource_680g1"]
+script = ExtResource("5_wbqte")
+metodo = 7
+especieDestino = 778
+
+[sub_resource type="Resource" id="Resource_mspqu"]
+script = ExtResource("9_seoi0")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_yeown"]
+script = ExtResource("9_seoi0")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_7lwhx"]
+script = ExtResource("9_seoi0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_ijuxx"]
+script = ExtResource("9_seoi0")
+moveID = 383
+
+[sub_resource type="Resource" id="Resource_jhjbg"]
+script = ExtResource("9_seoi0")
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_7wrmn"]
+script = ExtResource("9_seoi0")
+nivel = 6
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_dsb4c"]
+script = ExtResource("9_seoi0")
+nivel = 12
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_0ahyf"]
+script = ExtResource("9_seoi0")
+nivel = 18
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_02qfi"]
+script = ExtResource("9_seoi0")
+nivel = 24
+moveID = 102
+
+[sub_resource type="Resource" id="Resource_et4kl"]
+script = ExtResource("9_seoi0")
+nivel = 30
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_vujus"]
+script = ExtResource("9_seoi0")
+nivel = 36
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_qsgqq"]
+script = ExtResource("9_seoi0")
+nivel = 42
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_mxd83"]
+script = ExtResource("9_seoi0")
+nivel = 48
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_ikusr"]
+script = ExtResource("9_seoi0")
+nivel = 54
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_8fjul"]
+script = ExtResource("9_seoi0")
+nivel = 60
+moveID = 220
+
+[resource]
+script = ExtResource("10_ienn6")
+id = 778
+baseHP = 55
+baseAttack = 90
+baseDefense = 80
+baseSpeed = 96
+baseSpAttack = 50
+baseSpDefense = 105
+types = Array[int]([8, 19])
+catchRate = 45
+expYield = 167
+evYieldSpDefense = 2
+itemRare = 515
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([209, 0, 0])
+categoryName = "Disguise"
+speciesName = "Mimikyu"
+cryID = ExtResource("3_8xmly")
+natDexNum = 778
+height = 0.2
+weight = 0.7
+description = "A lonely Pokémon, it hides its terrifying
+appearance beneath an old rag so it can
+get closer to people and other Pokémon.
+Its actual appearance is unknown."
+bodyColor = 2
+frontNormal = ExtResource("6_yfqao")
+frontShiny = ExtResource("7_yjhtl")
+backNormal = ExtResource("1_4nehf")
+backShiny = ExtResource("2_r4ax6")
+icon = ExtResource("8_mb18g")
+frontPicYOffset = 12
+backPicYOffset = 7
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_seoi0")]([SubResource("Resource_mspqu"), SubResource("Resource_yeown"), SubResource("Resource_7lwhx"), SubResource("Resource_ijuxx"), SubResource("Resource_jhjbg"), SubResource("Resource_7wrmn"), SubResource("Resource_dsb4c"), SubResource("Resource_0ahyf"), SubResource("Resource_02qfi"), SubResource("Resource_et4kl"), SubResource("Resource_vujus"), SubResource("Resource_qsgqq"), SubResource("Resource_mxd83"), SubResource("Resource_ikusr"), SubResource("Resource_8fjul")])
+formSpeciesIDTable = Array[int]([778, 1206, 1481, 1523])
+formChangeTable = Array[ExtResource("5_wbqte")]([SubResource("Resource_icfl8"), SubResource("Resource_du0eu"), SubResource("Resource_o8kow"), SubResource("Resource_680g1")])

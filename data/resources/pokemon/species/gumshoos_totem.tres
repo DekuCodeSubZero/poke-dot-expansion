@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dku0jphts4kby"]
+
+[ext_resource type="Texture2D" uid="uid://xtu5ka87iaj3" path="res://graphics/pokemon/gumshoos/back.png" id="1_ymhwh"]
+[ext_resource type="Texture2D" uid="uid://bjgyhlmo62wfc" path="res://graphics/pokemon/gumshoos/back_shiny.png" id="2_mkbe7"]
+[ext_resource type="AudioStream" uid="uid://c81qvqtkqh57b" path="res://sfx/se/cries/gumshoos.wav" id="3_nfy6b"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vh6o1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kds35"]
+[ext_resource type="Texture2D" uid="uid://0p0tok5h6kqg" path="res://graphics/pokemon/gumshoos/front.png" id="6_la52m"]
+[ext_resource type="Texture2D" uid="uid://dwq11hym71b5a" path="res://graphics/pokemon/gumshoos/front_shiny.png" id="7_emt4n"]
+[ext_resource type="Texture2D" uid="uid://c1woxc0g0qdys" path="res://graphics/pokemon/gumshoos/icon.png" id="8_ny408"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_116mc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pnte2"]
+
+[sub_resource type="Resource" id="Resource_kaccm"]
+script = ExtResource("9_116mc")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_sxn55"]
+script = ExtResource("9_116mc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_eqm0p"]
+script = ExtResource("9_116mc")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ptx7f"]
+script = ExtResource("9_116mc")
+moveID = 371
+
+[sub_resource type="Resource" id="Resource_xl8bn"]
+script = ExtResource("9_116mc")
+nivel = 13
+moveID = 526
+
+[sub_resource type="Resource" id="Resource_w8il4"]
+script = ExtResource("9_116mc")
+nivel = 19
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_hgwtp"]
+script = ExtResource("9_116mc")
+nivel = 23
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_4cg8m"]
+script = ExtResource("9_116mc")
+nivel = 27
+moveID = 162
+
+[sub_resource type="Resource" id="Resource_b08ky"]
+script = ExtResource("9_116mc")
+nivel = 31
+moveID = 36
+
+[sub_resource type="Resource" id="Resource_qxlu4"]
+script = ExtResource("9_116mc")
+nivel = 35
+moveID = 184
+
+[sub_resource type="Resource" id="Resource_63wdg"]
+script = ExtResource("9_116mc")
+nivel = 39
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_4thoc"]
+script = ExtResource("9_116mc")
+nivel = 43
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_8bprg"]
+script = ExtResource("9_116mc")
+nivel = 47
+moveID = 37
+
+[sub_resource type="Resource" id="Resource_1jbwv"]
+script = ExtResource("9_116mc")
+nivel = 52
+moveID = 156
+
+[resource]
+script = ExtResource("10_pnte2")
+id = 1477
+baseHP = 88
+baseAttack = 110
+baseDefense = 60
+baseSpeed = 45
+baseSpAttack = 55
+baseSpDefense = 60
+types = Array[int]([1, 1])
+catchRate = 127
+expYield = 146
+evYieldAttack = 2
+itemRare = 516
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([91, 0, 0])
+categoryName = "Stakeout"
+speciesName = "Gumshoos"
+cryID = ExtResource("3_nfy6b")
+natDexNum = 735
+height = 1.4
+weight = 60.0
+description = "When it finds a trace of its prey, it
+patiently stakes out the location...
+but as it's diurnal, it's always snoozing
+by nightfall."
+bodyColor = 5
+frontNormal = ExtResource("6_la52m")
+frontShiny = ExtResource("7_emt4n")
+backNormal = ExtResource("1_ymhwh")
+backShiny = ExtResource("2_mkbe7")
+icon = ExtResource("8_ny408")
+frontPicYOffset = 5
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_116mc")]([SubResource("Resource_kaccm"), SubResource("Resource_sxn55"), SubResource("Resource_eqm0p"), SubResource("Resource_ptx7f"), SubResource("Resource_xl8bn"), SubResource("Resource_w8il4"), SubResource("Resource_hgwtp"), SubResource("Resource_4cg8m"), SubResource("Resource_b08ky"), SubResource("Resource_qxlu4"), SubResource("Resource_63wdg"), SubResource("Resource_4thoc"), SubResource("Resource_8bprg"), SubResource("Resource_1jbwv")])
+formSpeciesIDTable = Array[int]([735, 1477])
+isTotem = true

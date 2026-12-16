@@ -1,0 +1,121 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c2cr0fx62jd5u"]
+
+[ext_resource type="Texture2D" uid="uid://ctvwi1rxp7e7h" path="res://graphics/pokemon/fletchinder/back.png" id="1_ka0vx"]
+[ext_resource type="Texture2D" uid="uid://br7rbu6ckf2ni" path="res://graphics/pokemon/fletchinder/back_shiny.png" id="2_avyu0"]
+[ext_resource type="AudioStream" uid="uid://bfjnecdrwxjby" path="res://sfx/se/cries/fletchinder.wav" id="3_e4lcr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vhnu3"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pl0wr"]
+[ext_resource type="Texture2D" uid="uid://bb1ogxwe6p44l" path="res://graphics/pokemon/fletchinder/front.png" id="6_ltx0j"]
+[ext_resource type="Texture2D" uid="uid://bdutghynlb8wq" path="res://graphics/pokemon/fletchinder/front_shiny.png" id="7_3iu66"]
+[ext_resource type="Texture2D" uid="uid://bkt5bq2fu0gpk" path="res://graphics/pokemon/fletchinder/icon.png" id="8_yga2o"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hf0ol"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n2q1m"]
+
+[sub_resource type="Resource" id="Resource_xt372"]
+script = ExtResource("4_vhnu3")
+metodo = 1
+param = 35
+especieDestino = 663
+
+[sub_resource type="Resource" id="Resource_1iyta"]
+script = ExtResource("9_hf0ol")
+nivel = 0
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_to8vm"]
+script = ExtResource("9_hf0ol")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_bb7e6"]
+script = ExtResource("9_hf0ol")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_3lv41"]
+script = ExtResource("9_hf0ol")
+moveID = 64
+
+[sub_resource type="Resource" id="Resource_jmt3w"]
+script = ExtResource("9_hf0ol")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_gsky4"]
+script = ExtResource("9_hf0ol")
+moveID = 364
+
+[sub_resource type="Resource" id="Resource_2co2b"]
+script = ExtResource("9_hf0ol")
+nivel = 15
+moveID = 175
+
+[sub_resource type="Resource" id="Resource_fkpcu"]
+script = ExtResource("9_hf0ol")
+nivel = 22
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_uoa7a"]
+script = ExtResource("9_hf0ol")
+nivel = 29
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_vqgnt"]
+script = ExtResource("9_hf0ol")
+nivel = 36
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_m714e"]
+script = ExtResource("9_hf0ol")
+nivel = 43
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_u7h3o"]
+script = ExtResource("9_hf0ol")
+nivel = 50
+moveID = 211
+
+[sub_resource type="Resource" id="Resource_g6k5d"]
+script = ExtResource("9_hf0ol")
+nivel = 57
+moveID = 355
+
+[sub_resource type="Resource" id="Resource_n0fwn"]
+script = ExtResource("9_hf0ol")
+nivel = 64
+moveID = 19
+
+[resource]
+script = ExtResource("10_n2q1m")
+id = 662
+baseHP = 62
+baseAttack = 73
+baseDefense = 55
+baseSpeed = 84
+baseSpAttack = 56
+baseSpDefense = 52
+types = Array[int]([11, 3])
+catchRate = 120
+expYield = 134
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([4, 4])
+abilities = Array[int]([49, 0, 177])
+categoryName = "Ember"
+speciesName = "Fletchinder"
+cryID = ExtResource("3_e4lcr")
+natDexNum = 662
+height = 0.7
+weight = 16.0
+description = "From its beak, it expels embers that set
+the tall grass on fire. Then it pounces on
+any bewildered Pokémon that pop out of
+the grass."
+frontNormal = ExtResource("6_ltx0j")
+frontShiny = ExtResource("7_3iu66")
+backNormal = ExtResource("1_ka0vx")
+backShiny = ExtResource("2_avyu0")
+icon = ExtResource("8_yga2o")
+frontPicYOffset = 8
+backPicYOffset = 11
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_hf0ol")]([SubResource("Resource_1iyta"), SubResource("Resource_to8vm"), SubResource("Resource_bb7e6"), SubResource("Resource_3lv41"), SubResource("Resource_jmt3w"), SubResource("Resource_gsky4"), SubResource("Resource_2co2b"), SubResource("Resource_fkpcu"), SubResource("Resource_uoa7a"), SubResource("Resource_vqgnt"), SubResource("Resource_m714e"), SubResource("Resource_u7h3o"), SubResource("Resource_g6k5d"), SubResource("Resource_n0fwn")])
+evolutions = Array[ExtResource("4_vhnu3")]([SubResource("Resource_xt372")])

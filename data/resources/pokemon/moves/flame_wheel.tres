@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://dvfr2g5y5cgu"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_hee7w"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7mlpm"]
+
+[sub_resource type="Resource" id="Resource_obvv0"]
+script = ExtResource("1_hee7w")
+moveEffect = 3
+chance = 10
+
+[resource]
+script = ExtResource("2_7mlpm")
+id = 172
+moveName = "Flame Wheel"
+description = "A fiery charge attack that
+may inflict a burn."
+type = 11
+power = 60
+pp = 25
+makesContact = true
+thawsUser = true
+additionalEffects = Array[ExtResource("1_hee7w")]([SubResource("Resource_obvv0")])

@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxhgohkn4dqr"]
+
+[ext_resource type="Texture2D" uid="uid://dqohu8jgi3l7f" path="res://graphics/pokemon/salazzle/back.png" id="1_x0ge7"]
+[ext_resource type="Texture2D" uid="uid://70ccc1b8k3gs" path="res://graphics/pokemon/salazzle/back_shiny.png" id="2_015qo"]
+[ext_resource type="AudioStream" uid="uid://gr35kicof27a" path="res://sfx/se/cries/salazzle.wav" id="3_3ngqp"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_48wur"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kfo2l"]
+[ext_resource type="Texture2D" uid="uid://dtumv3eowe5xr" path="res://graphics/pokemon/salazzle/front.png" id="6_wqdt8"]
+[ext_resource type="Texture2D" uid="uid://bjxvo384vvaoi" path="res://graphics/pokemon/salazzle/front_shiny.png" id="7_ctmmc"]
+[ext_resource type="Texture2D" uid="uid://c3hks4uxe6s27" path="res://graphics/pokemon/salazzle/icon.png" id="8_4lyn0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_vlpbo"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_jmlwv"]
+
+[sub_resource type="Resource" id="Resource_hsodd"]
+script = ExtResource("9_vlpbo")
+nivel = 0
+moveID = 643
+
+[sub_resource type="Resource" id="Resource_ugixf"]
+script = ExtResource("9_vlpbo")
+moveID = 283
+
+[sub_resource type="Resource" id="Resource_tl2pn"]
+script = ExtResource("9_vlpbo")
+moveID = 282
+
+[sub_resource type="Resource" id="Resource_35ni7"]
+script = ExtResource("9_vlpbo")
+moveID = 259
+
+[sub_resource type="Resource" id="Resource_b12u5"]
+script = ExtResource("9_vlpbo")
+moveID = 207
+
+[sub_resource type="Resource" id="Resource_0b3qe"]
+script = ExtResource("9_vlpbo")
+moveID = 139
+
+[sub_resource type="Resource" id="Resource_m18d0"]
+script = ExtResource("9_vlpbo")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_luc37"]
+script = ExtResource("9_vlpbo")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_hset8"]
+script = ExtResource("9_vlpbo")
+moveID = 50
+
+[sub_resource type="Resource" id="Resource_tuphj"]
+script = ExtResource("9_vlpbo")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_6r5lt"]
+script = ExtResource("9_vlpbo")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_mn8er"]
+script = ExtResource("9_vlpbo")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_dvu1f"]
+script = ExtResource("9_vlpbo")
+nivel = 15
+moveID = 305
+
+[sub_resource type="Resource" id="Resource_w7vel"]
+script = ExtResource("9_vlpbo")
+nivel = 20
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_8gshq"]
+script = ExtResource("9_vlpbo")
+nivel = 25
+moveID = 417
+
+[sub_resource type="Resource" id="Resource_trj84"]
+script = ExtResource("9_vlpbo")
+nivel = 30
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_pbq2t"]
+script = ExtResource("9_vlpbo")
+nivel = 37
+moveID = 474
+
+[sub_resource type="Resource" id="Resource_fmxbg"]
+script = ExtResource("9_vlpbo")
+nivel = 44
+moveID = 406
+
+[sub_resource type="Resource" id="Resource_xr5ra"]
+script = ExtResource("9_vlpbo")
+nivel = 51
+moveID = 53
+
+[sub_resource type="Resource" id="Resource_vks4o"]
+script = ExtResource("9_vlpbo")
+nivel = 58
+moveID = 92
+
+[resource]
+script = ExtResource("10_jmlwv")
+id = 1480
+baseHP = 68
+baseAttack = 64
+baseDefense = 60
+baseSpeed = 117
+baseSpAttack = 111
+baseSpDefense = 60
+types = Array[int]([4, 11])
+catchRate = 45
+expYield = 168
+evYieldSpeed = 2
+itemRare = 468
+genderRatio = 254
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([1, 14])
+abilities = Array[int]([212, 0, 0])
+categoryName = "Toxic Lizard"
+speciesName = "Salazzle"
+cryID = ExtResource("3_3ngqp")
+natDexNum = 758
+height = 2.1
+weight = 81.0
+description = "For some reason, only females have
+been found. It creates a reverse harem of
+male Salandit to live with. Its poisonous
+gas is filled with pheromones."
+bodyColor = 4
+frontNormal = ExtResource("6_wqdt8")
+frontShiny = ExtResource("7_ctmmc")
+backNormal = ExtResource("1_x0ge7")
+backShiny = ExtResource("2_015qo")
+icon = ExtResource("8_4lyn0")
+frontPicYOffset = 1
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_vlpbo")]([SubResource("Resource_hsodd"), SubResource("Resource_ugixf"), SubResource("Resource_tl2pn"), SubResource("Resource_35ni7"), SubResource("Resource_b12u5"), SubResource("Resource_0b3qe"), SubResource("Resource_m18d0"), SubResource("Resource_luc37"), SubResource("Resource_hset8"), SubResource("Resource_tuphj"), SubResource("Resource_6r5lt"), SubResource("Resource_mn8er"), SubResource("Resource_dvu1f"), SubResource("Resource_w7vel"), SubResource("Resource_8gshq"), SubResource("Resource_trj84"), SubResource("Resource_pbq2t"), SubResource("Resource_fmxbg"), SubResource("Resource_xr5ra"), SubResource("Resource_vks4o")])
+formSpeciesIDTable = Array[int]([758, 1480])
+isTotem = true

@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rf10wnewf3qn"]
+
+[ext_resource type="Texture2D" uid="uid://w7yxet31v5d1" path="res://graphics/pokemon/jumpluff/back.png" id="1_xjgjs"]
+[ext_resource type="Texture2D" uid="uid://bnldydla8x42t" path="res://graphics/pokemon/jumpluff/back_shiny.png" id="2_w6ibq"]
+[ext_resource type="AudioStream" uid="uid://cq83xt0rll0ag" path="res://sfx/se/cries/jumpluff.wav" id="3_16dex"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ndeu5"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1ixdn"]
+[ext_resource type="Texture2D" uid="uid://b3nlh8ug673j3" path="res://graphics/pokemon/jumpluff/front.png" id="6_i6l15"]
+[ext_resource type="Texture2D" uid="uid://dfgcvoqknxt6p" path="res://graphics/pokemon/jumpluff/front_shiny.png" id="7_f8rpu"]
+[ext_resource type="Texture2D" uid="uid://mahaq7cndwcs" path="res://graphics/pokemon/jumpluff/icon.png" id="8_oit0k"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qh1d1"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tl86v"]
+
+[sub_resource type="Resource" id="Resource_x6347"]
+script = ExtResource("9_qh1d1")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_th270"]
+script = ExtResource("9_qh1d1")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_7owej"]
+script = ExtResource("9_qh1d1")
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_xv17y"]
+script = ExtResource("9_qh1d1")
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_1wlaa"]
+script = ExtResource("9_qh1d1")
+nivel = 8
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_uvr3e"]
+script = ExtResource("9_qh1d1")
+nivel = 10
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_fqbgb"]
+script = ExtResource("9_qh1d1")
+nivel = 12
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_xy2kk"]
+script = ExtResource("9_qh1d1")
+nivel = 12
+moveID = 78
+
+[sub_resource type="Resource" id="Resource_bjknt"]
+script = ExtResource("9_qh1d1")
+nivel = 12
+moveID = 79
+
+[sub_resource type="Resource" id="Resource_612d3"]
+script = ExtResource("9_qh1d1")
+nivel = 15
+moveID = 331
+
+[sub_resource type="Resource" id="Resource_hq88p"]
+script = ExtResource("9_qh1d1")
+nivel = 20
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_1umvl"]
+script = ExtResource("9_qh1d1")
+nivel = 24
+moveID = 72
+
+[sub_resource type="Resource" id="Resource_p2suk"]
+script = ExtResource("9_qh1d1")
+nivel = 30
+moveID = 512
+
+[sub_resource type="Resource" id="Resource_a3plx"]
+script = ExtResource("9_qh1d1")
+nivel = 35
+moveID = 178
+
+[sub_resource type="Resource" id="Resource_gj6go"]
+script = ExtResource("9_qh1d1")
+nivel = 39
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_2jk37"]
+script = ExtResource("9_qh1d1")
+nivel = 43
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_2kyd5"]
+script = ExtResource("9_qh1d1")
+nivel = 49
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_pplj5"]
+script = ExtResource("9_qh1d1")
+nivel = 55
+moveID = 262
+
+[resource]
+script = ExtResource("10_tl86v")
+id = 189
+baseHP = 75
+baseAttack = 55
+baseDefense = 70
+baseSpeed = 110
+baseSpAttack = 55
+types = Array[int]([13, 3])
+catchRate = 45
+expYield = 230
+evYieldSpeed = 3
+genderRatio = 127
+eggCycles = 20
+eggGroups = Array[int]([6, 7])
+abilities = Array[int]([34, 102, 151])
+categoryName = "Cottonweed"
+speciesName = "Jumpluff"
+cryID = ExtResource("3_16dex")
+natDexNum = 189
+height = 0.8
+weight = 3.0
+description = "Jumpluff ride warm southern winds to
+cross the sea and fly to foreign lands.
+This Pokémon lands when it encounters
+cold air while it is floating."
+bodyColor = 1
+frontNormal = ExtResource("6_i6l15")
+frontShiny = ExtResource("7_f8rpu")
+backNormal = ExtResource("1_xjgjs")
+backShiny = ExtResource("2_w6ibq")
+icon = ExtResource("8_oit0k")
+enemyMonElevation = 9
+levelUpLearnset = Array[ExtResource("9_qh1d1")]([SubResource("Resource_x6347"), SubResource("Resource_th270"), SubResource("Resource_7owej"), SubResource("Resource_xv17y"), SubResource("Resource_1wlaa"), SubResource("Resource_uvr3e"), SubResource("Resource_fqbgb"), SubResource("Resource_xy2kk"), SubResource("Resource_bjknt"), SubResource("Resource_612d3"), SubResource("Resource_hq88p"), SubResource("Resource_1umvl"), SubResource("Resource_p2suk"), SubResource("Resource_a3plx"), SubResource("Resource_gj6go"), SubResource("Resource_2jk37"), SubResource("Resource_2kyd5"), SubResource("Resource_pplj5")])

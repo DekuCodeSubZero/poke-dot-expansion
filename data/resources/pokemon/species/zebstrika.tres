@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cxoyfq0seh343"]
+
+[ext_resource type="Texture2D" uid="uid://cmwo8kx6fw74d" path="res://graphics/pokemon/zebstrika/back.png" id="1_tsj5q"]
+[ext_resource type="Texture2D" uid="uid://bqpqm0psv7bkr" path="res://graphics/pokemon/zebstrika/back_shiny.png" id="2_ekmnm"]
+[ext_resource type="AudioStream" uid="uid://c0f1x2nuqror0" path="res://sfx/se/cries/zebstrika.wav" id="3_85iqy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_at3tv"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1aufy"]
+[ext_resource type="Texture2D" uid="uid://bdndqw7ue2ss0" path="res://graphics/pokemon/zebstrika/front.png" id="6_kw2bm"]
+[ext_resource type="Texture2D" uid="uid://cd0giwct2pa32" path="res://graphics/pokemon/zebstrika/front_shiny.png" id="7_p5ork"]
+[ext_resource type="Texture2D" uid="uid://duh51dp31pnbv" path="res://graphics/pokemon/zebstrika/icon.png" id="8_hmqkm"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h2m72"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ruvd3"]
+
+[sub_resource type="Resource" id="Resource_pqh3q"]
+script = ExtResource("9_h2m72")
+moveID = 39
+
+[sub_resource type="Resource" id="Resource_ep4wk"]
+script = ExtResource("9_h2m72")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_b1n5s"]
+script = ExtResource("9_h2m72")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_jhyle"]
+script = ExtResource("9_h2m72")
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_t1s61"]
+script = ExtResource("9_h2m72")
+nivel = 11
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_k2dur"]
+script = ExtResource("9_h2m72")
+nivel = 18
+moveID = 488
+
+[sub_resource type="Resource" id="Resource_082bg"]
+script = ExtResource("9_h2m72")
+nivel = 25
+moveID = 209
+
+[sub_resource type="Resource" id="Resource_j2isd"]
+script = ExtResource("9_h2m72")
+nivel = 31
+moveID = 23
+
+[sub_resource type="Resource" id="Resource_q5k4h"]
+script = ExtResource("9_h2m72")
+nivel = 36
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_61wwt"]
+script = ExtResource("9_h2m72")
+nivel = 42
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_e0pxc"]
+script = ExtResource("9_h2m72")
+nivel = 47
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_8yywd"]
+script = ExtResource("9_h2m72")
+nivel = 53
+moveID = 37
+
+[resource]
+script = ExtResource("10_ruvd3")
+id = 523
+baseHP = 75
+baseAttack = 100
+baseDefense = 63
+baseSpeed = 116
+baseSpAttack = 80
+baseSpDefense = 63
+types = Array[int]([14, 14])
+catchRate = 75
+expYield = 174
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([31, 78, 157])
+categoryName = "Thunderbolt"
+speciesName = "Zebstrika"
+cryID = ExtResource("3_85iqy")
+natDexNum = 523
+height = 1.6
+weight = 79.5
+description = "When Zebstrika run at full speed, the
+sound of thunder reverberates. It is
+dangerous when it's angry as it shoots
+lightning from its mane in all directions."
+bodyColor = 4
+frontNormal = ExtResource("6_kw2bm")
+frontShiny = ExtResource("7_p5ork")
+backNormal = ExtResource("1_tsj5q")
+backShiny = ExtResource("2_ekmnm")
+icon = ExtResource("8_hmqkm")
+backPicYOffset = 7
+levelUpLearnset = Array[ExtResource("9_h2m72")]([SubResource("Resource_pqh3q"), SubResource("Resource_ep4wk"), SubResource("Resource_b1n5s"), SubResource("Resource_jhyle"), SubResource("Resource_t1s61"), SubResource("Resource_k2dur"), SubResource("Resource_082bg"), SubResource("Resource_j2isd"), SubResource("Resource_q5k4h"), SubResource("Resource_61wwt"), SubResource("Resource_e0pxc"), SubResource("Resource_8yywd")])

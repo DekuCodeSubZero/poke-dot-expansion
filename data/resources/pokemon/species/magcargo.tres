@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdkqobbi3f1br"]
+
+[ext_resource type="Texture2D" uid="uid://cwncob305r5lv" path="res://graphics/pokemon/magcargo/back.png" id="1_j578k"]
+[ext_resource type="Texture2D" uid="uid://bupwyomslk1gj" path="res://graphics/pokemon/magcargo/back_shiny.png" id="2_nkaao"]
+[ext_resource type="AudioStream" uid="uid://mx465k6h2y4g" path="res://sfx/se/cries/magcargo.wav" id="3_ibu4e"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rjgva"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6f3tw"]
+[ext_resource type="Texture2D" uid="uid://5vk8yj0l0yb5" path="res://graphics/pokemon/magcargo/front.png" id="6_uerrt"]
+[ext_resource type="Texture2D" uid="uid://h234wbuwqdtw" path="res://graphics/pokemon/magcargo/front_shiny.png" id="7_185bd"]
+[ext_resource type="Texture2D" uid="uid://bbbjvud5tkv0v" path="res://graphics/pokemon/magcargo/icon.png" id="8_jt45p"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1o4e6"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s4mj4"]
+
+[sub_resource type="Resource" id="Resource_xabqx"]
+script = ExtResource("9_1o4e6")
+nivel = 0
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_1uhof"]
+script = ExtResource("9_1o4e6")
+moveID = 52
+
+[sub_resource type="Resource" id="Resource_0x3pn"]
+script = ExtResource("9_1o4e6")
+moveID = 88
+
+[sub_resource type="Resource" id="Resource_utasw"]
+script = ExtResource("9_1o4e6")
+moveID = 123
+
+[sub_resource type="Resource" id="Resource_xo2fm"]
+script = ExtResource("9_1o4e6")
+moveID = 281
+
+[sub_resource type="Resource" id="Resource_gpckb"]
+script = ExtResource("9_1o4e6")
+moveID = 414
+
+[sub_resource type="Resource" id="Resource_rqfjg"]
+script = ExtResource("9_1o4e6")
+nivel = 13
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_i4myw"]
+script = ExtResource("9_1o4e6")
+nivel = 20
+moveID = 499
+
+[sub_resource type="Resource" id="Resource_fb61b"]
+script = ExtResource("9_1o4e6")
+nivel = 22
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_fos2b"]
+script = ExtResource("9_1o4e6")
+nivel = 27
+moveID = 510
+
+[sub_resource type="Resource" id="Resource_8de78"]
+script = ExtResource("9_1o4e6")
+nivel = 29
+moveID = 157
+
+[sub_resource type="Resource" id="Resource_ao8qj"]
+script = ExtResource("9_1o4e6")
+nivel = 34
+moveID = 436
+
+[sub_resource type="Resource" id="Resource_77hcm"]
+script = ExtResource("9_1o4e6")
+nivel = 36
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_ums7p"]
+script = ExtResource("9_1o4e6")
+nivel = 43
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_qu5fd"]
+script = ExtResource("9_1o4e6")
+nivel = 47
+moveID = 105
+
+[sub_resource type="Resource" id="Resource_t2wrk"]
+script = ExtResource("9_1o4e6")
+nivel = 54
+moveID = 53
+
+[resource]
+script = ExtResource("10_s4mj4")
+id = 219
+baseAttack = 50
+baseDefense = 120
+baseSpeed = 30
+baseSpDefense = 80
+types = Array[int]([11, 6])
+catchRate = 75
+expYield = 151
+evYieldDefense = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([11, 11])
+abilities = Array[int]([40, 49, 133])
+categoryName = "Lava"
+speciesName = "Magcargo"
+cryID = ExtResource("3_ibu4e")
+natDexNum = 219
+height = 0.8
+weight = 55.0
+description = "The shell on its back is made of hardened
+magma. Tens of thousands of years spent
+living in volcanic craters have turned
+Magcargo's bodies into magma."
+frontNormal = ExtResource("6_uerrt")
+frontShiny = ExtResource("7_185bd")
+backNormal = ExtResource("1_j578k")
+backShiny = ExtResource("2_nkaao")
+icon = ExtResource("8_jt45p")
+levelUpLearnset = Array[ExtResource("9_1o4e6")]([SubResource("Resource_xabqx"), SubResource("Resource_1uhof"), SubResource("Resource_0x3pn"), SubResource("Resource_utasw"), SubResource("Resource_xo2fm"), SubResource("Resource_gpckb"), SubResource("Resource_rqfjg"), SubResource("Resource_i4myw"), SubResource("Resource_fb61b"), SubResource("Resource_fos2b"), SubResource("Resource_8de78"), SubResource("Resource_ao8qj"), SubResource("Resource_77hcm"), SubResource("Resource_ums7p"), SubResource("Resource_qu5fd"), SubResource("Resource_t2wrk")])

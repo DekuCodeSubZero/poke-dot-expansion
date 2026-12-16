@@ -1,0 +1,132 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3ihq6o6mbnd0"]
+
+[ext_resource type="Texture2D" uid="uid://bl6hkgruwhecu" path="res://graphics/pokemon/tinkaton/back.png" id="1_xp7fg"]
+[ext_resource type="Texture2D" uid="uid://c8wg52px2lop2" path="res://graphics/pokemon/tinkaton/back_shiny.png" id="2_sv6m2"]
+[ext_resource type="AudioStream" uid="uid://di6s8wddtnbs2" path="res://sfx/se/cries/tinkaton.wav" id="3_rhndv"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1n0im"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m1mk6"]
+[ext_resource type="Texture2D" uid="uid://dsbctb1r04pwl" path="res://graphics/pokemon/tinkaton/front.png" id="6_qag13"]
+[ext_resource type="Texture2D" uid="uid://jdkrxs8gb4qt" path="res://graphics/pokemon/tinkaton/front_shiny.png" id="7_701dm"]
+[ext_resource type="Texture2D" uid="uid://0m16x4gx18pn" path="res://graphics/pokemon/tinkaton/icon.png" id="8_rego4"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h62fg"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ykijv"]
+
+[sub_resource type="Resource" id="Resource_oucs1"]
+script = ExtResource("9_h62fg")
+nivel = 0
+moveID = 819
+
+[sub_resource type="Resource" id="Resource_idds4"]
+script = ExtResource("9_h62fg")
+moveID = 584
+
+[sub_resource type="Resource" id="Resource_val1w"]
+script = ExtResource("9_h62fg")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_4kuue"]
+script = ExtResource("9_h62fg")
+nivel = 5
+moveID = 608
+
+[sub_resource type="Resource" id="Resource_80v5t"]
+script = ExtResource("9_h62fg")
+nivel = 8
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_kstu5"]
+script = ExtResource("9_h62fg")
+nivel = 11
+moveID = 343
+
+[sub_resource type="Resource" id="Resource_ed4m4"]
+script = ExtResource("9_h62fg")
+nivel = 14
+moveID = 249
+
+[sub_resource type="Resource" id="Resource_1gyh0"]
+script = ExtResource("9_h62fg")
+nivel = 17
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_gqha5"]
+script = ExtResource("9_h62fg")
+nivel = 21
+moveID = 186
+
+[sub_resource type="Resource" id="Resource_wa2bk"]
+script = ExtResource("9_h62fg")
+nivel = 24
+moveID = 656
+
+[sub_resource type="Resource" id="Resource_g0m45"]
+script = ExtResource("9_h62fg")
+nivel = 27
+moveID = 21
+
+[sub_resource type="Resource" id="Resource_xwenc"]
+script = ExtResource("9_h62fg")
+nivel = 31
+moveID = 430
+
+[sub_resource type="Resource" id="Resource_jc4su"]
+script = ExtResource("9_h62fg")
+nivel = 35
+moveID = 583
+
+[sub_resource type="Resource" id="Resource_uwdcy"]
+script = ExtResource("9_h62fg")
+nivel = 39
+moveID = 252
+
+[sub_resource type="Resource" id="Resource_7e3vg"]
+script = ExtResource("9_h62fg")
+nivel = 43
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_e0jaw"]
+script = ExtResource("9_h62fg")
+nivel = 47
+moveID = 734
+
+[sub_resource type="Resource" id="Resource_6rury"]
+script = ExtResource("9_h62fg")
+nivel = 52
+moveID = 282
+
+[resource]
+script = ExtResource("10_ykijv")
+id = 1347
+baseHP = 85
+baseAttack = 75
+baseDefense = 77
+baseSpeed = 94
+baseSpAttack = 70
+baseSpDefense = 105
+types = Array[int]([19, 9])
+catchRate = 45
+expYield = 253
+evYieldSpDefense = 3
+genderRatio = 254
+eggCycles = 20
+eggGroups = Array[int]([6, 6])
+abilities = Array[int]([104, 20, 124])
+categoryName = "Hammer"
+speciesName = "Tinkaton"
+cryID = ExtResource("3_rhndv")
+natDexNum = 1347
+height = 0.7
+weight = 112.8
+description = "The hammer tops 220 pounds, yet it
+gets swung around easily by
+Tinkaton as it steals whatever it pleases
+and carries its plunder back home."
+bodyColor = 9
+frontNormal = ExtResource("6_qag13")
+frontShiny = ExtResource("7_701dm")
+backNormal = ExtResource("1_xp7fg")
+backShiny = ExtResource("2_sv6m2")
+icon = ExtResource("8_rego4")
+backPicYOffset = 3
+pokemonJumpType = 3
+levelUpLearnset = Array[ExtResource("9_h62fg")]([SubResource("Resource_oucs1"), SubResource("Resource_idds4"), SubResource("Resource_val1w"), SubResource("Resource_4kuue"), SubResource("Resource_80v5t"), SubResource("Resource_kstu5"), SubResource("Resource_ed4m4"), SubResource("Resource_1gyh0"), SubResource("Resource_gqha5"), SubResource("Resource_wa2bk"), SubResource("Resource_g0m45"), SubResource("Resource_xwenc"), SubResource("Resource_jc4su"), SubResource("Resource_uwdcy"), SubResource("Resource_7e3vg"), SubResource("Resource_e0jaw"), SubResource("Resource_6rury")])

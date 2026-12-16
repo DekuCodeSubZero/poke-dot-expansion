@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b4i63bk86wf38"]
+
+[ext_resource type="Texture2D" uid="uid://6odk4x33g0uq" path="res://graphics/pokemon/trevenant/back.png" id="1_coek3"]
+[ext_resource type="Texture2D" uid="uid://c7nfy30f161kc" path="res://graphics/pokemon/trevenant/back_shiny.png" id="2_pgq6m"]
+[ext_resource type="AudioStream" uid="uid://byqpspcye54xy" path="res://sfx/se/cries/trevenant.wav" id="3_8v48o"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1i3wx"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_yimqb"]
+[ext_resource type="Texture2D" uid="uid://cntj3fdajabfh" path="res://graphics/pokemon/trevenant/front.png" id="6_jwy4i"]
+[ext_resource type="Texture2D" uid="uid://cw41prxw3ni0u" path="res://graphics/pokemon/trevenant/front_shiny.png" id="7_x5l10"]
+[ext_resource type="Texture2D" uid="uid://cnccsanlgvwf4" path="res://graphics/pokemon/trevenant/icon.png" id="8_0usao"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lrrnc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_kayuq"]
+
+[sub_resource type="Resource" id="Resource_vthsa"]
+script = ExtResource("9_lrrnc")
+nivel = 0
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_ptnli"]
+script = ExtResource("9_lrrnc")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_p478x"]
+script = ExtResource("9_lrrnc")
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_hetya"]
+script = ExtResource("9_lrrnc")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_gp13p"]
+script = ExtResource("9_lrrnc")
+moveID = 713
+
+[sub_resource type="Resource" id="Resource_uu1eh"]
+script = ExtResource("9_lrrnc")
+nivel = 12
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_4ds43"]
+script = ExtResource("9_lrrnc")
+nivel = 16
+moveID = 261
+
+[sub_resource type="Resource" id="Resource_sqj1x"]
+script = ExtResource("9_lrrnc")
+nivel = 20
+moveID = 506
+
+[sub_resource type="Resource" id="Resource_scm1r"]
+script = ExtResource("9_lrrnc")
+nivel = 24
+moveID = 74
+
+[sub_resource type="Resource" id="Resource_lv50q"]
+script = ExtResource("9_lrrnc")
+nivel = 28
+moveID = 532
+
+[sub_resource type="Resource" id="Resource_wrnhm"]
+script = ExtResource("9_lrrnc")
+nivel = 32
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_lsop2"]
+script = ExtResource("9_lrrnc")
+nivel = 36
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_6ukdd"]
+script = ExtResource("9_lrrnc")
+nivel = 40
+moveID = 275
+
+[sub_resource type="Resource" id="Resource_waagg"]
+script = ExtResource("9_lrrnc")
+nivel = 44
+moveID = 452
+
+[sub_resource type="Resource" id="Resource_dfbmo"]
+script = ExtResource("9_lrrnc")
+nivel = 48
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_eldqk"]
+script = ExtResource("9_lrrnc")
+nivel = 52
+moveID = 571
+
+[resource]
+script = ExtResource("10_kayuq")
+id = 709
+baseHP = 85
+baseAttack = 110
+baseDefense = 76
+baseSpeed = 56
+baseSpAttack = 65
+baseSpDefense = 82
+types = Array[int]([8, 13])
+catchRate = 60
+expYield = 166
+evYieldAttack = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([7, 11])
+abilities = Array[int]([30, 119, 139])
+categoryName = "Elder Tree"
+speciesName = "Trevenant"
+cryID = ExtResource("3_8v48o")
+natDexNum = 709
+height = 1.5
+weight = 71.0
+description = "Through its roots, it exerts control over
+other trees. A deadly curse falls upon
+anyone cutting down trees in forests
+where Trevenant dwell."
+bodyColor = 5
+frontNormal = ExtResource("6_jwy4i")
+frontShiny = ExtResource("7_x5l10")
+backNormal = ExtResource("1_coek3")
+backShiny = ExtResource("2_pgq6m")
+icon = ExtResource("8_0usao")
+frontPicYOffset = 1
+backPicYOffset = 5
+levelUpLearnset = Array[ExtResource("9_lrrnc")]([SubResource("Resource_vthsa"), SubResource("Resource_ptnli"), SubResource("Resource_p478x"), SubResource("Resource_hetya"), SubResource("Resource_gp13p"), SubResource("Resource_uu1eh"), SubResource("Resource_4ds43"), SubResource("Resource_sqj1x"), SubResource("Resource_scm1r"), SubResource("Resource_lv50q"), SubResource("Resource_wrnhm"), SubResource("Resource_lsop2"), SubResource("Resource_6ukdd"), SubResource("Resource_waagg"), SubResource("Resource_dfbmo"), SubResource("Resource_eldqk")])

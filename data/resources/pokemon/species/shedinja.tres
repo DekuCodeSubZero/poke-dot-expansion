@@ -1,0 +1,126 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://jt3i6n70rjc5"]
+
+[ext_resource type="Texture2D" uid="uid://88fynyxowjbg" path="res://graphics/pokemon/shedinja/back.png" id="1_vls6e"]
+[ext_resource type="Texture2D" uid="uid://ckyhh6a306fgb" path="res://graphics/pokemon/shedinja/back_shiny.png" id="2_vpq4f"]
+[ext_resource type="AudioStream" uid="uid://bps6rk8voqopi" path="res://sfx/se/cries/shedinja.wav" id="3_lqaoy"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uqe00"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ge1q6"]
+[ext_resource type="Texture2D" uid="uid://bcfr4ntuf76hn" path="res://graphics/pokemon/shedinja/front.png" id="6_rncde"]
+[ext_resource type="Texture2D" uid="uid://dk245qedo17mg" path="res://graphics/pokemon/shedinja/front_shiny.png" id="7_575ok"]
+[ext_resource type="Texture2D" uid="uid://cp57s1khslq7j" path="res://graphics/pokemon/shedinja/icon.png" id="8_r7bc5"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_1eu8p"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_uw3o2"]
+
+[sub_resource type="Resource" id="Resource_tt4r1"]
+script = ExtResource("9_1eu8p")
+moveID = 421
+
+[sub_resource type="Resource" id="Resource_rwmq2"]
+script = ExtResource("9_1eu8p")
+moveID = 288
+
+[sub_resource type="Resource" id="Resource_61jgw"]
+script = ExtResource("9_1eu8p")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_tg40n"]
+script = ExtResource("9_1eu8p")
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_dr2m2"]
+script = ExtResource("9_1eu8p")
+moveID = 91
+
+[sub_resource type="Resource" id="Resource_gfmv7"]
+script = ExtResource("9_1eu8p")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_d1v32"]
+script = ExtResource("9_1eu8p")
+moveID = 28
+
+[sub_resource type="Resource" id="Resource_txscb"]
+script = ExtResource("9_1eu8p")
+moveID = 106
+
+[sub_resource type="Resource" id="Resource_bd31f"]
+script = ExtResource("9_1eu8p")
+moveID = 206
+
+[sub_resource type="Resource" id="Resource_k4u1s"]
+script = ExtResource("9_1eu8p")
+nivel = 15
+moveID = 109
+
+[sub_resource type="Resource" id="Resource_ukees"]
+script = ExtResource("9_1eu8p")
+nivel = 23
+moveID = 71
+
+[sub_resource type="Resource" id="Resource_626wj"]
+script = ExtResource("9_1eu8p")
+nivel = 29
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_tirxh"]
+script = ExtResource("9_1eu8p")
+nivel = 36
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_4wb5b"]
+script = ExtResource("9_1eu8p")
+nivel = 43
+moveID = 170
+
+[sub_resource type="Resource" id="Resource_yy0q5"]
+script = ExtResource("9_1eu8p")
+nivel = 50
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_ng2ri"]
+script = ExtResource("9_1eu8p")
+nivel = 57
+moveID = 180
+
+[sub_resource type="Resource" id="Resource_ecb5x"]
+script = ExtResource("9_1eu8p")
+nivel = 64
+moveID = 566
+
+[resource]
+script = ExtResource("10_uw3o2")
+id = 292
+baseHP = 1
+baseAttack = 90
+baseDefense = 45
+baseSpeed = 40
+baseSpAttack = 30
+baseSpDefense = 30
+types = Array[int]([7, 8])
+catchRate = 45
+evYieldHP = 2
+genderRatio = 255
+eggCycles = 15
+growthRate = 1
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([25, 0, 0])
+categoryName = "Shed"
+speciesName = "Shedinja"
+cryID = ExtResource("3_lqaoy")
+natDexNum = 292
+height = 0.8
+weight = 1.2
+description = "A peculiar Pokémon that floats in air even
+though its wings remain completely still.
+The inside of its body is hollow and
+utterly dark."
+bodyColor = 5
+frontNormal = ExtResource("6_rncde")
+frontShiny = ExtResource("7_575ok")
+backNormal = ExtResource("1_vls6e")
+backShiny = ExtResource("2_vpq4f")
+icon = ExtResource("8_r7bc5")
+frontPicYOffset = 10
+backPicYOffset = 6
+enemyMonElevation = 8
+levelUpLearnset = Array[ExtResource("9_1eu8p")]([SubResource("Resource_tt4r1"), SubResource("Resource_rwmq2"), SubResource("Resource_61jgw"), SubResource("Resource_tg40n"), SubResource("Resource_dr2m2"), SubResource("Resource_gfmv7"), SubResource("Resource_d1v32"), SubResource("Resource_txscb"), SubResource("Resource_bd31f"), SubResource("Resource_k4u1s"), SubResource("Resource_ukees"), SubResource("Resource_626wj"), SubResource("Resource_tirxh"), SubResource("Resource_4wb5b"), SubResource("Resource_yy0q5"), SubResource("Resource_ng2ri"), SubResource("Resource_ecb5x")])

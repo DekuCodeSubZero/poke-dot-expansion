@@ -1,0 +1,109 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdrgqh54jueop"]
+
+[ext_resource type="Texture2D" uid="uid://cm0ywir0ttcog" path="res://graphics/pokemon/lumineon/back.png" id="1_ymy7u"]
+[ext_resource type="Texture2D" uid="uid://g82m0nwjy7mm" path="res://graphics/pokemon/lumineon/back_shiny.png" id="2_y4i1e"]
+[ext_resource type="AudioStream" uid="uid://edv1hl3j3qkd" path="res://sfx/se/cries/lumineon.wav" id="3_xc6nr"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nuube"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_e0cr1"]
+[ext_resource type="Texture2D" uid="uid://fpm5r6wuqviq" path="res://graphics/pokemon/lumineon/front.png" id="6_hngjr"]
+[ext_resource type="Texture2D" uid="uid://bo38p6flnvbo4" path="res://graphics/pokemon/lumineon/front_shiny.png" id="7_i5qei"]
+[ext_resource type="Texture2D" uid="uid://cgth2humqpdld" path="res://graphics/pokemon/lumineon/icon.png" id="8_xj2fp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hnari"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ppyj6"]
+
+[sub_resource type="Resource" id="Resource_n0t6d"]
+script = ExtResource("9_hnari")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_0bhdu"]
+script = ExtResource("9_hnari")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_brv61"]
+script = ExtResource("9_hnari")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_fmmha"]
+script = ExtResource("9_hnari")
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_ltx60"]
+script = ExtResource("9_hnari")
+nivel = 13
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_gjbsp"]
+script = ExtResource("9_hnari")
+nivel = 22
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_1gmen"]
+script = ExtResource("9_hnari")
+nivel = 26
+moveID = 213
+
+[sub_resource type="Resource" id="Resource_1m00a"]
+script = ExtResource("9_hnari")
+nivel = 29
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_w638h"]
+script = ExtResource("9_hnari")
+nivel = 35
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_uonb0"]
+script = ExtResource("9_hnari")
+nivel = 42
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_kpxur"]
+script = ExtResource("9_hnari")
+nivel = 48
+moveID = 369
+
+[sub_resource type="Resource" id="Resource_uxi48"]
+script = ExtResource("9_hnari")
+nivel = 53
+moveID = 340
+
+[sub_resource type="Resource" id="Resource_4p7l4"]
+script = ExtResource("9_hnari")
+nivel = 59
+moveID = 366
+
+[resource]
+script = ExtResource("10_ppyj6")
+id = 457
+baseHP = 69
+baseAttack = 69
+baseDefense = 76
+baseSpeed = 91
+baseSpAttack = 69
+baseSpDefense = 86
+types = Array[int]([12, 12])
+catchRate = 75
+evYieldSpeed = 2
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([12, 12])
+abilities = Array[int]([33, 114, 41])
+categoryName = "Neon"
+speciesName = "Lumineon"
+cryID = ExtResource("3_xc6nr")
+natDexNum = 457
+height = 1.2
+weight = 24.0
+description = "Lumineon swimming in the darkness
+of the deep sea look like stars shining
+in the night sky. It competes for food
+with Lanturn."
+bodyColor = 1
+frontNormal = ExtResource("6_hngjr")
+frontShiny = ExtResource("7_i5qei")
+backNormal = ExtResource("1_ymy7u")
+backShiny = ExtResource("2_y4i1e")
+icon = ExtResource("8_xj2fp")
+frontPicYOffset = 6
+levelUpLearnset = Array[ExtResource("9_hnari")]([SubResource("Resource_n0t6d"), SubResource("Resource_0bhdu"), SubResource("Resource_brv61"), SubResource("Resource_fmmha"), SubResource("Resource_ltx60"), SubResource("Resource_gjbsp"), SubResource("Resource_1gmen"), SubResource("Resource_1m00a"), SubResource("Resource_w638h"), SubResource("Resource_uonb0"), SubResource("Resource_kpxur"), SubResource("Resource_uxi48"), SubResource("Resource_4p7l4")])

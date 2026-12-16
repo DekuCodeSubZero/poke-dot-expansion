@@ -1,0 +1,133 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ck616wnem8jd7"]
+
+[ext_resource type="Texture2D" uid="uid://bpruhm8ss6nhp" path="res://graphics/pokemon/gorebyss/back.png" id="1_sunur"]
+[ext_resource type="Texture2D" uid="uid://crdl5t3v0f86a" path="res://graphics/pokemon/gorebyss/back_shiny.png" id="2_ee3kq"]
+[ext_resource type="AudioStream" uid="uid://bhmrqxq572ghb" path="res://sfx/se/cries/gorebyss.wav" id="3_ijsg2"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_icosc"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mj4hw"]
+[ext_resource type="Texture2D" uid="uid://b8umcvphea4k3" path="res://graphics/pokemon/gorebyss/front.png" id="6_mpdm4"]
+[ext_resource type="Texture2D" uid="uid://bowjkfvt74p34" path="res://graphics/pokemon/gorebyss/front_shiny.png" id="7_846or"]
+[ext_resource type="Texture2D" uid="uid://bmb6qqyg66n7" path="res://graphics/pokemon/gorebyss/icon.png" id="8_nlu2j"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rycuh"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_v567i"]
+
+[sub_resource type="Resource" id="Resource_waxtp"]
+script = ExtResource("9_rycuh")
+moveID = 250
+
+[sub_resource type="Resource" id="Resource_f0mo3"]
+script = ExtResource("9_rycuh")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_gx5mv"]
+script = ExtResource("9_rycuh")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_b0pvd"]
+script = ExtResource("9_rycuh")
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_gxylx"]
+script = ExtResource("9_rycuh")
+moveID = 504
+
+[sub_resource type="Resource" id="Resource_d21si"]
+script = ExtResource("9_rycuh")
+nivel = 5
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_31nhq"]
+script = ExtResource("9_rycuh")
+nivel = 9
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_3bldp"]
+script = ExtResource("9_rycuh")
+nivel = 11
+moveID = 577
+
+[sub_resource type="Resource" id="Resource_1vpto"]
+script = ExtResource("9_rycuh")
+nivel = 14
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_dhkcr"]
+script = ExtResource("9_rycuh")
+nivel = 16
+moveID = 133
+
+[sub_resource type="Resource" id="Resource_3hop3"]
+script = ExtResource("9_rycuh")
+nivel = 19
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_x7lir"]
+script = ExtResource("9_rycuh")
+nivel = 23
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_iva4o"]
+script = ExtResource("9_rycuh")
+nivel = 26
+moveID = 291
+
+[sub_resource type="Resource" id="Resource_eark6"]
+script = ExtResource("9_rycuh")
+nivel = 29
+moveID = 226
+
+[sub_resource type="Resource" id="Resource_jtvqx"]
+script = ExtResource("9_rycuh")
+nivel = 34
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_hswdd"]
+script = ExtResource("9_rycuh")
+nivel = 39
+moveID = 401
+
+[sub_resource type="Resource" id="Resource_yxffi"]
+script = ExtResource("9_rycuh")
+nivel = 45
+moveID = 489
+
+[sub_resource type="Resource" id="Resource_vt0j6"]
+script = ExtResource("9_rycuh")
+nivel = 50
+moveID = 56
+
+[resource]
+script = ExtResource("10_v567i")
+id = 368
+baseHP = 55
+baseAttack = 84
+baseDefense = 105
+baseSpeed = 52
+baseSpAttack = 114
+baseSpDefense = 75
+types = Array[int]([12, 12])
+catchRate = 60
+evYieldSpAttack = 2
+itemRare = 398
+genderRatio = 127
+eggCycles = 20
+growthRate = 1
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([33, 0, 93])
+categoryName = "South Sea"
+speciesName = "Gorebyss"
+cryID = ExtResource("3_ijsg2")
+natDexNum = 368
+height = 1.8
+weight = 22.6
+description = "A Gorebyss siphons the body fluids of prey
+through its thin, tubular mouth. Its light
+pink body color turns vivid when it
+finishes feeding."
+bodyColor = 9
+frontNormal = ExtResource("6_mpdm4")
+frontShiny = ExtResource("7_846or")
+backNormal = ExtResource("1_sunur")
+backShiny = ExtResource("2_ee3kq")
+icon = ExtResource("8_nlu2j")
+levelUpLearnset = Array[ExtResource("9_rycuh")]([SubResource("Resource_waxtp"), SubResource("Resource_f0mo3"), SubResource("Resource_gx5mv"), SubResource("Resource_b0pvd"), SubResource("Resource_gxylx"), SubResource("Resource_d21si"), SubResource("Resource_31nhq"), SubResource("Resource_3bldp"), SubResource("Resource_1vpto"), SubResource("Resource_dhkcr"), SubResource("Resource_3hop3"), SubResource("Resource_x7lir"), SubResource("Resource_iva4o"), SubResource("Resource_eark6"), SubResource("Resource_jtvqx"), SubResource("Resource_hswdd"), SubResource("Resource_yxffi"), SubResource("Resource_vt0j6")])

@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ylb6cy6343ef"]
+
+[ext_resource type="Texture2D" uid="uid://euwyrmo7io7s" path="res://graphics/pokemon/greninja/mega/back.png" id="1_35nk1"]
+[ext_resource type="Texture2D" uid="uid://d33vfsabaegco" path="res://graphics/pokemon/greninja/mega/back_shiny.png" id="2_3rbo2"]
+[ext_resource type="AudioStream" uid="uid://fal7e8qd1u67" path="res://sfx/se/cries/greninja_mega.wav" id="3_5esr3"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qh2cb"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_k64o8"]
+[ext_resource type="Texture2D" uid="uid://dx6kas6udv7gc" path="res://graphics/pokemon/greninja/mega/front.png" id="6_i6iyy"]
+[ext_resource type="Texture2D" uid="uid://ciiu427dsr0v5" path="res://graphics/pokemon/greninja/mega/front_shiny.png" id="7_j0pe5"]
+[ext_resource type="Texture2D" uid="uid://cjjqmbakb08m7" path="res://graphics/pokemon/greninja/mega/icon.png" id="8_1dgeu"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b16p0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2ieug"]
+
+[sub_resource type="Resource" id="Resource_ukdjj"]
+script = ExtResource("5_k64o8")
+metodo = 14
+especieDestino = 1540
+item = 845
+
+[sub_resource type="Resource" id="Resource_gumal"]
+script = ExtResource("5_k64o8")
+metodo = 5
+especieDestino = 658
+
+[sub_resource type="Resource" id="Resource_mracx"]
+script = ExtResource("5_k64o8")
+metodo = 7
+especieDestino = 658
+
+[sub_resource type="Resource" id="Resource_3hadx"]
+script = ExtResource("9_b16p0")
+nivel = 0
+moveID = 594
+
+[sub_resource type="Resource" id="Resource_4ti2q"]
+script = ExtResource("9_b16p0")
+moveID = 400
+
+[sub_resource type="Resource" id="Resource_xs28h"]
+script = ExtResource("9_b16p0")
+moveID = 272
+
+[sub_resource type="Resource" id="Resource_t0v43"]
+script = ExtResource("9_b16p0")
+moveID = 114
+
+[sub_resource type="Resource" id="Resource_x47ht"]
+script = ExtResource("9_b16p0")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_n351r"]
+script = ExtResource("9_b16p0")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_31s38"]
+script = ExtResource("9_b16p0")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_76vek"]
+script = ExtResource("9_b16p0")
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_fv18p"]
+script = ExtResource("9_b16p0")
+nivel = 10
+moveID = 122
+
+[sub_resource type="Resource" id="Resource_l8o6b"]
+script = ExtResource("9_b16p0")
+nivel = 14
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_myio1"]
+script = ExtResource("9_b16p0")
+nivel = 19
+moveID = 108
+
+[sub_resource type="Resource" id="Resource_qqoj8"]
+script = ExtResource("9_b16p0")
+nivel = 23
+moveID = 425
+
+[sub_resource type="Resource" id="Resource_nemem"]
+script = ExtResource("9_b16p0")
+nivel = 28
+moveID = 191
+
+[sub_resource type="Resource" id="Resource_7e70q"]
+script = ExtResource("9_b16p0")
+nivel = 33
+moveID = 332
+
+[sub_resource type="Resource" id="Resource_i1m4f"]
+script = ExtResource("9_b16p0")
+nivel = 42
+moveID = 164
+
+[sub_resource type="Resource" id="Resource_6mhpu"]
+script = ExtResource("9_b16p0")
+nivel = 49
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_yc83r"]
+script = ExtResource("9_b16p0")
+nivel = 56
+moveID = 104
+
+[sub_resource type="Resource" id="Resource_lyv1v"]
+script = ExtResource("9_b16p0")
+nivel = 68
+moveID = 56
+
+[resource]
+script = ExtResource("10_2ieug")
+id = 1540
+baseHP = 72
+baseAttack = 125
+baseDefense = 77
+baseSpeed = 142
+baseSpAttack = 133
+baseSpDefense = 81
+types = Array[int]([12, 18])
+catchRate = 45
+expYield = 265
+evYieldSpeed = 3
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([2, 2])
+abilities = Array[int]([168, 168, 168])
+categoryName = "Ninja"
+speciesName = "Greninja"
+cryID = ExtResource("3_5esr3")
+natDexNum = 658
+height = 1.5
+weight = 40.0
+description = "This Pokémon spins a giant
+shuriken at high speed to make it
+float, then clings to it upside
+down to catch opponents unawares."
+bodyColor = 4
+frontNormal = ExtResource("6_i6iyy")
+frontShiny = ExtResource("7_j0pe5")
+backNormal = ExtResource("1_35nk1")
+backShiny = ExtResource("2_3rbo2")
+icon = ExtResource("8_1dgeu")
+backPicYOffset = 11
+enemyMonElevation = 6
+levelUpLearnset = Array[ExtResource("9_b16p0")]([SubResource("Resource_3hadx"), SubResource("Resource_4ti2q"), SubResource("Resource_xs28h"), SubResource("Resource_t0v43"), SubResource("Resource_x47ht"), SubResource("Resource_n351r"), SubResource("Resource_31s38"), SubResource("Resource_76vek"), SubResource("Resource_fv18p"), SubResource("Resource_l8o6b"), SubResource("Resource_myio1"), SubResource("Resource_qqoj8"), SubResource("Resource_nemem"), SubResource("Resource_7e70q"), SubResource("Resource_i1m4f"), SubResource("Resource_6mhpu"), SubResource("Resource_yc83r"), SubResource("Resource_lyv1v")])
+formSpeciesIDTable = Array[int]([658, 1112, 1113, 1540])
+formChangeTable = Array[ExtResource("5_k64o8")]([SubResource("Resource_ukdjj"), SubResource("Resource_gumal"), SubResource("Resource_mracx")])
+isMegaEvolution = true

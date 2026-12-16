@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cjn3pvucokn2w"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_p4xem"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_m0ua6"]
+
+[sub_resource type="Resource" id="Resource_2p03l"]
+script = ExtResource("1_p4xem")
+moveEffect = 13
+
+[resource]
+script = ExtResource("2_m0ua6")
+id = 6
+moveName = "Pay Day"
+description = "Throws coins at the foe.
+Money is recovered after."
+type = 1
+power = 40
+pp = 20
+additionalEffects = Array[ExtResource("1_p4xem")]([SubResource("Resource_2p03l")])

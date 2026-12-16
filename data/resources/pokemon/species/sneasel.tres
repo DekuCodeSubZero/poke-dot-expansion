@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dxqod881dguqe"]
+
+[ext_resource type="Texture2D" uid="uid://ct28obk21n52d" path="res://graphics/pokemon/sneasel/back.png" id="1_2gnmk"]
+[ext_resource type="Texture2D" uid="uid://kp1kae83kb04" path="res://graphics/pokemon/sneasel/back_shiny.png" id="2_se5qr"]
+[ext_resource type="AudioStream" uid="uid://dj5nh18a4hnlu" path="res://sfx/se/cries/sneasel.wav" id="3_thiw1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_1qw1o"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_r1siy"]
+[ext_resource type="Texture2D" uid="uid://pnmrxiy67oqt" path="res://graphics/pokemon/sneasel/front.png" id="6_5q77u"]
+[ext_resource type="Texture2D" uid="uid://cqdwc2goe0jyb" path="res://graphics/pokemon/sneasel/front_shiny.png" id="7_4jb7d"]
+[ext_resource type="Texture2D" uid="uid://de6ifb4j3vehh" path="res://graphics/pokemon/sneasel/icon.png" id="8_exgmw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bbtb0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_t38pp"]
+
+[sub_resource type="Resource" id="Resource_b8xjg"]
+script = ExtResource("4_1qw1o")
+metodo = 1
+especieDestino = 461
+
+[sub_resource type="Resource" id="Resource_qkfy8"]
+script = ExtResource("4_1qw1o")
+metodo = 3
+param = 492
+especieDestino = 461
+
+[sub_resource type="Resource" id="Resource_xmk41"]
+script = ExtResource("9_bbtb0")
+moveID = 10
+
+[sub_resource type="Resource" id="Resource_5qpfa"]
+script = ExtResource("9_bbtb0")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_an045"]
+script = ExtResource("9_bbtb0")
+nivel = 6
+moveID = 269
+
+[sub_resource type="Resource" id="Resource_jnplf"]
+script = ExtResource("9_bbtb0")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_a6qlp"]
+script = ExtResource("9_bbtb0")
+nivel = 18
+moveID = 232
+
+[sub_resource type="Resource" id="Resource_3w5ri"]
+script = ExtResource("9_bbtb0")
+nivel = 24
+moveID = 196
+
+[sub_resource type="Resource" id="Resource_otkec"]
+script = ExtResource("9_bbtb0")
+nivel = 30
+moveID = 154
+
+[sub_resource type="Resource" id="Resource_po87a"]
+script = ExtResource("9_bbtb0")
+nivel = 36
+moveID = 468
+
+[sub_resource type="Resource" id="Resource_2w5m6"]
+script = ExtResource("9_bbtb0")
+nivel = 42
+moveID = 251
+
+[sub_resource type="Resource" id="Resource_vkgkr"]
+script = ExtResource("9_bbtb0")
+nivel = 48
+moveID = 97
+
+[sub_resource type="Resource" id="Resource_2ngpi"]
+script = ExtResource("9_bbtb0")
+nivel = 54
+moveID = 103
+
+[sub_resource type="Resource" id="Resource_vt48f"]
+script = ExtResource("9_bbtb0")
+nivel = 60
+moveID = 163
+
+[resource]
+script = ExtResource("10_t38pp")
+id = 215
+baseHP = 55
+baseAttack = 95
+baseDefense = 55
+baseSpeed = 115
+baseSpAttack = 35
+baseSpDefense = 75
+types = Array[int]([18, 16])
+catchRate = 60
+evYieldSpeed = 1
+itemRare = 462
+genderRatio = 127
+eggCycles = 20
+friendship = 35
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([39, 51, 124])
+categoryName = "Sharp Claw"
+speciesName = "Sneasel"
+cryID = ExtResource("3_thiw1")
+natDexNum = 215
+height = 0.9
+weight = 28.0
+description = "A Sneasel scales trees by punching its
+hooked claws into the bark. It seeks out
+unguarded nests and steals eggs for food
+while the parents are away."
+bodyColor = 4
+frontNormal = ExtResource("6_5q77u")
+frontShiny = ExtResource("7_4jb7d")
+backNormal = ExtResource("1_2gnmk")
+backShiny = ExtResource("2_se5qr")
+icon = ExtResource("8_exgmw")
+levelUpLearnset = Array[ExtResource("9_bbtb0")]([SubResource("Resource_xmk41"), SubResource("Resource_5qpfa"), SubResource("Resource_an045"), SubResource("Resource_jnplf"), SubResource("Resource_a6qlp"), SubResource("Resource_3w5ri"), SubResource("Resource_otkec"), SubResource("Resource_po87a"), SubResource("Resource_2w5m6"), SubResource("Resource_vkgkr"), SubResource("Resource_2ngpi"), SubResource("Resource_vt48f")])
+evolutions = Array[ExtResource("4_1qw1o")]([SubResource("Resource_b8xjg"), SubResource("Resource_qkfy8")])
+formSpeciesIDTable = Array[int]([215, 999])

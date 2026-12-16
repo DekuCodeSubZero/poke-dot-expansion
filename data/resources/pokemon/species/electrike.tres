@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://2ys2o6x34ggt"]
+
+[ext_resource type="Texture2D" uid="uid://cjpd36y7hkuvl" path="res://graphics/pokemon/electrike/back.png" id="1_j8loe"]
+[ext_resource type="Texture2D" uid="uid://bbwaaelxx7ioc" path="res://graphics/pokemon/electrike/back_shiny.png" id="2_khsbf"]
+[ext_resource type="AudioStream" uid="uid://4nplolfwfl87" path="res://sfx/se/cries/electrike.wav" id="3_rsa8f"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_rme1d"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qkppt"]
+[ext_resource type="Texture2D" uid="uid://dw1g6oht2jj4h" path="res://graphics/pokemon/electrike/front.png" id="6_cnp3j"]
+[ext_resource type="Texture2D" uid="uid://dvmig6m4i0xe7" path="res://graphics/pokemon/electrike/front_shiny.png" id="7_kpq4b"]
+[ext_resource type="Texture2D" uid="uid://dun07pvc0rs0d" path="res://graphics/pokemon/electrike/icon.png" id="8_g0f4t"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xs6vn"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_x42f4"]
+
+[sub_resource type="Resource" id="Resource_d0c0t"]
+script = ExtResource("4_rme1d")
+metodo = 1
+param = 26
+especieDestino = 310
+
+[sub_resource type="Resource" id="Resource_18k0e"]
+script = ExtResource("9_xs6vn")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ucdr3"]
+script = ExtResource("9_xs6vn")
+moveID = 86
+
+[sub_resource type="Resource" id="Resource_cp4cu"]
+script = ExtResource("9_xs6vn")
+nivel = 4
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_ioxnt"]
+script = ExtResource("9_xs6vn")
+nivel = 8
+moveID = 336
+
+[sub_resource type="Resource" id="Resource_4vlv6"]
+script = ExtResource("9_xs6vn")
+nivel = 12
+moveID = 98
+
+[sub_resource type="Resource" id="Resource_k46pq"]
+script = ExtResource("9_xs6vn")
+nivel = 16
+moveID = 351
+
+[sub_resource type="Resource" id="Resource_nw5po"]
+script = ExtResource("9_xs6vn")
+nivel = 20
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_juy5r"]
+script = ExtResource("9_xs6vn")
+nivel = 24
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_lddp2"]
+script = ExtResource("9_xs6vn")
+nivel = 28
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_vt8hw"]
+script = ExtResource("9_xs6vn")
+nivel = 32
+moveID = 435
+
+[sub_resource type="Resource" id="Resource_vwlhc"]
+script = ExtResource("9_xs6vn")
+nivel = 36
+moveID = 268
+
+[sub_resource type="Resource" id="Resource_gju2q"]
+script = ExtResource("9_xs6vn")
+nivel = 40
+moveID = 528
+
+[sub_resource type="Resource" id="Resource_s7khf"]
+script = ExtResource("9_xs6vn")
+nivel = 44
+moveID = 87
+
+[resource]
+script = ExtResource("10_x42f4")
+id = 309
+baseHP = 40
+baseAttack = 45
+baseDefense = 40
+baseSpeed = 65
+baseSpAttack = 65
+baseSpDefense = 40
+types = Array[int]([14, 14])
+catchRate = 120
+evYieldSpeed = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 5
+eggGroups = Array[int]([5, 5])
+abilities = Array[int]([9, 31, 58])
+categoryName = "Lightning"
+speciesName = "Electrike"
+cryID = ExtResource("3_rsa8f")
+natDexNum = 309
+height = 0.6
+weight = 15.2
+description = "It generates electricity using friction
+from the atmosphere. In seasons with
+especially arid air, its entire body blazes
+with violent showers of sparks."
+bodyColor = 3
+frontNormal = ExtResource("6_cnp3j")
+frontShiny = ExtResource("7_kpq4b")
+backNormal = ExtResource("1_j8loe")
+backShiny = ExtResource("2_khsbf")
+icon = ExtResource("8_g0f4t")
+pokemonJumpType = 2
+levelUpLearnset = Array[ExtResource("9_xs6vn")]([SubResource("Resource_18k0e"), SubResource("Resource_ucdr3"), SubResource("Resource_cp4cu"), SubResource("Resource_ioxnt"), SubResource("Resource_4vlv6"), SubResource("Resource_k46pq"), SubResource("Resource_nw5po"), SubResource("Resource_juy5r"), SubResource("Resource_lddp2"), SubResource("Resource_vt8hw"), SubResource("Resource_vwlhc"), SubResource("Resource_gju2q"), SubResource("Resource_s7khf")])
+evolutions = Array[ExtResource("4_rme1d")]([SubResource("Resource_d0c0t")])

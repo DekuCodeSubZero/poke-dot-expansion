@@ -1,0 +1,88 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dgfwwoksqbgkq"]
+
+[ext_resource type="Texture2D" uid="uid://b0kvg6xbpm3xi" path="res://graphics/pokemon/wynaut/back.png" id="1_gh7cx"]
+[ext_resource type="Texture2D" uid="uid://c1sjhh586phr6" path="res://graphics/pokemon/wynaut/back_shiny.png" id="2_18ghg"]
+[ext_resource type="AudioStream" uid="uid://c3ydktde0bf6p" path="res://sfx/se/cries/wynaut.wav" id="3_tcatn"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lb3id"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7fdiw"]
+[ext_resource type="Texture2D" uid="uid://c8f24nueed70n" path="res://graphics/pokemon/wynaut/front.png" id="6_rfpsj"]
+[ext_resource type="Texture2D" uid="uid://chcwj15lsgh1e" path="res://graphics/pokemon/wynaut/front_shiny.png" id="7_sxff5"]
+[ext_resource type="Texture2D" uid="uid://bqm3cjhsajjw4" path="res://graphics/pokemon/wynaut/icon.png" id="8_qmkb0"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_y4xld"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_p17f4"]
+
+[sub_resource type="Resource" id="Resource_mx5m2"]
+script = ExtResource("4_lb3id")
+metodo = 1
+param = 15
+especieDestino = 202
+
+[sub_resource type="Resource" id="Resource_xut50"]
+script = ExtResource("9_y4xld")
+moveID = 68
+
+[sub_resource type="Resource" id="Resource_d5ceu"]
+script = ExtResource("9_y4xld")
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_qrr10"]
+script = ExtResource("9_y4xld")
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_d7wyv"]
+script = ExtResource("9_y4xld")
+moveID = 194
+
+[sub_resource type="Resource" id="Resource_1lmqa"]
+script = ExtResource("9_y4xld")
+moveID = 150
+
+[sub_resource type="Resource" id="Resource_gtn4d"]
+script = ExtResource("9_y4xld")
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_32k5l"]
+script = ExtResource("9_y4xld")
+moveID = 227
+
+[sub_resource type="Resource" id="Resource_6gqf0"]
+script = ExtResource("9_y4xld")
+moveID = 133
+
+[resource]
+script = ExtResource("10_p17f4")
+id = 360
+baseHP = 95
+baseAttack = 23
+baseDefense = 48
+baseSpeed = 23
+baseSpAttack = 23
+baseSpDefense = 48
+types = Array[int]([15, 15])
+catchRate = 125
+evYieldHP = 1
+genderRatio = 127
+eggCycles = 20
+growthRate = 0
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([23, 0, 140])
+categoryName = "Bright"
+speciesName = "Wynaut"
+cryID = ExtResource("3_tcatn")
+natDexNum = 360
+height = 0.6
+weight = 14.0
+description = "A Wynaut loves to eat sweet fruits.
+It cleverly picks fruits using its earlike
+arms. They gather in fruit gardens, drawn
+by the fragrance."
+bodyColor = 1
+frontNormal = ExtResource("6_rfpsj")
+frontShiny = ExtResource("7_sxff5")
+backNormal = ExtResource("1_gh7cx")
+backShiny = ExtResource("2_18ghg")
+icon = ExtResource("8_qmkb0")
+frontPicYOffset = 12
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_y4xld")]([SubResource("Resource_xut50"), SubResource("Resource_d5ceu"), SubResource("Resource_qrr10"), SubResource("Resource_d7wyv"), SubResource("Resource_1lmqa"), SubResource("Resource_gtn4d"), SubResource("Resource_32k5l"), SubResource("Resource_6gqf0")])
+evolutions = Array[ExtResource("4_lb3id")]([SubResource("Resource_mx5m2")])

@@ -1,0 +1,120 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dyyf820duptfj"]
+
+[ext_resource type="Texture2D" uid="uid://bwc425ostktnt" path="res://graphics/pokemon/bayleef/back.png" id="1_0uj42"]
+[ext_resource type="Texture2D" uid="uid://ip5fu01wpgcf" path="res://graphics/pokemon/bayleef/back_shiny.png" id="2_5lxqa"]
+[ext_resource type="AudioStream" uid="uid://b6e0xaodi6vji" path="res://sfx/se/cries/bayleef.wav" id="3_ewelb"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qhspt"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kx4pt"]
+[ext_resource type="Texture2D" uid="uid://cytfwcapdbofi" path="res://graphics/pokemon/bayleef/front.png" id="6_fmbwv"]
+[ext_resource type="Texture2D" uid="uid://bhhrfb5s63luc" path="res://graphics/pokemon/bayleef/front_shiny.png" id="7_ltxf1"]
+[ext_resource type="Texture2D" uid="uid://b4n7e1jr5djh7" path="res://graphics/pokemon/bayleef/icon.png" id="8_o4ey6"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dw2rw"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tkmmu"]
+
+[sub_resource type="Resource" id="Resource_uk366"]
+script = ExtResource("4_qhspt")
+metodo = 1
+param = 32
+especieDestino = 154
+
+[sub_resource type="Resource" id="Resource_6kwpd"]
+script = ExtResource("9_dw2rw")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_muo6e"]
+script = ExtResource("9_dw2rw")
+moveID = 45
+
+[sub_resource type="Resource" id="Resource_5egoa"]
+script = ExtResource("9_dw2rw")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_vvgkl"]
+script = ExtResource("9_dw2rw")
+moveID = 77
+
+[sub_resource type="Resource" id="Resource_yboua"]
+script = ExtResource("9_dw2rw")
+nivel = 12
+moveID = 235
+
+[sub_resource type="Resource" id="Resource_sugco"]
+script = ExtResource("9_dw2rw")
+nivel = 18
+moveID = 115
+
+[sub_resource type="Resource" id="Resource_chv6n"]
+script = ExtResource("9_dw2rw")
+nivel = 22
+moveID = 345
+
+[sub_resource type="Resource" id="Resource_af134"]
+script = ExtResource("9_dw2rw")
+nivel = 26
+moveID = 73
+
+[sub_resource type="Resource" id="Resource_svw1a"]
+script = ExtResource("9_dw2rw")
+nivel = 32
+moveID = 230
+
+[sub_resource type="Resource" id="Resource_14one"]
+script = ExtResource("9_dw2rw")
+nivel = 36
+moveID = 113
+
+[sub_resource type="Resource" id="Resource_q2m3s"]
+script = ExtResource("9_dw2rw")
+nivel = 40
+moveID = 34
+
+[sub_resource type="Resource" id="Resource_p3fsl"]
+script = ExtResource("9_dw2rw")
+nivel = 46
+moveID = 219
+
+[sub_resource type="Resource" id="Resource_6jtdq"]
+script = ExtResource("9_dw2rw")
+nivel = 50
+moveID = 202
+
+[sub_resource type="Resource" id="Resource_1r37a"]
+script = ExtResource("9_dw2rw")
+nivel = 54
+moveID = 76
+
+[resource]
+script = ExtResource("10_tkmmu")
+id = 153
+baseHP = 60
+baseAttack = 62
+baseDefense = 80
+baseSpeed = 60
+baseSpAttack = 63
+baseSpDefense = 80
+types = Array[int]([13, 13])
+catchRate = 45
+evYieldDefense = 1
+evYieldSpDefense = 1
+genderRatio = 31
+eggCycles = 20
+eggGroups = Array[int]([1, 7])
+abilities = Array[int]([65, 0, 102])
+categoryName = "Leaf"
+speciesName = "Bayleef"
+cryID = ExtResource("3_ewelb")
+natDexNum = 153
+height = 1.2
+weight = 15.8
+description = "A Bayleef's neck is ringed by curled-up
+leaves. Inside each leaf is a small tree
+shoot. The fragrance of this shoot
+makes people peppy."
+bodyColor = 3
+frontNormal = ExtResource("6_fmbwv")
+frontShiny = ExtResource("7_ltxf1")
+backNormal = ExtResource("1_0uj42")
+backShiny = ExtResource("2_5lxqa")
+icon = ExtResource("8_o4ey6")
+levelUpLearnset = Array[ExtResource("9_dw2rw")]([SubResource("Resource_6kwpd"), SubResource("Resource_muo6e"), SubResource("Resource_5egoa"), SubResource("Resource_vvgkl"), SubResource("Resource_yboua"), SubResource("Resource_sugco"), SubResource("Resource_chv6n"), SubResource("Resource_af134"), SubResource("Resource_svw1a"), SubResource("Resource_14one"), SubResource("Resource_q2m3s"), SubResource("Resource_p3fsl"), SubResource("Resource_6jtdq"), SubResource("Resource_1r37a")])
+evolutions = Array[ExtResource("4_qhspt")]([SubResource("Resource_uk366")])

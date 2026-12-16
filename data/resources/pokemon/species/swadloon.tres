@@ -1,0 +1,103 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://rg4rlbtldmu7"]
+
+[ext_resource type="Texture2D" uid="uid://dfkqfcq4px0wh" path="res://graphics/pokemon/swadloon/back.png" id="1_ehilg"]
+[ext_resource type="Texture2D" uid="uid://dqh13tduq1brs" path="res://graphics/pokemon/swadloon/back_shiny.png" id="2_jgfhb"]
+[ext_resource type="AudioStream" uid="uid://d28t586rhbiv1" path="res://sfx/se/cries/swadloon.wav" id="3_8i1f7"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_hfupm"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wmvrw"]
+[ext_resource type="Texture2D" uid="uid://ccu8yrddw1r4k" path="res://graphics/pokemon/swadloon/front.png" id="6_0m3ml"]
+[ext_resource type="Texture2D" uid="uid://c73468b4sbdx5" path="res://graphics/pokemon/swadloon/front_shiny.png" id="7_2xere"]
+[ext_resource type="Texture2D" uid="uid://c4o60csnlgqw7" path="res://graphics/pokemon/swadloon/icon.png" id="8_41exp"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_iv3vb"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fga4k"]
+
+[sub_resource type="Resource" id="Resource_13hoq"]
+script = ExtResource("4_hfupm")
+metodo = 1
+especieDestino = 542
+
+[sub_resource type="Resource" id="Resource_2gpw7"]
+script = ExtResource("9_iv3vb")
+nivel = 0
+moveID = 182
+
+[sub_resource type="Resource" id="Resource_ctqo3"]
+script = ExtResource("9_iv3vb")
+moveID = 33
+
+[sub_resource type="Resource" id="Resource_ge0vn"]
+script = ExtResource("9_iv3vb")
+moveID = 75
+
+[sub_resource type="Resource" id="Resource_unhmh"]
+script = ExtResource("9_iv3vb")
+moveID = 81
+
+[sub_resource type="Resource" id="Resource_ldd2f"]
+script = ExtResource("9_iv3vb")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_1xouu"]
+script = ExtResource("9_iv3vb")
+nivel = 22
+moveID = 522
+
+[sub_resource type="Resource" id="Resource_e8usy"]
+script = ExtResource("9_iv3vb")
+nivel = 29
+moveID = 203
+
+[sub_resource type="Resource" id="Resource_bcvey"]
+script = ExtResource("9_iv3vb")
+nivel = 31
+moveID = 564
+
+[sub_resource type="Resource" id="Resource_g3nwl"]
+script = ExtResource("9_iv3vb")
+nivel = 36
+moveID = 405
+
+[sub_resource type="Resource" id="Resource_fwr76"]
+script = ExtResource("9_iv3vb")
+nivel = 43
+moveID = 175
+
+[resource]
+script = ExtResource("10_fga4k")
+id = 541
+baseHP = 55
+baseAttack = 63
+baseDefense = 90
+baseSpeed = 42
+baseSpAttack = 50
+baseSpDefense = 80
+types = Array[int]([7, 13])
+catchRate = 120
+expYield = 133
+evYieldDefense = 2
+itemRare = 464
+genderRatio = 127
+eggCycles = 15
+eggGroups = Array[int]([3, 3])
+abilities = Array[int]([102, 34, 142])
+categoryName = "Leaf-Wrapped"
+speciesName = "Swadloon"
+cryID = ExtResource("3_8i1f7")
+natDexNum = 541
+height = 0.5
+weight = 7.3
+description = "Forests where Swadloon live have
+superb foliage because the nutrients
+they make from fallen leaves nourish
+the plant life."
+bodyColor = 3
+frontNormal = ExtResource("6_0m3ml")
+frontShiny = ExtResource("7_2xere")
+backNormal = ExtResource("1_ehilg")
+backShiny = ExtResource("2_jgfhb")
+icon = ExtResource("8_41exp")
+frontPicYOffset = 12
+backPicYOffset = 10
+pokemonJumpType = 1
+levelUpLearnset = Array[ExtResource("9_iv3vb")]([SubResource("Resource_2gpw7"), SubResource("Resource_ctqo3"), SubResource("Resource_ge0vn"), SubResource("Resource_unhmh"), SubResource("Resource_ldd2f"), SubResource("Resource_1xouu"), SubResource("Resource_e8usy"), SubResource("Resource_bcvey"), SubResource("Resource_g3nwl"), SubResource("Resource_fwr76")])
+evolutions = Array[ExtResource("4_hfupm")]([SubResource("Resource_13hoq")])

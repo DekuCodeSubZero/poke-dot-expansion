@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://bbfi3nt1yboeo"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_laiur"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_dn5rw"]
+
+[sub_resource type="Resource" id="Resource_cnkw1"]
+script = ExtResource("1_laiur")
+moveEffect = 175
+selfTarget = true
+preAttackEffect = true
+
+[sub_resource type="Resource" id="Resource_38y1r"]
+script = ExtResource("1_laiur")
+moveEffect = 52
+
+[resource]
+script = ExtResource("2_dn5rw")
+id = 374
+moveName = "Fling"
+description = "The effectiveness varies
+with the held item."
+effect = 131
+type = 18
+power = 1
+pp = 10
+parentalBondBanned = true
+additionalEffects = Array[ExtResource("1_laiur")]([SubResource("Resource_cnkw1"), SubResource("Resource_38y1r")])

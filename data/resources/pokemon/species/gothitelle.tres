@@ -1,0 +1,112 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c6nrxcstoj0li"]
+
+[ext_resource type="Texture2D" uid="uid://bohwoiblt7f70" path="res://graphics/pokemon/gothitelle/back.png" id="1_6cget"]
+[ext_resource type="Texture2D" uid="uid://cvr86ocsmwg1t" path="res://graphics/pokemon/gothitelle/back_shiny.png" id="2_8qei8"]
+[ext_resource type="AudioStream" uid="uid://bhhrqs0tyjink" path="res://sfx/se/cries/gothitelle.wav" id="3_0k3ke"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_muc76"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fvfq5"]
+[ext_resource type="Texture2D" uid="uid://b0j1dijye0c6a" path="res://graphics/pokemon/gothitelle/front.png" id="6_gptpg"]
+[ext_resource type="Texture2D" uid="uid://bxeurr3ocy2qr" path="res://graphics/pokemon/gothitelle/front_shiny.png" id="7_ybuwk"]
+[ext_resource type="Texture2D" uid="uid://xp16vbiwm0da" path="res://graphics/pokemon/gothitelle/icon.png" id="8_aqv3e"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ubb37"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5boka"]
+
+[sub_resource type="Resource" id="Resource_o1xtq"]
+script = ExtResource("9_ubb37")
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_l4ex4"]
+script = ExtResource("9_ubb37")
+moveID = 93
+
+[sub_resource type="Resource" id="Resource_pu0xv"]
+script = ExtResource("9_ubb37")
+moveID = 321
+
+[sub_resource type="Resource" id="Resource_foqhf"]
+script = ExtResource("9_ubb37")
+moveID = 589
+
+[sub_resource type="Resource" id="Resource_t0c8c"]
+script = ExtResource("9_ubb37")
+nivel = 12
+moveID = 60
+
+[sub_resource type="Resource" id="Resource_ngoku"]
+script = ExtResource("9_ubb37")
+nivel = 16
+moveID = 204
+
+[sub_resource type="Resource" id="Resource_rh443"]
+script = ExtResource("9_ubb37")
+nivel = 20
+moveID = 473
+
+[sub_resource type="Resource" id="Resource_lafi5"]
+script = ExtResource("9_ubb37")
+nivel = 24
+moveID = 95
+
+[sub_resource type="Resource" id="Resource_boesd"]
+script = ExtResource("9_ubb37")
+nivel = 28
+moveID = 313
+
+[sub_resource type="Resource" id="Resource_oidnk"]
+script = ExtResource("9_ubb37")
+nivel = 35
+moveID = 244
+
+[sub_resource type="Resource" id="Resource_qgdcg"]
+script = ExtResource("9_ubb37")
+nivel = 40
+moveID = 94
+
+[sub_resource type="Resource" id="Resource_mfff8"]
+script = ExtResource("9_ubb37")
+nivel = 48
+moveID = 260
+
+[sub_resource type="Resource" id="Resource_uhuby"]
+script = ExtResource("9_ubb37")
+nivel = 56
+moveID = 248
+
+[sub_resource type="Resource" id="Resource_emmpb"]
+script = ExtResource("9_ubb37")
+nivel = 64
+moveID = 478
+
+[resource]
+script = ExtResource("10_5boka")
+id = 576
+baseHP = 70
+baseAttack = 55
+baseDefense = 95
+baseSpeed = 65
+baseSpAttack = 95
+baseSpDefense = 110
+types = Array[int]([15, 15])
+catchRate = 50
+evYieldSpDefense = 3
+genderRatio = 191
+eggCycles = 20
+eggGroups = Array[int]([8, 8])
+abilities = Array[int]([119, 172, 23])
+categoryName = "Astral Body"
+speciesName = "Gothitelle"
+cryID = ExtResource("3_0k3ke")
+natDexNum = 576
+height = 1.5
+weight = 44.0
+description = "Starry skies thousands of light-years
+away are visible in the space distorted by
+their intense psychic power. When it learns
+its Trainer's life span, it cries in sadness."
+bodyColor = 6
+frontNormal = ExtResource("6_gptpg")
+frontShiny = ExtResource("7_ybuwk")
+backNormal = ExtResource("1_6cget")
+backShiny = ExtResource("2_8qei8")
+icon = ExtResource("8_aqv3e")
+levelUpLearnset = Array[ExtResource("9_ubb37")]([SubResource("Resource_o1xtq"), SubResource("Resource_l4ex4"), SubResource("Resource_pu0xv"), SubResource("Resource_foqhf"), SubResource("Resource_t0c8c"), SubResource("Resource_ngoku"), SubResource("Resource_rh443"), SubResource("Resource_lafi5"), SubResource("Resource_boesd"), SubResource("Resource_oidnk"), SubResource("Resource_qgdcg"), SubResource("Resource_mfff8"), SubResource("Resource_uhuby"), SubResource("Resource_emmpb")])

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://c8o6tq6acraus"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_1e3mi"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_huly5"]
+
+[sub_resource type="Resource" id="Resource_pp3gj"]
+script = ExtResource("1_1e3mi")
+moveEffect = 109
+porcentaje = 50
+
+[resource]
+script = ExtResource("2_huly5")
+id = 235
+moveName = "Synthesis"
+description = "Restores HP. The amount
+varies with the weather."
+effect = 77
+type = 13
+category = 3
+accuracy = 0
+target = 5
+zMoveValue = 1
+ignoresProtect = true
+snatchAffected = true
+healingMove = true
+mirrorMoveBanned = true
+validApprenticeMove = true
+additionalEffects = Array[ExtResource("1_1e3mi")]([SubResource("Resource_pp3gj")])

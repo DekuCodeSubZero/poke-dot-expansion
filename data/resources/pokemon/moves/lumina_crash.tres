@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://cf08r3ssr5m8p"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_s53t2"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_7h5xi"]
+
+[sub_resource type="Resource" id="Resource_7q8v1"]
+script = ExtResource("1_s53t2")
+moveEffect = 16
+chance = 100
+stageSpDef = -2
+
+[resource]
+script = ExtResource("2_7h5xi")
+id = 783
+moveName = "Lumina Crash"
+description = "A mind-affecting light
+harshly lowers Sp. Def."
+type = 15
+category = 2
+power = 80
+pp = 10
+additionalEffects = Array[ExtResource("1_s53t2")]([SubResource("Resource_7q8v1")])

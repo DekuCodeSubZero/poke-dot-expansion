@@ -1,0 +1,136 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://csnfb8m6017sx"]
+
+[ext_resource type="Texture2D" uid="uid://b281fkpd7pit" path="res://graphics/pokemon/golett/back.png" id="1_7b7iy"]
+[ext_resource type="Texture2D" uid="uid://cjyhp4u1ratd4" path="res://graphics/pokemon/golett/back_shiny.png" id="2_eowhb"]
+[ext_resource type="AudioStream" uid="uid://c4kdfmxmwf30f" path="res://sfx/se/cries/golett.wav" id="3_7nxbk"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6oui1"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xdnfn"]
+[ext_resource type="Texture2D" uid="uid://d2vi1efh6gkns" path="res://graphics/pokemon/golett/front.png" id="6_ndb2o"]
+[ext_resource type="Texture2D" uid="uid://dodxm7s3eviji" path="res://graphics/pokemon/golett/front_shiny.png" id="7_pboy7"]
+[ext_resource type="Texture2D" uid="uid://da74sxt3mihx5" path="res://graphics/pokemon/golett/icon.png" id="8_yo0u3"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c6hg0"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5j2ys"]
+
+[sub_resource type="Resource" id="Resource_pb7fv"]
+script = ExtResource("4_6oui1")
+metodo = 1
+param = 43
+especieDestino = 623
+
+[sub_resource type="Resource" id="Resource_q4r6m"]
+script = ExtResource("9_c6hg0")
+moveID = 189
+
+[sub_resource type="Resource" id="Resource_xgfpb"]
+script = ExtResource("9_c6hg0")
+moveID = 310
+
+[sub_resource type="Resource" id="Resource_iienw"]
+script = ExtResource("9_c6hg0")
+nivel = 4
+moveID = 111
+
+[sub_resource type="Resource" id="Resource_w664j"]
+script = ExtResource("9_c6hg0")
+nivel = 8
+moveID = 1
+
+[sub_resource type="Resource" id="Resource_c3o67"]
+script = ExtResource("9_c6hg0")
+nivel = 12
+moveID = 325
+
+[sub_resource type="Resource" id="Resource_b6xmk"]
+script = ExtResource("9_c6hg0")
+nivel = 16
+moveID = 174
+
+[sub_resource type="Resource" id="Resource_tsrq7"]
+script = ExtResource("9_c6hg0")
+nivel = 20
+moveID = 101
+
+[sub_resource type="Resource" id="Resource_5gjvs"]
+script = ExtResource("9_c6hg0")
+nivel = 24
+moveID = 661
+
+[sub_resource type="Resource" id="Resource_la0jl"]
+script = ExtResource("9_c6hg0")
+nivel = 28
+moveID = 334
+
+[sub_resource type="Resource" id="Resource_q54y6"]
+script = ExtResource("9_c6hg0")
+nivel = 32
+moveID = 5
+
+[sub_resource type="Resource" id="Resource_7wmsf"]
+script = ExtResource("9_c6hg0")
+nivel = 36
+moveID = 247
+
+[sub_resource type="Resource" id="Resource_lctl3"]
+script = ExtResource("9_c6hg0")
+nivel = 40
+moveID = 484
+
+[sub_resource type="Resource" id="Resource_dst2f"]
+script = ExtResource("9_c6hg0")
+nivel = 44
+moveID = 566
+
+[sub_resource type="Resource" id="Resource_wtdyo"]
+script = ExtResource("9_c6hg0")
+nivel = 48
+moveID = 359
+
+[sub_resource type="Resource" id="Resource_p6roq"]
+script = ExtResource("9_c6hg0")
+nivel = 52
+moveID = 89
+
+[sub_resource type="Resource" id="Resource_jxo11"]
+script = ExtResource("9_c6hg0")
+nivel = 56
+moveID = 223
+
+[resource]
+script = ExtResource("10_5j2ys")
+id = 622
+baseHP = 59
+baseAttack = 74
+baseDefense = 50
+baseSpeed = 35
+baseSpAttack = 35
+baseSpDefense = 50
+types = Array[int]([5, 8])
+catchRate = 190
+expYield = 61
+evYieldAttack = 1
+itemRare = 478
+genderRatio = 255
+eggCycles = 25
+growthRate = 0
+eggGroups = Array[int]([10, 10])
+abilities = Array[int]([89, 103, 99])
+categoryName = "Automaton"
+speciesName = "Golett"
+cryID = ExtResource("3_7nxbk")
+natDexNum = 622
+height = 1.0
+weight = 92.0
+description = "These Pokémon are thought to have
+been created by the science of an
+ancient and mysterious civilization.
+It's been active for thousands of years."
+bodyColor = 3
+frontNormal = ExtResource("6_ndb2o")
+frontShiny = ExtResource("7_pboy7")
+backNormal = ExtResource("1_7b7iy")
+backShiny = ExtResource("2_eowhb")
+icon = ExtResource("8_yo0u3")
+frontPicYOffset = 7
+backPicYOffset = 8
+levelUpLearnset = Array[ExtResource("9_c6hg0")]([SubResource("Resource_q4r6m"), SubResource("Resource_xgfpb"), SubResource("Resource_iienw"), SubResource("Resource_w664j"), SubResource("Resource_c3o67"), SubResource("Resource_b6xmk"), SubResource("Resource_tsrq7"), SubResource("Resource_5gjvs"), SubResource("Resource_la0jl"), SubResource("Resource_q54y6"), SubResource("Resource_7wmsf"), SubResource("Resource_lctl3"), SubResource("Resource_dst2f"), SubResource("Resource_wtdyo"), SubResource("Resource_p6roq"), SubResource("Resource_jxo11")])
+evolutions = Array[ExtResource("4_6oui1")]([SubResource("Resource_pb7fv")])

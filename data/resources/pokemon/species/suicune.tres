@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ws6fhoythcj8"]
+
+[ext_resource type="Texture2D" uid="uid://cq3tj1vkh6i7t" path="res://graphics/pokemon/suicune/back.png" id="1_jtp6e"]
+[ext_resource type="Texture2D" uid="uid://xhep31q88h02" path="res://graphics/pokemon/suicune/back_shiny.png" id="2_1qu1p"]
+[ext_resource type="AudioStream" uid="uid://ctyb8xu1est3l" path="res://sfx/se/cries/suicune.wav" id="3_633y1"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3s203"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fb1vd"]
+[ext_resource type="Texture2D" uid="uid://y6oyejruk4ks" path="res://graphics/pokemon/suicune/front.png" id="6_8synn"]
+[ext_resource type="Texture2D" uid="uid://cetplmuqoq00f" path="res://graphics/pokemon/suicune/front_shiny.png" id="7_e13s8"]
+[ext_resource type="Texture2D" uid="uid://bievovl8sgifi" path="res://graphics/pokemon/suicune/icon.png" id="8_dy5cq"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_su3js"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_37djb"]
+
+[sub_resource type="Resource" id="Resource_8pu38"]
+script = ExtResource("9_su3js")
+moveID = 245
+
+[sub_resource type="Resource" id="Resource_wy6l8"]
+script = ExtResource("9_su3js")
+moveID = 329
+
+[sub_resource type="Resource" id="Resource_jc41c"]
+script = ExtResource("9_su3js")
+moveID = 16
+
+[sub_resource type="Resource" id="Resource_xwwos"]
+script = ExtResource("9_su3js")
+moveID = 43
+
+[sub_resource type="Resource" id="Resource_a8aqa"]
+script = ExtResource("9_su3js")
+moveID = 54
+
+[sub_resource type="Resource" id="Resource_eldrh"]
+script = ExtResource("9_su3js")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_wbnur"]
+script = ExtResource("9_su3js")
+nivel = 6
+moveID = 352
+
+[sub_resource type="Resource" id="Resource_xfakp"]
+script = ExtResource("9_su3js")
+nivel = 12
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_syts7"]
+script = ExtResource("9_su3js")
+nivel = 18
+moveID = 347
+
+[sub_resource type="Resource" id="Resource_fyesq"]
+script = ExtResource("9_su3js")
+nivel = 24
+moveID = 46
+
+[sub_resource type="Resource" id="Resource_7tru8"]
+script = ExtResource("9_su3js")
+nivel = 30
+moveID = 423
+
+[sub_resource type="Resource" id="Resource_pv4nq"]
+script = ExtResource("9_su3js")
+nivel = 36
+moveID = 366
+
+[sub_resource type="Resource" id="Resource_rw6v3"]
+script = ExtResource("9_su3js")
+nivel = 42
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_3mjkn"]
+script = ExtResource("9_su3js")
+nivel = 48
+moveID = 326
+
+[sub_resource type="Resource" id="Resource_lr1v1"]
+script = ExtResource("9_su3js")
+nivel = 54
+moveID = 57
+
+[sub_resource type="Resource" id="Resource_7f7wa"]
+script = ExtResource("9_su3js")
+nivel = 60
+moveID = 243
+
+[sub_resource type="Resource" id="Resource_auq2o"]
+script = ExtResource("9_su3js")
+nivel = 66
+moveID = 240
+
+[sub_resource type="Resource" id="Resource_silrl"]
+script = ExtResource("9_su3js")
+nivel = 72
+moveID = 56
+
+[sub_resource type="Resource" id="Resource_fit2b"]
+script = ExtResource("9_su3js")
+nivel = 78
+moveID = 59
+
+[resource]
+script = ExtResource("10_37djb")
+id = 245
+baseHP = 100
+baseAttack = 75
+baseDefense = 115
+baseSpeed = 85
+baseSpAttack = 90
+baseSpDefense = 115
+types = Array[int]([12, 12])
+catchRate = 3
+expYield = 290
+evYieldDefense = 1
+evYieldSpDefense = 2
+genderRatio = 255
+eggCycles = 80
+friendship = 35
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([46, 0, 39])
+categoryName = "Aurora"
+speciesName = "Suicune"
+cryID = ExtResource("3_633y1")
+natDexNum = 245
+height = 2.0
+weight = 187.0
+description = "Suicune embodies the compassion of
+a pure spring of water. It runs across
+the land with gliding elegance. It has the
+power to purify dirty water."
+bodyColor = 1
+frontNormal = ExtResource("6_8synn")
+frontShiny = ExtResource("7_e13s8")
+backNormal = ExtResource("1_jtp6e")
+backShiny = ExtResource("2_1qu1p")
+icon = ExtResource("8_dy5cq")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_su3js")]([SubResource("Resource_8pu38"), SubResource("Resource_wy6l8"), SubResource("Resource_jc41c"), SubResource("Resource_xwwos"), SubResource("Resource_a8aqa"), SubResource("Resource_eldrh"), SubResource("Resource_wbnur"), SubResource("Resource_xfakp"), SubResource("Resource_syts7"), SubResource("Resource_fyesq"), SubResource("Resource_7tru8"), SubResource("Resource_pv4nq"), SubResource("Resource_rw6v3"), SubResource("Resource_3mjkn"), SubResource("Resource_lr1v1"), SubResource("Resource_7f7wa"), SubResource("Resource_auq2o"), SubResource("Resource_silrl"), SubResource("Resource_fit2b")])
+isSubLegendary = true

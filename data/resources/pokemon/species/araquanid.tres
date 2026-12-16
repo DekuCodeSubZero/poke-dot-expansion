@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b4i8g2qaw2skj"]
+
+[ext_resource type="Texture2D" uid="uid://kwtqcij0g6o" path="res://graphics/pokemon/araquanid/back.png" id="1_k12ch"]
+[ext_resource type="Texture2D" uid="uid://7ygmar4i52jh" path="res://graphics/pokemon/araquanid/back_shiny.png" id="2_37o4b"]
+[ext_resource type="AudioStream" uid="uid://c1lumujy35lde" path="res://sfx/se/cries/araquanid.wav" id="3_nuhux"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_eko54"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oh7op"]
+[ext_resource type="Texture2D" uid="uid://h1n6nx1ppl54" path="res://graphics/pokemon/araquanid/front.png" id="6_d7hff"]
+[ext_resource type="Texture2D" uid="uid://bfpwbq4raerw7" path="res://graphics/pokemon/araquanid/front_shiny.png" id="7_mtucb"]
+[ext_resource type="Texture2D" uid="uid://bbty5lqm0plc5" path="res://graphics/pokemon/araquanid/icon.png" id="8_8yvbh"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_7dvqp"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5o0xi"]
+
+[sub_resource type="Resource" id="Resource_doiho"]
+script = ExtResource("9_7dvqp")
+moveID = 44
+
+[sub_resource type="Resource" id="Resource_x48nd"]
+script = ExtResource("9_7dvqp")
+moveID = 55
+
+[sub_resource type="Resource" id="Resource_dhwyr"]
+script = ExtResource("9_7dvqp")
+moveID = 450
+
+[sub_resource type="Resource" id="Resource_745jp"]
+script = ExtResource("9_7dvqp")
+moveID = 469
+
+[sub_resource type="Resource" id="Resource_soyly"]
+script = ExtResource("9_7dvqp")
+moveID = 611
+
+[sub_resource type="Resource" id="Resource_obeyx"]
+script = ExtResource("9_7dvqp")
+nivel = 12
+moveID = 61
+
+[sub_resource type="Resource" id="Resource_2fbxi"]
+script = ExtResource("9_7dvqp")
+nivel = 16
+moveID = 392
+
+[sub_resource type="Resource" id="Resource_wk3d3"]
+script = ExtResource("9_7dvqp")
+nivel = 20
+moveID = 29
+
+[sub_resource type="Resource" id="Resource_jaacs"]
+script = ExtResource("9_7dvqp")
+nivel = 26
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_34gaf"]
+script = ExtResource("9_7dvqp")
+nivel = 32
+moveID = 487
+
+[sub_resource type="Resource" id="Resource_onhws"]
+script = ExtResource("9_7dvqp")
+nivel = 38
+moveID = 494
+
+[sub_resource type="Resource" id="Resource_ln768"]
+script = ExtResource("9_7dvqp")
+nivel = 44
+moveID = 642
+
+[sub_resource type="Resource" id="Resource_2s3c3"]
+script = ExtResource("9_7dvqp")
+nivel = 50
+moveID = 664
+
+[sub_resource type="Resource" id="Resource_vir7v"]
+script = ExtResource("9_7dvqp")
+nivel = 56
+moveID = 141
+
+[sub_resource type="Resource" id="Resource_qycg0"]
+script = ExtResource("9_7dvqp")
+nivel = 62
+moveID = 243
+
+[resource]
+script = ExtResource("10_5o0xi")
+id = 752
+baseHP = 68
+baseAttack = 70
+baseDefense = 92
+baseSpeed = 42
+baseSpAttack = 50
+baseSpDefense = 132
+types = Array[int]([12, 7])
+catchRate = 100
+expYield = 159
+evYieldSpDefense = 2
+itemRare = 427
+genderRatio = 127
+eggCycles = 15
+growthRate = 0
+eggGroups = Array[int]([2, 3])
+abilities = Array[int]([199, 0, 11])
+categoryName = "Water Bubble"
+speciesName = "Araquanid"
+cryID = ExtResource("3_nuhux")
+natDexNum = 752
+height = 1.8
+weight = 82.0
+description = "Despite what its appearance suggests,
+it cares for others. If it finds vulnerable,
+weak Pokémon, it protectively brings
+them into its water bubble."
+bodyColor = 3
+frontNormal = ExtResource("6_d7hff")
+frontShiny = ExtResource("7_mtucb")
+backNormal = ExtResource("1_k12ch")
+backShiny = ExtResource("2_37o4b")
+icon = ExtResource("8_8yvbh")
+frontPicYOffset = 2
+backPicYOffset = 12
+levelUpLearnset = Array[ExtResource("9_7dvqp")]([SubResource("Resource_doiho"), SubResource("Resource_x48nd"), SubResource("Resource_dhwyr"), SubResource("Resource_745jp"), SubResource("Resource_soyly"), SubResource("Resource_obeyx"), SubResource("Resource_2fbxi"), SubResource("Resource_wk3d3"), SubResource("Resource_jaacs"), SubResource("Resource_34gaf"), SubResource("Resource_onhws"), SubResource("Resource_ln768"), SubResource("Resource_2s3c3"), SubResource("Resource_vir7v"), SubResource("Resource_qycg0")])
+formSpeciesIDTable = Array[int]([752, 1485])

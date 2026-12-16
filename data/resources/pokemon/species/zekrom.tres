@@ -1,0 +1,122 @@
+[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d30oxf7ljdq1a"]
+
+[ext_resource type="Texture2D" uid="uid://7eclr18qvjrj" path="res://graphics/pokemon/zekrom/back.png" id="1_1yvn4"]
+[ext_resource type="Texture2D" uid="uid://d3idjwtkvql41" path="res://graphics/pokemon/zekrom/back_shiny.png" id="2_gq8pb"]
+[ext_resource type="AudioStream" uid="uid://bdqraphcvdu3s" path="res://sfx/se/cries/zekrom.wav" id="3_76ywl"]
+[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_l26a0"]
+[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_mcpop"]
+[ext_resource type="Texture2D" uid="uid://el5mrkf3qwl0" path="res://graphics/pokemon/zekrom/front.png" id="6_nmuqg"]
+[ext_resource type="Texture2D" uid="uid://b6rlxtggm3ipl" path="res://graphics/pokemon/zekrom/front_shiny.png" id="7_cfpcu"]
+[ext_resource type="Texture2D" uid="uid://fodl1awgdlfn" path="res://graphics/pokemon/zekrom/icon.png" id="8_ngncw"]
+[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ybflc"]
+[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nsumx"]
+
+[sub_resource type="Resource" id="Resource_s6mmi"]
+script = ExtResource("9_ybflc")
+moveID = 225
+
+[sub_resource type="Resource" id="Resource_7t6rr"]
+script = ExtResource("9_ybflc")
+moveID = 246
+
+[sub_resource type="Resource" id="Resource_w30rt"]
+script = ExtResource("9_ybflc")
+moveID = 422
+
+[sub_resource type="Resource" id="Resource_nj6pm"]
+script = ExtResource("9_ybflc")
+moveID = 568
+
+[sub_resource type="Resource" id="Resource_p56q1"]
+script = ExtResource("9_ybflc")
+nivel = 8
+moveID = 163
+
+[sub_resource type="Resource" id="Resource_715mn"]
+script = ExtResource("9_ybflc")
+nivel = 16
+moveID = 242
+
+[sub_resource type="Resource" id="Resource_e5tjk"]
+script = ExtResource("9_ybflc")
+nivel = 24
+moveID = 428
+
+[sub_resource type="Resource" id="Resource_vnlvm"]
+script = ExtResource("9_ybflc")
+nivel = 32
+moveID = 337
+
+[sub_resource type="Resource" id="Resource_1x474"]
+script = ExtResource("9_ybflc")
+nivel = 40
+moveID = 85
+
+[sub_resource type="Resource" id="Resource_rfchx"]
+script = ExtResource("9_ybflc")
+nivel = 48
+moveID = 559
+
+[sub_resource type="Resource" id="Resource_8uwrf"]
+script = ExtResource("9_ybflc")
+nivel = 56
+moveID = 304
+
+[sub_resource type="Resource" id="Resource_64kcd"]
+script = ExtResource("9_ybflc")
+nivel = 64
+moveID = 87
+
+[sub_resource type="Resource" id="Resource_xg0f4"]
+script = ExtResource("9_ybflc")
+nivel = 72
+moveID = 286
+
+[sub_resource type="Resource" id="Resource_hk238"]
+script = ExtResource("9_ybflc")
+nivel = 80
+moveID = 200
+
+[sub_resource type="Resource" id="Resource_jgj74"]
+script = ExtResource("9_ybflc")
+nivel = 88
+moveID = 550
+
+[resource]
+script = ExtResource("10_nsumx")
+id = 644
+baseHP = 100
+baseAttack = 150
+baseDefense = 120
+baseSpeed = 90
+baseSpAttack = 120
+baseSpDefense = 100
+types = Array[int]([17, 14])
+catchRate = 3
+evYieldAttack = 3
+genderRatio = 255
+eggCycles = 120
+friendship = 0
+growthRate = 5
+eggGroups = Array[int]([15, 15])
+abilities = Array[int]([164, 0, 0])
+categoryName = "Deep Black"
+speciesName = "Zekrom"
+cryID = ExtResource("3_76ywl")
+natDexNum = 644
+height = 2.9
+weight = 345.0
+description = "This legendary Pokémon can scorch the
+world with lightning. It has a generator
+that creates electricity in its tail. It
+assists those with strong ideals."
+bodyColor = 4
+frontNormal = ExtResource("6_nmuqg")
+frontShiny = ExtResource("7_cfpcu")
+backNormal = ExtResource("1_1yvn4")
+backShiny = ExtResource("2_gq8pb")
+icon = ExtResource("8_ngncw")
+backPicYOffset = 3
+levelUpLearnset = Array[ExtResource("9_ybflc")]([SubResource("Resource_s6mmi"), SubResource("Resource_7t6rr"), SubResource("Resource_w30rt"), SubResource("Resource_nj6pm"), SubResource("Resource_p56q1"), SubResource("Resource_715mn"), SubResource("Resource_e5tjk"), SubResource("Resource_vnlvm"), SubResource("Resource_1x474"), SubResource("Resource_rfchx"), SubResource("Resource_8uwrf"), SubResource("Resource_64kcd"), SubResource("Resource_xg0f4"), SubResource("Resource_hk238"), SubResource("Resource_jgj74")])
+isRestrictedLegendary = true
+isFrontierBanned = true

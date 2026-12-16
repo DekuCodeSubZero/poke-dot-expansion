@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="MoveData" format=3 uid="uid://ba4e8ujgc1sis"]
+
+[ext_resource type="Script" uid="uid://cqejmoplsbu8e" path="res://scripts/pokemon/moves/move_additional_effect.gd" id="1_jsxde"]
+[ext_resource type="Script" uid="uid://clwxluqj6dky1" path="res://scripts/pokemon/moves/move_data.gd" id="2_bmpe7"]
+
+[sub_resource type="Resource" id="Resource_pa1cr"]
+script = ExtResource("1_jsxde")
+moveEffect = 16
+stageEvasion = 1
+
+[resource]
+script = ExtResource("2_bmpe7")
+id = 432
+moveName = "Defog"
+description = "Removes obstacles and
+lowers evasion."
+effect = 191
+type = 3
+category = 3
+accuracy = 0
+pp = 15
+zMoveValue = 23
+magicCoatAffected = true
+additionalEffects = Array[ExtResource("1_jsxde")]([SubResource("Resource_pa1cr")])
