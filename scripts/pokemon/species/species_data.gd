@@ -47,6 +47,8 @@ extends Resource
 @export var backPicYOffset: int = 0
 @export var pokemonJumpType: PokemonEnums.JumpType = PokemonEnums.JumpType.PKMN_JUMP_TYPE_NONE
 @export var enemyMonElevation: int = 0
+@export var enemyMonOffset: Vector2i
+@export var enemyMonShadow: PokemonEnums.EnemyMonShadow = PokemonEnums.EnemyMonShadow.S
 @export var eggID: PokemonEnums.EggID = PokemonEnums.EggID.EGG_NONE
 @export var levelUpLearnset: Array[LearnsetEntry]
 @export var teachableLearnset: Array[MoveID.ID]

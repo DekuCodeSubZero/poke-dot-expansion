@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://do3y8h88tnasx"]
+
+[ext_resource type="Texture2D" uid="uid://c6ehfv8wwsc4r" path="res://graphics/battle_ground/BG_LongGrass.png" id="1_f513o"]
+[ext_resource type="Script" uid="uid://d6483i6xn32g" path="res://scripts/debug/mon_visuallizer.gd" id="1_tmt6v"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="2_tmt6v"]
+[ext_resource type="Texture2D" uid="uid://tcvq4ninf6e1" path="res://graphics/pokemon/bulbasaur/back.png" id="3_mldqn"]
+[ext_resource type="Texture2D" uid="uid://cb13tsgdvs1is" path="res://graphics/pokemon/bulbasaur/front.png" id="4_5pd08"]
+[ext_resource type="Texture2D" uid="uid://wwqddk0uiffl" path="res://graphics/ui/sel_arrow.png" id="4_mldqn"]
+[ext_resource type="Texture2D" uid="uid://4mu0qgeyd4x3" path="res://graphics/pokemon/bulbasaur/icon.png" id="5_fi3d5"]
+[ext_resource type="Texture2D" uid="uid://8gt166y2x7ty" path="res://graphics/battle_interface/enemy_mon_elevate.png" id="6_5pd08"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g0fly"]
+font = ExtResource("2_tmt6v")
+font_size = 24
+font_color = Color(0.3882353, 0.3882353, 0.3882353, 1)
+shadow_color = Color(0.8392157, 0.8392157, 0.80784315, 1)
+
+[node name="MonVisuallizer" type="Node2D" unique_id=885347806]
+script = ExtResource("1_tmt6v")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1344421322]
+position = Vector2(512, 112)
+scale = Vector2(2, 2)
+texture = ExtResource("1_f513o")
+
+[node name="BGdatosInferior" type="ColorRect" parent="." unique_id=586845090]
+offset_top = 224.0
+offset_right = 480.0
+offset_bottom = 320.0
+
+[node name="MonBack" type="Label" parent="BGdatosInferior" unique_id=1654084027]
+layout_mode = 0
+offset_left = 31.0
+offset_right = 241.0
+offset_bottom = 32.0
+text = "BACK SPRITE"
+label_settings = SubResource("LabelSettings_g0fly")
+
+[node name="MonFront" type="Label" parent="BGdatosInferior" unique_id=1353445358]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 32.0
+offset_right = 241.0
+offset_bottom = 64.0
+text = "FRONT SPRITE"
+label_settings = SubResource("LabelSettings_g0fly")
+
+[node name="MonShadow" type="Label" parent="BGdatosInferior" unique_id=1487549038]
+layout_mode = 0
+offset_left = 31.0
+offset_top = 64.0
+offset_right = 241.0
+offset_bottom = 96.0
+text = "SHADOW SPRITE"
+label_settings = SubResource("LabelSettings_g0fly")
+
+[node name="Cursor" type="Sprite2D" parent="BGdatosInferior" unique_id=1447096865]
+position = Vector2(16, 48)
+texture = ExtResource("4_mldqn")
+
+[node name="BGdatosSuperior" type="ColorRect" parent="." unique_id=351203264]
+offset_right = 240.0
+offset_bottom = 64.0
+
+[node name="BGnombreSpecie" type="ColorRect" parent="." unique_id=641686658]
+offset_left = 240.0
+offset_top = 192.0
+offset_right = 480.0
+offset_bottom = 224.0
+
+[node name="Mon" type="Label" parent="BGnombreSpecie" unique_id=219138504]
+layout_mode = 0
+offset_left = 14.0
+offset_right = 224.0
+offset_bottom = 32.0
+text = "0000 - Bulbasaur"
+label_settings = SubResource("LabelSettings_g0fly")
+
+[node name="Back" type="Sprite2D" parent="." unique_id=74468419]
+position = Vector2(124, 160)
+scale = Vector2(2, 2)
+texture = ExtResource("3_mldqn")
+
+[node name="ShadowFront" type="Sprite2D" parent="." unique_id=1192088502]
+position = Vector2(354, 134)
+texture = ExtResource("6_5pd08")
+vframes = 4
+
+[node name="Front" type="Sprite2D" parent="." unique_id=985939484]
+position = Vector2(352, 80)
+scale = Vector2(2, 2)
+texture = ExtResource("4_5pd08")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=739855844]
+position = Vector2(448, 288)
+scale = Vector2(2, 2)
+texture = ExtResource("5_fi3d5")
+vframes = 2

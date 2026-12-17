@@ -174,3 +174,10 @@ enum StatusID {
 	STATUS_TOXIC = 6,
 	STATUS_FROSTBITE = 7,
 }
+
+enum EnemyMonShadow {
+	S,
+	M,
+	L,
+	XL
+}
