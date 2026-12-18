@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2keusrp54rcb"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dd5xwc0c3ip11" path="res://graphics/pokemon/zapdos/back.png" id="1_wmldr"]
-[ext_resource type="Texture2D" uid="uid://y86bucxe4hyl" path="res://graphics/pokemon/zapdos/back_shiny.png" id="2_5ldnv"]
-[ext_resource type="AudioStream" uid="uid://f8ix3w15ov8q" path="res://sfx/se/cries/zapdos.wav" id="3_kqca5"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ex5tw"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pd71u"]
-[ext_resource type="Texture2D" uid="uid://db8e0pr7jsq6" path="res://graphics/pokemon/zapdos/front.png" id="6_luxs1"]
-[ext_resource type="Texture2D" uid="uid://dj3vua3w43c1s" path="res://graphics/pokemon/zapdos/front_shiny.png" id="7_1pmbj"]
-[ext_resource type="Texture2D" uid="uid://b4pj7m15fpija" path="res://graphics/pokemon/zapdos/icon.png" id="8_6vqoq"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_873pg"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g8hxn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zapdos/back.png" id="1_wmldr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zapdos/back_shiny.png" id="2_5ldnv"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/zapdos.wav" id="3_kqca5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ex5tw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pd71u"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zapdos/front.png" id="6_luxs1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zapdos/front_shiny.png" id="7_1pmbj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zapdos/icon.png" id="8_6vqoq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_873pg"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_g8hxn"]
 
 [sub_resource type="Resource" id="Resource_8xf6j"]
 script = ExtResource("9_873pg")
@@ -123,8 +123,10 @@ frontShiny = ExtResource("7_1pmbj")
 backNormal = ExtResource("1_wmldr")
 backShiny = ExtResource("2_5ldnv")
 icon = ExtResource("8_6vqoq")
-frontPicYOffset = 4
+frontPicYOffset = 5
+backPicYOffset = 12
 enemyMonElevation = 8
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_873pg")]([SubResource("Resource_8xf6j"), SubResource("Resource_45wbj"), SubResource("Resource_is8j6"), SubResource("Resource_spf87"), SubResource("Resource_83xro"), SubResource("Resource_pcfvw"), SubResource("Resource_loe1a"), SubResource("Resource_0dkfy"), SubResource("Resource_2pi5s"), SubResource("Resource_6fnxy"), SubResource("Resource_lis34"), SubResource("Resource_7mt7x"), SubResource("Resource_cr1uw"), SubResource("Resource_yi80m"), SubResource("Resource_sq0h2"), SubResource("Resource_2fxgl")])
 formSpeciesIDTable = Array[int]([145, 983])
 isSubLegendary = true

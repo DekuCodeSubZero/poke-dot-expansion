@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cbvxlwy8iv6vg"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://teci6tbsyysl" path="res://graphics/pokemon/feraligatr/back.png" id="1_pda3k"]
-[ext_resource type="Texture2D" uid="uid://1rnbsdtvvhe" path="res://graphics/pokemon/feraligatr/back_shiny.png" id="2_583gu"]
-[ext_resource type="AudioStream" uid="uid://dhtse5q2knklq" path="res://sfx/se/cries/feraligatr.wav" id="3_5ja8p"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2k6ul"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xx7ld"]
-[ext_resource type="Texture2D" uid="uid://6pyqw4do10ar" path="res://graphics/pokemon/feraligatr/front.png" id="6_focby"]
-[ext_resource type="Texture2D" uid="uid://cs6q3c6v1aks3" path="res://graphics/pokemon/feraligatr/front_shiny.png" id="7_kkfik"]
-[ext_resource type="Texture2D" uid="uid://bol43vn1x6jty" path="res://graphics/pokemon/feraligatr/icon.png" id="8_5lwq5"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_shwpt"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8jrqi"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/feraligatr/back.png" id="1_pda3k"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/feraligatr/back_shiny.png" id="2_583gu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/feraligatr.wav" id="3_5ja8p"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2k6ul"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xx7ld"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/feraligatr/front.png" id="6_focby"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/feraligatr/front_shiny.png" id="7_kkfik"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/feraligatr/icon.png" id="8_5lwq5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_shwpt"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_8jrqi"]
 
 [sub_resource type="Resource" id="Resource_tol7l"]
 script = ExtResource("5_xx7ld")
@@ -132,6 +132,9 @@ frontShiny = ExtResource("7_kkfik")
 backNormal = ExtResource("1_pda3k")
 backShiny = ExtResource("2_583gu")
 icon = ExtResource("8_5lwq5")
+backPicYOffset = 2
+enemyMonOffset = Vector2i(3, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_shwpt")]([SubResource("Resource_ldn8w"), SubResource("Resource_ccy5o"), SubResource("Resource_i8t20"), SubResource("Resource_7mlai"), SubResource("Resource_7ofdk"), SubResource("Resource_36ags"), SubResource("Resource_qhpsk"), SubResource("Resource_cqtdg"), SubResource("Resource_sk1ky"), SubResource("Resource_x8ely"), SubResource("Resource_fvl1k"), SubResource("Resource_gg6em"), SubResource("Resource_hhs47"), SubResource("Resource_m780x"), SubResource("Resource_3clqd")])
 formSpeciesIDTable = Array[int]([160, 1529])
 formChangeTable = Array[ExtResource("5_xx7ld")]([SubResource("Resource_tol7l"), SubResource("Resource_vsu58"), SubResource("Resource_7mcx8")])

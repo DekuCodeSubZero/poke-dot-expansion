@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4lewolyna0dd"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://hkaqagnuuw6j" path="res://graphics/pokemon/excadrill/mega/back.png" id="1_33o47"]
-[ext_resource type="Texture2D" uid="uid://b4p5118s1vmt0" path="res://graphics/pokemon/excadrill/mega/back_shiny.png" id="2_nwpck"]
-[ext_resource type="AudioStream" uid="uid://reu0b12tpeum" path="res://sfx/se/cries/excadrill_mega.wav" id="3_wtd1l"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a30ia"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oxh37"]
-[ext_resource type="Texture2D" uid="uid://db21ylvfh32dh" path="res://graphics/pokemon/excadrill/mega/front.png" id="6_ks67d"]
-[ext_resource type="Texture2D" uid="uid://cw3ya0ssnglc8" path="res://graphics/pokemon/excadrill/mega/front_shiny.png" id="7_655aw"]
-[ext_resource type="Texture2D" uid="uid://bgsli0hferc72" path="res://graphics/pokemon/excadrill/mega/icon.png" id="8_efv8s"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ygfnb"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6wgvh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/excadrill/mega/back.png" id="1_33o47"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/excadrill/mega/back_shiny.png" id="2_nwpck"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/excadrill_mega.wav" id="3_wtd1l"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a30ia"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oxh37"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/excadrill/mega/front.png" id="6_ks67d"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/excadrill/mega/front_shiny.png" id="7_655aw"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/excadrill/mega/icon.png" id="8_efv8s"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ygfnb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_6wgvh"]
 
 [sub_resource type="Resource" id="Resource_2ow7w"]
 script = ExtResource("5_oxh37")
@@ -132,6 +132,9 @@ frontShiny = ExtResource("7_655aw")
 backNormal = ExtResource("1_33o47")
 backShiny = ExtResource("2_nwpck")
 icon = ExtResource("8_efv8s")
+frontPicYOffset = 4
+enemyMonOffset = Vector2i(8, -1)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_ygfnb")]([SubResource("Resource_gh0a7"), SubResource("Resource_ibhpa"), SubResource("Resource_c6w3u"), SubResource("Resource_nu02i"), SubResource("Resource_upnx8"), SubResource("Resource_lh6lg"), SubResource("Resource_ndvd4"), SubResource("Resource_yuale"), SubResource("Resource_rqco8"), SubResource("Resource_vsq5p"), SubResource("Resource_b2pdr"), SubResource("Resource_yvqfr"), SubResource("Resource_0p1i3"), SubResource("Resource_bbida"), SubResource("Resource_6tcr8")])
 formSpeciesIDTable = Array[int]([530, 1533])
 formChangeTable = Array[ExtResource("5_oxh37")]([SubResource("Resource_2ow7w"), SubResource("Resource_uc8vu"), SubResource("Resource_ic3mm")])

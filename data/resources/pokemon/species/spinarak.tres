@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://45prbpoplr8"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://b2qbb6xdvr615" path="res://graphics/pokemon/spinarak/back.png" id="1_68ipk"]
-[ext_resource type="Texture2D" uid="uid://c6u6wtjjrhcou" path="res://graphics/pokemon/spinarak/back_shiny.png" id="2_eco3h"]
-[ext_resource type="AudioStream" uid="uid://brfr3edkifgue" path="res://sfx/se/cries/spinarak.wav" id="3_ybt1i"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sodhc"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rhn2"]
-[ext_resource type="Texture2D" uid="uid://bmnkyknsk7lrh" path="res://graphics/pokemon/spinarak/front.png" id="6_muod0"]
-[ext_resource type="Texture2D" uid="uid://dqbhveq3vi4bi" path="res://graphics/pokemon/spinarak/front_shiny.png" id="7_vfeyq"]
-[ext_resource type="Texture2D" uid="uid://bmvfmdpckdc6b" path="res://graphics/pokemon/spinarak/icon.png" id="8_kwhun"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bwrwx"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_0ays3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/spinarak/back.png" id="1_68ipk"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/spinarak/back_shiny.png" id="2_eco3h"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/spinarak.wav" id="3_ybt1i"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_sodhc"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rhn2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/spinarak/front.png" id="6_muod0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/spinarak/front_shiny.png" id="7_vfeyq"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/spinarak/icon.png" id="8_kwhun"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bwrwx"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_0ays3"]
 
 [sub_resource type="Resource" id="Resource_jwjo3"]
 script = ExtResource("4_sodhc")
@@ -127,6 +127,9 @@ frontShiny = ExtResource("7_vfeyq")
 backNormal = ExtResource("1_68ipk")
 backShiny = ExtResource("2_eco3h")
 icon = ExtResource("8_kwhun")
+frontPicYOffset = -16
+backPicYOffset = 16
 pokemonJumpType = 2
+enemyMonOffset = Vector2i(-4, -1)
 levelUpLearnset = Array[ExtResource("9_bwrwx")]([SubResource("Resource_dwply"), SubResource("Resource_hj65a"), SubResource("Resource_jrfh3"), SubResource("Resource_t8b72"), SubResource("Resource_oty1v"), SubResource("Resource_ty64n"), SubResource("Resource_t3fs8"), SubResource("Resource_347jj"), SubResource("Resource_eyjo5"), SubResource("Resource_tlhad"), SubResource("Resource_qrino"), SubResource("Resource_d241j"), SubResource("Resource_6omy2"), SubResource("Resource_0eagw"), SubResource("Resource_6ybv1"), SubResource("Resource_0frvt")])
 evolutions = Array[ExtResource("4_sodhc")]([SubResource("Resource_jwjo3")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1xkvq6o58xcm"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://epblji8v27yc" path="res://graphics/pokemon/scream_tail/back.png" id="1_opvjr"]
-[ext_resource type="Texture2D" uid="uid://b4tcv31y53x4o" path="res://graphics/pokemon/scream_tail/back_shiny.png" id="2_hyytp"]
-[ext_resource type="AudioStream" uid="uid://drs42ehp024re" path="res://sfx/se/cries/scream_tail.wav" id="3_7gudr"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_chnn5"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0w7li"]
-[ext_resource type="Texture2D" uid="uid://jjikxsa6vjvo" path="res://graphics/pokemon/scream_tail/front.png" id="6_fckec"]
-[ext_resource type="Texture2D" uid="uid://c58vqsu6lu1mf" path="res://graphics/pokemon/scream_tail/front_shiny.png" id="7_mocea"]
-[ext_resource type="Texture2D" uid="uid://d30k7y83inrec" path="res://graphics/pokemon/scream_tail/icon.png" id="8_5a4cy"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yihvg"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_6vgfx"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/scream_tail/back.png" id="1_opvjr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/scream_tail/back_shiny.png" id="2_hyytp"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/scream_tail.wav" id="3_7gudr"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_chnn5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0w7li"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/scream_tail/front.png" id="6_fckec"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/scream_tail/front_shiny.png" id="7_mocea"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/scream_tail/icon.png" id="8_5a4cy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yihvg"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_6vgfx"]
 
 [sub_resource type="Resource" id="Resource_47btc"]
 script = ExtResource("9_yihvg")
@@ -128,7 +128,9 @@ frontShiny = ExtResource("7_mocea")
 backNormal = ExtResource("1_opvjr")
 backShiny = ExtResource("2_hyytp")
 icon = ExtResource("8_5a4cy")
-frontPicYOffset = 10
+frontPicYOffset = -8
 backPicYOffset = 10
+enemyMonOffset = Vector2i(-6, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_yihvg")]([SubResource("Resource_47btc"), SubResource("Resource_82stg"), SubResource("Resource_bh4oi"), SubResource("Resource_bdc6l"), SubResource("Resource_kjv5t"), SubResource("Resource_7cyvc"), SubResource("Resource_gvryo"), SubResource("Resource_s4kv2"), SubResource("Resource_p1647"), SubResource("Resource_5vsaq"), SubResource("Resource_bt2de"), SubResource("Resource_mvbat"), SubResource("Resource_va6g6"), SubResource("Resource_a0afx"), SubResource("Resource_foqep"), SubResource("Resource_nta80"), SubResource("Resource_mb80d")])
 isParadox = true

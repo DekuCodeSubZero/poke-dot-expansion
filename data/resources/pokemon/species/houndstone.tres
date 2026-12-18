@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cpmyir6owldhd"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dkj0g5xrx20ft" path="res://graphics/pokemon/houndstone/back.png" id="1_dnaqc"]
-[ext_resource type="Texture2D" uid="uid://cawc0qqbxxovh" path="res://graphics/pokemon/houndstone/back_shiny.png" id="2_1kxil"]
-[ext_resource type="AudioStream" uid="uid://dovxlb2onfhpb" path="res://sfx/se/cries/houndstone.wav" id="3_nq6cb"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tgtl2"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fp6xg"]
-[ext_resource type="Texture2D" uid="uid://c1jng0umrfofw" path="res://graphics/pokemon/houndstone/front.png" id="6_a7787"]
-[ext_resource type="Texture2D" uid="uid://dfobror51ilfj" path="res://graphics/pokemon/houndstone/front_shiny.png" id="7_kgbb7"]
-[ext_resource type="Texture2D" uid="uid://ck6by4snd4os5" path="res://graphics/pokemon/houndstone/icon.png" id="8_weuk4"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cmcmm"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_q3sry"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/houndstone/back.png" id="1_dnaqc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/houndstone/back_shiny.png" id="2_1kxil"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/houndstone.wav" id="3_nq6cb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tgtl2"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fp6xg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/houndstone/front.png" id="6_a7787"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/houndstone/front_shiny.png" id="7_kgbb7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/houndstone/icon.png" id="8_weuk4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_cmcmm"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_q3sry"]
 
 [sub_resource type="Resource" id="Resource_f0r1k"]
 script = ExtResource("9_cmcmm")
@@ -122,6 +122,8 @@ frontShiny = ExtResource("7_kgbb7")
 backNormal = ExtResource("1_dnaqc")
 backShiny = ExtResource("2_1kxil")
 icon = ExtResource("8_weuk4")
-frontPicYOffset = 5
+frontPicYOffset = -5
 backPicYOffset = 7
+enemyMonOffset = Vector2i(3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_cmcmm")]([SubResource("Resource_f0r1k"), SubResource("Resource_e2grp"), SubResource("Resource_o1t2c"), SubResource("Resource_8y8tb"), SubResource("Resource_md3e5"), SubResource("Resource_kpuxx"), SubResource("Resource_ytxww"), SubResource("Resource_eq481"), SubResource("Resource_5s7u3"), SubResource("Resource_ea4js"), SubResource("Resource_wpri7"), SubResource("Resource_4dx5t"), SubResource("Resource_bxncj"), SubResource("Resource_tkwfi"), SubResource("Resource_fqba2"), SubResource("Resource_54eo5")])

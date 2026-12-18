@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://biq48bcmkis1a"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://wyk6mrbre11w" path="res://graphics/pokemon/silcoon/back.png" id="1_a6bg8"]
-[ext_resource type="Texture2D" uid="uid://cnnpa3hi8omxk" path="res://graphics/pokemon/silcoon/back_shiny.png" id="2_ij6yr"]
-[ext_resource type="AudioStream" uid="uid://ti0mwn4cbf0n" path="res://sfx/se/cries/silcoon.wav" id="3_ffuqp"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_efyyb"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3kam5"]
-[ext_resource type="Texture2D" uid="uid://cdi87h6goas4l" path="res://graphics/pokemon/silcoon/front.png" id="6_wtpdi"]
-[ext_resource type="Texture2D" uid="uid://di0t0vx8pp5m1" path="res://graphics/pokemon/silcoon/front_shiny.png" id="7_rspcc"]
-[ext_resource type="Texture2D" uid="uid://biuejitmtlxk5" path="res://graphics/pokemon/silcoon/icon.png" id="8_yfd8i"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c6oqh"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qq7cc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silcoon/back.png" id="1_a6bg8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silcoon/back_shiny.png" id="2_ij6yr"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/silcoon.wav" id="3_ffuqp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_efyyb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_3kam5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silcoon/front.png" id="6_wtpdi"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silcoon/front_shiny.png" id="7_rspcc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silcoon/icon.png" id="8_yfd8i"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c6oqh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_qq7cc"]
 
 [sub_resource type="Resource" id="Resource_ufe3o"]
 script = ExtResource("4_efyyb")
@@ -59,6 +59,10 @@ frontShiny = ExtResource("7_rspcc")
 backNormal = ExtResource("1_a6bg8")
 backShiny = ExtResource("2_ij6yr")
 icon = ExtResource("8_yfd8i")
+frontPicYOffset = -13
+backPicYOffset = 13
 pokemonJumpType = 3
+enemyMonOffset = Vector2i(2, -2)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_c6oqh")]([SubResource("Resource_t1vmm"), SubResource("Resource_o384c")])
 evolutions = Array[ExtResource("4_efyyb")]([SubResource("Resource_ufe3o")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://fxa0i70i21k5"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dky7g1kfwluxg" path="res://graphics/pokemon/mimikyu/back.png" id="1_bcfx5"]
-[ext_resource type="Texture2D" uid="uid://lxs7jf6jrig4" path="res://graphics/pokemon/mimikyu/back_shiny.png" id="2_6mujs"]
-[ext_resource type="AudioStream" uid="uid://chrxms54nhjnm" path="res://sfx/se/cries/mimikyu.wav" id="3_mn243"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kvlc1"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0bor3"]
-[ext_resource type="Texture2D" uid="uid://d0cjvsfpbko4u" path="res://graphics/pokemon/mimikyu/front.png" id="6_0vivo"]
-[ext_resource type="Texture2D" uid="uid://dckil4int6irr" path="res://graphics/pokemon/mimikyu/front_shiny.png" id="7_iuqc6"]
-[ext_resource type="Texture2D" uid="uid://gbfkr1t4kxw4" path="res://graphics/pokemon/mimikyu/icon.png" id="8_6vll8"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gp1sq"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_21s14"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mimikyu/back.png" id="1_bcfx5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mimikyu/back_shiny.png" id="2_6mujs"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/mimikyu.wav" id="3_mn243"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kvlc1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0bor3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mimikyu/front.png" id="6_0vivo"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mimikyu/front_shiny.png" id="7_iuqc6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mimikyu/icon.png" id="8_6vll8"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gp1sq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_21s14"]
 
 [sub_resource type="Resource" id="Resource_kc8hg"]
 script = ExtResource("5_0bor3")
@@ -139,8 +139,9 @@ frontShiny = ExtResource("7_iuqc6")
 backNormal = ExtResource("1_bcfx5")
 backShiny = ExtResource("2_6mujs")
 icon = ExtResource("8_6vll8")
-frontPicYOffset = 12
+frontPicYOffset = -9
 backPicYOffset = 7
+enemyMonOffset = Vector2i(-3, 0)
 levelUpLearnset = Array[ExtResource("9_gp1sq")]([SubResource("Resource_mspqu"), SubResource("Resource_yeown"), SubResource("Resource_7lwhx"), SubResource("Resource_ijuxx"), SubResource("Resource_jhjbg"), SubResource("Resource_7wrmn"), SubResource("Resource_dsb4c"), SubResource("Resource_0ahyf"), SubResource("Resource_02qfi"), SubResource("Resource_et4kl"), SubResource("Resource_vujus"), SubResource("Resource_qsgqq"), SubResource("Resource_mxd83"), SubResource("Resource_ikusr"), SubResource("Resource_8fjul")])
 formSpeciesIDTable = Array[int]([778, 1206, 1481, 1523])
 formChangeTable = Array[ExtResource("5_0bor3")]([SubResource("Resource_kc8hg"), SubResource("Resource_kov3b"), SubResource("Resource_e6cxk"), SubResource("Resource_if3o6")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b6xc3xeqtn26t"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://yu1vbkeqfrtp" path="res://graphics/pokemon/drowzee/back.png" id="1_nfm3e"]
-[ext_resource type="Texture2D" uid="uid://c23vjf7e56x5f" path="res://graphics/pokemon/drowzee/back_shiny.png" id="2_6mh87"]
-[ext_resource type="AudioStream" uid="uid://bd5pnsghl12rb" path="res://sfx/se/cries/drowzee.wav" id="3_wjf7i"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yunxf"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fkgcp"]
-[ext_resource type="Texture2D" uid="uid://cc14aowcu1dtx" path="res://graphics/pokemon/drowzee/front.png" id="6_65glw"]
-[ext_resource type="Texture2D" uid="uid://cqornidgaf8ck" path="res://graphics/pokemon/drowzee/front_shiny.png" id="7_6c1h2"]
-[ext_resource type="Texture2D" uid="uid://vt07oj0oigye" path="res://graphics/pokemon/drowzee/icon.png" id="8_4ljqt"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hwnjx"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lif0d"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/drowzee/back.png" id="1_nfm3e"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/drowzee/back_shiny.png" id="2_6mh87"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/drowzee.wav" id="3_wjf7i"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_yunxf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_fkgcp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/drowzee/front.png" id="6_65glw"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/drowzee/front_shiny.png" id="7_6c1h2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/drowzee/icon.png" id="8_4ljqt"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hwnjx"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_lif0d"]
 
 [sub_resource type="Resource" id="Resource_e2gn4"]
 script = ExtResource("4_yunxf")
@@ -117,6 +117,8 @@ frontShiny = ExtResource("7_6c1h2")
 backNormal = ExtResource("1_nfm3e")
 backShiny = ExtResource("2_6mh87")
 icon = ExtResource("8_4ljqt")
-frontPicYOffset = 7
+frontPicYOffset = -4
+backPicYOffset = 9
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_hwnjx")]([SubResource("Resource_8g1xr"), SubResource("Resource_qf5yi"), SubResource("Resource_3715a"), SubResource("Resource_qyesa"), SubResource("Resource_gkk7g"), SubResource("Resource_hvmky"), SubResource("Resource_n86to"), SubResource("Resource_1laq0"), SubResource("Resource_m42lu"), SubResource("Resource_a43il"), SubResource("Resource_lyajq"), SubResource("Resource_xxpwr"), SubResource("Resource_e8u41"), SubResource("Resource_hc18l")])
 evolutions = Array[ExtResource("4_yunxf")]([SubResource("Resource_e2gn4")])

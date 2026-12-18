@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cwjgs7i1j8r8d"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dsh4pxr34if8n" path="res://graphics/pokemon/mightyena/back.png" id="1_lebib"]
-[ext_resource type="Texture2D" uid="uid://phjgm7aljnmo" path="res://graphics/pokemon/mightyena/back_shiny.png" id="2_t3mr1"]
-[ext_resource type="AudioStream" uid="uid://bp4gudtxmbupl" path="res://sfx/se/cries/mightyena.wav" id="3_wswwh"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cndrc"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b3dcf"]
-[ext_resource type="Texture2D" uid="uid://cs8feverudtx8" path="res://graphics/pokemon/mightyena/front.png" id="6_lmg28"]
-[ext_resource type="Texture2D" uid="uid://ducj5abmm8m08" path="res://graphics/pokemon/mightyena/front_shiny.png" id="7_1jo12"]
-[ext_resource type="Texture2D" uid="uid://demg0pl15bksq" path="res://graphics/pokemon/mightyena/icon.png" id="8_inhcx"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b06je"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_85gsr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mightyena/back.png" id="1_lebib"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mightyena/back_shiny.png" id="2_t3mr1"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/mightyena.wav" id="3_wswwh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cndrc"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_b3dcf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mightyena/front.png" id="6_lmg28"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mightyena/front_shiny.png" id="7_1jo12"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/mightyena/icon.png" id="8_inhcx"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b06je"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_85gsr"]
 
 [sub_resource type="Resource" id="Resource_i1rp5"]
 script = ExtResource("9_b06je")
@@ -136,4 +136,8 @@ frontShiny = ExtResource("7_1jo12")
 backNormal = ExtResource("1_lebib")
 backShiny = ExtResource("2_t3mr1")
 icon = ExtResource("8_inhcx")
+frontPicYOffset = -4
+backPicYOffset = 3
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_b06je")]([SubResource("Resource_i1rp5"), SubResource("Resource_6tf6p"), SubResource("Resource_1uugo"), SubResource("Resource_iyjjx"), SubResource("Resource_cnf0f"), SubResource("Resource_qehh2"), SubResource("Resource_ogy5y"), SubResource("Resource_4a61p"), SubResource("Resource_ofro3"), SubResource("Resource_qng81"), SubResource("Resource_n1hvl"), SubResource("Resource_07ro4"), SubResource("Resource_h261d"), SubResource("Resource_s1e60"), SubResource("Resource_cpmn8"), SubResource("Resource_qh2qc"), SubResource("Resource_6hrk3"), SubResource("Resource_m4kfk"), SubResource("Resource_wskq6"), SubResource("Resource_yk40l")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dfyboc7am20ur"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bbctu4mvgbore" path="res://graphics/pokemon/swellow/back.png" id="1_vqi8q"]
-[ext_resource type="Texture2D" uid="uid://bt56ys6xb4vp5" path="res://graphics/pokemon/swellow/back_shiny.png" id="2_lr2eu"]
-[ext_resource type="AudioStream" uid="uid://ofj1ul1qtab3" path="res://sfx/se/cries/swellow.wav" id="3_e125o"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_47lg6"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_660od"]
-[ext_resource type="Texture2D" uid="uid://bber7vdrts6uh" path="res://graphics/pokemon/swellow/front.png" id="6_sdf16"]
-[ext_resource type="Texture2D" uid="uid://65k4iw7c7o6s" path="res://graphics/pokemon/swellow/front_shiny.png" id="7_jjn0t"]
-[ext_resource type="Texture2D" uid="uid://dkibsx144jp8e" path="res://graphics/pokemon/swellow/icon.png" id="8_s5jno"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lvonk"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_rx5yh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/swellow/back.png" id="1_vqi8q"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/swellow/back_shiny.png" id="2_lr2eu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/swellow.wav" id="3_e125o"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_47lg6"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_660od"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/swellow/front.png" id="6_sdf16"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/swellow/front_shiny.png" id="7_jjn0t"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/swellow/icon.png" id="8_s5jno"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lvonk"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_rx5yh"]
 
 [sub_resource type="Resource" id="Resource_uqn85"]
 script = ExtResource("9_lvonk")
@@ -126,4 +126,8 @@ frontShiny = ExtResource("7_jjn0t")
 backNormal = ExtResource("1_vqi8q")
 backShiny = ExtResource("2_lr2eu")
 icon = ExtResource("8_s5jno")
+frontPicYOffset = -3
+backPicYOffset = 6
+enemyMonOffset = Vector2i(-6, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_lvonk")]([SubResource("Resource_uqn85"), SubResource("Resource_hm1fe"), SubResource("Resource_kx5hr"), SubResource("Resource_xo6ix"), SubResource("Resource_fp4jc"), SubResource("Resource_6u4t2"), SubResource("Resource_2mnr5"), SubResource("Resource_6hfhp"), SubResource("Resource_b6glh"), SubResource("Resource_m3crm"), SubResource("Resource_tdaeu"), SubResource("Resource_iogw1"), SubResource("Resource_6dp1e"), SubResource("Resource_87dl8"), SubResource("Resource_ir11f"), SubResource("Resource_p18qo"), SubResource("Resource_wdomt"), SubResource("Resource_7e0tm")])

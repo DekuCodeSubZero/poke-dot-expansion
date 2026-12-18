@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c8q6ir5c588c1"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://kcfhcbjojo4m" path="res://graphics/pokemon/ogerpon/wellspring_tera/back.png" id="1_cx4id"]
-[ext_resource type="Texture2D" uid="uid://btrcakpkcs35x" path="res://graphics/pokemon/ogerpon/wellspring_tera/back_shiny.png" id="2_7c2ng"]
-[ext_resource type="AudioStream" uid="uid://3uaqacqajj4w" path="res://sfx/se/cries/ogerpon.wav" id="3_5u8n4"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7kqbf"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2e8ll"]
-[ext_resource type="Texture2D" uid="uid://b3ldmkncerijj" path="res://graphics/pokemon/ogerpon/wellspring_tera/front.png" id="6_bxff6"]
-[ext_resource type="Texture2D" uid="uid://drfrtc1jgbljy" path="res://graphics/pokemon/ogerpon/wellspring_tera/front_shiny.png" id="7_f3rrb"]
-[ext_resource type="Texture2D" uid="uid://bpludps61ifch" path="res://graphics/pokemon/ogerpon/wellspring_tera/icon.png" id="8_7c2ng"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_yautu"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="9_4hgcc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/wellspring_tera/back.png" id="1_cx4id"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/wellspring_tera/back_shiny.png" id="2_7c2ng"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/ogerpon.wav" id="3_5u8n4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7kqbf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_2e8ll"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/wellspring_tera/front.png" id="6_bxff6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/wellspring_tera/front_shiny.png" id="7_f3rrb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/wellspring_tera/icon.png" id="8_7c2ng"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_yautu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="9_4hgcc"]
 
 [sub_resource type="Resource" id="Resource_mfefq"]
 script = ExtResource("5_2e8ll")
@@ -164,6 +164,9 @@ frontShiny = ExtResource("7_f3rrb")
 backNormal = ExtResource("1_cx4id")
 backShiny = ExtResource("2_7c2ng")
 icon = ExtResource("8_7c2ng")
+frontPicYOffset = 3
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("8_yautu")]([SubResource("Resource_ncesm"), SubResource("Resource_m1llb"), SubResource("Resource_dwm2t"), SubResource("Resource_u00xq"), SubResource("Resource_w3m2t"), SubResource("Resource_asaw8"), SubResource("Resource_ir5of"), SubResource("Resource_r82vt"), SubResource("Resource_1vpqb"), SubResource("Resource_dwgtu"), SubResource("Resource_yuu5o"), SubResource("Resource_vme4c"), SubResource("Resource_ih7gb"), SubResource("Resource_61ltt"), SubResource("Resource_r6j18"), SubResource("Resource_mye8u"), SubResource("Resource_4064m"), SubResource("Resource_t2cs5"), SubResource("Resource_160jr")])
 formSpeciesIDTable = Array[int]([1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423])
 formChangeTable = Array[ExtResource("5_2e8ll")]([SubResource("Resource_mfefq"), SubResource("Resource_0o1v1"), SubResource("Resource_y36ej"), SubResource("Resource_ut6f4"), SubResource("Resource_7sgq5"), SubResource("Resource_eu087")])

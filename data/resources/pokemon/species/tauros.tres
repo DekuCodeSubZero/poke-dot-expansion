@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cawren768bmai"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bmusuibafe214" path="res://graphics/pokemon/tauros/back.png" id="1_uqggf"]
-[ext_resource type="Texture2D" uid="uid://ci3p268hmdxl2" path="res://graphics/pokemon/tauros/back_shiny.png" id="2_jy4ub"]
-[ext_resource type="AudioStream" uid="uid://cw4u68tx35vqi" path="res://sfx/se/cries/tauros.wav" id="3_c4v3q"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n86jy"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_efiul"]
-[ext_resource type="Texture2D" uid="uid://c02epxoybq1qi" path="res://graphics/pokemon/tauros/front.png" id="6_501xc"]
-[ext_resource type="Texture2D" uid="uid://d3ap5bg3042aq" path="res://graphics/pokemon/tauros/front_shiny.png" id="7_5p36p"]
-[ext_resource type="Texture2D" uid="uid://bix0wgqy372hg" path="res://graphics/pokemon/tauros/icon.png" id="8_ab62p"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f8ddb"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_npiax"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tauros/back.png" id="1_uqggf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tauros/back_shiny.png" id="2_jy4ub"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/tauros.wav" id="3_c4v3q"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n86jy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_efiul"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tauros/front.png" id="6_501xc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tauros/front_shiny.png" id="7_5p36p"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tauros/icon.png" id="8_ab62p"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_f8ddb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_npiax"]
 
 [sub_resource type="Resource" id="Resource_e4chs"]
 script = ExtResource("9_f8ddb")
@@ -111,6 +111,8 @@ frontShiny = ExtResource("7_5p36p")
 backNormal = ExtResource("1_uqggf")
 backShiny = ExtResource("2_jy4ub")
 icon = ExtResource("8_ab62p")
+frontPicYOffset = -4
 backPicYOffset = 13
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_f8ddb")]([SubResource("Resource_e4chs"), SubResource("Resource_tbr8b"), SubResource("Resource_r6ask"), SubResource("Resource_qsra6"), SubResource("Resource_cj51v"), SubResource("Resource_or88x"), SubResource("Resource_6hk3q"), SubResource("Resource_pr6oc"), SubResource("Resource_ojl0a"), SubResource("Resource_05tox"), SubResource("Resource_yr1vx"), SubResource("Resource_o5b5x"), SubResource("Resource_8gryp"), SubResource("Resource_wbo32")])
 formSpeciesIDTable = Array[int]([128, 1402, 1403, 1404])

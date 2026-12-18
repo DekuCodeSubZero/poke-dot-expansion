@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsymdohova5gb"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cqx7vr4w116o1" path="res://graphics/pokemon/pichu/back.png" id="1_nsg4w"]
-[ext_resource type="Texture2D" uid="uid://drtmsnkljpv2a" path="res://graphics/pokemon/pichu/back_shiny.png" id="2_mddfu"]
-[ext_resource type="AudioStream" uid="uid://doeb817l3x5xf" path="res://sfx/se/cries/pichu.wav" id="3_g3bla"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e5pec"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_51mom"]
-[ext_resource type="Texture2D" uid="uid://e6rhqwk4ooxb" path="res://graphics/pokemon/pichu/front.png" id="6_hky8g"]
-[ext_resource type="Texture2D" uid="uid://bmarg8iwpmfot" path="res://graphics/pokemon/pichu/front_shiny.png" id="7_itvvd"]
-[ext_resource type="Texture2D" uid="uid://kvdnbl2fcc5o" path="res://graphics/pokemon/pichu/icon.png" id="8_mnf2g"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e8u80"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_gkey7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pichu/back.png" id="1_nsg4w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pichu/back_shiny.png" id="2_mddfu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/pichu.wav" id="3_g3bla"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_e5pec"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_51mom"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pichu/front.png" id="6_hky8g"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pichu/front_shiny.png" id="7_itvvd"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pichu/icon.png" id="8_mnf2g"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e8u80"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_gkey7"]
 
 [sub_resource type="Resource" id="Resource_b0g3u"]
 script = ExtResource("4_e5pec")
@@ -82,6 +82,8 @@ frontShiny = ExtResource("7_itvvd")
 backNormal = ExtResource("1_nsg4w")
 backShiny = ExtResource("2_mddfu")
 icon = ExtResource("8_mnf2g")
+frontPicYOffset = -11
+backPicYOffset = 8
 pokemonJumpType = 1
 levelUpLearnset = Array[ExtResource("9_e8u80")]([SubResource("Resource_212mh"), SubResource("Resource_7usan"), SubResource("Resource_xgqrq"), SubResource("Resource_buc7d"), SubResource("Resource_fouq5"), SubResource("Resource_fvaf5"), SubResource("Resource_vjyuu")])
 evolutions = Array[ExtResource("4_e5pec")]([SubResource("Resource_b0g3u")])

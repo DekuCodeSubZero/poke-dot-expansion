@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1p65fgugcuvl"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bgfqjpgrx2y2y" path="res://graphics/pokemon/zeraora/mega/back.png" id="1_i1ugt"]
-[ext_resource type="Texture2D" uid="uid://eldd8xyvpe5o" path="res://graphics/pokemon/zeraora/mega/back_shiny.png" id="2_yces1"]
-[ext_resource type="AudioStream" uid="uid://melcb8hbhk6f" path="res://sfx/se/cries/zeraora_mega.wav" id="3_abfe0"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_easaq"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y0i3r"]
-[ext_resource type="Texture2D" uid="uid://cm0qeqhe6p1f6" path="res://graphics/pokemon/zeraora/mega/front.png" id="6_x6rl0"]
-[ext_resource type="Texture2D" uid="uid://7v2ytf2u684y" path="res://graphics/pokemon/zeraora/mega/front_shiny.png" id="7_joq8f"]
-[ext_resource type="Texture2D" uid="uid://e5amadb14cr4" path="res://graphics/pokemon/zeraora/mega/icon.png" id="8_y2jg1"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3goks"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m5wn0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zeraora/mega/back.png" id="1_i1ugt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zeraora/mega/back_shiny.png" id="2_yces1"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/zeraora_mega.wav" id="3_abfe0"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_easaq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_y0i3r"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zeraora/mega/front.png" id="6_x6rl0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zeraora/mega/front_shiny.png" id="7_joq8f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/zeraora/mega/icon.png" id="8_y2jg1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3goks"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_m5wn0"]
 
 [sub_resource type="Resource" id="Resource_rxrsp"]
 script = ExtResource("5_y0i3r")
@@ -145,7 +145,10 @@ frontShiny = ExtResource("7_joq8f")
 backNormal = ExtResource("1_i1ugt")
 backShiny = ExtResource("2_yces1")
 icon = ExtResource("8_y2jg1")
+frontPicYOffset = 1
 backPicYOffset = 9
+enemyMonOffset = Vector2i(-5, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_3goks")]([SubResource("Resource_u3mbr"), SubResource("Resource_dgvbi"), SubResource("Resource_b40jo"), SubResource("Resource_2tghp"), SubResource("Resource_rqcj6"), SubResource("Resource_kqn4e"), SubResource("Resource_syw37"), SubResource("Resource_flwa5"), SubResource("Resource_sxhoh"), SubResource("Resource_xft24"), SubResource("Resource_7ed00"), SubResource("Resource_av5ua"), SubResource("Resource_lha44"), SubResource("Resource_8mudv"), SubResource("Resource_sv6av"), SubResource("Resource_4bakb"), SubResource("Resource_avvs2"), SubResource("Resource_ddb80")])
 formSpeciesIDTable = Array[int]([807, 1552])
 formChangeTable = Array[ExtResource("5_y0i3r")]([SubResource("Resource_rxrsp"), SubResource("Resource_wa3mx"), SubResource("Resource_l0nq8")])

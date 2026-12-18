@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bfsw4h2lbhpwg"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://b6ixqvuwgfp63" path="res://graphics/pokemon/lucario/mega_z/back.png" id="1_7tx8c"]
-[ext_resource type="Texture2D" uid="uid://yyefpkanxi4g" path="res://graphics/pokemon/lucario/mega_z/back_shiny.png" id="2_e7g34"]
-[ext_resource type="AudioStream" uid="uid://bug3bnwioiv6l" path="res://sfx/se/cries/lucario_mega_z.wav" id="3_ddp17"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4u8a8"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bura3"]
-[ext_resource type="Texture2D" uid="uid://dk7nlcwuaxluk" path="res://graphics/pokemon/lucario/mega_z/front.png" id="6_httkj"]
-[ext_resource type="Texture2D" uid="uid://g3r538oismp6" path="res://graphics/pokemon/lucario/mega_z/front_shiny.png" id="7_m8q2g"]
-[ext_resource type="Texture2D" uid="uid://ctcoxiaj2wv7" path="res://graphics/pokemon/lucario/mega_z/icon.png" id="8_84guv"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hpo2n"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bohcg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lucario/mega_z/back.png" id="1_7tx8c"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lucario/mega_z/back_shiny.png" id="2_e7g34"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/lucario_mega_z.wav" id="3_ddp17"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4u8a8"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bura3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lucario/mega_z/front.png" id="6_httkj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lucario/mega_z/front_shiny.png" id="7_m8q2g"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lucario/mega_z/icon.png" id="8_84guv"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_hpo2n"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_bohcg"]
 
 [sub_resource type="Resource" id="Resource_0s6nl"]
 script = ExtResource("5_bura3")
@@ -184,6 +184,9 @@ frontShiny = ExtResource("7_m8q2g")
 backNormal = ExtResource("1_7tx8c")
 backShiny = ExtResource("2_e7g34")
 icon = ExtResource("8_84guv")
+frontPicYOffset = 3
+enemyMonOffset = Vector2i(-4, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_hpo2n")]([SubResource("Resource_rvt68"), SubResource("Resource_8mvsn"), SubResource("Resource_ao2rr"), SubResource("Resource_3n2su"), SubResource("Resource_d2wkp"), SubResource("Resource_6jglh"), SubResource("Resource_cb04n"), SubResource("Resource_2t7bs"), SubResource("Resource_fgx7a"), SubResource("Resource_5birf"), SubResource("Resource_wwx43"), SubResource("Resource_v6bj1"), SubResource("Resource_c0gc8"), SubResource("Resource_04ob2"), SubResource("Resource_km1ce"), SubResource("Resource_ljqdp"), SubResource("Resource_qbv4w"), SubResource("Resource_tk5iu"), SubResource("Resource_2fas5"), SubResource("Resource_1jqrq"), SubResource("Resource_q5p58"), SubResource("Resource_6vcyj"), SubResource("Resource_wxerd"), SubResource("Resource_1es3a"), SubResource("Resource_2j7dj"), SubResource("Resource_6gdoi")])
 formSpeciesIDTable = Array[int]([448, 948, 1559])
 formChangeTable = Array[ExtResource("5_bura3")]([SubResource("Resource_0s6nl"), SubResource("Resource_5bqlc"), SubResource("Resource_2g1yx"), SubResource("Resource_wpsye")])

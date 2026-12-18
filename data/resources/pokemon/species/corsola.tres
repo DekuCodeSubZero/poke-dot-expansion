@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bl0k1pfrop4na"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dte8fx48wbbpy" path="res://graphics/pokemon/corsola/back.png" id="1_dsg1e"]
-[ext_resource type="Texture2D" uid="uid://wsqcwdx5g1sm" path="res://graphics/pokemon/corsola/back_shiny.png" id="2_w6stq"]
-[ext_resource type="AudioStream" uid="uid://53i5av0ffkr2" path="res://sfx/se/cries/corsola.wav" id="3_tl6y2"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mk4pu"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rm1uh"]
-[ext_resource type="Texture2D" uid="uid://brtw4a1msicq2" path="res://graphics/pokemon/corsola/front.png" id="6_x56wx"]
-[ext_resource type="Texture2D" uid="uid://bgcc5yvtbg4qy" path="res://graphics/pokemon/corsola/front_shiny.png" id="7_6gf3w"]
-[ext_resource type="Texture2D" uid="uid://dq4ylgwvo55ub" path="res://graphics/pokemon/corsola/icon.png" id="8_oqvps"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_udqvh"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_14qon"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/corsola/back.png" id="1_dsg1e"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/corsola/back_shiny.png" id="2_w6stq"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/corsola.wav" id="3_tl6y2"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_mk4pu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rm1uh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/corsola/front.png" id="6_x56wx"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/corsola/front_shiny.png" id="7_6gf3w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/corsola/icon.png" id="8_oqvps"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_udqvh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_14qon"]
 
 [sub_resource type="Resource" id="Resource_5yp8r"]
 script = ExtResource("9_udqvh")
@@ -107,6 +107,8 @@ frontShiny = ExtResource("7_6gf3w")
 backNormal = ExtResource("1_dsg1e")
 backShiny = ExtResource("2_w6stq")
 icon = ExtResource("8_oqvps")
-frontPicYOffset = 12
+frontPicYOffset = -10
+backPicYOffset = 8
+enemyMonOffset = Vector2i(-2, -1)
 levelUpLearnset = Array[ExtResource("9_udqvh")]([SubResource("Resource_5yp8r"), SubResource("Resource_kqids"), SubResource("Resource_ngyom"), SubResource("Resource_tw2mq"), SubResource("Resource_ohepe"), SubResource("Resource_7gp7i"), SubResource("Resource_ek7bb"), SubResource("Resource_674ox"), SubResource("Resource_bw2l4"), SubResource("Resource_4w3sn"), SubResource("Resource_0qmpt"), SubResource("Resource_7eqns"), SubResource("Resource_1mn4t")])
 formSpeciesIDTable = Array[int]([222, 986])

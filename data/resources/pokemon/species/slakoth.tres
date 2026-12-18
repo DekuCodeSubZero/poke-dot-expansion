@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://u8hq0ucwdvsf"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://d3olwyxpf8s2s" path="res://graphics/pokemon/slakoth/back.png" id="1_swr0v"]
-[ext_resource type="Texture2D" uid="uid://druo1o7o3cnou" path="res://graphics/pokemon/slakoth/back_shiny.png" id="2_q2dv2"]
-[ext_resource type="AudioStream" uid="uid://dp5xc7jqv8esi" path="res://sfx/se/cries/slakoth.wav" id="3_tmkfo"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q1udf"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s2bm0"]
-[ext_resource type="Texture2D" uid="uid://cnjj4dx67v10t" path="res://graphics/pokemon/slakoth/front.png" id="6_b8d70"]
-[ext_resource type="Texture2D" uid="uid://bw4tk1tym1ec4" path="res://graphics/pokemon/slakoth/front_shiny.png" id="7_ibsxa"]
-[ext_resource type="Texture2D" uid="uid://bgl6kfi7fw2cp" path="res://graphics/pokemon/slakoth/icon.png" id="8_5235i"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wvpof"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wxtrj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/slakoth/back.png" id="1_swr0v"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/slakoth/back_shiny.png" id="2_q2dv2"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/slakoth.wav" id="3_tmkfo"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q1udf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s2bm0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/slakoth/front.png" id="6_b8d70"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/slakoth/front_shiny.png" id="7_ibsxa"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/slakoth/icon.png" id="8_5235i"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_wvpof"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_wxtrj"]
 
 [sub_resource type="Resource" id="Resource_kspmg"]
 script = ExtResource("4_q1udf")
@@ -102,5 +102,9 @@ frontShiny = ExtResource("7_ibsxa")
 backNormal = ExtResource("1_swr0v")
 backShiny = ExtResource("2_q2dv2")
 icon = ExtResource("8_5235i")
+frontPicYOffset = -12
+backPicYOffset = 12
+enemyMonOffset = Vector2i(-2, -1)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_wvpof")]([SubResource("Resource_vjyio"), SubResource("Resource_xabca"), SubResource("Resource_wwxxv"), SubResource("Resource_nmyui"), SubResource("Resource_81p0s"), SubResource("Resource_0padu"), SubResource("Resource_lt0dp"), SubResource("Resource_tscq5"), SubResource("Resource_lxfus"), SubResource("Resource_xq1ty"), SubResource("Resource_gnrcc")])
 evolutions = Array[ExtResource("4_q1udf")]([SubResource("Resource_kspmg")])

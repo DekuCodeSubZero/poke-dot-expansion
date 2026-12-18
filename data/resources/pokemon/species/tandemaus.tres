@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://ddgdicge7nk32"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cbqjnlioqfofa" path="res://graphics/pokemon/tandemaus/back.png" id="1_hkapa"]
-[ext_resource type="Texture2D" uid="uid://bqoyxljmcokt0" path="res://graphics/pokemon/tandemaus/back_shiny.png" id="2_wrea7"]
-[ext_resource type="AudioStream" uid="uid://binvyewayymbl" path="res://sfx/se/cries/tandemaus.wav" id="3_flyai"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w2hyh"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a5y8h"]
-[ext_resource type="Texture2D" uid="uid://c04te628tqyuh" path="res://graphics/pokemon/tandemaus/front.png" id="6_xvmid"]
-[ext_resource type="Texture2D" uid="uid://bg3nwy4pc4pfu" path="res://graphics/pokemon/tandemaus/front_shiny.png" id="7_i87qr"]
-[ext_resource type="Texture2D" uid="uid://dbdo4pwox70o1" path="res://graphics/pokemon/tandemaus/icon.png" id="8_3px4y"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vg65"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_af3v8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tandemaus/back.png" id="1_hkapa"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tandemaus/back_shiny.png" id="2_wrea7"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/tandemaus.wav" id="3_flyai"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_w2hyh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_a5y8h"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tandemaus/front.png" id="6_xvmid"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tandemaus/front_shiny.png" id="7_i87qr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tandemaus/icon.png" id="8_3px4y"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8vg65"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_af3v8"]
 
 [sub_resource type="Resource" id="Resource_62wl7"]
 script = ExtResource("4_w2hyh")
@@ -125,8 +125,9 @@ frontShiny = ExtResource("7_i87qr")
 backNormal = ExtResource("1_hkapa")
 backShiny = ExtResource("2_wrea7")
 icon = ExtResource("8_3px4y")
-frontPicYOffset = 15
+frontPicYOffset = -12
 backPicYOffset = 15
 pokemonJumpType = 2
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_8vg65")]([SubResource("Resource_db1oh"), SubResource("Resource_as82x"), SubResource("Resource_lot8i"), SubResource("Resource_jnqyh"), SubResource("Resource_odbn0"), SubResource("Resource_jrmc2"), SubResource("Resource_ib844"), SubResource("Resource_bxdjc"), SubResource("Resource_55n5t"), SubResource("Resource_cnp4g"), SubResource("Resource_x71yi"), SubResource("Resource_kvl5u"), SubResource("Resource_qryuk"), SubResource("Resource_5cm4o")])
 evolutions = Array[ExtResource("4_w2hyh")]([SubResource("Resource_62wl7"), SubResource("Resource_sg547")])

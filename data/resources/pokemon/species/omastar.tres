@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmo2ajo0mv8ot"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://fjg356b48q2r" path="res://graphics/pokemon/omastar/back.png" id="1_cjh2f"]
-[ext_resource type="Texture2D" uid="uid://ceauxrs5lw04x" path="res://graphics/pokemon/omastar/back_shiny.png" id="2_n3eaa"]
-[ext_resource type="AudioStream" uid="uid://c7p0lb4i4tfqs" path="res://sfx/se/cries/omastar.wav" id="3_d5472"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kn38t"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0fr6l"]
-[ext_resource type="Texture2D" uid="uid://bkmr0m227rcqe" path="res://graphics/pokemon/omastar/front.png" id="6_j208b"]
-[ext_resource type="Texture2D" uid="uid://dxf42guq1jlbr" path="res://graphics/pokemon/omastar/front_shiny.png" id="7_smk1e"]
-[ext_resource type="Texture2D" uid="uid://cfc6gtw576u6m" path="res://graphics/pokemon/omastar/icon.png" id="8_72u1a"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fygrd"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8mixf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/omastar/back.png" id="1_cjh2f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/omastar/back_shiny.png" id="2_n3eaa"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/omastar.wav" id="3_d5472"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_kn38t"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0fr6l"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/omastar/front.png" id="6_j208b"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/omastar/front_shiny.png" id="7_smk1e"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/omastar/icon.png" id="8_72u1a"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fygrd"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_8mixf"]
 
 [sub_resource type="Resource" id="Resource_83big"]
 script = ExtResource("9_fygrd")
@@ -118,4 +118,8 @@ frontShiny = ExtResource("7_smk1e")
 backNormal = ExtResource("1_cjh2f")
 backShiny = ExtResource("2_n3eaa")
 icon = ExtResource("8_72u1a")
+frontPicYOffset = -7
+backPicYOffset = 7
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_fygrd")]([SubResource("Resource_83big"), SubResource("Resource_btyr3"), SubResource("Resource_r5dax"), SubResource("Resource_j2g81"), SubResource("Resource_4ri0h"), SubResource("Resource_f67ra"), SubResource("Resource_5wicj"), SubResource("Resource_pbqn1"), SubResource("Resource_bpidp"), SubResource("Resource_rywby"), SubResource("Resource_rggkw"), SubResource("Resource_k1axj"), SubResource("Resource_vmroh"), SubResource("Resource_bm6iv"), SubResource("Resource_fpj6p"), SubResource("Resource_kk6gy")])

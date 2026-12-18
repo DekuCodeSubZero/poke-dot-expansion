@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://blkdokyuigj6r"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bx0167gkdtfu7" path="res://graphics/pokemon/tangela/back.png" id="1_k0xvv"]
-[ext_resource type="Texture2D" uid="uid://ltxyinek8xrl" path="res://graphics/pokemon/tangela/back_shiny.png" id="2_l4jq8"]
-[ext_resource type="AudioStream" uid="uid://didr0vfdwiph4" path="res://sfx/se/cries/tangela.wav" id="3_j1n6n"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vltkb"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qvpfh"]
-[ext_resource type="Texture2D" uid="uid://c0w0vdvv67w46" path="res://graphics/pokemon/tangela/front.png" id="6_tuqmg"]
-[ext_resource type="Texture2D" uid="uid://bnpog0ulvrkc8" path="res://graphics/pokemon/tangela/front_shiny.png" id="7_atagl"]
-[ext_resource type="Texture2D" uid="uid://cx4s0aqr0708u" path="res://graphics/pokemon/tangela/icon.png" id="8_1evlj"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_snca3"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3hbwx"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tangela/back.png" id="1_k0xvv"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tangela/back_shiny.png" id="2_l4jq8"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/tangela.wav" id="3_j1n6n"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_vltkb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qvpfh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tangela/front.png" id="6_tuqmg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tangela/front_shiny.png" id="7_atagl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/tangela/icon.png" id="8_1evlj"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_snca3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_3hbwx"]
 
 [sub_resource type="Resource" id="Resource_32wyq"]
 script = ExtResource("4_vltkb")
@@ -126,5 +126,9 @@ frontShiny = ExtResource("7_atagl")
 backNormal = ExtResource("1_k0xvv")
 backShiny = ExtResource("2_l4jq8")
 icon = ExtResource("8_1evlj")
+frontPicYOffset = -9
+backPicYOffset = 12
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_snca3")]([SubResource("Resource_mtexe"), SubResource("Resource_42dhq"), SubResource("Resource_45v8p"), SubResource("Resource_fe057"), SubResource("Resource_ppc57"), SubResource("Resource_pasm4"), SubResource("Resource_3pkvc"), SubResource("Resource_1ubmd"), SubResource("Resource_77swj"), SubResource("Resource_nanj5"), SubResource("Resource_s8u6x"), SubResource("Resource_cafhx"), SubResource("Resource_f67gi"), SubResource("Resource_x7rjh"), SubResource("Resource_sv42m"), SubResource("Resource_qt76y")])
 evolutions = Array[ExtResource("4_vltkb")]([SubResource("Resource_32wyq")])

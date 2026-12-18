@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dumthf2ii02p4"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://b2xgx6y4tc7bd" path="res://graphics/pokemon/arboliva/back.png" id="1_vqtd7"]
-[ext_resource type="Texture2D" uid="uid://cklvauloisinv" path="res://graphics/pokemon/arboliva/back_shiny.png" id="2_6butu"]
-[ext_resource type="AudioStream" uid="uid://dgapaeiqh6pln" path="res://sfx/se/cries/arboliva.wav" id="3_77ais"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3id1f"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xqbkp"]
-[ext_resource type="Texture2D" uid="uid://bkx8dwm2olrpy" path="res://graphics/pokemon/arboliva/front.png" id="6_xaeyf"]
-[ext_resource type="Texture2D" uid="uid://b44lxm0rg31tp" path="res://graphics/pokemon/arboliva/front_shiny.png" id="7_6ecls"]
-[ext_resource type="Texture2D" uid="uid://dusm5fbd2sm10" path="res://graphics/pokemon/arboliva/icon.png" id="8_yogv8"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h5fnb"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7bxgn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arboliva/back.png" id="1_vqtd7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arboliva/back_shiny.png" id="2_6butu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/arboliva.wav" id="3_77ais"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3id1f"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xqbkp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arboliva/front.png" id="6_xaeyf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arboliva/front_shiny.png" id="7_6ecls"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arboliva/icon.png" id="8_yogv8"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_h5fnb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_7bxgn"]
 
 [sub_resource type="Resource" id="Resource_hhxuw"]
 script = ExtResource("9_h5fnb")
@@ -125,5 +125,8 @@ frontShiny = ExtResource("7_6ecls")
 backNormal = ExtResource("1_vqtd7")
 backShiny = ExtResource("2_6butu")
 icon = ExtResource("8_yogv8")
+frontPicYOffset = 2
 backPicYOffset = 2
+enemyMonOffset = Vector2i(1, 1)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_h5fnb")]([SubResource("Resource_hhxuw"), SubResource("Resource_c28n0"), SubResource("Resource_j7mec"), SubResource("Resource_5kulb"), SubResource("Resource_0lk0b"), SubResource("Resource_nex2s"), SubResource("Resource_b8o0i"), SubResource("Resource_xm3w6"), SubResource("Resource_eeqde"), SubResource("Resource_u5c0l"), SubResource("Resource_qshsp"), SubResource("Resource_wjunx"), SubResource("Resource_taw6m"), SubResource("Resource_70bjr"), SubResource("Resource_kqpg2"), SubResource("Resource_fiqng"), SubResource("Resource_8rf48")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bua51uwkxhia8"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bbdikg224go2a" path="res://graphics/pokemon/ponyta/back.png" id="1_4bah2"]
-[ext_resource type="Texture2D" uid="uid://bpwbmx5mtbh05" path="res://graphics/pokemon/ponyta/back_shiny.png" id="2_vgcjw"]
-[ext_resource type="AudioStream" uid="uid://cfu4ttvwo05r0" path="res://sfx/se/cries/ponyta.wav" id="3_w8ydm"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ffo4q"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_srfx3"]
-[ext_resource type="Texture2D" uid="uid://cm6kbf7qw8y8u" path="res://graphics/pokemon/ponyta/front.png" id="6_fqs0j"]
-[ext_resource type="Texture2D" uid="uid://b4s0fxkoyu3um" path="res://graphics/pokemon/ponyta/front_shiny.png" id="7_lwdrp"]
-[ext_resource type="Texture2D" uid="uid://3turdrrqqtgb" path="res://graphics/pokemon/ponyta/icon.png" id="8_44yxa"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e3ca7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lafn6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ponyta/back.png" id="1_4bah2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ponyta/back_shiny.png" id="2_vgcjw"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/ponyta.wav" id="3_w8ydm"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ffo4q"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_srfx3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ponyta/front.png" id="6_fqs0j"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ponyta/front_shiny.png" id="7_lwdrp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ponyta/icon.png" id="8_44yxa"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_e3ca7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_lafn6"]
 
 [sub_resource type="Resource" id="Resource_3lcxx"]
 script = ExtResource("4_ffo4q")
@@ -113,6 +113,9 @@ frontShiny = ExtResource("7_lwdrp")
 backNormal = ExtResource("1_4bah2")
 backShiny = ExtResource("2_vgcjw")
 icon = ExtResource("8_44yxa")
+frontPicYOffset = -4
+backPicYOffset = 4
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_e3ca7")]([SubResource("Resource_ceeoa"), SubResource("Resource_5igmk"), SubResource("Resource_n1nvk"), SubResource("Resource_mg77u"), SubResource("Resource_gh4el"), SubResource("Resource_33cir"), SubResource("Resource_gyor5"), SubResource("Resource_muyb4"), SubResource("Resource_n5jud"), SubResource("Resource_golls"), SubResource("Resource_re7w4"), SubResource("Resource_yykfh"), SubResource("Resource_8pb0w")])
 evolutions = Array[ExtResource("4_ffo4q")]([SubResource("Resource_3lcxx")])
 formSpeciesIDTable = Array[int]([77, 975])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b3kxnrqhsytht"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://g3m0phon3dkr" path="res://graphics/pokemon/clodsire/back.png" id="1_vpsb6"]
-[ext_resource type="Texture2D" uid="uid://e1h3osr567ve" path="res://graphics/pokemon/clodsire/back_shiny.png" id="2_aiath"]
-[ext_resource type="AudioStream" uid="uid://d0h4r432j4dsc" path="res://sfx/se/cries/clodsire.wav" id="3_sfxli"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qel5x"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5w6g3"]
-[ext_resource type="Texture2D" uid="uid://v8ueyruu37v5" path="res://graphics/pokemon/clodsire/front.png" id="6_n60sc"]
-[ext_resource type="Texture2D" uid="uid://clvfufu6j5obo" path="res://graphics/pokemon/clodsire/front_shiny.png" id="7_21evb"]
-[ext_resource type="Texture2D" uid="uid://cvoqu7lgx4f7n" path="res://graphics/pokemon/clodsire/icon.png" id="8_hv6uf"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nxea7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b85ax"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/clodsire/back.png" id="1_vpsb6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/clodsire/back_shiny.png" id="2_aiath"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/clodsire.wav" id="3_sfxli"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qel5x"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5w6g3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/clodsire/front.png" id="6_n60sc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/clodsire/front_shiny.png" id="7_21evb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/clodsire/icon.png" id="8_hv6uf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_nxea7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_b85ax"]
 
 [sub_resource type="Resource" id="Resource_nfiu1"]
 script = ExtResource("9_nxea7")
@@ -108,6 +108,8 @@ frontShiny = ExtResource("7_21evb")
 backNormal = ExtResource("1_vpsb6")
 backShiny = ExtResource("2_aiath")
 icon = ExtResource("8_hv6uf")
-frontPicYOffset = 8
+frontPicYOffset = -8
 backPicYOffset = 15
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_nxea7")]([SubResource("Resource_nfiu1"), SubResource("Resource_ljxkp"), SubResource("Resource_pslps"), SubResource("Resource_tqj1f"), SubResource("Resource_rd85f"), SubResource("Resource_yewn7"), SubResource("Resource_m3ymu"), SubResource("Resource_hewul"), SubResource("Resource_cefee"), SubResource("Resource_434ap"), SubResource("Resource_bnvqv"), SubResource("Resource_mgi67"), SubResource("Resource_fof5v")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bmg8a13mpje0b"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://1yu45boyr6w3" path="res://graphics/pokemon/hatterene/gmax/back.png" id="1_1mg8b"]
-[ext_resource type="Texture2D" uid="uid://cbqp27qee1sxg" path="res://graphics/pokemon/hatterene/gmax/back_shiny.png" id="2_0fubb"]
-[ext_resource type="AudioStream" uid="uid://bavs0nls0gdko" path="res://sfx/se/cries/hatterene.wav" id="3_wdyji"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2oe7r"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sm643"]
-[ext_resource type="Texture2D" uid="uid://bwurabyc8uyb" path="res://graphics/pokemon/hatterene/gmax/front.png" id="6_mysdr"]
-[ext_resource type="Texture2D" uid="uid://cacdxahg4hpc8" path="res://graphics/pokemon/hatterene/gmax/front_shiny.png" id="7_s58yb"]
-[ext_resource type="Texture2D" uid="uid://172w5r4yapl3" path="res://graphics/pokemon/hatterene/gmax/icon.png" id="8_17540"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dgfw3"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pd3q3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hatterene/gmax/back.png" id="1_1mg8b"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hatterene/gmax/back_shiny.png" id="2_0fubb"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/hatterene.wav" id="3_wdyji"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_2oe7r"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sm643"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hatterene/gmax/front.png" id="6_mysdr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hatterene/gmax/front_shiny.png" id="7_s58yb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hatterene/gmax/icon.png" id="8_17540"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_dgfw3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_pd3q3"]
 
 [sub_resource type="Resource" id="Resource_wa4oo"]
 script = ExtResource("5_sm643")
@@ -124,7 +124,10 @@ frontShiny = ExtResource("7_s58yb")
 backNormal = ExtResource("1_1mg8b")
 backShiny = ExtResource("2_0fubb")
 icon = ExtResource("8_17540")
+frontPicYOffset = 2
 backPicYOffset = 3
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_dgfw3")]([SubResource("Resource_sr2ci"), SubResource("Resource_k2jhp"), SubResource("Resource_qba84"), SubResource("Resource_78ehx"), SubResource("Resource_tsrkw"), SubResource("Resource_7m5ur"), SubResource("Resource_5q4tu"), SubResource("Resource_rpjnc"), SubResource("Resource_urrgh"), SubResource("Resource_qq0p3"), SubResource("Resource_b77x8"), SubResource("Resource_8hk6e"), SubResource("Resource_uh6vq"), SubResource("Resource_uvwds")])
 formSpeciesIDTable = Array[int]([858, 1516])
 formChangeTable = Array[ExtResource("5_sm643")]([SubResource("Resource_wa4oo"), SubResource("Resource_p0m4b"), SubResource("Resource_k5gnv")])

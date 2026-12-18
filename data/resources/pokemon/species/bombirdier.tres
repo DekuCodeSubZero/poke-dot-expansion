@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cimtxpip1cff6"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://xn1121v48n8c" path="res://graphics/pokemon/bombirdier/back.png" id="1_wf8l0"]
-[ext_resource type="Texture2D" uid="uid://b8hbtb62guk7j" path="res://graphics/pokemon/bombirdier/back_shiny.png" id="2_1bddy"]
-[ext_resource type="AudioStream" uid="uid://b77ccnr2pqk0y" path="res://sfx/se/cries/bombirdier.wav" id="3_hebw6"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pg5od"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qsi6i"]
-[ext_resource type="Texture2D" uid="uid://mxu4mv4egtv4" path="res://graphics/pokemon/bombirdier/front.png" id="6_tgql6"]
-[ext_resource type="Texture2D" uid="uid://ckdln0lc1kx3f" path="res://graphics/pokemon/bombirdier/front_shiny.png" id="7_4heyj"]
-[ext_resource type="Texture2D" uid="uid://dgcb2y8v5ydrp" path="res://graphics/pokemon/bombirdier/icon.png" id="8_cqkdb"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rqemp"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_eqmu8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bombirdier/back.png" id="1_wf8l0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bombirdier/back_shiny.png" id="2_1bddy"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/bombirdier.wav" id="3_hebw6"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pg5od"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qsi6i"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bombirdier/front.png" id="6_tgql6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bombirdier/front_shiny.png" id="7_4heyj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bombirdier/icon.png" id="8_cqkdb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_rqemp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_eqmu8"]
 
 [sub_resource type="Resource" id="Resource_slkeh"]
 script = ExtResource("9_rqemp")
@@ -120,5 +120,8 @@ frontShiny = ExtResource("7_4heyj")
 backNormal = ExtResource("1_wf8l0")
 backShiny = ExtResource("2_1bddy")
 icon = ExtResource("8_cqkdb")
+frontPicYOffset = 2
 backPicYOffset = 4
+enemyMonOffset = Vector2i(5, 1)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_rqemp")]([SubResource("Resource_slkeh"), SubResource("Resource_16tt4"), SubResource("Resource_6oco0"), SubResource("Resource_xpdvt"), SubResource("Resource_c6fn7"), SubResource("Resource_h7f0c"), SubResource("Resource_qs52u"), SubResource("Resource_pppyu"), SubResource("Resource_ssu5e"), SubResource("Resource_kyseo"), SubResource("Resource_harnf"), SubResource("Resource_hfp2l"), SubResource("Resource_v3np8"), SubResource("Resource_b824e"), SubResource("Resource_8eke0"), SubResource("Resource_wudu1")])

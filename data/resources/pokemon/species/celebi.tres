@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://belpaijjbcq7o"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://b64ym5g65720t" path="res://graphics/pokemon/celebi/back.png" id="1_i02lf"]
-[ext_resource type="Texture2D" uid="uid://dmupfplxw5mwe" path="res://graphics/pokemon/celebi/back_shiny.png" id="2_hbk82"]
-[ext_resource type="AudioStream" uid="uid://cofgt42iqwtes" path="res://sfx/se/cries/celebi.wav" id="3_e1k47"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6jw6a"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_brcff"]
-[ext_resource type="Texture2D" uid="uid://1w50e167axid" path="res://graphics/pokemon/celebi/front.png" id="6_80lud"]
-[ext_resource type="Texture2D" uid="uid://cf47cn8t0q71g" path="res://graphics/pokemon/celebi/front_shiny.png" id="7_xjuak"]
-[ext_resource type="Texture2D" uid="uid://woilpd0h821w" path="res://graphics/pokemon/celebi/icon.png" id="8_wtivb"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n2m68"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_5ijdo"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/celebi/back.png" id="1_i02lf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/celebi/back_shiny.png" id="2_hbk82"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/celebi.wav" id="3_e1k47"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6jw6a"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_brcff"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/celebi/front.png" id="6_80lud"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/celebi/front_shiny.png" id="7_xjuak"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/celebi/icon.png" id="8_wtivb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_n2m68"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_5ijdo"]
 
 [sub_resource type="Resource" id="Resource_gye8s"]
 script = ExtResource("9_n2m68")
@@ -105,6 +105,8 @@ frontShiny = ExtResource("7_xjuak")
 backNormal = ExtResource("1_i02lf")
 backShiny = ExtResource("2_hbk82")
 icon = ExtResource("8_wtivb")
+frontPicYOffset = -3
+backPicYOffset = 7
 enemyMonElevation = 15
 levelUpLearnset = Array[ExtResource("9_n2m68")]([SubResource("Resource_gye8s"), SubResource("Resource_lpsa4"), SubResource("Resource_hwgd5"), SubResource("Resource_ug1ef"), SubResource("Resource_b24lw"), SubResource("Resource_kmldm"), SubResource("Resource_10h7m"), SubResource("Resource_42dwg"), SubResource("Resource_xibp2"), SubResource("Resource_fub5e"), SubResource("Resource_xvga3"), SubResource("Resource_fno4f")])
 isMythical = true

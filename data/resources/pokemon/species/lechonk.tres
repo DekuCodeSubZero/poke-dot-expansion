@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dpn58bpjtv51y"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cxj16twqde8ku" path="res://graphics/pokemon/lechonk/back.png" id="1_jd3kn"]
-[ext_resource type="Texture2D" uid="uid://enoqelh5kgfd" path="res://graphics/pokemon/lechonk/back_shiny.png" id="2_stcyc"]
-[ext_resource type="AudioStream" uid="uid://ddcol5o368yeq" path="res://sfx/se/cries/lechonk.wav" id="3_w5qqb"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pwxs5"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t3v4i"]
-[ext_resource type="Texture2D" uid="uid://bj5nrhnulmk6t" path="res://graphics/pokemon/lechonk/front.png" id="6_t8qhy"]
-[ext_resource type="Texture2D" uid="uid://boefgsu1d0mal" path="res://graphics/pokemon/lechonk/front_shiny.png" id="7_wh1ni"]
-[ext_resource type="Texture2D" uid="uid://cttbgglby3chi" path="res://graphics/pokemon/lechonk/icon.png" id="8_os7lh"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yx8y4"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cunb6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lechonk/back.png" id="1_jd3kn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lechonk/back_shiny.png" id="2_stcyc"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/lechonk.wav" id="3_w5qqb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pwxs5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_t3v4i"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lechonk/front.png" id="6_t8qhy"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lechonk/front_shiny.png" id="7_wh1ni"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lechonk/icon.png" id="8_os7lh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_yx8y4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_cunb6"]
 
 [sub_resource type="Resource" id="Resource_14wdy"]
 script = ExtResource("4_pwxs5")
@@ -119,8 +119,9 @@ frontShiny = ExtResource("7_wh1ni")
 backNormal = ExtResource("1_jd3kn")
 backShiny = ExtResource("2_stcyc")
 icon = ExtResource("8_os7lh")
-frontPicYOffset = 12
+frontPicYOffset = -10
 backPicYOffset = 11
 pokemonJumpType = 3
+enemyMonOffset = Vector2i(-2, 0)
 levelUpLearnset = Array[ExtResource("9_yx8y4")]([SubResource("Resource_fsshq"), SubResource("Resource_jqal4"), SubResource("Resource_mkxu6"), SubResource("Resource_n5dcb"), SubResource("Resource_c6i3n"), SubResource("Resource_cckib"), SubResource("Resource_1hiu7"), SubResource("Resource_x8g1r"), SubResource("Resource_2emcu"), SubResource("Resource_824hq"), SubResource("Resource_rld8i"), SubResource("Resource_ejnnj"), SubResource("Resource_nm4i4")])
 evolutions = Array[ExtResource("4_pwxs5")]([SubResource("Resource_14wdy"), SubResource("Resource_nsbwt")])

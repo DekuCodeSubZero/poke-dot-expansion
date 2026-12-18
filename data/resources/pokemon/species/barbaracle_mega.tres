@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cyyfiwamd7hu3"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bld46jw1djnwc" path="res://graphics/pokemon/barbaracle/mega/back.png" id="1_sa0n7"]
-[ext_resource type="Texture2D" uid="uid://daswdh628s4dv" path="res://graphics/pokemon/barbaracle/mega/back_shiny.png" id="2_rk6a7"]
-[ext_resource type="AudioStream" uid="uid://qj0g3ton4245" path="res://sfx/se/cries/barbaracle_mega.wav" id="3_3n743"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cr8bn"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sktlg"]
-[ext_resource type="Texture2D" uid="uid://bk2xy6maql1ej" path="res://graphics/pokemon/barbaracle/mega/front.png" id="6_gmaie"]
-[ext_resource type="Texture2D" uid="uid://c0we3exa3hh7x" path="res://graphics/pokemon/barbaracle/mega/front_shiny.png" id="7_pm716"]
-[ext_resource type="Texture2D" uid="uid://dljifqqix0hud" path="res://graphics/pokemon/barbaracle/mega/icon.png" id="8_6c7ut"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fp650"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y5804"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/barbaracle/mega/back.png" id="1_sa0n7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/barbaracle/mega/back_shiny.png" id="2_rk6a7"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/barbaracle_mega.wav" id="3_3n743"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_cr8bn"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sktlg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/barbaracle/mega/front.png" id="6_gmaie"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/barbaracle/mega/front_shiny.png" id="7_pm716"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/barbaracle/mega/icon.png" id="8_6c7ut"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fp650"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_y5804"]
 
 [sub_resource type="Resource" id="Resource_ldneq"]
 script = ExtResource("5_sktlg")
@@ -130,6 +130,9 @@ frontShiny = ExtResource("7_pm716")
 backNormal = ExtResource("1_sa0n7")
 backShiny = ExtResource("2_rk6a7")
 icon = ExtResource("8_6c7ut")
+frontPicYOffset = 3
+enemyMonOffset = Vector2i(-1, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_fp650")]([SubResource("Resource_mpgts"), SubResource("Resource_8tcxt"), SubResource("Resource_ftbbn"), SubResource("Resource_85pyt"), SubResource("Resource_ght18"), SubResource("Resource_5bihp"), SubResource("Resource_q0gx4"), SubResource("Resource_rig73"), SubResource("Resource_clxu6"), SubResource("Resource_lhk3v"), SubResource("Resource_myjwk"), SubResource("Resource_pleqn"), SubResource("Resource_lim18"), SubResource("Resource_t4t5u"), SubResource("Resource_oloye")])
 formSpeciesIDTable = Array[int]([689, 1546])
 formChangeTable = Array[ExtResource("5_sktlg")]([SubResource("Resource_ldneq"), SubResource("Resource_8x4gr"), SubResource("Resource_cnpq6")])

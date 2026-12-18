@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://4tp6ewie11rf"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://km1ivb4ji15q" path="res://graphics/pokemon/meowstic/back.png" id="1_8ahpo"]
-[ext_resource type="Texture2D" uid="uid://cgvoj8ub0krkr" path="res://graphics/pokemon/meowstic/back_shiny.png" id="2_oi53w"]
-[ext_resource type="AudioStream" uid="uid://c0bko7emyssj8" path="res://sfx/se/cries/meowstic_mega.wav" id="3_16031"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_at86c"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7an76"]
-[ext_resource type="Texture2D" uid="uid://bq1n0hr54sf71" path="res://graphics/pokemon/meowstic/front.png" id="6_4m5rb"]
-[ext_resource type="Texture2D" uid="uid://b5cs0yyfwqs7" path="res://graphics/pokemon/meowstic/front_shiny.png" id="7_2sgas"]
-[ext_resource type="Texture2D" uid="uid://cjduidbpx6m37" path="res://graphics/pokemon/meowstic/icon.png" id="8_r6w0i"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ei2c3"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_pgybp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/meowstic/mega/back.png" id="1_8ahpo"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/meowstic/mega/back_shiny.png" id="2_oi53w"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/meowstic_mega.wav" id="3_16031"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_at86c"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7an76"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/meowstic/mega/front.png" id="6_16031"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/meowstic/mega/front_shiny.png" id="7_at86c"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/meowstic/mega/icon.png" id="8_7an76"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ei2c3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_pgybp"]
 
 [sub_resource type="Resource" id="Resource_tjr2k"]
 script = ExtResource("5_7an76")
@@ -146,13 +146,16 @@ to compress or expand anything. It
 overwhelms foes by contorting space
 itself."
 bodyColor = 8
-frontNormal = ExtResource("6_4m5rb")
-frontShiny = ExtResource("7_2sgas")
+frontNormal = ExtResource("6_16031")
+frontShiny = ExtResource("7_at86c")
 backNormal = ExtResource("1_8ahpo")
 backShiny = ExtResource("2_oi53w")
-icon = ExtResource("8_r6w0i")
+icon = ExtResource("8_7an76")
+frontPicYOffset = 3
 backPicYOffset = 3
 enemyMonElevation = 6
+enemyMonOffset = Vector2i(-1, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_ei2c3")]([SubResource("Resource_fap07"), SubResource("Resource_hp1op"), SubResource("Resource_e06nf"), SubResource("Resource_hwqqv"), SubResource("Resource_u2gw6"), SubResource("Resource_r418y"), SubResource("Resource_e6t4x"), SubResource("Resource_k0go7"), SubResource("Resource_qgmyi"), SubResource("Resource_8d5ot"), SubResource("Resource_mi6ac"), SubResource("Resource_ufe8t"), SubResource("Resource_dti0p"), SubResource("Resource_gtyoi"), SubResource("Resource_5ih76"), SubResource("Resource_vqhn2"), SubResource("Resource_vpevc"), SubResource("Resource_pf862"), SubResource("Resource_wlipy")])
 formSpeciesIDTable = Array[int]([678, 1155, 1561, 1562])
 formChangeTable = Array[ExtResource("5_7an76")]([SubResource("Resource_tjr2k"), SubResource("Resource_2fn5s"), SubResource("Resource_6ex4j")])

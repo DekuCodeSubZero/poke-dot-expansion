@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c5kihsq2bdxn5"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ds3k4vinvgo65" path="res://graphics/pokemon/flittle/back.png" id="1_1idtw"]
-[ext_resource type="Texture2D" uid="uid://bxdaes5q5se2a" path="res://graphics/pokemon/flittle/back_shiny.png" id="2_ctsr4"]
-[ext_resource type="AudioStream" uid="uid://cn0qsefael872" path="res://sfx/se/cries/flittle.wav" id="3_ycwct"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ty2e"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_70br3"]
-[ext_resource type="Texture2D" uid="uid://bngdnt142qbwn" path="res://graphics/pokemon/flittle/front.png" id="6_e4bw5"]
-[ext_resource type="Texture2D" uid="uid://ba41aojre5kou" path="res://graphics/pokemon/flittle/front_shiny.png" id="7_sfdle"]
-[ext_resource type="Texture2D" uid="uid://cc3hxepllp0ms" path="res://graphics/pokemon/flittle/icon.png" id="8_j2u75"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kpty0"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_akmte"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/flittle/back.png" id="1_1idtw"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/flittle/back_shiny.png" id="2_ctsr4"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/flittle.wav" id="3_ycwct"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0ty2e"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_70br3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/flittle/front.png" id="6_e4bw5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/flittle/front_shiny.png" id="7_sfdle"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/flittle/icon.png" id="8_j2u75"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kpty0"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_akmte"]
 
 [sub_resource type="Resource" id="Resource_b77i5"]
 script = ExtResource("4_0ty2e")
@@ -98,7 +98,8 @@ frontShiny = ExtResource("7_sfdle")
 backNormal = ExtResource("1_1idtw")
 backShiny = ExtResource("2_ctsr4")
 icon = ExtResource("8_j2u75")
-frontPicYOffset = 12
+frontPicYOffset = -8
 backPicYOffset = 9
+enemyMonOffset = Vector2i(-2, 0)
 levelUpLearnset = Array[ExtResource("9_kpty0")]([SubResource("Resource_k6t6q"), SubResource("Resource_sxuqx"), SubResource("Resource_7kn2m"), SubResource("Resource_h0mny"), SubResource("Resource_3dcf8"), SubResource("Resource_ydcmw"), SubResource("Resource_bbc27"), SubResource("Resource_qifjt"), SubResource("Resource_v12qi"), SubResource("Resource_6ljko")])
 evolutions = Array[ExtResource("4_0ty2e")]([SubResource("Resource_b77i5")])

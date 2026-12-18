@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sjkbbmnvuup7"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://llt6gff1jjsu" path="res://graphics/pokemon/gholdengo/back.png" id="1_7f446"]
-[ext_resource type="Texture2D" uid="uid://bmpgt0gqtxsjr" path="res://graphics/pokemon/gholdengo/back_shiny.png" id="2_3qofr"]
-[ext_resource type="AudioStream" uid="uid://b8l3x16oebw5r" path="res://sfx/se/cries/gholdengo.wav" id="3_inhb6"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgito"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bdwdf"]
-[ext_resource type="Texture2D" uid="uid://ketc1d7d1r43" path="res://graphics/pokemon/gholdengo/front.png" id="6_haung"]
-[ext_resource type="Texture2D" uid="uid://247witg848co" path="res://graphics/pokemon/gholdengo/front_shiny.png" id="7_bgq3m"]
-[ext_resource type="Texture2D" uid="uid://b3mhf0e8l5j2g" path="res://graphics/pokemon/gholdengo/icon.png" id="8_0kop1"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0sx1o"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_wdtke"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gholdengo/back.png" id="1_7f446"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gholdengo/back_shiny.png" id="2_3qofr"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/gholdengo.wav" id="3_inhb6"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pgito"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_bdwdf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gholdengo/front.png" id="6_haung"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gholdengo/front_shiny.png" id="7_bgq3m"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gholdengo/icon.png" id="8_0kop1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0sx1o"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_wdtke"]
 
 [sub_resource type="Resource" id="Resource_3sds1"]
 script = ExtResource("9_0sx1o")
@@ -103,6 +103,8 @@ frontShiny = ExtResource("7_bgq3m")
 backNormal = ExtResource("1_7f446")
 backShiny = ExtResource("2_3qofr")
 icon = ExtResource("8_0kop1")
-frontPicYOffset = 1
+frontPicYOffset = 2
 backPicYOffset = 1
+enemyMonOffset = Vector2i(3, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_0sx1o")]([SubResource("Resource_3sds1"), SubResource("Resource_n5chg"), SubResource("Resource_1cg0y"), SubResource("Resource_cj37f"), SubResource("Resource_xy0yx"), SubResource("Resource_7p4bh"), SubResource("Resource_jnklv"), SubResource("Resource_7aoiy"), SubResource("Resource_u8pcm"), SubResource("Resource_3uesg"), SubResource("Resource_ounsg"), SubResource("Resource_6kmd4")])

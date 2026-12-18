@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://txr326nbaun8"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dsg2sgfksm2x8" path="res://graphics/pokemon/psyduck/back.png" id="1_3endp"]
-[ext_resource type="Texture2D" uid="uid://rss705cjelc2" path="res://graphics/pokemon/psyduck/back_shiny.png" id="2_nwyui"]
-[ext_resource type="AudioStream" uid="uid://box8dvvm5pic5" path="res://sfx/se/cries/psyduck.wav" id="3_el1jd"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0odhq"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7g0ag"]
-[ext_resource type="Texture2D" uid="uid://c4jovfh0rykvc" path="res://graphics/pokemon/psyduck/front.png" id="6_n7l7a"]
-[ext_resource type="Texture2D" uid="uid://buduo12ssg8cc" path="res://graphics/pokemon/psyduck/front_shiny.png" id="7_12njt"]
-[ext_resource type="Texture2D" uid="uid://cgubxjvk1qhwy" path="res://graphics/pokemon/psyduck/icon.png" id="8_msyy1"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0ehwp"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_j4353"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/psyduck/back.png" id="1_3endp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/psyduck/back_shiny.png" id="2_nwyui"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/psyduck.wav" id="3_el1jd"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_0odhq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7g0ag"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/psyduck/front.png" id="6_n7l7a"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/psyduck/front_shiny.png" id="7_12njt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/psyduck/icon.png" id="8_msyy1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0ehwp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_j4353"]
 
 [sub_resource type="Resource" id="Resource_u1ntk"]
 script = ExtResource("4_0odhq")
@@ -117,6 +117,9 @@ frontShiny = ExtResource("7_12njt")
 backNormal = ExtResource("1_3endp")
 backShiny = ExtResource("2_nwyui")
 icon = ExtResource("8_msyy1")
+frontPicYOffset = -9
+backPicYOffset = 9
 pokemonJumpType = 3
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_0ehwp")]([SubResource("Resource_32bko"), SubResource("Resource_a4uv8"), SubResource("Resource_bue71"), SubResource("Resource_rs38x"), SubResource("Resource_pf21a"), SubResource("Resource_o30sc"), SubResource("Resource_82q7s"), SubResource("Resource_r7nu7"), SubResource("Resource_hsd5q"), SubResource("Resource_7g4ql"), SubResource("Resource_pj7w1"), SubResource("Resource_jwqqm"), SubResource("Resource_wmd32"), SubResource("Resource_pkmtt")])
 evolutions = Array[ExtResource("4_0odhq")]([SubResource("Resource_u1ntk")])

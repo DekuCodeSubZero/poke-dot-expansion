@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c4ut02wdwovlw"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bprwc5uxu2qko" path="res://graphics/pokemon/urshifu/single_strike_gmax/back.png" id="1_gejy6"]
-[ext_resource type="Texture2D" uid="uid://yywaplprdpj3" path="res://graphics/pokemon/urshifu/single_strike_gmax/back_shiny.png" id="2_wvlou"]
-[ext_resource type="AudioStream" uid="uid://cvy65c8agpnx4" path="res://sfx/se/cries/urshifu_single_strike.wav" id="3_llih0"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jmte0"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qt0dk"]
-[ext_resource type="Texture2D" uid="uid://c6nm6p0lh6wni" path="res://graphics/pokemon/urshifu/single_strike_gmax/front.png" id="6_asfig"]
-[ext_resource type="Texture2D" uid="uid://dfcar2symr6x3" path="res://graphics/pokemon/urshifu/single_strike_gmax/front_shiny.png" id="7_7t1b1"]
-[ext_resource type="Texture2D" uid="uid://b86qqy6jd1nsd" path="res://graphics/pokemon/urshifu/single_strike_gmax/icon.png" id="8_t70f4"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pj5j4"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ea40h"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/urshifu/single_strike_gmax/back.png" id="1_gejy6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/urshifu/single_strike_gmax/back_shiny.png" id="2_wvlou"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/urshifu_single_strike.wav" id="3_llih0"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_jmte0"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_qt0dk"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/urshifu/single_strike_gmax/front.png" id="6_asfig"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/urshifu/single_strike_gmax/front_shiny.png" id="7_7t1b1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/urshifu/single_strike_gmax/icon.png" id="8_t70f4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pj5j4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_ea40h"]
 
 [sub_resource type="Resource" id="Resource_bxcop"]
 script = ExtResource("5_qt0dk")
@@ -139,7 +139,9 @@ frontShiny = ExtResource("7_7t1b1")
 backNormal = ExtResource("1_gejy6")
 backShiny = ExtResource("2_wvlou")
 icon = ExtResource("8_t70f4")
+frontPicYOffset = 3
 backPicYOffset = 4
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_pj5j4")]([SubResource("Resource_jph14"), SubResource("Resource_xh2c5"), SubResource("Resource_dpwiq"), SubResource("Resource_dxan7"), SubResource("Resource_1iepu"), SubResource("Resource_jf36i"), SubResource("Resource_sn4j3"), SubResource("Resource_bcmog"), SubResource("Resource_0g82g"), SubResource("Resource_vs6ey"), SubResource("Resource_ef0t2"), SubResource("Resource_1moi5"), SubResource("Resource_rkdtq"), SubResource("Resource_ykxr4"), SubResource("Resource_4idnb"), SubResource("Resource_fnck2"), SubResource("Resource_3af0y")])
 formSpeciesIDTable = Array[int]([892, 1230, 1521, 1522])
 formChangeTable = Array[ExtResource("5_qt0dk")]([SubResource("Resource_bxcop"), SubResource("Resource_bvbow"), SubResource("Resource_3puiw")])

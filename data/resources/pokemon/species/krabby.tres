@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cre8uhbtd6peb"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ipxpb7k2uv77" path="res://graphics/pokemon/krabby/back.png" id="1_j1k0p"]
-[ext_resource type="Texture2D" uid="uid://bbkukdxxevkdd" path="res://graphics/pokemon/krabby/back_shiny.png" id="2_4ixwk"]
-[ext_resource type="AudioStream" uid="uid://wmohvr0po7sa" path="res://sfx/se/cries/krabby.wav" id="3_gbx1b"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k2vu4"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h1aa2"]
-[ext_resource type="Texture2D" uid="uid://c8qtadf0tal6q" path="res://graphics/pokemon/krabby/front.png" id="6_agtwf"]
-[ext_resource type="Texture2D" uid="uid://k6jb35gnf2n6" path="res://graphics/pokemon/krabby/front_shiny.png" id="7_bmpl0"]
-[ext_resource type="Texture2D" uid="uid://df40ydgqjjckb" path="res://graphics/pokemon/krabby/icon.png" id="8_7b6fq"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_the68"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7l2u7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/krabby/back.png" id="1_j1k0p"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/krabby/back_shiny.png" id="2_4ixwk"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/krabby.wav" id="3_gbx1b"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_k2vu4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_h1aa2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/krabby/front.png" id="6_agtwf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/krabby/front_shiny.png" id="7_bmpl0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/krabby/icon.png" id="8_7b6fq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_the68"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_7l2u7"]
 
 [sub_resource type="Resource" id="Resource_04h8w"]
 script = ExtResource("4_k2vu4")
@@ -117,6 +117,10 @@ frontShiny = ExtResource("7_bmpl0")
 backNormal = ExtResource("1_j1k0p")
 backShiny = ExtResource("2_4ixwk")
 icon = ExtResource("8_7b6fq")
+frontPicYOffset = -11
+backPicYOffset = 15
 pokemonJumpType = 2
+enemyMonOffset = Vector2i(-2, -1)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_the68")]([SubResource("Resource_ho40u"), SubResource("Resource_hprf1"), SubResource("Resource_4g82w"), SubResource("Resource_f3hbt"), SubResource("Resource_buvh0"), SubResource("Resource_7dog0"), SubResource("Resource_vr18o"), SubResource("Resource_s3y5s"), SubResource("Resource_8qo5c"), SubResource("Resource_np0ab"), SubResource("Resource_p0dxv"), SubResource("Resource_lbg6l"), SubResource("Resource_peemj"), SubResource("Resource_p1k01")])
 evolutions = Array[ExtResource("4_k2vu4")]([SubResource("Resource_04h8w")])

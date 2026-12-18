@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cdbpadoawiwap"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://irvkgi2fa1w" path="res://graphics/pokemon/hoppip/back.png" id="1_78wwv"]
-[ext_resource type="Texture2D" uid="uid://cm5dnymrt2xsf" path="res://graphics/pokemon/hoppip/back_shiny.png" id="2_7am0l"]
-[ext_resource type="AudioStream" uid="uid://cpqlq1p3p16sq" path="res://sfx/se/cries/hoppip.wav" id="3_221ho"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nh352"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1jbgd"]
-[ext_resource type="Texture2D" uid="uid://dr24nnr3lmj5w" path="res://graphics/pokemon/hoppip/front.png" id="6_5rjhs"]
-[ext_resource type="Texture2D" uid="uid://djood5tpxpfin" path="res://graphics/pokemon/hoppip/front_shiny.png" id="7_lw802"]
-[ext_resource type="Texture2D" uid="uid://b1ph650ijuq8j" path="res://graphics/pokemon/hoppip/icon.png" id="8_a6v54"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mhuri"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_vg73h"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hoppip/back.png" id="1_78wwv"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hoppip/back_shiny.png" id="2_7am0l"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/hoppip.wav" id="3_221ho"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nh352"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1jbgd"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hoppip/front.png" id="6_5rjhs"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hoppip/front_shiny.png" id="7_lw802"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/hoppip/icon.png" id="8_a6v54"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mhuri"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_vg73h"]
 
 [sub_resource type="Resource" id="Resource_httvt"]
 script = ExtResource("4_nh352")
@@ -136,5 +136,8 @@ frontShiny = ExtResource("7_lw802")
 backNormal = ExtResource("1_78wwv")
 backShiny = ExtResource("2_7am0l")
 icon = ExtResource("8_a6v54")
+frontPicYOffset = -4
+backPicYOffset = 8
+enemyMonOffset = Vector2i(-4, 0)
 levelUpLearnset = Array[ExtResource("9_mhuri")]([SubResource("Resource_tx4y5"), SubResource("Resource_dbepm"), SubResource("Resource_201me"), SubResource("Resource_mxo2b"), SubResource("Resource_l3vsa"), SubResource("Resource_emcc0"), SubResource("Resource_trgmv"), SubResource("Resource_vn75f"), SubResource("Resource_kxd8v"), SubResource("Resource_bd4xm"), SubResource("Resource_kjr6o"), SubResource("Resource_jpmmk"), SubResource("Resource_k8q57"), SubResource("Resource_6mnao"), SubResource("Resource_gq64y"), SubResource("Resource_v1sbh"), SubResource("Resource_qhh2c"), SubResource("Resource_p1yel")])
 evolutions = Array[ExtResource("4_nh352")]([SubResource("Resource_httvt")])

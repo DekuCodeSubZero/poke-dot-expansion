@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c61ng416pm8n0"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dbbks4ywcirn" path="res://graphics/pokemon/gyarados/back.png" id="1_uf3yr"]
-[ext_resource type="Texture2D" uid="uid://by8wljfdiryyb" path="res://graphics/pokemon/gyarados/back_shiny.png" id="2_pk623"]
-[ext_resource type="AudioStream" uid="uid://bn70sf7nepgnw" path="res://sfx/se/cries/gyarados.wav" id="3_8vlje"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qq6wh"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4qnij"]
-[ext_resource type="Texture2D" uid="uid://cx42lw1snv0ne" path="res://graphics/pokemon/gyarados/front.png" id="6_j23ub"]
-[ext_resource type="Texture2D" uid="uid://dydi6dg11nnln" path="res://graphics/pokemon/gyarados/front_shiny.png" id="7_22xej"]
-[ext_resource type="Texture2D" uid="uid://bt2jdcwklv3cq" path="res://graphics/pokemon/gyarados/icon.png" id="8_7m834"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jq3w6"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_n4g3x"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gyarados/back.png" id="1_uf3yr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gyarados/back_shiny.png" id="2_pk623"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/gyarados.wav" id="3_8vlje"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_qq6wh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4qnij"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gyarados/front.png" id="6_j23ub"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gyarados/front_shiny.png" id="7_22xej"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gyarados/icon.png" id="8_7m834"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_jq3w6"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_n4g3x"]
 
 [sub_resource type="Resource" id="Resource_hpnrm"]
 script = ExtResource("5_4qnij")
@@ -149,6 +149,9 @@ frontShiny = ExtResource("7_22xej")
 backNormal = ExtResource("1_uf3yr")
 backShiny = ExtResource("2_pk623")
 icon = ExtResource("8_7m834")
+backPicYOffset = 5
+enemyMonOffset = Vector2i(4, 1)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_jq3w6")]([SubResource("Resource_emaoj"), SubResource("Resource_gbe5c"), SubResource("Resource_urr3f"), SubResource("Resource_agdx1"), SubResource("Resource_v07he"), SubResource("Resource_hbvka"), SubResource("Resource_23wtw"), SubResource("Resource_f2xg2"), SubResource("Resource_t2d7s"), SubResource("Resource_5x6s8"), SubResource("Resource_wuvfu"), SubResource("Resource_xkod0"), SubResource("Resource_1b1hv"), SubResource("Resource_x3u6k"), SubResource("Resource_2l8yj"), SubResource("Resource_344v6"), SubResource("Resource_ax1lf"), SubResource("Resource_et5hw"), SubResource("Resource_14lhy")])
 formSpeciesIDTable = Array[int]([130, 917])
 formChangeTable = Array[ExtResource("5_4qnij")]([SubResource("Resource_hpnrm"), SubResource("Resource_uu5gt"), SubResource("Resource_q3pox")])

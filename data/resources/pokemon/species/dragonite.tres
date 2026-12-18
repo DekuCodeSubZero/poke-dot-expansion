@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://by3qae0myn8xi"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://c2ak07xu1lhly" path="res://graphics/pokemon/dragonite/back.png" id="1_rn2rl"]
-[ext_resource type="Texture2D" uid="uid://bmaxpsyeuhqna" path="res://graphics/pokemon/dragonite/back_shiny.png" id="2_ndytu"]
-[ext_resource type="AudioStream" uid="uid://cd7kl6uc11igf" path="res://sfx/se/cries/dragonite.wav" id="3_dq5b5"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wxfcy"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xlanl"]
-[ext_resource type="Texture2D" uid="uid://d3fx54lw40yb7" path="res://graphics/pokemon/dragonite/front.png" id="6_lia2u"]
-[ext_resource type="Texture2D" uid="uid://bhi6hku2gf5ud" path="res://graphics/pokemon/dragonite/front_shiny.png" id="7_a8c6c"]
-[ext_resource type="Texture2D" uid="uid://b46o2wf2dvinn" path="res://graphics/pokemon/dragonite/icon.png" id="8_2krys"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t8dcf"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bcmp8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dragonite/back.png" id="1_rn2rl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dragonite/back_shiny.png" id="2_ndytu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/dragonite.wav" id="3_dq5b5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wxfcy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_xlanl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dragonite/front.png" id="6_lia2u"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dragonite/front_shiny.png" id="7_a8c6c"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dragonite/icon.png" id="8_2krys"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_t8dcf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_bcmp8"]
 
 [sub_resource type="Resource" id="Resource_nn1ox"]
 script = ExtResource("5_xlanl")
@@ -154,6 +154,10 @@ frontShiny = ExtResource("7_a8c6c")
 backNormal = ExtResource("1_rn2rl")
 backShiny = ExtResource("2_ndytu")
 icon = ExtResource("8_2krys")
+frontPicYOffset = 1
+backPicYOffset = 1
+enemyMonOffset = Vector2i(-2, 1)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_t8dcf")]([SubResource("Resource_kj17c"), SubResource("Resource_wmosg"), SubResource("Resource_tvi7x"), SubResource("Resource_ap4ox"), SubResource("Resource_a8c1n"), SubResource("Resource_sq40t"), SubResource("Resource_4l2d1"), SubResource("Resource_rrehh"), SubResource("Resource_q8ewm"), SubResource("Resource_axd1d"), SubResource("Resource_81233"), SubResource("Resource_50djv"), SubResource("Resource_gtawe"), SubResource("Resource_aqeop"), SubResource("Resource_kjxuy"), SubResource("Resource_w3x5e"), SubResource("Resource_oucgx"), SubResource("Resource_8c84u"), SubResource("Resource_upngw"), SubResource("Resource_mxo27")])
 formSpeciesIDTable = Array[int]([149, 1527])
 formChangeTable = Array[ExtResource("5_xlanl")]([SubResource("Resource_nn1ox"), SubResource("Resource_pcaef"), SubResource("Resource_hdy86")])

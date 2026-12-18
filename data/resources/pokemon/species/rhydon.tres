@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c3mlashf8ifey"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://chxky3romk5tv" path="res://graphics/pokemon/rhydon/back.png" id="1_g3wcb"]
-[ext_resource type="Texture2D" uid="uid://cd1vvhef51j86" path="res://graphics/pokemon/rhydon/back_shiny.png" id="2_bct0d"]
-[ext_resource type="AudioStream" uid="uid://dt2srg3hnygfx" path="res://sfx/se/cries/rhydon.wav" id="3_gubsb"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pk4aa"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n558j"]
-[ext_resource type="Texture2D" uid="uid://cptedvod4x5bj" path="res://graphics/pokemon/rhydon/front.png" id="6_3evha"]
-[ext_resource type="Texture2D" uid="uid://cv7f1um1urghy" path="res://graphics/pokemon/rhydon/front_shiny.png" id="7_367u8"]
-[ext_resource type="Texture2D" uid="uid://baa4e7sxpjyoj" path="res://graphics/pokemon/rhydon/icon.png" id="8_oclk3"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c8kng"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_nmrim"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rhydon/back.png" id="1_g3wcb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rhydon/back_shiny.png" id="2_bct0d"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/rhydon.wav" id="3_gubsb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_pk4aa"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_n558j"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rhydon/front.png" id="6_3evha"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rhydon/front_shiny.png" id="7_367u8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rhydon/icon.png" id="8_oclk3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_c8kng"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_nmrim"]
 
 [sub_resource type="Resource" id="Resource_p0rdp"]
 script = ExtResource("4_pk4aa")
@@ -126,5 +126,9 @@ frontShiny = ExtResource("7_367u8")
 backNormal = ExtResource("1_g3wcb")
 backShiny = ExtResource("2_bct0d")
 icon = ExtResource("8_oclk3")
+frontPicYOffset = -2
+backPicYOffset = 5
+enemyMonOffset = Vector2i(2, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_c8kng")]([SubResource("Resource_6jydy"), SubResource("Resource_po5wk"), SubResource("Resource_qgykm"), SubResource("Resource_yuybb"), SubResource("Resource_a2txg"), SubResource("Resource_2u7sw"), SubResource("Resource_dds3n"), SubResource("Resource_qapog"), SubResource("Resource_yleyr"), SubResource("Resource_bfppq"), SubResource("Resource_1i7p7"), SubResource("Resource_cy7em"), SubResource("Resource_8y6ac"), SubResource("Resource_y01dp"), SubResource("Resource_vu5q4")])
 evolutions = Array[ExtResource("4_pk4aa")]([SubResource("Resource_p0rdp"), SubResource("Resource_u6sfb")])

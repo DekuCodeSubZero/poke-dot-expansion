@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cofr1vyhxseyi"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://b8of14btv13jq" path="res://graphics/pokemon/typhlosion/back.png" id="1_rdmry"]
-[ext_resource type="Texture2D" uid="uid://cgd1aeta76775" path="res://graphics/pokemon/typhlosion/back_shiny.png" id="2_um5f2"]
-[ext_resource type="AudioStream" uid="uid://dyb2einscimto" path="res://sfx/se/cries/typhlosion.wav" id="3_2rc62"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_26jy4"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kngjg"]
-[ext_resource type="Texture2D" uid="uid://dueto6qaphpd2" path="res://graphics/pokemon/typhlosion/front.png" id="6_ruw34"]
-[ext_resource type="Texture2D" uid="uid://6fp2mwpnu3vf" path="res://graphics/pokemon/typhlosion/front_shiny.png" id="7_5p03b"]
-[ext_resource type="Texture2D" uid="uid://b41tgnps351rp" path="res://graphics/pokemon/typhlosion/icon.png" id="8_wveks"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tqhc5"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_411yp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/typhlosion/back.png" id="1_rdmry"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/typhlosion/back_shiny.png" id="2_um5f2"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/typhlosion.wav" id="3_2rc62"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_26jy4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kngjg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/typhlosion/front.png" id="6_ruw34"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/typhlosion/front_shiny.png" id="7_5p03b"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/typhlosion/icon.png" id="8_wveks"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tqhc5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_411yp"]
 
 [sub_resource type="Resource" id="Resource_u02xy"]
 script = ExtResource("9_tqhc5")
@@ -122,5 +122,9 @@ frontShiny = ExtResource("7_5p03b")
 backNormal = ExtResource("1_rdmry")
 backShiny = ExtResource("2_um5f2")
 icon = ExtResource("8_wveks")
+frontPicYOffset = 2
+backPicYOffset = 3
+enemyMonOffset = Vector2i(5, 1)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_tqhc5")]([SubResource("Resource_u02xy"), SubResource("Resource_myjo5"), SubResource("Resource_xvt7x"), SubResource("Resource_1m22d"), SubResource("Resource_0u6l0"), SubResource("Resource_aa8f0"), SubResource("Resource_03q25"), SubResource("Resource_oigcp"), SubResource("Resource_cpt4r"), SubResource("Resource_pg7w8"), SubResource("Resource_5hsdr"), SubResource("Resource_b851k"), SubResource("Resource_10vu3"), SubResource("Resource_xkdoh"), SubResource("Resource_rfdoc"), SubResource("Resource_q5jib"), SubResource("Resource_lhf0r")])
 formSpeciesIDTable = Array[int]([157, 997])

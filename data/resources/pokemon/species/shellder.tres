@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bwwor0yi6uc3j"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://57uf4o71jd6y" path="res://graphics/pokemon/shellder/back.png" id="1_whvty"]
-[ext_resource type="Texture2D" uid="uid://b7hkj0kieoi36" path="res://graphics/pokemon/shellder/back_shiny.png" id="2_ccblp"]
-[ext_resource type="AudioStream" uid="uid://d37msegm0xugk" path="res://sfx/se/cries/shellder.wav" id="3_pgbhy"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_avvwa"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tdk0w"]
-[ext_resource type="Texture2D" uid="uid://cjwbxqne0mx3c" path="res://graphics/pokemon/shellder/front.png" id="6_clwc2"]
-[ext_resource type="Texture2D" uid="uid://db35m3gvliprx" path="res://graphics/pokemon/shellder/front_shiny.png" id="7_xpspn"]
-[ext_resource type="Texture2D" uid="uid://djw5buo4w4yjg" path="res://graphics/pokemon/shellder/icon.png" id="8_rhg06"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tjfu8"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4a6xg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/shellder/back.png" id="1_whvty"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/shellder/back_shiny.png" id="2_ccblp"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/shellder.wav" id="3_pgbhy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_avvwa"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_tdk0w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/shellder/front.png" id="6_clwc2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/shellder/front_shiny.png" id="7_xpspn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/shellder/icon.png" id="8_rhg06"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tjfu8"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_4a6xg"]
 
 [sub_resource type="Resource" id="Resource_xckcu"]
 script = ExtResource("4_avvwa")
@@ -119,6 +119,9 @@ frontShiny = ExtResource("7_xpspn")
 backNormal = ExtResource("1_whvty")
 backShiny = ExtResource("2_ccblp")
 icon = ExtResource("8_rhg06")
+frontPicYOffset = -14
+backPicYOffset = 21
 pokemonJumpType = 2
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_tjfu8")]([SubResource("Resource_yev5p"), SubResource("Resource_ksl30"), SubResource("Resource_6o8w7"), SubResource("Resource_wprp3"), SubResource("Resource_k6tha"), SubResource("Resource_srvpq"), SubResource("Resource_60ngl"), SubResource("Resource_m5d84"), SubResource("Resource_clevh"), SubResource("Resource_1k6av"), SubResource("Resource_d77ar"), SubResource("Resource_k837k"), SubResource("Resource_3roup"), SubResource("Resource_0t4qr")])
 evolutions = Array[ExtResource("4_avvwa")]([SubResource("Resource_xckcu")])

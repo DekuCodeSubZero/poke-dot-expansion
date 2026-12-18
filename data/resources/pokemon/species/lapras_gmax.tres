@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cuhqpxw0b4qgu"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cs1ccvhn4d22a" path="res://graphics/pokemon/lapras/gmax/back.png" id="1_jtgju"]
-[ext_resource type="Texture2D" uid="uid://d3h8bdtp10iay" path="res://graphics/pokemon/lapras/gmax/back_shiny.png" id="2_8bcp3"]
-[ext_resource type="AudioStream" uid="uid://cf11qt66lpgkm" path="res://sfx/se/cries/lapras.wav" id="3_cj1uw"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uc0bh"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ypa7y"]
-[ext_resource type="Texture2D" uid="uid://cciq83wqwl60r" path="res://graphics/pokemon/lapras/gmax/front.png" id="6_7vjt1"]
-[ext_resource type="Texture2D" uid="uid://duva0w81ee0k0" path="res://graphics/pokemon/lapras/gmax/front_shiny.png" id="7_85t6l"]
-[ext_resource type="Texture2D" uid="uid://dmhwmfhugdfpf" path="res://graphics/pokemon/lapras/gmax/icon.png" id="8_8h8yw"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uynmh"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4m33v"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lapras/gmax/back.png" id="1_jtgju"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lapras/gmax/back_shiny.png" id="2_8bcp3"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/lapras.wav" id="3_cj1uw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uc0bh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ypa7y"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lapras/gmax/front.png" id="6_7vjt1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lapras/gmax/front_shiny.png" id="7_85t6l"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/lapras/gmax/icon.png" id="8_8h8yw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uynmh"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_4m33v"]
 
 [sub_resource type="Resource" id="Resource_4pu1l"]
 script = ExtResource("5_ypa7y")
@@ -133,6 +133,8 @@ backNormal = ExtResource("1_jtgju")
 backShiny = ExtResource("2_8bcp3")
 icon = ExtResource("8_8h8yw")
 backPicYOffset = 1
+enemyMonOffset = Vector2i(-1, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_uynmh")]([SubResource("Resource_jrme8"), SubResource("Resource_vbdjh"), SubResource("Resource_x4j30"), SubResource("Resource_vfrc1"), SubResource("Resource_5ixrb"), SubResource("Resource_4v4mc"), SubResource("Resource_lerbw"), SubResource("Resource_pf3tj"), SubResource("Resource_npaan"), SubResource("Resource_fkw0j"), SubResource("Resource_vkbbh"), SubResource("Resource_jymfk"), SubResource("Resource_tysrm"), SubResource("Resource_0tbib"), SubResource("Resource_r0836")])
 formSpeciesIDTable = Array[int]([131, 1498])
 formChangeTable = Array[ExtResource("5_ypa7y")]([SubResource("Resource_4pu1l"), SubResource("Resource_nw3go"), SubResource("Resource_l11wg")])

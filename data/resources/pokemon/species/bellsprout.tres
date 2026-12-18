@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dr3jmevvaqygt"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dhkj4lqggsfu4" path="res://graphics/pokemon/bellsprout/back.png" id="1_k06ew"]
-[ext_resource type="Texture2D" uid="uid://daw4ksqyi5yel" path="res://graphics/pokemon/bellsprout/back_shiny.png" id="2_ir4tp"]
-[ext_resource type="AudioStream" uid="uid://bwoejuss4ktd0" path="res://sfx/se/cries/bellsprout.wav" id="3_u4er7"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b8m8w"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6p0a5"]
-[ext_resource type="Texture2D" uid="uid://tpf6keydrjkt" path="res://graphics/pokemon/bellsprout/front.png" id="6_k3q8t"]
-[ext_resource type="Texture2D" uid="uid://dy7g3lhxqymwe" path="res://graphics/pokemon/bellsprout/front_shiny.png" id="7_d3mso"]
-[ext_resource type="Texture2D" uid="uid://c1kgydhjjun27" path="res://graphics/pokemon/bellsprout/icon.png" id="8_56ve8"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0k5tl"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_3xsy3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bellsprout/back.png" id="1_k06ew"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bellsprout/back_shiny.png" id="2_ir4tp"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/bellsprout.wav" id="3_u4er7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b8m8w"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6p0a5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bellsprout/front.png" id="6_k3q8t"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bellsprout/front_shiny.png" id="7_d3mso"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/bellsprout/icon.png" id="8_56ve8"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_0k5tl"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_3xsy3"]
 
 [sub_resource type="Resource" id="Resource_2e1p2"]
 script = ExtResource("4_b8m8w")
@@ -116,6 +116,9 @@ frontShiny = ExtResource("7_d3mso")
 backNormal = ExtResource("1_k06ew")
 backShiny = ExtResource("2_ir4tp")
 icon = ExtResource("8_56ve8")
+frontPicYOffset = -7
+backPicYOffset = 11
 pokemonJumpType = 3
+enemyMonOffset = Vector2i(-2, -1)
 levelUpLearnset = Array[ExtResource("9_0k5tl")]([SubResource("Resource_xli6n"), SubResource("Resource_f2l63"), SubResource("Resource_lgvty"), SubResource("Resource_iiocw"), SubResource("Resource_lehvf"), SubResource("Resource_ygjwv"), SubResource("Resource_xxiqr"), SubResource("Resource_i0i52"), SubResource("Resource_b0vhh"), SubResource("Resource_6caa8"), SubResource("Resource_ov3km"), SubResource("Resource_14fm7"), SubResource("Resource_gjoda"), SubResource("Resource_ue8u6")])
 evolutions = Array[ExtResource("4_b8m8w")]([SubResource("Resource_2e1p2")])

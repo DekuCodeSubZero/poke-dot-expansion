@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cm50gwamkigh2"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://pl85vxepu313" path="res://graphics/pokemon/porygon2/back.png" id="1_7e3ge"]
-[ext_resource type="Texture2D" uid="uid://nctje0535cik" path="res://graphics/pokemon/porygon2/back_shiny.png" id="2_bl3p7"]
-[ext_resource type="AudioStream" uid="uid://4mbatsnpql6p" path="res://sfx/se/cries/porygon2.wav" id="3_p8xsf"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8l7t1"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c5wo1"]
-[ext_resource type="Texture2D" uid="uid://bwjnfueh002a2" path="res://graphics/pokemon/porygon2/front.png" id="6_jnkq4"]
-[ext_resource type="Texture2D" uid="uid://coeiytkj3e8de" path="res://graphics/pokemon/porygon2/front_shiny.png" id="7_3kdbj"]
-[ext_resource type="Texture2D" uid="uid://cd0e0e5ixsrv" path="res://graphics/pokemon/porygon2/icon.png" id="8_2tn2e"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ywvxi"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sevbw"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/porygon2/back.png" id="1_7e3ge"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/porygon2/back_shiny.png" id="2_bl3p7"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/porygon2.wav" id="3_p8xsf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8l7t1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c5wo1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/porygon2/front.png" id="6_jnkq4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/porygon2/front_shiny.png" id="7_3kdbj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/porygon2/icon.png" id="8_2tn2e"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ywvxi"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_sevbw"]
 
 [sub_resource type="Resource" id="Resource_g5x47"]
 script = ExtResource("4_8l7t1")
@@ -125,7 +125,8 @@ frontShiny = ExtResource("7_3kdbj")
 backNormal = ExtResource("1_7e3ge")
 backShiny = ExtResource("2_bl3p7")
 icon = ExtResource("8_2tn2e")
-frontPicYOffset = 15
+frontPicYOffset = -5
+backPicYOffset = 11
 pokemonJumpType = 1
 levelUpLearnset = Array[ExtResource("9_ywvxi")]([SubResource("Resource_dcnu3"), SubResource("Resource_74485"), SubResource("Resource_2btb2"), SubResource("Resource_mi8x3"), SubResource("Resource_cu4oo"), SubResource("Resource_ccj1x"), SubResource("Resource_t3hjl"), SubResource("Resource_g4n14"), SubResource("Resource_v0h7q"), SubResource("Resource_o0srd"), SubResource("Resource_3rt5p"), SubResource("Resource_1ypbo"), SubResource("Resource_tfai6"), SubResource("Resource_h5waw"), SubResource("Resource_a50ql")])
 evolutions = Array[ExtResource("4_8l7t1")]([SubResource("Resource_g5x47"), SubResource("Resource_4iq80")])

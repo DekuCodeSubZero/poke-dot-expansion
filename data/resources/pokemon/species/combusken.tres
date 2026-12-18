@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bpyoaj6dbnca"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dhqnvifdpswe" path="res://graphics/pokemon/combusken/back.png" id="1_dpd45"]
-[ext_resource type="Texture2D" uid="uid://dbv8m56ubal2f" path="res://graphics/pokemon/combusken/back_shiny.png" id="2_pasgd"]
-[ext_resource type="AudioStream" uid="uid://b8qngi00do1c5" path="res://sfx/se/cries/combusken.wav" id="3_feqat"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_63db7"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7hlq4"]
-[ext_resource type="Texture2D" uid="uid://s3ir1vaw2qcg" path="res://graphics/pokemon/combusken/front.png" id="6_c5cwl"]
-[ext_resource type="Texture2D" uid="uid://f6bnocctk8d4" path="res://graphics/pokemon/combusken/front_shiny.png" id="7_l7n3i"]
-[ext_resource type="Texture2D" uid="uid://qu4ppshemx86" path="res://graphics/pokemon/combusken/icon.png" id="8_u6mtj"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4qauy"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_cajhj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/combusken/back.png" id="1_dpd45"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/combusken/back_shiny.png" id="2_pasgd"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/combusken.wav" id="3_feqat"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_63db7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_7hlq4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/combusken/front.png" id="6_c5cwl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/combusken/front_shiny.png" id="7_l7n3i"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/combusken/icon.png" id="8_u6mtj"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4qauy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_cajhj"]
 
 [sub_resource type="Resource" id="Resource_g6s24"]
 script = ExtResource("4_63db7")
@@ -134,5 +134,9 @@ frontShiny = ExtResource("7_l7n3i")
 backNormal = ExtResource("1_dpd45")
 backShiny = ExtResource("2_pasgd")
 icon = ExtResource("8_u6mtj")
+frontPicYOffset = -3
+backPicYOffset = 1
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_4qauy")]([SubResource("Resource_gx3a8"), SubResource("Resource_h8ovp"), SubResource("Resource_pkqfw"), SubResource("Resource_gr5he"), SubResource("Resource_b27uj"), SubResource("Resource_4kstk"), SubResource("Resource_dsh0s"), SubResource("Resource_cwv0w"), SubResource("Resource_wkd77"), SubResource("Resource_u4t86"), SubResource("Resource_lqhua"), SubResource("Resource_q2grj"), SubResource("Resource_88f3a"), SubResource("Resource_fs1nr"), SubResource("Resource_j5a0l"), SubResource("Resource_gppba"), SubResource("Resource_kmqbu"), SubResource("Resource_07jst")])
 evolutions = Array[ExtResource("4_63db7")]([SubResource("Resource_g6s24")])

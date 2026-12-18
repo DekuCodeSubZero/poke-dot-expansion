@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://clpo51fe1jup3"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dl8l8ku0dtov" path="res://graphics/pokemon/wurmple/back.png" id="1_bxfmc"]
-[ext_resource type="Texture2D" uid="uid://n751ceb5nyo1" path="res://graphics/pokemon/wurmple/back_shiny.png" id="2_acd71"]
-[ext_resource type="AudioStream" uid="uid://gvq38pb2u3kw" path="res://sfx/se/cries/wurmple.wav" id="3_xyhph"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q2xeb"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rjmr"]
-[ext_resource type="Texture2D" uid="uid://bfw1u5anpiiod" path="res://graphics/pokemon/wurmple/front.png" id="6_w56tg"]
-[ext_resource type="Texture2D" uid="uid://te7ffxf3vdq0" path="res://graphics/pokemon/wurmple/front_shiny.png" id="7_naitq"]
-[ext_resource type="Texture2D" uid="uid://dckdwacmmte7r" path="res://graphics/pokemon/wurmple/icon.png" id="8_ofgkl"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bothi"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_si0q0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/wurmple/back.png" id="1_bxfmc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/wurmple/back_shiny.png" id="2_acd71"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/wurmple.wav" id="3_xyhph"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_q2xeb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_8rjmr"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/wurmple/front.png" id="6_w56tg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/wurmple/front_shiny.png" id="7_naitq"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/wurmple/icon.png" id="8_ofgkl"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_bothi"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_si0q0"]
 
 [sub_resource type="Resource" id="Resource_a8q6t"]
 script = ExtResource("4_q2xeb")
@@ -75,6 +75,8 @@ frontShiny = ExtResource("7_naitq")
 backNormal = ExtResource("1_bxfmc")
 backShiny = ExtResource("2_acd71")
 icon = ExtResource("8_ofgkl")
+frontPicYOffset = -9
+backPicYOffset = 6
 pokemonJumpType = 2
 levelUpLearnset = Array[ExtResource("9_bothi")]([SubResource("Resource_txpuy"), SubResource("Resource_bydc6"), SubResource("Resource_1hyke"), SubResource("Resource_cdhd3")])
 evolutions = Array[ExtResource("4_q2xeb")]([SubResource("Resource_a8q6t"), SubResource("Resource_773jy")])

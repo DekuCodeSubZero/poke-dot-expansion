@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b8cdw2dln3ujj"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://basiia14xkjgw" path="res://graphics/pokemon/ogerpon/hearthflame_tera/back.png" id="1_w20rl"]
-[ext_resource type="Texture2D" uid="uid://bro624c8valae" path="res://graphics/pokemon/ogerpon/hearthflame_tera/back_shiny.png" id="2_2ehak"]
-[ext_resource type="AudioStream" uid="uid://3uaqacqajj4w" path="res://sfx/se/cries/ogerpon.wav" id="3_7cdj4"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a78gx"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_78srn"]
-[ext_resource type="Texture2D" uid="uid://cxxmxn3lauequ" path="res://graphics/pokemon/ogerpon/hearthflame_tera/front.png" id="6_17lly"]
-[ext_resource type="Texture2D" uid="uid://c8xaepdskj043" path="res://graphics/pokemon/ogerpon/hearthflame_tera/front_shiny.png" id="7_5tqsv"]
-[ext_resource type="Texture2D" uid="uid://ckbjolwt6l43j" path="res://graphics/pokemon/ogerpon/hearthflame_tera/icon.png" id="8_2ehak"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_c01e7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="9_3hfrh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/hearthflame_tera/back.png" id="1_w20rl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/hearthflame_tera/back_shiny.png" id="2_2ehak"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/ogerpon.wav" id="3_7cdj4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_a78gx"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_78srn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/hearthflame_tera/front.png" id="6_17lly"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/hearthflame_tera/front_shiny.png" id="7_5tqsv"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/ogerpon/hearthflame_tera/icon.png" id="8_2ehak"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="8_c01e7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="9_3hfrh"]
 
 [sub_resource type="Resource" id="Resource_ef2hq"]
 script = ExtResource("5_78srn")
@@ -163,6 +163,9 @@ frontShiny = ExtResource("7_5tqsv")
 backNormal = ExtResource("1_w20rl")
 backShiny = ExtResource("2_2ehak")
 icon = ExtResource("8_2ehak")
+frontPicYOffset = 3
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("8_c01e7")]([SubResource("Resource_ncesm"), SubResource("Resource_m1llb"), SubResource("Resource_dwm2t"), SubResource("Resource_u00xq"), SubResource("Resource_w3m2t"), SubResource("Resource_asaw8"), SubResource("Resource_ir5of"), SubResource("Resource_r82vt"), SubResource("Resource_1vpqb"), SubResource("Resource_dwgtu"), SubResource("Resource_yuu5o"), SubResource("Resource_vme4c"), SubResource("Resource_ih7gb"), SubResource("Resource_61ltt"), SubResource("Resource_r6j18"), SubResource("Resource_mye8u"), SubResource("Resource_4064m"), SubResource("Resource_t2cs5"), SubResource("Resource_160jr")])
 formSpeciesIDTable = Array[int]([1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423])
 formChangeTable = Array[ExtResource("5_78srn")]([SubResource("Resource_ef2hq"), SubResource("Resource_nsqi4"), SubResource("Resource_or37k"), SubResource("Resource_w7jib"), SubResource("Resource_jphhl"), SubResource("Resource_3umh5")])

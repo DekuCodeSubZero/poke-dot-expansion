@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://b2lqqp1nq8wpo"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bnxiiwpjxemlq" path="res://graphics/pokemon/vaporeon/back.png" id="1_aoqn8"]
-[ext_resource type="Texture2D" uid="uid://dfcitdxe8p3yl" path="res://graphics/pokemon/vaporeon/back_shiny.png" id="2_a2pmg"]
-[ext_resource type="AudioStream" uid="uid://cuivxxqhta1dq" path="res://sfx/se/cries/vaporeon.wav" id="3_vwxdl"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xeb7h"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_duked"]
-[ext_resource type="Texture2D" uid="uid://8t8h881moct" path="res://graphics/pokemon/vaporeon/front.png" id="6_qbps4"]
-[ext_resource type="Texture2D" uid="uid://cp6pijkgm4rw2" path="res://graphics/pokemon/vaporeon/front_shiny.png" id="7_r2uj5"]
-[ext_resource type="Texture2D" uid="uid://bhlvjrjbx6hyv" path="res://graphics/pokemon/vaporeon/icon.png" id="8_1n6f7"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kmse7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_b7v6d"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/vaporeon/back.png" id="1_aoqn8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/vaporeon/back_shiny.png" id="2_a2pmg"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/vaporeon.wav" id="3_vwxdl"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xeb7h"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_duked"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/vaporeon/front.png" id="6_qbps4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/vaporeon/front_shiny.png" id="7_r2uj5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/vaporeon/icon.png" id="8_1n6f7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kmse7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_b7v6d"]
 
 [sub_resource type="Resource" id="Resource_h3dmq"]
 script = ExtResource("9_kmse7")
@@ -151,4 +151,8 @@ frontShiny = ExtResource("7_r2uj5")
 backNormal = ExtResource("1_aoqn8")
 backShiny = ExtResource("2_a2pmg")
 icon = ExtResource("8_1n6f7")
+frontPicYOffset = -7
+backPicYOffset = 5
+enemyMonOffset = Vector2i(-4, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_kmse7")]([SubResource("Resource_h3dmq"), SubResource("Resource_fnf5a"), SubResource("Resource_a4i3t"), SubResource("Resource_dash6"), SubResource("Resource_lqgq4"), SubResource("Resource_iinpi"), SubResource("Resource_dq0ud"), SubResource("Resource_0suqo"), SubResource("Resource_v5aax"), SubResource("Resource_0ujya"), SubResource("Resource_x7b2o"), SubResource("Resource_27rhl"), SubResource("Resource_ki6pv"), SubResource("Resource_sra7a"), SubResource("Resource_qkqyv"), SubResource("Resource_7nk13"), SubResource("Resource_sqhpi"), SubResource("Resource_dfe3o"), SubResource("Resource_2uvi2"), SubResource("Resource_5iqbn"), SubResource("Resource_q0oro"), SubResource("Resource_7fd4y"), SubResource("Resource_gxta2"), SubResource("Resource_q3uvi")])
