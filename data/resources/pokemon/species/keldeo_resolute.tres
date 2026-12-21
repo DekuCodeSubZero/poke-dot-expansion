@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://diynxempx35rv"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ct8ligrdwb0ue" path="res://graphics/pokemon/keldeo/resolute/back.png" id="1_gw3fx"]
-[ext_resource type="Texture2D" uid="uid://c41ncdoqvghqb" path="res://graphics/pokemon/keldeo/resolute/back_shiny.png" id="2_a57sq"]
-[ext_resource type="AudioStream" uid="uid://b8w810fgtn3p5" path="res://sfx/se/cries/keldeo.wav" id="3_arjgp"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xqm0j"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0kij7"]
-[ext_resource type="Texture2D" uid="uid://bbh3f66cygg5k" path="res://graphics/pokemon/keldeo/resolute/front.png" id="6_gkc7r"]
-[ext_resource type="Texture2D" uid="uid://ltdi1px14gue" path="res://graphics/pokemon/keldeo/resolute/front_shiny.png" id="7_qj7sd"]
-[ext_resource type="Texture2D" uid="uid://bpvwk8ko742u5" path="res://graphics/pokemon/keldeo/resolute/icon.png" id="8_4qcm4"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pihxm"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_2gbic"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/keldeo/resolute/back.png" id="1_gw3fx"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/keldeo/resolute/back_shiny.png" id="2_a57sq"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/keldeo.wav" id="3_arjgp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xqm0j"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0kij7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/keldeo/resolute/front.png" id="6_gkc7r"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/keldeo/resolute/front_shiny.png" id="7_qj7sd"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/keldeo/resolute/icon.png" id="8_4qcm4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_pihxm"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_2gbic"]
 
 [sub_resource type="Resource" id="Resource_p7n0e"]
 script = ExtResource("5_0kij7")
@@ -127,8 +127,9 @@ frontShiny = ExtResource("7_qj7sd")
 backNormal = ExtResource("1_gw3fx")
 backShiny = ExtResource("2_a57sq")
 icon = ExtResource("8_4qcm4")
-frontPicYOffset = 2
+frontPicYOffset = 1
 backPicYOffset = 3
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_pihxm")]([SubResource("Resource_uan1o"), SubResource("Resource_kw2be"), SubResource("Resource_blrwf"), SubResource("Resource_wkl5x"), SubResource("Resource_k8t18"), SubResource("Resource_6inv8"), SubResource("Resource_e8lu0"), SubResource("Resource_laj6a"), SubResource("Resource_2yiay"), SubResource("Resource_j7qlo"), SubResource("Resource_6tqkw"), SubResource("Resource_si2kw"), SubResource("Resource_uywuf"), SubResource("Resource_44wwt"), SubResource("Resource_mw41r")])
 formSpeciesIDTable = Array[int]([647, 1106])
 formChangeTable = Array[ExtResource("5_0kij7")]([SubResource("Resource_p7n0e"), SubResource("Resource_t7j8i")])

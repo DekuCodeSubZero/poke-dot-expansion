@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dns0lcwdgdtex"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://c0wjtqmscj07e" path="res://graphics/pokemon/pikachu/partner/back.png" id="1_05jh3"]
-[ext_resource type="Texture2D" uid="uid://ce11qewir1bc3" path="res://graphics/pokemon/pikachu/partner/back_shiny.png" id="2_hjwts"]
-[ext_resource type="AudioStream" uid="uid://vet0h0u740mj" path="res://sfx/se/cries/pikachu.wav" id="3_mqtf2"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_57rpk"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1koqq"]
-[ext_resource type="Texture2D" uid="uid://b4p2vsowb4n35" path="res://graphics/pokemon/pikachu/partner/front.png" id="6_4ekw0"]
-[ext_resource type="Texture2D" uid="uid://e5b13c4m4gv1" path="res://graphics/pokemon/pikachu/partner/front_shiny.png" id="7_ty1kv"]
-[ext_resource type="Texture2D" uid="uid://c45r2wnmo4gbw" path="res://graphics/pokemon/pikachu/partner/icon.png" id="8_wpv71"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3vsu3"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_603if"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pikachu/partner/back.png" id="1_05jh3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pikachu/partner/back_shiny.png" id="2_hjwts"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/pikachu.wav" id="3_mqtf2"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_57rpk"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_1koqq"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pikachu/partner/front.png" id="6_4ekw0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pikachu/partner/front_shiny.png" id="7_ty1kv"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/pikachu/partner/icon.png" id="8_wpv71"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_3vsu3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_603if"]
 
 [sub_resource type="Resource" id="Resource_lhe80"]
 script = ExtResource("9_3vsu3")
@@ -135,8 +135,9 @@ frontShiny = ExtResource("7_ty1kv")
 backNormal = ExtResource("1_05jh3")
 backShiny = ExtResource("2_hjwts")
 icon = ExtResource("8_wpv71")
-frontPicYOffset = 9
+frontPicYOffset = -6
 backPicYOffset = 4
 pokemonJumpType = 1
+enemyMonOffset = Vector2i(-5, 0)
 levelUpLearnset = Array[ExtResource("9_3vsu3")]([SubResource("Resource_lhe80"), SubResource("Resource_hbfj0"), SubResource("Resource_da1b5"), SubResource("Resource_gh727"), SubResource("Resource_58km7"), SubResource("Resource_w07cj"), SubResource("Resource_p3toi"), SubResource("Resource_j4kl3"), SubResource("Resource_3t4ru"), SubResource("Resource_a76vn"), SubResource("Resource_cmg3f"), SubResource("Resource_bvh3o"), SubResource("Resource_5q5ef"), SubResource("Resource_vghe2"), SubResource("Resource_vargp"), SubResource("Resource_3q2r8"), SubResource("Resource_oq3vw"), SubResource("Resource_1lmug"), SubResource("Resource_dhyyr"), SubResource("Resource_j60k3")])
 formSpeciesIDTable = Array[int]([25, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1493, 1487])

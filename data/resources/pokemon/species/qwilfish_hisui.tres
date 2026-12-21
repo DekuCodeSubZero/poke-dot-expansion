@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://d12016diys62x"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ckq5ktys3c16r" path="res://graphics/pokemon/qwilfish/hisui/back.png" id="1_yjye6"]
-[ext_resource type="Texture2D" uid="uid://dct6h1yhw1qyo" path="res://graphics/pokemon/qwilfish/hisui/back_shiny.png" id="2_p6arv"]
-[ext_resource type="AudioStream" uid="uid://xh1a02lag50k" path="res://sfx/se/cries/qwilfish.wav" id="3_6ddgq"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wwrx4"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5wvjo"]
-[ext_resource type="Texture2D" uid="uid://ctopvahatbyud" path="res://graphics/pokemon/qwilfish/hisui/front.png" id="6_wnsa8"]
-[ext_resource type="Texture2D" uid="uid://fcvy836ukcir" path="res://graphics/pokemon/qwilfish/hisui/front_shiny.png" id="7_kcpj4"]
-[ext_resource type="Texture2D" uid="uid://b4hcqn06ye5dh" path="res://graphics/pokemon/qwilfish/hisui/icon.png" id="8_6tr8e"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ym3py"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_iltnq"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/qwilfish/hisui/back.png" id="1_yjye6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/qwilfish/hisui/back_shiny.png" id="2_p6arv"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/qwilfish.wav" id="3_6ddgq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_wwrx4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_5wvjo"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/qwilfish/hisui/front.png" id="6_wnsa8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/qwilfish/hisui/front_shiny.png" id="7_kcpj4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/qwilfish/hisui/icon.png" id="8_6tr8e"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ym3py"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_iltnq"]
 
 [sub_resource type="Resource" id="Resource_sjyau"]
 script = ExtResource("4_wwrx4")
@@ -134,9 +134,11 @@ frontShiny = ExtResource("7_kcpj4")
 backNormal = ExtResource("1_yjye6")
 backShiny = ExtResource("2_p6arv")
 icon = ExtResource("8_6tr8e")
-frontPicYOffset = 16
+frontPicYOffset = -3
 backPicYOffset = 8
 enemyMonElevation = 9
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_ym3py")]([SubResource("Resource_inspx"), SubResource("Resource_0moag"), SubResource("Resource_di5ji"), SubResource("Resource_mod6r"), SubResource("Resource_yyvpk"), SubResource("Resource_qooa1"), SubResource("Resource_8urtb"), SubResource("Resource_dh8uh"), SubResource("Resource_1hh7b"), SubResource("Resource_1cxyv"), SubResource("Resource_tmnay"), SubResource("Resource_34n2e"), SubResource("Resource_bn0mv"), SubResource("Resource_vrpyo"), SubResource("Resource_trpbt"), SubResource("Resource_ybd0v"), SubResource("Resource_b3euq")])
 evolutions = Array[ExtResource("4_wwrx4")]([SubResource("Resource_sjyau")])
 formSpeciesIDTable = Array[int]([211, 998])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://78xcbbc4fy7w"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dtapax6bd7yo2" path="res://graphics/pokemon/weezing/galar/back.png" id="1_2ggpi"]
-[ext_resource type="Texture2D" uid="uid://ckwloldt8sami" path="res://graphics/pokemon/weezing/galar/back_shiny.png" id="2_1eq2v"]
-[ext_resource type="AudioStream" uid="uid://d4ib086bkqanr" path="res://sfx/se/cries/weezing.wav" id="3_qm2hg"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dmju3"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hllyg"]
-[ext_resource type="Texture2D" uid="uid://ufid6vgrlb30" path="res://graphics/pokemon/weezing/galar/front.png" id="6_0mq2w"]
-[ext_resource type="Texture2D" uid="uid://cqxy3v1s1br6t" path="res://graphics/pokemon/weezing/galar/front_shiny.png" id="7_gro2l"]
-[ext_resource type="Texture2D" uid="uid://8rmoj0tkl22c" path="res://graphics/pokemon/weezing/galar/icon.png" id="8_n7a7n"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ml6et"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_he2lj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weezing/galar/back.png" id="1_2ggpi"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weezing/galar/back_shiny.png" id="2_1eq2v"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/weezing.wav" id="3_qm2hg"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dmju3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_hllyg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weezing/galar/front.png" id="6_0mq2w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weezing/galar/front_shiny.png" id="7_gro2l"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weezing/galar/icon.png" id="8_n7a7n"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ml6et"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_he2lj"]
 
 [sub_resource type="Resource" id="Resource_cpsp6"]
 script = ExtResource("9_ml6et")
@@ -147,7 +147,10 @@ frontShiny = ExtResource("7_gro2l")
 backNormal = ExtResource("1_2ggpi")
 backShiny = ExtResource("2_1eq2v")
 icon = ExtResource("8_n7a7n")
+frontPicYOffset = 7
 enemyMonElevation = 6
+enemyMonOffset = Vector2i(2, 2)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_ml6et")]([SubResource("Resource_cpsp6"), SubResource("Resource_ssce0"), SubResource("Resource_nif43"), SubResource("Resource_nuosr"), SubResource("Resource_hrlos"), SubResource("Resource_qyc2b"), SubResource("Resource_de1w0"), SubResource("Resource_ioado"), SubResource("Resource_weblo"), SubResource("Resource_4rx8y"), SubResource("Resource_3jq5c"), SubResource("Resource_ysefx"), SubResource("Resource_mew1a"), SubResource("Resource_vtgdj"), SubResource("Resource_3o1gm"), SubResource("Resource_qlbu5"), SubResource("Resource_b1552"), SubResource("Resource_qyb43"), SubResource("Resource_vaxc0"), SubResource("Resource_41rqe"), SubResource("Resource_01n57"), SubResource("Resource_02rxi")])
 formSpeciesIDTable = Array[int]([110, 980])
 isGalarianForm = true

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dnw242gwtgiba"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://wfvidm78xh55" path="res://graphics/pokemon/arcanine/hisui/back.png" id="1_dbqml"]
-[ext_resource type="Texture2D" uid="uid://7hbatg5l6fe8" path="res://graphics/pokemon/arcanine/hisui/back_shiny.png" id="2_igbxq"]
-[ext_resource type="AudioStream" uid="uid://b4q3544o5v7w5" path="res://sfx/se/cries/arcanine.wav" id="3_11bkw"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3l2w7"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c8qkn"]
-[ext_resource type="Texture2D" uid="uid://cnr1dirayaw3x" path="res://graphics/pokemon/arcanine/hisui/front.png" id="6_4kqci"]
-[ext_resource type="Texture2D" uid="uid://daqp2xlqa8hy6" path="res://graphics/pokemon/arcanine/hisui/front_shiny.png" id="7_46kqm"]
-[ext_resource type="Texture2D" uid="uid://dibd24qxdsdgm" path="res://graphics/pokemon/arcanine/hisui/icon.png" id="8_kxxre"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fwmr1"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_77rrm"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arcanine/hisui/back.png" id="1_dbqml"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arcanine/hisui/back_shiny.png" id="2_igbxq"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/arcanine.wav" id="3_11bkw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_3l2w7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_c8qkn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arcanine/hisui/front.png" id="6_4kqci"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arcanine/hisui/front_shiny.png" id="7_46kqm"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/arcanine/hisui/icon.png" id="8_kxxre"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_fwmr1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_77rrm"]
 
 [sub_resource type="Resource" id="Resource_b831b"]
 script = ExtResource("9_fwmr1")
@@ -125,6 +125,8 @@ backNormal = ExtResource("1_dbqml")
 backShiny = ExtResource("2_igbxq")
 icon = ExtResource("8_kxxre")
 backPicYOffset = 3
+enemyMonOffset = Vector2i(-1, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_fwmr1")]([SubResource("Resource_b831b"), SubResource("Resource_vigx5"), SubResource("Resource_x4isk"), SubResource("Resource_p4gnl"), SubResource("Resource_jop0g"), SubResource("Resource_tg5rd"), SubResource("Resource_gkvio"), SubResource("Resource_d7bgy"), SubResource("Resource_dryq7"), SubResource("Resource_8ehqe"), SubResource("Resource_4yuvp"), SubResource("Resource_2x4sq"), SubResource("Resource_xukwh"), SubResource("Resource_fg8jm"), SubResource("Resource_tshwl"), SubResource("Resource_0bahc"), SubResource("Resource_43bll"), SubResource("Resource_ljdlg"), SubResource("Resource_xcvxu")])
 formSpeciesIDTable = Array[int]([59, 994])
 isHisuianForm = true

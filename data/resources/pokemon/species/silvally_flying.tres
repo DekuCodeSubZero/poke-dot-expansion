@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://despdq8ghs8ed"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://m07vrowehy1h" path="res://graphics/pokemon/silvally/back.png" id="1_ex3b6"]
-[ext_resource type="Texture2D" uid="uid://dgk6tcjsdvepe" path="res://graphics/pokemon/silvally/back_shiny.png" id="2_kentu"]
-[ext_resource type="AudioStream" uid="uid://305fb42wb6xl" path="res://sfx/se/cries/silvally.wav" id="3_0fmwe"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tdxne"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4ri64"]
-[ext_resource type="Texture2D" uid="uid://c63cpfu2ohn0i" path="res://graphics/pokemon/silvally/front.png" id="6_ax4jg"]
-[ext_resource type="Texture2D" uid="uid://2betsksw1e7h" path="res://graphics/pokemon/silvally/front_shiny.png" id="7_0rpjv"]
-[ext_resource type="Texture2D" uid="uid://q0qr3228cvvg" path="res://graphics/pokemon/silvally/icon.png" id="8_fbrvc"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r07ux"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_1cshl"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silvally/flying/back.png" id="1_ex3b6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silvally/flying/back_shiny.png" id="2_kentu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/silvally.wav" id="3_0fmwe"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_tdxne"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_4ri64"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silvally/flying/front.png" id="6_0fmwe"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silvally/flying/front_shiny.png" id="7_tdxne"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/silvally/icon.png" id="8_fbrvc"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_r07ux"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_1cshl"]
 
 [sub_resource type="Resource" id="Resource_iec7v"]
 script = ExtResource("5_4ri64")
@@ -264,11 +264,14 @@ natDexNum = 773
 height = 2.3
 weight = 100.5
 bodyColor = 7
-frontNormal = ExtResource("6_ax4jg")
-frontShiny = ExtResource("7_0rpjv")
+frontNormal = ExtResource("6_0fmwe")
+frontShiny = ExtResource("7_tdxne")
 backNormal = ExtResource("1_ex3b6")
 backShiny = ExtResource("2_kentu")
 icon = ExtResource("8_fbrvc")
+frontPicYOffset = 2
+enemyMonOffset = Vector2i(3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_r07ux")]([SubResource("Resource_j4kot"), SubResource("Resource_u733p"), SubResource("Resource_p04x8"), SubResource("Resource_hhj0c"), SubResource("Resource_fdel1"), SubResource("Resource_vo6k6"), SubResource("Resource_4j6xy"), SubResource("Resource_i88fl"), SubResource("Resource_xrmo7"), SubResource("Resource_6oijt"), SubResource("Resource_hclk7"), SubResource("Resource_mu5da"), SubResource("Resource_tna24"), SubResource("Resource_pw27k"), SubResource("Resource_6e1fb"), SubResource("Resource_kvok3"), SubResource("Resource_hs6ee"), SubResource("Resource_filhh"), SubResource("Resource_0p85v"), SubResource("Resource_e0x6j"), SubResource("Resource_b7ido"), SubResource("Resource_o3ehr"), SubResource("Resource_w4beo")])
 formSpeciesIDTable = Array[int]([773, 1176, 1177, 1178, 1179, 1180, 1181, 1182, 1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1191, 1192])
 formChangeTable = Array[ExtResource("5_4ri64")]([SubResource("Resource_iec7v"), SubResource("Resource_310d4"), SubResource("Resource_u5xgc"), SubResource("Resource_oemi8"), SubResource("Resource_kjgiw"), SubResource("Resource_48i1i"), SubResource("Resource_02m25"), SubResource("Resource_pxa4t"), SubResource("Resource_aaeyb"), SubResource("Resource_f8jjw"), SubResource("Resource_w5klu"), SubResource("Resource_m88cw"), SubResource("Resource_38nfd"), SubResource("Resource_ny6aj"), SubResource("Resource_vvwne"), SubResource("Resource_1doch"), SubResource("Resource_pv0k4"), SubResource("Resource_4d7hr")])

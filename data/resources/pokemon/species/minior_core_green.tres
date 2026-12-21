@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cfgf7jsnepvxi"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://flqhfur7wipe" path="res://graphics/pokemon/minior/back.png" id="1_mk5rv"]
-[ext_resource type="Texture2D" uid="uid://qqm7do0njrwo" path="res://graphics/pokemon/minior/back_shiny.png" id="2_qcn1s"]
-[ext_resource type="AudioStream" uid="uid://b240weq81wwvw" path="res://sfx/se/cries/minior.wav" id="3_5chbw"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v6akk"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_peyf2"]
-[ext_resource type="Texture2D" uid="uid://cphytpn17y12u" path="res://graphics/pokemon/minior/front.png" id="6_mdw3q"]
-[ext_resource type="Texture2D" uid="uid://dqvalw7jyrggq" path="res://graphics/pokemon/minior/front_shiny.png" id="7_nussl"]
-[ext_resource type="Texture2D" uid="uid://bos07ynjimmjw" path="res://graphics/pokemon/minior/icon.png" id="8_v4cwg"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uarss"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_37s6s"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/minior/core/green/back.png" id="1_mk5rv"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/minior/core/green/back_shiny.png" id="2_qcn1s"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/minior.wav" id="3_5chbw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_v6akk"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_peyf2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/minior/core/green/front.png" id="6_5chbw"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/minior/core/green/front_shiny.png" id="7_v6akk"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/minior/core/green/icon.png" id="8_peyf2"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_uarss"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_37s6s"]
 
 [sub_resource type="Resource" id="Resource_jjl44"]
 script = ExtResource("9_uarss")
@@ -115,13 +115,14 @@ soon die off. It's possible that it
 may survive if it's put into a Poké Ball
 quickly enough."
 bodyColor = 3
-frontNormal = ExtResource("6_mdw3q")
-frontShiny = ExtResource("7_nussl")
+frontNormal = ExtResource("6_5chbw")
+frontShiny = ExtResource("7_v6akk")
 backNormal = ExtResource("1_mk5rv")
 backShiny = ExtResource("2_qcn1s")
-icon = ExtResource("8_v4cwg")
-frontPicYOffset = 16
-backPicYOffset = 13
+icon = ExtResource("8_peyf2")
+frontPicYOffset = -4
+backPicYOffset = 11
 enemyMonElevation = 17
+enemyMonOffset = Vector2i(1, 0)
 levelUpLearnset = Array[ExtResource("9_uarss")]([SubResource("Resource_jjl44"), SubResource("Resource_acrq1"), SubResource("Resource_8tkll"), SubResource("Resource_flbj5"), SubResource("Resource_ik6p0"), SubResource("Resource_kf82q"), SubResource("Resource_ny4es"), SubResource("Resource_fpfjn"), SubResource("Resource_xf4km"), SubResource("Resource_18byy"), SubResource("Resource_acwgj"), SubResource("Resource_aywjy"), SubResource("Resource_ijkwd"), SubResource("Resource_q2mep"), SubResource("Resource_2ywm6")])
 formSpeciesIDTable = Array[int]([774, 1193, 1194, 1195, 1196, 1197, 1198, 1199, 1200, 1201, 1202, 1203, 1204, 1205])
