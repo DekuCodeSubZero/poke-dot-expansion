@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://801o4dyt2nlr"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://db5b7e441yx86" path="res://graphics/pokemon/palpitoad/back.png" id="1_wa0i3"]
-[ext_resource type="Texture2D" uid="uid://cqhyg6e6bnmfd" path="res://graphics/pokemon/palpitoad/back_shiny.png" id="2_uoxig"]
-[ext_resource type="AudioStream" uid="uid://bmhlcv8xu36hr" path="res://sfx/se/cries/palpitoad.wav" id="3_7fxgq"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lbtf3"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ohsnn"]
-[ext_resource type="Texture2D" uid="uid://dvw57b73a48wh" path="res://graphics/pokemon/palpitoad/front.png" id="6_e47e7"]
-[ext_resource type="Texture2D" uid="uid://dm5eiinmxryn0" path="res://graphics/pokemon/palpitoad/front_shiny.png" id="7_cr2jn"]
-[ext_resource type="Texture2D" uid="uid://dlfxsbw3wk18q" path="res://graphics/pokemon/palpitoad/icon.png" id="8_r67x7"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_178hc"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ba3b5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/palpitoad/back.png" id="1_wa0i3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/palpitoad/back_shiny.png" id="2_uoxig"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/palpitoad.wav" id="3_7fxgq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lbtf3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ohsnn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/palpitoad/front.png" id="6_e47e7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/palpitoad/front_shiny.png" id="7_cr2jn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/palpitoad/icon.png" id="8_r67x7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_178hc"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_ba3b5"]
 
 [sub_resource type="Resource" id="Resource_0tw3u"]
 script = ExtResource("4_lbtf3")
@@ -116,7 +116,8 @@ frontShiny = ExtResource("7_cr2jn")
 backNormal = ExtResource("1_wa0i3")
 backShiny = ExtResource("2_uoxig")
 icon = ExtResource("8_r67x7")
-frontPicYOffset = 11
+frontPicYOffset = -8
 backPicYOffset = 12
+enemyMonOffset = Vector2i(-1, 0)
 levelUpLearnset = Array[ExtResource("9_178hc")]([SubResource("Resource_ux3m5"), SubResource("Resource_6051t"), SubResource("Resource_wxb6b"), SubResource("Resource_xxkl8"), SubResource("Resource_t0k7h"), SubResource("Resource_sxslr"), SubResource("Resource_j6isv"), SubResource("Resource_nl54v"), SubResource("Resource_5ren3"), SubResource("Resource_twgtw"), SubResource("Resource_vu5eg"), SubResource("Resource_5rqs4"), SubResource("Resource_xvxi7"), SubResource("Resource_3q0kb")])
 evolutions = Array[ExtResource("4_lbtf3")]([SubResource("Resource_0tw3u")])

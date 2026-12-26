@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dk7gh6r05jg05"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://drg80g2f1uy8t" path="res://graphics/pokemon/garbodor/back.png" id="1_eb1tm"]
-[ext_resource type="Texture2D" uid="uid://bi33j502ah37n" path="res://graphics/pokemon/garbodor/back_shiny.png" id="2_pv3rh"]
-[ext_resource type="AudioStream" uid="uid://clsyytb1a5vyj" path="res://sfx/se/cries/garbodor.wav" id="3_55by3"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ijrwv"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kcr6v"]
-[ext_resource type="Texture2D" uid="uid://choytb4tl4ofq" path="res://graphics/pokemon/garbodor/front.png" id="6_afodh"]
-[ext_resource type="Texture2D" uid="uid://dq2n5k0vib4ab" path="res://graphics/pokemon/garbodor/front_shiny.png" id="7_b648b"]
-[ext_resource type="Texture2D" uid="uid://dhohpgqfo3foa" path="res://graphics/pokemon/garbodor/icon.png" id="8_lokde"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sm1cg"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_hiyub"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/garbodor/back.png" id="1_eb1tm"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/garbodor/back_shiny.png" id="2_pv3rh"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/garbodor.wav" id="3_55by3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_ijrwv"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_kcr6v"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/garbodor/front.png" id="6_afodh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/garbodor/front_shiny.png" id="7_b648b"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/garbodor/icon.png" id="8_lokde"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_sm1cg"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_hiyub"]
 
 [sub_resource type="Resource" id="Resource_qhpwv"]
 script = ExtResource("5_kcr6v")
@@ -151,8 +151,9 @@ frontShiny = ExtResource("7_b648b")
 backNormal = ExtResource("1_eb1tm")
 backShiny = ExtResource("2_pv3rh")
 icon = ExtResource("8_lokde")
-frontPicYOffset = 4
+frontPicYOffset = -1
 backPicYOffset = 5
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_sm1cg")]([SubResource("Resource_jq24n"), SubResource("Resource_yyw6j"), SubResource("Resource_2mh1l"), SubResource("Resource_le0rq"), SubResource("Resource_usvti"), SubResource("Resource_reth4"), SubResource("Resource_te8us"), SubResource("Resource_f4qta"), SubResource("Resource_nsf67"), SubResource("Resource_i3d2r"), SubResource("Resource_qcm2a"), SubResource("Resource_p545i"), SubResource("Resource_gvm0o"), SubResource("Resource_acsa2"), SubResource("Resource_o1d0p"), SubResource("Resource_j86cl"), SubResource("Resource_ukf5b"), SubResource("Resource_mv1k6"), SubResource("Resource_4h5vn")])
 formSpeciesIDTable = Array[int]([569, 1501])
 formChangeTable = Array[ExtResource("5_kcr6v")]([SubResource("Resource_qhpwv"), SubResource("Resource_b2p1f"), SubResource("Resource_hgbt5")])

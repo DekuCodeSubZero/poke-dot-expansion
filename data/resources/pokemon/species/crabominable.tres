@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dhldc5yeopssv"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dnva51v3gjvrw" path="res://graphics/pokemon/crabominable/back.png" id="1_87geq"]
-[ext_resource type="Texture2D" uid="uid://dtxj2sl0ypy4x" path="res://graphics/pokemon/crabominable/back_shiny.png" id="2_rbcf6"]
-[ext_resource type="AudioStream" uid="uid://cgech6de556u3" path="res://sfx/se/cries/crabominable.wav" id="3_u4htg"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n1ja3"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dw6a3"]
-[ext_resource type="Texture2D" uid="uid://bqagb7h8gvrwr" path="res://graphics/pokemon/crabominable/front.png" id="6_j7n2f"]
-[ext_resource type="Texture2D" uid="uid://jk2v8wu56wuh" path="res://graphics/pokemon/crabominable/front_shiny.png" id="7_b8cjj"]
-[ext_resource type="Texture2D" uid="uid://djswldgve18xo" path="res://graphics/pokemon/crabominable/icon.png" id="8_n3vhp"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gh5a4"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sd7q3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/crabominable/back.png" id="1_87geq"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/crabominable/back_shiny.png" id="2_rbcf6"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/crabominable.wav" id="3_u4htg"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_n1ja3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_dw6a3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/crabominable/front.png" id="6_j7n2f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/crabominable/front_shiny.png" id="7_b8cjj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/crabominable/icon.png" id="8_n3vhp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_gh5a4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_sd7q3"]
 
 [sub_resource type="Resource" id="Resource_txugv"]
 script = ExtResource("5_dw6a3")
@@ -124,7 +124,9 @@ frontShiny = ExtResource("7_b8cjj")
 backNormal = ExtResource("1_87geq")
 backShiny = ExtResource("2_rbcf6")
 icon = ExtResource("8_n3vhp")
+frontPicYOffset = 3
 backPicYOffset = 3
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_gh5a4")]([SubResource("Resource_4reiw"), SubResource("Resource_7uoqw"), SubResource("Resource_4fq0k"), SubResource("Resource_1v1f0"), SubResource("Resource_ll5kx"), SubResource("Resource_pvqx7"), SubResource("Resource_21772"), SubResource("Resource_hnw76"), SubResource("Resource_pepbq"), SubResource("Resource_gmdsy"), SubResource("Resource_6bpr1"), SubResource("Resource_xyjni"), SubResource("Resource_gdqay")])
 formSpeciesIDTable = Array[int]([740, 1563])
 formChangeTable = Array[ExtResource("5_dw6a3")]([SubResource("Resource_txugv"), SubResource("Resource_au28g"), SubResource("Resource_82mtr")])

@@ -5,6 +5,7 @@ extends Node2D
 @onready var monShadow: Sprite2D = $ShadowFront
 @onready var monIcon: Sprite2D = $Icon
 @onready var monName: Label = $BGnombreSpecie/Mon
+@onready var monCry: AudioStreamPlayer = $CryMon
 
 @onready var Opciones: Array[Label] = [$BGdatosInferior/MonBack, $BGdatosInferior/MonFront, $BGdatosInferior/MonShadow]
 @onready var Cursor: Sprite2D = $BGdatosInferior/Cursor
@@ -46,6 +47,7 @@ func _ready() -> void:
 	Cursor.visible = false
 	_ConfigurarFileDialog()
 	ActualizarVista()
+	ReproducirGrito()
 
 func _ConfigurarFileDialog() -> void:
 	_FileDialog = FileDialog.new()
@@ -63,16 +65,13 @@ func _ConfigurarFileDialog() -> void:
 func _process(_delta: float) -> void:
 	if EstadoActual == StatesEditor.DIALOG_OPEN:
 		return
-
 	var min_id: int = SpeciesID.ID.SPECIES_BULBASAUR
 	var max_id: int = SpeciesID.ID.SPECIES_CUSTOM_END
 	var cambio: int = 0
 	var Dato: SpeciesData = SpeciesDT.ObtenerDatos(Slot)
 	if Dato == null:
 		return
-
 	var Editado: bool = false
-
 	if Input.is_action_just_pressed("buttonL") and EstadoActual == StatesEditor.VISUAL:
 		AbrirSelectorCarpeta(Dato)
 		return
@@ -83,7 +82,6 @@ func _process(_delta: float) -> void:
 		VerFemenino = !VerFemenino
 		ActualizarVista()
 		return
-
 	if Input.is_action_just_pressed("buttonLeft"):
 		match EstadoActual:
 			StatesEditor.VISUAL:
@@ -95,7 +93,6 @@ func _process(_delta: float) -> void:
 			StatesEditor.EDITOR_SHADOW:
 				Dato.enemyMonOffset.x -= 1
 				Editado = true
-
 	elif Input.is_action_just_pressed("buttonRight"):
 		match EstadoActual:
 			StatesEditor.VISUAL:
@@ -107,7 +104,6 @@ func _process(_delta: float) -> void:
 			StatesEditor.EDITOR_SHADOW:
 				Dato.enemyMonOffset.x += 1
 				Editado = true
-
 	elif Input.is_action_just_pressed("buttonDown"):
 		match EstadoActual:
 			StatesEditor.VISUAL:
@@ -124,7 +120,6 @@ func _process(_delta: float) -> void:
 			StatesEditor.EDITOR_SHADOW:
 				Dato.enemyMonOffset.y += 1
 				Editado = true
-
 	elif Input.is_action_just_pressed("buttonUp"):
 		match EstadoActual:
 			StatesEditor.VISUAL:
@@ -141,11 +136,9 @@ func _process(_delta: float) -> void:
 			StatesEditor.EDITOR_SHADOW:
 				Dato.enemyMonOffset.y -= 1
 				Editado = true
-
 	elif Input.is_action_just_pressed("buttonStart"):
 		Shiny = !Shiny
 		ActualizarVista()
-
 	elif Input.is_action_just_pressed("buttonA"):
 		if EstadoActual == StatesEditor.VISUAL:
 			EstadoActual = StatesEditor.SELECTED
@@ -157,7 +150,6 @@ func _process(_delta: float) -> void:
 				1: EstadoActual = StatesEditor.EDITOR_FRONT
 				2: EstadoActual = StatesEditor.EDITOR_SHADOW
 			ActualizarVista()
-
 	elif Input.is_action_just_pressed("buttonB"):
 		if EstadoActual in [StatesEditor.EDITOR_BACK, StatesEditor.EDITOR_FRONT, StatesEditor.EDITOR_SHADOW]:
 			EstadoActual = StatesEditor.SELECTED
@@ -167,10 +159,10 @@ func _process(_delta: float) -> void:
 			EstadoActual = StatesEditor.VISUAL
 			GuardarRecurso(Dato)
 			ActualizarVista()
-
 	if cambio != 0:
 		Slot = wrapi(Slot + cambio, min_id, max_id + 2)
 		ActualizarVista()
+		ReproducirGrito()
 	if Editado:
 		ActualizarVista()
 
@@ -221,13 +213,11 @@ func _AlSeleccionarArchivoIndividual(RutaArchivo: String) -> void:
 	var Dato: SpeciesData = SpeciesDT.ObtenerDatos(Slot)
 	if Dato == null:
 		return
-
 	var RutaRes: String = ProjectSettings.localize_path(RutaArchivo)
 	var NombreBase: String = RutaRes.get_file().get_basename().to_lower()
 	if not MAPA_ARCHIVOS_SPRITE.has(NombreBase):
 		push_warning("Nombre de archivo '%s' no reconocido. Usa: %s" % [NombreBase, MAPA_ARCHIVOS_SPRITE.keys()])
 		return
-
 	var Propiedad: String = MAPA_ARCHIVOS_SPRITE[NombreBase]
 	var Tex: Texture2D = load(RutaRes) as Texture2D
 	if Tex != null:
@@ -240,17 +230,14 @@ func ActualizarVista() -> void:
 	var Dato: SpeciesData = SpeciesDT.ObtenerDatos(Slot)
 	if Dato == null:
 		return
-
 	Cursor.visible = (EstadoActual != StatesEditor.VISUAL and EstadoActual != StatesEditor.DIALOG_OPEN)
 	Opciones[0].modulate = Color.YELLOW if EstadoActual == StatesEditor.EDITOR_BACK else Color.WHITE
 	Opciones[1].modulate = Color.YELLOW if EstadoActual == StatesEditor.EDITOR_FRONT else Color.WHITE
 	Opciones[2].modulate = Color.YELLOW if EstadoActual == StatesEditor.EDITOR_SHADOW else Color.WHITE
-
 	Opciones[0].text = "BACK SPRITE (%d)" % Dato.backPicYOffset
 	Opciones[1].text = "FRONT SPRITE (%d)" % Dato.frontPicYOffset
 	var NombreTamano: String = PokemonEnums.EnemyMonShadow.keys()[Dato.enemyMonShadow]
 	Opciones[2].text = "SHADOW [%s] (%d, %d)" % [NombreTamano, Dato.enemyMonOffset.x, Dato.enemyMonOffset.y]
-
 	var TexBack: Texture2D
 	var TexFront: Texture2D
 	if VerFemenino:
@@ -263,20 +250,22 @@ func ActualizarVista() -> void:
 	else:
 		TexBack = Dato.backShiny if Shiny else Dato.backNormal
 		TexFront = Dato.frontShiny if Shiny else Dato.frontNormal
-
 	monBack.texture = TexBack
 	monBack.position.y = base_back_y + (Dato.backPicYOffset * 2)
-
 	monFront.texture = TexFront
 	monFront.position.y = base_front_y - (Dato.frontPicYOffset * 2)
-
 	monShadow.frame = int(Dato.enemyMonShadow)
 	monShadow.position = base_shadow_pos + Vector2(Dato.enemyMonOffset * 2)
-
 	monIcon.texture = Dato.iconFem if (VerFemenino and Dato.iconFem != null) else Dato.icon
-
 	var SufijoGenero: String = " [F]" if VerFemenino else ""
 	monName.text = "%04d - %s%s" % [Slot, Dato.speciesName, SufijoGenero]
+
+func ReproducirGrito() -> void:
+	var Dato: SpeciesData = SpeciesDT.ObtenerDatos(Slot)
+	if Dato == null and Dato.cryID == null:
+		return
+	monCry.stream = Dato.cryID
+	monCry.play()
 
 func GuardarRecurso(Dato: SpeciesData) -> void:
 	_cacheOffsets[Slot] = {

@@ -1,15 +1,17 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://n7y67tsjdauw"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ceeh5j3qvn0sk" path="res://graphics/pokemon/buizel/back.png" id="1_jidan"]
-[ext_resource type="Texture2D" uid="uid://dy1xx8cmkojdj" path="res://graphics/pokemon/buizel/back_shiny.png" id="2_8wrpt"]
-[ext_resource type="AudioStream" uid="uid://c44qtyliuo54x" path="res://sfx/se/cries/buizel.wav" id="3_o7sav"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_anl83"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cw8xf"]
-[ext_resource type="Texture2D" uid="uid://sowrt170s3ji" path="res://graphics/pokemon/buizel/front.png" id="6_7ienu"]
-[ext_resource type="Texture2D" uid="uid://byto5bck7ig2c" path="res://graphics/pokemon/buizel/front_shiny.png" id="7_djogn"]
-[ext_resource type="Texture2D" uid="uid://rtto2wflqj11" path="res://graphics/pokemon/buizel/icon.png" id="8_86b8q"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a2o2o"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_s7f4e"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/back.png" id="1_jidan"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/back_shiny.png" id="2_8wrpt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/back_female.png" id="2_o7sav"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/buizel.wav" id="3_o7sav"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_anl83"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/back_female_shiny.png" id="4_cw8xf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_cw8xf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/front.png" id="6_7ienu"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/front_shiny.png" id="7_djogn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buizel/icon.png" id="8_86b8q"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_a2o2o"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_s7f4e"]
 
 [sub_resource type="Resource" id="Resource_s0p0l"]
 script = ExtResource("4_anl83")
@@ -124,8 +126,11 @@ frontShiny = ExtResource("7_djogn")
 backNormal = ExtResource("1_jidan")
 backShiny = ExtResource("2_8wrpt")
 icon = ExtResource("8_86b8q")
-frontPicYOffset = 10
+frontPicYOffset = -8
 backPicYOffset = 9
 pokemonJumpType = 1
+enemyMonOffset = Vector2i(1, 0)
 levelUpLearnset = Array[ExtResource("9_a2o2o")]([SubResource("Resource_vfdcp"), SubResource("Resource_2e2t8"), SubResource("Resource_lwys7"), SubResource("Resource_62cxu"), SubResource("Resource_0ph1r"), SubResource("Resource_x3wr6"), SubResource("Resource_p2uy7"), SubResource("Resource_eccup"), SubResource("Resource_a1yya"), SubResource("Resource_fkksn"), SubResource("Resource_fdofv"), SubResource("Resource_ot4a1"), SubResource("Resource_hqnxv"), SubResource("Resource_kax7g"), SubResource("Resource_rdwk2")])
 evolutions = Array[ExtResource("4_anl83")]([SubResource("Resource_s0p0l")])
+backNormalFem = ExtResource("2_o7sav")
+backShinyFem = ExtResource("4_cw8xf")

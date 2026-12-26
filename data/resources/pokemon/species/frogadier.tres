@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cd103kdjg4jnr"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://evgvswaaayr" path="res://graphics/pokemon/frogadier/back.png" id="1_8yq3p"]
-[ext_resource type="Texture2D" uid="uid://dieriyqe2ss2b" path="res://graphics/pokemon/frogadier/back_shiny.png" id="2_oykfk"]
-[ext_resource type="AudioStream" uid="uid://msrkkx2isrly" path="res://sfx/se/cries/frogadier.wav" id="3_4f0n3"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_difhb"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ygh11"]
-[ext_resource type="Texture2D" uid="uid://c1ahikm3wuk5a" path="res://graphics/pokemon/frogadier/front.png" id="6_s2sgb"]
-[ext_resource type="Texture2D" uid="uid://3i4xjimtq3yh" path="res://graphics/pokemon/frogadier/front_shiny.png" id="7_1jpd2"]
-[ext_resource type="Texture2D" uid="uid://bxc2a4y2axr2c" path="res://graphics/pokemon/frogadier/icon.png" id="8_y6x4x"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x7nq7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_xuqax"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/frogadier/back.png" id="1_8yq3p"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/frogadier/back_shiny.png" id="2_oykfk"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/frogadier.wav" id="3_4f0n3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_difhb"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ygh11"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/frogadier/front.png" id="6_s2sgb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/frogadier/front_shiny.png" id="7_1jpd2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/frogadier/icon.png" id="8_y6x4x"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_x7nq7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_xuqax"]
 
 [sub_resource type="Resource" id="Resource_wxjqj"]
 script = ExtResource("4_difhb")
@@ -117,8 +117,9 @@ frontShiny = ExtResource("7_1jpd2")
 backNormal = ExtResource("1_8yq3p")
 backShiny = ExtResource("2_oykfk")
 icon = ExtResource("8_y6x4x")
-frontPicYOffset = 8
+frontPicYOffset = -6
 backPicYOffset = 6
 pokemonJumpType = 2
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_x7nq7")]([SubResource("Resource_cnscv"), SubResource("Resource_tmg6c"), SubResource("Resource_cq4db"), SubResource("Resource_r1pql"), SubResource("Resource_x8bib"), SubResource("Resource_7eadt"), SubResource("Resource_v0v1r"), SubResource("Resource_pujpb"), SubResource("Resource_iy11m"), SubResource("Resource_gptj5"), SubResource("Resource_kdbyw"), SubResource("Resource_sg1w7"), SubResource("Resource_ckibq"), SubResource("Resource_uq10m")])
 evolutions = Array[ExtResource("4_difhb")]([SubResource("Resource_wxjqj")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://sg538j5kencp"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ctncga1qol3if" path="res://graphics/pokemon/morpeko/back.png" id="1_ypcmg"]
-[ext_resource type="Texture2D" uid="uid://by56mbc35luvx" path="res://graphics/pokemon/morpeko/back_shiny.png" id="2_fa6ob"]
-[ext_resource type="AudioStream" uid="uid://b5u7sl0svwwib" path="res://sfx/se/cries/morpeko_full_belly.wav" id="3_qxoeo"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8r136"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m8cgt"]
-[ext_resource type="Texture2D" uid="uid://yxnipqc7uf75" path="res://graphics/pokemon/morpeko/front.png" id="6_jf3m6"]
-[ext_resource type="Texture2D" uid="uid://cfocfsw6qg5lu" path="res://graphics/pokemon/morpeko/front_shiny.png" id="7_iprb4"]
-[ext_resource type="Texture2D" uid="uid://dboumbgspbj4x" path="res://graphics/pokemon/morpeko/icon.png" id="8_qtgfy"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_busd0"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_bb7f4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/morpeko/back.png" id="1_ypcmg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/morpeko/back_shiny.png" id="2_fa6ob"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/morpeko_full_belly.wav" id="3_qxoeo"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8r136"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_m8cgt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/morpeko/front.png" id="6_jf3m6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/morpeko/front_shiny.png" id="7_iprb4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/morpeko/icon.png" id="8_qtgfy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_busd0"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_bb7f4"]
 
 [sub_resource type="Resource" id="Resource_p4b80"]
 script = ExtResource("5_m8cgt")
@@ -140,9 +140,10 @@ frontShiny = ExtResource("7_iprb4")
 backNormal = ExtResource("1_ypcmg")
 backShiny = ExtResource("2_fa6ob")
 icon = ExtResource("8_qtgfy")
-frontPicYOffset = 14
+frontPicYOffset = -11
 backPicYOffset = 8
 pokemonJumpType = 1
+enemyMonOffset = Vector2i(-1, 0)
 levelUpLearnset = Array[ExtResource("9_busd0")]([SubResource("Resource_yo7p1"), SubResource("Resource_x2snq"), SubResource("Resource_1dr3v"), SubResource("Resource_wpw78"), SubResource("Resource_ghwuk"), SubResource("Resource_q10mf"), SubResource("Resource_mu8ce"), SubResource("Resource_78num"), SubResource("Resource_gfes7"), SubResource("Resource_n1r4f"), SubResource("Resource_ukp03"), SubResource("Resource_1mq6b"), SubResource("Resource_2bjkr"), SubResource("Resource_e72rf")])
 formSpeciesIDTable = Array[int]([877, 1226])
 formChangeTable = Array[ExtResource("5_m8cgt")]([SubResource("Resource_p4b80"), SubResource("Resource_t5s3t"), SubResource("Resource_80256"), SubResource("Resource_hoeb4"), SubResource("Resource_hy0br")])

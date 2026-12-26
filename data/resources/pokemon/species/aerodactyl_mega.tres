@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://3x3mxui8qedm"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cl1r74t2ghpem" path="res://graphics/pokemon/aerodactyl/mega/back.png" id="1_u0fs2"]
-[ext_resource type="Texture2D" uid="uid://br0w3ubrpqfan" path="res://graphics/pokemon/aerodactyl/mega/back_shiny.png" id="2_a0acb"]
-[ext_resource type="AudioStream" uid="uid://mw6j1v0ho44m" path="res://sfx/se/cries/aerodactyl_mega.wav" id="3_8sq3q"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_touaf"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6v77m"]
-[ext_resource type="Texture2D" uid="uid://dxcvfhe560hoi" path="res://graphics/pokemon/aerodactyl/mega/front.png" id="6_1tmgf"]
-[ext_resource type="Texture2D" uid="uid://cvh71oho8385s" path="res://graphics/pokemon/aerodactyl/mega/front_shiny.png" id="7_28bx0"]
-[ext_resource type="Texture2D" uid="uid://dso1k6lxmc20x" path="res://graphics/pokemon/aerodactyl/mega/icon.png" id="8_ai3cs"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b04rv"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_4gjce"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/aerodactyl/mega/back.png" id="1_u0fs2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/aerodactyl/mega/back_shiny.png" id="2_a0acb"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/aerodactyl_mega.wav" id="3_8sq3q"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_touaf"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_6v77m"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/aerodactyl/mega/front.png" id="6_1tmgf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/aerodactyl/mega/front_shiny.png" id="7_28bx0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/aerodactyl/mega/icon.png" id="8_ai3cs"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b04rv"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_4gjce"]
 
 [sub_resource type="Resource" id="Resource_bhcoc"]
 script = ExtResource("5_6v77m")
@@ -128,8 +128,10 @@ frontShiny = ExtResource("7_28bx0")
 backNormal = ExtResource("1_u0fs2")
 backShiny = ExtResource("2_a0acb")
 icon = ExtResource("8_ai3cs")
+frontPicYOffset = 5
 backPicYOffset = 8
 enemyMonElevation = 7
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_b04rv")]([SubResource("Resource_g5b5s"), SubResource("Resource_y2o07"), SubResource("Resource_sa0mu"), SubResource("Resource_ee4jw"), SubResource("Resource_bajin"), SubResource("Resource_tqrso"), SubResource("Resource_dng41"), SubResource("Resource_u65ny"), SubResource("Resource_ldtbd"), SubResource("Resource_i28ml"), SubResource("Resource_2al4s"), SubResource("Resource_oq0rc"), SubResource("Resource_1qaby"), SubResource("Resource_2sby3")])
 formSpeciesIDTable = Array[int]([142, 918])
 formChangeTable = Array[ExtResource("5_6v77m")]([SubResource("Resource_bhcoc"), SubResource("Resource_80wds"), SubResource("Resource_2qawy")])

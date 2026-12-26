@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cgf2f7pcmbcak"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bxhu3os256pp5" path="res://graphics/pokemon/salamence/mega/back.png" id="1_iifr7"]
-[ext_resource type="Texture2D" uid="uid://1vo7met7dthr" path="res://graphics/pokemon/salamence/mega/back_shiny.png" id="2_y5xe1"]
-[ext_resource type="AudioStream" uid="uid://cwfktpjvxux6x" path="res://sfx/se/cries/salamence_mega.wav" id="3_onrx5"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_72pxw"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x58s5"]
-[ext_resource type="Texture2D" uid="uid://blvymgbvqmcwi" path="res://graphics/pokemon/salamence/mega/front.png" id="6_gko0a"]
-[ext_resource type="Texture2D" uid="uid://dtgat4kh0es5j" path="res://graphics/pokemon/salamence/mega/front_shiny.png" id="7_tn5o3"]
-[ext_resource type="Texture2D" uid="uid://derkuu6ycen4a" path="res://graphics/pokemon/salamence/mega/icon.png" id="8_daqr2"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mx6tj"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_7uprg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/salamence/mega/back.png" id="1_iifr7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/salamence/mega/back_shiny.png" id="2_y5xe1"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/salamence_mega.wav" id="3_onrx5"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_72pxw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_x58s5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/salamence/mega/front.png" id="6_gko0a"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/salamence/mega/front_shiny.png" id="7_tn5o3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/salamence/mega/icon.png" id="8_daqr2"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_mx6tj"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_7uprg"]
 
 [sub_resource type="Resource" id="Resource_f3p3r"]
 script = ExtResource("5_x58s5")
@@ -139,8 +139,9 @@ frontShiny = ExtResource("7_tn5o3")
 backNormal = ExtResource("1_iifr7")
 backShiny = ExtResource("2_y5xe1")
 icon = ExtResource("8_daqr2")
-frontPicYOffset = 3
-backPicYOffset = 1
+frontPicYOffset = -3
+backPicYOffset = 3
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_mx6tj")]([SubResource("Resource_8nrmg"), SubResource("Resource_ux46y"), SubResource("Resource_kclb1"), SubResource("Resource_wmjdr"), SubResource("Resource_cdx24"), SubResource("Resource_a10n6"), SubResource("Resource_mi1ya"), SubResource("Resource_47ohj"), SubResource("Resource_evihk"), SubResource("Resource_041jb"), SubResource("Resource_qis7x"), SubResource("Resource_bl8wc"), SubResource("Resource_i3d1c"), SubResource("Resource_45jwc"), SubResource("Resource_yyw5a"), SubResource("Resource_f4ru4"), SubResource("Resource_osgeg")])
 formSpeciesIDTable = Array[int]([373, 942])
 formChangeTable = Array[ExtResource("5_x58s5")]([SubResource("Resource_f3p3r"), SubResource("Resource_tb4e4"), SubResource("Resource_meh7e")])

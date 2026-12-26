@@ -1,15 +1,19 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://oprfdpw1qi15"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cbvnj0x0xsu32" path="res://graphics/pokemon/roselia/back.png" id="1_4kmt6"]
-[ext_resource type="Texture2D" uid="uid://dt1dvos7ycusf" path="res://graphics/pokemon/roselia/back_shiny.png" id="2_mb4n0"]
-[ext_resource type="AudioStream" uid="uid://ddpxjo3c5ty0h" path="res://sfx/se/cries/roselia.wav" id="3_t5jms"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7is0i"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_58nyj"]
-[ext_resource type="Texture2D" uid="uid://cyqjv6yu0a6ey" path="res://graphics/pokemon/roselia/front.png" id="6_giebp"]
-[ext_resource type="Texture2D" uid="uid://lwi2mjydexra" path="res://graphics/pokemon/roselia/front_shiny.png" id="7_562cy"]
-[ext_resource type="Texture2D" uid="uid://cd42t25g7tu27" path="res://graphics/pokemon/roselia/icon.png" id="8_1xcix"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_twk8f"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_y22c7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/back.png" id="1_4kmt6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/back_female.png" id="2_58nyj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/back_shiny.png" id="2_mb4n0"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/roselia.wav" id="3_t5jms"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_7is0i"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/back_female_shiny.png" id="4_giebp"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_58nyj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/front.png" id="6_giebp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/front_shiny.png" id="7_562cy"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/icon.png" id="8_1xcix"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/front_female.png" id="9_562cy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_twk8f"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_y22c7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/roselia/front_female_shiny.png" id="11_1xcix"]
 
 [sub_resource type="Resource" id="Resource_r47r0"]
 script = ExtResource("4_7is0i")
@@ -134,7 +138,13 @@ frontShiny = ExtResource("7_562cy")
 backNormal = ExtResource("1_4kmt6")
 backShiny = ExtResource("2_mb4n0")
 icon = ExtResource("8_1xcix")
+frontPicYOffset = -9
 backPicYOffset = 8
 pokemonJumpType = 3
+enemyMonOffset = Vector2i(-2, 1)
 levelUpLearnset = Array[ExtResource("9_twk8f")]([SubResource("Resource_c1h5c"), SubResource("Resource_yfith"), SubResource("Resource_mw3e5"), SubResource("Resource_sxgpx"), SubResource("Resource_4gsep"), SubResource("Resource_jdnp8"), SubResource("Resource_qpye0"), SubResource("Resource_emdkn"), SubResource("Resource_x58of"), SubResource("Resource_58qnn"), SubResource("Resource_hofhl"), SubResource("Resource_1i4b0"), SubResource("Resource_dimj0"), SubResource("Resource_ysodl"), SubResource("Resource_2lp2v"), SubResource("Resource_g73up"), SubResource("Resource_jsnyb"), SubResource("Resource_7pg4i")])
 evolutions = Array[ExtResource("4_7is0i")]([SubResource("Resource_r47r0")])
+frontNormalFem = ExtResource("9_562cy")
+frontShinyFem = ExtResource("11_1xcix")
+backNormalFem = ExtResource("2_58nyj")
+backShinyFem = ExtResource("4_giebp")

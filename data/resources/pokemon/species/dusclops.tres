@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://bdeag3raehce4"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://casplkljq0542" path="res://graphics/pokemon/dusclops/back.png" id="1_njwg6"]
-[ext_resource type="Texture2D" uid="uid://c4n6i8vbtwwn3" path="res://graphics/pokemon/dusclops/back_shiny.png" id="2_mh2ft"]
-[ext_resource type="AudioStream" uid="uid://7ilntfssj5yq" path="res://sfx/se/cries/dusclops.wav" id="3_n4y2u"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b2xnv"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f0n3y"]
-[ext_resource type="Texture2D" uid="uid://dxsq7tb7cypt6" path="res://graphics/pokemon/dusclops/front.png" id="6_vapl0"]
-[ext_resource type="Texture2D" uid="uid://bsxvlo7v7jtc5" path="res://graphics/pokemon/dusclops/front_shiny.png" id="7_onnou"]
-[ext_resource type="Texture2D" uid="uid://c7o7v67vea4td" path="res://graphics/pokemon/dusclops/icon.png" id="8_08aay"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qc3jw"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_fq3nj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dusclops/back.png" id="1_njwg6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dusclops/back_shiny.png" id="2_mh2ft"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/dusclops.wav" id="3_n4y2u"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_b2xnv"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_f0n3y"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dusclops/front.png" id="6_vapl0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dusclops/front_shiny.png" id="7_onnou"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/dusclops/icon.png" id="8_08aay"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_qc3jw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_fq3nj"]
 
 [sub_resource type="Resource" id="Resource_ymr5o"]
 script = ExtResource("4_b2xnv")
@@ -143,5 +143,9 @@ frontShiny = ExtResource("7_onnou")
 backNormal = ExtResource("1_njwg6")
 backShiny = ExtResource("2_mh2ft")
 icon = ExtResource("8_08aay")
+frontPicYOffset = -3
+backPicYOffset = 2
+enemyMonOffset = Vector2i(-1, 1)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_qc3jw")]([SubResource("Resource_sxp2l"), SubResource("Resource_hw4qa"), SubResource("Resource_3ocov"), SubResource("Resource_uv00n"), SubResource("Resource_inn2t"), SubResource("Resource_4vqmw"), SubResource("Resource_otugd"), SubResource("Resource_hfsu5"), SubResource("Resource_ayujv"), SubResource("Resource_sus56"), SubResource("Resource_5sktb"), SubResource("Resource_lnjmf"), SubResource("Resource_20rou"), SubResource("Resource_nqxj2"), SubResource("Resource_aursn"), SubResource("Resource_3hrdc"), SubResource("Resource_m87d2"), SubResource("Resource_2086m"), SubResource("Resource_rh54l")])
 evolutions = Array[ExtResource("4_b2xnv")]([SubResource("Resource_ymr5o"), SubResource("Resource_vjvno")])

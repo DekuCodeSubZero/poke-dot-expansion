@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://g7f5xr8ph7lu"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dqvvgda2dfqum" path="res://graphics/pokemon/chesnaught/back.png" id="1_wrx3f"]
-[ext_resource type="Texture2D" uid="uid://cosh6f2dnah5r" path="res://graphics/pokemon/chesnaught/back_shiny.png" id="2_0y2fu"]
-[ext_resource type="AudioStream" uid="uid://b21mtqknqb4ij" path="res://sfx/se/cries/chesnaught.wav" id="3_nfljr"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uteqm"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pbj22"]
-[ext_resource type="Texture2D" uid="uid://cn5bsm54yi6c8" path="res://graphics/pokemon/chesnaught/front.png" id="6_is46x"]
-[ext_resource type="Texture2D" uid="uid://dwtmay1knr4ek" path="res://graphics/pokemon/chesnaught/front_shiny.png" id="7_c11dn"]
-[ext_resource type="Texture2D" uid="uid://cuwus68bm1ch0" path="res://graphics/pokemon/chesnaught/icon.png" id="8_au2r4"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tg0fw"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lbxa4"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/chesnaught/back.png" id="1_wrx3f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/chesnaught/back_shiny.png" id="2_0y2fu"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/chesnaught.wav" id="3_nfljr"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_uteqm"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_pbj22"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/chesnaught/front.png" id="6_is46x"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/chesnaught/front_shiny.png" id="7_c11dn"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/chesnaught/icon.png" id="8_au2r4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_tg0fw"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_lbxa4"]
 
 [sub_resource type="Resource" id="Resource_m5dju"]
 script = ExtResource("5_pbj22")
@@ -143,8 +143,10 @@ frontShiny = ExtResource("7_c11dn")
 backNormal = ExtResource("1_wrx3f")
 backShiny = ExtResource("2_0y2fu")
 icon = ExtResource("8_au2r4")
-frontPicYOffset = 4
+frontPicYOffset = 3
 backPicYOffset = 10
+enemyMonOffset = Vector2i(-1, 0)
+enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_tg0fw")]([SubResource("Resource_32yne"), SubResource("Resource_mw8rr"), SubResource("Resource_xgsfo"), SubResource("Resource_fovl5"), SubResource("Resource_qlod3"), SubResource("Resource_56wn5"), SubResource("Resource_adt0c"), SubResource("Resource_xlkcw"), SubResource("Resource_bv7lk"), SubResource("Resource_06v2p"), SubResource("Resource_ia854"), SubResource("Resource_fpgsw"), SubResource("Resource_tjnab"), SubResource("Resource_4v7mj"), SubResource("Resource_mnsrd"), SubResource("Resource_d8n7q"), SubResource("Resource_f5sdm"), SubResource("Resource_0j2ku")])
 formSpeciesIDTable = Array[int]([652, 1538])
 formChangeTable = Array[ExtResource("5_pbj22")]([SubResource("Resource_m5dju"), SubResource("Resource_2et7s"), SubResource("Resource_iqgk4")])

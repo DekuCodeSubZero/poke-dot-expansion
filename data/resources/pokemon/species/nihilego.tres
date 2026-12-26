@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dsef54m7vkly6"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cwgl20jkblatq" path="res://graphics/pokemon/nihilego/back.png" id="1_qcekf"]
-[ext_resource type="Texture2D" uid="uid://dgawvm5xim3o0" path="res://graphics/pokemon/nihilego/back_shiny.png" id="2_0idyn"]
-[ext_resource type="AudioStream" uid="uid://utxnxu05l8dd" path="res://sfx/se/cries/nihilego.wav" id="3_2osl1"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4i0k4"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0ssaf"]
-[ext_resource type="Texture2D" uid="uid://bfleh5bbsv2s5" path="res://graphics/pokemon/nihilego/front.png" id="6_558es"]
-[ext_resource type="Texture2D" uid="uid://cstfa7xl2lvv0" path="res://graphics/pokemon/nihilego/front_shiny.png" id="7_r24lp"]
-[ext_resource type="Texture2D" uid="uid://bttv4f05votqw" path="res://graphics/pokemon/nihilego/icon.png" id="8_occax"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xk5km"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_lelv6"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nihilego/back.png" id="1_qcekf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nihilego/back_shiny.png" id="2_0idyn"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/nihilego.wav" id="3_2osl1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_4i0k4"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_0ssaf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nihilego/front.png" id="6_558es"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nihilego/front_shiny.png" id="7_r24lp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nihilego/icon.png" id="8_occax"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_xk5km"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_lelv6"]
 
 [sub_resource type="Resource" id="Resource_4p0vg"]
 script = ExtResource("9_xk5km")
@@ -128,8 +128,10 @@ frontShiny = ExtResource("7_r24lp")
 backNormal = ExtResource("1_qcekf")
 backShiny = ExtResource("2_0idyn")
 icon = ExtResource("8_occax")
-frontPicYOffset = 3
+frontPicYOffset = 4
 backPicYOffset = 9
 enemyMonElevation = 6
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_xk5km")]([SubResource("Resource_4p0vg"), SubResource("Resource_2aci6"), SubResource("Resource_om3jw"), SubResource("Resource_p2gh7"), SubResource("Resource_ypgng"), SubResource("Resource_vjjcd"), SubResource("Resource_3vwi8"), SubResource("Resource_pisga"), SubResource("Resource_mo1wj"), SubResource("Resource_30ty2"), SubResource("Resource_awoyh"), SubResource("Resource_bv8mr"), SubResource("Resource_dd4h1"), SubResource("Resource_j3iy2"), SubResource("Resource_o24t3"), SubResource("Resource_mw6jm"), SubResource("Resource_ivtry")])
 isUltraBeast = true

@@ -191,6 +191,14 @@ func multichoice(Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: 
 	setvar(VarsID.ID.VAR_RESULT, Indice)
 	return Indice
 
+func msgboxmultichoice(Texto: String, Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
+	DialogueBox.MostrarDialogo(Texto)
+	var Indice: int = await Multichoice.MostrarOpciones(Opciones, PermitirCancelar, IndiceInicial)
+	if DialogueBox.visible:
+		await DialogueBox.CerrarCaja()
+	setvar(VarsID.ID.VAR_RESULT, Indice)
+	return Indice
+
 func _ResolverNombreHablante(NombreManual: String) -> String:
 	if not NombreManual.strip_edges().is_empty():
 		return NombreManual

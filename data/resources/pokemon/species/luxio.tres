@@ -1,15 +1,19 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cycrr4hctiwkl"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://cf7kt5rej6oty" path="res://graphics/pokemon/luxio/back.png" id="1_dvnm1"]
-[ext_resource type="Texture2D" uid="uid://g8xlo7yhd0ve" path="res://graphics/pokemon/luxio/back_shiny.png" id="2_v20yv"]
-[ext_resource type="AudioStream" uid="uid://vf0l72j2abgs" path="res://sfx/se/cries/luxio.wav" id="3_20o0k"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6tgjy"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rble2"]
-[ext_resource type="Texture2D" uid="uid://wowwgmh78rty" path="res://graphics/pokemon/luxio/front.png" id="6_8y48k"]
-[ext_resource type="Texture2D" uid="uid://dfux8wiif40ix" path="res://graphics/pokemon/luxio/front_shiny.png" id="7_te7ld"]
-[ext_resource type="Texture2D" uid="uid://c1uevymac802v" path="res://graphics/pokemon/luxio/icon.png" id="8_3fndk"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_thmdq"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_g8u5f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/back.png" id="1_dvnm1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/back_female.png" id="2_rble2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/back_shiny.png" id="2_v20yv"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/luxio.wav" id="3_20o0k"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_6tgjy"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/back_female_shiny.png" id="4_8y48k"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_rble2"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/front.png" id="6_8y48k"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/front_shiny.png" id="7_te7ld"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/icon.png" id="8_3fndk"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/front_female.png" id="9_te7ld"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_thmdq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_g8u5f"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/luxio/front_female_shiny.png" id="11_3fndk"]
 
 [sub_resource type="Resource" id="Resource_uirhl"]
 script = ExtResource("4_6tgjy")
@@ -116,7 +120,13 @@ frontShiny = ExtResource("7_te7ld")
 backNormal = ExtResource("1_dvnm1")
 backShiny = ExtResource("2_v20yv")
 icon = ExtResource("8_3fndk")
-frontPicYOffset = 10
+frontPicYOffset = -9
 backPicYOffset = 4
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_thmdq")]([SubResource("Resource_0w3wn"), SubResource("Resource_jh3xe"), SubResource("Resource_feh47"), SubResource("Resource_edqln"), SubResource("Resource_ld2yl"), SubResource("Resource_dta1g"), SubResource("Resource_lp56l"), SubResource("Resource_3m2in"), SubResource("Resource_5r6p1"), SubResource("Resource_pqi6x"), SubResource("Resource_57n67"), SubResource("Resource_pqdbj"), SubResource("Resource_8y0hb"), SubResource("Resource_t1tcf")])
 evolutions = Array[ExtResource("4_6tgjy")]([SubResource("Resource_uirhl")])
+frontNormalFem = ExtResource("9_te7ld")
+frontShinyFem = ExtResource("11_3fndk")
+backNormalFem = ExtResource("2_rble2")
+backShinyFem = ExtResource("4_8y48k")

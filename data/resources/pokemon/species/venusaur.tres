@@ -1,15 +1,19 @@
 [gd_resource type="Resource" script_class="SpeciesData" format=3]
 
 [ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/back.png" id="1_kag5n"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/back_female.png" id="2_wrqer"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/back_shiny.png" id="2_xrojj"]
 [ext_resource type="AudioStream" path="res://sfx/se/cries/venusaur.wav" id="3_775vb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/back_female_shiny.png" id="4_fyodw"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_xoodv"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_wrqer"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/front.png" id="6_fyodw"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/front_shiny.png" id="7_8kbuh"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/icon.png" id="8_kgd8u"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/front_female.png" id="9_8kbuh"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_imchw"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_b5q32"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/venusaur/front_female_shiny.png" id="11_kgd8u"]
 
 [sub_resource type="Resource" id="Resource_tnip5"]
 script = ExtResource("5_wrqer")
@@ -152,3 +156,7 @@ enemyMonShadow = 3
 levelUpLearnset = Array[ExtResource("9_imchw")]([SubResource("Resource_3hcew"), SubResource("Resource_ybnfq"), SubResource("Resource_3jv32"), SubResource("Resource_5i6x2"), SubResource("Resource_tueuv"), SubResource("Resource_hoa4o"), SubResource("Resource_u45es"), SubResource("Resource_is0t8"), SubResource("Resource_3fwxt"), SubResource("Resource_h86tv"), SubResource("Resource_v5tfa"), SubResource("Resource_cuta0"), SubResource("Resource_6ahpc"), SubResource("Resource_sf0vu"), SubResource("Resource_kucl5"), SubResource("Resource_w1071"), SubResource("Resource_blnpp")])
 formSpeciesIDTable = Array[int]([3, 906, 1489])
 formChangeTable = Array[ExtResource("5_wrqer")]([SubResource("Resource_tnip5"), SubResource("Resource_7g448"), SubResource("Resource_fctes"), SubResource("Resource_3sh00")])
+frontNormalFem = ExtResource("9_8kbuh")
+frontShinyFem = ExtResource("11_kgd8u")
+backNormalFem = ExtResource("2_wrqer")
+backShinyFem = ExtResource("4_fyodw")

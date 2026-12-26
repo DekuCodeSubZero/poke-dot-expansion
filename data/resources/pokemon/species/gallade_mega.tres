@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://clexuk2uamntp"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://ddfdaau3qw17k" path="res://graphics/pokemon/gallade/mega/back.png" id="1_o1nys"]
-[ext_resource type="Texture2D" uid="uid://bk78jdasuhmdt" path="res://graphics/pokemon/gallade/mega/back_shiny.png" id="2_ukwcf"]
-[ext_resource type="AudioStream" uid="uid://bqotbxbg75ysn" path="res://sfx/se/cries/gallade_mega.wav" id="3_twupq"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nr6nk"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oqj5w"]
-[ext_resource type="Texture2D" uid="uid://cqrj2ca5wiaap" path="res://graphics/pokemon/gallade/mega/front.png" id="6_o8145"]
-[ext_resource type="Texture2D" uid="uid://cjqit1hn6tnrd" path="res://graphics/pokemon/gallade/mega/front_shiny.png" id="7_tttf8"]
-[ext_resource type="Texture2D" uid="uid://dsgtlc0so23tm" path="res://graphics/pokemon/gallade/mega/icon.png" id="8_a6dlt"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8fixl"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_te07w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gallade/mega/back.png" id="1_o1nys"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gallade/mega/back_shiny.png" id="2_ukwcf"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/gallade_mega.wav" id="3_twupq"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_nr6nk"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_oqj5w"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gallade/mega/front.png" id="6_o8145"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gallade/mega/front_shiny.png" id="7_tttf8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gallade/mega/icon.png" id="8_a6dlt"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_8fixl"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_te07w"]
 
 [sub_resource type="Resource" id="Resource_dpstd"]
 script = ExtResource("5_oqj5w")
@@ -207,6 +207,8 @@ backShiny = ExtResource("2_ukwcf")
 icon = ExtResource("8_a6dlt")
 frontPicYOffset = 1
 backPicYOffset = 3
+enemyMonOffset = Vector2i(-3, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_8fixl")]([SubResource("Resource_ct0ce"), SubResource("Resource_abpup"), SubResource("Resource_ndbgo"), SubResource("Resource_o8k3v"), SubResource("Resource_sxdyx"), SubResource("Resource_peyx1"), SubResource("Resource_luhkd"), SubResource("Resource_hj4rb"), SubResource("Resource_fu5qa"), SubResource("Resource_r1j14"), SubResource("Resource_ulegp"), SubResource("Resource_xnt3g"), SubResource("Resource_a6j0l"), SubResource("Resource_i36jc"), SubResource("Resource_lx61t"), SubResource("Resource_ta5t2"), SubResource("Resource_eu2al"), SubResource("Resource_1ipyx"), SubResource("Resource_h1de1"), SubResource("Resource_8qx6o"), SubResource("Resource_0t8nr"), SubResource("Resource_0vyhg"), SubResource("Resource_o2w13"), SubResource("Resource_i7q0e"), SubResource("Resource_tb3nu"), SubResource("Resource_tkdkq"), SubResource("Resource_w5uhs"), SubResource("Resource_3m5sf"), SubResource("Resource_kmjmh"), SubResource("Resource_bp35v"), SubResource("Resource_p7x4h"), SubResource("Resource_sfm8i"), SubResource("Resource_rhd21")])
 formSpeciesIDTable = Array[int]([475, 950])
 formChangeTable = Array[ExtResource("5_oqj5w")]([SubResource("Resource_dpstd"), SubResource("Resource_4ic7y"), SubResource("Resource_6ev4o")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://hdsktd7r00ot"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://c1h5kg7wwohwt" path="res://graphics/pokemon/buzzwole/back.png" id="1_bldu1"]
-[ext_resource type="Texture2D" uid="uid://cdva6kpagj6qx" path="res://graphics/pokemon/buzzwole/back_shiny.png" id="2_21wvb"]
-[ext_resource type="AudioStream" uid="uid://2njkfhwmvm1" path="res://sfx/se/cries/buzzwole.wav" id="3_aclir"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lq2ck"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ndiga"]
-[ext_resource type="Texture2D" uid="uid://clokj6nx5cpqi" path="res://graphics/pokemon/buzzwole/front.png" id="6_daof5"]
-[ext_resource type="Texture2D" uid="uid://d1qp8rdtt73kt" path="res://graphics/pokemon/buzzwole/front_shiny.png" id="7_rsrvf"]
-[ext_resource type="Texture2D" uid="uid://c70uwnu26f5qd" path="res://graphics/pokemon/buzzwole/icon.png" id="8_pp8ix"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4vuml"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_yooh7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buzzwole/back.png" id="1_bldu1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buzzwole/back_shiny.png" id="2_21wvb"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/buzzwole.wav" id="3_aclir"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_lq2ck"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_ndiga"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buzzwole/front.png" id="6_daof5"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buzzwole/front_shiny.png" id="7_rsrvf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/buzzwole/icon.png" id="8_pp8ix"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_4vuml"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_yooh7"]
 
 [sub_resource type="Resource" id="Resource_585x2"]
 script = ExtResource("9_4vuml")
@@ -123,6 +123,9 @@ frontShiny = ExtResource("7_rsrvf")
 backNormal = ExtResource("1_bldu1")
 backShiny = ExtResource("2_21wvb")
 icon = ExtResource("8_pp8ix")
+frontPicYOffset = 1
 backPicYOffset = 14
+enemyMonOffset = Vector2i(-2, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_4vuml")]([SubResource("Resource_585x2"), SubResource("Resource_cgisa"), SubResource("Resource_gce3x"), SubResource("Resource_h4ymv"), SubResource("Resource_eonyc"), SubResource("Resource_115re"), SubResource("Resource_8wwoi"), SubResource("Resource_rm1p2"), SubResource("Resource_hyidp"), SubResource("Resource_acrj7"), SubResource("Resource_onndf"), SubResource("Resource_0hy42"), SubResource("Resource_vc16v"), SubResource("Resource_v14sm"), SubResource("Resource_2ln4m"), SubResource("Resource_5mdbt")])
 isUltraBeast = true

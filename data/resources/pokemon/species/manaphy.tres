@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://brobiuwrbfqtt"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bxwbia07b4n8r" path="res://graphics/pokemon/manaphy/back.png" id="1_4c4nd"]
-[ext_resource type="Texture2D" uid="uid://k33sbathknyu" path="res://graphics/pokemon/manaphy/back_shiny.png" id="2_vr1h0"]
-[ext_resource type="AudioStream" uid="uid://bhebblm843fe3" path="res://sfx/se/cries/manaphy.wav" id="3_ehsf3"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o8vx6"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vkqw3"]
-[ext_resource type="Texture2D" uid="uid://s3di0512u4qe" path="res://graphics/pokemon/manaphy/front.png" id="6_i7xu7"]
-[ext_resource type="Texture2D" uid="uid://b7orl1eclpbsm" path="res://graphics/pokemon/manaphy/front_shiny.png" id="7_87kc8"]
-[ext_resource type="Texture2D" uid="uid://spiw7a13xs7b" path="res://graphics/pokemon/manaphy/icon.png" id="8_vvbgu"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w2aus"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_qmthp"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/manaphy/back.png" id="1_4c4nd"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/manaphy/back_shiny.png" id="2_vr1h0"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/manaphy.wav" id="3_ehsf3"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_o8vx6"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_vkqw3"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/manaphy/front.png" id="6_i7xu7"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/manaphy/front_shiny.png" id="7_87kc8"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/manaphy/icon.png" id="8_vvbgu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_w2aus"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_qmthp"]
 
 [sub_resource type="Resource" id="Resource_gdl5m"]
 script = ExtResource("9_w2aus")
@@ -107,9 +107,10 @@ frontShiny = ExtResource("7_87kc8")
 backNormal = ExtResource("1_4c4nd")
 backShiny = ExtResource("2_vr1h0")
 icon = ExtResource("8_vvbgu")
-frontPicYOffset = 13
+frontPicYOffset = -10
 backPicYOffset = 10
 enemyMonElevation = 10
+enemyMonOffset = Vector2i(-4, 0)
 levelUpLearnset = Array[ExtResource("9_w2aus")]([SubResource("Resource_gdl5m"), SubResource("Resource_u0p4j"), SubResource("Resource_jul5p"), SubResource("Resource_7aymj"), SubResource("Resource_jh556"), SubResource("Resource_l0qdf"), SubResource("Resource_7p4iv"), SubResource("Resource_ryleu"), SubResource("Resource_5qo7n"), SubResource("Resource_5njcj"), SubResource("Resource_w5s3m"), SubResource("Resource_v3uuj"), SubResource("Resource_cru6g")])
 isMythical = true
 isFrontierBanned = true

@@ -1,15 +1,19 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://dcxtuuevsuu2i"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://bjycs5ytm7pak" path="res://graphics/pokemon/weavile/back.png" id="1_tm3bo"]
-[ext_resource type="Texture2D" uid="uid://ba6j2pttlgw7d" path="res://graphics/pokemon/weavile/back_shiny.png" id="2_7k8xt"]
-[ext_resource type="AudioStream" uid="uid://by6tapm3firbe" path="res://sfx/se/cries/weavile.wav" id="3_k3i0f"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f0gti"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l06dm"]
-[ext_resource type="Texture2D" uid="uid://cuvj3a0qye3wg" path="res://graphics/pokemon/weavile/front.png" id="6_pc0r1"]
-[ext_resource type="Texture2D" uid="uid://dut3u8hvgmugn" path="res://graphics/pokemon/weavile/front_shiny.png" id="7_beuye"]
-[ext_resource type="Texture2D" uid="uid://dnq5411fe5ifl" path="res://graphics/pokemon/weavile/icon.png" id="8_k7biu"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_605ju"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_8ae2y"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/back.png" id="1_tm3bo"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/back_shiny.png" id="2_7k8xt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/back_female.png" id="2_l06dm"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/weavile.wav" id="3_k3i0f"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_f0gti"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/back_female_shiny.png" id="4_pc0r1"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_l06dm"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/front.png" id="6_pc0r1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/front_shiny.png" id="7_beuye"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/icon.png" id="8_k7biu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_605ju"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/front_female.png" id="9_beuye"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_8ae2y"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/weavile/front_female_shiny.png" id="11_k7biu"]
 
 [sub_resource type="Resource" id="Resource_vmffe"]
 script = ExtResource("9_605ju")
@@ -127,6 +131,12 @@ frontShiny = ExtResource("7_beuye")
 backNormal = ExtResource("1_tm3bo")
 backShiny = ExtResource("2_7k8xt")
 icon = ExtResource("8_k7biu")
-frontPicYOffset = 4
+frontPicYOffset = 3
 backPicYOffset = 6
+enemyMonOffset = Vector2i(-5, 0)
+enemyMonShadow = 1
 levelUpLearnset = Array[ExtResource("9_605ju")]([SubResource("Resource_vmffe"), SubResource("Resource_jbhxk"), SubResource("Resource_yxcit"), SubResource("Resource_5qohl"), SubResource("Resource_gu1av"), SubResource("Resource_ggurd"), SubResource("Resource_jf6rx"), SubResource("Resource_j7ppm"), SubResource("Resource_pru7o"), SubResource("Resource_eopxr"), SubResource("Resource_26gxc"), SubResource("Resource_u33iq"), SubResource("Resource_pfssb"), SubResource("Resource_uic4c"), SubResource("Resource_7205l"), SubResource("Resource_mj7rv"), SubResource("Resource_78u5b"), SubResource("Resource_bnww1")])
+frontNormalFem = ExtResource("9_beuye")
+frontShinyFem = ExtResource("11_k7biu")
+backNormalFem = ExtResource("2_l06dm")
+backShinyFem = ExtResource("4_pc0r1")

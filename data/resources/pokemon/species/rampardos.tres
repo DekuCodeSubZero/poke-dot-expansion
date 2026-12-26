@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://btgor46hwcuyc"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://dyhbowkolp4fa" path="res://graphics/pokemon/rampardos/back.png" id="1_o7v68"]
-[ext_resource type="Texture2D" uid="uid://d8jact63l0qm" path="res://graphics/pokemon/rampardos/back_shiny.png" id="2_72gnv"]
-[ext_resource type="AudioStream" uid="uid://c45xg1ccwnbfn" path="res://sfx/se/cries/rampardos.wav" id="3_lkhyy"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dxtuu"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_txcya"]
-[ext_resource type="Texture2D" uid="uid://d0irw0krgurg" path="res://graphics/pokemon/rampardos/front.png" id="6_eylp1"]
-[ext_resource type="Texture2D" uid="uid://caow20h50vcd" path="res://graphics/pokemon/rampardos/front_shiny.png" id="7_t3dn0"]
-[ext_resource type="Texture2D" uid="uid://cm76vrwpt2jy3" path="res://graphics/pokemon/rampardos/icon.png" id="8_m0bjy"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_la0gy"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_ffk8c"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rampardos/back.png" id="1_o7v68"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rampardos/back_shiny.png" id="2_72gnv"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/rampardos.wav" id="3_lkhyy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_dxtuu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_txcya"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rampardos/front.png" id="6_eylp1"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rampardos/front_shiny.png" id="7_t3dn0"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/rampardos/icon.png" id="8_m0bjy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_la0gy"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_ffk8c"]
 
 [sub_resource type="Resource" id="Resource_yfa8k"]
 script = ExtResource("9_la0gy")
@@ -106,6 +106,7 @@ frontShiny = ExtResource("7_t3dn0")
 backNormal = ExtResource("1_o7v68")
 backShiny = ExtResource("2_72gnv")
 icon = ExtResource("8_m0bjy")
-frontPicYOffset = 3
 backPicYOffset = 6
+enemyMonOffset = Vector2i(8, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_la0gy")]([SubResource("Resource_yfa8k"), SubResource("Resource_macy3"), SubResource("Resource_um613"), SubResource("Resource_5ye1m"), SubResource("Resource_2o7n2"), SubResource("Resource_15h20"), SubResource("Resource_xfk4o"), SubResource("Resource_14ihq"), SubResource("Resource_ak5si"), SubResource("Resource_ue118"), SubResource("Resource_8gnix"), SubResource("Resource_27ewf"), SubResource("Resource_mhlor")])

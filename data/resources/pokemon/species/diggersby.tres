@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://c1b3nl2qmdbpx"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://c0vr4gh6epff3" path="res://graphics/pokemon/diggersby/back.png" id="1_70vas"]
-[ext_resource type="Texture2D" uid="uid://dffradm4ep3r5" path="res://graphics/pokemon/diggersby/back_shiny.png" id="2_qw1o4"]
-[ext_resource type="AudioStream" uid="uid://bohxlgn8k5ikr" path="res://sfx/se/cries/diggersby.wav" id="3_4arik"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8ko07"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_irqbh"]
-[ext_resource type="Texture2D" uid="uid://c1sqmsphgg8be" path="res://graphics/pokemon/diggersby/front.png" id="6_8a8kh"]
-[ext_resource type="Texture2D" uid="uid://wwyep0ki1o3p" path="res://graphics/pokemon/diggersby/front_shiny.png" id="7_uiorg"]
-[ext_resource type="Texture2D" uid="uid://dup658cnioftp" path="res://graphics/pokemon/diggersby/icon.png" id="8_ex45t"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kaxln"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_tdonj"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/diggersby/back.png" id="1_70vas"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/diggersby/back_shiny.png" id="2_qw1o4"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/diggersby.wav" id="3_4arik"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_8ko07"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_irqbh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/diggersby/front.png" id="6_8a8kh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/diggersby/front_shiny.png" id="7_uiorg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/diggersby/icon.png" id="8_ex45t"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_kaxln"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_tdonj"]
 
 [sub_resource type="Resource" id="Resource_pbrpb"]
 script = ExtResource("9_kaxln")
@@ -121,6 +121,8 @@ frontShiny = ExtResource("7_uiorg")
 backNormal = ExtResource("1_70vas")
 backShiny = ExtResource("2_qw1o4")
 icon = ExtResource("8_ex45t")
-frontPicYOffset = 4
+frontPicYOffset = -1
 backPicYOffset = 3
+enemyMonOffset = Vector2i(7, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_kaxln")]([SubResource("Resource_pbrpb"), SubResource("Resource_1g7kd"), SubResource("Resource_xabsl"), SubResource("Resource_kwbc3"), SubResource("Resource_1avol"), SubResource("Resource_666u3"), SubResource("Resource_jo837"), SubResource("Resource_2y2gf"), SubResource("Resource_2djwc"), SubResource("Resource_k8lim"), SubResource("Resource_aawfd"), SubResource("Resource_3j76h"), SubResource("Resource_4ow5i"), SubResource("Resource_s6a3e"), SubResource("Resource_lqvds"), SubResource("Resource_xvucg")])

@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://cjb84dk17r6se"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://c5myfjkh060hc" path="res://graphics/pokemon/cradily/back.png" id="1_mfolf"]
-[ext_resource type="Texture2D" uid="uid://b5r400atr288m" path="res://graphics/pokemon/cradily/back_shiny.png" id="2_cdtux"]
-[ext_resource type="AudioStream" uid="uid://0k4ogc00je0o" path="res://sfx/se/cries/cradily.wav" id="3_rqc12"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_np01n"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s1e60"]
-[ext_resource type="Texture2D" uid="uid://dnqcwjgsxml10" path="res://graphics/pokemon/cradily/front.png" id="6_qxxro"]
-[ext_resource type="Texture2D" uid="uid://diprwntnkg8ly" path="res://graphics/pokemon/cradily/front_shiny.png" id="7_e1ubi"]
-[ext_resource type="Texture2D" uid="uid://c5y3qbrldlnpq" path="res://graphics/pokemon/cradily/icon.png" id="8_oymgl"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b3ssi"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_m3lmg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/cradily/back.png" id="1_mfolf"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/cradily/back_shiny.png" id="2_cdtux"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/cradily.wav" id="3_rqc12"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_np01n"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_s1e60"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/cradily/front.png" id="6_qxxro"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/cradily/front_shiny.png" id="7_e1ubi"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/cradily/icon.png" id="8_oymgl"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_b3ssi"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_m3lmg"]
 
 [sub_resource type="Resource" id="Resource_fkucm"]
 script = ExtResource("9_b3ssi")
@@ -121,4 +121,7 @@ frontShiny = ExtResource("7_e1ubi")
 backNormal = ExtResource("1_mfolf")
 backShiny = ExtResource("2_cdtux")
 icon = ExtResource("8_oymgl")
+frontPicYOffset = 1
+enemyMonOffset = Vector2i(2, 1)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_b3ssi")]([SubResource("Resource_fkucm"), SubResource("Resource_efir2"), SubResource("Resource_k2tjf"), SubResource("Resource_iclxh"), SubResource("Resource_feego"), SubResource("Resource_4j08m"), SubResource("Resource_1psyd"), SubResource("Resource_rqabh"), SubResource("Resource_fnxxw"), SubResource("Resource_lgds8"), SubResource("Resource_dv538"), SubResource("Resource_jjaaa"), SubResource("Resource_31ipq"), SubResource("Resource_4vli4"), SubResource("Resource_a8kq5"), SubResource("Resource_eteb4")])

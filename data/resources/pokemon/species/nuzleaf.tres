@@ -2,14 +2,18 @@
 
 [ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/back.png" id="1_cxy2d"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/back_shiny.png" id="2_4jamg"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/back_female.png" id="2_sswko"]
 [ext_resource type="AudioStream" path="res://sfx/se/cries/nuzleaf.wav" id="3_skbnm"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_d37wh"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/back_female_shiny.png" id="4_e1p0h"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_sswko"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/front.png" id="6_e1p0h"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/front_shiny.png" id="7_4dn3o"]
 [ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/icon.png" id="8_ealfc"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/front_female.png" id="9_4dn3o"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_ckyq5"]
 [ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_28oih"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/nuzleaf/front_female_shiny.png" id="11_ealfc"]
 
 [sub_resource type="Resource" id="Resource_fpfce"]
 script = ExtResource("4_d37wh")
@@ -141,3 +145,7 @@ backPicYOffset = 9
 enemyMonOffset = Vector2i(-4, 0)
 levelUpLearnset = Array[ExtResource("9_ckyq5")]([SubResource("Resource_rw3c6"), SubResource("Resource_rt4to"), SubResource("Resource_f5ro8"), SubResource("Resource_blqvl"), SubResource("Resource_uynmt"), SubResource("Resource_5um16"), SubResource("Resource_xsl6h"), SubResource("Resource_abp5g"), SubResource("Resource_s7x10"), SubResource("Resource_lsv6d"), SubResource("Resource_63eda"), SubResource("Resource_768js"), SubResource("Resource_4ul6m"), SubResource("Resource_db852"), SubResource("Resource_tg6ce"), SubResource("Resource_mb14n"), SubResource("Resource_npd4d"), SubResource("Resource_fngd8"), SubResource("Resource_xeic0")])
 evolutions = Array[ExtResource("4_d37wh")]([SubResource("Resource_fpfce")])
+frontNormalFem = ExtResource("9_4dn3o")
+frontShinyFem = ExtResource("11_ealfc")
+backNormalFem = ExtResource("2_sswko")
+backShinyFem = ExtResource("4_e1p0h")

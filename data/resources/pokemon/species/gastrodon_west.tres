@@ -1,15 +1,15 @@
-[gd_resource type="Resource" script_class="SpeciesData" format=3 uid="uid://be6ugj40w1rwf"]
+[gd_resource type="Resource" script_class="SpeciesData" format=3]
 
-[ext_resource type="Texture2D" uid="uid://d0xfy2roveugj" path="res://graphics/pokemon/gastrodon/back.png" id="1_8vfxb"]
-[ext_resource type="Texture2D" uid="uid://bossto8bo710y" path="res://graphics/pokemon/gastrodon/back_shiny.png" id="2_26wad"]
-[ext_resource type="AudioStream" uid="uid://cfk0e4dwk2b3c" path="res://sfx/se/cries/gastrodon.wav" id="3_awc0d"]
-[ext_resource type="Script" uid="uid://cqlhu0s0spiv0" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_33w8h"]
-[ext_resource type="Script" uid="uid://bht66eof7dshv" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uleta"]
-[ext_resource type="Texture2D" uid="uid://dnughqscyweiw" path="res://graphics/pokemon/gastrodon/front.png" id="6_cdqjt"]
-[ext_resource type="Texture2D" uid="uid://bp1cbtl23iuy0" path="res://graphics/pokemon/gastrodon/front_shiny.png" id="7_a3xym"]
-[ext_resource type="Texture2D" uid="uid://b46ev1o4eb3gw" path="res://graphics/pokemon/gastrodon/icon.png" id="8_t2mmu"]
-[ext_resource type="Script" uid="uid://cgowierjwm4nl" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lvxw7"]
-[ext_resource type="Script" uid="uid://b6iepdmp2lex3" path="res://scripts/pokemon/species/species_data.gd" id="10_sag8v"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gastrodon/back.png" id="1_8vfxb"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gastrodon/back_shiny.png" id="2_26wad"]
+[ext_resource type="AudioStream" path="res://sfx/se/cries/gastrodon.wav" id="3_awc0d"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/evolution_entry.gd" id="4_33w8h"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/form_change_entry.gd" id="5_uleta"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gastrodon/front.png" id="6_cdqjt"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gastrodon/front_shiny.png" id="7_a3xym"]
+[ext_resource type="Texture2D" path="res://graphics/pokemon/gastrodon/icon.png" id="8_t2mmu"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/learnset_entry.gd" id="9_lvxw7"]
+[ext_resource type="Script" path="res://scripts/pokemon/species/species_data.gd" id="10_sag8v"]
 
 [sub_resource type="Resource" id="Resource_3fojy"]
 script = ExtResource("9_lvxw7")
@@ -95,7 +95,9 @@ frontShiny = ExtResource("7_a3xym")
 backNormal = ExtResource("1_8vfxb")
 backShiny = ExtResource("2_26wad")
 icon = ExtResource("8_t2mmu")
-frontPicYOffset = 8
+frontPicYOffset = -6
 backPicYOffset = 3
+enemyMonOffset = Vector2i(1, 0)
+enemyMonShadow = 2
 levelUpLearnset = Array[ExtResource("9_lvxw7")]([SubResource("Resource_3fojy"), SubResource("Resource_3j5lh"), SubResource("Resource_2335b"), SubResource("Resource_eil8u"), SubResource("Resource_6pd7o"), SubResource("Resource_xy3rj"), SubResource("Resource_h2da4"), SubResource("Resource_r6w3g"), SubResource("Resource_1nss4"), SubResource("Resource_e1fpo"), SubResource("Resource_d4fp1")])
 formSpeciesIDTable = Array[int]([423, 1063])
