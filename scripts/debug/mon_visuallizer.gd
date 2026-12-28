@@ -160,7 +160,7 @@ func _process(_delta: float) -> void:
 			GuardarRecurso(Dato)
 			ActualizarVista()
 	if cambio != 0:
-		Slot = wrapi(Slot + cambio, min_id, max_id + 2)
+		Slot = wrapi(Slot + cambio, min_id, max_id - 1)
 		ActualizarVista()
 		ReproducirGrito()
 	if Editado:

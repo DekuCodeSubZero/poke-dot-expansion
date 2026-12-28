@@ -18,7 +18,7 @@ static func ObtenerDatos(ID: AbilityID.ID) -> AbilityData:
 	return Datos
 
 static func _RutaDesdeID(ID: AbilityID.ID) -> String:
-	var nombre: String = AbilityID.ID.keys()[ID]
+	var nombre: String = AbilityID.ID.find_key(ID)
 	nombre = nombre.trim_prefix("ABILITY_").to_lower()
 	var dir: String = "res://data/resources/pokemon/abilities/%s.tres" % nombre
 	return dir

@@ -18,7 +18,7 @@ static func ObtenerDatos(ID: SpeciesID.ID) -> SpeciesData:
 	return Datos
 
 static func _RutaDesdeID(ID: SpeciesID.ID) -> String:
-	var nombre: String = SpeciesID.ID.keys()[ID]
+	var nombre: String = SpeciesID.ID.find_key(ID)
 	nombre = nombre.trim_prefix("SPECIES_").to_lower()
 	var dir: String = "res://data/resources/pokemon/species/%s.tres" % nombre
 	return dir

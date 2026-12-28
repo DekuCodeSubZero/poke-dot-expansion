@@ -18,7 +18,7 @@ static func ObtenerDato(ID: MoveID.ID) -> MoveData:
 	return Datos
 
 static func _RutaDesdeID(ID: MoveID.ID) -> String:
-	var nombre: String = MoveID.ID.keys()[ID]
+	var nombre: String = MoveID.ID.find_key(ID)
 	nombre = nombre.trim_prefix("MOVE_").to_lower()
 	var dir: String = "res://data/resources/pokemon/moves/%s.tres" % nombre
 	return dir
