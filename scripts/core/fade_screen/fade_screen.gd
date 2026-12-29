@@ -64,8 +64,8 @@ func Transicion(Accion: Callable, Duracion: float = DURACION_DEFECTO, ColorFade:
 		await Accion.call()
 	await  FadeIn(Duracion)
 
+func CambiarEscena(RutaEscena: String, Duracion: float = DURACION_DEFECTO, ColorFade: Color = Color.BLACK) -> void:
+	await Transicion(func() -> void: get_tree().change_scene_to_file(RutaEscena), Duracion, ColorFade)
+
 func EstaOscurecido() -> bool:
 	return _Oscurecido
-
-
-

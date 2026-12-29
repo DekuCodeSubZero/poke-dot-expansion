@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://5hr0jhtt37k5"]
+
+[ext_resource type="Script" uid="uid://bvbf3wd77n2tu" path="res://scripts/ui/party_menu/party_menu.gd" id="1_sqhcd"]
+[ext_resource type="Texture2D" uid="uid://p7trxtbva1ng" path="res://graphics/ui/party_menu/bg.png" id="2_x0s1s"]
+[ext_resource type="Texture2D" uid="uid://mv3bjcrj2p7c" path="res://graphics/pokemon/blaziken/mega/front.png" id="3_6m1gj"]
+[ext_resource type="Texture2D" uid="uid://dlklsvewlgtch" path="res://graphics/ui/party_menu/mon_show_male.png" id="3_x0s1s"]
+[ext_resource type="PackedScene" uid="uid://b7h3ssqoynb7c" path="res://scenes/ui/party_menu/party_slot/party_slot.tscn" id="5_6m1gj"]
+[ext_resource type="Texture2D" uid="uid://ckq040e86qagt" path="res://graphics/ui/party_menu/button_cancel.png" id="6_6ulgt"]
+
+[sub_resource type="Animation" id="Animation_6ulgt"]
+resource_name = "MovimientoBG"
+length = 3.0000000000000004
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(352, 256), Vector2(128, 64)]
+}
+
+[sub_resource type="Animation" id="Animation_173ui"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, 256)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ig1un"]
+_data = {
+&"MovimientoBG": SubResource("Animation_6ulgt"),
+&"RESET": SubResource("Animation_173ui")
+}
+
+[sub_resource type="Animation" id="Animation_ig1un"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MonShow/ShadowMon:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(56, 8)]
+}
+
+[sub_resource type="Animation" id="Animation_stav8"]
+resource_name = "Slide"
+length = 0.2
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MonShow/ShadowMon:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(56, 8), Vector2(56, 16)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0gwgf"]
+_data = {
+&"RESET": SubResource("Animation_ig1un"),
+&"Slide": SubResource("Animation_stav8")
+}
+
+[node name="PartyMenu" type="Node2D" unique_id=1130182465]
+script = ExtResource("1_sqhcd")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=756079449]
+position = Vector2(256, 256)
+texture = ExtResource("2_x0s1s")
+
+[node name="MonShow" type="Sprite2D" parent="." unique_id=1384694891]
+position = Vector2(344, 160)
+texture = ExtResource("3_x0s1s")
+
+[node name="ShadowMon" type="Sprite2D" parent="MonShow" unique_id=1206122108]
+self_modulate = Color(0, 0, 0, 0.4117647)
+position = Vector2(56, 8)
+scale = Vector2(2, 2)
+texture = ExtResource("3_6m1gj")
+
+[node name="Mon" type="Sprite2D" parent="MonShow/ShadowMon" unique_id=376717421]
+position = Vector2(-5, -2)
+texture = ExtResource("3_6m1gj")
+
+[node name="BGanim" type="AnimationPlayer" parent="." unique_id=276282588]
+libraries/ = SubResource("AnimationLibrary_ig1un")
+
+[node name="MonAnim" type="AnimationPlayer" parent="." unique_id=1362055746]
+libraries/ = SubResource("AnimationLibrary_0gwgf")
+
+[node name="Party" type="Node2D" parent="." unique_id=1617097604]
+
+[node name="PartySlot" parent="Party" unique_id=1409455467 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 20)
+
+[node name="PartySlot2" parent="Party" unique_id=1065157969 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 66)
+
+[node name="PartySlot3" parent="Party" unique_id=1202571181 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 112)
+
+[node name="PartySlot4" parent="Party" unique_id=512669553 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 158)
+
+[node name="PartySlot5" parent="Party" unique_id=205139149 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 204)
+
+[node name="PartySlot6" parent="Party" unique_id=1778334520 instance=ExtResource("5_6m1gj")]
+position = Vector2(12, 250)
+
+[node name="Salir" type="Sprite2D" parent="Party" unique_id=615593955]
+position = Vector2(437, 304)
+texture = ExtResource("6_6ulgt")

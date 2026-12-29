@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://b7h3ssqoynb7c"]
+
+[ext_resource type="Texture2D" uid="uid://cy03le448kqvw" path="res://graphics/ui/party_menu/box_male_normal.png" id="1_03cwf"]
+[ext_resource type="Texture2D" uid="uid://ba2mxcwcv00wk" path="res://graphics/pokemon/charizard/gmax/icon.png" id="2_rfp17"]
+[ext_resource type="FontFile" uid="uid://dds55mq1dqmpr" path="res://data/font/power green narrow.ttf" id="3_8yp33"]
+[ext_resource type="Texture2D" uid="uid://d4hqoolqvs3b2" path="res://graphics/ui/summary_screen/overlay_hp.png" id="4_bgg6v"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="4_vrogq"]
+[ext_resource type="Texture2D" uid="uid://73ehw4pa6r4u" path="res://graphics/ui/party_menu/icon_item.png" id="6_r8u78"]
+[ext_resource type="Texture2D" uid="uid://deg2p2dd7g5lu" path="res://graphics/ui/status/burn.png" id="7_pgslh"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6m1gj"]
+font = ExtResource("3_8yp33")
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_evg5t"]
+font = ExtResource("4_vrogq")
+font_color = Color(0.03137255, 0.25882354, 0.90588236, 1)
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_vrogq"]
+font = ExtResource("3_8yp33")
+shadow_color = Color(0.0627451, 0.09411765, 0.19215687, 1)
+
+[node name="PartySlot" type="Node2D" unique_id=1409455467]
+
+[node name="Box" type="Sprite2D" parent="." unique_id=1564879670]
+position = Vector2(110, 22)
+texture = ExtResource("1_03cwf")
+
+[node name="MonIcon" type="Sprite2D" parent="Box" unique_id=429560529]
+position = Vector2(-82, -6)
+scale = Vector2(2, 2)
+texture = ExtResource("2_rfp17")
+vframes = 2
+
+[node name="MonName" type="Label" parent="Box" unique_id=403942737]
+texture_filter = 1
+offset_left = -48.0
+offset_top = -24.0
+offset_right = 32.0
+offset_bottom = -1.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_6m1gj")
+
+[node name="MonGender" type="Label" parent="Box" unique_id=1268826804]
+offset_left = 72.0
+offset_top = -22.0
+offset_right = 80.0
+offset_bottom = 1.0
+text = "♂"
+label_settings = SubResource("LabelSettings_evg5t")
+
+[node name="HpBar" type="Sprite2D" parent="Box" unique_id=659358623]
+position = Vector2(16, -0.06250071)
+scale = Vector2(1.3333334, 0.6458332)
+texture = ExtResource("4_bgg6v")
+vframes = 3
+
+[node name="HpNumber" type="Label" parent="Box" unique_id=237426516]
+offset_left = -48.0
+offset_top = -2.0
+offset_right = 23.0
+offset_bottom = 21.0
+text = "000/000"
+label_settings = SubResource("LabelSettings_vrogq")
+
+[node name="MonNv" type="Label" parent="Box" unique_id=883433300]
+offset_left = 40.0
+offset_top = -2.0
+offset_right = 80.0
+offset_bottom = 21.0
+text = "Nv.67"
+label_settings = SubResource("LabelSettings_vrogq")
+
+[node name="MonItem" type="Sprite2D" parent="Box" unique_id=471503453]
+position = Vector2(63, -10)
+texture = ExtResource("6_r8u78")
+
+[node name="Status" type="Sprite2D" parent="Box" unique_id=1631771906]
+position = Vector2(98, 10)
+texture = ExtResource("7_pgslh")
