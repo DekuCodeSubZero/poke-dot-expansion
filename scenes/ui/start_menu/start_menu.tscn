@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://b6fwjo1ud4x8s"]
+
+[ext_resource type="Script" uid="uid://b73jumt1syj05" path="res://scripts/ui/start_menu/start_menu.gd" id="1_4l64j"]
+[ext_resource type="Texture2D" uid="uid://b0cvuffbkwejs" path="res://graphics/ui/start_menu/ubicacion.png" id="1_wcjks"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="2_dbm28"]
+[ext_resource type="Texture2D" uid="uid://dn8d3gfv26od3" path="res://graphics/ui/start_menu/slot0.png" id="3_4l64j"]
+[ext_resource type="Texture2D" uid="uid://ri7g36fjxf76" path="res://graphics/ui/start_menu/save.png" id="4_h04is"]
+[ext_resource type="Texture2D" uid="uid://sw6h6ivj4g05" path="res://graphics/ui/start_menu/slot1.png" id="5_3p88f"]
+[ext_resource type="Texture2D" uid="uid://blmoscxaresuy" path="res://graphics/ui/start_menu/options.png" id="6_3uubp"]
+[ext_resource type="Texture2D" uid="uid://cgbtp4j0t1661" path="res://graphics/ui/start_menu/slot3.png" id="7_7u0s8"]
+[ext_resource type="Texture2D" uid="uid://bbgwdxcjkjnav" path="res://graphics/ui/start_menu/pokedex.png" id="8_aaxbx"]
+[ext_resource type="Texture2D" uid="uid://2ilxclvo4lyy" path="res://graphics/ui/start_menu/pokemon.png" id="9_c8ivj"]
+[ext_resource type="Texture2D" uid="uid://cafgsxq7ktukm" path="res://graphics/ui/start_menu/bag.png" id="10_erd4u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sycnf"]
+font = ExtResource("2_dbm28")
+font_size = 24
+shadow_size = 2
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="LabelSettings" id="LabelSettings_d4mdi"]
+font = ExtResource("2_dbm28")
+font_size = 24
+shadow_size = 2
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+shadow_offset = Vector2(2, 2)
+
+[node name="Start_Menu" type="CanvasLayer" unique_id=522129123]
+script = ExtResource("1_4l64j")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=1166308098]
+offset_right = 480.0
+offset_bottom = 320.0
+color = Color(0, 0, 0, 0.3137255)
+
+[node name="Ubicacion" type="Sprite2D" parent="." unique_id=1350477090]
+position = Vector2(112, 36)
+texture = ExtResource("1_wcjks")
+
+[node name="Ubi_name" type="Label" parent="Ubicacion" unique_id=2015847585]
+offset_left = -110.0
+offset_top = -20.0
+offset_right = 80.0
+offset_bottom = 12.0
+text = "Prado Natal"
+label_settings = SubResource("LabelSettings_sycnf")
+horizontal_alignment = 1
+
+[node name="Slots" type="Node2D" parent="." unique_id=706288469]
+
+[node name="Slot0" type="Sprite2D" parent="Slots" unique_id=112458309]
+position = Vector2(400, 32)
+texture = ExtResource("3_4l64j")
+
+[node name="Icon" type="Sprite2D" parent="Slots/Slot0" unique_id=814520047]
+position = Vector2(-45, 0)
+texture = ExtResource("4_h04is")
+
+[node name="Name" type="Label" parent="Slots/Slot0" unique_id=227002285]
+offset_left = -13.0
+offset_top = -16.0
+offset_right = 135.0
+offset_bottom = 18.0
+text = "Guardar"
+label_settings = SubResource("LabelSettings_d4mdi")
+
+[node name="Slot1" type="Sprite2D" parent="Slots" unique_id=1336137824]
+position = Vector2(384, 96)
+texture = ExtResource("5_3p88f")
+
+[node name="Icon" type="Sprite2D" parent="Slots/Slot1" unique_id=861311136]
+position = Vector2(-61, 0)
+texture = ExtResource("6_3uubp")
+
+[node name="Name" type="Label" parent="Slots/Slot1" unique_id=163747259]
+offset_left = -27.0
+offset_top = -16.0
+offset_right = 121.0
+offset_bottom = 18.0
+text = "Opciones"
+label_settings = SubResource("LabelSettings_d4mdi")
+
+[node name="Slot2" type="Sprite2D" parent="Slots" unique_id=1104352621]
+position = Vector2(368, 160)
+texture = ExtResource("7_7u0s8")
+
+[node name="Icon" type="Sprite2D" parent="Slots/Slot2" unique_id=1797883408]
+position = Vector2(-77, 0)
+texture = ExtResource("8_aaxbx")
+
+[node name="Name" type="Label" parent="Slots/Slot2" unique_id=1661197531]
+offset_left = -45.0
+offset_top = -16.0
+offset_right = 103.0
+offset_bottom = 18.0
+text = "Pokédex"
+label_settings = SubResource("LabelSettings_d4mdi")
+
+[node name="Slot3" type="Sprite2D" parent="Slots" unique_id=901686248]
+position = Vector2(384, 224)
+texture = ExtResource("5_3p88f")
+
+[node name="Icon" type="Sprite2D" parent="Slots/Slot3" unique_id=2016714280]
+position = Vector2(-61, 0)
+texture = ExtResource("9_c8ivj")
+
+[node name="Name" type="Label" parent="Slots/Slot3" unique_id=2077469784]
+offset_left = -29.0
+offset_top = -16.0
+offset_right = 119.0
+offset_bottom = 18.0
+text = "Pokémon"
+label_settings = SubResource("LabelSettings_d4mdi")
+
+[node name="Slot4" type="Sprite2D" parent="Slots" unique_id=297307727]
+position = Vector2(400, 288)
+texture = ExtResource("3_4l64j")
+
+[node name="Icon" type="Sprite2D" parent="Slots/Slot4" unique_id=395214351]
+position = Vector2(-45, 0)
+texture = ExtResource("10_erd4u")
+
+[node name="Name" type="Label" parent="Slots/Slot4" unique_id=127561340]
+offset_left = -13.0
+offset_top = -16.0
+offset_right = 135.0
+offset_bottom = 18.0
+text = "Mochila"
+label_settings = SubResource("LabelSettings_d4mdi")

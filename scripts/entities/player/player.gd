@@ -10,6 +10,8 @@ var _EnWarp: bool = false
 var _UltimoWarpPisado: WarpEvent = null
 var _EnInteraccion: bool = false
 
+var _EnStartMenu: bool = false
+
 func _ready() -> void:
 	super._ready()
 	if not Engine.is_editor_hint() and character == null:
@@ -28,6 +30,10 @@ func _physics_process(delta: float) -> void:
 		else:
 			statesController.ActualizarEstado(self, Vector2.ZERO, false, delta)
 		return
+	if Input.is_action_just_pressed("buttonStart"):
+		_EnStartMenu = true
+		
+		
 	var Direccion: Vector2 = Vector2.ZERO
 	if Input.is_action_pressed("buttonDown"):
 		Direccion = Vector2.DOWN
