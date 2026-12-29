@@ -9,6 +9,7 @@ var _UltimaCasillaRevisada: Vector2i = Vector2i(-999, -999)
 var _EnWarp: bool = false
 var _UltimoWarpPisado: WarpEvent = null
 var _EnInteraccion: bool = false
+var _CooldownStart: float = 0.25
 
 func _ready() -> void:
 	super._ready()
@@ -20,6 +21,8 @@ func _physics_process(delta: float) -> void:
 		return
 	if _CooldownInteraccion > 0.0:
 		_CooldownInteraccion -= delta
+	if _CooldownStart > 0.0:
+		_CooldownStart -= delta
 	if not Input.is_action_pressed("buttonA"):
 		_PuedeInteractuar = true
 	if _EnInteraccion or statesController.EstadoActual in [StatesController.States.UI, StatesController.States.SCRIPT]:
@@ -38,7 +41,7 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
 	if statesController.EstadoActual == StatesController.States.IDLE and not movementController.SeMueve:
-		if Input.is_action_just_pressed("buttonStart") and not DialogueBox.EstaActivo() and not FadeScreen.EstaOscurecido():
+		if _CooldownStart <= 0.0 and Input.is_action_just_pressed("buttonStart") and not DialogueBox.EstaActivo() and not FadeScreen.EstaOscurecido():
 			StartMenu.AbrirMenu(self, _ObtenerNombreMapaActual())
 			return
 		if _PuedeInteractuar and _CooldownInteraccion <= 0.0 and not DialogueBox.EstaActivo() and Input.is_action_just_pressed("buttonA"):

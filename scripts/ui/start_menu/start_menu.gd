@@ -51,6 +51,10 @@ func CerrarMenu() -> void:
 func _process(_delta: float) -> void:
 	if not _Activo:
 		return
+	if not is_instance_valid(_Jugador):
+		_Activo = false
+		hide()
+		return
 	if Engine.get_process_frames() == _FrameApertura: return
 	if Input.is_action_just_pressed("buttonUp"):
 		Mover(-1)
