@@ -10,8 +10,6 @@ var _EnWarp: bool = false
 var _UltimoWarpPisado: WarpEvent = null
 var _EnInteraccion: bool = false
 
-var _EnStartMenu: bool = false
-
 func _ready() -> void:
 	super._ready()
 	if not Engine.is_editor_hint() and character == null:
@@ -30,10 +28,6 @@ func _physics_process(delta: float) -> void:
 		else:
 			statesController.ActualizarEstado(self, Vector2.ZERO, false, delta)
 		return
-	if Input.is_action_just_pressed("buttonStart"):
-		_EnStartMenu = true
-		
-		
 	var Direccion: Vector2 = Vector2.ZERO
 	if Input.is_action_pressed("buttonDown"):
 		Direccion = Vector2.DOWN
@@ -44,7 +38,10 @@ func _physics_process(delta: float) -> void:
 	elif Input.is_action_pressed("buttonUp"):
 		Direccion = Vector2.UP
 	if statesController.EstadoActual == StatesController.States.IDLE and not movementController.SeMueve:
-		if _PuedeInteractuar and _CooldownInteraccion <= 0.0 and not DialogueBox._Activo and Input.is_action_just_pressed("buttonA"):
+		if Input.is_action_just_pressed("buttonStart") and not DialogueBox.EstaActivo() and not FadeScreen.EstaOscurecido():
+			StartMenu.AbrirMenu(self, _ObtenerNombreMapaActual())
+			return
+		if _PuedeInteractuar and _CooldownInteraccion <= 0.0 and not DialogueBox.EstaActivo() and Input.is_action_just_pressed("buttonA"):
 			_PuedeInteractuar = false
 			_IntentarInteractuar()
 			return
@@ -56,6 +53,14 @@ func _physics_process(delta: float) -> void:
 		return
 	_ChequearCoordEvents()
 	_ChequearConexionMapa()
+
+func _ObtenerNombreMapaActual() -> String:
+	if get_parent() == null:
+		return ""
+	var Mapa: GameMap = get_parent().get_parent() as GameMap
+	if Mapa != null and Mapa.mapAttributes != null:
+		return Mapa.mapAttributes.mapName
+	return ""
 
 func _ChequearWarpEmpuje(Direccion: Vector2) -> bool:
 	var ContenedorTriggers: Node = _ObtenerContenedorTriggers()

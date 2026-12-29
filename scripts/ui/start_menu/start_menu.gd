@@ -1,72 +1,68 @@
 extends CanvasLayer
 
-signal MenuCerrado
-
 @onready var _UbicacionName: Label = $Ubicacion/Ubi_name
 @onready var _Slots: Array[Node] = $Slots.get_children()
 
 const INDICE_CENTRO: int = 2
 
 var Opciones: Array[Dictionary] = [
-	{
-		"nombre": "Pokédex",
-		"icono": preload("res://graphics/ui/start_menu/pokedex.png"),
-	},
-	{
-		"nombre": "Pokémon",
-		"icono": preload("res://graphics/ui/start_menu/pokemon.png"),
-	},
-	{
-		"nombre": "Mochila",
-		"icono": preload("res://graphics/ui/start_menu/bag.png"),
-	},
-	{
-		"nombre": "Perfil",
-		"icono": preload("res://graphics/ui/start_menu/perfil.png"),
-	},
-	{
-		"nombre": "Guardar",
-		"icono": preload("res://graphics/ui/start_menu/save.png"),
-	},
-	{
-		"nombre": "Opciones",
-		"icono": preload("res://graphics/ui/start_menu/options.png"),
-	},
+	{"nombre": "Pokédex", "icono": preload("res://graphics/ui/start_menu/pokedex.png")},
+	{"nombre": "Pokémon", "icono": preload("res://graphics/ui/start_menu/pokemon.png")},
+	{"nombre": "Mochila", "icono": preload("res://graphics/ui/start_menu/bag.png")},
+	{"nombre": "Perfil", "icono": preload("res://graphics/ui/start_menu/perfil.png")},
+	{"nombre": "Guardar", "icono": preload("res://graphics/ui/start_menu/save.png")},
+	{"nombre": "Opciones", "icono": preload("res://graphics/ui/start_menu/options.png")},
 ]
 
 var IndiceActual: int = 0
+var _Jugador: Player = null
+var _Activo: bool = false
+var _FrameApertura: int = -1
 
 func _ready() -> void:
+	layer = 80
 	hide()
 	ActualizarRotor()
 
-func AbrirMenu(NombreUbicacion: String = "") -> void:
-	if not NombreUbicacion.is_empty():
-		_UbicacionName.text = NombreUbicacion
-		ActualizarRotor()
-		show()
+func AbrirMenu(jugador: Player, NombreUbicacion: String = "") -> void:
+	if _Activo:
+		return
+	_Jugador = jugador
+	if is_instance_valid(_Jugador) and _Jugador.statesController != null:
+		_Jugador.statesController.CambiarEstado(StatesController.States.UI)
+	_UbicacionName.text = NombreUbicacion
+	ActualizarRotor()
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_MENU_OPEN)
+	_FrameApertura = Engine.get_process_frames()
+	_Activo = true
+	show()
 
 func CerrarMenu() -> void:
+	if not _Activo:
+		return
+	_Activo = false
 	hide()
-	MenuCerrado.emit()
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_MENU_CLOSE)
+	await get_tree().physics_frame
+	if is_instance_valid(_Jugador) and _Jugador.statesController != null:
+		_Jugador.statesController.CambiarEstado(StatesController.States.IDLE)
+	_Jugador = null
 
-func _unhandled_input(event: InputEvent) -> void:
-	if not visible: return
-	if event.is_action_pressed("buttonUp"):
+func _process(_delta: float) -> void:
+	if not _Activo:
+		return
+	if Engine.get_process_frames() == _FrameApertura: return
+	if Input.is_action_just_pressed("buttonUp"):
 		Mover(-1)
-		get_viewport().set_input_as_handled()
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CURSOR)
-	elif event.is_action_pressed("buttonDown"):
+	elif Input.is_action_just_pressed("buttonDown"):
 		Mover(1)
-		get_viewport().set_input_as_handled()
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CURSOR)
-	elif event.is_action_pressed("buttonA"):
+	elif Input.is_action_just_pressed("buttonA"):
 		SeleccionarOpcion()
-		get_viewport().set_input_as_handled()
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
-	elif event.is_action_pressed("buttonB"):
+	elif Input.is_action_just_pressed("buttonB") or Input.is_action_just_pressed("buttonStart"):
 		CerrarMenu()
-		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_MENU_CLOSE)
 
 func Mover(Direccion: int) -> void:
 	IndiceActual = wrapi(IndiceActual + Direccion, 0, Opciones.size())
@@ -88,5 +84,5 @@ func ActualizarRotor() -> void:
 			Slot.modulate = Color(0.65, 0.65, 0.65, 1.0)
 		NameNode.text = Datos["nombre"]
 
-func  SeleccionarOpcion() -> void:
+func SeleccionarOpcion() -> void:
 	print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
