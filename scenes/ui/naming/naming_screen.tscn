@@ -1,0 +1,264 @@
+[gd_scene format=3 uid="uid://bp51ggidif2wv"]
+
+[ext_resource type="Texture2D" uid="uid://lyv8rc6q2cfl" path="res://graphics/ui/naming/bg.png" id="1_tqscp"]
+[ext_resource type="Texture2D" uid="uid://b5idwejclhyv8" path="res://graphics/ui/naming/button_upper.png" id="2_hpjo1"]
+[ext_resource type="Texture2D" uid="uid://ce7blbd6ptggf" path="res://graphics/pokemon/ceruledge/icon.png" id="2_olk08"]
+[ext_resource type="Texture2D" uid="uid://bs0tjdkcy145u" path="res://graphics/ui/naming/button_lower.png" id="3_5tubp"]
+[ext_resource type="Texture2D" uid="uid://bhhkkbe3wvg4q" path="res://graphics/obj_event/kael/normal.png" id="3_il41q"]
+[ext_resource type="Texture2D" uid="uid://5l1lym3dkmm3" path="res://graphics/ui/naming/button_other.png" id="4_dxn1o"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="4_rtgi7"]
+[ext_resource type="PackedScene" uid="uid://0bk782fal4r5" path="res://scenes/ui/naming/slot_name.tscn" id="5_7ni70"]
+[ext_resource type="Texture2D" uid="uid://cgq3f0ubbm03p" path="res://graphics/ui/naming/button_delete.png" id="5_olk08"]
+[ext_resource type="Texture2D" uid="uid://ck26kxyh67wpg" path="res://graphics/ui/naming/button_ok.png" id="6_il41q"]
+[ext_resource type="PackedScene" uid="uid://crfxrmia463ov" path="res://scenes/ui/naming/key_slot.tscn" id="11_rtgi7"]
+[ext_resource type="Texture2D" uid="uid://627cuqq00f2e" path="res://graphics/ui/naming/cursor_char.png" id="12_7ni70"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7cmr"]
+atlas = ExtResource("3_il41q")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jok7"]
+atlas = ExtResource("3_il41q")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nith1"]
+atlas = ExtResource("3_il41q")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcs1r"]
+atlas = ExtResource("3_il41q")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_panx1"]
+atlas = ExtResource("3_il41q")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e68yw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g7cmr")
+}],
+"loop": 1,
+"name": &"IdleDown",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5jok7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nith1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcs1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_panx1")
+}],
+"loop": 1,
+"name": &"WalkDown",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rtgi7"]
+font = ExtResource("4_rtgi7")
+font_size = 24
+shadow_color = Color(0.3764706, 0.3764706, 0.38039216, 1)
+
+[node name="NamingScreen" type="Node2D" unique_id=932184982]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=2102948259]
+position = Vector2(240, 160)
+texture = ExtResource("1_tqscp")
+
+[node name="Cabecera" type="Node2D" parent="." unique_id=1352514519]
+
+[node name="IconMon" type="Sprite2D" parent="Cabecera" unique_id=258466359]
+visible = false
+position = Vector2(80, 56)
+scale = Vector2(2, 2)
+texture = ExtResource("2_olk08")
+vframes = 2
+
+[node name="Ow" type="AnimatedSprite2D" parent="Cabecera" unique_id=689997333]
+position = Vector2(80, 56)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_e68yw")
+animation = &"IdleDown"
+
+[node name="Pregunta" type="Label" parent="Cabecera" unique_id=1536792859]
+offset_left = 144.0
+offset_top = 22.0
+offset_right = 184.0
+offset_bottom = 45.0
+text = "¿Cual es tu nombre?"
+label_settings = SubResource("LabelSettings_rtgi7")
+
+[node name="Slots" type="Node2D" parent="Cabecera" unique_id=1299531710]
+
+[node name="SlotName" parent="Cabecera/Slots" unique_id=840431578 instance=ExtResource("5_7ni70")]
+position = Vector2(184, 83)
+
+[node name="SlotName2" parent="Cabecera/Slots" unique_id=1298271481 instance=ExtResource("5_7ni70")]
+position = Vector2(200, 83)
+
+[node name="SlotName3" parent="Cabecera/Slots" unique_id=1696629632 instance=ExtResource("5_7ni70")]
+position = Vector2(216, 83)
+
+[node name="SlotName4" parent="Cabecera/Slots" unique_id=855423472 instance=ExtResource("5_7ni70")]
+position = Vector2(232, 83)
+
+[node name="SlotName5" parent="Cabecera/Slots" unique_id=660057970 instance=ExtResource("5_7ni70")]
+position = Vector2(248, 83)
+
+[node name="SlotName6" parent="Cabecera/Slots" unique_id=663932062 instance=ExtResource("5_7ni70")]
+position = Vector2(264, 83)
+
+[node name="SlotName7" parent="Cabecera/Slots" unique_id=1042769342 instance=ExtResource("5_7ni70")]
+position = Vector2(280, 83)
+
+[node name="SlotName8" parent="Cabecera/Slots" unique_id=849539165 instance=ExtResource("5_7ni70")]
+position = Vector2(296, 83)
+
+[node name="SlotName9" parent="Cabecera/Slots" unique_id=753601390 instance=ExtResource("5_7ni70")]
+position = Vector2(312, 83)
+
+[node name="SlotName10" parent="Cabecera/Slots" unique_id=911147656 instance=ExtResource("5_7ni70")]
+position = Vector2(328, 83)
+
+[node name="BarraInferior" type="Node2D" parent="." unique_id=80909127]
+
+[node name="Upper" type="Sprite2D" parent="BarraInferior" unique_id=1531058604]
+position = Vector2(57, 299)
+texture = ExtResource("2_hpjo1")
+
+[node name="Lower" type="Sprite2D" parent="BarraInferior" unique_id=753423150]
+position = Vector2(105, 299)
+texture = ExtResource("3_5tubp")
+
+[node name="Other" type="Sprite2D" parent="BarraInferior" unique_id=1671885674]
+position = Vector2(153, 299)
+texture = ExtResource("4_dxn1o")
+
+[node name="Delete" type="Sprite2D" parent="BarraInferior" unique_id=347366917]
+position = Vector2(261, 299)
+texture = ExtResource("5_olk08")
+
+[node name="Ok" type="Sprite2D" parent="BarraInferior" unique_id=1898982327]
+position = Vector2(373, 299)
+texture = ExtResource("6_il41q")
+
+[node name="Teclado" type="Node2D" parent="." unique_id=1931356970]
+
+[node name="KeySlot" parent="Teclado" unique_id=1498330774 instance=ExtResource("11_rtgi7")]
+position = Vector2(57, 164)
+
+[node name="KeySlot2" parent="Teclado" unique_id=198421604 instance=ExtResource("11_rtgi7")]
+position = Vector2(89, 164)
+
+[node name="KeySlot3" parent="Teclado" unique_id=439168743 instance=ExtResource("11_rtgi7")]
+position = Vector2(121, 164)
+
+[node name="KeySlot4" parent="Teclado" unique_id=1647659974 instance=ExtResource("11_rtgi7")]
+position = Vector2(153, 164)
+
+[node name="KeySlot5" parent="Teclado" unique_id=1675695576 instance=ExtResource("11_rtgi7")]
+position = Vector2(185, 164)
+
+[node name="KeySlot6" parent="Teclado" unique_id=453361335 instance=ExtResource("11_rtgi7")]
+position = Vector2(217, 164)
+
+[node name="KeySlot7" parent="Teclado" unique_id=493505605 instance=ExtResource("11_rtgi7")]
+position = Vector2(249, 164)
+
+[node name="KeySlot8" parent="Teclado" unique_id=1908184463 instance=ExtResource("11_rtgi7")]
+position = Vector2(281, 164)
+
+[node name="KeySlot9" parent="Teclado" unique_id=2078337947 instance=ExtResource("11_rtgi7")]
+position = Vector2(313, 164)
+
+[node name="KeySlot10" parent="Teclado" unique_id=1746145603 instance=ExtResource("11_rtgi7")]
+position = Vector2(345, 164)
+
+[node name="KeySlot11" parent="Teclado" unique_id=1188232681 instance=ExtResource("11_rtgi7")]
+position = Vector2(377, 164)
+
+[node name="KeySlot12" parent="Teclado" unique_id=709076139 instance=ExtResource("11_rtgi7")]
+position = Vector2(409, 164)
+
+[node name="KeySlot13" parent="Teclado" unique_id=1258683449 instance=ExtResource("11_rtgi7")]
+position = Vector2(57, 210)
+
+[node name="KeySlot14" parent="Teclado" unique_id=1053213090 instance=ExtResource("11_rtgi7")]
+position = Vector2(89, 210)
+
+[node name="KeySlot15" parent="Teclado" unique_id=1398989665 instance=ExtResource("11_rtgi7")]
+position = Vector2(121, 210)
+
+[node name="KeySlot16" parent="Teclado" unique_id=1721925044 instance=ExtResource("11_rtgi7")]
+position = Vector2(153, 210)
+
+[node name="KeySlot17" parent="Teclado" unique_id=950690492 instance=ExtResource("11_rtgi7")]
+position = Vector2(185, 210)
+
+[node name="KeySlot18" parent="Teclado" unique_id=278011365 instance=ExtResource("11_rtgi7")]
+position = Vector2(217, 210)
+
+[node name="KeySlot19" parent="Teclado" unique_id=1498924583 instance=ExtResource("11_rtgi7")]
+position = Vector2(249, 210)
+
+[node name="KeySlot20" parent="Teclado" unique_id=1608140918 instance=ExtResource("11_rtgi7")]
+position = Vector2(281, 210)
+
+[node name="KeySlot21" parent="Teclado" unique_id=314561087 instance=ExtResource("11_rtgi7")]
+position = Vector2(313, 210)
+
+[node name="KeySlot22" parent="Teclado" unique_id=1552961068 instance=ExtResource("11_rtgi7")]
+position = Vector2(345, 210)
+
+[node name="KeySlot23" parent="Teclado" unique_id=1968392334 instance=ExtResource("11_rtgi7")]
+position = Vector2(377, 210)
+
+[node name="KeySlot24" parent="Teclado" unique_id=1860260063 instance=ExtResource("11_rtgi7")]
+position = Vector2(409, 210)
+
+[node name="KeySlot25" parent="Teclado" unique_id=860982223 instance=ExtResource("11_rtgi7")]
+position = Vector2(57, 256)
+
+[node name="KeySlot26" parent="Teclado" unique_id=60188355 instance=ExtResource("11_rtgi7")]
+position = Vector2(89, 256)
+
+[node name="KeySlot27" parent="Teclado" unique_id=633367424 instance=ExtResource("11_rtgi7")]
+position = Vector2(121, 256)
+
+[node name="KeySlot28" parent="Teclado" unique_id=1031741429 instance=ExtResource("11_rtgi7")]
+position = Vector2(153, 256)
+
+[node name="KeySlot29" parent="Teclado" unique_id=416800569 instance=ExtResource("11_rtgi7")]
+position = Vector2(185, 256)
+
+[node name="KeySlot30" parent="Teclado" unique_id=647201408 instance=ExtResource("11_rtgi7")]
+position = Vector2(217, 256)
+
+[node name="KeySlot31" parent="Teclado" unique_id=883929305 instance=ExtResource("11_rtgi7")]
+position = Vector2(249, 256)
+
+[node name="KeySlot32" parent="Teclado" unique_id=1576346622 instance=ExtResource("11_rtgi7")]
+position = Vector2(281, 256)
+
+[node name="KeySlot33" parent="Teclado" unique_id=567323098 instance=ExtResource("11_rtgi7")]
+position = Vector2(313, 256)
+
+[node name="KeySlot34" parent="Teclado" unique_id=2082982821 instance=ExtResource("11_rtgi7")]
+position = Vector2(345, 256)
+
+[node name="KeySlot35" parent="Teclado" unique_id=1021131800 instance=ExtResource("11_rtgi7")]
+position = Vector2(377, 256)
+
+[node name="KeySlot36" parent="Teclado" unique_id=487474738 instance=ExtResource("11_rtgi7")]
+position = Vector2(409, 256)
+
+[node name="Cursor" type="Sprite2D" parent="." unique_id=661637583]
+position = Vector2(57, 164)
+texture = ExtResource("12_7ni70")

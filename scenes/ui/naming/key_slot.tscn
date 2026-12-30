@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://crfxrmia463ov"]
+
+[ext_resource type="Texture2D" uid="uid://2k54ld4dklpm" path="res://graphics/ui/naming/button_char.png" id="1_p1dkx"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="2_m3ygs"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_tbjvt"]
+font = ExtResource("2_m3ygs")
+font_size = 32
+
+[node name="KeySlot" type="Node2D" unique_id=1498330774]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=285589054]
+texture = ExtResource("1_p1dkx")
+
+[node name="Label" type="Label" parent="BG" unique_id=110767477]
+offset_left = -8.0
+offset_top = -22.0
+offset_right = 12.0
+offset_bottom = 13.0
+text = "A"
+label_settings = SubResource("LabelSettings_tbjvt")
+horizontal_alignment = 1

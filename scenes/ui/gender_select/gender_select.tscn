@@ -1,0 +1,295 @@
+[gd_scene format=3 uid="uid://3jnmkrdby384"]
+
+[ext_resource type="Script" uid="uid://ncxxijfayfrl" path="res://scripts/ui/gender_select/gender_select.gd" id="1_tbjvt"]
+[ext_resource type="Texture2D" uid="uid://d2tie7h2y571t" path="res://graphics/ui/main_menu/scroll_bg.png" id="1_wrupm"]
+[ext_resource type="Texture2D" uid="uid://ds76vbmf5d7vk" path="res://graphics/ui/intro_game/gender/tiles_female.png" id="2_tbjvt"]
+[ext_resource type="Texture2D" uid="uid://buojg2hs2mll1" path="res://graphics/ui/trainer/kaida.png" id="3_ntwfk"]
+[ext_resource type="Texture2D" uid="uid://bw53cp6ymgctk" path="res://graphics/obj_event/kaida/normal.png" id="4_w5xn1"]
+[ext_resource type="Texture2D" uid="uid://byy4rxkui2q41" path="res://graphics/ui/intro_game/gender/tiles_male.png" id="5_a42sw"]
+[ext_resource type="Texture2D" uid="uid://cjm2tupngu8vk" path="res://graphics/ui/trainer/kael.png" id="6_k7txe"]
+[ext_resource type="Texture2D" uid="uid://bhhkkbe3wvg4q" path="res://graphics/obj_event/kael/normal.png" id="7_kexx0"]
+
+[sub_resource type="Animation" id="Animation_tyo4t"]
+resource_name = "Lluvia"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(256, 64), Vector2(256, 256)]
+}
+
+[sub_resource type="Animation" id="Animation_fe1i7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, 64)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2odcp"]
+_data = {
+&"Lluvia": SubResource("Animation_tyo4t"),
+&"RESET": SubResource("Animation_fe1i7")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuky2"]
+atlas = ExtResource("4_w5xn1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jngrw"]
+atlas = ExtResource("4_w5xn1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xfhv"]
+atlas = ExtResource("4_w5xn1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_si7b8"]
+atlas = ExtResource("4_w5xn1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qla8e"]
+atlas = ExtResource("4_w5xn1")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l6inm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuky2")
+}],
+"loop": 1,
+"name": &"IdleDown",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jngrw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5xfhv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_si7b8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qla8e")
+}],
+"loop": 1,
+"name": &"WalkDown",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g7cmr"]
+atlas = ExtResource("7_kexx0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jok7"]
+atlas = ExtResource("7_kexx0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nith1"]
+atlas = ExtResource("7_kexx0")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcs1r"]
+atlas = ExtResource("7_kexx0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_panx1"]
+atlas = ExtResource("7_kexx0")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_us3he"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g7cmr")
+}],
+"loop": 1,
+"name": &"IdleDown",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5jok7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nith1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcs1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_panx1")
+}],
+"loop": 1,
+"name": &"WalkDown",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_ntwfk"]
+resource_name = "No_Seleccionado"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Female:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(112, 144), Vector2(80, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_w5xn1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Female:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(112, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_tbjvt"]
+resource_name = "Seleccionado"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Female:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(80, 144), Vector2(112, 144)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_a42sw"]
+_data = {
+&"No_Seleccionado": SubResource("Animation_ntwfk"),
+&"RESET": SubResource("Animation_w5xn1"),
+&"Seleccionado": SubResource("Animation_tbjvt")
+}
+
+[sub_resource type="Animation" id="Animation_a42sw"]
+resource_name = "No_Seleccionado"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Male:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(368, 144), Vector2(400, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_k7txe"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Male:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(368, 144)]
+}
+
+[sub_resource type="Animation" id="Animation_kexx0"]
+resource_name = "Seleccionado"
+length = 0.19999999999999998
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Male:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(400, 144), Vector2(368, 144)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vuky2"]
+_data = {
+&"No_Seleccionado": SubResource("Animation_a42sw"),
+&"RESET": SubResource("Animation_k7txe"),
+&"Seleccionado": SubResource("Animation_kexx0")
+}
+
+[node name="GenderSelect" type="Node2D" unique_id=1005429765]
+script = ExtResource("1_tbjvt")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=241647959]
+position = Vector2(256, 64)
+scale = Vector2(2, 2)
+texture = ExtResource("1_wrupm")
+
+[node name="BGanim" type="AnimationPlayer" parent="." unique_id=1944682840]
+libraries/ = SubResource("AnimationLibrary_2odcp")
+
+[node name="Female" type="Sprite2D" parent="." unique_id=812566824]
+position = Vector2(112, 144)
+texture = ExtResource("2_tbjvt")
+
+[node name="Trainer" type="Sprite2D" parent="Female" unique_id=1526311339]
+texture = ExtResource("3_ntwfk")
+
+[node name="Ow" type="AnimatedSprite2D" parent="Female" unique_id=1264445597]
+position = Vector2(70, 36)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_l6inm")
+animation = &"IdleDown"
+
+[node name="Male" type="Sprite2D" parent="." unique_id=1255117672]
+position = Vector2(368, 144)
+texture = ExtResource("5_a42sw")
+
+[node name="Trainer" type="Sprite2D" parent="Male" unique_id=1063710225]
+texture = ExtResource("6_k7txe")
+
+[node name="Ow" type="AnimatedSprite2D" parent="Male" unique_id=561968270]
+position = Vector2(-70, 36)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_us3he")
+animation = &"IdleDown"
+
+[node name="FemaleAnim" type="AnimationPlayer" parent="." unique_id=397820547]
+libraries/ = SubResource("AnimationLibrary_a42sw")
+
+[node name="MaleAnim" type="AnimationPlayer" parent="." unique_id=549119454]
+libraries/ = SubResource("AnimationLibrary_vuky2")

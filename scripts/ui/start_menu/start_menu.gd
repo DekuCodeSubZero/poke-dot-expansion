@@ -48,7 +48,7 @@ func CerrarMenu() -> void:
 		_Jugador.statesController.CambiarEstado(StatesController.States.IDLE)
 	_Jugador = null
 
-func _process(_delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if not _Activo:
 		return
 	if not is_instance_valid(_Jugador):

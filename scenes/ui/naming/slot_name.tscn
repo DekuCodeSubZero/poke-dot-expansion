@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://0bk782fal4r5"]
+
+[ext_resource type="Texture2D" uid="uid://dncdtfmks6u5j" path="res://graphics/ui/naming/slot_name.png" id="1_2ynhm"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="2_so7ni"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7ni70"]
+font = ExtResource("2_so7ni")
+font_size = 24
+shadow_color = Color(0.3764706, 0.3764706, 0.38039216, 1)
+
+[node name="SlotName" type="Node2D" unique_id=840431578]
+
+[node name="Slot" type="Sprite2D" parent="." unique_id=985095362]
+texture = ExtResource("1_2ynhm")
+
+[node name="Char" type="Label" parent="Slot" unique_id=1847107771]
+offset_left = -5.0
+offset_top = -31.0
+offset_right = 7.0
+offset_bottom = -5.0
+label_settings = SubResource("LabelSettings_7ni70")

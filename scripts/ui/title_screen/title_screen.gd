@@ -17,14 +17,15 @@ func _process(delta: float) -> void:
 	if _Contador >= 75.96:
 		ReiniciarIntro()
 	if Input.is_action_just_pressed("buttonStart"):
-		_IrAlInicio()
+		_IrAlMainMenu()
 
-func _IrAlInicio() -> void:
+func _IrAlMainMenu() -> void:
 	if _Cambiando:
 		return
 	_Cambiando = true
+	MusicManager.Detener()
 	set_process(false)
-	FadeScreen.CambiarEscena("res://scenes/game/game_start.tscn", 0.4, Color.WHITE)
+	FadeScreen.CambiarEscena("res://scenes/ui/main_menu/main_menu.tscn", 0.4, Color.WHITE)
 
 func ReiniciarIntro() -> void:
 	if _Cambiando:
