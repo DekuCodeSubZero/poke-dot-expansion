@@ -63,7 +63,8 @@ func ConfirmarOpcion() -> void:
 		OpcionMenu.CONTINUE:
 			_IrAlJuego()
 		OpcionMenu.NEW_GAME:
-				FadeScreen.CambiarEscena("res://scenes/ui/gender_select/gender_select.tscn", 0.4, Color.BLACK)
+			GameData.ReiniciarNuevaPartida()
+			FadeScreen.CambiarEscena("res://scenes/ui/gender_select/gender_select.tscn", 0.4, Color.BLACK)
 		OpcionMenu.OPTIONS:
 			print("No hay sistema :v")
 

@@ -11,6 +11,8 @@ var MapaActual: GameMap
 
 func _ready() -> void:
 	add_to_group("game_start")
+	if EscenaPlayer != null and GameData.JugadorData != null:
+		EscenaPlayer.character = GameData.JugadorData
 	var PosPixeles: Vector2 = Vector2(Spawn) * Globals.TILE_SIZE
 	CargarMapa(MapaInicial, PosPixeles)
 

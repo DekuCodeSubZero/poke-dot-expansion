@@ -53,7 +53,9 @@ func ConfirmarGenero() -> void:
 	_Confirmado = true
 	set_process(false)
 	var GeneroElegido: PlayerData.PlayerGenderID = (PlayerData.PlayerGenderID.FEMALE if IndiceActual == Gender.FEMALE else PlayerData.PlayerGenderID.MALE)
-	print("Género seleccionado: ", GeneroElegido)
+	GameData.ConfigurarGenero(GeneroElegido)
+	FadeScreen.CambiarEscena("res://scenes/ui/naming/naming_screen.tscn", 0.4, Color.BLACK)
+
 
 func VolverAlMenu() -> void:
 	_Confirmado = true

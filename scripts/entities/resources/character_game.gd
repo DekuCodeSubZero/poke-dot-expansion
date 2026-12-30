@@ -24,4 +24,4 @@ extends Resource
 		emit_changed()
 @export var walkSpeed: float = 3.0
 @export var runSpeed: float = 6.0
-@export var charParty: Array
+@export var charParty: Array[Pokemon] = []

@@ -4,6 +4,7 @@ extends CanvasLayer
 @onready var _Slots: Array[Node] = $Slots.get_children()
 
 const INDICE_CENTRO: int = 2
+const ESCENA_PARTY_MENU: PackedScene = preload("res://scenes/ui/party_menu/party_menu.tscn")
 
 var Opciones: Array[Dictionary] = [
 	{"nombre": "Pokédex", "icono": preload("res://graphics/ui/start_menu/pokedex.png")},
@@ -18,6 +19,7 @@ var IndiceActual: int = 0
 var _Jugador: Player = null
 var _Activo: bool = false
 var _FrameApertura: int = -1
+var _SubmenuAbierto: bool = false
 
 func _ready() -> void:
 	layer = 80
@@ -49,7 +51,7 @@ func CerrarMenu() -> void:
 	_Jugador = null
 
 func _physics_process(_delta: float) -> void:
-	if not _Activo:
+	if not _Activo or _SubmenuAbierto:
 		return
 	if not is_instance_valid(_Jugador):
 		_Activo = false
@@ -89,4 +91,19 @@ func ActualizarRotor() -> void:
 		NameNode.text = Datos["nombre"]
 
 func SeleccionarOpcion() -> void:
-	print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
+	match IndiceActual:
+		1:
+			_AbrirPartyMenu()
+		_:
+			print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
+
+func _AbrirPartyMenu() -> void:
+	if GameData == null or GameData.JugadorData == null or GameData.JugadorData.charParty.is_empty():
+		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_BUZZER)
+		print("No tienes Pokémons en el equipo.")
+		return
+	_SubmenuAbierto = true
+	var MenuEquipo: PartyMenu = ESCENA_PARTY_MENU.instantiate() as PartyMenu
+	add_child(MenuEquipo)
+	MenuEquipo.IniciarParty(GameData.JugadorData.charParty)
+	_SubmenuAbierto = false
