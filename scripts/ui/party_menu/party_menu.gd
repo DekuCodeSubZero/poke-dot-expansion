@@ -6,6 +6,12 @@ signal menu_cerrado
 const TEX_BOX_MALE: Texture2D = preload("res://graphics/ui/party_menu/box_male_normal.png")
 const TEX_BOX_FEMALE: Texture2D = preload("res://graphics/ui/party_menu/box_female_normal.png")
 
+const TEX_BOX_MALE_SEL: Texture2D = preload("res://graphics/ui/party_menu/box_male_select.png")
+const TEX_BOX_FEMALE_SEL: Texture2D = preload("res://graphics/ui/party_menu/box_female_select.png")
+
+const HPBAR_X: float = 16.0
+const HPBAR_ESCALA: float = 1.3333334
+
 const TEX_SHOW_MALE: Texture2D = preload("res://graphics/ui/party_menu/mon_show_male.png")
 const TEX_SHOW_FEMALE: Texture2D = preload("res://graphics/ui/party_menu/mon_show_female.png")
 
@@ -37,6 +43,7 @@ var _Party: Array[Pokemon] = []
 var _IndiceActual: int = 0
 var _TimerIconos: float = 0.0
 var _Activo: bool = false
+var _FrameApertura: int = -1
 
 func _ready() -> void:
 	if BGanim != null:
@@ -59,12 +66,13 @@ func IniciarParty(Equipo: Array[Pokemon]) -> void:
 	_Party = Equipo
 	_IndiceActual = 0
 	_Activo = true
+	_FrameApertura = Engine.get_process_frames()
 	_RellenarSlots()
 	_ActualizarSeleccion()
 
 func _process(delta: float) -> void:
 	_AnimarIconoSeleccionado(delta)
-	if not _Activo:
+	if not _Activo or Engine.get_process_frames() == _FrameApertura:
 		return
 
 	var TotalOpciones: int = _Party.size() + 1
@@ -130,7 +138,7 @@ func _RellenarSlots() -> void:
 		HpNumber.text = "%d/%d" % [Mon.currentHP, Mon.maxHP] if not Mon.isEgg else ""
 		var RatioHP: float = float(Mon.currentHP) / float(maxi(1, Mon.maxHP))
 		HpBar.visible = not Mon.isEgg
-		HpBar.scale.x = 1.3333334 * clampf(RatioHP, 0.0, 1.0)
+		_AjustarBarraHP(HpBar, RatioHP)
 		if RatioHP > 0.5:
 			HpBar.frame = 0
 		elif RatioHP > 0.2:
@@ -141,12 +149,23 @@ func _RellenarSlots() -> void:
 			var EsHembra: bool = (Mon.gender == PokemonEnums.MON_FEMALE and DatosEspecie.iconFem != null)
 			MonIcon.texture = DatosEspecie.iconFem if EsHembra else DatosEspecie.icon
 			MonIcon.frame = 0
+		# No hay gráfico de huevo todavía: se oculta para no revelar la especie.
+		MonIcon.visible = not Mon.isEgg
 		MonItem.visible = (Mon.heldItem != ItemID.ID.ITEM_NONE)
 		if MAPA_STATUS_PNG.has(Mon.status) and not Mon.isEgg:
 			Status.texture = MAPA_STATUS_PNG[Mon.status]
 			Status.visible = true
 		else:
 			Status.visible = false
+
+## El Sprite2D está centrado: al escalarlo hay que moverlo para que el borde izquierdo quede fijo.
+func _AjustarBarraHP(HpBar: Sprite2D, Ratio: float) -> void:
+	var Ancho: float = float(HpBar.texture.get_width()) / HpBar.hframes
+	var R: float = clampf(Ratio, 0.0, 1.0)
+	if R > 0.0:
+		R = maxf(R, 1.0 / (Ancho * HPBAR_ESCALA)) # con vida, al menos 1 píxel
+	HpBar.scale.x = HPBAR_ESCALA * R
+	HpBar.position.x = HPBAR_X - Ancho * HPBAR_ESCALA * (1.0 - R) * 0.5
 
 func _ActualizarSeleccion() -> void:
 	var IndiceSalir: int = _Party.size()
@@ -157,6 +176,11 @@ func _ActualizarSeleccion() -> void:
 		var Seleccionado: bool = (i == _IndiceActual)
 		Slot.modulate = Color.WHITE if Seleccionado else Color(0.72, 0.72, 0.72, 1.0)
 		Slot.position.x = 20.0 if Seleccionado else 12.0
+		var Box: Sprite2D = Slot.get_node("Box")
+		if _EsJugadoraFemenina():
+			Box.texture = TEX_BOX_FEMALE_SEL if Seleccionado else TEX_BOX_FEMALE
+		else:
+			Box.texture = TEX_BOX_MALE_SEL if Seleccionado else TEX_BOX_MALE
 		if not Seleccionado:
 			var MonIcon: Sprite2D = Slot.get_node("Box/MonIcon")
 			if MonIcon != null:
@@ -173,6 +197,8 @@ func _ActualizarSeleccion() -> void:
 		MonShow.texture = TEX_SHOW_FEMALE
 	else:
 		MonShow.texture = TEX_SHOW_MALE
+	FrontMon.visible = not MonActivo.isEgg
+	ShadowMon.visible = not MonActivo.isEgg
 	if Datos != null:
 		var TexFront: Texture2D
 		if MonActivo.gender == PokemonEnums.MON_FEMALE:
@@ -190,6 +216,8 @@ func _AnimarIconoSeleccionado(delta: float) -> void:
 		return
 	_TimerIconos += delta
 	var Mon: Pokemon = _Party[_IndiceActual]
+	if Mon.isEgg or Mon.currentHP <= 0:
+		return
 	var RatioHP: float = float(Mon.currentHP) / float(maxi(1, Mon.maxHP))
 	var Intervalo: float = 0.14 if RatioHP > 0.5 else (0.28 if RatioHP > 0.2 else 0.45)
 	if _TimerIconos < Intervalo:

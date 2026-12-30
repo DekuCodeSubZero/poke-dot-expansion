@@ -17,7 +17,13 @@ func _ready() -> void:
 		push_error("Player: 'character' está vacío; asígnale un CharacterGame desde el Inspector.")
 
 func _physics_process(delta: float) -> void:
-	if Engine.is_editor_hint() or character == null or statesController == null or _EnWarp:
+	if Engine.is_editor_hint() or character == null or statesController == null:
+		return
+	if _EnWarp:
+		# Durante un warp no se lee input, pero las secuencias (paso de salida, applymovement)
+		# tienen que avanzar o el warp nunca termina.
+		if movementBehaviour != null and movementBehaviour._EnSecuencia:
+			movementBehaviour.AplicarComportamiento(self, ObjEventMovement.MovementTypeID.NONE, delta)
 		return
 	if _CooldownInteraccion > 0.0:
 		_CooldownInteraccion -= delta
@@ -180,3 +186,6 @@ func _ChequearConexionMapa() -> void:
 	var Limite: Rect2i = Rect2i(Vector2i.ZERO, Mapa.mapAttributes.mapSize)
 	if not Limite.has_point(movementController.CasillaActual):
 		Mapa.ConnectionController.IntentarCambiarPorCasilla(movementController.CasillaActual)
+
+
+

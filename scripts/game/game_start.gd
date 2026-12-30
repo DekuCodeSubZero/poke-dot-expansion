@@ -64,11 +64,11 @@ func EjecutarScriptsDeMapa() -> void:
 		await EjecutarEvento(Scripts.onTransition, null)
 		if Mapa != MapaActual:
 			return
-		for Entrada: MapFrameScript in Scripts.onWarpIntoMapTable:
-			if Entrada != null and Entrada.mapEventScript != null and Entrada.variable != VarsID.ID.VAR_NONE:
-				if VarsManager.GetVar(Entrada.variable) == Entrada.valor:
-					await  EjecutarEvento(Entrada.mapEventScript, null)
-					break
+	for Entrada: MapFrameScript in Scripts.onWarpIntoMapTable:
+		if Entrada != null and Entrada.mapEventScript != null and Entrada.variable != VarsID.ID.VAR_NONE:
+			if VarsManager.GetVar(Entrada.variable) == Entrada.valor:
+				await EjecutarEvento(Entrada.mapEventScript, null)
+				break
 
 func EjecutarEvento(ScriptEvento: GDScript, EntidadObjetivo: Entity = null) -> void:
 	if ScriptEvento == null or EscenaPlayer == null:
@@ -144,3 +144,6 @@ func _DireccionAAccionWalk(dir: Vector2) -> ObjEventMovement.ActionID:
 	if dir == Vector2.LEFT: return ObjEventMovement.ActionID.WALK_LEFT
 	if dir == Vector2.RIGHT: return ObjEventMovement.ActionID.WALK_RIGHT
 	return ObjEventMovement.ActionID.WALK_DOWN
+
+
+

@@ -45,6 +45,7 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 	if Opciones.is_empty():
 		return -1
 	for Lbl: Label in _Labels:
+		Lista.remove_child(Lbl)
 		Lbl.queue_free()
 	_Labels.clear()
 	Lista.size = Vector2.ZERO
@@ -82,3 +83,6 @@ func _Cerrar(Resultado: int) -> void:
 	_Activo = false
 	visible = false
 	OpcionElegida.emit(Resultado)
+
+
+

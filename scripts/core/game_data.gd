@@ -18,7 +18,6 @@ func _AgregarEquipoDePrueba() -> void:
 	JugadorData.charParty.clear()
 	var Mon1: Pokemon = Pokemon.Crear(SpeciesID.ID.SPECIES_BLAZIKEN, 67)
 	Mon1.heldItem = ItemID.ID.ITEM_BLAZIKENITE
-	Mon1.status = PokemonEnums.StatusID.STATUS_BURN
 	Mon1.currentHP = int(Mon1.maxHP * 0.75)
 	var Mon2: Pokemon = Pokemon.Crear(SpeciesID.ID.SPECIES_TERAPAGOS_NORMAL, 50)
 	Mon2.currentHP = int(Mon2.maxHP * 0.35) # Barra amarilla

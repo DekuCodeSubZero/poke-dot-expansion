@@ -63,6 +63,8 @@ func ConfirmarOpcion() -> void:
 		OpcionMenu.CONTINUE:
 			_IrAlJuego()
 		OpcionMenu.NEW_GAME:
+			_Cambiando = true
+			set_process(false)
 			GameData.ReiniciarNuevaPartida()
 			FadeScreen.CambiarEscena("res://scenes/ui/gender_select/gender_select.tscn", 0.4, Color.BLACK)
 		OpcionMenu.OPTIONS:
@@ -81,3 +83,6 @@ func _VolverAlTitulo() -> void:
 	_Cambiando = true
 	set_process(false)
 	FadeScreen.CambiarEscena("res://scenes/ui/title_screen/title_screen.tscn", 0.4, Color.WHITE)
+
+
+

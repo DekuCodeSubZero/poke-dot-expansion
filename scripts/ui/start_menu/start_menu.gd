@@ -22,7 +22,7 @@ var _FrameApertura: int = -1
 var _SubmenuAbierto: bool = false
 
 func _ready() -> void:
-	layer = 80
+	layer = 95 # por encima del clima (90), por debajo del diálogo (100)
 	hide()
 	ActualizarRotor()
 
@@ -66,7 +66,6 @@ func _physics_process(_delta: float) -> void:
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CURSOR)
 	elif Input.is_action_just_pressed("buttonA"):
 		SeleccionarOpcion()
-		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
 	elif Input.is_action_just_pressed("buttonB") or Input.is_action_just_pressed("buttonStart"):
 		CerrarMenu()
 
@@ -95,6 +94,7 @@ func SeleccionarOpcion() -> void:
 		1:
 			_AbrirPartyMenu()
 		_:
+			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
 			print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
 
 func _AbrirPartyMenu() -> void:
@@ -102,8 +102,22 @@ func _AbrirPartyMenu() -> void:
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_BUZZER)
 		print("No tienes Pokémons en el equipo.")
 		return
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
 	_SubmenuAbierto = true
+	_MostrarContenido(false)
 	var MenuEquipo: PartyMenu = ESCENA_PARTY_MENU.instantiate() as PartyMenu
 	add_child(MenuEquipo)
+	MenuEquipo.menu_cerrado.connect(_AlCerrarSubmenu)
 	MenuEquipo.IniciarParty(GameData.JugadorData.charParty)
+
+func _AlCerrarSubmenu() -> void:
+	_MostrarContenido(true)
+	# Dos ticks de física: así la B que cerró el submenú no cierra también este menú.
+	await get_tree().physics_frame
+	await get_tree().physics_frame
 	_SubmenuAbierto = false
+
+func _MostrarContenido(Mostrar: bool) -> void:
+	$Fondo.visible = Mostrar
+	$Ubicacion.visible = Mostrar
+	$Slots.visible = Mostrar

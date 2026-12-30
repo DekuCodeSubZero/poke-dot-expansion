@@ -111,7 +111,8 @@ func RecalcularStats(CurarAlMaximo: bool = false) -> void:
 	speed = _CalcularStat(Datos.baseSpeed, ivSpeed, evSpeed, PokemonEnums.statID.STAT_SPEED)
 	if CurarAlMaximo:
 		currentHP = maxHP
-	elif maxHP > ViejoMaxHP and currentHP > 0:
+	# ViejoMaxHP == 1: stats aún sin calcular (Pokémon cargado o duplicado), no es una subida de nivel.
+	elif ViejoMaxHP > 1 and maxHP > ViejoMaxHP and currentHP > 0:
 		currentHP = mini(maxHP, currentHP + (maxHP - ViejoMaxHP))
 	else:
 		currentHP = clampi(currentHP, 0, maxHP)

@@ -192,7 +192,8 @@ func multichoice(Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: 
 	return Indice
 
 func msgboxmultichoice(Texto: String, Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
-	DialogueBox.MostrarDialogo(Texto)
+	# El texto queda abierto: la A elige la opción, no cierra además el diálogo.
+	await DialogueBox.MostrarDialogo(Texto, "", false, true)
 	var Indice: int = await Multichoice.MostrarOpciones(Opciones, PermitirCancelar, IndiceInicial)
 	if DialogueBox.visible:
 		await DialogueBox.CerrarCaja()
@@ -220,6 +221,9 @@ func turn(Entidad: Entity, Dir: Variant) -> void:
 
 func applymovement(Entidad: Entity, Acciones: Array[ObjEventMovement.ActionID]) -> void:
 	if Entidad == null or Entidad.movementBehaviour == null or Entidad.statesController == null:
+		return
+	# Un NPC oculto no procesa física: la secuencia no terminaría nunca.
+	if Entidad is Npc and not Entidad.visible:
 		return
 	var EstadoAnterior: StatesController.States = Entidad.statesController.EstadoActual
 	Entidad.statesController.CambiarEstado(StatesController.States.SCRIPT)
@@ -319,3 +323,6 @@ func setobjectxy(Entidad: Entity, Casilla: Vector2i, Direccion: Variant = null) 
 		Entidad.movementController.SincronizarCasilla(Entidad.position, Entidad)
 	if Direccion != null:
 		turn(Entidad, Direccion)
+
+
+
