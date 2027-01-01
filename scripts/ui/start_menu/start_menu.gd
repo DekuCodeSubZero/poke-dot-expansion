@@ -1,10 +1,25 @@
 extends CanvasLayer
 
+enum Estado { CERRADO, INICIANDO, NAVEGANDO, SUBMENU }
+
 @onready var _UbicacionName: Label = $Ubicacion/Ubi_name
+@onready var _UbicacionSprite: Sprite2D = $Ubicacion
 @onready var _Slots: Array[Node] = $Slots.get_children()
 
 const INDICE_CENTRO: int = 2
 const ESCENA_PARTY_MENU: PackedScene = preload("res://scenes/ui/party_menu/party_menu.tscn")
+
+const UBICACION_BOX_FEMALE: Texture2D = preload("res://graphics/ui/start_menu/ubicacion_female.png")
+const UBICACION_BOX_MALE: Texture2D = preload("res://graphics/ui/start_menu/ubicacion_male.png")
+const SLOT0_MALE: Texture2D = preload("res://graphics/ui/start_menu/slot0_male.png")
+const SLOT1_MALE: Texture2D = preload("res://graphics/ui/start_menu/slot1_male.png")
+const SLOT2_MALE: Texture2D = preload("res://graphics/ui/start_menu/slot2_male.png")
+const SLOT0_FEMALE: Texture2D = preload("res://graphics/ui/start_menu/slot0_female.png")
+const SLOT1_FEMALE: Texture2D = preload("res://graphics/ui/start_menu/slot1_female.png")
+const SLOT2_FEMALE: Texture2D = preload("res://graphics/ui/start_menu/slot2_female.png")
+
+var SpritesSlotFemale: Array[Texture2D] = [SLOT0_FEMALE, SLOT1_FEMALE, SLOT2_FEMALE, SLOT1_FEMALE, SLOT0_FEMALE]
+var SpritesSlotMale: Array[Texture2D] = [SLOT0_MALE, SLOT1_MALE, SLOT2_MALE, SLOT1_MALE, SLOT0_MALE]
 
 var Opciones: Array[Dictionary] = [
 	{"nombre": "Pokédex", "icono": preload("res://graphics/ui/start_menu/pokedex.png")},
@@ -15,34 +30,33 @@ var Opciones: Array[Dictionary] = [
 	{"nombre": "Opciones", "icono": preload("res://graphics/ui/start_menu/options.png")},
 ]
 
+var _EstadoActual: Estado = Estado.CERRADO
 var IndiceActual: int = 0
 var _Jugador: Player = null
-var _Activo: bool = false
-var _FrameApertura: int = -1
-var _SubmenuAbierto: bool = false
 
 func _ready() -> void:
-	layer = 95 # por encima del clima (90), por debajo del diálogo (100)
+	layer = 95
 	hide()
 	ActualizarRotor()
 
 func AbrirMenu(jugador: Player, NombreUbicacion: String = "") -> void:
-	if _Activo:
+	if _EstadoActual != Estado.CERRADO:
 		return
 	_Jugador = jugador
 	if is_instance_valid(_Jugador) and _Jugador.statesController != null:
 		_Jugador.statesController.CambiarEstado(StatesController.States.UI)
+	_UbicacionSprite.texture = GameData.TexturaPorGenero(UBICACION_BOX_MALE, UBICACION_BOX_FEMALE)
 	_UbicacionName.text = NombreUbicacion
+	GameData.AplicarSombraTema([_UbicacionName], false)
 	ActualizarRotor()
 	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_MENU_OPEN)
-	_FrameApertura = Engine.get_process_frames()
-	_Activo = true
+	_EstadoActual = Estado.INICIANDO
 	show()
 
 func CerrarMenu() -> void:
-	if not _Activo:
+	if _EstadoActual == Estado.CERRADO:
 		return
-	_Activo = false
+	_EstadoActual = Estado.CERRADO
 	hide()
 	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_MENU_CLOSE)
 	await get_tree().physics_frame
@@ -51,13 +65,19 @@ func CerrarMenu() -> void:
 	_Jugador = null
 
 func _physics_process(_delta: float) -> void:
-	if not _Activo or _SubmenuAbierto:
-		return
-	if not is_instance_valid(_Jugador):
-		_Activo = false
-		hide()
-		return
-	if Engine.get_process_frames() == _FrameApertura: return
+	match _EstadoActual:
+		Estado.CERRADO, Estado.SUBMENU:
+			return
+		Estado.INICIANDO:
+			_EstadoActual = Estado.NAVEGANDO
+		Estado.NAVEGANDO:
+			if not is_instance_valid(_Jugador):
+				_EstadoActual = Estado.CERRADO
+				hide()
+				return
+			_ProcesarNavegacion()
+
+func _ProcesarNavegacion() -> void:
 	if Input.is_action_just_pressed("buttonUp"):
 		Mover(-1)
 		MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_CURSOR)
@@ -75,6 +95,7 @@ func Mover(Direccion: int) -> void:
 
 func ActualizarRotor() -> void:
 	var Total: int = Opciones.size()
+	var EsChica: bool = GameData.EsJugadoraFemenina()
 	for i in range(_Slots.size()):
 		var Offset: int = i - INDICE_CENTRO
 		var IdxOpcion: int = wrapi(IndiceActual + Offset, 0, Total)
@@ -82,11 +103,10 @@ func ActualizarRotor() -> void:
 		var Slot: Sprite2D = _Slots[i]
 		var IconNode: Sprite2D = Slot.get_node("Icon")
 		var NameNode: Label = Slot.get_node("Name")
+		Slot.texture = SpritesSlotFemale[i] if EsChica else SpritesSlotMale[i]
+		GameData.AplicarSombraTema([NameNode], false)
 		IconNode.texture = Datos["icono"]
-		if i == INDICE_CENTRO:
-			Slot.modulate = Color.WHITE
-		else:
-			Slot.modulate = Color(0.65, 0.65, 0.65, 1.0)
+		Slot.modulate = Color.WHITE if i == INDICE_CENTRO else Color(0.65, 0.65, 0.65, 1.0)
 		NameNode.text = Datos["nombre"]
 
 func SeleccionarOpcion() -> void:
@@ -103,19 +123,17 @@ func _AbrirPartyMenu() -> void:
 		print("No tienes Pokémons en el equipo.")
 		return
 	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
-	_SubmenuAbierto = true
+	_EstadoActual = Estado.SUBMENU
 	_MostrarContenido(false)
 	var MenuEquipo: PartyMenu = ESCENA_PARTY_MENU.instantiate() as PartyMenu
 	add_child(MenuEquipo)
-	MenuEquipo.menu_cerrado.connect(_AlCerrarSubmenu)
-	MenuEquipo.IniciarParty(GameData.JugadorData.charParty)
+	MenuEquipo.IniciarParty(GameData.JugadorData.charParty, self)
 
-func _AlCerrarSubmenu() -> void:
+func VolverDesdeSubmenu() -> void:
 	_MostrarContenido(true)
-	# Dos ticks de física: así la B que cerró el submenú no cierra también este menú.
 	await get_tree().physics_frame
 	await get_tree().physics_frame
-	_SubmenuAbierto = false
+	_EstadoActual = Estado.NAVEGANDO
 
 func _MostrarContenido(Mostrar: bool) -> void:
 	$Fondo.visible = Mostrar

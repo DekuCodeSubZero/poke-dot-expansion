@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://cjjf4vtheqvuy"]
+
+[ext_resource type="Texture2D" uid="uid://cuovnhktjuq76" path="res://graphics/ui/summary_screen/info_page/info_page.png" id="1_3w0tk"]
+[ext_resource type="Script" uid="uid://bx6r4gkdyoiip" path="res://scripts/ui/summary_screen/info_page.gd" id="1_itfgv"]
+[ext_resource type="Texture2D" uid="uid://b2cc13ohxkvga" path="res://graphics/ui/summary_screen/info_page/info_box.png" id="2_xx8qd"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="3_3w0tk"]
+[ext_resource type="Texture2D" uid="uid://dl8v8w742ofnq" path="res://graphics/items/icons/charizardite_x.png" id="4_om7lg"]
+[ext_resource type="Texture2D" uid="uid://ceb8du8o3eg5g" path="res://graphics/ui/types/fire.png" id="4_psj8b"]
+[ext_resource type="Texture2D" uid="uid://cbtwdgfw6rx7w" path="res://graphics/ui/types/dragon.png" id="5_itfgv"]
+[ext_resource type="Texture2D" uid="uid://bb4nf6opromkk" path="res://graphics/ui/types/tera/fire.png" id="6_lhjl4"]
+[ext_resource type="Script" uid="uid://dfxc5vc78cw66" path="res://scripts/compressed.gd" id="7_73aae"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_udv6r"]
+font = ExtResource("3_3w0tk")
+font_size = 24
+font_color = Color(0.251, 0.251, 0.251, 1)
+shadow_size = 4
+shadow_color = Color(0.6901961, 0.6901961, 0.6901961, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_xx8qd"]
+font = ExtResource("3_3w0tk")
+font_size = 24
+font_color = Color(0.2509804, 0.5019608, 0.84313726, 1)
+shadow_size = 4
+shadow_color = Color(0.51430845, 0.697788, 0.95233315, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5txlw"]
+font = ExtResource("3_3w0tk")
+font_size = 24
+shadow_size = 4
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+
+[node name="InfoPage" type="Node2D" unique_id=1825411564]
+script = ExtResource("1_itfgv")
+
+[node name="PageName" type="Sprite2D" parent="." unique_id=988090661]
+position = Vector2(240, 16)
+texture = ExtResource("1_3w0tk")
+
+[node name="InfoBox" type="Sprite2D" parent="." unique_id=1680927682]
+position = Vector2(240, 175)
+texture = ExtResource("2_xx8qd")
+
+[node name="DexNumber" type="Label" parent="InfoBox" unique_id=1996082916]
+offset_left = 110.0
+offset_top = -144.0
+offset_right = 236.0
+offset_bottom = -118.0
+text = "0001"
+label_settings = SubResource("LabelSettings_udv6r")
+horizontal_alignment = 1
+
+[node name="SpecieName" type="Label" parent="InfoBox" unique_id=1564966379]
+offset_left = 106.0
+offset_top = -112.0
+offset_right = 236.0
+offset_bottom = -86.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_udv6r")
+horizontal_alignment = 1
+
+[node name="Type1" type="Sprite2D" parent="InfoBox" unique_id=5681709]
+position = Vector2(140, -63)
+texture = ExtResource("4_psj8b")
+
+[node name="Type2" type="Sprite2D" parent="InfoBox" unique_id=1741795612]
+position = Vector2(205, -63)
+texture = ExtResource("5_itfgv")
+
+[node name="TeraType" type="Sprite2D" parent="InfoBox" unique_id=1826632342]
+position = Vector2(88, -63)
+texture = ExtResource("6_lhjl4")
+
+[node name="OTname" type="Label" parent="InfoBox" unique_id=307580092]
+offset_left = 110.0
+offset_top = -48.0
+offset_right = 236.0
+offset_bottom = -22.0
+text = "Kael"
+label_settings = SubResource("LabelSettings_xx8qd")
+horizontal_alignment = 1
+
+[node name="IDnumber" type="Label" parent="InfoBox" unique_id=52755784]
+offset_left = 110.0
+offset_top = -16.0
+offset_right = 236.0
+offset_bottom = 10.0
+text = "000000"
+label_settings = SubResource("LabelSettings_udv6r")
+horizontal_alignment = 1
+
+[node name="ItemName" type="Label" parent="InfoBox" unique_id=1075485796]
+offset_left = 110.0
+offset_top = 16.0
+offset_right = 236.0
+offset_bottom = 42.0
+scale = Vector2(0.65068495, 1)
+text = "Charizardite X"
+label_settings = SubResource("LabelSettings_udv6r")
+horizontal_alignment = 1
+script = ExtResource("7_73aae")
+max_width = 95.0
+
+[node name="NvOrigin" type="Label" parent="InfoBox" unique_id=1646868986]
+offset_left = 110.0
+offset_top = 48.0
+offset_right = 234.0
+offset_bottom = 74.0
+text = "Nv. 5"
+label_settings = SubResource("LabelSettings_udv6r")
+horizontal_alignment = 2
+
+[node name="MapNameOrigin" type="Label" parent="InfoBox" unique_id=1401103258]
+offset_left = 4.0
+offset_top = 78.0
+offset_right = 236.0
+offset_bottom = 104.0
+text = "De Prado Natal"
+label_settings = SubResource("LabelSettings_udv6r")
+
+[node name="AbilityName" type="Label" parent="InfoBox" unique_id=1278951626]
+offset_left = -216.0
+offset_top = 78.0
+offset_right = -42.0
+offset_bottom = 104.0
+text = "Tenacidad"
+label_settings = SubResource("LabelSettings_5txlw")
+horizontal_alignment = 1
+
+[node name="AbilityDescription" type="Label" parent="InfoBox" unique_id=147695279]
+offset_left = -214.0
+offset_top = 112.0
+offset_right = 236.0
+offset_bottom = 138.0
+text = "Sube ataque especial si  baja estadística."
+label_settings = SubResource("LabelSettings_udv6r")
+
+[node name="IconItem" type="Sprite2D" parent="." unique_id=550974629]
+position = Vector2(212, 207)
+scale = Vector2(2, 2)
+texture = ExtResource("4_om7lg")

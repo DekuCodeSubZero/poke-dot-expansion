@@ -1,0 +1,202 @@
+[gd_scene format=3 uid="uid://qwb50uogc00x"]
+
+[ext_resource type="Script" uid="uid://bmcjsqywmsytr" path="res://scripts/ui/summary_screen/move_page.gd" id="1_epyw8"]
+[ext_resource type="Texture2D" uid="uid://b8g1ucd7c141p" path="res://graphics/ui/summary_screen/move_page/move_page.png" id="1_mw7b2"]
+[ext_resource type="Texture2D" uid="uid://bn8lxm2xukaod" path="res://graphics/ui/summary_screen/move_page/move_box.png" id="2_epyw8"]
+[ext_resource type="Texture2D" uid="uid://dui71bqnwgya" path="res://graphics/ui/summary_screen/move_page/move_status_box.png" id="3_8b12h"]
+[ext_resource type="Texture2D" uid="uid://dcvra3whvalvg" path="res://graphics/ui/summary_screen/move_page/move_box_normal.png" id="4_5qeur"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="5_llune"]
+[ext_resource type="Texture2D" uid="uid://dyh4r37ikwax6" path="res://graphics/ui/summary_screen/move_page/move_learn_box.png" id="7_4bla4"]
+[ext_resource type="Texture2D" uid="uid://cm5bh21yfxy2q" path="res://graphics/ui/summary_screen/move_page/move_cursor_selected.png" id="8_q1x1g"]
+[ext_resource type="Texture2D" uid="uid://jr2gwp03xaim" path="res://graphics/ui/summary_screen/move_page/move_cursor.png" id="9_bv68n"]
+[ext_resource type="Texture2D" uid="uid://ceb8du8o3eg5g" path="res://graphics/ui/types/fire.png" id="10_s6pcf"]
+[ext_resource type="Texture2D" uid="uid://c5t4fo3hd58mi" path="res://graphics/ui/summary_screen/status.png" id="11_jrp7n"]
+[ext_resource type="Texture2D" uid="uid://d0deskx4578me" path="res://graphics/pokemon/ursaluna/bloodmoon/icon.png" id="12_2ok8l"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mw7b2"]
+font = ExtResource("5_llune")
+font_size = 24
+shadow_size = 4
+shadow_color = Color(0, 0, 0, 0.34117648)
+
+[sub_resource type="LabelSettings" id="LabelSettings_o7ypv"]
+font = ExtResource("5_llune")
+font_size = 24
+font_color = Color(0.251, 0.251, 0.251, 1)
+shadow_size = 4
+shadow_color = Color(0.6901961, 0.6901961, 0.6901961, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8f38r"]
+line_spacing = 4.5
+font = ExtResource("5_llune")
+font_size = 24
+font_color = Color(0.251, 0.251, 0.251, 1)
+shadow_size = 4
+shadow_color = Color(0.6901961, 0.6901961, 0.6901961, 1)
+
+[node name="MovePage" type="Node2D" unique_id=1331273988]
+script = ExtResource("1_epyw8")
+
+[node name="PageName" type="Sprite2D" parent="." unique_id=381992591]
+position = Vector2(240, 16)
+texture = ExtResource("1_mw7b2")
+
+[node name="MoveBox" type="Sprite2D" parent="." unique_id=1989181745]
+position = Vector2(288, 176)
+texture = ExtResource("2_epyw8")
+
+[node name="MoveSlots" type="Node2D" parent="MoveBox" unique_id=201094542]
+
+[node name="Slot1" type="Node2D" parent="MoveBox/MoveSlots" unique_id=359390164]
+position = Vector2(71, -127)
+
+[node name="CategoryBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot1" unique_id=912831754]
+position = Vector2(-87, 0)
+texture = ExtResource("3_8b12h")
+
+[node name="TypeBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot1" unique_id=372027797]
+position = Vector2(25, 0)
+texture = ExtResource("4_5qeur")
+
+[node name="MoveName" type="Label" parent="MoveBox/MoveSlots/Slot1/TypeBox" unique_id=1795992810]
+offset_left = -78.0
+offset_top = -17.0
+offset_right = 92.0
+offset_bottom = 9.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_mw7b2")
+horizontal_alignment = 1
+
+[node name="Slot2" type="Node2D" parent="MoveBox/MoveSlots" unique_id=1304223882]
+position = Vector2(71, -95)
+
+[node name="CategoryBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot2" unique_id=1389892394]
+position = Vector2(-87, 0)
+texture = ExtResource("3_8b12h")
+
+[node name="TypeBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot2" unique_id=2022213077]
+position = Vector2(25, 0)
+texture = ExtResource("4_5qeur")
+
+[node name="MoveName" type="Label" parent="MoveBox/MoveSlots/Slot2/TypeBox" unique_id=320761212]
+offset_left = -78.0
+offset_top = -17.0
+offset_right = 92.0
+offset_bottom = 9.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_mw7b2")
+horizontal_alignment = 1
+
+[node name="Slot3" type="Node2D" parent="MoveBox/MoveSlots" unique_id=54797579]
+position = Vector2(71, -63)
+
+[node name="CategoryBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot3" unique_id=434464669]
+position = Vector2(-87, 0)
+texture = ExtResource("3_8b12h")
+
+[node name="TypeBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot3" unique_id=1476863713]
+position = Vector2(25, 0)
+texture = ExtResource("4_5qeur")
+
+[node name="MoveName" type="Label" parent="MoveBox/MoveSlots/Slot3/TypeBox" unique_id=1895331141]
+offset_left = -78.0
+offset_top = -17.0
+offset_right = 92.0
+offset_bottom = 9.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_mw7b2")
+horizontal_alignment = 1
+
+[node name="Slot4" type="Node2D" parent="MoveBox/MoveSlots" unique_id=1471773693]
+position = Vector2(71, -31)
+
+[node name="CategoryBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot4" unique_id=431902017]
+position = Vector2(-87, 0)
+texture = ExtResource("3_8b12h")
+
+[node name="TypeBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot4" unique_id=1039610979]
+position = Vector2(25, 0)
+texture = ExtResource("4_5qeur")
+
+[node name="MoveName" type="Label" parent="MoveBox/MoveSlots/Slot4/TypeBox" unique_id=1816917514]
+offset_left = -78.0
+offset_top = -17.0
+offset_right = 92.0
+offset_bottom = 9.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_mw7b2")
+horizontal_alignment = 1
+
+[node name="Slot5" type="Node2D" parent="MoveBox/MoveSlots" unique_id=588763479]
+visible = false
+position = Vector2(-169, 17)
+
+[node name="MoveLearnBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot5" unique_id=1570984192]
+texture = ExtResource("7_4bla4")
+
+[node name="CategoryBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot5/MoveLearnBox" unique_id=639902970]
+position = Vector2(-87, 0)
+texture = ExtResource("3_8b12h")
+
+[node name="TypeBox" type="Sprite2D" parent="MoveBox/MoveSlots/Slot5/MoveLearnBox" unique_id=1096689965]
+position = Vector2(25, 0)
+texture = ExtResource("4_5qeur")
+
+[node name="MoveName" type="Label" parent="MoveBox/MoveSlots/Slot5/MoveLearnBox/TypeBox" unique_id=1469911928]
+offset_left = -78.0
+offset_top = -17.0
+offset_right = 92.0
+offset_bottom = 9.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_mw7b2")
+horizontal_alignment = 1
+
+[node name="CursorSelected" type="Sprite2D" parent="MoveBox" unique_id=150107271]
+visible = false
+position = Vector2(71, -127)
+texture = ExtResource("8_q1x1g")
+
+[node name="Cursor" type="Sprite2D" parent="MoveBox" unique_id=1119669323]
+position = Vector2(71, -127)
+texture = ExtResource("9_bv68n")
+
+[node name="MovePower" type="Label" parent="MoveBox" unique_id=1178445056]
+offset_left = 10.0
+offset_top = -16.0
+offset_right = 60.0
+offset_bottom = 10.0
+text = "1000"
+label_settings = SubResource("LabelSettings_o7ypv")
+horizontal_alignment = 1
+
+[node name="MoveAccuracy" type="Label" parent="MoveBox" unique_id=1180265090]
+offset_left = 10.0
+offset_top = 16.0
+offset_right = 60.0
+offset_bottom = 42.0
+text = "1000"
+label_settings = SubResource("LabelSettings_o7ypv")
+horizontal_alignment = 1
+
+[node name="MoveType" type="Sprite2D" parent="MoveBox" unique_id=1791919788]
+position = Vector2(156, 1)
+texture = ExtResource("10_s6pcf")
+
+[node name="MoveCategory" type="Sprite2D" parent="MoveBox" unique_id=1751452395]
+position = Vector2(156, 33)
+texture = ExtResource("11_jrp7n")
+
+[node name="MonIcon" type="Sprite2D" parent="MoveBox" unique_id=495852040]
+position = Vector2(-130, 106)
+scale = Vector2(2, 2)
+texture = ExtResource("12_2ok8l")
+vframes = 2
+
+[node name="MoveDescription" type="Label" parent="MoveBox" unique_id=76240119]
+offset_left = -90.0
+offset_top = 49.0
+offset_right = 186.0
+offset_bottom = 139.0
+text = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+label_settings = SubResource("LabelSettings_8f38r")
+autowrap_mode = 3

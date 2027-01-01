@@ -42,6 +42,9 @@ func _process(_delta: float) -> void:
 		_Cerrar(-1)
 
 func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
+	return await MostrarOpcionesEn(Opciones, Vector2(-1, -1), PermitirCancelar, IndiceInicial)
+
+func MostrarOpcionesEn(Opciones: Array, Posicion: Vector2, PermitirCancelar: bool = true, IndiceInicial: int = 0) -> int:
 	if Opciones.is_empty():
 		return -1
 	for Lbl: Label in _Labels:
@@ -64,7 +67,10 @@ func MostrarOpciones(Opciones: Array, PermitirCancelar: bool = true, IndiceInici
 	var AnchoMarco: float = maxf(64.0, MARGEN_IZQ_LISTA + TamLista.x + MARGEN_DER_MARCO)
 	var AltoMarco: float = maxf(40.0, MARGEN_SUP_LISTA + TamLista.y + MARGEN_INF_MARCO)
 	Marco.size = Vector2(AnchoMarco, AltoMarco)
-	Marco.position = Vector2(480.0 - AnchoMarco, 232.0 - AltoMarco + 4.0)
+	if Posicion != Vector2(-1, -1):
+		Marco.position = Posicion
+	else:
+		Marco.position = Vector2(480.0 - AnchoMarco, 232.0 - AltoMarco + 4.0)
 	_IndiceActual = clampi(IndiceInicial, 0, _TotalOpciones - 1)
 	_PermiteCancelar = PermitirCancelar
 	_ActualizarCursor()
@@ -83,6 +89,3 @@ func _Cerrar(Resultado: int) -> void:
 	_Activo = false
 	visible = false
 	OpcionElegida.emit(Resultado)
-
-
-

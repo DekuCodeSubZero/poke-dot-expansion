@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://bsd7ugekptsfk"]
+
+[ext_resource type="Script" uid="uid://cbvvxuhj38aci" path="res://scripts/ui/summary_screen/skills_page.gd" id="1_cytkk"]
+[ext_resource type="Texture2D" uid="uid://bfsy8533v5r2l" path="res://graphics/ui/summary_screen/skills_page/skills_page.png" id="1_da2ua"]
+[ext_resource type="Texture2D" uid="uid://cci1fyagopyns" path="res://graphics/ui/summary_screen/skills_page/skills_box.png" id="2_p3vtm"]
+[ext_resource type="Texture2D" uid="uid://d4hqoolqvs3b2" path="res://graphics/ui/summary_screen/overlay_hp.png" id="3_cytkk"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="4_fmn7g"]
+[ext_resource type="Texture2D" uid="uid://bno3u1lr1ik76" path="res://graphics/ui/summary_screen/skills_page/skills_hidden_power.png" id="5_mb4td"]
+[ext_resource type="Texture2D" uid="uid://dr2ux56r88oqh" path="res://graphics/ui/summary_screen/overlay_exp.png" id="5_p3vtm"]
+[ext_resource type="Texture2D" uid="uid://ceb8du8o3eg5g" path="res://graphics/ui/types/fire.png" id="6_ptmq5"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ods0b"]
+font = ExtResource("4_fmn7g")
+font_size = 24
+font_color = Color(0.251, 0.251, 0.251, 1)
+shadow_size = 4
+shadow_color = Color(0.6901961, 0.6901961, 0.6901961, 1)
+
+[node name="SkillsPage" type="Node2D" unique_id=1852483419]
+script = ExtResource("1_cytkk")
+
+[node name="PageName" type="Sprite2D" parent="." unique_id=257038554]
+position = Vector2(240, 16)
+texture = ExtResource("1_da2ua")
+
+[node name="SkillsBox" type="Sprite2D" parent="." unique_id=479802323]
+position = Vector2(359, 160)
+texture = ExtResource("2_p3vtm")
+
+[node name="HPbar" type="Sprite2D" parent="SkillsBox" unique_id=1555884402]
+position = Vector2(-35, -111)
+texture = ExtResource("3_cytkk")
+vframes = 3
+
+[node name="HPnumber" type="Label" parent="SkillsBox" unique_id=1028858315]
+offset_left = 18.0
+offset_top = -128.0
+offset_right = 115.0
+offset_bottom = -102.0
+text = "000/000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 2
+
+[node name="AtkNumber" type="Label" parent="SkillsBox" unique_id=1510660321]
+offset_left = -7.0
+offset_top = -96.0
+offset_right = 115.0
+offset_bottom = -70.0
+text = "000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+
+[node name="DefNumber" type="Label" parent="SkillsBox" unique_id=1970097971]
+offset_left = -9.0
+offset_top = -64.0
+offset_right = 113.0
+offset_bottom = -38.0
+text = "000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+
+[node name="AtkSpNumber" type="Label" parent="SkillsBox" unique_id=726178073]
+offset_left = -9.0
+offset_top = -32.0
+offset_right = 113.0
+offset_bottom = -6.0
+text = "000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="DefSpNumber" type="Label" parent="SkillsBox" unique_id=235886371]
+offset_left = -9.0
+offset_right = 113.0
+offset_bottom = 26.0
+text = "000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="SpeedNumber" type="Label" parent="SkillsBox" unique_id=1597100183]
+offset_left = -9.0
+offset_top = 32.0
+offset_right = 113.0
+offset_bottom = 58.0
+text = "000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+
+[node name="ExpNumber" type="Label" parent="SkillsBox" unique_id=190930357]
+offset_left = -9.0
+offset_top = 64.0
+offset_right = 115.0
+offset_bottom = 90.0
+text = "000,000,000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 1
+
+[node name="ExpBar" type="Sprite2D" parent="SkillsBox" unique_id=1774017750]
+position = Vector2(-35, 111)
+scale = Vector2(0.75, 1)
+texture = ExtResource("5_p3vtm")
+
+[node name="ExpNextNv" type="Label" parent="SkillsBox" unique_id=247957006]
+offset_left = 17.0
+offset_top = 94.0
+offset_right = 115.0
+offset_bottom = 120.0
+text = "000000"
+label_settings = SubResource("LabelSettings_ods0b")
+horizontal_alignment = 2
+
+[node name="SkillsHiddenPower" type="Sprite2D" parent="." unique_id=1758493029]
+position = Vector2(120, 271)
+texture = ExtResource("5_mb4td")
+
+[node name="TypeHidden" type="Sprite2D" parent="SkillsHiddenPower" unique_id=477444095]
+position = Vector2(54, 0)
+texture = ExtResource("6_ptmq5")

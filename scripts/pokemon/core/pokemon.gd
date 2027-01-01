@@ -2,6 +2,15 @@
 class_name Pokemon
 extends Resource
 
+const MAPA_STATUS_PNG: Dictionary = {
+	PokemonEnums.StatusID.STATUS_BURN: preload("res://graphics/ui/status/burn.png"),
+	PokemonEnums.StatusID.STATUS_FREEZE: preload("res://graphics/ui/status/freeze.png"),
+	PokemonEnums.StatusID.STATUS_PARALYSIS: preload("res://graphics/ui/status/paralysis.png"),
+	PokemonEnums.StatusID.STATUS_POISON: preload("res://graphics/ui/status/poison.png"),
+	PokemonEnums.StatusID.STATUS_TOXIC: preload("res://graphics/ui/status/badly_poisoned.png"),
+	PokemonEnums.StatusID.STATUS_SLEEP: preload("res://graphics/ui/status/sleep.png"),
+}
+
 @export_group("Identidad")
 @export var speciesID: SpeciesID.ID = SpeciesID.ID.SPECIES_NONE
 @export var nickname: String = ""
@@ -161,3 +170,65 @@ func CurarCompleto() -> void:
 			if MoveInfo != null:
 				@warning_ignore("integer_division")
 				pp[i] = MoveInfo.pp + int((MoveInfo.pp * ppBonuses[i]) / 5)
+## Graficos
+func ObtenerTexturaFrontal() -> Texture2D:
+	if isEgg:
+		return null
+	var Datos: SpeciesData = ObtenerEspecieData()
+	if Datos == null:
+		return null
+	if gender == PokemonEnums.MON_FEMALE:
+		if isShiny:
+			return Datos.frontShinyFem if Datos.frontShinyFem != null else Datos.frontShiny
+		return Datos.frontNormalFem if Datos.frontNormalFem != null else Datos.frontNormal
+	return Datos.frontShiny if  isShiny else Datos.frontNormal
+
+func ObtenerTexturaTrasera() -> Texture2D:
+	if isEgg:
+		return null
+	var Datos: SpeciesData = ObtenerEspecieData()
+	if Datos == null:
+		return null
+	if gender == PokemonEnums.MON_FEMALE:
+		if isShiny:
+			return Datos.backShinyFem if Datos.backShinyFem != null else Datos.backShiny
+		return Datos.backNormalFem if Datos.backNormalFem != null else Datos.backNormal
+	return Datos.backShiny if isShiny else Datos.backNormal
+
+func ObtenerIcono() -> Texture2D:
+	if isEgg:
+		return null
+	var Datos: SpeciesData = ObtenerEspecieData()
+	if Datos == null:
+		return null
+	if gender == PokemonEnums.MON_FEMALE and Datos.iconFem != null:
+		return Datos.iconFem
+	return Datos.icon
+
+func AplicarGeneroALabel(Lbl: Label) -> void:
+	if Lbl == null:
+		return
+	if Lbl.label_settings != null:
+		Lbl.label_settings = Lbl.label_settings.duplicate()
+	Lbl.modulate = Color.WHITE
+	if isEgg:
+		Lbl.text = ""
+	elif gender == PokemonEnums.MON_FEMALE:
+		Lbl.text = "♀"
+		if Lbl.label_settings != null:
+			Lbl.label_settings.font_color = Color(1.0, 0.35, 0.45, 1.0)
+	elif gender == PokemonEnums.MON_MALE:
+		Lbl.text = "♂"
+		if Lbl.label_settings != null:
+			Lbl.label_settings.font_color = Color(0.25, 0.55, 1.0, 1.0)
+	else:
+		Lbl.text = ""
+
+func AplicarStatusASprite(Sprite: Sprite2D) -> void:
+	if Sprite == null:
+		return
+	if MAPA_STATUS_PNG.has(status) and not isEgg:
+		Sprite.texture = MAPA_STATUS_PNG[status]
+		Sprite.visible = true
+	else:
+		Sprite.visible = false

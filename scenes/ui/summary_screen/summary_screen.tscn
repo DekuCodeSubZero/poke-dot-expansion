@@ -1,0 +1,121 @@
+[gd_scene format=3 uid="uid://coanx7ohu62m3"]
+
+[ext_resource type="Script" uid="uid://c13mv6g0vxtxo" path="res://scripts/ui/summary_screen/summary_screen.gd" id="1_c5q7s"]
+[ext_resource type="Texture2D" uid="uid://p7trxtbva1ng" path="res://graphics/ui/party_menu/bg.png" id="1_f2546"]
+[ext_resource type="Texture2D" uid="uid://cycl1ysmbdsgb" path="res://graphics/ui/summary_screen/detail_box.png" id="2_c5q7s"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="3_niqbr"]
+[ext_resource type="Texture2D" uid="uid://d35o4ceddddni" path="res://graphics/pokemon/charizard/mega_x/front.png" id="5_niqbr"]
+[ext_resource type="Texture2D" uid="uid://bihqni07mf5cn" path="res://graphics/ui/summary_screen/icon_ball_POKEBALL.png" id="6_folmp"]
+[ext_resource type="Texture2D" uid="uid://cwtyd2bgbugpa" path="res://graphics/ui/status/freeze.png" id="7_p23o8"]
+[ext_resource type="Texture2D" uid="uid://y7vipvgerpeo" path="res://graphics/ui/party_menu/icon_mega.png" id="8_vplxg"]
+[ext_resource type="PackedScene" uid="uid://cjjf4vtheqvuy" path="res://scenes/ui/summary_screen/info_page.tscn" id="9_p23o8"]
+[ext_resource type="PackedScene" uid="uid://bsd7ugekptsfk" path="res://scenes/ui/summary_screen/skills_page.tscn" id="10_vplxg"]
+[ext_resource type="PackedScene" uid="uid://clsrrqya7b8ul" path="res://scenes/ui/summary_screen/ivs_evs_page.tscn" id="11_1svey"]
+[ext_resource type="PackedScene" uid="uid://qwb50uogc00x" path="res://scenes/ui/summary_screen/move_page.tscn" id="12_37skr"]
+
+[sub_resource type="Animation" id="Animation_6ulgt"]
+resource_name = "MovimientoBG"
+length = 3.0000000000000004
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(352, 256), Vector2(128, 64)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_udv6r"]
+_data = {
+&"MovimientoBG": SubResource("Animation_6ulgt")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_bgg6v"]
+font = ExtResource("3_niqbr")
+font_size = 24
+shadow_size = 4
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_vrogq"]
+font = ExtResource("3_niqbr")
+font_size = 24
+font_color = Color(0.2509804, 0.2509804, 0.2509804, 1)
+shadow_size = 4
+shadow_color = Color(0.6901961, 0.6901961, 0.6901961, 1)
+
+[node name="SummaryScreen" type="CanvasLayer" unique_id=1622930728]
+layer = 95
+script = ExtResource("1_c5q7s")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1022695403]
+position = Vector2(352, 256)
+texture = ExtResource("1_f2546")
+
+[node name="BGanim" type="AnimationPlayer" parent="BG" unique_id=2050038968]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_udv6r")
+
+[node name="Entity" type="Node2D" parent="." unique_id=1703527108]
+
+[node name="Box" type="Sprite2D" parent="Entity" unique_id=888107657]
+position = Vector2(119, 141)
+texture = ExtResource("2_c5q7s")
+
+[node name="MonName" type="Label" parent="Entity/Box" unique_id=1808137827]
+offset_left = -86.0
+offset_top = -107.0
+offset_right = 44.0
+offset_bottom = -81.0
+text = "Crabominable"
+label_settings = SubResource("LabelSettings_bgg6v")
+
+[node name="MonNv" type="Label" parent="Entity/Box" unique_id=39697170]
+offset_left = -87.0
+offset_top = -73.0
+offset_right = -47.0
+offset_bottom = -47.0
+text = "100"
+label_settings = SubResource("LabelSettings_vrogq")
+
+[node name="MonGender" type="Label" parent="Entity/Box" unique_id=1716487988]
+offset_left = 91.0
+offset_top = -73.0
+offset_right = 103.0
+offset_bottom = -47.0
+text = "♂"
+label_settings = SubResource("LabelSettings_vrogq")
+
+[node name="Mon" type="Sprite2D" parent="Entity/Box" unique_id=288228972]
+position = Vector2(-29, 32)
+scale = Vector2(2, 2)
+texture = ExtResource("5_niqbr")
+
+[node name="Ball" type="Sprite2D" parent="Entity/Box" unique_id=96937424]
+position = Vector2(-102, -92)
+texture = ExtResource("6_folmp")
+
+[node name="Status" type="Sprite2D" parent="Entity/Box" unique_id=1514858803]
+visible = false
+position = Vector2(62, -55)
+texture = ExtResource("7_p23o8")
+
+[node name="Mechanic" type="Sprite2D" parent="Entity/Box" unique_id=1162767422]
+visible = false
+position = Vector2(87, -91)
+texture = ExtResource("8_vplxg")
+
+[node name="InfoPage" parent="." unique_id=1825411564 instance=ExtResource("9_p23o8")]
+
+[node name="SkillsPage" parent="." unique_id=1852483419 instance=ExtResource("10_vplxg")]
+visible = false
+
+[node name="IvsEvsPage" parent="." unique_id=2019105347 instance=ExtResource("11_1svey")]
+visible = false
+
+[node name="MovePage" parent="." unique_id=1331273988 instance=ExtResource("12_37skr")]
+visible = false

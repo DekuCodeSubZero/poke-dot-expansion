@@ -323,6 +323,3 @@ func setobjectxy(Entidad: Entity, Casilla: Vector2i, Direccion: Variant = null) 
 		Entidad.movementController.SincronizarCasilla(Entidad.position, Entidad)
 	if Direccion != null:
 		turn(Entidad, Direccion)
-
-
-
