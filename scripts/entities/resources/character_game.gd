@@ -22,6 +22,7 @@ extends Resource
 			return
 		charShadowPos = value
 		emit_changed()
+@export var charTrainerSprite: ObjEvents.trainerID = ObjEvents.trainerID.TRAINER_NONE
 @export var walkSpeed: float = 3.0
 @export var runSpeed: float = 6.0
 @export var charParty: Array[Pokemon] = []

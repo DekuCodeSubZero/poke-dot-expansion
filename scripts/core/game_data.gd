@@ -16,6 +16,7 @@ func ReiniciarNuevaPartida() -> void:
 	JugadorData.PlayerGender = PlayerData.PlayerGenderID.MALE
 	JugadorData.charGraphic = ObjEvents.owID.OBJ_KAEL_NORMAL
 	JugadorData.charShadowGraphic = ObjEvents.owShadowID.M
+	JugadorData.charTrainerSprite = ObjEvents.trainerID.TRAINER_KAEL
 	JugadorData.charMoney = 3000
 	_AgregarEquipoDePrueba()
 
@@ -38,9 +39,11 @@ func ConfigurarGenero(Genero: PlayerData.PlayerGenderID) -> void:
 	JugadorData.PlayerGender = Genero
 	if Genero == PlayerData.PlayerGenderID.FEMALE:
 		JugadorData.charGraphic = ObjEvents.owID.OBJ_KAIDA_NORMAL
+		JugadorData.charTrainerSprite = ObjEvents.trainerID.TRAINER_KAIDA
 		JugadorData.charName = "Kaida"
 	else:
 		JugadorData.charGraphic = ObjEvents.owID.OBJ_KAEL_NORMAL
+		JugadorData.charTrainerSprite = ObjEvents.trainerID.TRAINER_KAEL
 		JugadorData.charName = "Kael"
 
 func ConfigurarNombre(NuevoNombre: String) -> void:

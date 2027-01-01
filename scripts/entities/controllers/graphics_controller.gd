@@ -73,6 +73,3 @@ func AplicarSombra(Sombra: Sprite2D, ShadowID: ObjEvents.owShadowID, ShadowPos: 
 	else:
 		Sombra.texture = null
 		Sombra.visible = false
-
-
-

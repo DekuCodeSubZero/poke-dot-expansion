@@ -24,23 +24,33 @@ enum Estado { NAVEGANDO, TRANSICION }
 var _EstadoActual: Estado = Estado.NAVEGANDO
 var IndiceActual: int = 0
 var _TimerIcon: float = 0.0
-var _Party: Array[Pokemon] = []
+var _HayPartida: bool = false
+var _PreviewSave: SaveData = null
 
 func _ready() -> void:
 	BGanim.play("Lluvia")
-	if GameData != null and GameData.JugadorData != null:
-		_Party = GameData.JugadorData.charParty
-	_RellenarSlots()
-	_AplicarTemaJugador()
+	_PreviewSave = SaveManager.ObtenerVistaPrevia()
+	_HayPartida = (_PreviewSave != null and _PreviewSave.Jugador != null)
+	if _HayPartida:
+		$Continue.visible = true
+		IndiceActual = OpcionMenu.CONTINUE
+		_RellenarDatosContinue(_PreviewSave)
+		_AplicarTemaJugador(_PreviewSave.Jugador.PlayerGender == PlayerData.PlayerGenderID.FEMALE)
+	else:
+		$Continue.visible = false
+		IndiceActual = OpcionMenu.NEW_GAME
+		_AplicarTemaJugador(false)
 	ActualizarSeleccion()
 
 func _process(delta: float) -> void:
-	AnimarIconos(delta)
+	if _HayPartida:
+		AnimarIconos(delta)
 	if _EstadoActual != Estado.NAVEGANDO:
 		return
 	var Anterior: int = IndiceActual
 	if Input.is_action_just_pressed("buttonUp") or Input.is_action_just_pressed("buttonDown"):
-		IndiceActual = OpcionMenu.NEW_GAME if IndiceActual == OpcionMenu.CONTINUE else OpcionMenu.CONTINUE
+		if _HayPartida:
+			IndiceActual = OpcionMenu.NEW_GAME if IndiceActual == OpcionMenu.CONTINUE else OpcionMenu.CONTINUE
 	elif Input.is_action_just_pressed("buttonLeft") or Input.is_action_just_pressed("buttonRight"):
 		if IndiceActual == OpcionMenu.NEW_GAME:
 			IndiceActual = OpcionMenu.OPTIONS
@@ -60,6 +70,8 @@ func _process(delta: float) -> void:
 
 func ActualizarSeleccion() -> void:
 	for i in range(Opciones.size()):
+		if not Opciones[i].visible:
+			continue
 		Opciones[i].modulate = Color.WHITE if i == IndiceActual else Color(0.65, 0.65, 0.65, 1.0)
 
 func AnimarIconos(delta: float) -> void:
@@ -68,6 +80,8 @@ func AnimarIconos(delta: float) -> void:
 		return
 	_TimerIcon = 0.0
 	for Slot in PartySlots:
+		if not Slot.visible:
+			continue
 		var Icono: Sprite2D = Slot.get_node_or_null("IconMon") as Sprite2D
 		if Icono != null and Icono.vframes > 1:
 			Icono.frame = 1 - Icono.frame
@@ -75,7 +89,10 @@ func AnimarIconos(delta: float) -> void:
 func ConfirmarOpcion() -> void:
 	match IndiceActual:
 		OpcionMenu.CONTINUE:
-			_CambiarEscena("res://scenes/game/game_start.tscn", Color.WHITE)
+			var Cargada: SaveData = SaveManager.CargarPartida()
+			if Cargada != null:
+				GameStart.DatosCargaPendiente = Cargada
+				_CambiarEscena("res://scenes/game/game_start.tscn", Color.WHITE)
 		OpcionMenu.NEW_GAME:
 			GameData.ReiniciarNuevaPartida()
 			_CambiarEscena("res://scenes/ui/gender_select/gender_select.tscn", Color.BLACK)
@@ -88,27 +105,46 @@ func _CambiarEscena(Ruta: String, ColorFade: Color) -> void:
 	_EstadoActual = Estado.TRANSICION
 	FadeScreen.CambiarEscena(Ruta, 0.4, ColorFade)
 
-func _AplicarTemaJugador() -> void:
-	GameData.AplicarSombraTema(DatosGenerales, false)
-	GameData.AplicarSombraTema(DatosPlayer, true)
-	$Continue.texture = GameData.TexturaPorGenero(TEX_CONTINUE_M, TEX_CONTINUE_F)
-	$NewGame.texture = GameData.TexturaPorGenero(TEX_NEW_GAME_M, TEX_NEW_GAME_F)
-	$Options.texture = GameData.TexturaPorGenero(TEX_OPTION_M, TEX_OPTION_F)
-	$Continue/Mugshot.texture = GameData.TexturaPorGenero(TEX_MUGSHOT_M, TEX_MUGSHOT_F)
-	var TexShadow: Texture2D = GameData.TexturaPorGenero(TEX_SHADOW_M, TEX_SHADOW_F)
-	for Slot in PartySlots:
-		if Slot is Sprite2D:
-			Slot.texture = TexShadow
-
-func _RellenarSlots() -> void:
+func _RellenarDatosContinue(Datos: SaveData) -> void:
+	var Jug: PlayerData = Datos.Jugador
+	$Continue/Pname.text = Jug.charName
+	$Continue/Time.text = SaveManager.FormatearTiempo(Datos.TiempoJugadoSegundos)
+	$Continue/MapName.text = _ObtenerNombreMapaPorID(Datos.MapaID)
+	$Continue/Pdex.text = "Dex 000" ## --para más adelante--
+	$Continue/Pbadges.text = "Medallas 0" ## --para más adelante--
+	var Equipo: Array[Pokemon] = Jug.charParty
 	for i in range(PartySlots.size()):
 		var Slot: Node2D = PartySlots[i]
-		if i >= _Party.size() or _Party[i] == null:
+		if i >= Equipo.size() or Equipo[i] == null:
 			Slot.visible = false
 			continue
 		Slot.visible = true
-		var Mon: Pokemon = _Party[i]
+		var Mon: Pokemon = Equipo[i]
 		var MonIcon: Sprite2D = Slot.get_node("IconMon")
 		MonIcon.texture = Mon.ObtenerIcono()
 		MonIcon.frame = i % 2 if MonIcon.vframes > 1 else 0
 		MonIcon.visible = not Mon.isEgg
+
+func _ObtenerNombreMapaPorID(ID: MapSection.mapID) -> String:
+	var Clave: String = str(MapSection.mapID.find_key(ID))
+	return Clave.trim_prefix("MAPSEC_").capitalize()
+
+func _AplicarTemaJugador(EsChica: bool) -> void:
+	var ColorSombraGeneral: Color = GameData.SOMBRA_GENERAL_F if EsChica else GameData.SOMBRA_GENERAL_M
+	var ColorSombraOscura: Color = GameData.SOMBRA_OSCURA_F if EsChica else GameData.SOMBRA_OSCURA_M
+	for Lbl: Label in DatosGenerales:
+		if Lbl != null and Lbl.label_settings != null:
+			Lbl.label_settings = Lbl.label_settings.duplicate()
+			Lbl.label_settings.shadow_color = ColorSombraGeneral
+	for Lbl: Label in DatosPlayer:
+		if Lbl != null and Lbl.label_settings != null:
+			Lbl.label_settings = Lbl.label_settings.duplicate()
+			Lbl.label_settings.shadow_color = ColorSombraOscura
+	$Continue.texture = TEX_CONTINUE_F if EsChica else TEX_CONTINUE_M
+	$NewGame.texture = TEX_NEW_GAME_F if EsChica else TEX_NEW_GAME_M
+	$Options.texture = TEX_OPTION_F if EsChica else TEX_OPTION_M
+	$Continue/Mugshot.texture = TEX_MUGSHOT_F if EsChica else TEX_MUGSHOT_M
+	var TexShadow: Texture2D = TEX_SHADOW_F if EsChica else TEX_SHADOW_M
+	for Slot in PartySlots:
+		if Slot is Sprite2D:
+			Slot.texture = TexShadow

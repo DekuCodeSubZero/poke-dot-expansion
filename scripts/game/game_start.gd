@@ -8,9 +8,24 @@ extends Node
 @onready var MapContainer: Node2D = $MapContainer
 
 var MapaActual: GameMap
+static var DatosCargaPendiente: SaveData = null
 
 func _ready() -> void:
 	add_to_group("game_start")
+	if DatosCargaPendiente != null:
+		var Carga: SaveData = DatosCargaPendiente
+		DatosCargaPendiente = null
+		if EscenaPlayer != null and GameData.JugadorData != null:
+			EscenaPlayer.character = GameData.JugadorData
+		await CargarMapa(Carga.MapaID, Vector2(Carga.CasillaJugador) * Globals.TILE_SIZE)
+		if EscenaPlayer != null:
+			EscenaPlayer.NvPiso = Carga.NivelPisoJugador
+			if EscenaPlayer.movementController != null:
+				EscenaPlayer.movementController.DireccionActual = Carga.DireccionJugador
+			if EscenaPlayer.animController != null:
+				EscenaPlayer.animController.AplicarAnimacion(EscenaPlayer, false)
+		return
+	SaveManager.IniciarNuevaPartida()
 	if EscenaPlayer != null and GameData.JugadorData != null:
 		EscenaPlayer.character = GameData.JugadorData
 	var PosPixeles: Vector2 = Vector2(Spawn) * Globals.TILE_SIZE
@@ -144,6 +159,3 @@ func _DireccionAAccionWalk(dir: Vector2) -> ObjEventMovement.ActionID:
 	if dir == Vector2.LEFT: return ObjEventMovement.ActionID.WALK_LEFT
 	if dir == Vector2.RIGHT: return ObjEventMovement.ActionID.WALK_RIGHT
 	return ObjEventMovement.ActionID.WALK_DOWN
-
-
-

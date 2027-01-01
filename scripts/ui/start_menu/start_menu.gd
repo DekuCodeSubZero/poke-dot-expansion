@@ -8,6 +8,7 @@ enum Estado { CERRADO, INICIANDO, NAVEGANDO, SUBMENU }
 
 const INDICE_CENTRO: int = 2
 const ESCENA_PARTY_MENU: PackedScene = preload("res://scenes/ui/party_menu/party_menu.tscn")
+const ESCENA_TRAINER_CARD: PackedScene = preload("res://scenes/ui/trainer_card/trainer_card.tscn")
 
 const UBICACION_BOX_FEMALE: Texture2D = preload("res://graphics/ui/start_menu/ubicacion_female.png")
 const UBICACION_BOX_MALE: Texture2D = preload("res://graphics/ui/start_menu/ubicacion_male.png")
@@ -113,6 +114,10 @@ func SeleccionarOpcion() -> void:
 	match IndiceActual:
 		1:
 			_AbrirPartyMenu()
+		3:
+			_AbrirTrainerCard()
+		4:
+			_GuardarPartida()
 		_:
 			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
 			print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
@@ -128,6 +133,32 @@ func _AbrirPartyMenu() -> void:
 	var MenuEquipo: PartyMenu = ESCENA_PARTY_MENU.instantiate() as PartyMenu
 	add_child(MenuEquipo)
 	MenuEquipo.IniciarParty(GameData.JugadorData.charParty, self)
+
+func _AbrirTrainerCard() -> void:
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_TRAINER_CARD_OPEN)
+	_EstadoActual = Estado.SUBMENU
+	_MostrarContenido(false)
+	var Ficha: TrainerCard = ESCENA_TRAINER_CARD.instantiate() as TrainerCard
+	add_child(Ficha)
+	Ficha.IniciarCard(self)
+
+func _GuardarPartida() -> void:
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
+	_EstadoActual = Estado.SUBMENU
+	await DialogueBox.MostrarDialogo("¿Quieres guardar la partida?", "", false, true)
+	var Eleccion: int = await Multichoice.MostrarOpciones(["Sí", "No"], true, 0)
+	await DialogueBox.CerrarCaja()
+	if Eleccion == 0:
+		if SaveManager.GuardarPartida():
+			MusicManager.ReproducirEfectoMusical(MusicID.MusicEffectID.ME_GUI_SAVE_GAME)
+			await DialogueBox.MostrarDialogo("%s guardó la partida." % GameData.JugadorData.charName)
+			await DialogueBox.CerrarCaja()
+		else:
+			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_BUZZER)
+			await DialogueBox.MostrarDialogo("Hubo un error al guardar la partida.")
+			await DialogueBox.CerrarCaja()
+	await get_tree().physics_frame
+	_EstadoActual = Estado.NAVEGANDO
 
 func VolverDesdeSubmenu() -> void:
 	_MostrarContenido(true)

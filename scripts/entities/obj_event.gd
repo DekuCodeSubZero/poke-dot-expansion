@@ -23,6 +23,12 @@ enum owShadowID {
 	XL = 4,
 }
 
+enum trainerID {
+	TRAINER_NONE,
+	TRAINER_KAEL,
+	TRAINER_KAIDA,
+}
+
 ## OBJ_NONE se deja vacío a propósito (= "sin gráfico").
 ## OBJ_KAEL_RUN y OBJ_KAIDA_RUN NO están aquí todavía porque aún no existen sus PNG.
 ## Cuando los agregues, ponlos en este diccionario; mientras tanto el juego avisa.
@@ -39,6 +45,12 @@ const owShadowGraphics: Dictionary = {
 	owShadowID.M: "res://graphics/obj_event/shadow/shadow_medium.png",
 	owShadowID.L: "res://graphics/obj_event/shadow/shadow_large.png",
 	owShadowID.XL: "res://graphics/obj_event/shadow/shadow_extra_large.png",
+}
+
+const trainerGraphics: Dictionary = {
+	trainerID.TRAINER_NONE: "",
+	trainerID.TRAINER_KAEL: "res://graphics/ui/trainer/kael.png",
+	trainerID.TRAINER_KAIDA: "res://graphics/ui/trainer/kaida.png",
 }
 
 ## Modos en los que un gráfico puede tener una variante. NORMAL es el gráfico base.
@@ -63,6 +75,9 @@ static func TieneGrafico(ID: owID) -> bool:
 
 static func TieneSombra(ID: owShadowID) -> bool:
 	return owShadowGraphics.has(ID)
+
+static func TieneTrainerSprite(ID: trainerID) -> bool:
+	return trainerGraphics.has(ID)
 
 ## Gráfico que corresponde a un gráfico base en un modo. Si no hay variante (o aún no tiene
 ## ruta) regresa el mismo gráfico base.
