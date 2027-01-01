@@ -32,6 +32,9 @@ func _AgregarEquipoDePrueba() -> void:
 	var Mon4: Pokemon = Pokemon.Crear(SpeciesID.ID.SPECIES_ELECTIVIRE, 25)
 	Mon4.nickname = "Chispas"
 	JugadorData.charParty.append_array([Mon1, Mon2, Mon3, Mon4])
+	for Mon in JugadorData.charParty:
+		JugadorData.RegistrarCapturado(Mon.speciesID)
+	JugadorData.RellenarPokedexCompleta()
 
 func ConfigurarGenero(Genero: PlayerData.PlayerGenderID) -> void:
 	if JugadorData == null:

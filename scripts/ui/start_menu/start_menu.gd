@@ -7,6 +7,7 @@ enum Estado { CERRADO, INICIANDO, NAVEGANDO, SUBMENU }
 @onready var _Slots: Array[Node] = $Slots.get_children()
 
 const INDICE_CENTRO: int = 2
+const ESCENA_POKEDEX: PackedScene = preload("res://scenes/ui/pokedex/pokedex.tscn")
 const ESCENA_PARTY_MENU: PackedScene = preload("res://scenes/ui/party_menu/party_menu.tscn")
 const ESCENA_TRAINER_CARD: PackedScene = preload("res://scenes/ui/trainer_card/trainer_card.tscn")
 
@@ -112,6 +113,8 @@ func ActualizarRotor() -> void:
 
 func SeleccionarOpcion() -> void:
 	match IndiceActual:
+		0:
+			_AbrirPokedex()
 		1:
 			_AbrirPartyMenu()
 		3:
@@ -121,6 +124,14 @@ func SeleccionarOpcion() -> void:
 		_:
 			MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_SEL_DECISION)
 			print("Seleccionado: ", Opciones[IndiceActual]["nombre"])
+
+func _AbrirPokedex() -> void:
+	MusicManager.ReproducirSe(MusicID.SoundEffectID.SE_GUI_POKEDEX_OPEN)
+	_EstadoActual = Estado.SUBMENU
+	_MostrarContenido(false)
+	var Dex: Pokedex = ESCENA_POKEDEX.instantiate() as Pokedex
+	add_child(Dex)
+	Dex.IniciarPokedex(self)
 
 func _AbrirPartyMenu() -> void:
 	if GameData == null or GameData.JugadorData == null or GameData.JugadorData.charParty.is_empty():

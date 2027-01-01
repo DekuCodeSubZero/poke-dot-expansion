@@ -1,0 +1,211 @@
+[gd_scene format=3 uid="uid://dsnyhd8wf4wpj"]
+
+[ext_resource type="Script" uid="uid://dkdxc1yyydom0" path="res://scripts/ui/pokedex/pokedex.gd" id="1_ecaq8"]
+[ext_resource type="Texture2D" uid="uid://p7trxtbva1ng" path="res://graphics/ui/party_menu/bg.png" id="2_mfhwk"]
+[ext_resource type="Texture2D" uid="uid://cpe2yunt5bjd" path="res://graphics/ui/pokedex/dex_box.png" id="3_vetht"]
+[ext_resource type="Texture2D" uid="uid://cpfw80s22sbj6" path="res://graphics/pokemon/terapagos/stellar/front.png" id="4_egpr8"]
+[ext_resource type="FontFile" uid="uid://bnj6abjao06hb" path="res://data/font/power green.ttf" id="5_ecaq8"]
+[ext_resource type="Texture2D" uid="uid://dxppso0ckogmp" path="res://graphics/ui/pokedex/slot_mon.png" id="6_3reax"]
+[ext_resource type="Texture2D" uid="uid://4fiwewxp8rxr" path="res://graphics/pokemon/terapagos/stellar/icon.png" id="7_28fbf"]
+[ext_resource type="Texture2D" uid="uid://dlvpux2bo6ci1" path="res://graphics/ui/pokedex/icon_capture.png" id="8_f7fcf"]
+
+[sub_resource type="Animation" id="Animation_6ulgt"]
+resource_name = "MovimientoBG"
+length = 3.0000000000000004
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 2),
+"update": 0,
+"values": [Vector2(352, 256), Vector2(128, 64)]
+}
+
+[sub_resource type="Animation" id="Animation_173ui"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BG:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(256, 256)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ibr2p"]
+_data = {
+&"MovimientoBG": SubResource("Animation_6ulgt"),
+&"RESET": SubResource("Animation_173ui")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_5g5w4"]
+font = ExtResource("5_ecaq8")
+font_size = 24
+shadow_size = 4
+shadow_color = Color(0.16862746, 0.24313726, 0.34901962, 1)
+
+[node name="Pokedex" type="CanvasLayer" unique_id=1956262229]
+script = ExtResource("1_ecaq8")
+
+[node name="BG" type="Sprite2D" parent="." unique_id=2103469239]
+position = Vector2(256, 256)
+texture = ExtResource("2_mfhwk")
+
+[node name="BGanim" type="AnimationPlayer" parent="." unique_id=1965187155]
+libraries/ = SubResource("AnimationLibrary_ibr2p")
+
+[node name="DexBox" type="Sprite2D" parent="." unique_id=824086819]
+position = Vector2(240, 160)
+texture = ExtResource("3_vetht")
+
+[node name="Mon" type="Sprite2D" parent="DexBox" unique_id=107976199]
+position = Vector2(-144, -32)
+scale = Vector2(2, 2)
+texture = ExtResource("4_egpr8")
+
+[node name="Seen" type="Label" parent="DexBox" unique_id=15673133]
+offset_left = -238.0
+offset_top = 64.0
+offset_right = -96.0
+offset_bottom = 94.0
+text = "Vistos: 1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="Capture" type="Label" parent="DexBox" unique_id=1154465975]
+offset_left = -238.0
+offset_top = 104.0
+offset_right = -96.0
+offset_bottom = 134.0
+text = "Capturas: 1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="Slots" type="Node2D" parent="." unique_id=1381512730]
+
+[node name="Box" type="Sprite2D" parent="Slots" unique_id=556333739]
+position = Vector2(335, 72)
+texture = ExtResource("6_3reax")
+
+[node name="IconMon" type="Sprite2D" parent="Slots/Box" unique_id=1214586785]
+position = Vector2(-119, -16)
+scale = Vector2(2, 2)
+texture = ExtResource("7_28fbf")
+vframes = 2
+
+[node name="Status" type="Sprite2D" parent="Slots/Box" unique_id=903408539]
+position = Vector2(-72, 0)
+texture = ExtResource("8_f7fcf")
+
+[node name="DexNumber" type="Label" parent="Slots/Box" unique_id=532338900]
+offset_left = -58.0
+offset_top = -18.0
+offset_right = -5.0
+offset_bottom = 12.0
+text = "1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="MonName" type="Label" parent="Slots/Box" unique_id=1565655626]
+offset_left = 1.0
+offset_top = -18.0
+offset_right = 143.0
+offset_bottom = 12.0
+text = "Terapagos"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="Box2" type="Sprite2D" parent="Slots" unique_id=1974101336]
+position = Vector2(335, 136)
+texture = ExtResource("6_3reax")
+
+[node name="IconMon" type="Sprite2D" parent="Slots/Box2" unique_id=1584836636]
+position = Vector2(-119, -16)
+scale = Vector2(2, 2)
+texture = ExtResource("7_28fbf")
+vframes = 2
+
+[node name="Status" type="Sprite2D" parent="Slots/Box2" unique_id=1966516401]
+position = Vector2(-72, 0)
+texture = ExtResource("8_f7fcf")
+
+[node name="DexNumber" type="Label" parent="Slots/Box2" unique_id=616331174]
+offset_left = -58.0
+offset_top = -18.0
+offset_right = -5.0
+offset_bottom = 12.0
+text = "1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="MonName" type="Label" parent="Slots/Box2" unique_id=1741038054]
+offset_left = 1.0
+offset_top = -18.0
+offset_right = 143.0
+offset_bottom = 12.0
+text = "Terapagos"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="Box3" type="Sprite2D" parent="Slots" unique_id=446758952]
+position = Vector2(335, 200)
+texture = ExtResource("6_3reax")
+
+[node name="IconMon" type="Sprite2D" parent="Slots/Box3" unique_id=1329635026]
+position = Vector2(-119, -16)
+scale = Vector2(2, 2)
+texture = ExtResource("7_28fbf")
+vframes = 2
+
+[node name="Status" type="Sprite2D" parent="Slots/Box3" unique_id=1127006374]
+position = Vector2(-72, 0)
+texture = ExtResource("8_f7fcf")
+
+[node name="DexNumber" type="Label" parent="Slots/Box3" unique_id=1632093178]
+offset_left = -58.0
+offset_top = -18.0
+offset_right = -5.0
+offset_bottom = 12.0
+text = "1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="MonName" type="Label" parent="Slots/Box3" unique_id=87544987]
+offset_left = 1.0
+offset_top = -18.0
+offset_right = 143.0
+offset_bottom = 12.0
+text = "Terapagos"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="Box4" type="Sprite2D" parent="Slots" unique_id=1279841985]
+position = Vector2(335, 264)
+texture = ExtResource("6_3reax")
+
+[node name="IconMon" type="Sprite2D" parent="Slots/Box4" unique_id=973536696]
+position = Vector2(-119, -16)
+scale = Vector2(2, 2)
+texture = ExtResource("7_28fbf")
+vframes = 2
+
+[node name="Status" type="Sprite2D" parent="Slots/Box4" unique_id=242393361]
+position = Vector2(-72, 0)
+texture = ExtResource("8_f7fcf")
+
+[node name="DexNumber" type="Label" parent="Slots/Box4" unique_id=161025940]
+offset_left = -58.0
+offset_top = -18.0
+offset_right = -5.0
+offset_bottom = 12.0
+text = "1025"
+label_settings = SubResource("LabelSettings_5g5w4")
+
+[node name="MonName" type="Label" parent="Slots/Box4" unique_id=1503383556]
+offset_left = 1.0
+offset_top = -18.0
+offset_right = 143.0
+offset_bottom = 12.0
+text = "Terapagos"
+label_settings = SubResource("LabelSettings_5g5w4")
